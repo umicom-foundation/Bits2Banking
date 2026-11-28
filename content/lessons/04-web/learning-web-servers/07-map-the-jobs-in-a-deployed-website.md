@@ -15,8 +15,10 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Map the jobs in a deployed website
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
+-->
 
 You have used a browser to look at a file, ask a static server for a page and call an application route. Before deploying a more complex site, decide which component owns each part of the work.
 

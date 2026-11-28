@@ -1,5 +1,32 @@
 # Components and their inputs
 
+## Open the React editor and change one line
+
+[React’s first component lesson](https://react.dev/learn/your-first-component)
+
+1. Open the link above in a web browser. Scroll to “Defining a component” and find the editable App.js example. The editor holds the instructions. The preview shows the page they produce.
+2. Click inside the code editor. Select the example text there and replace it with the program below. This editor prepares React for you.
+
+Plan in plain words: add 12 minutes on the bus to 8 minutes on foot, then show the total.
+
+~~~jsx
+export default function App() {
+  const bus = 12;
+  const walk = 8;
+  return <p>Journey time: {bus + walk} minutes</p>;
+}
+~~~
+
+App is the name of the part of the screen you are writing. Each const gives a duration a name. The p tags form a paragraph. Inside the braces, React uses the result of the addition.
+
+Look in the preview for “Journey time: 20 minutes”. Change 8 to 7. The preview should show 19 minutes. If the result disappears, check that the closing paragraph tag and both closing braces are present.
+
+Now use the same editor for LessonCard below. That component receives the values from its caller.
+
+**Compare the same calculation:** [C](../../learning-c/add-two-journey-times.md) · [C++](../../03-native-code/learning-cpp/add-two-journey-times.md) · [Java](../../03-native-code/learning-java/add-two-journey-times.md) · [Python](../../02-programming/learning-python/add-two-journey-times.md) · [D](../../03-native-code/learning-d/add-two-journey-times.md) · [Rust](../../03-native-code/learning-rust/add-two-journey-times.md) · [Pascal](../../02-programming/learning-pascal/add-two-journey-times.md) · [FreeBASIC](../../03-native-code/learning-freebasic/add-two-journey-times.md) · [Umicom C](../../03-native-code/umicom-c-keyword-reference/add-two-journey-times.md) · [RISC-V Assembly](../../03-native-code/learning-riscv-assembly/add-two-journey-times.md)
+
+
+
 [Course contents](index.md) · [Next: Clicks and visible state](02-clicks-and-visible-state.md)
 
 ## What you will learn

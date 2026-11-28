@@ -15,6 +15,10 @@ MIT for original learning material.
 
 # TypeScript tutorial
 
+Opening TypeScript for the first time? [Set up the browser editor and run a three-line program](../languages/typescript.md), then return here.
+
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
 

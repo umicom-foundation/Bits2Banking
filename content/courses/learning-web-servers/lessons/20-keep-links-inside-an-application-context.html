@@ -30,9 +30,11 @@ MIT for original learning material. Linked references retain their own terms.
 <nav aria-label="Course navigation"><a href="../index.html">Web development and web servers</a> · <a href="../../../lessons/04-web/learning-web-servers/20-keep-links-inside-an-application-context.md">Markdown manuscript</a></nav>
 <article id="lesson-content" class="article-content">
 <h1>Keep links inside an application context</h1>
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 <p><img alt="Umicom Foundation" class="umicom-wordmark umicom-wordmark-light" src="../../../assets/branding/umicom-wordmark.svg" width="220">
 <img alt="Umicom Foundation" class="umicom-wordmark umicom-wordmark-dark" src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="220">
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a></p>
+-->
 <p>A page can load its stylesheet on a site at <code>/</code> and lose it when the same page moves into an application. Check the address the link produces before looking for a missing file.</p>
 <p>In <a href="01-make-a-page-and-stylesheet.html">Make a web page and its stylesheet</a>, <code>index.html</code> and <code>site.css</code> sit in the same folder. The <a href="04-deploy-a-war-on-tomcat.html">Tomcat deployment</a> and <a href="05-deploy-the-same-war-on-wildfly.html">WildFly deployment</a> put that page and stylesheet in <code>btb-statement.war</code>. In both examples <code>/btb-statement</code> is the context path, the part of the URL that identifies which application should handle the request.</p>
 <h2>1. Read the link on the page</h2>

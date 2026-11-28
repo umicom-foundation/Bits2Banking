@@ -1,10 +1,20 @@
 # Learning Java
 
+## Begin with one small project
+
+Prepare the tools for Java, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.
+
+1. [Set up your workspace](set-up-your-workspace.md)
+2. [Add two journey times](add-two-journey-times.md)
+3. [Choose a journey limit](choose-a-journey-limit.md)
+
+
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
 
-## Start here
+<!-- Former heading: Start here. The introductory project now comes first. -->
+## Continue with Java classes and projects
 
 You can start with no programming experience. The first lesson explains the terminal and JDK, then guides you through one run. A JDK that supports Java 21 or newer is needed for the hands-on examples.
 

@@ -15,6 +15,31 @@ MIT for original learning material.
 
 # Introduction to TypeScript
 
+## Open the TypeScript editor and see a result
+
+[TypeScript Playground](https://www.typescriptlang.org/play/)
+
+1. Open the link above in a web browser and wait for the editor to load. If it offers JavaScript and TypeScript modes, choose TypeScript. The editor and type checker run in the browser.
+2. Click inside the source editor. Select the existing sample in that editor and replace it with the three lines below. Choose Run.
+
+Plan in plain words: add 12 minutes on the bus to 8 minutes on foot, then show the total.
+
+~~~typescript
+const bus: number = 12;
+const walk: number = 8;
+console.log(bus + walk);
+~~~
+
+Each const gives a value a name. The word number tells the checker what kind of value belongs there. The last line adds the two numbers and writes their sum to the log.
+
+Look in the Logs or console panel for 20. Change 8 to 7, then choose Run again. Look for a new entry showing 19. If an entry shows 127, look for quotation marks around a value. Quotes make it text, and the type checker will flag that change.
+
+Continue below to inspect a named value. You can reuse this editor for the later statement-record lesson.
+
+**Compare the same calculation:** [C](../../lessons/learning-c/add-two-journey-times.md) · [C++](../../lessons/03-native-code/learning-cpp/add-two-journey-times.md) · [Java](../../lessons/03-native-code/learning-java/add-two-journey-times.md) · [Python](../../lessons/02-programming/learning-python/add-two-journey-times.md) · [D](../../lessons/03-native-code/learning-d/add-two-journey-times.md) · [Rust](../../lessons/03-native-code/learning-rust/add-two-journey-times.md) · [Pascal](../../lessons/02-programming/learning-pascal/add-two-journey-times.md) · [FreeBASIC](../../lessons/03-native-code/learning-freebasic/add-two-journey-times.md) · [Umicom C](../../lessons/03-native-code/umicom-c-keyword-reference/add-two-journey-times.md) · [RISC-V Assembly](../../lessons/03-native-code/learning-riscv-assembly/add-two-journey-times.md)
+
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
 

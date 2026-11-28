@@ -15,9 +15,11 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Sort readings with Comparator
 
+<!-- The site header displays the approved Umicom identity. This earlier duplicate is retained for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
+-->
 
 A report can show the smallest reading first and still give a predictable order when values match. Each practice reading has a value and a unique sequence number. Sort by value from smallest to largest. For equal values, put the smaller sequence number first.
 

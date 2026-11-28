@@ -1,5 +1,8 @@
 # Bits to Banking
 
+[Start a programming language from the beginning](start/language-first-steps.md). Choose your editor, prepare the tools and run your first program.
+
+
 [Browse courses and tutorials by icon](library/course-index/tutorials.html) · [Find a language and its syntax table](library/course-index/tutorials.html#languages)
 
 <div class="grid cards" markdown>

@@ -1,8 +1,10 @@
 # Check an Apache configuration copy
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
+-->
 
 Check a working configuration, see what happens when one setting has no value, then check a repaired copy. Use the Windows practice download from [Serve files with Apache HTTP Server](03-serve-files-with-apache-http-server.md). Finish that lesson through `Syntax OK` and stop its practice server before starting here.
 

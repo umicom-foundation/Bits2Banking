@@ -1,0 +1,50 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-freebasic/lessons/choose-a-journey-limit.html
+
+PURPOSE:
+Teach a setup-first FreeBASIC workflow for the Journey exercise.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Choose a journey limit in FreeBASIC | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="stylesheet" href="../../../assets/branding/umicom-brand.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header><main id="main" class="simple-page"><article class="article-content">
+<h1>Choose a journey limit in FreeBASIC</h1>
+<p>Step 3 of 3. Keep the same journey and change the question it answers.</p>
+<h2>Plan the calculation</h2>
+<p>For this journey, write 1 when the total is at least 20 minutes and 0 when it is shorter. A trip of exactly 20 minutes reaches the limit.</p>
+<pre><code>bus ← 12
+walk ← 8
+total ← bus + walk
+if total is at least 20
+    show 1
+otherwise
+    show 0</code></pre>
+<h2>Edit the same program</h2>
+<p>Open <strong>journey.bas</strong> from the Explorer pane. Keep the two starting numbers and their sum. Use the complete version below to change how the answer is reported, then save.</p>
+<pre><code>Dim As Integer bus = 12
+Dim As Integer walk = 8
+Dim As Integer total = bus + walk
+If total &gt;= 20 Then
+    Print 1
+Else
+    Print 0
+End If</code></pre>
+<h2>Read what each part does</h2>
+<ol><li>The expression bus + walk is evaluated when total is created.</li><li>Then begins the first choice. Else supplies the other choice, and End If finishes the decision.</li><li>Only one answer is reported for a journey. Changing an input and running the same file again lets you see the other outcome.</li></ol>
+<h2>Run it and find the answer</h2>
+<p>In the terminal from step 1, run each line in order. The first creates the runnable file. The second runs it.</p>
+<pre><code>&amp; $fbc journey.bas -x journey.exe
+.\journey.exe</code></pre>
+<p>With <strong>12</strong> and <strong>8</strong>, expect <strong>1</strong>. Change the walk to <strong>7</strong> and run again. The total drops to 19, so the answer becomes <strong>0</strong>.</p>
+<p>If PowerShell says the expression after &amp; is invalid, enter the $fbc prompt again in that same terminal. Confirm the path ends in fbc.exe.</p>
+<nav aria-label="Lesson navigation"><p><a href="add-two-journey-times.html">Previous · Add two journey times</a> · <a href="../index.html">Course contents</a> · <a href="02-names-values-and-number-types.html">Next · Names, values and number types</a></p></nav>
+<h2>Compare the same step in ten other languages</h2>
+<p>Stay with FreeBASIC using Next. Open an example below when you want to compare how another language expresses the same idea. In an offline reader, open the other course pack for its complete program.</p>
+<table><thead><tr><th>Course</th><th>Matching operation</th><th>Example</th></tr></thead><tbody><tr><td><a href="../../learning-c/index.html">C course</a></td><td><code>if (total &gt;= 20)</code></td><td><a href="../../learning-c/lessons/choose-a-journey-limit.html">Worked example</a></td></tr><tr><td><a href="../../learning-cpp/index.html">C++ course</a></td><td><code>if (total &gt;= 20)</code></td><td><a href="../../learning-cpp/lessons/choose-a-journey-limit.html">Worked example</a></td></tr><tr><td><a href="../../learning-java/index.html">Java course</a></td><td><code>if (total &gt;= 20)</code></td><td><a href="../../learning-java/lessons/choose-a-journey-limit.html">Worked example</a></td></tr><tr><td><a href="../../learning-python/index.html">Python course</a></td><td><code>if total &gt;= 20:</code></td><td><a href="../../learning-python/lessons/choose-a-journey-limit.html">Worked example</a></td></tr><tr><td><a href="../../learning-javascript/index.html">JavaScript course</a></td><td><code>if (total &gt;= 20)</code></td><td><a href="../../learning-javascript/lessons/choose-a-journey-limit.html">Worked example</a></td></tr><tr><td><a href="../../learning-d/index.html">D course</a></td><td><code>if (total &gt;= 20)</code></td><td><a href="../../learning-d/lessons/choose-a-journey-limit.html">Worked example</a></td></tr><tr><td><a href="../../learning-rust/index.html">Rust course</a></td><td><code>if total &gt;= 20 {</code></td><td><a href="../../learning-rust/lessons/choose-a-journey-limit.html">Worked example</a></td></tr><tr><td><a href="../../learning-pascal/index.html">Pascal course</a></td><td><code>if total &gt;= 20 then</code></td><td><a href="../../learning-pascal/lessons/choose-a-journey-limit.html">Worked example</a></td></tr><tr><td><a href="../../umicom-c-keyword-reference/index.html">Umicom C course</a></td><td><code>if (total &gt;= 20)</code></td><td><a href="../../umicom-c-keyword-reference/lessons/choose-a-journey-limit.html">Worked example</a></td></tr><tr><td><a href="../../learning-riscv-assembly/index.html">RISC-V Assembly course</a></td><td><code>slt x29, x7, x28 → xori x29, x29, 1</code></td><td><a href="../../learning-riscv-assembly/lessons/choose-a-journey-limit.html">Worked example</a></td></tr></tbody></table>
+</article></main></body></html>

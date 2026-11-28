@@ -15,9 +15,11 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Verify a web archive upgrade and rollback
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
+-->
 
 An upgrade replaces the archive selected for an application. A rollback selects the previous archive again. Both copies can have the same name, so check the file’s identity as well as the release label stored inside it.
 

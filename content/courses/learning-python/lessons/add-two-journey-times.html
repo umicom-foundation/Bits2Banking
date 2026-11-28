@@ -1,0 +1,43 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-python/lessons/add-two-journey-times.html
+
+PURPOSE:
+Teach a setup-first Python workflow for the Journey exercise.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Add two journey times in Python | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="stylesheet" href="../../../assets/branding/umicom-brand.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header><main id="main" class="simple-page"><article class="article-content">
+<h1>Add two journey times in Python</h1>
+<p>Step 2 of 3. Use your workspace to add the two parts of a journey.</p>
+<h2>Plan the calculation</h2>
+<p>The bus takes 12 minutes. The walk from the stop takes 8 minutes. To find the journey time, add the two parts.</p>
+<pre><code>bus ← 12
+walk ← 8
+total ← bus + walk
+show total</code></pre>
+<h2>Create your first file</h2>
+<p>In the project folder from step 1, choose <strong>File → New Text File</strong>. Save it as <strong>journey.py</strong>, type the program below, then press <strong>Ctrl+S</strong>.</p>
+<pre><code>bus = 12
+walk = 8
+total = bus + walk
+print(total)</code></pre>
+<h2>Read what each part does</h2>
+<ol><li>The first two lines attach names to whole numbers. Python determines the type from the values.</li><li>The expression on the right is calculated first. The result is given the name total.</li><li>print displays that number. Python runs these lines in order when you give the filename to the launcher.</li></ol>
+<h2>Run it and find the answer</h2>
+<p>In the terminal from step 1, run each line in order. </p>
+<pre><code>py -3.14 journey.py</code></pre>
+<p>The expected number is <strong>20</strong>. Change the walk from <strong>8</strong> to <strong>7</strong>, save and run again. Expect <strong>19</strong>. Restore <strong>8</strong> for the next lesson.</p>
+<figure><img loading="lazy" src="../../../assets/diagrams/ide-workspace-panes.svg" alt="Diagram separating the file list, editor and output area" style="max-width:100%;height:auto"><figcaption>The editor contains the saved instructions. Read the answer in the terminal.</figcaption></figure>
+<p>If a terminal shows &gt;&gt;&gt;, you are inside the interactive interpreter. Enter <strong>exit()</strong> to return to PowerShell, then run the command with the filename.</p>
+<nav aria-label="Lesson navigation"><p><a href="set-up-your-workspace.html">Previous · Set up your workspace</a> · <a href="../index.html">Course contents</a> · <a href="choose-a-journey-limit.html">Next · Choose a journey limit</a></p></nav>
+<h2>Compare the same step in ten other languages</h2>
+<p>Stay with Python using Next. Open an example below when you want to compare how another language expresses the same idea. In an offline reader, open the other course pack for its complete program.</p>
+<table><thead><tr><th>Course</th><th>Matching operation</th><th>Example</th></tr></thead><tbody><tr><td><a href="../../learning-c/index.html">C course</a></td><td><code>int total = bus + walk;</code></td><td><a href="../../learning-c/lessons/add-two-journey-times.html">Worked example</a></td></tr><tr><td><a href="../../learning-cpp/index.html">C++ course</a></td><td><code>int total = bus + walk;</code></td><td><a href="../../learning-cpp/lessons/add-two-journey-times.html">Worked example</a></td></tr><tr><td><a href="../../learning-java/index.html">Java course</a></td><td><code>int total = bus + walk;</code></td><td><a href="../../learning-java/lessons/add-two-journey-times.html">Worked example</a></td></tr><tr><td><a href="../../learning-javascript/index.html">JavaScript course</a></td><td><code>const total = bus + walk;</code></td><td><a href="../../learning-javascript/lessons/add-two-journey-times.html">Worked example</a></td></tr><tr><td><a href="../../learning-d/index.html">D course</a></td><td><code>int total = bus + walk;</code></td><td><a href="../../learning-d/lessons/add-two-journey-times.html">Worked example</a></td></tr><tr><td><a href="../../learning-rust/index.html">Rust course</a></td><td><code>let total = bus + walk;</code></td><td><a href="../../learning-rust/lessons/add-two-journey-times.html">Worked example</a></td></tr><tr><td><a href="../../learning-pascal/index.html">Pascal course</a></td><td><code>total := bus + walk;</code></td><td><a href="../../learning-pascal/lessons/add-two-journey-times.html">Worked example</a></td></tr><tr><td><a href="../../learning-freebasic/index.html">FreeBASIC course</a></td><td><code>Dim As Integer total = bus + walk</code></td><td><a href="../../learning-freebasic/lessons/add-two-journey-times.html">Worked example</a></td></tr><tr><td><a href="../../umicom-c-keyword-reference/index.html">Umicom C course</a></td><td><code>int total = bus + walk;</code></td><td><a href="../../umicom-c-keyword-reference/lessons/add-two-journey-times.html">Worked example</a></td></tr><tr><td><a href="../../learning-riscv-assembly/index.html">RISC-V Assembly course</a></td><td><code>add x7, x5, x6</code></td><td><a href="../../learning-riscv-assembly/lessons/add-two-journey-times.html">Worked example</a></td></tr></tbody></table>
+</article></main></body></html>

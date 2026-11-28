@@ -15,9 +15,11 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Tell which Apache site answered
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
+-->
 
 In [lesson 18](18-serve-two-apache-sites-on-one-port.md), North and Annex each have their own document root, the folder where Apache looks for pages. Both sites use `/index.html`. When the sites share an access log, read the site name before deciding which folder to check. You can do the exercise entirely in PowerShell.
 

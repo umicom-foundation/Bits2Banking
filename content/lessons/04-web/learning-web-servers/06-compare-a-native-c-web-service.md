@@ -15,8 +15,10 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Follow a request into native C23
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
+-->
 
 The Java servlet and a native C handler both answer an HTTP request. Tomcat supplies the listener, reads the request and calls the servlet. In Umicom Framework a C23 program composes the listener, route table and handler directly.
 

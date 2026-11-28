@@ -15,9 +15,11 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Run a separate local Tomcat instance
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
+-->
 
 Suppose you want a place to try a deployment without changing the Tomcat files you normally use. Start a new local instance with its own configuration, applications and logs. Both instances can use the same Tomcat program files.
 

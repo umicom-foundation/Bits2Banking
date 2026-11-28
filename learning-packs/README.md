@@ -148,37 +148,37 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning Algorithms | `learning-packs/learning-algorithms.json` | 9 |
 | Android Development | `learning-packs/learning-android.json` | 18 |
 | Learning Bootstrap | `learning-packs/learning-bootstrap.json` | 2 |
-| Learning C | `learning-packs/learning-c.json` | 33 |
+| Learning C | `learning-packs/learning-c.json` | 36 |
 | Learning CMake | `learning-packs/learning-cmake.json` | 12 |
 | Learning CodeIgniter | `learning-packs/learning-codeigniter.json` | 2 |
 | Introduction to Computers | `learning-packs/learning-computer-architecture.json` | 8 |
-| Learning C++ | `learning-packs/learning-cpp.json` | 6 |
+| Learning C++ | `learning-packs/learning-cpp.json` | 9 |
 | Learning CSS | `learning-packs/learning-css.json` | 8 |
 | Learning Cyber Security | `learning-packs/learning-cyber-security.json` | 24 |
-| Learning D Language | `learning-packs/learning-d.json` | 59 |
+| Learning D Language | `learning-packs/learning-d.json` | 62 |
 | Learning Data Structures | `learning-packs/learning-data-structures.json` | 25 |
 | Learning Flutter | `learning-packs/learning-flutter.json` | 20 |
 | Learning GTK4 | `learning-packs/learning-gtk4.json` | 26 |
 | Learning HDL and VHDL | `learning-packs/learning-hdl-vhdl.json` | 50 |
 | Learning HTML | `learning-packs/learning-html.json` | 16 |
 | Learning iPhone Development | `learning-packs/learning-iphone-development.json` | 18 |
-| Learning Java | `learning-packs/learning-java.json` | 52 |
+| Learning Java | `learning-packs/learning-java.json` | 55 |
 | Web development and web servers | `learning-packs/learning-web-servers.json` | 22 |
-| Learning JavaScript | `learning-packs/learning-javascript.json` | 10 |
+| Learning JavaScript | `learning-packs/learning-javascript.json` | 13 |
 | Learning Kotlin | `learning-packs/learning-kotlin.json` | 12 |
 | Learning Laravel | `learning-packs/learning-laravel.json` | 2 |
 | Learning Linux Development | `learning-packs/learning-linux-development.json` | 3 |
 | Learning NoSQL and MongoDB | `learning-packs/learning-nosql.json` | 8 |
-| Learning Pascal | `learning-packs/learning-pascal.json` | 13 |
+| Learning Pascal | `learning-packs/learning-pascal.json` | 16 |
 | Learning PHP | `learning-packs/learning-php.json` | 12 |
 | Learning Pine Script | `learning-packs/learning-pinescript.json` | 2 |
-| Learning Python | `learning-packs/learning-python.json` | 11 |
+| Learning Python | `learning-packs/learning-python.json` | 14 |
 | Learning Qt | `learning-packs/learning-qt.json` | 24 |
 | Learning RabbitMQ and Message Queues | `learning-packs/learning-rabbitmq.json` | 13 |
 | Learning React | `learning-packs/learning-react.json` | 2 |
 | Introduction to RISC-V | `learning-packs/learning-riscv.json` | 20 |
-| Learning RISC-V Assembly | `learning-packs/learning-riscv-assembly.json` | 21 |
-| Learning Rust | `learning-packs/learning-rust.json` | 6 |
+| Learning RISC-V Assembly | `learning-packs/learning-riscv-assembly.json` | 24 |
+| Learning Rust | `learning-packs/learning-rust.json` | 9 |
 | Learning Spring Framework | `learning-packs/learning-spring-framework.json` | 2 |
 | Learning SQL | `learning-packs/learning-sql.json` | 14 |
 | Learning Wt | `learning-packs/learning-wt.json` | 16 |
@@ -200,7 +200,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning XML | `learning-packs/learning-xml.json` | 4 |
 | Build a weight-management companion with Umicom Framework | `learning-packs/weight-management-framework.json` | 9 |
 | Generative AI: Image and Video Training Foundations | `learning-packs/generative-ai-foundations.json` | 32 |
-| Learning FreeBASIC | `learning-packs/learning-freebasic.json` | 45 |
+| Learning FreeBASIC | `learning-packs/learning-freebasic.json` | 48 |
 | Native languages through C and assembly | `learning-packs/native-language-interoperability.json` | 12 |
 | Preparing Data for LLM Training | `learning-packs/preparing-llm-training-data.json` | 34 |
 | Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 146 |
@@ -239,7 +239,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Spring Framework with a Native C23 Receipt Rule | `learning-packs/spring-framework-with-c23.json` | 3 |
 | SQL Statement Reconciliation | `learning-packs/sql-statement-reconciliation.json` | 2 |
 | Swift Payment Messages and ISO 20022 | `learning-packs/swift-payment-messages.json` | 3 |
-| Umicom C checked integer keywords and syntax | `learning-packs/umicom-c-keyword-reference.json` | 7 |
+| Umicom C checked integer keywords and syntax | `learning-packs/umicom-c-keyword-reference.json` | 10 |
 | Practice by course (exercise collection) | `learning-packs/course-practice-catalogue.json` | 134 |
 | Follow daily cash movements with data tools | `learning-packs/daily-cash-practice.json` | 4 |
 | Shell practice with Bash and PowerShell | `learning-packs/shell-practice.json` | 3 |
@@ -665,4 +665,18 @@ The Practice by course collection reports the number of exercises. Open its guid
 
 <!-- The previous count is retained here. The active table follows the course manifest.
 | Umicom C checked integer keywords and syntax | `learning-packs/umicom-c-keyword-reference.json` | 5 |
+-->
+
+<!-- The active rows include the three introductory lessons. The earlier chapter counts are retained here for catalogue history.
+| Learning C | `learning-packs/learning-c.json` | 33 |
+| Learning C++ | `learning-packs/learning-cpp.json` | 6 |
+| Learning Java | `learning-packs/learning-java.json` | 52 |
+| Learning Python | `learning-packs/learning-python.json` | 11 |
+| Learning JavaScript | `learning-packs/learning-javascript.json` | 10 |
+| Learning D Language | `learning-packs/learning-d.json` | 59 |
+| Learning Rust | `learning-packs/learning-rust.json` | 6 |
+| Learning Pascal | `learning-packs/learning-pascal.json` | 13 |
+| Learning FreeBASIC | `learning-packs/learning-freebasic.json` | 45 |
+| Umicom C checked integer keywords and syntax | `learning-packs/umicom-c-keyword-reference.json` | 7 |
+| Learning RISC-V Assembly | `learning-packs/learning-riscv-assembly.json` | 21 |
 -->

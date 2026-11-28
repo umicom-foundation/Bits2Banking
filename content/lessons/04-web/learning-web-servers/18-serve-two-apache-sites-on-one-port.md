@@ -15,9 +15,11 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Serve two Apache sites on one port
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
+-->
 
 Two practice sites can share the same server and port. Give each site a name and a folder. Then check that Apache sends a different page when the request names the other site.
 

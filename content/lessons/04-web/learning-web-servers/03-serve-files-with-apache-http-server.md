@@ -15,8 +15,10 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Serve files with Apache HTTP Server
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
+-->
 
 Apache HTTP Server, also called `httpd`, listens for HTTP requests. With a document root set to your practice folder, it can read and send its HTML, CSS and images as static files. The document root is the starting directory for paths served by that configuration.
 

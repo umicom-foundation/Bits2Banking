@@ -15,8 +15,10 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Deploy the same web archive on WildFly
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
+-->
 
 WildFly is a community Jakarta EE application server. It can run web applications and also provides facilities used by larger applications, such as managed transactions and data sources. Red Hat JBoss Enterprise Application Platform, called JBoss EAP, is a supported Red Hat product derived from WildFly. Its release, supported JDKs and product lifecycle have their own documentation.
 

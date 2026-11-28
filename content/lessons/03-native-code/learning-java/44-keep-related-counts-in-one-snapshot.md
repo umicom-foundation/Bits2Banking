@@ -15,9 +15,11 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Keep related counts in one snapshot
 
+<!-- The site header displays the approved Umicom identity. This earlier duplicate is retained for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
+-->
 
 Two workers can record reports at the same time. In this exercise every report has two pages. Keep the report count and the page count together so that a reader always sees a pair that obeys that rule.
 

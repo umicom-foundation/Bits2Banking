@@ -1,5 +1,14 @@
 # Learning Rust
 
+## Begin with one small project
+
+Prepare the tools for Rust, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.
+
+1. [Set up your workspace](set-up-your-workspace.md)
+2. [Add two journey times](add-two-journey-times.md)
+3. [Choose a journey limit](choose-a-journey-limit.md)
+
+
 Explore typed values and borrowing while comparing ownership with C contracts.
 
 Understand variables and functions. The examples explain Rust syntax and then introduce borrowing.

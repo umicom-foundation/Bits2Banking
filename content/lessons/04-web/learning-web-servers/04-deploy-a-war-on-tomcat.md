@@ -15,8 +15,10 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Deploy a web archive on Apache Tomcat
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
+-->
 
 A servlet is a Java class the server can call for an HTTP request. In this exercise Tomcat serves the practice page from a file and calls a servlet to make the response for `/summary`.
 

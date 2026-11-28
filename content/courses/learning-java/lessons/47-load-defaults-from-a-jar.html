@@ -22,9 +22,11 @@ MIT for original learning material. Linked references retain their own terms.
 </head><body><a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
 <main id="main" class="simple-page"><article class="article-content"><h1>Load defaults from a JAR</h1>
+<!-- The site header displays the approved Umicom identity. This earlier duplicate is retained for source review.
 <p><img alt="Umicom Foundation" class="umicom-wordmark umicom-wordmark-light" src="../../../assets/branding/umicom-wordmark.svg" width="215">
 <img alt="Umicom Foundation" class="umicom-wordmark umicom-wordmark-dark" src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="215">
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a></p>
+-->
 <p>An application can ship a set of defaults inside the same JAR as its code. The report can use those settings from any launch folder. In this exercise you build the archive, inspect its entries, and verify which copy of the settings the program reads.</p>
 <p>Use PowerShell and a JDK that supports Java 21. <a href="09-test-the-runnable-jar.html">Test the runnable JAR</a> checks an entry point. Here you check the data that travels with the class. <a href="30-read-report-settings.html">Read report settings without rebuilding</a> uses settings supplied as a separate file.</p>
 <h2>1. Put the resource under the class’s package</h2>

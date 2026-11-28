@@ -1,5 +1,14 @@
 # Learning C++
 
+## Begin with one small project
+
+Prepare the tools for C++, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.
+
+1. [Set up your workspace](set-up-your-workspace.md)
+2. [Add two journey times](add-two-journey-times.md)
+3. [Choose a journey limit](choose-a-journey-limit.md)
+
+
 Use C++ deliberately while keeping shared C interfaces clear.
 
 Learn C values, functions and file operations first; then follow the existing introductory C++ lessons.

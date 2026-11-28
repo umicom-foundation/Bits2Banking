@@ -1,6 +1,15 @@
 # Learning C
 
-Start with First programs. Leave the systems-programming studies until you understand arrays, pointers and separate source files.
+## Begin with one small project
+
+Prepare the tools for C, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.
+
+1. [Set up your workspace](set-up-your-workspace.md)
+2. [Add two journey times](add-two-journey-times.md)
+3. [Choose a journey limit](choose-a-journey-limit.md)
+
+
+After the introductory journey, start with First programs. Leave the systems-programming studies until you understand arrays, pointers and separate source files.
 
 [Beginner sequence](../../start/learning-sequence.md) · [Browser course](../../courses/learning-c/index.html)
 

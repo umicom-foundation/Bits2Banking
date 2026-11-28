@@ -27,6 +27,14 @@ Use the shortest lesson that lets someone do the work and check the result. An e
 
 **Example.** If someone asks how to update PowerShell 7, separate their first install from an update. Show how they can open PowerShell 7 and check the result. Use [the PowerShell setup guide](../simple-steps/powershell-setup.md) for the current steps.
 
+## Write a course someone can start on its own
+
+1. Open the first lesson as if the reader has a new computer. Name the operating system and the editor. Say where to get each tool, which window to open, what to type and what appears when setup succeeds. A browser editor needs a link and the name of its Run control or preview panel.
+2. Pick one small task and keep its inputs across lessons. In the [C journey lessons](../lessons/learning-c/set-up-your-workspace.md), the reader prepares a folder, adds two durations, then changes the same file to decide whether the trip reaches 20 minutes.
+3. Put the plain-language plan before the code. Give a complete example, show the expected output and change one input together. Tell the reader where to look when the output differs.
+4. Give the main path one next lesson. Place optional language comparisons afterwards. Link to the exact same exercise in each other language so the reader can compare a single idea. A screenshot caption should identify what to look at and explain anything that may look different on the reader’s computer.
+5. Open the first lesson from the home page, course directory and offline pack. Check that the setup link works from each entry and that each Next step stays within the selected course.
+
 ## Keep the same lesson across devices
 
 1. Keep one reviewed Markdown lesson, one stable course title and one expected result. Link to it from the short guide and the wiki.

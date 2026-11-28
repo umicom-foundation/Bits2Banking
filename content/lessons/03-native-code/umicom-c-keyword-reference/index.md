@@ -20,6 +20,15 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Umicom C checked integer keywords and syntax
 
+## Begin with one small project
+
+Prepare the tools for Umicom C, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.
+
+1. [Set up your workspace](set-up-your-workspace.md)
+2. [Add two journey times](add-two-journey-times.md)
+3. [Choose a journey limit](choose-a-journey-limit.md)
+
+
 [Learning pathways](../../../start/connected-learning.md)
 
 Read every dedicated word used by the current checked integer entry and its counted statements. Trace complete original programs before compiling them with Umicom C.

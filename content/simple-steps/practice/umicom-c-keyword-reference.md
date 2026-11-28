@@ -65,3 +65,36 @@ The same car park can charge different prices on different schedules. The schedu
 2. Look at **(DEVICE_OPTIONS & DISPLAY) != 0**. The single **&** keeps the positions that are set in both values. Five is **101** in binary. Four is **100**. The shared position is **100**, so the display is on.
 3. In the repository directory, enter **umicom-c interpret examples/device_options.c**. The expected result is **2**, the short reporting interval.
 4. In a copy, change **DEVICE_OPTIONS** to **1** and run the same command with the copy’s path. The value is now **001**. It shares no set position with **100**, so the expected interval is **10**. Keep the parentheses so the mask is calculated before the comparison.
+
+## Check a page budget without dividing by zero
+
+A page is a fixed-size block of storage. Imagine a small device with 96 bytes
+available for pages. Before compiling the program, decide whether it can hold
+at least four complete pages with no bytes left over.
+
+1. Open **examples/page_layout.c** in the Umicom C checkout. Read the two
+   definitions **STORAGE_BYTES 96** and **PAGE_BYTES 24**. The condition asks
+   three questions in this order:
+
+   ~~~c
+   #if PAGE_BYTES != 0 && STORAGE_BYTES / PAGE_BYTES >= 4 && STORAGE_BYTES % PAGE_BYTES == 0
+   ~~~
+
+   The first question checks that a page has a nonzero size. Division gives
+   the number of whole pages. Remainder, written **%**, gives the bytes left
+   over when those pages have been counted.
+2. From the checkout, enter **umicom-c interpret examples/page_layout.c**.
+   Expect the program to report **1**. The compiler calculates **96 / 24**
+   as 4 and **96 % 24** as 0. All three questions are true, so the
+   definition of **LAYOUT_OK** is 1 before the program runs.
+3. Save a copy and change **PAGE_BYTES** to **32**. Run the command with the
+   copy's path. Expect **0**. There are three whole pages, which is below the
+   required four.
+4. In the copy, set **PAGE_BYTES** to **0**. Expect **0** again. The first
+   question is false. That is enough to determine the result of **&&**, so
+   the division is skipped. This is called *short-circuit evaluation*.
+
+If your compiler rejects the first command at an arithmetic operator, check
+that the executable includes support for arithmetic in preprocessing
+conditions. If you get a zero-divisor error after editing the condition,
+check that the zero test remains first and still uses **&&**.

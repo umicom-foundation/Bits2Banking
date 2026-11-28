@@ -30,9 +30,11 @@ MIT for original learning material. Linked references retain their own terms.
 <nav aria-label="Course navigation"><a href="../index.html">Web development and web servers</a> · <a href="../../../lessons/04-web/learning-web-servers/14-run-a-separate-local-tomcat-instance.md">Markdown manuscript</a></nav>
 <article id="lesson-content" class="article-content">
 <h1>Run a separate local Tomcat instance</h1>
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 <p><img alt="Umicom Foundation" class="umicom-wordmark umicom-wordmark-light" src="../../../assets/branding/umicom-wordmark.svg" width="220" />
 <img alt="Umicom Foundation" class="umicom-wordmark umicom-wordmark-dark" src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="220" />
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a></p>
+-->
 <p>Suppose you want a place to try a deployment without changing the Tomcat files you normally use. Start a new local instance with its own configuration, applications and logs. Both instances can use the same Tomcat program files.</p>
 <p>Use PowerShell 7, a JDK and the unpacked <a href="https://tomcat.apache.org/download-11.cgi">Tomcat 11 Core ZIP</a>. Build <code>btb-statement.war</code> using <a href="04-deploy-a-war-on-tomcat.html">the first Tomcat exercise</a>. Keep its full path handy.</p>
 <h2>1. Create the practice instance</h2>

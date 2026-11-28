@@ -410,7 +410,29 @@ def _course_lesson_count(manifest_name):
     course = ("framework-and-finance/" + slug.removeprefix("framework-and-finance-")
               if slug.startswith("framework-and-finance-") else slug)
     value = json.loads((ROOT / "content/courses" / course / "course.json").read_text(encoding="utf-8"))
-    return len(value["lessons"])
+    # Setup-first courses retain their original chapter numbers. Count each new step once across both editions.
+    # The earlier count is retained here for contributors comparing the two course formats.
+    # return len(value["lessons"])
+    return len(value.get("gettingStarted", [])) + len(value["lessons"])
+
+
+@pytest.mark.parametrize("course_name", ["learning-c","learning-cpp","learning-java","learning-python","learning-javascript","learning-d","learning-rust","learning-pascal","learning-freebasic","umicom-c-keyword-reference","learning-riscv-assembly"])
+def test_course_starts_open_in_order_in_both_offline_editions(course_name):
+    """A learner can open setup, arithmetic and a decision in order from the local pack."""
+    course = ROOT / "content/courses" / course_name
+    registry = json.loads((course / "course.json").read_text(encoding="utf-8"))
+    pack_path = ROOT / "learning-packs" / (course_name + ".json")
+    manifest = json.loads(pack_path.read_text(encoding="utf-8"))
+    # Check lesson resources so an image, guide or website-only link cannot stand in for a missing step.
+    resources = {item["path"] for item in manifest["resources"] if item["kind"] == "lesson"}
+    starts = registry["gettingStarted"]
+    assert [Path(step["path"]).stem for step in starts] == [
+        "set-up-your-workspace", "add-two-journey-times", "choose-a-journey-limit"
+    ]
+    for step in starts:
+        for field in ("path", "manuscript"):
+            lesson = (course / step[field]).resolve()
+            assert lesson.is_file() and lesson.relative_to(ROOT).as_posix() in resources
 
 
 def test_offline_html_catalogue_uses_current_lesson_counts():

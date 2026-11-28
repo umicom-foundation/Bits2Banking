@@ -15,10 +15,18 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Make a web page and its stylesheet
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
+-->
 
 Make a page that shows the same practice result throughout this course. It represents a fictional statement with two entries. You can build it without a server.
+
+## Prepare your editor and browser
+
+1. On Windows, download and run the User Installer from the [Visual Studio Code installation guide](https://code.visualstudio.com/docs/setup/windows). Open Visual Studio Code from Start.
+2. Open a browser. You will use it to read the page saved by the editor. Leave both applications open.
+3. In the editor choose **Terminal → New Terminal**. Select **PowerShell** in the terminal dropdown. This is where you will enter the folder commands in the next section.
 
 ## Create the files
 

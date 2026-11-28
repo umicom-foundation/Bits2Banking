@@ -15,8 +15,10 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Inspect a Red Hat JBoss EAP deployment
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
+-->
 
 A browser asks an application to do work. A management console or command line tells an operator which applications the server knows about. This exercise reads a deployment record first, then asks how you would verify the application itself.
 

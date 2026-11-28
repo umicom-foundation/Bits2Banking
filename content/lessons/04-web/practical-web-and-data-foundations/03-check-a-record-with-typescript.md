@@ -20,6 +20,10 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Check a record with TypeScript
 
+Opening TypeScript for the first time? [Set up the browser editor and run a three-line program](../../../library/languages/typescript.md), then return here.
+
+
+
 [Course contents](index.md) · [Previous lesson · Put the entries on a web page](02-put-rows-on-a-web-page.md) · [Next lesson · Read a local statement with Node.js](04-read-the-file-with-node.md)
 
 Describe the values a statement may contain and predict a type error before running the program.

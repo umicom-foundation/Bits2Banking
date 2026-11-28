@@ -1,5 +1,29 @@
 # Tables, rows and questions
 
+## Open a SQL prompt and ask one question
+
+[SQLite downloads](https://www.sqlite.org/download.html)
+
+1. On a Windows x64 computer, open the link above and find Precompiled Binaries for Windows. Download the sqlite-tools-win-x64 ZIP. In File Explorer, right-click the download and choose Extract All.
+2. Open the extracted folder that contains sqlite3.exe. Click its address bar, type powershell and press Enter. A PowerShell window opens in that folder. Enter .\sqlite3.exe :memory: and press Enter. Wait for the sqlite> prompt. This opens a temporary practice database.
+3. At the sqlite> prompt, type the line below and press Enter. Leave the prompt itself out of the command. On another platform you can use the SQLite browser editor described later on this page.
+
+Plan in plain words: add 12 minutes on the bus to 8 minutes on foot, then show the total.
+
+~~~sql
+SELECT 12 + 8 AS journey_minutes;
+~~~
+
+SELECT asks SQLite for a result. The plus sign adds the bus and walking times. AS gives the result a column name. The semicolon finishes the statement.
+
+Look for 20 in the output. Change 8 to 7 and enter the statement again. Expect 19. A continuation prompt means SQLite is waiting for the rest of the command. Type the missing semicolon and press Enter.
+
+Keep this SQL prompt open for the course table below. If you close the window, start a new temporary database the same way.
+
+**Compare the same calculation:** [C](../../learning-c/add-two-journey-times.md) · [C++](../../03-native-code/learning-cpp/add-two-journey-times.md) · [Java](../../03-native-code/learning-java/add-two-journey-times.md) · [Python](../../02-programming/learning-python/add-two-journey-times.md) · [D](../../03-native-code/learning-d/add-two-journey-times.md) · [Rust](../../03-native-code/learning-rust/add-two-journey-times.md) · [Pascal](../../02-programming/learning-pascal/add-two-journey-times.md) · [FreeBASIC](../../03-native-code/learning-freebasic/add-two-journey-times.md) · [Umicom C](../../03-native-code/umicom-c-keyword-reference/add-two-journey-times.md) · [RISC-V Assembly](../../03-native-code/learning-riscv-assembly/add-two-journey-times.md)
+
+
+
 [Course contents](index.md) · [Next: Changes and transactions](02-changes-and-transactions.md)
 
 ## What you will learn

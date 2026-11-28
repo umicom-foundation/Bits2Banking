@@ -21,6 +21,26 @@ MIT for original learning material; linked references retain their own terms.
 <a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-logo-on-dark.svg" alt="Umicom"><span>Bits2Banking</span></a>
 <nav aria-label="Learning navigation"><a href="../../index.html">Courses</a> · <a href="../../course-series.html">Choose a subject</a></nav></div></header>
 <main id="main" class="simple-page"><article><h1>Tables, rows and questions</h1>
+
+<h2>Open a SQL prompt and ask one question</h2>
+
+<p><a href="https://www.sqlite.org/download.html">SQLite downloads</a></p>
+
+<ol><li>On a Windows x64 computer, open the link above and find Precompiled Binaries for Windows. Download the sqlite-tools-win-x64 ZIP. In File Explorer, right-click the download and choose Extract All.</li><li>Open the extracted folder that contains sqlite3.exe. Click its address bar, type powershell and press Enter. A PowerShell window opens in that folder. Enter .\sqlite3.exe :memory: and press Enter. Wait for the sqlite&gt; prompt. This opens a temporary practice database.</li><li>At the sqlite&gt; prompt, type the line below and press Enter. Leave the prompt itself out of the command. On another platform you can use the SQLite browser editor described later on this page.</li></ol>
+
+<p>Plan in plain words: add 12 minutes on the bus to 8 minutes on foot, then show the total.</p>
+
+<pre><code class="language-sql">SELECT 12 + 8 AS journey_minutes;</code></pre>
+
+<p>SELECT asks SQLite for a result. The plus sign adds the bus and walking times. AS gives the result a column name. The semicolon finishes the statement.</p>
+
+<p>Look for 20 in the output. Change 8 to 7 and enter the statement again. Expect 19. A continuation prompt means SQLite is waiting for the rest of the command. Type the missing semicolon and press Enter.</p>
+
+<p>Keep this SQL prompt open for the course table below. If you close the window, start a new temporary database the same way.</p>
+
+<details><summary>Compare this calculation in ten other languages</summary><p><a href="../../learning-c/lessons/add-two-journey-times.html">C</a> · <a href="../../learning-cpp/lessons/add-two-journey-times.html">C++</a> · <a href="../../learning-java/lessons/add-two-journey-times.html">Java</a> · <a href="../../learning-python/lessons/add-two-journey-times.html">Python</a> · <a href="../../learning-d/lessons/add-two-journey-times.html">D</a> · <a href="../../learning-rust/lessons/add-two-journey-times.html">Rust</a> · <a href="../../learning-pascal/lessons/add-two-journey-times.html">Pascal</a> · <a href="../../learning-freebasic/lessons/add-two-journey-times.html">FreeBASIC</a> · <a href="../../umicom-c-keyword-reference/lessons/add-two-journey-times.html">Umicom C</a> · <a href="../../learning-riscv-assembly/lessons/add-two-journey-times.html">RISC-V Assembly</a></p></details>
+
+
 <p><a href="../index.html">Course contents</a> · <a href="02-changes-and-transactions.html">Next: Changes and transactions</a></p>
 <h2>What you will learn</h2>
 <p>A database stores organised information. A table contains rows about one kind of thing; each column describes one property. SQL is a language for asking a database to store, change or retrieve information. Start with a learning catalogue rather than a real bank database.</p>

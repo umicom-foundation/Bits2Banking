@@ -30,8 +30,10 @@ MIT for original learning material. Linked references retain their own terms.
 <nav aria-label="Course navigation"><a href="../index.html">Web development and web servers</a> · <a href="../../../lessons/04-web/learning-web-servers/04-deploy-a-war-on-tomcat.md">Markdown manuscript</a></nav>
 <article id="lesson-content" class="article-content">
 <h1>Deploy a web archive on Apache Tomcat</h1>
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 <p><img alt="Umicom Foundation" class="umicom-wordmark umicom-wordmark-light" src="../../../assets/branding/umicom-wordmark.svg" width="220" />
 <img alt="Umicom Foundation" class="umicom-wordmark umicom-wordmark-dark" src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="220" hidden /></p>
+-->
 <p>A servlet is a Java class the server can call for an HTTP request. In this exercise Tomcat serves the practice page from a file and calls a servlet to make the response for <code>/summary</code>.</p>
 <p>You need a JDK version 17 or later and a fresh <a href="https://tomcat.apache.org/download-11.cgi">Apache Tomcat 11 Core ZIP</a>. Verify the archive using the instructions on that page and extract it into a practice folder. The JDK supplies <code>javac</code> and <code>jar</code>. Tomcat supplies the Jakarta Servlet interfaces and the HTTP listener. If Java is new to you, start with <a href="../../learning-java/index.html">Learning Java</a>.</p>
 <h2>Prepare the application</h2>

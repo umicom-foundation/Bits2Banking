@@ -15,8 +15,10 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Read an HTTP request and response
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
+-->
 
 An address beginning with `http:` asks a server for something. Opening the website file from the previous lesson worked directly from disk. After Apache is running, use the same page to see what changes when the browser asks a server.
 

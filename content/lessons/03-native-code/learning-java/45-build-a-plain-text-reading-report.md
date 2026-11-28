@@ -15,9 +15,11 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Build a plain-text reading report
 
+<!-- The site header displays the approved Umicom identity. This earlier duplicate is retained for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
+-->
 
 Build a plain-text report with a period heading and one line for each reading. This exercise combines [a named period](43-name-the-report-periods-with-an-enum.md) with [a rule for sorting readings](42-sort-readings-with-comparator.md). The daily sample has three readings. The weekly sample adds two earlier readings.
 

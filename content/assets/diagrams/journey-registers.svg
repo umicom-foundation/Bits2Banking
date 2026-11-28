@@ -1,0 +1,42 @@
+<!--
+Umicom Bits2Banking
+File: content/assets/diagrams/journey-registers.svg
+
+PURPOSE:
+Show how three RISC-V instructions record the two travel times and their sum.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220" width="620" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">Three steps through the journey program</title>
+  <desc id="desc">Step one writes twelve into x5. Step two writes eight into x6. Step three adds those registers and writes twenty into x7.</desc>
+  <rect x="1" y="1" width="618" height="218" rx="10" fill="#f6f8fa" stroke="#536879"/>
+  <g font-family="Segoe UI, sans-serif" fill="#23374b">
+    <text x="20" y="33" font-size="21" font-weight="bold">One instruction changes one destination</text>
+    <g font-size="18">
+      <text x="23" y="80">1. Set the bus time</text>
+      <text x="23" y="134">2. Set the walk time</text>
+      <text x="23" y="188">3. Add both times</text>
+    </g>
+    <g font-family="Cascadia Code, Consolas, monospace" font-size="17">
+      <text x="265" y="80">addi x5, x0, 12</text>
+      <text x="265" y="134">addi x6, x0, 8</text>
+      <text x="265" y="188">add x7, x5, x6</text>
+    </g>
+    <g fill="#e2ecf1" stroke="#476479">
+      <rect x="476" y="54" width="120" height="37" rx="6"/>
+      <rect x="476" y="108" width="120" height="37" rx="6"/>
+      <rect x="476" y="162" width="120" height="37" rx="6"/>
+    </g>
+    <g text-anchor="middle" font-size="18" font-weight="bold">
+      <text x="536" y="79">x5 = 12</text>
+      <text x="536" y="133">x6 = 8</text>
+      <text x="536" y="187">x7 = 20</text>
+    </g>
+  </g>
+</svg>

@@ -15,8 +15,10 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Web development and web servers
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
+-->
 
 Create a small website about a fictional statement. Read what the browser asks for, serve the page with Apache HTTP Server, then run one Java application on Tomcat and WildFly. Lesson 6 follows the same HTTP idea into a native C23 service.
 

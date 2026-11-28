@@ -15,9 +15,11 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Keep links inside an application context
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
+-->
 
 A page can load its stylesheet on a site at `/` and lose it when the same page moves into an application. Check the address the link produces before looking for a missing file.
 

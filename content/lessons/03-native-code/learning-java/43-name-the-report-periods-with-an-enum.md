@@ -15,9 +15,11 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Name the report periods with an enum
 
+<!-- The site header displays the approved Umicom identity. This earlier duplicate is retained for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
+-->
 
 This practice report supports two periods, daily and weekly. Give those choices a type named `Period`. The command still receives text, so it checks the word and turns it into a known period before using it.
 

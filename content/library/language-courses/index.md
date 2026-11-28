@@ -15,6 +15,9 @@ MIT for original learning material. Upstream projects retain their own licences.
 
 # Programming language courses
 
+[Start a programming language from the beginning](../../start/language-first-steps.md). Choose your editor, prepare the tools and run your first program.
+
+
 [Browse courses and tutorials by icon](../course-index/tutorials.html) · [Find a language and its syntax table](../course-index/tutorials.html#languages)
 
 

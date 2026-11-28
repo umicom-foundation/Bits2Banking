@@ -1,5 +1,7 @@
 # Your learning sequence
 
+[Start a programming language with its own editor and tools](language-first-steps.md). Each route begins with an empty project folder or a simulator and continues to a working example.
+
 A lesson teaches one idea. A course puts related lessons in a useful order. A book collects longer reading. A lab is a practical example you can inspect and try. Start with one course; you do not need to study every subject at once.
 
 Start at stage 1 if files, programs or commands are unfamiliar. Read at your own pace. The specialist subjects are choices after the foundations, not additional topics to learn at the same time.

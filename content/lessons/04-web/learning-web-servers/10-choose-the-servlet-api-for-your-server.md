@@ -1,8 +1,10 @@
 # Choose the Servlet API for your server
 
+<!-- The existing page header presents the Umicom identity. Keep this earlier second display here for source review.
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
 ![Umicom Foundation](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
 <a href="../../../assets/branding/umicom.ico"><img src="../../../assets/branding/umicom-icon.svg" width="28" alt="Umicom icon"></a>
+-->
 
 Compile the same `SummaryServlet.java` that you used in [Deploy a web archive on Apache Tomcat](04-deploy-a-war-on-tomcat.md). Make two class directories so you can inspect the result for each server without replacing an earlier build.
 

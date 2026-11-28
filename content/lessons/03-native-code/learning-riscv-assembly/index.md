@@ -2,9 +2,18 @@
 
 # Learning RISC-V Assembly
 
+## Begin with one small project
+
+Prepare the tools for RISC-V Assembly, then use the same journey to learn two things in order. A desktop or laptop with a modern browser is the setup used here.
+
+1. [Set up your workspace](set-up-your-workspace.md)
+2. [Add two journey times](add-two-journey-times.md)
+3. [Choose a journey limit](choose-a-journey-limit.md)
+
+
 Relate RISC-V instructions and register conventions to real Kernel and Framework sources.
 
-Read Learning RISC-V and the first three Assembly lessons. Then trace a function and its calling convention.
+After the introductory journey, read Learning RISC-V and the first three Kernel source studies below. Then trace a function and its calling convention.
 
 [Browser course](../../../courses/learning-riscv-assembly/index.html) · [Choose a subject](../../../start/course-series.md)
 
