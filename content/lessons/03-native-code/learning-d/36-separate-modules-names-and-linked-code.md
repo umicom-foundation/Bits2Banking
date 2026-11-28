@@ -135,7 +135,9 @@ From PowerShell, use the actual D compiler and provide every implementation file
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd -unittest -checkaction=context -I. -of=module-client-d.exe module_client.d umicom_lessons/checked_product.d umicom_lessons/pixel_budget.d
-.\module-client-d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\module-client-d.exe
+.\module-client-d.exe --DRT-testmode=run-main
 ~~~
 
 

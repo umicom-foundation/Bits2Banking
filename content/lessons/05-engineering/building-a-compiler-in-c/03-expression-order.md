@@ -57,3 +57,7 @@ Open `umicom-c/src/compiler.c` in your Umicom source collection. Read the named 
 [Previous: Read one token at a time](02-reading-tokens.md)
 
 [Next: Execute instructions with checked arithmetic](04-checked-execution.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Compiler in C](index.md)

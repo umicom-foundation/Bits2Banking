@@ -114,3 +114,7 @@ held-out quality metrics, checkpoint/source identity and release approval.
 **Key point:** A new optional inference policy is complete only when its
 mathematical behaviour, historical compatibility and failure isolation are
 verified independently.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

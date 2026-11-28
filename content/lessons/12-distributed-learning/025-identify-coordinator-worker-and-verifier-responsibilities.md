@@ -67,3 +67,7 @@ Sketch a negative test, a relevant resource or memory bound, and a realistic exp
 Previous study route is available in the HTML course. · [Lesson 26](026-construct-a-round-scoped-assignment.md) · [HTML study route](../../courses/distributed-learning/worker-messaging-and-replay.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

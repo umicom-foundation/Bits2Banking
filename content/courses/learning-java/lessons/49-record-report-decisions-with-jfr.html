@@ -1,0 +1,71 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-java/lessons/49-record-report-decisions-with-jfr.html
+
+PURPOSE:
+Write and inspect application events in a local Java Flight Recorder file.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Record report decisions with JFR | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Record report decisions with JFR</h1>
+<p>The deadline exercise gave a report task a limited time to finish. This time you will save decisions such as completed, skipped and timed out to a file with Java Flight Recorder (JFR). An event is one recorded occurrence with named fields. Here the fields identify the report and its outcome.</p>
+<h2>1. Save four sample decisions</h2>
+<ol>
+<li>Save <a href="../../../labs/java-path/report-decisions/RecordReportDecisions.java" download>RecordReportDecisions.java</a> in a new, empty practice folder and open PowerShell there.</li>
+<li>Check <code>java -version</code> and <code>javac -version</code>. Use a full JDK 21 or newer with the <code>jfr</code> tool on your path.</li>
+<li>Compile the example and ask it to record the four built-in decisions.</li>
+</ol>
+<pre><code class="language-powershell">javac --release 21 -Xlint:all -Werror .\RecordReportDecisions.java
+java -cp . RecordReportDecisions mixed .\mixed.jfr
+</code></pre>
+<p>Expect the following line. Keep <code>mixed.jfr</code> and the compiled classes in this folder for the next lesson.</p>
+<pre><code class="language-text">Report decisions recorded 4
+</code></pre>
+<h2>2. Inspect the two fields</h2>
+<p>Use <code>jfr print</code> to select only events named <code>training.ReportDecision</code>. The first command converts their JSON output into PowerShell objects. The second sorts by report name and prints the two fields, so you can compare the output without checking timestamps.</p>
+<pre><code class="language-powershell">$trace = jfr print --json --events training.ReportDecision .\mixed.jfr |
+  Out-String | ConvertFrom-Json
+$trace.recording.events | Sort-Object { $_.values.reportName } |
+  ForEach-Object { &quot;$($_.values.reportName) $($_.values.disposition)&quot; }
+</code></pre>
+<pre><code class="language-text">Archive TIMED_OUT
+Daily COMPLETED
+Recheck COMPLETED
+Weekly SKIPPED
+</code></pre>
+<h2>3. Follow the event through the program</h2>
+<ol>
+<li><code>ReportDecisionEvent</code> names the two fields. The <code>@Name</code> annotation gives the event the stable name used by the filter.</li>
+<li>The program enables that event type and starts the recording. For each sample decision it sets the two field values and calls <code>commit()</code> to record the event.</li>
+<li>The program keeps the four small events in memory until it saves them to a temporary file. It then stops the recording and moves the file to the name you supplied. <code>TIMED_OUT</code> is a fixed sample value, so this exercise gives the same four decisions on every run.</li>
+</ol>
+<h2>4. Check that a second run preserves the file</h2>
+<p>Run the writer again against the same filename. PowerShell's <code>$LASTEXITCODE</code> holds the exit code of the Java program.</p>
+<pre><code class="language-powershell">java -cp . RecordReportDecisions mixed .\mixed.jfr
+$LASTEXITCODE
+</code></pre>
+<pre><code class="language-text">Recording already exists. Choose a new file.
+3
+</code></pre>
+<p>Use a fresh filename such as <code>mixed-again.jfr</code> if you want another copy. If PowerShell cannot find <code>jfr</code>, make sure the same JDK's <code>bin</code> directory is on your path.</p>
+<p><a href="28-record-a-java-program-run.html">Record a Java program run</a> shows the built-in events you can examine when diagnosing JVM behaviour.</p>
+<ul>
+<li><a href="https://docs.oracle.com/en/java/javase/21/docs/api/jdk.jfr/jdk/jfr/Event.html">Java 21 Event API</a></li>
+<li><a href="https://docs.oracle.com/en/java/javase/21/docs/specs/man/jfr.html">Java 21 jfr command</a></li>
+</ul>
+<nav aria-label="Lesson navigation"><a href="48-set-a-deadline-for-a-virtual-thread-task.html">Previous lesson</a> · <a href="50-count-report-decisions-in-a-recording.html">Next lesson</a> · <a href="../index.html">Java course</a> · <a href="../../../lessons/03-native-code/learning-java/49-record-report-decisions-with-jfr.md">Markdown edition</a></nav>
+</article></main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

@@ -65,3 +65,7 @@ Sketch a negative test, a relevant resource or memory bound, and a realistic exp
 [Lesson 28](028-reject-unauthorised-data-even-when-the-hash-matches.md) · [Lesson 30](030-preserve-accepted-results-across-duplicate-deliveries.md) · [HTML study route](../../courses/distributed-learning/worker-messaging-and-replay.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

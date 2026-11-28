@@ -78,3 +78,7 @@ Draw two eight-position rows on paper. Write `input[0..7]` and `target[0..7]`, w
 <details><summary>Show the arithmetic</summary><p>Three sequences × eight positions = 24 positions. The logits tensor contains 24 × 260 = 6,240 float values, occupying 24,960 bytes of values only. Additional training memory is required.</p></details>
 
 **Next:** understand why training and held-out evaluation must use different source files.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

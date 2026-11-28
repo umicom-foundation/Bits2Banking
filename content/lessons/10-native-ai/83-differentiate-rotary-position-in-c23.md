@@ -101,3 +101,7 @@ For the actual test, only the selected component is perturbed. Compare this esti
 **Worked answer to Exercise 1:** The forward result is `(0,1)`; the transpose maps `(0,1)` back to `(1,0)`.
 
 **Next:** [Lesson 84 — Qualify batched rotary gradients](84-qualify-batched-rotary-gradients.md). Existing learned-absolute decoder checkpoints are **not** reinterpreted as rotary models.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -91,3 +91,7 @@ The isolated laboratory now has **36 registered CTest cases** when Batches 01–
 5. Why is identical checkpoint data a stronger claim than merely observing similar printed loss values?
 
 **Next course milestone:** Lesson 17 will cover inference and controlled token sampling, while later lessons extend genuine model evaluation and expert specialisation.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

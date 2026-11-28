@@ -58,3 +58,7 @@ The focused checks live in `tests/native_contract/requirements_tests.c`. They co
 [Previous: Create a file and run a program at the Kernel console](08-files-at-the-console.md)
 
 [Next: Understand how the Kernel counts disk space](10-understanding-disk-space.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

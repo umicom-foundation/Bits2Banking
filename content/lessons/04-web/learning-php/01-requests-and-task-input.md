@@ -66,3 +66,7 @@ Predict what three spaces become after trimming. Answer: the empty string, which
 
 <!-- Course metadata owns the reading order; retain the existing lesson and add its missing continuation. -->
 [Next lesson](02-validation-and-html-output.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning PHP](index.md)

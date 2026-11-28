@@ -52,3 +52,7 @@ No. It provides keyed integrity only; confidentiality needs an approved encrypte
 [Course study route](../../courses/distributed-learning/worker-authentication-and-replay.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

@@ -147,7 +147,9 @@ Use a supported D compiler. The unittest block exercises the protocol before mai
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd -unittest -checkaction=context -of=tagged_number_d.exe tagged_number.d
-& .\tagged_number_d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & .\tagged_number_d.exe
+& .\tagged_number_d.exe --DRT-testmode=run-main
 $LASTEXITCODE
 ~~~
 

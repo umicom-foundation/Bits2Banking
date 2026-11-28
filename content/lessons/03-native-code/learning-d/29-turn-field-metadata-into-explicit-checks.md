@@ -101,7 +101,9 @@ Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-bound
 Get-Command dmd
  dmd --version
  dmd -unittest -checkaction=context -of=reflected-ranges.exe reflected_ranges.d
-& ".\reflected-ranges.exe"
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & ".\reflected-ranges.exe"
+& ".\reflected-ranges.exe" --DRT-testmode=run-main
 ~~~
 
 

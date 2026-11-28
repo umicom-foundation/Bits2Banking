@@ -38,7 +38,9 @@ MIT
 <h2>Build the exercise with checks enabled</h2>
 <p>Open PowerShell in the native-language-boundary laboratory directory. Use an installed DMD compiler for the command below. -unittest includes the test block; -g retains debugging information; -of chooses a distinct output filename. Stop on compilation errors. Keep assertions enabled and do not substitute a release option that disables the checks being studied. This example has been authored for the D toolchain; the separate C regression results do not validate it.</p>
 <pre><code class="language-powershell">dmd -unittest -g -of=explicit-job-states-d.exe explicit_job_states.d
-&amp; .\explicit-job-states-d.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; .\explicit-job-states-d.exe
+&amp; .\explicit-job-states-d.exe --DRT-testmode=run-main</code></pre>
 <ol><li>Predict the four numbered labels before running.</li><li>Compile the complete source, including its unit tests.</li><li>Run the new executable only after successful compilation.</li><li>Expect Declared states: 4, the four labels, and Refused byte 3; preserved: failed.</li></ol>
 <h2>Study a controlled extension</h2>
 <p>In a separate copy, add cancelled=12 to JobState. First compile without changing anything else. The member-count static assertion and the exhaustive label function should require attention. Update the deliberate count and label case, then add raw-byte admission for 12 and adjust the expected acceptance in the test. These are separate responsibilities: declaration, presentation, input validation and regression expectation. Reflection keeps the printing list synchronized, but it does not decide whether an old file version is allowed to contain the new value. A real protocol would need its own version and compatibility rules.</p>

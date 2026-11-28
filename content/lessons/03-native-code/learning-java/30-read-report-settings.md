@@ -108,3 +108,7 @@ If you see `Cannot read the settings file.`, use `Get-ChildItem -Name` to check 
 The [provider lesson](29-connect-an-implementation-with-serviceloader.md) changes which class writes a report. This exercise changes values that a report uses. An Umicom Framework application can use the same idea to let a user change a report preference while the application keeps calling the same renderer.
 
 [Previous lesson](29-connect-an-implementation-with-serviceloader.md) · [Java course](index.md) · [Java in simple steps](../../../simple-steps/course-guides/learning-java.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Keep a valid total in a class](31-keep-a-valid-total-in-a-class.md)

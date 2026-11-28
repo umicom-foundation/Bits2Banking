@@ -68,3 +68,7 @@ You have completed the introductory stage. The next stage will explain cash ladd
 The supplied books provide the professional depth that we will work towards. The *Calypso Training Presentation*, **page 20**, shows the classic multi-tier architecture; **pages 22–24** explain data and event responsibilities. The *Calypso and TMS Training Manual* introduces later V18-oriented concepts. Differences between versions will be identified explicitly rather than treating one historical interface as universal.
 
 *Reading connection: **Calypso Training Presentation**, pages 20–24; **Volume 11: Calypso Production Engineering**, Chapter 1; **Calypso and TMS Training Manual**, Parts III–IV.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

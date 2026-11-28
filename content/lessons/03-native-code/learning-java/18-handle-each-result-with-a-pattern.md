@@ -92,3 +92,7 @@ Use `javac -version` if the compiler rejects the pattern syntax. This version us
 - [Java 21 switch expressions and patterns](https://docs.oracle.com/javase/specs/jls/se21/html/jls-15.html#jls-15.28)
 
 [Previous · Test and debug a boundary](17-test-and-debug-a-boundary.md) · [Next · Collect results from virtual threads](19-collect-results-from-virtual-threads.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Java](index.md)

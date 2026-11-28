@@ -133,7 +133,9 @@ Use a supported DMD installation and keep unit checks enabled. Run one command a
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd -unittest -checkaction=context -of=thread_counter_d.exe thread_counter.d
-& .\thread_counter_d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & .\thread_counter_d.exe
+& .\thread_counter_d.exe --DRT-testmode=run-main
 $LASTEXITCODE
 ~~~
 

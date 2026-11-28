@@ -41,7 +41,9 @@ PowerShell:
 
 ```powershell
 dmd -unittest -g progress.d -of=progress.exe
-.\progress.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\progress.exe
+.\progress.exe --DRT-testmode=run-main
 $LASTEXITCODE
 ```
 
@@ -49,7 +51,9 @@ Bash:
 
 ```bash
 dmd -unittest -g progress.d -of=progress
-./progress
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: ./progress
+./progress --DRT-testmode=run-main
 echo $?
 ```
 

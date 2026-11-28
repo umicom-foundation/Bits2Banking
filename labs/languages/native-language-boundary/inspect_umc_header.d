@@ -50,7 +50,11 @@ immutable ubyte[26] fixture = [
 void requireRefusal(scope const(ubyte)[] bytes) @safe
 {
     const sentinel = EnvelopeInfo(99, 77, 66);
-    auto result = sentinel;
+    // Keep the sentinel read-only for comparison. The inspector needs a writable
+    // copy because it publishes a new result only after all its checks succeed.
+    // The former declaration inferred the read-only type of the sentinel.
+    // auto result = sentinel;
+    EnvelopeInfo result = sentinel;
     assert(!inspectEnvelope(bytes, result));
     assert(result == sentinel);
 }

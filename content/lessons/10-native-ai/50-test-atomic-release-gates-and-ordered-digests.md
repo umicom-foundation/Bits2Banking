@@ -96,3 +96,7 @@ The verifier's unsigned JSON is a **local observation**. If you send it to someb
 An all-or-nothing gate refuses incomplete collections. Ordered, length-delimited SHA-256 identifies the observation's exact canonical bytes, but anyone can recalculate it. Trust in the publisher comes from verified Ed25519 signatures and a separately controlled policy. Trust in a product release also depends on its actual platform build, runtime tests, dependencies and security review.
 
 **Conclusion:** Reproducible hashes, cryptographic signatures, release-wide validation and independent operational review solve different problems. They are most useful when the evidence clearly distinguishes each one.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

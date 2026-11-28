@@ -108,3 +108,7 @@ who controls the directory.
 
 **Question:** Does the marker make the original checkpoint format obsolete?  
 **Answer:** No. It identifies those exact bytes without changing their format.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -46,7 +46,10 @@ At each position, remainingLessons validates the pair and subtracts completed fr
 dmd -unittest -of=progress-checks progress.d batches.d
 ~~~
 
+<!-- The runtime defaults can stop after the checks. The command below requests the program output that the lesson describes.
 Run `./progress-checks.exe` in Windows PowerShell or `./progress-checks` in bash on Linux or macOS. Expected: all unit checks complete, then the existing main function prints Remaining lessons: 3.
+-->
+In PowerShell, enter `./progress-checks.exe --DRT-testmode=run-main`. In bash, enter `./progress-checks --DRT-testmode=run-main`. The runtime option tells D to enter the program after its unit checks pass. You should see `Remaining lessons: 3`.
 
 ## Exercise and explanation
 

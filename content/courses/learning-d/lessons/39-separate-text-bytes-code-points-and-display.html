@@ -63,7 +63,9 @@ catch (UTFException error)
 <p>Use the D compiler installation from the setup lesson. -unittest includes unittest blocks. -checkaction=context requests contextual failure reporting for supported checks. Run the commands separately, stopping if compilation fails so that a previous executable is not confused with the new source. The current example is authored and reference-reviewed; its D compiler and runtime qualification remains to be performed.</p>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd -unittest -checkaction=context -of=utf_text_units.exe utf_text_units.d
-&amp; .\utf_text_units.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; .\utf_text_units.exe
+&amp; .\utf_text_units.exe --DRT-testmode=run-main
 $LASTEXITCODE</code></pre>
 <h2>Compare numeric output instead of relying on glyphs</h2>
 <p>Expect the lines below and exit code zero. The program prints numeric values, so a terminal lacking an emoji font does not change the comparison. If the third byte offset is two rather than three, inspect whether the loop is reporting an item counter instead of the original UTF-8 offset. If malformed input passes, keep the exact toolchain version and output for investigation.</p>

@@ -103,3 +103,7 @@ A GUI can request one token, display it, request another or cancel. The GUI shou
 **Answer.** No; benchmark actual elapsed time and CPU use with the same weights, policy, workload and build configuration.
 
 **Next:** [Lesson 74 — Verify prefix-generation parity](74-test-streaming-prefix-generation-parity.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

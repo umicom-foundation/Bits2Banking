@@ -45,3 +45,7 @@ The reusable C23 implementation is owned by Umicom Framework. Its existing SHA-2
 - [Previous lesson](071-preserve-data-sovereignty-in-distributed-ledger-evidence.md)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

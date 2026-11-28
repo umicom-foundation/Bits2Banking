@@ -93,3 +93,7 @@ Read the package declaration and folder spelling if the JVM cannot find the clas
 - [Deploy a WAR on Tomcat](../../04-web/learning-web-servers/04-deploy-a-war-on-tomcat.md)
 
 [Previous · Collect results from virtual threads](19-collect-results-from-virtual-threads.md) · [Next · Verify a Java and C23 file contract](21-verify-a-java-and-c23-file-contract.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Java](index.md)

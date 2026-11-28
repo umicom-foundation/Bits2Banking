@@ -1,0 +1,18 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-ec.html
+
+PURPOSE:
+eC — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>eC — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>eC — language course</h1><p><a href="subjects.md#systems-devices-and-native-software">Systems, devices and native software</a> · <a href="../course-index/letter-e.html#languages">Languages beginning with E</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Trace an eC function before translation</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Trace an eC function before translation</h2><pre><code>int extra(int n) {
+    return n + 2;
+}</code></pre><p>The Ecere language accepts this C-style function. For n equal to 5 the function returns 7. The eC toolchain can translate the surrounding module into C for compilation.</p></section><section id="change"><h2>2. Change one detail</h2><p>Use n + 4 in the return. For the same argument the generated program must now yield 9.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Compilation.</strong> The Ecere SDK compiles eC, an object-oriented C extension, into C.</p><p><a href="https://github.com/ecere/ecere-sdk">github.com</a> · <a href="https://manpages.debian.org/unstable/ecere-dev/ecc.1.en.html">manpages.debian.org</a></p><h3>Using C or assembly</h3><ul><li>The Ecere ecc tool translates preprocessed eC into intermediate C code. <a href="https://github.com/ecere/ecere-sdk">github.com</a> · <a href="https://manpages.debian.org/unstable/ecere-dev/ecc.1.en.html">manpages.debian.org</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-fortran.html">Compare a related language: Fortran</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-dhall.html">Previous: Dhall</a> · <a href="study-eiffel.html">Next: Eiffel</a></nav><section><h2>Language record</h2><ul><li data-registry-id="ec"><a href="https://pldb.io/concepts/ec.html">eC in PLDB</a></li></ul></section></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

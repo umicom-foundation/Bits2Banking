@@ -77,3 +77,7 @@ No. Lower training loss only demonstrates a better fit to that particular traini
 ## What comes next?
 
 Gradient clipping is a small, necessary piece of scalable training infrastructure. Future work can connect a persisted clipping policy to entire reproducible experiments and add richer training diagnostics. Model capability still depends on architecture, suitable data, evaluation discipline and enough compute for meaningful learning.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

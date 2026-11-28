@@ -140,3 +140,7 @@ approved independently. A new self-declared key provides no authentication.
 **Answer:** No. Signature verification and endpoint security are different
 controls. An alert requires independent investigation before a binary is
 trusted or executed.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -43,3 +43,7 @@ Unlisted site: 0
 In an Umicom application, separate the database connection and transaction ownership from the code that displays the report. You can then use the same report rules from a command-line test and an interface.
 
 [Return to Learning Java](index.md) · [Copy between typed lists](22-copy-between-typed-lists.md) · [JDBC prepared statement reference](https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/java/sql/PreparedStatement.html) · [H2 in-memory databases](https://www.h2database.com/html/features.html#in_memory_databases)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Test a local Java HTTP route](24-test-a-local-java-http-route.md)

@@ -15,6 +15,8 @@ MIT
 
 # Umicom contributor wiki
 
+[Product user guides](../library/projects/index.md) · [IDE setup and use](../library/tools/index.md) · [Project courses](../library/build/index.md)
+
 ![Umicom Foundation](../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 

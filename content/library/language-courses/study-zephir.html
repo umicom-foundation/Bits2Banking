@@ -1,0 +1,18 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-zephir.html
+
+PURPOSE:
+Zephir — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Zephir — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>Zephir — language course</h1><p><a href="subjects.md#applications-games-and-graphics">Applications, games and graphics</a> · <a href="../course-index/letter-z.html#languages">Languages beginning with Z</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Return an integer from an extension method</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Return an integer from an extension method</h2><pre><code>public function twice(int n) -&gt; int {
+    return n * 2;
+}</code></pre><p>This fragment belongs in a Zephir class. The compiler builds a PHP extension through C. A call on an instance with integer 5 returns 10 to PHP.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change the calculation to n + 2 and rebuild the extension. The same call now returns 7.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Compilation.</strong> Zephir compiles its PHP-like language to C extensions for PHP.</p><p><a href="https://github.com/zephir-lang/zephir">github.com</a></p><h3>Using C or assembly</h3><ul><li>Zephir compiles to native PHP extensions via C; the generated code uses PHP extension APIs. <a href="https://github.com/zephir-lang/zephir">github.com</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-actionscript.html">Compare a related language: ActionScript</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-yacc-grammar.html">Previous: Yacc grammar</a> · <a href="study-zig.html">Next: Zig</a></nav><section><h2>Language record</h2><ul><li data-registry-id="zephir"><a href="https://pldb.io/concepts/zephir.html">Zephir in PLDB</a></li></ul></section></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

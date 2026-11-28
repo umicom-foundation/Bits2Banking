@@ -22,6 +22,10 @@ Use these steps on a Windows computer. PowerShell lets you work with the compute
 
 1. Open **Start**, search for **PowerShell**, and open the app. **Windows PowerShell** can run the installation commands.
 
+   ![Windows search results for PowerShell. Windows PowerShell is the best match and PowerShell also appears under Apps.](../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+   In the example, the highlighted app is **Windows PowerShell**. Your results may appear in a different order. The command in step 2 tells you which version opened.
+
 2. Check which version is open.
 
    ```powershell

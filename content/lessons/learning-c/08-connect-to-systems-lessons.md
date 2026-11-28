@@ -73,3 +73,7 @@ Further study: systems programming · Lesson 7 of 7.
 
 [Previous: Check a function at its boundaries](18-check-a-function-at-its-boundaries.md) · [Module complete: return to contents](index.md)
 
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Keep several values in an array](09-arrays-and-valid-positions.md)

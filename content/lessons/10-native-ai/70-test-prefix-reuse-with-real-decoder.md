@@ -80,3 +80,7 @@ If a test is `Not Run`, first verify that the corresponding executable exists. A
 **Key point:** A performance claim needs a precisely identified workload, independent numerical checks, reproducible measurements and explicit limits.
 
 **Further study:** [Designing adapter-based fine-tuning](low-rank-adaptation-and-fine-tuning.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

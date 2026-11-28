@@ -87,3 +87,7 @@ Classify three files: `[]`, `{}` and `[{"id":1,"text":"Read a guide"}]`. All are
 [Next: Validate records before saving](03-validate-records-before-saving.md)
 
 [Previous: Names, lists and note functions](01-names-lists-and-note-functions.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Python](index.md)

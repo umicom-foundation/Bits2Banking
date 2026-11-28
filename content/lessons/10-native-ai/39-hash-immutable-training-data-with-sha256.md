@@ -98,3 +98,7 @@ A matching digest gives strong evidence that the hashed bytes have not changed, 
 **Answer:** No. Authentication requires a separately trusted signing or authorisation process.
 
 **Next:** Bind the source-byte digest to a checkpoint and verify all required evidence before AdamW training resumes.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

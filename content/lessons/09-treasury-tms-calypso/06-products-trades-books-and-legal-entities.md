@@ -62,3 +62,7 @@ A fictional bank buys the same government bond in two separate transactions: 100
 The next chapter introduces deposits and loans—two products that are easier to understand before we investigate complex derivatives.
 
 *Reading connection: **Calypso Training Presentation**, pages 9–15, and **Calypso Development and TMS Practical Refresher**, Chapters 3–5.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

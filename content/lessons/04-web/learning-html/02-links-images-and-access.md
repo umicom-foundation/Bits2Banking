@@ -67,3 +67,7 @@ If a local link fails, compare the destination with the actual directory names, 
 [Continue: Labels and form checks](03-labels-and-form-checks.md)
 
 [Previous: A page with meaning](01-a-page-with-meaning.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning HTML](index.md)

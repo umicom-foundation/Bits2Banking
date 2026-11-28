@@ -200,3 +200,7 @@ language model. The next scalable-memory work must introduce reviewed
 allocation ownership and allocation-failure tests before changing the cache
 from fixed reservations to shape-dependent buffers. The educational objective
 remains to build an increasingly capable, measurable C23 model from scratch.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

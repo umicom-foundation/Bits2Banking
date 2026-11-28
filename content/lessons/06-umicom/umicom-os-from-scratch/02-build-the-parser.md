@@ -41,3 +41,7 @@ A configuration error about `UMICOM_OS_SOURCE` means the source path is missing 
 [Previous: A system has several layers](01-system-boundaries.md)
 
 [Next: Plan startup before executing it](03-service-dependencies.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom OS from Scratch](index.md)

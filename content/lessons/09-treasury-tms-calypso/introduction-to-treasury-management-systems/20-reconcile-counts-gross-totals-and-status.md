@@ -35,3 +35,7 @@ Create a small approved fixture using fictional identifiers. Record expected key
 This exercise is based on the supplied Treasury training material. It does not claim production reconciliation or Calypso status mapping has been executed.
 
 [Course contents](index.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../../courses/introduction-to-treasury-management-systems/index.html)

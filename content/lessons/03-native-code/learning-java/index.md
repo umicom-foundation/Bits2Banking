@@ -58,6 +58,10 @@ After running your first class, practise how to [make a choice with if](38-make-
 36. [Read a record’s components at run time](46-read-record-components-at-run-time.md)
 37. [Load defaults from a JAR](47-load-defaults-from-a-jar.md)
 38. [Set a deadline for a virtual-thread task](48-set-a-deadline-for-a-virtual-thread-task.md)
+39. [Record report decisions with JFR](49-record-report-decisions-with-jfr.md)
+40. [Count report decisions in a recording](50-count-report-decisions-in-a-recording.md)
+41. [Check Flight Recorder availability](51-check-flight-recorder-availability.md)
+42. [Read a live heap snapshot](52-read-a-live-heap-snapshot.md)
 
 ## Earlier ledger lessons
 

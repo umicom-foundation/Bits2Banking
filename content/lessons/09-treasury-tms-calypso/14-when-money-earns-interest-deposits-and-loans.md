@@ -89,3 +89,7 @@ Before entering such a transaction into a Treasury Management System, a user or 
 **C:** Inspect the legal terms, the correct start/end dates and day-count convention, the rate and any holiday or compounding rules. Compare both calculations with those contract terms.
 
 **Next:** a company can have a healthy bank balance today and a funding shortfall tomorrow. We will use cash forecasts and the cost of borrowing to understand how treasury makes that decision.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

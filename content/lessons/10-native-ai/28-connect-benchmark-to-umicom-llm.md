@@ -107,3 +107,7 @@ No. The canonical C23 native generation and sampling functionality already belon
 ## Next engineering milestone
 
 Develop a reviewed external benchmark-manifest format and an **isolated, explicitly authorised** compiler-and-unit-test assessment service. It must record toolchain versions, prevent training-data leakage and never execute generated source within the normal application process.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

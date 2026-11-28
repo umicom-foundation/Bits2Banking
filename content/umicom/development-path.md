@@ -1,6 +1,13 @@
 # Build your first application with Umicom Framework
 
+![Umicom Foundation](../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
+![Umicom Foundation](../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
+
 This project is an exercise counter. A console program prints a count, and an optional GTK4 window lets you increase it with a button. Both use the same C function. It is deliberately small so you can follow a change from source text to a visible result.
+
+![Two drawings of the exercise counter window. Before the first click the count is zero. After pressing Record one exercise the count is one.](../assets/diagrams/activity-counter-walkthrough.svg)
+
+This mock-up uses the labels from the example window. Read **Completed exercises: 0**, then imagine pressing **Record one exercise**. The program adds one and displays **Completed exercises: 1**. When you build the example, compare your first click with the drawing.
 
 Before starting, work through [Learning C](../lessons/learning-c/index.md), including functions, pointers and separate source files. Then read the first module of [Umicom Framework Development](../lessons/umicom-development/index.md). This guide joins those lessons into one practical route.
 

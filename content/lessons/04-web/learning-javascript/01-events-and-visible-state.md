@@ -69,3 +69,7 @@ There is one title and one visible list item. Whitespace is rejected after trimm
 [Read this lesson in HTML](../../../courses/learning-javascript/lessons/01-events-and-visible-state.html) · [Learning sequence](../../../start/learning-sequence.md)
 
 [Next: Local storage and untrusted data](02-local-storage-and-untrusted-data.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning JavaScript](index.md)

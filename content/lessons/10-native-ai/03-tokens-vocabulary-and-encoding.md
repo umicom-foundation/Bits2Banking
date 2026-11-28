@@ -82,3 +82,7 @@ On paper, draw the `3 × 3` weight matrix and show which row is selected for eac
 4. Why must a checkpoint record vocabulary compatibility?
 
 **Next:** [Lesson 04 — Softmax and cross-entropy](04-logits-softmax-and-cross-entropy.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

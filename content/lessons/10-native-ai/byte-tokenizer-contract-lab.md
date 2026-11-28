@@ -54,3 +54,7 @@ The output capacity is measured in elements. For an array of 256 `uint32_t` toke
 Manually encode the three bytes A, zero and B. The answer is 69, 4 and 70. Would passing token 1 to this byte decoder represent an ordinary byte? No: it is a reserved marker, and the decoder refuses that input. Higher-level sequence logic must handle markers according to its own contract.
 
 If the test name is absent, check `BUILD_TESTING` and the source directory. If a build fails, retain the first compiler diagnostic; changing the vocabulary to silence a test would change the data format. Continue with [training/evaluation partitions](sequence-split-contract-lab.md), then return to [LLM from Scratch](index.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

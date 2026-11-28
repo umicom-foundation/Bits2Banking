@@ -38,3 +38,7 @@ A descriptor should identify a registered object, offset, length, allowed operat
 4. Try the same exercise with a copied buffer in an ordinary CPU worker. Identify which owner may release each copy after confirmed exit.
 
 A **fence** is a synchronisation operation that can help establish completion in a particular system. A CPU memory-ordering operation serves a different purpose from a device completion event. Keep those facts explicit when teaching zero-copy transfers. [Barrelfish documentation and device queue papers](https://barrelfish.org/documentation.html)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Previous · Design a small control message](03-design-a-small-control-message.md) · [Next · Recover a domain without losing evidence](05-recover-a-domain-without-losing-evidence.md) · [Course outline · Multikernel systems and workload isolation](index.md)

@@ -1,0 +1,30 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/projects/record-an-exercise.html
+
+PURPOSE:
+Record an exercise.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material.
+-->
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Record an exercise | Bits2Banking</title><link rel="stylesheet" href="../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../assets/branding/umicom-icon.svg"><link rel="alternate icon" href="../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="142" height="35"></a><nav class="site-nav" aria-label="Course navigation"><a href="../index.html">Courses</a><a href="../subject-directory.html">Browse by subject</a></nav></div></header>
+<main id="main" class="simple-page"><article><h1>Record an exercise</h1>
+<p>Press the button once. Read the new count, then press it again. Refresh the page to start over.</p><p><button type="button" id="record">Record one exercise</button></p><p>Completed exercises: <output id="count" aria-live="polite">0</output></p><noscript><p>The button needs JavaScript. On paper, start at 0 and add one for each press. Two presses give 2.</p></noscript><p><a href="add-interaction.html#javascript">Return to the JavaScript activity</a> · <a href="../learning-gtk4/begin-here.html">Compare the native GTK button</a></p><script>
+// Keep the practice count in this page. Refreshing gives the learner a fresh attempt.
+const output = document.getElementById("count");
+let completed = 0;
+document.getElementById("record").addEventListener("click", () => {
+    completed += 1;
+    output.value = String(completed);
+});
+</script>
+
+</article></main></body></html>

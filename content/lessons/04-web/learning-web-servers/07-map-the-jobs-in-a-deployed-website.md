@@ -48,3 +48,7 @@ LAMP commonly names a Linux, Apache, MySQL and PHP stack. WAMP uses Windows for 
 **Check your answer.** A web page returning `200` establishes that the static route worked for that request. An application route needs its own response check. Separate the two so a learner or operator can see exactly which component needs attention.
 
 [Previous, follow native C23](06-compare-a-native-c-web-service.md) · [Course](index.md) · [Further practice with native routes and workers](../../05-engineering/building-a-web-server-in-c/24-qualify-a-local-c-web-workflow.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Inspect a Red Hat JBoss EAP deployment](08-inspect-a-jboss-eap-deployment.md)

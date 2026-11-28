@@ -94,3 +94,7 @@ In `test_training_contract.c`, identify a test for wrong dimensions, non-finite 
 4. Why is a `2 × 3` matrix not automatically compatible with a `3 × 2` matrix for element-wise addition?
 
 **Next:** [Lesson 06 — Matrix operations and activations](06-matrix-operations-and-activations.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

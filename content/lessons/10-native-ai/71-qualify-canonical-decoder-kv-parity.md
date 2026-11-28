@@ -87,3 +87,7 @@ A CTest entry marked `Not Run` does not establish numerical failure or success; 
 **Answer.** Yes: difference `0.00003` is less than `0.00004`, provided both values are finite.
 
 **Next:** [Lesson 72 — Learned-position rollover](72-test-learned-position-rollover.md). The Framework remains the sole owner of the implementation.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

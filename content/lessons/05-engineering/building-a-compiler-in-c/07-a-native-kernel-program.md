@@ -51,3 +51,7 @@ Open `umicom-kernel/programs/cvm/main.c` in your Umicom source collection. Read 
 [Previous: Explain failures and test the boundaries](06-errors-and-tests.md)
 
 [Next: Understand architectures, firmware and boot media](08-architectures-and-boot-media.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Compiler in C](index.md)

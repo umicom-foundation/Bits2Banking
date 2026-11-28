@@ -76,7 +76,9 @@ static assert(NumberPayload.sizeof &gt;= long.sizeof &amp;&amp;
 <p>Use a supported D compiler. The unittest block exercises the protocol before main when unit checks are enabled; main repeats explicit runtime checks and returns a nonzero code on failure. Run each command separately and stop on an error. A test of course navigation does not qualify a D executable, and a successful C counterpart does not establish D compiler behavior.</p>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd -unittest -checkaction=context -of=tagged_number_d.exe tagged_number.d
-&amp; .\tagged_number_d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; .\tagged_number_d.exe
+&amp; .\tagged_number_d.exe --DRT-testmode=run-main
 $LASTEXITCODE</code></pre>
 <h2>Read the expected output</h2>
 <p>A successful run prints these lines and returns zero. No raw union bytes are saved and no library consumes this record through a foreign interface.</p>

@@ -215,3 +215,7 @@ Once the source audit is complete, the later tensor and neural-network lessons w
 - *Bits to Banking Volume 3I — Building a Small Language Model and Native AI Inference Engine*.
 - Umicom Framework `templates/workspace/docs/adr/ADR-0006-native-local-llm.md`.
 - Umicom Framework `include/umicom/ai/ai.h` and corresponding `src/ai/` implementations.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

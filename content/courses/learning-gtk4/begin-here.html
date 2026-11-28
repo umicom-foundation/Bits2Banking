@@ -1,0 +1,27 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-gtk4/begin-here.html
+
+PURPOSE:
+Connect a GTK button to the count.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material.
+-->
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect a GTK button to the count | Bits2Banking</title><link rel="stylesheet" href="../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../assets/branding/umicom-icon.svg"><link rel="alternate icon" href="../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="142" height="35"></a><nav class="site-nav" aria-label="Course navigation"><a href="../index.html">Courses</a><a href="../subject-directory.html">Browse by subject</a></nav></div></header>
+<main id="main" class="simple-page"><article><h1>Connect a GTK button to the count</h1>
+<p>GTK is a library for building windows. A button and a text label are both <em>widgets</em>, the parts you can see in a window. In this project you press one widget and see another change.</p><figure><img src="../../assets/diagrams/activity-counter-walkthrough.svg" style="max-width:100%;height:auto" alt="Two views of one window show the completed count changing from zero to one after one button press."><figcaption>Drawing of the Bits2Banking exercise counter before and after the first press.</figcaption></figure><h2>Follow the first click</h2><ol><li>Read the starting label in the left view. It says <samp>Completed exercises: 0</samp>.</li><li>Find the button labelled <strong>Record one exercise</strong>. In the running application, pressing it sends a signal named <code>clicked</code>.</li><li>GTK calls a C function named <code>Completed</code>. A function called in response to an event is a <em>callback</em>.</li><li>The callback calls the shared counting rule. It places the resulting text in the label. Compare the right view with the left. Only the number has changed.</li></ol><h2>Read the connection</h2><pre><code>g_signal_connect_object(button, &quot;clicked&quot;, G_CALLBACK(Completed), window, 0);</code></pre><p>Read the line from left to right. Listen to this button, wait for a click, call <code>Completed</code>, and give it this window. You can find this exact line in <code>labs/native/framework-activity/window.c</code> in Bits2Banking.</p><h2>Try a second click</h2><p>Start from the right view and predict the next label. If you have built the example, press the same button once. Otherwise trace it using the drawing.</p><details><summary>Check your answer</summary><p>The label now reads <samp>Completed exercises: 2</samp>. If the first click works but the second still shows 1, check where the callback reads its starting count. The example stores it with the window so it survives between clicks.</p></details>
+<section id="try-the-tools"><h2>Build the window and try the button</h2><p>Use PowerShell in the Windows checkout. You need the Framework SDK, CMake, Ninja, the UCRT64 C compiler, pkg-config and GTK4 development files. A separate build folder keeps the window exercise apart from the console build. Run the following lines in order.</p><pre style="overflow-x:auto;max-width:100%"><code>Set-Location &quot;C:/umicom/Umicom-Bits2Banking&quot;
+$env:Path = &quot;C:/umicom/installed/framework/bin;C:/msys64/ucrt64/bin;&quot; + $env:Path
+cmake -S labs/native/framework-activity -B build/learn-gtk-counter -G Ninja -DCMAKE_C_COMPILER=C:/msys64/ucrt64/bin/gcc.exe &quot;-DCMAKE_PREFIX_PATH=C:/umicom/installed/framework;C:/msys64/ucrt64&quot; -DBTB_ACTIVITY_GTK4=ON
+cmake --build build/learn-gtk-counter --target btb-activity-window
+&amp; &quot;./build/learn-gtk-counter/btb-activity-window.exe&quot;</code></pre><p>Look for the window titled Learning with Umicom Framework. Record two exercises, one click at a time. The label should show 0, then 1, then 2. Close the window and start it again. The count should start at 0 because this sample keeps the value in the window. If configuration cannot find gtk4, run pkg-config --modversion gtk4 in the same terminal and check your UCRT64 development installation.</p></section>
+<nav aria-label="Continue learning"><p><a href="index.html">Full course outline</a> · <a href="lessons/01-widgets-and-the-event-loop.html">Learn how a GTK window receives events</a></p><p><a rel="prev" href="../umicom-development/begin-here.html">Previous · Use one counting rule in Umicom Framework</a></p><p><a href="../first-projects.html">Choose another project</a></p></nav>
+</article></main></body></html>

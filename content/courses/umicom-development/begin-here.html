@@ -1,0 +1,29 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-development/begin-here.html
+
+PURPOSE:
+Use one counting rule in Umicom Framework.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material.
+-->
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use one counting rule in Umicom Framework | Bits2Banking</title><link rel="stylesheet" href="../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../assets/branding/umicom-icon.svg"><link rel="alternate icon" href="../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="142" height="35"></a><nav class="site-nav" aria-label="Course navigation"><a href="../index.html">Courses</a><a href="../subject-directory.html">Browse by subject</a></nav></div></header>
+<main id="main" class="simple-page"><article><h1>Use one counting rule in Umicom Framework</h1>
+<p>A course reader can show the same count in a terminal and in a window. Both need the same rule for recording an exercise. The Bits2Banking example puts that rule in a C function called <code>BtbActivityAdvance</code>. It uses a Framework status to tell its caller whether the change succeeded.</p><h2>Follow one call</h2><ol><li>Write <strong>0</strong> beside the word <em>completed</em>. This is the number stored before you start.</li><li>Read these two lines from the console example.</li></ol><pre><code>unsigned completed = 0U;
+UmiStatus status = BtbActivityAdvance(completed, &amp;completed);</code></pre><p>The first argument tells the function the old count. The ampersand in <code>&amp;completed</code> tells it where to write the new count. Here both refer to the same counter.</p><ol start="3"><li>The function checks there is room for another exercise. It writes <strong>1</strong> and returns <code>UMI_STATUS_OK</code>, which means the call succeeded.</li><li>The console reads the updated number. Its line says <samp>Completed exercises: 1</samp>.</li></ol><h2>Try the last two counts</h2><p>This example allows at most 1,000 exercises. Start at 999. What is stored after two separate attempts?</p><details><summary>Check your answer</summary><p>The first attempt reaches 1,000. The second reports that the counter is full and leaves 1,000 in place. Checking before writing lets both the console and the window use the previous value after a failed attempt.</p></details><h2>Find it in the project</h2><p>In a Bits2Banking checkout, open <code>labs/native/framework-activity/activity.c</code> for the rule and <code>console.c</code> in the same folder for the caller. Search for <code>BtbActivityAdvance</code> in each file. The caller asks for the change. The function decides whether it can be made.</p>
+<section id="try-the-tools"><h2>Build and run the console example</h2><p>On Windows, these PowerShell steps assume a Bits2Banking checkout, CMake, the UCRT64 C compiler and Ninja, and an installed Umicom Framework SDK. The paths below use the standard Umicom workspace. If your copy is elsewhere, change the checkout and SDK paths. Run each line in order. The first CMake command prepares a build folder. The next compiles the example.</p><pre style="overflow-x:auto;max-width:100%"><code>Set-Location &quot;C:/umicom/Umicom-Bits2Banking&quot;
+$env:Path = &quot;C:/umicom/installed/framework/bin;C:/msys64/ucrt64/bin;&quot; + $env:Path
+cmake -S labs/native/framework-activity -B build/learn-counter -G Ninja -DCMAKE_C_COMPILER=C:/msys64/ucrt64/bin/gcc.exe &quot;-DCMAKE_PREFIX_PATH=C:/umicom/installed/framework;C:/msys64/ucrt64&quot; -DBUILD_TESTING=ON
+cmake --build build/learn-counter --target btb-activity-console btb-activity-tests
+&amp; &quot;./build/learn-counter/btb-activity-console.exe&quot;
+ctest --test-dir build/learn-counter -R &quot;^bits2banking\.framework_activity\.&quot; --output-on-failure --no-tests=error</code></pre><p>The console prints Completed exercises: 1. The six checks cover the first count, last available count, full counter, invalid input, missing output location and updating the same variable. If CMake cannot find UmicomFramework, check that the SDK has been installed at the prefix in the command.</p></section>
+<nav aria-label="Continue learning"><p><a href="index.html">Full course outline</a> · <a href="lessons/02-introduction-to-framework.html">See how the Framework fits into an application</a></p><p><a rel="prev" href="../umicom-c-keyword-reference/begin-here.html">Previous · Return your first number in Umicom C</a></p><p><a rel="next" href="../learning-gtk4/begin-here.html">Next · Connect a GTK button to the count</a></p></nav>
+</article></main></body></html>

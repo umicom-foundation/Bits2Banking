@@ -78,3 +78,7 @@ The server borrows the service while dispatching. Finish serving first, then rel
 [Previous: Connect routes to ordinary C functions](02-routes-and-handlers.md)
 
 [Next: Recognise complete requests and honest results](04-framing-errors-and-exercises.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Web Server in C](index.md)

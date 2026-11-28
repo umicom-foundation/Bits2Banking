@@ -96,3 +96,7 @@ The first tape supports a subset of operations sufficient for linear regression 
 4. Why should our training tests check both mathematical outputs and memory safety?
 
 **Next:** [Lesson 08 — Gradient descent and native training](08-optimisers-and-first-training-run.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

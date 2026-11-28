@@ -49,3 +49,7 @@ Padding, alignment and integer representation may differ across compilers or CPU
 [Previous](050-preserve-a-trusted-reference-tip-across-process-restarts.md) | [Next](052-distinguish-append-only-integrity-from-finality.md) | [Course route](../../courses/distributed-learning/ledger-coordination-and-evidence.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

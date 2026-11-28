@@ -57,3 +57,7 @@ Explain the difference between a checksum, a digital signature and an explicit m
 **Takeaway:** model loading is an authorised state transition, not merely parsing a binary file.
 
 [Illustrated lesson](../../courses/llm-from-scratch/lessons/79-admit-model-checkpoints-before-inference.html) · [Previous lesson](78-write-and-verify-position-sidecars.md) · [Next lesson](80-qualify-policy-bound-generation-and-benchmarks.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

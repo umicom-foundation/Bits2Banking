@@ -1,0 +1,77 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-java/lessons/50-count-report-decisions-in-a-recording.html
+
+PURPOSE:
+Read saved application events and report their outcome counts.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Count report decisions in a recording | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Count report decisions in a recording</h1>
+<p>One person can inspect four events by hand. A small counting program gives the same summary each time and can read a longer recording one event at a time. This example counts the decisions in the saved file and gives different responses for an empty recording and a file it cannot read.</p>
+<h2>1. Read the mixed recording</h2>
+<ol>
+<li>Finish <a href="49-record-report-decisions-with-jfr.html">Record report decisions with JFR</a> to make <code>mixed.jfr</code>. Use the same practice folder and PowerShell session.</li>
+<li>Save <a href="../../../labs/java-path/report-decisions/ReadReportDecisionCounts.java" download>ReadReportDecisionCounts.java</a> in that folder.</li>
+<li>Compile the reader and give it the mixed recording.</li>
+</ol>
+<pre><code class="language-powershell">javac --release 21 -Xlint:all -Werror .\ReadReportDecisionCounts.java
+java -cp . ReadReportDecisionCounts .\mixed.jfr
+</code></pre>
+<p>Expect these counts. Each row counts events with the matching outcome.</p>
+<pre><code class="language-text">Completed 2
+Skipped 1
+Timed out 1
+</code></pre>
+<h2>2. Compare one outcome with no events</h2>
+<p>Use the writer from lesson 49 to make two more recordings. Choose fresh names if <code>completed.jfr</code> or <code>empty.jfr</code> already exists, and use those same names in the reader commands.</p>
+<pre><code class="language-powershell">java -cp . RecordReportDecisions completed .\completed.jfr
+java -cp . ReadReportDecisionCounts .\completed.jfr
+java -cp . RecordReportDecisions empty .\empty.jfr
+java -cp . ReadReportDecisionCounts .\empty.jfr
+</code></pre>
+<p>Expect the writer's count first for each file, followed by the reader's result.</p>
+<pre><code class="language-text">Report decisions recorded 1
+Completed 1
+Skipped 0
+Timed out 0
+Report decisions recorded 0
+No report decisions in this recording.
+</code></pre>
+<h2>3. Trace how the reader counts</h2>
+<ol>
+<li><code>RecordingFile</code> opens the saved recording. The loop calls <code>readEvent()</code> while the file has more events, and checks the event name before looking up the <code>disposition</code> field.</li>
+<li>The <code>switch</code> adds one to the counter for that field value. The three totals are returned together once the reader has finished the file. An unfamiliar disposition stops the reader, so it cannot silently drop an event.</li>
+<li>The final message describes the events found inside the file. A valid file with no matching events has no decisions to count.</li>
+</ol>
+<h2>4. Try a path that does not exist</h2>
+<p>In this folder <code>missing.jfr</code> should be unused. Read that path and check the exit code.</p>
+<pre><code class="language-powershell">java -cp . ReadReportDecisionCounts .\missing.jfr
+$LASTEXITCODE
+</code></pre>
+<pre><code class="language-text">Cannot read the report recording.
+3
+</code></pre>
+<p>A damaged file also gives this error. If it appears during a normal run, check the filename and open the recording you just wrote with the lesson 49 program. The reader prints counts only after it finishes reading a file.</p>
+<ul>
+<li><a href="https://docs.oracle.com/en/java/javase/21/docs/api/jdk.jfr/jdk/jfr/consumer/RecordingFile.html">Java 21 RecordingFile API</a></li>
+</ul>
+<nav aria-label="Lesson navigation"><a href="49-record-report-decisions-with-jfr.html">Previous lesson</a> · <a href="../index.html">Java course</a> · <a href="../../../lessons/03-native-code/learning-java/50-count-report-decisions-in-a-recording.md">Markdown edition</a></nav>
+</article>
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+<nav aria-label="Reading order for Learning Java"><p><a rel="next" href="51-check-flight-recorder-availability.html">Next · Check Flight Recorder availability</a></p></nav>
+</main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

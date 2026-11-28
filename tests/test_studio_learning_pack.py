@@ -213,6 +213,13 @@ def test_course_links_resolve_to_declared_resources():
                                 "labs/framework/order-lifecycle/main.c"}
                 local_manuscript = ("content/lessons/07-practical-domains/framework-and-finance/"
                                     + current.replace("/lessons/", "/").removesuffix(".html") + ".md")
+                # Both full-library addresses exist as standalone files in the companion finder pack.
+                # Check that contract before admitting either path in this protected collection.
+                if reference in {"content/library/course-index/find.html",
+                                 "content/library/language-courses/browse.html"}:
+                    finder = json.loads((ROOT / "learning-packs/language-course-finder.json").read_text(encoding="utf-8"))
+                    assert reference in {item["path"] for item in finder["resources"]}
+                    local_guides.add(reference)
                 assert reference in local_guides or reference == local_manuscript, (current, href, reference)
                 source_file = pack.plain_path(ROOT, reference)
                 if link.fragment:
@@ -280,6 +287,39 @@ def test_checked_in_pack_identities_are_unique():
 
 
 def _course_lesson_count(manifest_name):
+    if manifest_name == "language-course-finder.json":
+        # Count the independently authored worked courses; alphabet and project-reading volumes have guide entries.
+        finder = json.loads((ROOT / "learning-packs" / manifest_name).read_text(encoding="utf-8"))
+        declared = {r["path"] for r in finder["resources"] if r["kind"] == "lesson"}
+        root = ROOT / "content/library/language-courses"
+        assert declared == {p.relative_to(ROOT).as_posix() for p in root.glob("study-*.html")}
+        required = {p.relative_to(ROOT).as_posix() for p in root.glob("read-*.html")}
+        required.update(p.relative_to(ROOT).as_posix() for p in (root.parent / "course-index").glob("*.html"))
+        assert required <= {r["path"] for r in finder["resources"] if r["kind"] == "guide"}
+        return len(declared)
+    if manifest_name == "library-guides.json":
+        # The library chapters are independent manuscripts. Landing pages and
+        # artwork are included for readers but do not count as lessons.
+        # The earlier rule recognised landing pages by their index filename.
+        # Keep that rule visible. The explicitly named programming chooser
+        # is also a guide, and must be present in the pack under that role.
+        # expected = {page.relative_to(ROOT).as_posix()
+        #             for page in (ROOT / "content/library").rglob("*.md") if page.name != "index.md"}
+        chooser = "content/library/programming-foundations-and-projects.md"
+        expected = {page.relative_to(ROOT).as_posix()
+                    for page in (ROOT / "content/library").rglob("*.md")
+                    if page.name != "index.md" and page.relative_to(ROOT).as_posix() != chooser}
+        manifest = json.loads((ROOT / "learning-packs" / manifest_name).read_text(encoding="utf-8"))
+        # The finder pages group links, so include and verify them as named guides alongside the earlier chooser.
+        finder_guides = {"content/library/course-index/index.md", "content/library/language-courses/index.md",
+                         "content/library/language-courses/execution.md", "content/library/language-courses/subjects.md",
+                         "content/library/language-courses/c-and-assembly.md"}
+        assert finder_guides <= {r["path"] for r in manifest["resources"] if r["kind"] == "guide"}
+        expected.difference_update(finder_guides)
+        assert [entry["kind"] for entry in manifest["resources"] if entry["path"] == chooser] == ["guide"]
+        lessons = [entry["path"] for entry in manifest["resources"] if entry["kind"] == "lesson"]
+        assert expected and len(lessons) == len(expected) and set(lessons) == expected
+        return len(lessons)
     if manifest_name == "building-a-compiler-in-c-continuation.json":
         # Count only the registered lesson pairs that the main pack leaves for
         # its companion. Keep the main pack’s authenticated rows in place.
@@ -300,6 +340,27 @@ def _course_lesson_count(manifest_name):
         declared = [row["path"] for row in companion["resources"] if row["kind"] == "lesson"]
         assert expected and len(declared) == len(expected) and set(declared) == expected
         return len(declared) // 2
+    # Project workbooks contain several named activities. Count each complete teaching page once,
+    # and discover it independently from the published project chooser.
+    if manifest_name == "first-projects.json":
+        from html.parser import HTMLParser
+
+        class ProjectLinks(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.paths = set()
+
+            def handle_starttag(self, tag, attrs):
+                href = dict(attrs).get("href", "")
+                if tag == "a" and "#" not in href and (href.startswith("projects/") or href.endswith("/begin-here.html")):
+                    self.paths.add("content/courses/" + href)
+
+        chooser = ProjectLinks()
+        chooser.feed((ROOT / "content/courses/first-projects.html").read_text(encoding="utf-8"))
+        manifest = json.loads((ROOT / "learning-packs" / manifest_name).read_text(encoding="utf-8"))
+        lessons = [row["path"] for row in manifest["resources"] if row["kind"] == "lesson"]
+        assert chooser.paths and len(lessons) == len(chooser.paths) and set(lessons) == chooser.paths
+        return len(lessons)
     # The cross-course pack collects checked activity guides from the practice
     # directory. Ordinary packs use the ordered lesson list in their course manifest.
     if manifest_name == "course-practice-catalogue.json":

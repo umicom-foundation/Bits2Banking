@@ -34,3 +34,7 @@ The process writes a correct number and then an extra debug line to stdout. Shou
 This boundary does not provide a payment protocol, credentials, persistent audit, process-tree containment or a high-throughput server. It teaches ownership and reuse. Calypso integration is a separate step: use the documented Java SDK to obtain approved fields, validate their currency and units, then connect the mapped values to this service. A successful offline calculation does not qualify the vendor read or business mapping.
 
 [Course contents](index.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../../courses/introduction-to-treasury-management-systems/index.html)

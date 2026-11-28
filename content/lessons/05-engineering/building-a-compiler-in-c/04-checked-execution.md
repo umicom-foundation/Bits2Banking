@@ -50,3 +50,7 @@ Open `umicom-c/src/vm.c` in your Umicom source collection. Read the named functi
 [Previous: Give expressions an unambiguous meaning](03-expression-order.md)
 
 [Next: Store a program as portable bytes](05-portable-bytecode.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Compiler in C](index.md)

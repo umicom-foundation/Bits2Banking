@@ -49,3 +49,7 @@ The base state, authorised data, execution assumptions and held-out quality/econ
 [Previous](054-use-merkle-inclusion-for-batch-evidence.md) | [Next](056-compare-proof-of-stake-with-data-quality-governance.md) | [Course route](../../courses/distributed-learning/ledger-coordination-and-evidence.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

@@ -56,3 +56,7 @@ Draw five boxes labelled **Front Office**, **Middle Office**, **Back Office**, *
 A sensible answer mentions the chance of mistakes, unauthorised actions and undetected fraud, not merely the number of staff involved.
 
 *Reading connection: the **Calypso Training Presentation**, pages 2–5, and **Calypso and TMS Training Manual**, Chapter 7.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

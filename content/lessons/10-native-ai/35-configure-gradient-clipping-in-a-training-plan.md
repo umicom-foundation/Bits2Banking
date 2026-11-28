@@ -84,3 +84,7 @@ The actual training remains inside Umicom Framework, so a native CLI, Umicom LLM
 Create two reviewed plan files that differ only in `maximum_gradient_norm` (for example `1.0` and `0.5`). Predict the difference in clipping frequency using hypothetical gradient norms `0.4`, `0.8` and `2.0`. Then explain why a change in the *reported training loss* does not by itself prove better generalisation.
 
 **Remember:** a clipping threshold is an optimisation policy, not a measure of model accuracy. Held-out evaluation and repeatable comparisons are still required.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

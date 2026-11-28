@@ -88,3 +88,7 @@ If you get `Unexpected duration total`, add the original values by hand and chec
 - [Java arrays and methods](https://dev.java/learn/language/constructs/)
 
 [Previous · Add values in a loop](12-add-values-in-a-loop.md) · [Next · Separate a record and its writer](14-separate-a-record-and-its-writer.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Java](index.md)

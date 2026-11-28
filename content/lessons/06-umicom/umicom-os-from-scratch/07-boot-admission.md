@@ -47,3 +47,7 @@ This policy is specific to minimal PID1 startup. Independent recovery must remai
 [Previous: Separate a check from a release claim](06-read-qualification-evidence.md)
 
 [Next: Verify the guest environment](08-guest-environment.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom OS from Scratch](index.md)

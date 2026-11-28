@@ -92,3 +92,7 @@ The benchmark JSON from Lesson 30 may identify a model checkpoint with SHA-256. 
 - McAfee file-dispute review: https://www.mcafee.com/support/s/article/000001921?id=35533&language=en_US
 
 **Next:** Return to the [course map](../../courses/llm-from-scratch/course-map.html) or review the earlier [training evidence lesson](30-export-and-review-benchmark-evidence.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

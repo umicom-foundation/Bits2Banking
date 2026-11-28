@@ -58,3 +58,7 @@ A fictional supplier requests **EUR 45,000**. Assume, just for the exercise, tha
 The next chapter follows our FX forward after it has been entered into a financial system. We will see why “trade saved” is not the end of the story.
 
 *Reading connection: **Calypso Development and TMS Practical Refresher**, foreign-exchange chapter; **Calypso and TMS Training Manual**, Chapter 6.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

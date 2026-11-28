@@ -77,3 +77,7 @@ Build the registered test executables before invoking CTest. `Not Run` means the
 **Key point:** An optimisation report should specify what was compared, what was verified, what was measured and what remains unknown.
 
 **Next:** [Reuse the cache while a token prefix grows](69-reuse-kv-cache-within-a-growing-prefix.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

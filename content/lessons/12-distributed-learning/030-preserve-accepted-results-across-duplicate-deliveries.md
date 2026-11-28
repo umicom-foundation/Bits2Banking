@@ -65,3 +65,7 @@ Sketch a negative test, a relevant resource or memory bound, and a realistic exp
 [Lesson 29](029-read-a-worker-response-across-an-address-space-boundary.md) · [Lesson 31](031-distinguish-decoding-from-byzantine-resilience.md) · [HTML study route](../../courses/distributed-learning/worker-messaging-and-replay.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

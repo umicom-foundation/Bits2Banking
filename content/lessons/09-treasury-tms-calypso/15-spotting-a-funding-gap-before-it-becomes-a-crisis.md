@@ -83,3 +83,7 @@ The TMS must also distinguish an **expected facility drawdown** from cash that h
 **C:** Record the actual loan drawdown date as an inflow and the repayment date as an outflow. Check the interest/fees, contractual terms, approvals and what happens if the expected customer money does not arrive.
 
 **Next:** Treasury often deals with cash in more than one currency. We will return to the foreign-exchange forward from Chapter 8 and learn how an FX swap creates **two sets** of cash movements on different dates.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

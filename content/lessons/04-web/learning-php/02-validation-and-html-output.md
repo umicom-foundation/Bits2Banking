@@ -53,3 +53,7 @@ Answer: browser rules guide entry, server rules enforce acceptance for arbitrary
 
 <!-- Course metadata owns the reading order; retain the existing lesson and add its missing continuation. -->
 [Previous lesson](01-requests-and-task-input.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning PHP](index.md)

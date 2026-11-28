@@ -108,9 +108,13 @@ Do not use version branches to hide accidental API differences without tests. Ke
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd -unittest -g conditional_wire.d -of=conditional_wire.exe
-.\conditional_wire.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\conditional_wire.exe
+.\conditional_wire.exe --DRT-testmode=run-main
 dmd -unittest -g -debug=TraceEncoding conditional_wire.d -of=conditional_wire_trace.exe
-.\conditional_wire_trace.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\conditional_wire_trace.exe
+.\conditional_wire_trace.exe --DRT-testmode=run-main
 ~~~
 
 The commands use DMD’s option spelling. LDC and GDC also compile D but have different driver options; use the chosen compiler’s documented equivalents rather than assuming every switch is interchangeable. Record the compiler version and target when comparing results. Platform branching is a source feature, not a claim that all compilers or targets were tested.

@@ -1,0 +1,204 @@
+"""Umicom Bits2Banking
+File: tests/test_course_directory.py
+
+PURPOSE:
+Verify that course discovery keeps the reading order, older course homes and
+direct activity links available on a static site.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+"""
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+from urllib.parse import urlsplit
+
+COURSES = Path(__file__).resolve().parents[1] / "content" / "courses"
+
+
+class CoursePage(HTMLParser):
+    """Read active links only, preserving their order inside a course section."""
+
+    def __init__(self, source):
+        super().__init__()
+        self.links = []
+        self.ids = set()
+        self.sections = {}
+        self.section = None
+        self.feed(source.read_text(encoding="utf-8"))
+        self.close()
+
+    def handle_starttag(self, tag, attributes):
+        values = dict(attributes)
+        if "id" in values:
+            self.ids.add(values["id"])
+        if tag == "section":
+            self.section = values.get("aria-labelledby")
+            if self.section:
+                self.sections[self.section] = []
+        if tag == "a" and "href" in values:
+            self.links.append(values["href"])
+            if self.section:
+                self.sections[self.section].append(values["href"])
+
+    def handle_endtag(self, tag):
+        if tag == "section":
+            self.section = None
+
+
+def test_subject_directory_includes_every_course_and_preserves_lesson_order():
+    directory = CoursePage(COURSES / "subject-directory.html")
+    homes = {index.parent.name for index in COURSES.glob("*/index.html")}
+    assert {p.split("/")[0] for p in directory.links if not p.startswith(".") and p.count("/") == 1 and p.endswith("/index.html")} == homes
+    lists = {}
+    for link in directory.links:
+        if not link.startswith("subject-lessons/"):
+            continue
+        url = urlsplit(link)
+        shelf = COURSES / url.path
+        page = lists.setdefault(shelf, None)
+        if page is None:
+            page = lists[shelf] = CoursePage(shelf)
+        assert url.fragment in page.ids
+        course = COURSES / url.fragment
+        declared = course / "course.json"
+        paths = [(shelf.parent / target).resolve() for target in page.sections[url.fragment]]
+        assert paths[0] == (course / "index.html").resolve()
+        if declared.is_file():
+            lessons = json.loads(declared.read_bytes())["lessons"]
+            assert paths[1:] == [(course / lesson["path"]).resolve() for lesson in lessons]
+        assert all(target.is_file() for target in paths)
+    assert {course for page in lists.values() for course in page.sections} == homes
+
+
+def test_project_chooser_links_to_each_activity_and_its_answer():
+    chooser = CoursePage(COURSES / "first-projects.html")
+    projects = {link for link in chooser.links if link.startswith("projects/") and "#" not in link}
+    assert projects
+    for project in projects:
+        source = COURSES / project
+        workbook = CoursePage(source)
+        activities = {urlsplit(link).fragment for link in chooser.links if link.startswith(project + "#")}
+        assert activities and activities == set(workbook.sections)
+        assert activities <= workbook.ids
+        # An answer belongs to an activity even when all JavaScript is disabled.
+        # Prior editions hid the result behind a disclosure. Keep the former assertion
+        # here for context while checking that every new explanation is visible.
+        # assert source.read_text(encoding="utf-8").count("<summary>Check your result</summary>") == len(activities)
+        assert source.read_text(encoding="utf-8").count("<h3>What happens</h3>") == len(activities)
+
+
+def test_each_umicom_starter_reaches_its_full_course():
+    chooser = CoursePage(COURSES / "first-projects.html")
+    for name in ("umicom-c-keyword-reference", "umicom-development", "learning-gtk4"):
+        starter = name + "/begin-here.html"
+        assert starter in chooser.links
+        links = CoursePage(COURSES / starter).links
+        assert "index.html" in links
+        assert any(value.startswith("lessons/") for value in links)
+
+
+def test_java_lesson_keeps_its_declared_next_step_in_both_editions():
+    import os
+
+    # The source order crosses several generations of Java labs. Read the
+    # descriptor so a retained page number is never mistaken for lesson order.
+    directory = COURSES / "learning-java"
+    lessons = json.loads((directory / "course.json").read_bytes())["lessons"]
+    index = next(i for i, lesson in enumerate(lessons) if lesson["path"].endswith("23-read-a-local-database-with-jdbc.html"))
+    here, following = lessons[index:index + 2]
+    for key in ("path", "manuscript"):
+        page = (directory / here[key]).resolve()
+        destination = (directory / following[key]).resolve()
+        relative = Path(os.path.relpath(destination, page.parent)).as_posix()
+        if key == "path":
+            assert relative in CoursePage(page).links
+        else:
+            text = page.read_text(encoding="utf-8")
+            assert "](" + relative + ")" in text
+
+
+def test_practice_extensions_link_to_a_specific_lesson_in_both_editions():
+    import re
+
+    # Each worked change shows its outcome inline. Its
+    # full-library link should lead to a real lesson, including in the written edition.
+    folder = COURSES.parent / "lessons/00-getting-started/first-projects"
+    total = 0
+    for workbook in (COURSES / "projects").glob("*.html"):
+        parser = CoursePage(workbook)
+        if not parser.sections:
+            continue
+        visible = workbook.read_text(encoding="utf-8")
+        manuscript = (folder / (workbook.stem + ".md")).read_text(encoding="utf-8")
+        # The earlier design kept the second solution closed. The reader now sees
+        # its explanation directly after the worked change.
+        # assert visible.count('<summary>Check this answer</summary>') == len(parser.sections)
+        assert visible.count('<h4>What changes</h4>') == len(parser.sections)
+        # assert manuscript.count("**Try one more.**") == len(parser.sections)
+        assert manuscript.count("**A second example.**") == len(parser.sections)
+        destinations = re.findall(r"In the full library, continue with \[.*?\]\(([^)]+)\)", manuscript)
+        assert len(destinations) == len(parser.sections)
+        assert all((folder / target).is_file() for target in destinations)
+        for links in parser.sections.values():
+            routes = [target for target in links if "/lessons/" in target]
+            assert len(routes) == 1
+            assert (workbook.parent / routes[0]).is_file()
+        total += len(parser.sections)
+    assert total >= 90
+
+
+def test_language_course_finder_indexes_each_destination_and_keeps_aliases_distinct():
+    """A learner can reach each full course, worked example and named project without a script."""
+    from urllib.parse import unquote
+
+    content = COURSES.parent
+    language_pages = content / "library" / "language-courses"
+    alpha_index = content / "library" / "course-index"
+    profiles = set(language_pages.glob("study-*.html"))
+    studies = set()
+    for page in language_pages.glob("read-*.html"):
+        studies.update((page, anchor) for anchor in CoursePage(page).ids if anchor.startswith("entry-"))
+    expected = {(path, "") for path in COURSES.glob("*/index.html")}
+    # The nested course outlines have their own manuscripts and must also appear by title.
+    expected.update((definition.parent / "index.html", "") for definition in COURSES.rglob("course.json"))
+    expected.update((path, "") for path in profiles)
+    expected.update(studies)
+
+    def catalog_links(page):
+        destinations = set()
+        for target in CoursePage(page).links:
+            url = urlsplit(target)
+            if url.scheme or not url.path:
+                continue
+            resolved = (page.parent / unquote(url.path)).resolve()
+            assert resolved.is_file(), target
+            item = (resolved, unquote(url.fragment))
+            if item in expected:
+                destinations.add(item)
+        return destinations
+
+    # Compare with the physical course homes and named project sections, so a future course
+    # omitted from either the alphabet or the filter is visible during normal site testing.
+    letters = list(alpha_index.glob("letter-*.html"))
+    assert set().union(*(catalog_links(page) for page in letters)) == expected
+    assert catalog_links(alpha_index / "find.html") == expected
+    by_name = {
+        "C": (language_pages / "study-c.html", ""),
+        "Ć": (language_pages / "read-c.html", "entry-cito"),
+        "C++": (language_pages / "study-cpp.html", ""),
+        "ΜC++": (language_pages / "read-0.html", "entry-micro-cpp"),
+    }
+    assert set(by_name.values()) <= expected
+    # A genuine spelling alias may also need a link under another initial.
+    assert (language_pages / "study-octave.html", "") in catalog_links(alpha_index / "letter-g.html")
+    for page in profiles:
+        assert {"first", "change", "implementation"} <= CoursePage(page).ids
+    for page in COURSES.glob("*/index.html"):
+        # The protected course pages use standalone HTML which also works when the file is opened offline.
+        # Earlier web-only route: assert any("library/course-index/index.md" in link for link in CoursePage(page).links)
+        assert any("library/course-index/find.html" in link for link in CoursePage(page).links)

@@ -88,3 +88,7 @@ Continue with [Umicom Kernel from Scratch](../../../courses/umicom-kernel-from-s
 [Continue: Trace a leaf function](04-trace-a-leaf-function.md)
 
 [Previous: Understand entry, return and program exit](02-entry-return-and-exit.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning RISC-V Assembly](index.md)

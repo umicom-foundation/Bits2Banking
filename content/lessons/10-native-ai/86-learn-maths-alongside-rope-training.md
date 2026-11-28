@@ -70,3 +70,7 @@ Memory is another independent dimension: a failed graph allocation must roll bac
 **Answers:** (1) Square `0.2` and `−0.3`, sum `0.13`, divide by two. (2) The result is `4`. (3) The chain rule requires the Jacobian transpose to move the upstream gradient back to original coordinates. (4) Numerical tests cover individual mathematical contracts; end-to-end models also need controlled data, training, checkpoints, inference tests and independently measured quality.
 
 **Next:** [Fine-tuning Transformer projections with reusable low-rank adapters](adapt-attention-and-feed-forward-projections.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

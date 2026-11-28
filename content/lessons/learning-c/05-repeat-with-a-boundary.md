@@ -112,3 +112,9 @@ int main(void)
     return 0;
 }
 ```
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning C: For beginners](index.md)
+
+[Course outline · Learning C](index.md)

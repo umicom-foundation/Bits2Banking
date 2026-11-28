@@ -96,7 +96,9 @@ Use the D installation from the first lesson. The -unittest option includes the 
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd -unittest -checkaction=context budget_invariant.d -of=budget_invariant.exe
-.\budget_invariant.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\budget_invariant.exe
+.\budget_invariant.exe --DRT-testmode=run-main
 ~~~
 
 

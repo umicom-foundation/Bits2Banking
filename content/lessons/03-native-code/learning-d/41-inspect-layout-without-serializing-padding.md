@@ -139,7 +139,9 @@ Run the compilation line first and stop on an error. -unittest includes the unit
 
 ~~~powershell
 dmd -unittest -checkaction=context -of=record_layout_d.exe record_layout.d
-& .\record_layout_d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & .\record_layout_d.exe
+& .\record_layout_d.exe --DRT-testmode=run-main
 $LASTEXITCODE
 ~~~
 

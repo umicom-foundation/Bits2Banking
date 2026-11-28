@@ -169,3 +169,7 @@ A causal model must also avoid looking across independent sequences batched toge
 5. Explain why checking only the first parameter before SGD would be inadequate for a multi-tensor model.
 
 **Evidence:** The supplied Batch 04 tests verify inference shapes, determinism, causal masking and training loss reduction. These tests do not prove usable English generation or specialist coding ability. Continue with [Lesson 14 — Held-Out Evaluation](14-held-out-evaluation-and-training-discipline.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

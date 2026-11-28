@@ -44,3 +44,7 @@ The reusable C23 implementation is owned by Umicom Framework. Its existing SHA-2
 - [Next lesson](070-measure-merkle-communication-cost-on-the-wan.md)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

@@ -52,3 +52,7 @@ The north readings are 12, 7 and 20. At a minimum of 10, the loop keeps 12 and 2
 A native Umicom report can keep the same two rules in C23 or Umicom C. The loop and the stream printout give you values to compare when verifying the new implementation.
 
 [Return to Learning Java](index.md) · [Test a local Java HTTP route](24-test-a-local-java-http-route.md) · [Java Stream API](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Read a method in bytecode](26-read-a-method-in-bytecode.md)

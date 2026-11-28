@@ -53,7 +53,9 @@ static assert(encodeFlag(false) == 0 &amp;&amp; encodeFlag(true) == 1);</code></
 <h2>Run these commands</h2>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd -unittest -g -of=boolean-wire-d.exe boolean_wire.d
-.\boolean-wire-d.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\boolean-wire-d.exe
+.\boolean-wire-d.exe --DRT-testmode=run-main</code></pre>
 <h2>Expected completion output</h2>
 <pre><code class="language-text">Umicom Boolean wire: all 256 bytes checked.
 Explicit encoding: false=0, true=1.</code></pre>

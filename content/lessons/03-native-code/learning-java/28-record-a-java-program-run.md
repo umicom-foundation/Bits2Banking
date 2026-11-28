@@ -39,3 +39,7 @@ Write down the program output and an event count. When you compare runs, keep th
 If `jfr` is missing, run `Get-Command java, javac, jfr` and check that your terminal finds all three tools from the intended JDK. If the recording file is missing, read Java's message and check that the output directory is writable. Recordings can contain machine and process details. For this exercise, keep the file on your own machine and share your written observation.
 
 [Previous lesson](27-read-the-modules-a-java-app-needs.md) · [Java course](index.md) · [JDK Flight Recorder reference](https://docs.oracle.com/en/java/javase/21/docs/specs/man/jfr.html)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Connect an implementation with ServiceLoader](29-connect-an-implementation-with-serviceloader.md)

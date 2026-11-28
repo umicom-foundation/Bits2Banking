@@ -96,7 +96,9 @@ These are commands for a learner to execute. They are not evidence that the exam
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd --version
 dmd -unittest -of=field_metadata.exe field_metadata.d
-.\field_metadata.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\field_metadata.exe
+.\field_metadata.exe --DRT-testmode=run-main
 ~~~
 
 1. Open PowerShell and change to the lab directory using the command below. Verify that field_metadata.d is present.

@@ -256,3 +256,7 @@ The next engineering questions are whether accumulation can be integrated
 into reviewed experiment plans without copying datasets, and how to manage
 optimizer states and longer training runs reproducibly. Every modification
 should continue using the Framework's authoritative model and tensor services.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

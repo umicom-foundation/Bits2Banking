@@ -213,3 +213,7 @@ Still missing: a complete decoder model with positional information, multiple st
 **Practical extension:** Run the demo twice and compare losses for reproducibility. Then change only the seed in a local copy, rebuild and record whether training still converges. Finally, reduce the learning rate and explain the change in training speed. Do not commit arbitrary parameter changes as a replacement for measured engineering evidence.
 
 Continue to **Lesson 13 — Transformer Logits, Loss and Backpropagation**, where we will make the complete decoder training flow explicit and prepare for a proper dataset pipeline.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

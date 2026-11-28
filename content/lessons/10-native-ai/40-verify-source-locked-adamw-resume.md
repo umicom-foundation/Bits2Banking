@@ -109,3 +109,7 @@ A final operational limitation remains: ordinary file publication does not make 
 **Answer:** No. The checks establish consistency of supplied inputs. Source approval, host security, and independent held-out evaluations remain necessary.
 
 **Next:** Extend the training evidence to independent, signed provenance once the native security and reproducibility tests are consistently passing.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

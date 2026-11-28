@@ -72,3 +72,7 @@ A useful regression covers record lengths of 127 and 129 bytes, corrupted digest
 3. Can valid metadata turn learned absolute-position weights into an already trained RoPE model? **No**; the numerical architecture would change.
 
 [Illustrated HTML lesson](../../courses/llm-from-scratch/lessons/78-write-and-verify-position-sidecars.html) · [Lesson 77: Model and policy identity](77-bind-positions-to-checkpoint-identity.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

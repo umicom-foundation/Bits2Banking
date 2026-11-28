@@ -32,8 +32,13 @@ from urllib.parse import quote, urlsplit
 import runpy
 ActiveMarkup = runpy.run_path(
     str(Path(__file__).with_name('active_markup.py')))['ActiveMarkup']
-native_pack_resources = runpy.run_path(
-    str(Path(__file__).with_name('publication_artifacts.py')))['native_pack_resources']
+# The earlier single-function lookup is retained here. Load the shared module
+# once so this hook can use its pack ownership rule and its complete-page writer.
+# native_pack_resources = runpy.run_path(
+#     str(Path(__file__).with_name('publication_artifacts.py')))['native_pack_resources']
+_publication = runpy.run_path(str(Path(__file__).with_name('publication_artifacts.py')))
+native_pack_resources = _publication['native_pack_resources']
+replace_rendered_page = _publication['replace_rendered_page']
 
 _ATTRIBUTE = re.compile(r'''\s+([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>\x60]+)))?''')
 _BRAND_IMAGES = frozenset({
@@ -412,6 +417,11 @@ class BrandPage(HTMLParser):
                 # Standalone pages retain the existing adaptive picture and
                 # their original header or main content anchor.
                 sources = ''
+                # Only a new standalone picture on a light header needs the CSS
+                # preference. Existing logos and Material articles already own their
+                # dark-mode choice. Explicit True/False from other callers is kept.
+                if self.adaptive is None and not self.header_dark:
+                    self.adaptive = uses_adaptive_theme(self.text, self.page, self.site)
                 if self.adaptive and not self.header_dark:
                     sources = '<source media="(prefers-color-scheme: dark)" srcset="' + escape(dark, quote=True) + '">'
                 mark = '<picture class="umicom-brand-mark">' + sources + '<img src="' + escape(dark if self.header_dark else light, quote=True) + '" width="180" alt="Umicom"></picture>\n'
@@ -542,6 +552,15 @@ def on_post_build(config):
         if page.resolve() in native_resources:
             continue
         old = page.read_text(encoding='utf-8')
-        new = BrandPage(old, page, site, uses_adaptive_theme(old, page, site)).result()
+        # Earlier releases inspected the stylesheets of every page before
+        # parsing its logo. Keep that call for review. The renderer now requests
+        # the same inspection only when it must choose a standalone picture.
+        if False:
+            new = BrandPage(old, page, site, uses_adaptive_theme(old, page, site)).result()
+        new = BrandPage(old, page, site, adaptive=None).result()
         if new != old:
-            page.write_text(new, encoding='utf-8', newline='\n')
+            # Direct writing could truncate the existing page on a full disk.
+            # Keep the former call for review. The shared writer finishes a
+            # sibling file before making the branded page visible.
+            # page.write_text(new, encoding='utf-8', newline='\n')
+            replace_rendered_page(page, new)

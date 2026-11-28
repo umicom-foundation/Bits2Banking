@@ -32,7 +32,10 @@ remaining: 3  0  0</code></pre>
 <p>At each position, remainingLessons validates the pair and subtracts completed from total. The new function composes an existing behavior; it does not introduce a second version of the rule.</p>
 <h2>3. Compile both modules</h2>
 <pre><code class="language-text">dmd -unittest -of=progress-checks progress.d batches.d</code></pre>
-<p>Run <code>./progress-checks.exe</code> in Windows PowerShell or <code>./progress-checks</code> in bash on Linux or macOS. Expected: all unit checks complete, then the existing main function prints Remaining lessons: 3.</p>
+<p><!-- The runtime defaults can stop after the checks. The command below requests the program output that the lesson describes.
+Run <code>./progress-checks.exe</code> in Windows PowerShell or <code>./progress-checks</code> in bash on Linux or macOS. Expected: all unit checks complete, then the existing main function prints Remaining lessons: 3.
+-->
+In PowerShell, enter <code>./progress-checks.exe --DRT-testmode=run-main</code>. In bash, enter <code>./progress-checks --DRT-testmode=run-main</code>. The runtime option tells D to enter the program after its unit checks pass. You should see <code>Remaining lessons: 3</code>.</p>
 <h2>Exercise and explanation</h2>
 <p>Add totals [10, 10] and completed [10, 0], expecting [0, 10]. Next supply lists with different lengths and expect an exception. The length check must happen before indexing either list.</p>
 <p>A module-not-found diagnostic usually means the compiler cannot locate progress.d. An assertion failure means the program ran and a prediction did not hold. Keep those two stages separate when troubleshooting.</p>

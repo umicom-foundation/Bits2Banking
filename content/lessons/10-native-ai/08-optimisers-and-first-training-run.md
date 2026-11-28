@@ -103,3 +103,7 @@ AdamW is a more sophisticated optimiser that keeps running estimates of gradient
 5. As an optional experiment, change the demo's learning rate to `0.1F`, rebuild, and compare the loss at epochs 50 and 350. Restore the original value after reviewing the output.
 
 **Next research milestone:** token embeddings, seeded initialisation, causal attention, higher-rank tensors and a real trainable transformer block—implemented only after the current tests remain green.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

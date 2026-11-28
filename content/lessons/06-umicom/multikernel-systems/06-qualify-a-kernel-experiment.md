@@ -65,3 +65,7 @@ Keep the image hash, QEMU version, two UART observations and binary output toget
 As a final check, write one sentence each for Framework, OS and Kernel. Name who admits the work, who composes the supported profile and recovery route, and who enforces native resource access. Give each claim an observable test.
 
 [Next lesson on memory ownership](07-check-a-core-owned-memory-range.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Previous · Recover a domain without losing evidence](05-recover-a-domain-without-losing-evidence.md) · [Course outline · Multikernel systems and workload isolation](index.md)

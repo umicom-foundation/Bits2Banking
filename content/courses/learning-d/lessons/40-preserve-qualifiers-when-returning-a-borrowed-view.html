@@ -65,7 +65,9 @@ static assert(!__traits(compiles, readView[0] = 1));</code></pre>
 <h2>Run the source with the intended D compiler</h2>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd -unittest -checkaction=context -of=qualifier_preserving_views.exe qualifier_preserving_views.d
-&amp; .\qualifier_preserving_views.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; .\qualifier_preserving_views.exe
+&amp; .\qualifier_preserving_views.exe --DRT-testmode=run-main</code></pre>
 <ol><li>Open the native-language-boundary lab folder in your Bits2Banking checkout.</li><li>Check that dmd names the D compiler rather than an unrelated alias. Use your installed compiler’s version command to record its identity.</li><li>Build qualifier_preserving_views.d with unit tests and checks enabled.</li><li>Stop on a compile failure; do not run a retained executable from an earlier source version.</li><li>Run the newly built program. Compare both values and lengths with the expected output.</li></ol>
 <h2>Expected observations and empty views</h2>
 <p>The unit tests also pass a zero-length input with a very large requested size. Clamping returns an empty view; there is no first element to read. This is why bounds reasoning should begin with lengths and ranges rather than assuming a nonempty pointer. A length-zero success is a legitimate empty selection, not necessarily a null result or an error.</p>

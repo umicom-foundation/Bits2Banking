@@ -49,3 +49,7 @@ No. Peers perform validation after ordering; invalid transactions may remain rec
 [Previous](056-compare-proof-of-stake-with-data-quality-governance.md) | [Next](058-estimate-consensus-overhead-over-slow-wan-links.md) | [Course route](../../courses/distributed-learning/ledger-coordination-and-evidence.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

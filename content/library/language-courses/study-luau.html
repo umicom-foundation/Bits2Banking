@@ -1,0 +1,19 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-luau.html
+
+PURPOSE:
+Luau — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Luau — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>Luau — language course</h1><p><a href="subjects.md#scripts-shells-and-editing-text">Scripts, shells and editing text</a> · <a href="../course-index/letter-l.html#languages">Languages beginning with L</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Describe a function argument with a type</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Describe a function argument with a type</h2><pre><code>local function double(n: number): number
+    return n * 2
+end
+print(double(4))</code></pre><p>The two number annotations describe the argument and result. Calling double with 4 computes 8. Luau's type checker can use the annotations before execution.</p></section><section id="change"><h2>2. Change one detail</h2><p>Replace the call with double(2.5). A number can hold a fractional value and the result is 5.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Interpretation.</strong> The Luau VM interprets bytecode.</p><p><strong>Compilation.</strong> Luau has a bytecode compiler and an optional native code generator.</p><p><a href="https://luau.org/performance/">luau.org</a></p><h3>Using C or assembly</h3><ul><li>The embedding API runs compiled Luau bytecode. The compiler and VM are separate libraries. <a href="https://github.com/luau-lang/luau">github.com</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-moonscript.html">Compare a related language: MoonScript</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-lua.html">Previous: Lua</a> · <a href="study-make.html">Next: Make</a></nav></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

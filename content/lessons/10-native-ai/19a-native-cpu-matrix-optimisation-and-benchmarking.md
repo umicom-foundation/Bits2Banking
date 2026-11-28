@@ -245,3 +245,7 @@ rebuilds and memory use. Larger models will need explicit memory budgets and
 hardware qualification rather than only larger numeric constants.
 
 **Service to Many Leads to Greatness.**
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

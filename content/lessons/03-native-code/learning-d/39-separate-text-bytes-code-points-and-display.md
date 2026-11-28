@@ -129,7 +129,9 @@ Use the D compiler installation from the setup lesson. -unittest includes unitte
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd -unittest -checkaction=context -of=utf_text_units.exe utf_text_units.d
-& .\utf_text_units.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & .\utf_text_units.exe
+& .\utf_text_units.exe --DRT-testmode=run-main
 $LASTEXITCODE
 ~~~
 

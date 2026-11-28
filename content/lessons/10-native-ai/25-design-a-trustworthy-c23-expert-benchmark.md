@@ -73,3 +73,7 @@ Prepare a **benchmark plan**, not an executable service. Define five small origi
 You now have the language to discuss source provenance, tokenisation, causal windows, reproducible experiments, checkpoint recovery and trustworthy evaluation. The next stage is deeper work on training-data governance, scalable native compute and specialist task datasets. We should claim expertise only when independent benchmarks support it.
 
 **Service to Many Leads to Greatness.**
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -97,3 +97,7 @@ Later, you will see the same idea inside Calypso. A trade may create future cash
 **C:** Sales may be invoiced but not yet paid. Wages require available cash on their payment date, so the timing of receipts matters.
 
 **Before moving on:** You should be able to explain *opening balance*, *receipt*, *payment*, *closing balance*, *forecast*, *settled cash*, *liquidity* and *cash buffer* in your own words. If you can, you are ready to learn how deposits and loans change the cash ladder.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

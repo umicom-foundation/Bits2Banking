@@ -80,3 +80,7 @@ No. The approval described A. The service must stop when the current index ident
 ---
 
 [Read this lesson in HTML](../../../courses/introduction-to-version-control/lessons/02-review-and-record-a-change.html) · [Learning sequence](../../../start/learning-sequence.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Version Control](index.md)

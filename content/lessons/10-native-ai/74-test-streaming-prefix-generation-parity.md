@@ -88,3 +88,7 @@ Only report passing results after these compiled tests have actually executed on
 **Answer.** Present it as untrusted output; it does not execute it or treat it as authorisation for a code change.
 
 **Further study:** [Adapter checkpoints and model identity](adapter-checkpoints-and-model-identity.md) · [Finite-difference evidence](../11-maths-for-ai/12-finite-differences-and-floating-point.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -83,3 +83,7 @@ Connect this to [Learning C](../../../courses/learning-c/index.html): pointers n
 [Previous: Understand how the Kernel counts disk space](10-understanding-disk-space.md)
 
 [Next: Keep results separate from the memory they describe](12-ownership-and-cleanup.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

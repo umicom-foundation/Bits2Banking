@@ -116,3 +116,7 @@ The public function never writes a partial JSON document to its output buffer. A
 Every model must pass its own signature and evidence checks. The verifier accepts at most eight entries to bound work and output memory. One failing publication rejects the whole group; there is no partly successful release decision.
 
 **Conclusion:** A release containing multiple models should be approved as a complete collection, not inferred from the signature on just one file.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

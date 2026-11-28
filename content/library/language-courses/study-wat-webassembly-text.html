@@ -1,0 +1,18 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-wat-webassembly-text.html
+
+PURPOSE:
+WAT (WebAssembly text) — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WAT (WebAssembly text) — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>WAT (WebAssembly text) — language course</h1><p><a href="subjects.md#compilers-hardware-and-specialized-tools">Compilers, hardware and specialized tools</a> · <a href="../course-index/letter-w.html#languages">Languages beginning with W</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Build a module with one exported constant</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Build a module with one exported constant</h2><pre><code>(module
+  (func (export &quot;seats&quot;) (result i32)
+    i32.const 7))</code></pre><p>The parentheses give the module its text structure. seats is the name a host looks up. The function takes no input and leaves the integer 7 as its result.</p></section><section id="change"><h2>2. Change one detail</h2><p>Replace 7 with 9 and assemble the module again with wat2wasm. Calling the same export now returns 9.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Compilation.</strong> WABT's wat2wasm assembles WAT into a WebAssembly module; wasm2c can then emit C.</p><p><a href="https://github.com/WebAssembly/wabt">github.com</a></p><h3>Using C or assembly</h3><ul><li>Assemble WAT to a .wasm module with wat2wasm first, then use wasm2c. <a href="https://github.com/WebAssembly/wabt">github.com</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-wax.html">Compare a related language: Wax</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-visual-basic-net.html">Previous: Visual Basic .NET</a> · <a href="study-wax.html">Next: Wax</a></nav></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

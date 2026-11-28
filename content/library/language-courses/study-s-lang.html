@@ -1,0 +1,17 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-s-lang.html
+
+PURPOSE:
+S-Lang — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>S-Lang — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>S-Lang — language course</h1><p><a href="subjects.md#scripts-shells-and-editing-text">Scripts, shells and editing text</a> · <a href="../course-index/letter-s.html#languages">Languages beginning with S</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Print a count with a format string</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Print a count with a format string</h2><pre><code>variable seats = 5;
+vmessage(&quot;Seats: %d&quot;, seats);</code></pre><p>In slsh the variable holds an integer. vmessage formats the value into the decimal slot, displaying Seats: 5.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change seats to 7. The format requests the same representation and the line now reads Seats: 7.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Interpretation.</strong> slsh runs S-Lang scripts with the embeddable interpreter.</p><p><strong>Compilation.</strong> S-Lang can byte-compile a script with its byte_compile_file interface.</p><p><a href="https://www.jedsoft.org/slang/doc/pdf/slang.pdf">jedsoft.org — slang.pdf</a> · <a href="https://www.jedsoft.org/slang/doc/html/cslang-5.html">jedsoft.org — cslang-5.html</a></p><h3>Using C or assembly</h3><ul><li>The C interface loads files or evaluates S-Lang source strings inside an application. <a href="https://www.jedsoft.org/slang/doc/html/cslang-5.html">jedsoft.org</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-sed.html">Compare a related language: sed</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-rust.html">Previous: Rust</a> · <a href="study-sass-scss.html">Next: Sass / SCSS</a></nav></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

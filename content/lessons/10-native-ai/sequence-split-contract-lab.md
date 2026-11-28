@@ -56,3 +56,7 @@ Write six invented document IDs on paper, with two IDs representing copies of th
 If a test fails, inspect the contract and input counts before changing the expected result. Passing this test establishes partition properties, not model quality, data rights or freedom from contamination. Continue with [the first training experiment](first-training-run.md), or return to the [LLM course](index.md).
 
 [Next: Lab: measure a model without changing its checkpoint](checkpoint-observation-lab.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

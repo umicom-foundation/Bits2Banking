@@ -56,3 +56,7 @@ If Git reports that the folder is not a repository, check your location. Do not 
 ---
 
 [Read this lesson in HTML](../../../courses/introduction-to-version-control/lessons/01-files-snapshots-and-history.html) · [Learning sequence](../../../start/learning-sequence.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Version Control](index.md)

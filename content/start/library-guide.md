@@ -35,3 +35,5 @@ Open Guided Learning or the local learning catalogue. A packaged content module 
 The native reader displays supported structured text and local links. Use the browser edition for full HTML presentation. Keep your exercises in a folder you choose. Opening a lesson does not run its code, install a compiler or change a project.
 
 If a course is absent from the native catalogue, use its browser or Markdown version. If a checksum fails, obtain a consistent pack; do not bypass its file checks. See the [content authoring guide](../contributing/learning-sources.md) when maintaining a course.
+
+[More lessons and guides](reading-lists/index.md) includes earlier course editions, engineering and systems lessons, and scripts for teaching a class.

@@ -41,3 +41,7 @@ A practical C23 rule remains simple: **treat the model's output as an unverified
 Run the dataset inspection example. Confirm that three files appear, with two in `train` and one in `eval`. Then deliberately create a separate manifest that lists the same relative filename twice. Observe the nonzero failure result. Restore the original manifest; the learning fixtures should remain unmodified.
 
 Next, read the public contract at `framework/include/umicom/ai/training/dataset_manifest.h`. Identify who owns the returned dataset, what capacities mean, when output buffers remain untouched and how the train/evaluation partition is selected.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

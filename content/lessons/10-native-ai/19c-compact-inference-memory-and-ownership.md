@@ -164,3 +164,7 @@ correctness. Future topics include compact per-operation staging, explicit
 allocation budgets, precision trade-offs and larger-model capacity planning.
 All reusable implementation belongs in Umicom Framework; lessons teach the
 existing implementation instead of duplicating it inside Bits2Banking.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

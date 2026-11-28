@@ -110,3 +110,7 @@ internal name solves the collision without replacing the Windows function.
 
 Lesson 54 builds the signed native laboratory on Windows, runs its regression
 tests, and distinguishes a successful configure from a successful release.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

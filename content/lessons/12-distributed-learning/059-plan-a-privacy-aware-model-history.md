@@ -49,3 +49,7 @@ No. Use governed off-chain storage; publish minimal commitments only where legal
 [Previous](058-estimate-consensus-overhead-over-slow-wan-links.md) | [Next](060-design-an-end-to-end-independently-verified-research-lab.md) | [Course route](../../courses/distributed-learning/ledger-coordination-and-evidence.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

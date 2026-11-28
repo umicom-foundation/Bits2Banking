@@ -73,3 +73,7 @@ The test names and executable targets belong to Umicom Framework. This course su
 </details>
 
 **Companion reading:** [Illustrated Lesson 64](../../courses/llm-from-scratch/lessons/64-test-cached-generation-parity-and-memory.html) · [Previous: Cache Semantics](63-qualify-kv-cached-nucleus-generation.md) · [Next: Pull-Based Sessions](65-stream-native-llm-tokens-one-at-a-time.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

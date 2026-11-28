@@ -57,3 +57,7 @@ Open `umicom-c/src/lexer.c` in your Umicom source collection. Read the named fun
 [Previous: From source text to a result](01-source-and-execution.md)
 
 [Next: Give expressions an unambiguous meaning](03-expression-order.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Compiler in C](index.md)

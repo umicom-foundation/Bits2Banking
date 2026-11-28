@@ -57,3 +57,7 @@ The small experiments in this course do not establish a deployed blockchain, sec
 - [Complete study route](../../courses/distributed-learning/anchored-contributions-and-governance.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

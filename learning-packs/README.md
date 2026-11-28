@@ -103,8 +103,15 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Java SE 25 keyword reference | `learning-packs/java-keyword-reference.json` | 7 |
 -->
 
+<!-- Previous Java course count retained for review.
+| Learning Java | `learning-packs/learning-java.json` | 48 |
+-->
+
 | Course or collection | Manifest path | Lessons or exercises |
 | --- | --- | --- |
+| Programming languages and the alphabetical course finder | `learning-packs/language-course-finder.json` | 155 |
+| Language introductions, subject tutorials and project user guides | `learning-packs/library-guides.json` | 200 |
+| First projects in computing | `learning-packs/first-projects.json` | 15 |
 | Building a Compiler in C | `learning-packs/building-a-compiler-in-c.json` | 128 |
 | Building a Compiler in C — continuation | `learning-packs/building-a-compiler-in-c-continuation.json` | 6 |
 | Building a Text Editor in C | `learning-packs/building-a-text-editor.json` | 14 |
@@ -155,7 +162,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning HDL and VHDL | `learning-packs/learning-hdl-vhdl.json` | 50 |
 | Learning HTML | `learning-packs/learning-html.json` | 16 |
 | Learning iPhone Development | `learning-packs/learning-iphone-development.json` | 18 |
-| Learning Java | `learning-packs/learning-java.json` | 48 |
+| Learning Java | `learning-packs/learning-java.json` | 52 |
 | Web development and web servers | `learning-packs/learning-web-servers.json` | 22 |
 | Learning JavaScript | `learning-packs/learning-javascript.json` | 10 |
 | Learning Kotlin | `learning-packs/learning-kotlin.json` | 12 |

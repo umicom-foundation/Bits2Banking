@@ -114,3 +114,7 @@ Check the current folder and file name first. Save the data as UTF-8. A line con
 - [Java file API and UTF-8 reader](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/nio/file/Files.html)
 
 [Previous · Group deliveries with collections](15-group-deliveries-with-collections.md) · [Next · Test and debug a boundary](17-test-and-debug-a-boundary.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Java](index.md)

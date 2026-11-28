@@ -70,3 +70,7 @@ Both capabilities illustrate the same design principle: add small, validated gra
 4. Why must a caller run `Backward` again after `TapeRollback` invalidates gradient readiness?
 
 **Next:** [Lesson 86 — Mathematics behind the rotary training tests](86-learn-maths-alongside-rope-training.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -49,3 +49,7 @@ No. Permission is scoped to source, purpose, time and policy; recheck on each as
 [Previous](052-distinguish-append-only-integrity-from-finality.md) | [Next](054-use-merkle-inclusion-for-batch-evidence.md) | [Course route](../../courses/distributed-learning/ledger-coordination-and-evidence.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

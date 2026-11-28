@@ -64,4 +64,4 @@ Read [Report a task failure](../../../courses/learning-java/lessons/34-report-a-
 - [Java 21 Future API for waits and cancellation](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/Future.html)
 - [Java 21 Executors API for virtual threads](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/Executors.html)
 
-[Previous lesson](47-load-defaults-from-a-jar.md) · [Java course](index.md) · [Browser edition](../../../courses/learning-java/lessons/48-set-a-deadline-for-a-virtual-thread-task.html)
+[Previous lesson](47-load-defaults-from-a-jar.md) · [Java course](index.md) · [Browser edition](../../../courses/learning-java/lessons/48-set-a-deadline-for-a-virtual-thread-task.html) · [Next lesson](49-record-report-decisions-with-jfr.md)

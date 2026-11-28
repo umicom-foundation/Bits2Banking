@@ -115,3 +115,7 @@ No. It only proves agreement with one reviewed byte sequence. Correct compilatio
 ## What comes next
 
 Lesson 27 explains how to interpret the exact-match, positional and prefix scores without inflating them into claims of programming ability.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

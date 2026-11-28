@@ -165,3 +165,7 @@ They do not substitute for a complete Windows application build.
 that an Ed25519 signature existed at that earlier date?  
 **Answer:** No. The supplied timestamp selects a policy state to evaluate; it
 is not independent evidence of when the signature was created.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

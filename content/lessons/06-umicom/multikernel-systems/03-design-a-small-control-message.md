@@ -48,3 +48,7 @@ ctest --test-dir build/multikernel-message --output-on-failure --no-tests=error
 If CMake cannot find a suitable compiler, put its tools on `PATH` or choose it with `-DCMAKE_C_COMPILER=<path>`. Reconfigure into a new folder after changing compilers. If a length case fails, compare the field with the bytes actually supplied before looking at the payload.
 
 For production source reading, compare the structure of this exercise with the existing bounded Framework envelope. It has its own field definitions and stream boundary rules. [Framework envelope format](https://github.com/umicom-foundation/umicom-framework/blob/main/docs/INTEGRATION_ENVELOPE_WIRE_FORMAT.md) · <!-- Earlier course-relative source link retained for review. [Original C23 lab](../../../labs/native/multikernel-message/main.c) -->[Original C23 lab](https://github.com/umicom-foundation/Bits2Banking/blob/main/content/labs/native/multikernel-message/main.c)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Previous · Tell startup from readiness](02-tell-startup-from-readiness.md) · [Next · Track buffer ownership](04-track-buffer-ownership.md) · [Course outline · Multikernel systems and workload isolation](index.md)

@@ -37,3 +37,7 @@ Describe the difference between a synthetic unit-test fixture and an actual prod
 ## Companion formats
 - [Illustrated HTML course lesson](../../courses/llm-from-scratch/lessons/93-check-real-tape-evidence.html)
 - [Video narration and storyboard](../../videos/scripts/llm-from-scratch/93-check-real-tape-evidence.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

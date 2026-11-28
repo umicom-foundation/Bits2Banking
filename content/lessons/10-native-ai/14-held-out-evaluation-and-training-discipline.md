@@ -111,3 +111,7 @@ The split test checks reproducible permutations, one appearance of each original
 This lab has a fixed input context and hand-labelled token IDs. It does not yet stream arbitrary documents, support subword tokenisation, pad/mask variable-length sequences, use AdamW, or optimise GPU batches. The result is an inspectable CPU baseline for those future developments.
 
 Next: [Lesson 15 — Portable Checkpoints and Exact Resume](15-portable-checkpoints-and-recovery.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

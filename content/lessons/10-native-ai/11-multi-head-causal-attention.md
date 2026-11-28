@@ -134,3 +134,7 @@ The code currently implements conventional multi-head attention; it does not yet
 **Practical extension:** Replace the two-head configuration with one head in a local, isolated test. Record which outputs remain the same and which do not. Do not change the Framework implementation just to make a poorly specified test pass.
 
 Continue with **[Lesson 12 — Build a Complete Transformer Block](12-layer-normalisation-residuals-and-transformer-block.md)**.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

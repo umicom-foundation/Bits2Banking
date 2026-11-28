@@ -77,7 +77,11 @@ ref lets the function access the caller's existing EnvelopeInfo. The code leaves
 
 ~~~d
 const sentinel = EnvelopeInfo(99, 77, 66);
-auto result = sentinel;
+// Keep the sentinel read-only for comparison. The inspector needs a writable
+// copy because it publishes a new result only after all its checks succeed.
+// The former declaration inferred the read-only type of the sentinel.
+// auto result = sentinel;
+EnvelopeInfo result = sentinel;
 assert(!inspectEnvelope(truncatedBytes, result));
 assert(result == sentinel);
 ~~~
@@ -144,7 +148,9 @@ The narrowing cast to ushort occurs only after count is known to be at most 256.
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd --version
 dmd -unittest -g -checkaction=context inspect_umc_header.d -of=inspect_umc_header.exe
-& ".\inspect_umc_header.exe"
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & ".\inspect_umc_header.exe"
+& ".\inspect_umc_header.exe" --DRT-testmode=run-main
 ~~~
 
 The expected summary reports profile 1, two instructions and 26 bytes. The unittest block runs before main in this normal D program when -unittest is enabled. A build without that option does not execute those tests. A printed summary is therefore not equivalent to recorded unit-test qualification. These commands remain unexecuted in the current authoring environment.

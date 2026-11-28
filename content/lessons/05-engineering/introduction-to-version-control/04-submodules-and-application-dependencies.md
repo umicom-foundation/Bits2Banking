@@ -131,3 +131,7 @@ Read the [Git submodule reference](https://git-scm.com/docs/git-submodule) for t
 [Read this lesson in HTML](../../../courses/introduction-to-version-control/lessons/04-submodules-and-application-dependencies.html) · [Learning sequence](../../../start/learning-sequence.md)
 
 [Next: Read a parent pin and a child checkout](05-read-a-parent-pin-and-a-child-checkout.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Version Control](index.md)

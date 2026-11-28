@@ -170,3 +170,7 @@ It does **not** demonstrate generalisation, long-context language understanding,
 6. What independent tests would be required before claiming the model generalises to unseen sentences?
 
 **Next research milestone:** implement residual paths, normalisation, feed-forward sublayers and multiple attention heads, followed by controlled training/evaluation splits and checkpoint persistence. We will describe those features as working only after their corresponding native tests pass.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

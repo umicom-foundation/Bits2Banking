@@ -68,7 +68,9 @@ Open PowerShell in the native-language-boundary laboratory directory. Use an ins
 
 ~~~powershell
 dmd -unittest -g -of=explicit-job-states-d.exe explicit_job_states.d
-& .\explicit-job-states-d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & .\explicit-job-states-d.exe
+& .\explicit-job-states-d.exe --DRT-testmode=run-main
 ~~~
 
 1. Predict the four numbered labels before running.

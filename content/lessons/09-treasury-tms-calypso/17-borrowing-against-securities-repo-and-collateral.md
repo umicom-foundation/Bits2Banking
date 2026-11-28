@@ -87,3 +87,7 @@ Calypso and other front-to-back platforms can support repo and collateral workfl
 **C:** No. Check the actual securities transfer, settlement instructions, custodian or depository confirmations, matching status and any outstanding exceptions. Keep the cash and securities movements distinct.
 
 **Next:** we will bring deposits, FX and repo back to the central idea of this course: a financial agreement passes through people, controls and systems before its obligations are complete.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

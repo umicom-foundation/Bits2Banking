@@ -46,3 +46,7 @@ Exercise: change only the second amount on paper to 24.10. Which total changes a
 [Read this lesson in HTML](../../../courses/learning-java/lessons/01-records-and-a-journal.html) · [Learning sequence](../../../start/learning-sequence.md)
 
 [Next: Decimal values and checks](02-decimal-values-and-checks.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Previous · Read a live heap snapshot](52-read-a-live-heap-snapshot.md) · [Course outline · Learning Java](index.md)

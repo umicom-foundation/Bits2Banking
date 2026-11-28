@@ -114,7 +114,9 @@ Create the build folder if needed, run one command at a time and stop on failure
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Bits2Banking"
 dmd -unittest -of=build/rounding-policy-d.exe labs/languages/native-language-boundary/rounding_policy.d
-& ".\build\rounding-policy-d.exe"
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & ".\build\rounding-policy-d.exe"
+& ".\build\rounding-policy-d.exe" --DRT-testmode=run-main
 ~~~
 
 

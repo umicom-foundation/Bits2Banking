@@ -42,12 +42,16 @@ assert(remainingLessons(4, 4) == 0);
 <h2 id="enable-tests-when-compiling">3. Enable tests when compiling</h2>
 <p>PowerShell:</p>
 <pre><code class="language-powershell">dmd -unittest -g progress.d -of=progress.exe
-.\progress.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\progress.exe
+.\progress.exe --DRT-testmode=run-main
 $LASTEXITCODE
 </code></pre>
 <p>Bash:</p>
 <pre><code class="language-bash">dmd -unittest -g progress.d -of=progress
-./progress
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: ./progress
+./progress --DRT-testmode=run-main
 echo $?
 </code></pre>
 <p>Run each next command only if the previous one succeeded. <code>-unittest</code> includes the test block. The runtime executes it before <code>main</code>. After successful checks, application output includes <code>Remaining lessons: 3</code>. The runtime may also print a unit-test summary. A normal result should have completion code zero. Keep assertions enabled for this exercise; do not add <code>-release</code>.</p>

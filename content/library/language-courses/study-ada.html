@@ -1,0 +1,20 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-ada.html
+
+PURPOSE:
+Ada — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ada — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>Ada — language course</h1><p><a href="subjects.md#systems-devices-and-native-software">Systems, devices and native software</a> · <a href="../course-index/letter-a.html#languages">Languages beginning with A</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Read a range in a loop</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Read a range in a loop</h2><pre><code>Total : Integer := 0;
+-- Inside the statement part of the procedure:
+for Seat in 1 .. 3 loop
+   Total := Total + Seat;
+end loop;</code></pre><p>Place the declaration before begin and the loop after it. The range includes 1 and 3. Total takes the values 1, 3 and 6.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change the upper bound to 4. One extra trip around the loop adds 4, leaving 10.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Interpretation.</strong> HAC interprets VM instructions for its Ada subset.</p><p><strong>Compilation.</strong> GNAT generates native code.</p><p><a href="https://github.com/zertovitch/hac">github.com</a> · <a href="https://gcc.gnu.org/onlinedocs/gnat_ugn/">gcc.gnu.org</a></p><h3>Using C or assembly</h3><ul><li>Export a procedure with Convention C and use a matching C declaration; arrange Ada runtime initialization. <a href="https://gcc.gnu.org/onlinedocs/gnat_ugn/Interfacing-to-C.html">gcc.gnu.org</a></li><li>GNAT uses GCC's -S option for target assembly. <a href="https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html">gcc.gnu.org</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-alumina.html">Compare a related language: Alumina</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-actionscript.html">Previous: ActionScript</a> · <a href="study-algol-60.html">Next: ALGOL 60</a></nav></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

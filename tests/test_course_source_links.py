@@ -45,6 +45,29 @@ class CoursePublicationLinks(unittest.TestCase):
     def rewrite(self, text):
         return LINKS.CourseLinks(text, self.source, self.output, self.documents).result()
 
+    def test_reading_notes_keep_the_original_title_and_complete_manuscript(self):
+        # Readers can open the wrapper directly or use its separate published URL.
+        docs = ROOT / "content"
+        for folder in ("community/examples/notes-word-count", "courses/llm-from-scratch",
+                       "courses/maths-for-ai", "labs"):
+            with self.subTest(folder=folder):
+                source = docs / folder / "reading-notes.md"
+                wrapper = source.read_text(encoding="utf-8-sig")
+                original = source.with_name("README.md").read_text(encoding="utf-8-sig")
+                title = next(line for line in original.splitlines() if line.startswith("# "))
+                self.assertIn(title, wrapper.splitlines())
+                page = SimpleNamespace(file=SimpleNamespace(abs_src_path=str(source)))
+                rendered = LINKS.on_page_markdown(wrapper, page, {"docs_dir": str(docs)}, ())
+                self.assertIn(original, rendered)
+                self.assertEqual(rendered.splitlines().count(title), 1)
+
+    def test_reading_note_marker_stays_literal_outside_its_four_pages(self):
+        # An example using the marker should never include an adjacent manuscript.
+        example = "<!-- umicom-reading-note-source -->\n# Example"
+        page = SimpleNamespace(file=SimpleNamespace(abs_src_path=str(self.manuscript)))
+        self.assertEqual(LINKS.on_page_markdown(example, page, {"docs_dir": str(self.docs)}, ()),
+                         example)
+
     def test_known_manuscript_and_escaped_query(self):
         text = '<a class="read" href="../../lessons/learning-c/index.md?x=1&amp;y=2#exercise">Read</a>'
         self.assertEqual(self.rewrite(text), text.replace('index.md?', 'index.html?'))
@@ -94,6 +117,25 @@ class CoursePublicationLinks(unittest.TestCase):
         self.assertIn('index.html', self.output.read_text())
         self.assertEqual(text, self.source.read_text())
 
+    def test_standalone_library_pages_publish_their_offline_manuscript_links(self):
+        # A link from either directory must resolve after publishing and still open the manuscript in the source tree.
+        config = {'site_dir': str(self.site), 'docs_dir': str(self.docs)}
+        manuscript = SimpleNamespace(src_uri='lessons/learning-c/index.md', abs_src_path=str(self.manuscript),
+                                     abs_dest_path=str(self.page), is_documentation_page=lambda: True)
+        for category in ('language-courses', 'course-index'):
+            with self.subTest(category=category):
+                route = f'library/{category}/study.html'
+                source, output = self.docs / route, self.site / route
+                anchor = '<a href="../../lessons/learning-c/index.md#exercise">Open lesson</a>'
+                for file in (source, output):
+                    file.parent.mkdir(parents=True, exist_ok=True)
+                    file.write_text(anchor, encoding='utf-8')
+                course = SimpleNamespace(src_uri=route, abs_src_path=str(source), abs_dest_path=str(output),
+                                         is_documentation_page=lambda: False)
+                LINKS.on_files([course, manuscript], config)
+                LINKS.on_post_build(config)
+                self.assertEqual(output.read_text(encoding='utf-8'), anchor.replace('index.md', 'index.html'))
+                self.assertEqual(source.read_text(encoding='utf-8'), anchor)
     def test_missing_generated_document_is_not_invented(self):
         self.page.unlink()
         text = '<a href="../../lessons/learning-c/index.md">Read</a>'

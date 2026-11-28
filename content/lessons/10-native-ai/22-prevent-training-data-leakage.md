@@ -71,3 +71,7 @@ A training file called `transfer.c` contains almost the same function as a held-
 <details><summary>Reveal the answer</summary><p>No. The inputs are near-duplicates. The model could reproduce familiar source structure and appear to generalise. Review and replace the held-out example with genuinely independent permitted material.</p></details>
 
 **Next:** construct a reproducible, reviewed training plan.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

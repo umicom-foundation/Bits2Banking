@@ -56,7 +56,9 @@ static assert(!__traits(compiles, FlagSet(1) + FlagSet(2)));</code></pre>
 <p>These commands use DMD from the earlier setup lesson. The source has not been compiled in the current mirror environment. Run each line separately in PowerShell and stop on an error. The -unittest option includes the unittest block; main also calls the exercise so its checks remain part of the ordinary run.</p>
 <pre><code class="language-powershell">Set-Location C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary
 dmd -unittest -checkaction=context flag_operators.d -of=flag_operators.exe
-.\flag_operators.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\flag_operators.exe
+.\flag_operators.exe --DRT-testmode=run-main</code></pre>
 <h2>Expected output and diagnostics</h2>
 <pre><code class="language-text">Umicom D flags: union 5, intersection 1, repeated flag 1.
 Unknown input refused; reflection does not grant permission.</code></pre>

@@ -102,7 +102,9 @@ An ordinary integer parameter receives a computed value. A lazy parameter can de
 ~~~powershell
 dmd --version
 dmd -unittest -g -of=conditional_selection-d.exe conditional_selection.d
-.\conditional_selection-d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\conditional_selection-d.exe
+.\conditional_selection-d.exe --DRT-testmode=run-main
 $LASTEXITCODE
 ~~~
 

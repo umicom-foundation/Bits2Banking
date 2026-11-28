@@ -229,3 +229,7 @@ suitable for safety-critical production use.
 `framework/include/umicom/ai/training/capacity_plan.h`,
 `framework/include/umicom/ai/training/tape.h`, and
 `framework/learning/native-llm/TRAINING_MEMORY.md`.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

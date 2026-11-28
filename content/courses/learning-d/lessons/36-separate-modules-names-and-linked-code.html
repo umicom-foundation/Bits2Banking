@@ -74,7 +74,9 @@ std.stdio.writeln(&quot;Bytes: &quot;, bytes);</code></pre>
 <p>From PowerShell, use the actual D compiler and provide every implementation file. The -I. option adds the current directory as an import search root. It is not recursive source discovery and does not by itself add every implementation object to the link. The explicit file list makes this exercise repeatable without relying on automatic imported-module compilation options. Run each command separately and stop on an error.</p>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd -unittest -checkaction=context -I. -of=module-client-d.exe module_client.d umicom_lessons/checked_product.d umicom_lessons/pixel_budget.d
-.\module-client-d.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\module-client-d.exe
+.\module-client-d.exe --DRT-testmode=run-main</code></pre>
 <h2>Read the expected result</h2>
 <p>The first result comes from 640 × 360 × 4. The client then asks for a zero-width image and for a byte count too large for uint. Both must refuse while keeping 71. Finally it calls the arithmetic owner directly with a zero operand, which succeeds with zero. This contrast explains why arithmetic and domain validation belong in separate layers. The main function performs these calls outside assert expressions so normal behavior does not disappear when assertions are disabled.</p>
 <pre><code class="language-text">640 x 360 RGBA bytes: 921600

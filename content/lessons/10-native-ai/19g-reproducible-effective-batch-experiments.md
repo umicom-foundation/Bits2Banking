@@ -228,3 +228,7 @@ seed, effective and microbatch sizes, model architecture and learning rate.
 **Engineering note:** This lesson prepares the native training infrastructure
 for longer, better-controlled experiments. It does not expand the elementary
 model's reasoning ability by itself.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

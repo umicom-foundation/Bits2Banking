@@ -44,3 +44,7 @@ Byte Pair Encoding compresses repeated byte sequences into vocabulary tokens and
 What is the token ID for byte 10? Why do we validate every decoded ID before modifying the output? Why must a checkpoint record which tokenizer created its training tokens? What is the difference between a byte and a Unicode character?
 
 **Next:** [Supplement 15B — Importing source files and generating training windows](15b-native-corpus-and-next-token-windows.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

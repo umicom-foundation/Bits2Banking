@@ -133,3 +133,7 @@ This experiment uses the existing tape and accumulation engine. Check the plan b
 5. How could a future training snapshot authenticate both the source dataset and the original schedule?
 
 **Next engineering objective:** a versioned, integrity-checked optimiser-state checkpoint with model and corpus provenance, followed by independent numerical comparisons for resumed AdamW training.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -87,3 +87,7 @@ Both norms are `sqrt(36 + 64) = 10`. Zero entries contribute nothing to the sum 
 ## Key distinctions
 
 A **gradient norm** measures the magnitude of a proposed optimisation direction. **Training loss** measures how poorly the model predicts its training examples. **Held-out evaluation** measures behaviour on separately selected examples. They answer different questions and should be recorded separately.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

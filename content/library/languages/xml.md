@@ -1,0 +1,37 @@
+<!--
+Umicom Bits2Banking
+File: content/library/languages/xml.md
+
+PURPOSE:
+Introduction to XML.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material.
+-->
+
+# Introduction to XML
+
+![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
+![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
+
+XML gives data named elements. Each opening tag has a matching closing tag unless the element is written in its empty form.
+
+## Follow the example
+
+1. Save this small record as booking.xml.
+
+```text
+<booking><room>A</room><seats>4</seats></booking>
+```
+
+2. Change A to B while leaving the tag names in place. Read the room and seat values aloud.
+
+The room is now B and the seat count remains 4. A reader knows which value is which from the surrounding element names.
+
+[Continue with the worked lesson](../../lessons/04-web/learning-xml/01-read-and-repair-a-document.md)
+
+[Language introductions](index.md) · [Library](../index.md)

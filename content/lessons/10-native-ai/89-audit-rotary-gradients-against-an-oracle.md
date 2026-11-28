@@ -99,3 +99,7 @@ and [independent gradient checks](../11-maths-for-ai/14-independent-gradient-che
 
 **Key point:** Neural optimisation needs independent mathematical evidence,
 not merely a plausible loss curve.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

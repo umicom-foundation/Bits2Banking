@@ -70,3 +70,7 @@ A stable tape count does **not** certify there are no invalid accesses. AddressS
 4. Does a passing tape test prove a complete RoPE language model exists? **No. It validates the specified component under tested conditions.**
 
 See [Mathematics Unit 18](../11-maths-for-ai/18-memory-budgets-and-rollback.md) and the [full illustrated lesson](../../courses/llm-from-scratch/lessons/92-measure-tape-memory-and-rewind.html). For the next integration step, follow the Framework's genuine decoder adaptation and governed-data preparation services rather than inventing a separate training runtime.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -1,0 +1,18 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-pallene.html
+
+PURPOSE:
+Pallene — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pallene — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>Pallene — language course</h1><p><a href="subjects.md#applications-games-and-graphics">Applications, games and graphics</a> · <a href="../course-index/letter-p.html#languages">Languages beginning with P</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Read types in a Lua-related module</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Read types in a Lua-related module</h2><pre><code>local function twice(n: integer): integer
+    return n + n
+end</code></pre><p>Pallene adds type information to Lua-like code. In a Pallene module this function receives an integer and returns one. With input 5 its return value is 10.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change the body to return n + 2. A call with 5 gives 7 after recompilation.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Compilation.</strong> The Pallene compiler builds a statically typed sister language of Lua via C.</p><p><a href="https://github.com/pallene-lang/pallene">github.com</a></p><h3>Using C or assembly</h3><ul><li>Its compiler generates C for Lua modules; the Lua version and build configuration matter. <a href="https://github.com/pallene-lang/pallene">github.com</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-pawn.html">Compare a related language: Pawn</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-opencl-c.html">Previous: OpenCL C</a> · <a href="study-pascal.html">Next: Pascal</a></nav></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

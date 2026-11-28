@@ -49,3 +49,7 @@ Exercise: write pseudocode that first rejects an empty journal and then performs
 [Continue: Values, methods and checks](03-values-methods-and-checks.md)
 
 [Previous: Records and a journal](01-records-and-a-journal.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Java](index.md)

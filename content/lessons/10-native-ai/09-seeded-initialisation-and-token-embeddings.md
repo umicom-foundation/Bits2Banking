@@ -121,3 +121,7 @@ ctest --test-dir '.\build\windows-ucrt64-native-llm-debug' `
 Batch 02 has a real, differentiable embedding lookup and reproducible initialisation. It does **not** yet have a tokenizer that converts arbitrary UTF-8 text to training IDs, positional embeddings, optimiser checkpointing, a complete transformer block or a capable coding assistant. Those require separate, testable milestones.
 
 **Next:** [Lesson 10 — Causal Self-Attention and Context-Sensitive Training](10-causal-self-attention-and-context.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

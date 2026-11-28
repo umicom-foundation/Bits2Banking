@@ -69,3 +69,7 @@ Open [umicom-kernel/include/umicom/user/native_contract.h](https://github.com/um
 Working with more information · Lesson 2 of 4.
 
 [Previous: Keep several values in an array](09-arrays-and-valid-positions.md) · [Next: Let a function read memory you still own](10-pointers-and-borrowing.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning C](index.md)

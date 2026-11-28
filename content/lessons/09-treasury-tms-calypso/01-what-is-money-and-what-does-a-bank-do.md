@@ -58,3 +58,7 @@ Use a notebook or calculator; you do not need a computer or a real bank account.
 The next chapter follows the kitchen through a full week, where a business can have enough money overall yet still face a shortage on Tuesday.
 
 *Reading connection: the supplied **Introduction to Treasury Management Systems Development**, Chapter 1, and the **Calypso and TMS Training Manual**, Part II. The figures here are fictional.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

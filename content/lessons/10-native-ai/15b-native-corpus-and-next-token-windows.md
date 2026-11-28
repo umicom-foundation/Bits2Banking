@@ -53,3 +53,7 @@ The importer is presently an in-memory, one-file laboratory. It does not yet imp
 ## Exercises
 
 Using an approved local document, compare the byte count with the number of visible characters. Explain why a UTF-8 character may contain multiple bytes. Find a short input/target window manually, then verify the displayed IDs. Finally, propose a train/evaluation split that avoids repeated source fragments.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

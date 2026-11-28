@@ -60,3 +60,7 @@ Take the USD 125,000 / GBP 100,000 forward from Chapter 8. Suppose it was entere
 Chapter 10 explains why a correct trade can still have a changing market value.
 
 *Reading connection: **Calypso Training Presentation**, conceptual model and workflow sections; **Calypso Development and TMS Practical Refresher**, trade lifecycle and workflow chapters.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

@@ -82,3 +82,7 @@ If an assertion fails after a test executable starts, diagnose the mathematical 
 **Answer.** Yes. Calling convention compatibility does not imply equal parameter meanings or outputs.
 
 **Next:** [Lesson 73 — Unpadded prefix streaming](73-stream-growing-prefix-generation-in-c23.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

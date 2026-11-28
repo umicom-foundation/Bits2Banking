@@ -141,3 +141,7 @@ it is used. Signing does not resolve antivirus quarantine findings.
 checkpoints?  
 **Answer:** No. It changes the verifier's authorisation decision; it does not
 modify model weights, optimiser state, historical signatures or other files.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

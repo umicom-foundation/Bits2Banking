@@ -93,3 +93,7 @@ its generated source code.
 4. Explain what setting `topP=1` should preserve for an existing application.
 
 **Next:** Lesson 62 checks real decoder generation and failure-atomic policies.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

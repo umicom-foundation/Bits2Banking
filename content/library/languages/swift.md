@@ -1,0 +1,42 @@
+<!--
+Umicom Bits2Banking
+File: content/library/languages/swift.md
+
+PURPOSE:
+Introduction to Swift.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material.
+-->
+
+# Introduction to Swift
+
+![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
+![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
+
+Swift can make an argument label part of a function call. A label can show what quantity the caller should supply.
+
+[Open the Swift worked course](../language-courses/study-swift.html) · [All courses A–Z](../course-index/index.md)
+
+## Follow the example
+
+1. Save this example as Distance.swift.
+
+```text
+func metres(fromKilometres km: Int) -> Int {
+    return km * 1000
+}
+print(metres(fromKilometres: 2))
+```
+
+2. With the Swift toolchain installed, enter swift Distance.swift.
+
+The result is 2000. At the call site fromKilometres identifies the input unit. Inside the function km names the value.
+
+[Continue with the worked lesson](../../courses/projects/compare-small-programs.html#swift)
+
+[Language introductions](index.md) · [Library](../index.md)

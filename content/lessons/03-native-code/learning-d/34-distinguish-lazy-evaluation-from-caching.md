@@ -88,7 +88,9 @@ Use the open-source D compiler installed in the earlier setup lesson. The comman
 Set-Location "C:\umicom\Umicom-Bits2Banking"
 New-Item -ItemType Directory -Force build/learning-languages | Out-Null
 dmd -unittest -checkaction=context -of=build/learning-languages/lazy-evaluation.exe labs/languages/native-language-boundary/lazy_evaluation.d
-& ".\build\learning-languages\lazy-evaluation.exe"
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & ".\build\learning-languages\lazy-evaluation.exe"
+& ".\build\learning-languages\lazy-evaluation.exe" --DRT-testmode=run-main
 $LASTEXITCODE
 ~~~
 

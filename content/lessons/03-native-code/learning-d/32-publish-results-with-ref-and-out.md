@@ -90,7 +90,9 @@ A language attribute is not a substitute for application validation. A function 
 Set-Location C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary
 dmd --version
 dmd -unittest -g -of=output_publication.exe output_publication.d
-& .\output_publication.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & .\output_publication.exe
+& .\output_publication.exe --DRT-testmode=run-main
 $LASTEXITCODE
 ~~~
 

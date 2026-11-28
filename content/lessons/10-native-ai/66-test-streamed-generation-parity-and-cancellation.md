@@ -84,3 +84,7 @@ A test that does not start is not a passing result. Investigate an absent execut
 </details>
 
 **Companion reading:** [Illustrated Lesson 66](../../courses/llm-from-scratch/lessons/66-test-streamed-generation-parity-and-cancellation.html) · [Previous: Session Lifecycle](65-stream-native-llm-tokens-one-at-a-time.md) · [Next illustrated lesson: Measure Decoder Work](../../courses/llm-from-scratch/lessons/67-measure-decoder-and-kv-cache-work.html).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

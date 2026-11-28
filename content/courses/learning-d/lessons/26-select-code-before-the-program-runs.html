@@ -61,9 +61,13 @@ debug (TraceEncoding)
 <ol><li>Open the native-language-boundary lab directory using the setup from the first D lesson. Read conditional_wire.d as a complete file, including its module declaration, imports, assertions and unittest block.</li><li>Compile and run the normal DMD command below. Keep -unittest enabled during this exercise and do not add a release option that changes the checking policy.</li><li>Expect a host-family line, then the decimal byte values 120, 86, 52 and 18 on separate lines. The normal build does not print the TraceEncoding message.</li><li>Compile a second executable with the named debug identifier. It should add the diagnostic message while producing exactly the same encoded values.</li><li>If the compiler is unavailable, finish the setup lesson before claiming a result. These teaching examples require their own compiler qualification; C boundary tests do not compile D source.</li></ol>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd -unittest -g conditional_wire.d -of=conditional_wire.exe
-.\conditional_wire.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\conditional_wire.exe
+.\conditional_wire.exe --DRT-testmode=run-main
 dmd -unittest -g -debug=TraceEncoding conditional_wire.d -of=conditional_wire_trace.exe
-.\conditional_wire_trace.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\conditional_wire_trace.exe
+.\conditional_wire_trace.exe --DRT-testmode=run-main</code></pre>
 <p>The commands use DMD’s option spelling. LDC and GDC also compile D but have different driver options; use the chosen compiler’s documented equivalents rather than assuming every switch is interchangeable. Record the compiler version and target when comparing results. Platform branching is a source feature, not a claim that all compilers or targets were tested.</p>
 <h2>7. Try a controlled compile failure</h2>
 <ol><li>In a separate learning copy, add auto invalid = encodeLittleEndian(1.5); to main. Predict why the floating-point type is refused, then compile.</li><li>Remove that intentionally invalid call. Do not weaken the template constraint simply to make unrelated data fit this integer format.</li><li>Change the known expected byte order in a unittest. Rebuild with -unittest and observe the assertion failure when the executable starts. Restore the expected bytes.</li><li>Compare a compile-time assertion failure with a runtime unittest failure. Write down which command fails in each case.</li><li>Explain why type admission, byte-format correctness and ABI compatibility are three different questions.</li></ol>

@@ -1,0 +1,73 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-java/lessons/52-read-a-live-heap-snapshot.html
+
+PURPOSE:
+Read, interpret and compare heap counters through Java Management.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read a live heap snapshot | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Read a live heap snapshot</h1>
+<p>When Flight Recorder is unavailable, a Java process can still report a current heap reading if its Java Management module is available. The heap holds Java objects. In this exercise you will read one measurement from the JVM running your code and compare the reported limit across two launches.</p>
+<h2>1. Compile the example</h2>
+<ol>
+<li>Save <a href="../../../labs/java-path/runtime-diagnostics/CurrentHeapSnapshot.java" download>CurrentHeapSnapshot.java</a> in your practice folder.</li>
+<li>Open PowerShell there and compile it with a full JDK 21 or newer.</li>
+</ol>
+<pre><code class="language-powershell">javac --release 21 -Xlint:all -Werror .\CurrentHeapSnapshot.java
+</code></pre>
+<h2>2. Read the heap in a restricted launch</h2>
+<p>Use the launch controls from <a href="51-check-flight-recorder-availability.html">Check Flight Recorder availability</a>. This time keep <code>java.management</code> available alongside <code>java.base</code>. <code>-Xms32m</code> requests a starting heap size and <code>-Xmx64m</code> sets a maximum.</p>
+<pre><code class="language-powershell">java --limit-modules java.base,java.management --add-modules java.management `
+  -Xms32m -Xmx64m -cp . CurrentHeapSnapshot
+</code></pre>
+<p>Expect four lines in this order. This example is one observed run. Counts are in bytes and vary by JVM, collector and launch.</p>
+<pre><code class="language-text">Used heap bytes 2097152
+Committed heap bytes 33554432
+Maximum heap bytes 67108864
+Unused within committed heap bytes 31457280
+</code></pre>
+<h2>3. Interpret the reported values</h2>
+<ol>
+<li>The program calls <code>getHeapMemoryUsage()</code> once. <code>used</code> is the occupied heap at that point. It can include objects waiting to be collected.</li>
+<li><code>committed</code> is memory the JVM has made available for heap use. It is always at least as large as <code>used</code>. The last line is their arithmetic difference at the measurement time.</li>
+<li><code>maximum</code> is the heap limit reported by the JVM. When it is defined it is at least as large as <code>committed</code>. The API uses <code>-1</code> for an undefined maximum, and the example prints <code>undefined</code> for that case.</li>
+<li>These values cover the Java heap of this process. Comparing readings over time can help investigate memory growth.</li>
+</ol>
+<h2>4. Change the maximum and check the recovery path</h2>
+<p>Run again with a larger requested maximum and compare the <code>Maximum heap bytes</code> lines. On OpenJDK, the second launch should report a larger maximum. Keep the starting heap size the same for this comparison.</p>
+<pre><code class="language-powershell">java --limit-modules java.base,java.management --add-modules java.management `
+  -Xms32m -Xmx96m -cp . CurrentHeapSnapshot
+</code></pre>
+<p>Now restrict the next launch to <code>java.base</code>. Use this control to recognise a runtime that cannot supply the heap measurement.</p>
+<pre><code class="language-powershell">java --limit-modules java.base -cp . CurrentHeapSnapshot
+$LASTEXITCODE
+</code></pre>
+<pre><code class="language-text">Heap metrics require java.management.
+3
+</code></pre>
+<p>Restore <code>java.management</code> with the command from step 2 or use the full JDK with <code>java -cp . CurrentHeapSnapshot</code>.</p>
+<ul>
+<li><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.management/java/lang/management/MemoryMXBean.html">Java 21 MemoryMXBean API</a></li>
+<li><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.management/java/lang/management/MemoryUsage.html">Java 21 MemoryUsage fields</a></li>
+<li><a href="https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html">Java 21 launcher options</a></li>
+</ul>
+<nav aria-label="Lesson navigation"><a href="51-check-flight-recorder-availability.html">Previous lesson</a> · <a href="../index.html">Java course</a> · <a href="../../../lessons/03-native-code/learning-java/52-read-a-live-heap-snapshot.md">Markdown edition</a></nav>
+</article>
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+<nav aria-label="Reading order for Learning Java"><p><a rel="next" href="01-records-and-a-journal.html">Next · Records and a journal</a></p></nav>
+</main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

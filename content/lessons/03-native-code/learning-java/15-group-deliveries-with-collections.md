@@ -93,3 +93,7 @@ If the overall total and grouped rows disagree, list the three deliveries and in
 - [Collections and streams](https://dev.java/learn/api/collections-and-streams/)
 
 [Previous · Separate a record and its writer](14-separate-a-record-and-its-writer.md) · [Next · Read a file and explain errors](16-read-a-file-and-explain-errors.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Java](index.md)

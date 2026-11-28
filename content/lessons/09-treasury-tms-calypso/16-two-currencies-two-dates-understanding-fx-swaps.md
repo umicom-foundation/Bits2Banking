@@ -83,3 +83,7 @@ The important lesson is one of **authority**: do not make an operational problem
 **C:** The original EUR transfer, its settlement instructions, the generated payment message and acknowledgement, plus bank-account reconciliation where available. Check the trade version and business date as context.
 
 **Next:** FX swaps can help a treasury team obtain currency liquidity. Another source of short-term funding uses securities. We will investigate a *repurchase agreement*, usually called a **repo**, and explain how collateral changes the risk.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

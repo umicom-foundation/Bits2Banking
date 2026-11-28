@@ -108,7 +108,9 @@ These commands use DMD from the earlier setup lesson. The source has not been co
 ~~~powershell
 Set-Location C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary
 dmd -unittest -checkaction=context flag_operators.d -of=flag_operators.exe
-.\flag_operators.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\flag_operators.exe
+.\flag_operators.exe --DRT-testmode=run-main
 ~~~
 
 

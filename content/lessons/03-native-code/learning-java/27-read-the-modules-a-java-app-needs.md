@@ -52,3 +52,7 @@ If `jdeps` reports extra modules, check that each folder contains only the class
 You can now use a module report to answer a concrete question before packaging. Which JDK modules does this program refer to, and what else must be supplied to run it?
 
 [Previous lesson](26-read-a-method-in-bytecode.md) · [Java course](index.md) · [JDK jdeps reference](https://docs.oracle.com/en/java/javase/21/docs/specs/man/jdeps.html)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Record a Java program run](28-record-a-java-program-run.md)

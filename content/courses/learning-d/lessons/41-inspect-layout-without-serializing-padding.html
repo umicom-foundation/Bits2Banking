@@ -73,7 +73,9 @@ assert(view.length * uint.sizeof == 12);</code></pre>
 <h2>Compile with the checks enabled</h2>
 <p>Run the compilation line first and stop on an error. -unittest includes the unittest blocks, -checkaction=context requests useful check-failure context, and -of chooses an output filename. After a successful compile, run the executable. PowerShell does not automatically prevent the next line from launching an old executable after a failed compiler invocation, so running the commands separately matters. The final line displays the process exit code.</p>
 <pre><code class="language-powershell">dmd -unittest -checkaction=context -of=record_layout_d.exe record_layout.d
-&amp; .\record_layout_d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; .\record_layout_d.exe
+&amp; .\record_layout_d.exe --DRT-testmode=run-main
 $LASTEXITCODE</code></pre>
 <h2>Read the results with their limits</h2>
 <table><thead><tr><th scope="col">Output</th><th scope="col">Interpretation</th></tr></thead><tbody><tr><td>native bytes, alignment and count offset</td><td>Observe the selected target; do not assume the illustrative eight-byte arrangement.</td></tr><tr><td>packed bytes=5, alignment=1, count offset=1</td><td>The deliberately packed two-field type.</td></tr><tr><td>array bytes=12, elements=3, element bytes=4</td><td>Storage owned by this static array.</td></tr><tr><td>slice descriptor bytes</td><td>Size of the view value on this target; not its payload.</td></tr><tr><td>payload bytes=12</td><td>Counted integer storage referenced by the slice.</td></tr><tr><td>fields agree; no raw record was saved</td><td>Typed field construction preserved the meanings.</td></tr></tbody></table>

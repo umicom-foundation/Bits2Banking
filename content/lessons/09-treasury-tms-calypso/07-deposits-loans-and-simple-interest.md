@@ -67,3 +67,7 @@ A fictional organisation makes a £5,000 deposit at **4% simple interest** for *
 In Chapter 8, we move from one currency to two and examine how an FX forward helps manage a future payment.
 
 *Reading connection: **Calypso and TMS Training Manual**, financial markets and instruments; **Calypso Development and TMS Practical Refresher**, money-market products.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

@@ -47,18 +47,32 @@ bool rejectsMalformedUtf8()
 unittest
 {
     assert(codePointCount("") == 0);
-    assert(codePointCount("A\u03A9\U0001F642") != 3);
-    assert(codePointCount("A\u03A9") > 2); // Literal backslashes are ordinary text.
-    assert(codePointCount("AΩU0001F642") == 3);
+    // The earlier checks used ordinary string escapes for the literal-text cases
+    // and omitted the supplementary escape from the decoded case. Keep them
+    // here to show how the choice of literal affects the count.
+    // assert(codePointCount("A\u03A9\U0001F642") != 3);
+    // assert(codePointCount("A\u03A9") > 2); // Literal backslashes are ordinary text.
+    // assert(codePointCount("AΩU0001F642") == 3);
+    // A raw D string keeps each backslash as one character. Ordinary quotes
+    // decode the same spelling to A, Greek omega and the smiling face.
+    assert(codePointCount(r"A\u03A9\U0001F642") == 17);
+    assert(codePointCount(r"A\u03A9") == 7);
+    assert(codePointCount("A\u03A9\U0001F642") == 3);
     assert(codePointCount("é") == 2);
     assert(rejectsMalformedUtf8());
 }
 
 int main()
 {
-    string utf8 = "AΩU0001F642";
-    wstring utf16 = "AΩU0001F642"w;
-    dstring utf32 = "AΩU0001F642"d;
+    // The previous literals stored the characters U0001F642 as ordinary text.
+    // Reuse the three code points shown in the lesson. Each suffix chooses
+    // an encoding, so the lengths measure the same text in three ways.
+    // string utf8 = "AΩU0001F642";
+    // wstring utf16 = "AΩU0001F642"w;
+    // dstring utf32 = "AΩU0001F642"d;
+    string utf8 = "A\u03A9\U0001F642";
+    wstring utf16 = "A\u03A9\U0001F642"w;
+    dstring utf32 = "A\u03A9\U0001F642"d;
     if (utf8.length != 7 || utf16.length != 4 || utf32.length != 3)
         return 1;
     writeln("UTF-8 units: ", utf8.length);

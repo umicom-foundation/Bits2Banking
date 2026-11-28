@@ -42,3 +42,7 @@ No. Rejection is one admission result. Recovery qualification needs a guest exec
 [Previous: Plan startup before executing it](03-service-dependencies.md)
 
 [Next: Know which bytes you booted](05-image-and-firmware-identity.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom OS from Scratch](index.md)

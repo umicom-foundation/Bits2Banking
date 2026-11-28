@@ -62,3 +62,7 @@ The second. The UI state and the persistence result must be reported separately.
 [Next: Separate visible state from saved state](03-separate-visible-state-from-saved-state.md)
 
 [Previous: Events and visible state](01-events-and-visible-state.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning JavaScript](index.md)

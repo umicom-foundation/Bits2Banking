@@ -81,3 +81,7 @@ Cross-entropy is only the **loss function**. It does not implement tokenisation,
 Explain why these facts are distinct: (a) an operator is mathematically correct, (b) training loss decreases, and (c) a model generalises to unseen code. Only (a) and the toy demonstration of (b) are tested in this batch.
 
 **Next:** [Lesson 05 — Tensor shapes and ownership](05-tensor-shapes-and-ownership.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

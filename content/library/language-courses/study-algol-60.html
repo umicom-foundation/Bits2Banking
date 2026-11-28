@@ -1,0 +1,19 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-algol-60.html
+
+PURPOSE:
+ALGOL 60 — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ALGOL 60 — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>ALGOL 60 — language course</h1><p><a href="subjects.md#early-languages-and-small-teaching-languages">Early languages and small teaching languages</a> · <a href="../course-index/letter-a.html#languages">Languages beginning with A</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Follow reassignment in a block</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Follow reassignment in a block</h2><pre><code>begin integer seats;
+   seats := 4;
+   seats := seats + 2
+end</code></pre><p>The declaration introduces a local whole number. The right side of the second assignment uses the current value 4, so the final value is 6. Keyword typography differs between historical implementations.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change the first assignment to 7. The update now leaves 9 immediately before the block ends.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Interpretation.</strong> Nase A60 evaluates ALGOL 60 programs.</p><p><strong>Compilation.</strong> GNU MARST translates ALGOL 60 to C.</p><p><a href="https://sources.debian.org/src/nase-a60/">sources.debian.org</a> · <a href="https://www.gnu.org/software/marst/">gnu.org</a></p><h3>Using C or assembly</h3><ul><li>GNU MARST translates ALGOL 60 into C and uses its runtime. <a href="https://www.gnu.org/software/marst/">gnu.org</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-algol-68.html">Compare a related language: ALGOL 68</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-ada.html">Previous: Ada</a> · <a href="study-algol-68.html">Next: ALGOL 68</a></nav></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

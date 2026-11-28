@@ -71,3 +71,7 @@ Open [umicom-kernel/programs/support/native_contract.c](https://github.com/umico
 Further study: systems programming · Lesson 2 of 7.
 
 [Previous: Connect borrowed memory to bounded system input](11-bounded-spans-and-rejection.md) · [Next: Storage duration and freestanding code](14-storage-duration-and-freestanding-code.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning C](index.md)

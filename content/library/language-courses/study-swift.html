@@ -1,0 +1,17 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-swift.html
+
+PURPOSE:
+Swift — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Swift — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>Swift — language course</h1><p><a href="subjects.md#systems-devices-and-native-software">Systems, devices and native software</a> · <a href="../course-index/letter-s.html#languages">Languages beginning with S</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Read the argument label at a call</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Read the argument label at a call</h2><pre><code>func minutes(forStops stops: Int) -&gt; Int { stops * 3 }
+print(minutes(forStops: 4))</code></pre><p>forStops is the label seen by the caller. The body uses the shorter local name stops. Multiplication gives the printed value 12.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change the call to minutes(forStops: 2). The label stays the same and the output becomes 6.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Compilation.</strong> swiftc uses LLVM for native compilation. Interactive Swift uses the compiler infrastructure.</p><p><a href="https://github.com/swiftlang/swift">github.com</a> · <a href="https://www.swift.org/documentation/">swift.org</a></p><h3>Using C or assembly</h3><ul><li>swiftc -emit-assembly writes assembly using the selected target toolchain. <a href="https://github.com/swiftlang/swift/blob/main/include/swift/Option/Options.td">github.com</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="../languages/swift.md">Bits2Banking introduction with step-by-step instructions</a></li><li><a href="study-terra.html">Compare a related language: Terra</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-starlark.html">Previous: Starlark</a> · <a href="study-tcl.html">Next: Tcl</a></nav><section><h2>Language record</h2><ul><li data-registry-id="swift"><a href="https://pldb.io/concepts/swift.html">Swift in PLDB</a></li></ul></section></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

@@ -98,3 +98,7 @@ The new module owns cryptography and bounded file operations. The executable mer
 4. Explain why Ed25519 verification is not a trusted timestamp or proof of approval-authority identity.
 
 **Key point:** an independently distributed approval key authorises a *specific* reviewed release identity; it does not replace technical evaluation or human governance.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

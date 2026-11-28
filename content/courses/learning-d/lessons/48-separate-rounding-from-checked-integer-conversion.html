@@ -44,7 +44,9 @@ MIT
 <p>Create the build folder if needed, run one command at a time and stop on failure. A reviewed LDC setup can use ldc2 -unittest -of=build/rounding-policy-d.exe with the same source. No D compiler was available for this mirror continuation, so these subject-language commands remain unexecuted. Do not infer a D pass from the separate C Framework tests.</p>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking&quot;
 dmd -unittest -of=build/rounding-policy-d.exe labs/languages/native-language-boundary/rounding_policy.d
-&amp; &quot;.\build\rounding-policy-d.exe&quot;</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; &quot;.\build\rounding-policy-d.exe&quot;
+&amp; &quot;.\build\rounding-policy-d.exe&quot; --DRT-testmode=run-main</code></pre>
 <h2>Expected output</h2>
 <p>The source tests all six rows, ordinary admitted input, both exact integer endpoints, finite overshoots, a very large finite number, NaN and both infinities. Each refused conversion begins with a known destination and checks that it remains intact. This is more informative than testing only that the helper returned false.</p>
 <pre><code class="language-text">Umicom D rounding: six rows checked.

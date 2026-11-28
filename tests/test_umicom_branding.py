@@ -52,6 +52,71 @@ class LearningBranding(unittest.TestCase):
     def render(self, text=None, adaptive=False):
         return BRAND.BrandPage(self.text if text is None else text, self.page, self.site, adaptive).result()
 
+    def test_partial_write_keeps_previous_page_and_releases_the_temporary(self):
+        import errno
+        import tempfile
+        from unittest.mock import patch
+
+        original = self.page.read_bytes()
+        open_temporary = tempfile.NamedTemporaryFile
+
+        def fail_mid_write(*args, **kwargs):
+            # Model a full disk after a few characters reached the new file.
+            stream = open_temporary(*args, **kwargs)
+            write_prefix = stream.write
+
+            def partial_write(text):
+                write_prefix(text[:8])
+                raise OSError(errno.ENOSPC, "Simulated full destination")
+
+            stream.write = partial_write
+            return stream
+
+        with patch.object(tempfile, "NamedTemporaryFile", side_effect=fail_mid_write):
+            with self.assertRaises(OSError) as failure:
+                BRAND.on_post_build(self.config)
+        self.assertEqual(errno.ENOSPC, failure.exception.errno)
+        self.assertEqual(original, self.page.read_bytes())
+        self.assertEqual([self.page], list(self.page.parent.iterdir()))
+        # A later build can finish with the same source page and approved logo.
+        BRAND.on_post_build(self.config)
+        self.assertIn(b"umicom-wordmark.svg", self.page.read_bytes())
+
+    def test_replace_refusal_keeps_the_page_and_its_permissions(self):
+        import os
+        from stat import S_IMODE
+        from unittest.mock import patch
+
+        original = self.page.read_bytes()
+        mode = S_IMODE(self.page.stat().st_mode)
+        # Refuse the final handover after the replacement has been written.
+        with patch.object(os, "replace", side_effect=PermissionError("Page in use")):
+            with self.assertRaises(PermissionError):
+                LINKS.replace_rendered_page(self.page, "complete replacement")
+        self.assertEqual(original, self.page.read_bytes())
+        self.assertEqual([self.page], list(self.page.parent.iterdir()))
+        LINKS.replace_rendered_page(self.page, "complete replacement")
+        self.assertEqual(b"complete replacement", self.page.read_bytes())
+        self.assertEqual(mode, S_IMODE(self.page.stat().st_mode))
+
+    def test_local_site_links_and_repository_files_use_their_own_destinations(self):
+        from unittest.mock import patch
+
+        # HTML neighbours and assets already have public addresses at the site.
+        # A lab outside content/ still needs the shared public-file check.
+        lab = self.root / "labs/program.c"
+        lab.parent.mkdir()
+        lab.write_text("int main(void) { return 0; }", encoding="utf-8")
+        repository = (self.root.resolve(), "/umicom-foundation/Bits2Banking/blob/main/")
+        with patch.object(LINKS, "public_repository_file", wraps=LINKS.public_repository_file) as check:
+            for href in ("nearby.html", "../../assets/example.svg", "nearby.html#reading"):
+                self.assertEqual(href, LINKS.publication_link(href, self.source, self.page, {}, repository))
+            self.assertEqual(0, check.call_count)
+            url = LINKS.publication_link("../../../../labs/program.c#L1", self.source,
+                                         self.page, {}, repository)
+            self.assertEqual("https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/program.c#L1", url)
+            self.assertEqual(1, check.call_count)
+
     def test_nested_paths_keep_original_heading_and_body(self):
         output = self.render()
         self.assertIn('../../../assets/branding/umicom.ico', output)
@@ -59,6 +124,30 @@ class LearningBranding(unittest.TestCase):
         self.assertIn('<strong>Learning C</strong>', output)
         self.assertIn('<main><h1>One</h1></main>', output)
         self.assertEqual(1, output.count('class="umicom-brand-mark"'))
+
+    def test_stylesheets_are_read_only_when_selecting_a_new_standalone_wordmark(self):
+        from unittest.mock import patch
+
+        # Only the unbranded standalone document needs its stylesheet to choose
+        # a picture. A Material article has its own switch and the signed pack
+        # and existing-wordmark cases are protected by the publication adapter.
+        material = self.page.with_name("material.html")
+        material.write_text(self.text.replace("<main>", '<main><article class="md-content__inner md-typeset">').replace("</main>", "</article></main>"), encoding="utf-8")
+        dark = self.page.with_name("dark-header.html")
+        dark.write_text(self.text.replace("<header>", '<header class="site">'), encoding="utf-8")
+        sheet = self.site / "palette.css"
+        sheet.write_text("@media (prefers-color-scheme: dark) { body { color: white } }", encoding="utf-8")
+        self.page.write_text(self.text.replace("</head>", '<link rel="stylesheet" href="../../../palette.css"></head>'), encoding="utf-8")
+        with patch.object(BRAND, "uses_adaptive_theme", wraps=BRAND.uses_adaptive_theme) as inspect:
+            BRAND.on_post_build(self.config)
+            self.assertEqual([self.page], [call.args[1] for call in inspect.call_args_list])
+            self.assertIn('media="(prefers-color-scheme: dark)"', self.page.read_text(encoding="utf-8"))
+            first = {page: page.read_bytes() for page in (self.page, material, dark)}
+            inspect.reset_mock()
+            BRAND.on_post_build(self.config)
+            inspect.assert_not_called()
+            for page, original in first.items():
+                self.assertEqual(original, page.read_bytes())
 
     def test_repeated_publication_does_not_duplicate_markup(self):
         once = self.render()

@@ -71,3 +71,7 @@ When you later compare a native C23 route and a deployed Java route, record the 
 If your sample search shows nothing, first confirm the practice file names with `Get-ChildItem response-*.txt`. Then reopen the first file and check the line that starts with `ETag:`. Copy the same label including its quotation marks.
 
 [Previous lesson](11-follow-a-request-in-an-access-log.md) · [Native C23 route](06-compare-a-native-c-web-service.md) · [Course index](index.md) · [HTTP 304 reference](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.4.5)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Set a message for a missing page](13-set-a-message-for-a-missing-page.md)

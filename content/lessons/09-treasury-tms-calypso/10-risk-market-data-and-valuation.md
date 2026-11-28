@@ -57,3 +57,7 @@ Make a small report with the original USD amount, each teaching rate, resulting 
 The next chapter distinguishes an economic contract from the transfers, messages and accounting records used to complete it.
 
 *Reading connection: **Calypso and TMS Training Manual**, risk and valuation chapters; **Volume 12**, financial values; **Calypso Development and TMS Practical Refresher**, Chapter 9.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

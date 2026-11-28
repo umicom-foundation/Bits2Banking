@@ -1,0 +1,17 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-mercury.html
+
+PURPOSE:
+Mercury — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mercury — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>Mercury — language course</h1><p><a href="subjects.md#functions-expressions-and-lists">Functions, expressions and lists</a> · <a href="../course-index/letter-m.html#languages">Languages beginning with M</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Separate a function's type and definition</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Separate a function's type and definition</h2><pre><code>:- func twice(int) = int.
+twice(N) = N + N.</code></pre><p>These declarations belong in a Mercury module with the integer operators available. The first gives the function's type. The second describes the value it returns. twice(5) is 10.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change the right side to N + 1. twice(5) now gives 6 with the same declared interface.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Compilation.</strong> The Mercury compiler targets C, C# or Java.</p><p><a href="https://www.mercurylang.org/about/backends.html">mercurylang.org</a></p><h3>Using C or assembly</h3><ul><li>The Mercury compiler offers high-level and low-level C backends. <a href="https://www.mercurylang.org/about/backends.html">mercurylang.org</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-ocaml.html">Compare a related language: OCaml</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-make.html">Previous: Make</a> · <a href="study-modula-2.html">Next: Modula-2</a></nav><section><h2>Language record</h2><ul><li data-registry-id="mercury"><a href="https://pldb.io/concepts/mercury.html">Mercury in PLDB</a></li></ul></section></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

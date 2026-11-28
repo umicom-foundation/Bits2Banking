@@ -229,3 +229,7 @@ capacity and context length remain educational and bounded. We will need
 measurable inference profiling, larger approved corpora, strong token and
 task-level holdouts, and trustworthy signed model distribution before using
 specialised models in sensitive financial workflows.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

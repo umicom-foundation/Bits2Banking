@@ -15,11 +15,42 @@
 
 """Shared MkDocs publication ownership; native pack bytes belong to their author.
 
-Python is required by MkDocs. This adapter only identifies files: Framework's
-native learning service remains responsible for accepting and reading a pack.
+Python is required by MkDocs. The hooks share a page writer and identify immutable
+native resources. Framework owns acceptance and reading of each learning pack.
 """
+# This module formerly supplied file identities alone. Both publication hooks now
+# use the same complete-page replacement as well. Earlier scope description:
+# Python is required by MkDocs. This adapter only identifies files: Framework's
+# native learning service remains responsible for accepting and reading a pack.
 import json
+import os
+import shutil
+import tempfile
 from pathlib import Path, PurePosixPath
+
+
+def replace_rendered_page(page, text):
+    """Expose the complete UTF-8 page only after writing and closing succeeds."""
+    temporary = None
+    try:
+        # A sibling file uses the same file system, so replacement is atomic.
+        # A full disk, including an error first reported on close, leaves the
+        # previous HTML available to the reader and to a later build attempt.
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", newline="\n",
+                                         dir=page.parent, prefix=".umicom-page-",
+                                         suffix=".tmp", delete=False) as stream:
+            temporary = Path(stream.name)
+            stream.write(text)
+        # Temporary files default to owner-only on POSIX. Retain the original
+        # access mode so the web server can read the completed replacement.
+        if os.name != "nt":
+            shutil.copymode(page, temporary)
+        os.replace(temporary, page)
+        temporary = None
+    finally:
+        # Only the uniquely allocated unfinished copy belongs to this operation.
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
 
 
 def public_repository_file(target, root):

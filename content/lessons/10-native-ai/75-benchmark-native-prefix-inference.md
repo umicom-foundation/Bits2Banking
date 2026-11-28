@@ -82,3 +82,7 @@ ctest --test-dir ".\build\windows-ucrt64-native-llm-prefix-debug" `
 3. Which measurement is closer to user-visible latency: total token rows or wall-clock time? **Wall-clock time**, under a representative workload.
 
 [Illustrated HTML lesson](../../courses/llm-from-scratch/lessons/75-benchmark-native-prefix-inference.html) · [Lesson 74: Prefix-generation parity](74-test-streaming-prefix-generation-parity.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

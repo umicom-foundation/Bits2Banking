@@ -59,3 +59,7 @@ The result shows lines 1 and 3. Add one similar successful line to your practice
 If a search finds nothing in a real log, first confirm that the selected log is for the server that answered your request. Check that access logging is enabled and that the current format records the path and status. Use your practice file when sharing an example. Live logs can include addresses and details of requests.
 
 [HTTP request and response](02-read-an-http-exchange.md) · [Previous lesson](10-choose-the-servlet-api-for-your-server.md) · [Course index](index.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Reuse a response with an ETag](12-reuse-a-response-with-an-etag.md)

@@ -45,3 +45,7 @@ Yes. A transcript alone is not authenticated execution evidence. Keep fixture re
 [Previous: Know which bytes you booted](05-image-and-firmware-identity.md)
 
 [Next: Make recovery decisions testable](07-boot-admission.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom OS from Scratch](index.md)

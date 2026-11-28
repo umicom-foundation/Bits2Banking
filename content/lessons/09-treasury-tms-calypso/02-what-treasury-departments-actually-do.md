@@ -60,3 +60,7 @@ Open a new page and copy the four-row cash ladder above. Then answer these quest
 A treasury management system automates much of this record-keeping, but people still decide which assumptions and actions are acceptable. Chapter 3 explains why an organisation may outgrow a spreadsheet.
 
 *Reading connection: **Calypso Development and TMS Practical Refresher**, Chapter 1, and **Bits to Banking Calypso and TMS Training Manual**, Part II.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

@@ -53,7 +53,9 @@ int snapshotOnce(lazy int candidate)
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking&quot;
 New-Item -ItemType Directory -Force build/learning-languages | Out-Null
 dmd -unittest -checkaction=context -of=build/learning-languages/lazy-evaluation.exe labs/languages/native-language-boundary/lazy_evaluation.d
-&amp; &quot;.\build\learning-languages\lazy-evaluation.exe&quot;
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; &quot;.\build\learning-languages\lazy-evaluation.exe&quot;
+&amp; &quot;.\build\learning-languages\lazy-evaluation.exe&quot; --DRT-testmode=run-main
 $LASTEXITCODE</code></pre>
 <h2>Read the expected observations</h2>
 <p>The unittest block and main both check the arithmetic and the number of evaluations. A successful run prints the three lines below and returns normally. If the compiler is unavailable, keep the example labelled uncompiled; reading expected output is not execution. If an assertion fails, compare the counter reset and the number of accesses to candidate before changing the expected values. Adding a debug print that reads candidate is itself another evaluation and can change the experiment.</p>

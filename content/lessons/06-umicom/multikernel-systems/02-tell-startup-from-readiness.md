@@ -38,3 +38,7 @@ Framework’s readiness guide is a source-reading exercise in those distinctions
 4. Add a valid probe from generation 8 after its deadline. Keep the timeout visible. Independently verify that the worker has stopped before releasing resources assigned to it.
 
 As a check, explain why a message printed on a serial console cannot identify the current service by itself. The intended endpoint, current generation and probe result must agree. A new module or guest API is unnecessary for drawing this trace.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Previous · Choose an execution boundary](01-choose-an-execution-boundary.md) · [Next · Design a small control message](03-design-a-small-control-message.md) · [Course outline · Multikernel systems and workload isolation](index.md)

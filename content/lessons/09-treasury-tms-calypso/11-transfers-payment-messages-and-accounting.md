@@ -69,3 +69,7 @@ A fictional loan is due to pay £1,000 principal plus £20 interest tomorrow. Wr
 The next chapter draws the complete picture and shows how Calypso brings these business objects and processes together.
 
 *Reading connection: **Calypso Training Presentation**, pages 16–18, and **Calypso Development and TMS Practical Refresher**, chapters on transfers, messaging and accounting.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

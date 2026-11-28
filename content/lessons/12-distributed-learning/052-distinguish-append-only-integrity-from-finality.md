@@ -49,3 +49,7 @@ It supplies commitments within one history; it does not decide membership, confl
 [Previous](051-canonicalise-metadata-for-heterogeneous-nodes.md) | [Next](053-explain-worker-credentials-versus-ledger-identity.md) | [Course route](../../courses/distributed-learning/ledger-coordination-and-evidence.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

@@ -129,3 +129,7 @@ We have a native C23 Transformer decoder with wider bounded tensor support, shap
 We do not yet have an unrestricted tensor allocator, a multi-block production language model, general GPU training, dynamic context scaling, a full optimiser-state checkpoint or a professionally evaluated C23 expert. Those require further design and careful measurement rather than simply removing safety limits.
 
 **Next reading:** Review the preceding training-memory lesson and the Framework learning guide `learning/native-llm/TENSOR_SCALING.md`, then inspect the complete source files under `src/ai/training/` and their regression tests.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

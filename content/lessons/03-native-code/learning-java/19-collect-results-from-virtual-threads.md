@@ -102,3 +102,7 @@ Confirm you are compiling against Java 21 or newer if the executor method is mis
 - [Virtual threads and futures](https://dev.java/learn/api/virtual-threads/)
 
 [Previous · Handle each result with a pattern](18-handle-each-result-with-a-pattern.md) · [Next · Package a report as a module](20-package-a-report-as-a-module.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Java](index.md)

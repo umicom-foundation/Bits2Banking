@@ -65,3 +65,7 @@ Then create a review table **outside any model's training directory** with colum
 4. What does a reduction in training loss demonstrate, and what does it not demonstrate?
 
 **Next:** [Lesson 03 — Tokens and vocabulary](03-tokens-vocabulary-and-encoding.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

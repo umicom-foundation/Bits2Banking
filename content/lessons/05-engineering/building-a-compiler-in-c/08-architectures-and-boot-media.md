@@ -54,3 +54,7 @@ Open `umicom-kernel/CMakePresets.json` in your Umicom source collection. Read th
 [Previous: Run the interpreter as a native Kernel program](07-a-native-kernel-program.md)
 
 [Next: Design a small programming language in C](09-designing-a-language.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Compiler in C](index.md)

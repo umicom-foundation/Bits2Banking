@@ -166,3 +166,7 @@ this state to an approved, fingerprinted training plan and complete dataset
 identity, integrate it into controlled multi-step AdamW experiments, and only
 then increase training duration and model capacity. Our small model does not
 yet understand general C23 or Calypso programming tasks reliably.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

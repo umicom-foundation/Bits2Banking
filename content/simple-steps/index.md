@@ -15,6 +15,8 @@ MIT
 
 # Learning in Simple Steps
 
+[Install and use an IDE](../library/tools/ide.md) · [First programs by language](../library/languages/index.md) · [Build a project](../library/build/index.md)
+
 ![Umicom Foundation](../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 

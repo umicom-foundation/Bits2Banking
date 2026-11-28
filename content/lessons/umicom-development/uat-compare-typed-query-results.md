@@ -85,3 +85,7 @@ Give `UmiUatCompareDatabaseRows` an independent expected grid and the actual res
 An `OK` status means the two complete snapshots were admitted. Read the result's `match` field to decide whether they agree. Cell coordinates in the C result start at zero, while the sample displays them starting at one. If a result is incomplete or exceeds the documented bounds, fix the adapter or narrow the fixture before interpreting it.
 
 Try the `null-empty` and `embedded-nul` cases separately. Predict which fails because of the storage kind and which fails because of the bytes. [Open the comparator contract](https://github.com/umicom-foundation/umicom-framework/blob/main/include/umicom/testing/uat_database_rows.h) · [Read the SQLite example](https://github.com/umicom-foundation/umicom-framework/blob/main/examples/uat/database_workflow.c)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Umicom Framework](index.md)

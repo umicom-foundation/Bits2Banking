@@ -59,3 +59,7 @@ Open `umicom-c/tests/test_roundtrip_corpus.c` in your Umicom source collection. 
 [Previous: Store a program as portable bytes](05-portable-bytecode.md)
 
 [Next: Run the interpreter as a native Kernel program](07-a-native-kernel-program.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Compiler in C](index.md)

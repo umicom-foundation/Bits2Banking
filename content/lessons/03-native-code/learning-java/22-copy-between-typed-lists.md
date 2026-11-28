@@ -48,3 +48,7 @@ static <T> void appendAll(List<? extends T> source, List<? super T> destination)
 In Umicom Studio IDE, the same `javac` check belongs to the Java build task. Confirm the build succeeded before using the previous output to judge a source edit.
 
 [Return to Learning Java](index.md) · [Verify a Java and C23 file contract](21-verify-a-java-and-c23-file-contract.md) · [Java Language Specification on type arguments](https://docs.oracle.com/javase/specs/jls/se21/html/jls-4.html#jls-4.5.1)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Read a local database with JDBC](23-read-a-local-database-with-jdbc.md)

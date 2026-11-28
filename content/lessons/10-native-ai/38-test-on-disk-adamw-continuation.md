@@ -76,3 +76,7 @@ Build the official Framework CTest targets for run-lock identity, run-lock file 
 After tests pass, explain in your own words why (a) a matching SHA-256 of checkpoint bytes, (b) an unchanged optimisation schedule, (c) independent source approval and (d) a clean security review are **four distinct checks**. None automatically substitutes for another.
 
 **Further study:** Expand the dataset service to expose a cryptographic digest of the immutable raw source snapshot rather than relying only on its existing FNV-1a64 catalogue fingerprints. A future signed experiment receipt would then establish a stronger provenance chain without putting signing credentials inside the source tree.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

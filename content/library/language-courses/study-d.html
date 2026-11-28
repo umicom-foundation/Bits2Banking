@@ -1,0 +1,20 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-d.html
+
+PURPOSE:
+D — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>D — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>D — language course</h1><p><a href="subjects.md#systems-devices-and-native-software">Systems, devices and native software</a> · <a href="../course-index/letter-d.html#languages">Languages beginning with D</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Work with an immutable count</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Work with an immutable count</h2><pre><code>import std.stdio : writeln;
+void main() {
+    immutable stops = 3;
+    writeln(stops * 4);
+}</code></pre><p>immutable gives the local name a fixed value. Multiplication makes 12, and writeln sends it to the terminal. The import names the one library function the program uses.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change the initial 3 to 5 and run the program again. It prints 20. The linked D course follows with functions and contracts.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Compilation.</strong> DMD, GDC and LDC compile D to native code. Compile-time function evaluation is a separate feature.</p><p><a href="https://dlang.org/download">dlang.org — download</a> · <a href="https://dlang.org/spec/interfaceToC.html">dlang.org — interfaceToC.html</a></p><h3>Using C or assembly</h3><ul><li>Mark an exported function extern(C) and give C callers a matching declaration. Initialize the D runtime when required. D ImportC reads C in the other direction. <a href="https://dlang.org/spec/interfaceToC.html">dlang.org — interfaceToC.html</a> · <a href="https://dlang.org/spec/importc.html">dlang.org — importc.html</a></li><li>GDC, the GCC D frontend, accepts -S and emits native assembly. <a href="https://gcc.gnu.org/onlinedocs/gdc/">gcc.gnu.org — gdc</a> · <a href="https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html">gcc.gnu.org — Overall-Options.html</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="../languages/d.md">Bits2Banking introduction with step-by-step instructions</a></li><li><a href="../../courses/learning-d/index.html">Learning D Language</a></li><li><a href="../../courses/d-keyword-reference/index.html">D Keywords for Beginners</a></li><li><a href="../../courses/d-special-token-reference/index.html">D Special Tokens for Beginners</a></li><li><a href="../../courses/native-language-interoperability/index.html">Native languages working together through C</a></li><li><a href="study-ec.html">Compare a related language: eC</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-cython.html">Previous: Cython</a> · <a href="study-dart.html">Next: Dart</a></nav></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

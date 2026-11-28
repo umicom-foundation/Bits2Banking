@@ -85,3 +85,7 @@ If the complete message prints three times, check that the `if` is below the loo
 - [Java language basics](https://dev.java/learn/language/constructs/)
 
 [Previous · Install the JDK and run a class](11-install-the-jdk-and-run-a-class.md) · [Next · Total an array with a method](13-total-an-array-with-a-method.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Java](index.md)

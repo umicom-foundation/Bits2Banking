@@ -34,3 +34,7 @@ The first explicit-firmware contract is for RISC-V QEMU `virt` direct-kernel run
 [Previous: Keep rejected state separate from recovery](04-failure-and-recovery.md)
 
 [Next: Separate a check from a release claim](06-read-qualification-evidence.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom OS from Scratch](index.md)

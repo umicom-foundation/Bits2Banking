@@ -71,3 +71,7 @@ Continue with [Learning C: counts, offsets and progress](../../learning-c/16-cou
 [Previous: Keep results separate from the memory they describe](12-ownership-and-cleanup.md)
 
 [Next: Inspect file bytes in hexadecimal](14-inspect-binary-files.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

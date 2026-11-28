@@ -48,7 +48,9 @@ MIT
 <ol><li>Open the native-language-boundary laboratory directory.</li><li>Read conditional_selection.d and locate the module declaration, probes, assertions, unittest block and main function.</li><li>Check the compiler version with dmd --version.</li><li>Compile with unit tests and debugging information enabled. Do not add release options that remove the checks you intend to observe.</li><li>Run only after compilation succeeds, then inspect the exit status.</li></ol>
 <pre><code class="language-powershell">dmd --version
 dmd -unittest -g -of=conditional_selection-d.exe conditional_selection.d
-.\conditional_selection-d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\conditional_selection-d.exe
+.\conditional_selection-d.exe --DRT-testmode=run-main
 $LASTEXITCODE</code></pre>
 <h2>Expected result and current evidence</h2>
 <p>A successful run prints “Umicom D selective expression and eager argument checks passed.” The unittest block checks true and false choices; main exercises them during an ordinary run too. The D example is authored but uncompiled and unexecuted in the current authoring environment. A separately executed C comparison is evidence about C only. Preserve the subject-language compiler version and output when you qualify this example.</p>

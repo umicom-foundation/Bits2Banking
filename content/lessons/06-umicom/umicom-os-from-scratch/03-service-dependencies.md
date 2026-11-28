@@ -43,3 +43,7 @@ A later invalid line could leave the system partly started. Validating the whole
 [Next: Keep rejected state separate from recovery](04-failure-and-recovery.md)
 
 [Continue the topic · Follow the first blocked boot service](69-follow-the-first-blocked-boot-service.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom OS from Scratch](index.md)

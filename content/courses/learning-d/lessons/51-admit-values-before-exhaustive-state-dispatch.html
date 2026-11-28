@@ -88,7 +88,9 @@ if (tryDecodeState(20, accepted)) {
 <p>Use the D compiler selected in the setup lesson. The following DMD command enables unittest blocks and warnings. The sample remains uncompiled in the current mirror environment. Stop on a compiler error before running the executable; avoid -release while learning because assertions are part of this exercise.</p>
 <pre><code class="language-powershell">Set-Location C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary
 dmd -unittest -w -ofexhaustive_states.exe exhaustive_states.d
-.\exhaustive_states.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\exhaustive_states.exe
+.\exhaustive_states.exe --DRT-testmode=run-main</code></pre>
 <h2>Understand the expected output</h2>
 <p>main decodes the invented number 20 and prints its label. It never starts another program. The unittest blocks are normally quiet on success; a failed assertion interrupts the run. This expected text therefore demonstrates the value mapping only.</p>
 <pre><code class="language-text">Umicom D state example: process created; readiness unknown</code></pre>

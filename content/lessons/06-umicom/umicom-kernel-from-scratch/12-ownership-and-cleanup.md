@@ -98,3 +98,7 @@ Return to [Learning C](../../../courses/learning-c/index.html) for pointers, str
 [Previous: Test storage boundaries without changing a disk](11-testing-storage-boundaries.md)
 
 [Next: Read a file one bounded part at a time](13-read-file-ranges.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

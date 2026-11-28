@@ -59,3 +59,7 @@ The small experiments in this course do not establish a deployed blockchain, sec
 *Service to Many Leads to Greatness.*
 
 [Next: Lab: trace a stable job queue](priority-queue-reading-lab.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

@@ -70,3 +70,7 @@ Ask the instructor for the intended HTTP address and application context. For th
 The same distinction applies to Umicom Framework. A reviewed application identity is one record. The result from a bounded HTTP request is another. Keep both when describing whether a service started and serves the intended route.
 
 [Web server course](index.md) · [Native C23 service](06-compare-a-native-c-web-service.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Previous · Map the jobs in a deployed website](07-map-the-jobs-in-a-deployed-website.md) · [Next · Check an Apache configuration copy](09-check-an-apache-configuration-copy.md)

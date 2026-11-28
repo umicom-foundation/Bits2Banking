@@ -1,0 +1,19 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-eiffel.html
+
+PURPOSE:
+Eiffel — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Eiffel — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>Eiffel — language course</h1><p><a href="subjects.md#early-languages-and-small-teaching-languages">Early languages and small teaching languages</a> · <a href="../course-index/letter-e.html#languages">Languages beginning with E</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Read a routine's result</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Read a routine's result</h2><pre><code>twice (n: INTEGER): INTEGER
+    do
+        Result := n + n
+    end</code></pre><p>This routine belongs inside a class. Eiffel gives the return value the name Result. A call with 7 assigns 14 to it and returns that value when the routine ends.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change the assignment to Result := n + 1. The same call now returns 8.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Compilation.</strong> The Gobo Eiffel compiler generates C.</p><p><a href="https://www.gobosoft.com/eiffel/gobo/tool/gec/doc/usage.html">gobosoft.com</a></p><h3>Using C or assembly</h3><ul><li>Gobo's gec compiler generates C, then invokes a C toolchain. <a href="https://www.gobosoft.com/eiffel/gobo/tool/gec/doc/usage.html">gobosoft.com</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-logo.html">Compare a related language: Logo</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-ec.html">Previous: eC</a> · <a href="study-elixir.html">Next: Elixir</a></nav><section><h2>Language record</h2><ul><li data-registry-id="eiffel"><a href="https://pldb.io/concepts/eiffel.html">Eiffel in PLDB</a></li></ul></section></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

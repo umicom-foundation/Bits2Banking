@@ -100,3 +100,7 @@ Two equal-sized microbatches produce gradients `[6, 0]` and `[0, 2]` for the sam
 The mean is `[(6 + 0)/2, (0 + 2)/2] = [3, 1]`. Its norm is `sqrt(10) ≈ 3.1623`. The factor is `2/sqrt(10) ≈ 0.63246`. The clipped gradient is approximately `[1.8974, 0.6325]`.
 
 </details>
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

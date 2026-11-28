@@ -85,3 +85,7 @@ Byte-completion agreement can confirm a literal reference spelling. It cannot pr
 ## What comes next
 
 Lesson 28 connects the Framework benchmark contract to the actual Umicom LLM application, demonstrating thin product composition and reproducible checkpoint evaluation.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

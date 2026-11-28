@@ -26,3 +26,7 @@ The first lab uses a real production parser on the host. Memory mapping, interru
 [Previous: Understand your first boot](understand-your-first-boot.md)
 
 [Next: A byte span is not a string](02-bounded-input.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

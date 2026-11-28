@@ -151,3 +151,7 @@ original schedule change, the claimed exact-resume experiment changes too.
 Explain why the fifth training update after restoring the combined checkpoint
 must use the rate for absolute step 5, not the rate for the first step of a
 fresh optimiser.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

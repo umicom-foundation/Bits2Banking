@@ -80,3 +80,7 @@ In `test_training_gradients.c`, the forward pass uses an input matrix, a weight,
 4. Describe how a finite-number check protects an iterative training system.
 
 **Next:** [Lesson 07 — Gradients and automatic differentiation](07-gradients-and-backpropagation.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

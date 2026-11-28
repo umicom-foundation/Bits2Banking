@@ -86,3 +86,7 @@ Different platforms, compiler settings or math libraries can affect floating-poi
 </details>
 
 **Next:** [Lesson 31 — Sign Windows Releases Without Bypassing Security](31-sign-windows-releases-and-protect-trust.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

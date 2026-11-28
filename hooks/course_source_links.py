@@ -32,6 +32,8 @@ import runpy
 _publication = runpy.run_path(str(Path(__file__).with_name('publication_artifacts.py')))
 native_pack_resources = _publication['native_pack_resources']
 public_repository_file = _publication['public_repository_file']
+# Use the same complete-page write contract as the branding hook.
+replace_rendered_page = _publication['replace_rendered_page']
 
 _files = ()
 # Read complete attribute values so text such as href= inside a title cannot
@@ -107,6 +109,13 @@ def publication_link(value, source, destination, documents, repository=None,
     if published is None:
         # Standalone source HTML keeps repository-relative links for offline use.
         # Publication maps only admitted public repository files to GitHub.
+        # The resolver above has already followed links and produced a canonical
+        # source path. An ordinary page or asset still beneath content/ is
+        # served by the site. Only candidates outside it need the repository's
+        # separate file and publication checks. A link resolving into labs/
+        # therefore still goes through the complete public-source policy.
+        if repository is not None and target.is_relative_to(repository[0] / "content"):
+            return value
         source_link = repository_source_link(url, target, repository)
         if source_link is not None:
             return source_link
@@ -212,6 +221,27 @@ def on_page_markdown(markdown, page, config, files):
     repository = repository_context(config, docs)
     path = page.file.abs_src_path
     _markdown_scope = (Path(path).resolve(), repository) if repository and path else None
+    # MkDocs assigns a README the same output URL as its neighbouring index.
+    # These four owned wrappers publish the original notes at independent addresses
+    # while the ordinary course and example homepages keep their existing URLs.
+    note_pages = {
+        "community/examples/notes-word-count/reading-notes.md",
+        "courses/llm-from-scratch/reading-notes.md",
+        "courses/maths-for-ai/reading-notes.md",
+        "labs/reading-notes.md",
+    }
+    note_marker = "<!-- umicom-reading-note-source -->"
+    if path and note_marker in markdown:
+        source = Path(path).resolve()
+        if source.is_relative_to(docs) and source.relative_to(docs).as_posix() in note_pages:
+            original = source.with_name("README.md")
+            if original.is_symlink() or not original.is_file():
+                raise ValueError(f"Missing original reading notes for {source.name}")
+            # A source reader sees the fallback title. Publication inserts the
+            # original manuscript, which supplies that same title and its full text.
+            title_and_marker = re.escape(note_marker) + r"\r?\n# [^\r\n]+"
+            markdown = re.sub(title_and_marker, lambda _: original.read_text(encoding="utf-8-sig"),
+                              markdown, count=1)
     # The checked-in Markdown stays useful when read directly in a clone.
     return markdown
 
@@ -244,6 +274,12 @@ def on_post_build(config):
     for entry in _files:
         manuscript = entry.is_documentation_page()
         course_html = entry.src_uri.startswith('courses/') and entry.src_uri.endswith('.html')
+        # The course finder also publishes standalone HTML outside courses/. Convert its
+        # manuscript links in the web copy while the source remains usable by offline readers.
+        course_html = course_html or (
+            entry.src_uri.startswith(('library/language-courses/', 'library/course-index/'))
+            and entry.src_uri.endswith('.html')
+        )
         if not manuscript and not course_html:
             continue
         if not entry.abs_src_path:
@@ -267,4 +303,7 @@ def on_post_build(config):
                 old, source, destination, destinations, repository,
                 resolve_target=resolve_target).result()
             if new != old:
-                destination.write_text(new, encoding='utf-8', newline='\n')
+                # The earlier direct write could leave a broken lesson if the
+                # disk filled. Publish the complete set of revised links together.
+                # destination.write_text(new, encoding='utf-8', newline='\n')
+                replace_rendered_page(destination, new)

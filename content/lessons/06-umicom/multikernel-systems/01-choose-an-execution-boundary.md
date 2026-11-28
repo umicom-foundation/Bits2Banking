@@ -37,3 +37,7 @@ A **multikernel** coordinates operating-system work across kernel instances. Bar
 4. Record what would change your choice. A requirement to verify a guest memory boundary calls for hypervisor evidence. A shared driver reset can still stop otherwise independent workers.
 
 The Umicom OS decision register records the GNU Linux-libre production direction. The diskless foundation documents a Linux build recipe that can be checked independently. Record the actual recipe, firmware and provider before claiming a free-system profile. [Umicom Kernel decision register](https://github.com/umicom-foundation/umicom-kernel/blob/main/docs/DECISION_REGISTER.md) · [Umicom OS architecture](https://github.com/umicom-foundation/umicom-os/blob/main/docs/foundation/architecture.md) · [The Multikernel paper](https://people.inf.ethz.ch/troscoe/pubs/sosp09-barrelfish.pdf)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Tell startup from readiness](02-tell-startup-from-readiness.md) · [Course outline · Multikernel systems and workload isolation](index.md)

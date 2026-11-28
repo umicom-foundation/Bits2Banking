@@ -86,3 +86,7 @@ Record inputs, expected outputs and refusal cases before extending the example. 
 [Terminal and editor setup guide](../learning-c/terminal-to-visual-studio.md)
 
 [Previous lesson](sequence-split-contract-lab.md) · [Course contents](index.md) · [Next lesson](llm-from-scratch/prepare-reviewed-documents.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

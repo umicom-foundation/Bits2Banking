@@ -95,3 +95,7 @@ rewind cannot discard adapter leaves accidentally.
 
 **Key point:** Reliable training requires mathematical parity, valid object
 lifetimes, correct update order and failure-atomic outputs.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

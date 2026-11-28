@@ -82,3 +82,7 @@ Record the model shape, initial loss, gradient norms, updated losses, tape peak 
 **Exercise C.** Can decreasing MSE on three teaching tokens certify the quality of a general assistant? **Answer:** no. Quality and generalisation require separate held-out language-model evaluations.
 
 **Next:** [Lesson 88 — Verify rotary training results](88-verify-rope-optimisation-and-results.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

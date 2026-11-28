@@ -98,3 +98,7 @@ If the compiler says a writer does not implement `write`, compare the method nam
 - [Classes, interfaces and records](https://dev.java/learn/language/oop/)
 
 [Previous · Total an array with a method](13-total-an-array-with-a-method.md) · [Next · Group deliveries with collections](15-group-deliveries-with-collections.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Java](index.md)

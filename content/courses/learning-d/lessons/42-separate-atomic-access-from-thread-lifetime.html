@@ -67,7 +67,9 @@ result is checked only after both workers have completed</code></pre>
 <p>Use a supported DMD installation and keep unit checks enabled. Run one command at a time. A failed compilation means the current source was not qualified, even if an older executable still exists. The current mirror does not contain a validated D compiler, so this example remains authored and unexecuted here.</p>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd -unittest -checkaction=context -of=thread_counter_d.exe thread_counter.d
-&amp; .\thread_counter_d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; .\thread_counter_d.exe
+&amp; .\thread_counter_d.exe --DRT-testmode=run-main
 $LASTEXITCODE</code></pre>
 <h2>Read the expected result and unit check</h2>
 <p>A successful main run prints Completed increments: 20000 and confirms that both workers joined before the final result was observed. It exits zero. With -unittest, the module's unit block also runs a separate worker pair before main, checks its count and finishes its joins. runPair resets the counter before each serial run. An explicit runtime comparison remains in main so that the result is still checked independently of assertions.</p>

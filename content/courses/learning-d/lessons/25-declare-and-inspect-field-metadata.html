@@ -59,7 +59,9 @@ describe!AccountSnapshot();</code></pre>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd --version
 dmd -unittest -of=field_metadata.exe field_metadata.d
-.\field_metadata.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\field_metadata.exe
+.\field_metadata.exe --DRT-testmode=run-main</code></pre>
 <ol><li>Open PowerShell and change to the lab directory using the command below. Verify that field_metadata.d is present.</li><li>Run dmd --version. If PowerShell cannot find it, return to the course installation lesson and finish installing a D compiler. Do not rename the source file to an executable.</li><li>Compile with unit tests enabled and check the exit code before running the result. Stop if compilation reports an error.</li><li>Run field_metadata.exe and compare its lines with the expected example. Keep the compiler version and command with your own results.</li></ol>
 <p>The labels describe the fields while the stored values remain 17 and 1250. If a compiler prints a different type spelling, examine the generated description and compiler version rather than treating the spelling as a portable protocol. The example’s semantic field types and widths are the important contract.</p>
 <pre><code class="language-text">account: uint =&gt; Account number

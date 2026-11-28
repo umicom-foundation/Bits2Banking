@@ -193,3 +193,7 @@ Save or download the supplied LF fixture unchanged. If copied text has CRLF line
 - [Earlier checked translation exercise](10-check-a-c-java-translation.md)
 
 [Previous · Package a report as a module](20-package-a-report-as-a-module.md) · [Next · Records and a journal](01-records-and-a-journal.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Copy between typed lists](22-copy-between-typed-lists.md) · [Course outline · Learning Java](index.md)

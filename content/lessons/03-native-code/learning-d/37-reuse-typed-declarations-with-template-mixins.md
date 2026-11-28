@@ -115,7 +115,9 @@ Use a PowerShell terminal with the DMD compiler available. The -unittest option 
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd -unittest -checkaction=context typed_counter_mixins.d -of=typed-counter-mixins.exe
-.\typed-counter-mixins.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\typed-counter-mixins.exe
+.\typed-counter-mixins.exe --DRT-testmode=run-main
 ~~~
 
 

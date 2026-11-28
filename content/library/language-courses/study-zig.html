@@ -1,0 +1,19 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-zig.html
+
+PURPOSE:
+Zig — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Zig — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>Zig — language course</h1><p><a href="subjects.md#systems-devices-and-native-software">Systems, devices and native software</a> · <a href="../course-index/letter-z.html#languages">Languages beginning with Z</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Read a small typed test</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Read a small typed test</h2><pre><code>const std = @import(&quot;std&quot;);
+test &quot;two pairs&quot; {
+    try std.testing.expectEqual(@as(u8, 4), @as(u8, 2) + 2);
+}</code></pre><p>Both sides describe the same small unsigned value. Zig's test runner reports success when the values match. There is no application print statement here.</p></section><section id="change"><h2>2. Change one detail</h2><p>Replace the expected 4 with 5. The comparison now fails, which shows the difference between the expected answer and the calculated one.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Compilation.</strong> Zig offers native code generation and a C backend with version- and target-dependent coverage.</p><p><a href="https://ziglang.org/download/0.11.0/release-notes.html">ziglang.org — release-notes.html</a> · <a href="https://ziglang.org/documentation/master/">ziglang.org — master</a></p><h3>Using C or assembly</h3><ul><li>Zig's C backend emits C for supported versions, targets and language features. <a href="https://ziglang.org/download/0.11.0/release-notes.html">ziglang.org</a></li><li>Use an exported function with C-compatible types and match the C header declaration. <a href="https://ziglang.org/documentation/master/">ziglang.org</a></li><li>The compiler exposes -femit-asm to write native target assembly. <a href="https://github.com/ziglang/zig/blob/master/src/main.zig">github.com</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="../languages/zig.md">Bits2Banking introduction with step-by-step instructions</a></li><li><a href="../../courses/learning-zig/index.html">Learning Zig</a></li><li><a href="study-ada.html">Compare a related language: Ada</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-zephir.html">Previous: Zephir</a> · <a href="study-zsh.html">Next: Zsh</a></nav><section><h2>Language record</h2><ul><li data-registry-id="zig"><a href="https://pldb.io/concepts/zig.html">Zig in PLDB</a></li></ul></section></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

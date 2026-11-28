@@ -192,3 +192,7 @@ bounded key/value cache for our existing small educational model. It does not
 claim a production-scale transformer, general C23 reasoning skill or guaranteed
 long-prompt acceleration. The source code and acceptance tests provide the
 evidence for each supported behaviour.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

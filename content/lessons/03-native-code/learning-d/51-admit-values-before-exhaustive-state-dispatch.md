@@ -170,7 +170,9 @@ Use the D compiler selected in the setup lesson. The following DMD command enabl
 ~~~powershell
 Set-Location C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary
 dmd -unittest -w -ofexhaustive_states.exe exhaustive_states.d
-.\exhaustive_states.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\exhaustive_states.exe
+.\exhaustive_states.exe --DRT-testmode=run-main
 ~~~
 
 

@@ -102,3 +102,7 @@ These commands must actually succeed in the local checkout before reporting a Wi
 4. Why must the entire destination remain unchanged after a rejected 95-element output capacity for a required 96-element tensor?
 
 **Next:** [Lesson 85 — Rotary attention on the training tape](85-build-rotary-attention-on-the-training-tape.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

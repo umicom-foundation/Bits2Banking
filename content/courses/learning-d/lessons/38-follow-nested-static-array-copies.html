@@ -55,7 +55,9 @@ static assert(Image.sizeof == 12);</code></pre>
 <p>Use the D compiler installation from the setup lesson. Open PowerShell in the laboratory directory. The -unittest option includes unit tests, and -checkaction=context requests useful context when supported checks fail. Run compilation first and stop if it fails. Do not execute a previous file left behind by an earlier successful build.</p>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd -unittest -checkaction=context -of=static_pixel_arrays.exe static_pixel_arrays.d
-&amp; .\static_pixel_arrays.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; .\static_pixel_arrays.exe
+&amp; .\static_pixel_arrays.exe --DRT-testmode=run-main
 $LASTEXITCODE</code></pre>
 <h2>Check each line against the ownership drawing</h2>
 <p>Expect the three lines below and exit code zero. If the first total changes, check whether you accidentally added ref to the outer loop in editRowCopies. If the second total remains 1530, check whether removeRed still references rows and pixels. If saved changes, verify that its declared representation remains Image rather than a dynamic view. If the compiler rejects a construct or attribute, inspect its exact diagnostic and compiler version before changing the example. Source review and C checks in another laboratory do not establish that this D executable has passed.</p>

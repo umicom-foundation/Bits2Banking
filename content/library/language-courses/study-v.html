@@ -1,0 +1,19 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-v.html
+
+PURPOSE:
+V — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>V — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>V — language course</h1><p><a href="subjects.md#systems-devices-and-native-software">Systems, devices and native software</a> · <a href="../course-index/letter-v.html#languages">Languages beginning with V</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Print the result of an expression</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Print the result of an expression</h2><pre><code>fn double(n int) int {
+    return n * 2
+}
+fn main() { println(double(5)) }</code></pre><p>The type comes after the parameter name. The next int describes the returned value. main calls the function and prints 10.</p></section><section id="change"><h2>2. Change one detail</h2><p>Replace 5 with 7 in main. The output changes to 14. The compiler can also retain C output for inspection.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Compilation.</strong> The V compiler's C backend emits C.</p><p><a href="https://docs.vlang.io/">docs.vlang.io</a> · <a href="https://github.com/vlang/v">github.com</a></p><h3>Using C or assembly</h3><ul><li>v -o program.c program.v selects C source output. <a href="https://github.com/vlang/v/blob/master/doc/docs.md">github.com</a> · <a href="https://docs.vlang.io/">docs.vlang.io</a></li><li>Export a V entry point with C-compatible types or build a shared library, then include the matching C declaration. <a href="https://docs.vlang.io/v-and-c.html">docs.vlang.io</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-vala.html">Compare a related language: Vala</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-umicom-c.html">Previous: Umicom C</a> · <a href="study-vala.html">Next: Vala</a></nav><section><h2>Language record</h2><ul><li data-registry-id="v"><a href="https://pldb.io/concepts/v.html">V in PLDB</a></li></ul></section></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

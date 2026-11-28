@@ -58,3 +58,7 @@ Open `umicom-c/examples/arithmetic.uc` in your Umicom source collection. Read th
 [Read this lesson in HTML](../../../courses/building-a-compiler-in-c/lessons/01-source-and-execution.html) · [Learning sequence](../../../start/learning-sequence.md)
 
 [Next: Read one token at a time](02-reading-tokens.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Compiler in C](index.md)

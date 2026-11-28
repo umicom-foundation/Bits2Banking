@@ -70,3 +70,7 @@ A narrow browser preview is not a qualified mobile application. Touch targets, o
 [Continue: A flexible course library](03-a-flexible-course-library.md)
 
 [Previous: Rules, colour and spacing](01-rules-colour-and-spacing.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning CSS](index.md)

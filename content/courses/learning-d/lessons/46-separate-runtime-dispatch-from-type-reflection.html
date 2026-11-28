@@ -46,7 +46,9 @@ require(cast(EmptyAllowedRule)positive is null, &quot;mismatched class&quot;);</
 <pre><code class="language-powershell">Set-Location C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary
 dmd --version
 dmd -unittest -g -of=virtual_rules-d.exe virtual_rules.d
-.\virtual_rules-d.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\virtual_rules-d.exe
+.\virtual_rules-d.exe --DRT-testmode=run-main</code></pre>
 <h2>8. Understand what the checks establish</h2>
 <p>Expected successful output is Umicom virtual rules: all checks passed. The unittest invokes checkRules and main invokes it again with fresh objects. Runtime checks use an ordinary require helper which throws on failure, so evaluation is not removed with assert. This verifies only the small admitted rule behavior once you run it. It does not measure allocator costs, garbage-collector latency, cross-language ABI compatibility or Framework integration.</p>
 <h2>9. Try deliberate failures</h2>

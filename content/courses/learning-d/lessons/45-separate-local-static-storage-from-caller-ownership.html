@@ -56,7 +56,9 @@ bool nextOwned(ref Counter state, ref uint outputValue) @safe nothrow @nogc
 <ol><li>Open labs/languages/native-language-boundary and inspect local_storage.d. It contains the record, all three functions, owner checks, a unittest block and main.</li><li>Confirm the selected compiler with Get-Command dmd and dmd --version. Follow the setup lesson if it is not installed.</li><li>Use the commands below. The active example uses an ordinary require function that throws on a false condition; its operations and checks remain active even if assertions are disabled. The initial assertion-based variant is retained in a disabled version block for review.</li><li>The unittest checks explicit owner state. main demonstrates the automatic and retained counters once, then checks explicit owners again.</li><li>Run the executable a second time. Each execution starts a new process and reproduces the same output. A static variable is not a saved database value.</li></ol>
 <h2>Commands and expected output</h2>
 <pre><code class="language-powershell">dmd -unittest -g -of=local_storage-d.exe local_storage.d
-.\local_storage-d.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\local_storage-d.exe
+.\local_storage-d.exe --DRT-testmode=run-main</code></pre>
 <pre><code class="language-text">Automatic calls: 1, 1
 Static calls: 1, 2
 Owned counters: left 3, right 1; refusal preserved 99</code></pre>

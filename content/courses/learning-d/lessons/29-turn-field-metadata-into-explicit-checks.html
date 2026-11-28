@@ -59,7 +59,9 @@ if (number &lt; rules[0].minimum || number &gt; rules[0].maximum)
 Get-Command dmd
  dmd --version
  dmd -unittest -checkaction=context -of=reflected-ranges.exe reflected_ranges.d
-&amp; &quot;.\reflected-ranges.exe&quot;</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; &quot;.\reflected-ranges.exe&quot;
+&amp; &quot;.\reflected-ranges.exe&quot; --DRT-testmode=run-main</code></pre>
 <h2>9. Know the expected result and qualification limit</h2>
 <p>The valid record is 640 by 360 with 20 steps. The invalid record has width zero. The intended output includes Valid object: true, First invalid field: width, and Original values remain: 640 x 360, steps 20. The unittest block covers low and high failures, inclusive endpoints, two errors with a defined first result, and unchanged valid input. The example has been source-reviewed but has not been compiled in the current qualification environment because no verified D compiler is available there. These are expected results for you to check, not a reported D test pass.</p>
 <h2>10. Try a compile-time failure separately</h2>

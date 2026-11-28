@@ -39,3 +39,7 @@ Reference: [Devicetree Specification](https://devicetree-specification.readthedo
 [Previous: Never execute a damaged prefix](04-damaged-console-lines.md)
 
 [Next: Keep firmware-owned pages out of the allocator](06-reserved-pages.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

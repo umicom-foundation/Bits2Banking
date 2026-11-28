@@ -63,3 +63,7 @@ Read the treasury lesson index in order, then complete its Stage 1 workbook. The
 Sammy Hegab · Umicom Foundation · Original learning material.
 
 [Next: Follow evidence through a payment](03-follow-evidence-through-a-payment.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../../courses/introduction-to-treasury-management-systems/index.html)

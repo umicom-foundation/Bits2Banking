@@ -130,3 +130,7 @@ First, use the formula above with a negative parameter of `−2.0` and a gradien
 5. Why is a model-only checkpoint insufficient for exact AdamW continuation?
 
 **Next:** [Supplement 19I — Learning-Rate Schedules and Reproducible Resume](19i-learning-rate-schedules-and-reproducible-resume.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -51,7 +51,9 @@ MIT
 <p>Use the D installation from the first lesson. The -unittest option includes the unittest block. -checkaction=context asks DMD to include useful context when checks fail. Do not add -release for this learning exercise. Run the two commands separately and stop on a build error. The compiler examples in this course require qualification in your installed D environment; a native C test result does not validate D source.</p>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd -unittest -checkaction=context budget_invariant.d -of=budget_invariant.exe
-.\budget_invariant.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\budget_invariant.exe
+.\budget_invariant.exe --DRT-testmode=run-main</code></pre>
 <h2>Walk through the expected results</h2>
 <ol><li>Default initialization starts at zero.</li><li>tryReset(5) succeeds, then tryConsume(2) leaves three.</li><li>tryConsume(4) and tryReset(1025) both return false and preserve three.</li><li>The unit tests also consume exactly the remaining amount, consume zero, and exercise the maximum allowed value.</li><li>The normal program prints Checked admission preserved 3; invariant documents 0..1024. It returns a nonzero code if ordinary admission behaves incorrectly.</li></ol>
 <h2>Do not confuse language checking with memory safety</h2>

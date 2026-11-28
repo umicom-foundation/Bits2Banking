@@ -88,3 +88,7 @@ The integration-test target additionally enables an incompatible-pointer-type di
 4. Describe why preserving the public decoder ABI is preferable to widening it for one test.
 
 **Key point:** a successful CTest result requires a successfully compiled test executable. Fix the earliest compiler diagnostic before interpreting missing test binaries as model-quality failures.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

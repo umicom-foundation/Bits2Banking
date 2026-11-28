@@ -85,3 +85,7 @@ Continue with [the C lesson on bits and hexadecimal](../../learning-c/17-bits-an
 [Previous: Read a file one bounded part at a time](13-read-file-ranges.md)
 
 [Next: Test the boundary between a program and the Kernel](15-test-user-memory-boundaries.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

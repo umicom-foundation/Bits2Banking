@@ -51,7 +51,9 @@ MIT
 <pre><code class="language-powershell">Set-Location C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary
 dmd --version
 dmd -unittest -g -of=output_publication.exe output_publication.d
-&amp; .\output_publication.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; .\output_publication.exe
+&amp; .\output_publication.exe --DRT-testmode=run-main
 $LASTEXITCODE</code></pre>
 <h2>7. Follow the boundary cases</h2>
 <p>Adding twenty and twenty-two should publish forty-two. Adding uint.max and zero should succeed at the boundary. Adding uint.max and one must be refused. Start the output at 71 before each refusal: the ref version retains it; the out wrapper leaves the default zero. The unit tests also pass the same named value as both input expressions and the ref output. Because the two inputs are received by value, their values are established for this function's calculation before it publishes the result. This does not authorize arbitrary aliasing in unrelated pointer-based C APIs.</p>

@@ -28,3 +28,7 @@ This input policy is useful beyond an educational shell, but it does not turn th
 [Previous: Reject overflow before multiplying](03-overflow-and-ownership.md)
 
 [Next: Read firmware bytes without following their addresses](05-firmware-metadata.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

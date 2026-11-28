@@ -120,3 +120,7 @@ Because these tests use synthetic training evidence, passing them demonstrates t
 The publisher policy is evaluated at the caller-supplied UTC second; a signing-time claim would require independent timestamp evidence. Changing a signed publication's source-lock bytes must cause a verification failure. Finally, **the receipt itself is unsigned and editable**: preserve and independently reverify the original signed files and trust policy before making decisions.
 
 **Next:** Lesson 48 shows how to turn these checks into a fail-closed native release-validation process.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

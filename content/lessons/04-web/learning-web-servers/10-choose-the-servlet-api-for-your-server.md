@@ -42,3 +42,7 @@ javap -classpath $classes -verbose btb.web.SummaryServlet |
 When building a native Umicom service, use the equivalent check for the target Framework interfaces. Record the headers and library versions you compiled against, then verify the running service’s response separately.
 
 [Return to the Web Servers course](index.md) · [Inspect a JBoss EAP deployment](08-inspect-a-jboss-eap-deployment.md) · [Tomcat supported specifications](https://tomcat.apache.org/whichversion.html) · [JBoss EAP component versions](https://docs.redhat.com/en/documentation/red_hat_jboss_enterprise_application_platform/8.1/html/migration_guide/preparing-for-migration-to-jboss-eap-8_default)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Previous · Check an Apache configuration copy](09-check-an-apache-configuration-copy.md) · [Next · Follow a request in an access log](11-follow-a-request-in-an-access-log.md)

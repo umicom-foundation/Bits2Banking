@@ -1,5 +1,7 @@
 # Checked progress batches in D
 
+![Umicom](../../../content/assets/branding/umicom-wordmark.svg) · [Umicom icon](../../../content/assets/branding/umicom-icon.svg)
+
 Start with `progress.d`, which contains `remainingLessons`, its unit tests and a main function. `batches.d` imports that existing calculation and applies it to several courses. These are language exercises, not a replacement for Framework's shared learning services.
 
 ## Prepare and run
@@ -10,7 +12,13 @@ Install DMD for your operating system. In PowerShell or bash, confirm `dmd --ver
 dmd -unittest -of=progress-checks progress.d batches.d
 ~~~
 
+<!-- The D runtime can finish after reporting the checks. Use an explicit runtime mode for the output required in each step.
 On Windows PowerShell, run `./progress-checks.exe`. On Linux or macOS bash, run `./progress-checks`. Successful unit tests are normally silent; the existing main function then prints `Remaining lessons: 3`. A failed assertion stops the program. Do not use release options that disable checks for this exercise.
+-->
+1. In PowerShell, run `./progress-checks.exe --DRT-testmode=test-only`. In bash, run `./progress-checks --DRT-testmode=test-only`. With the standard D runtime used here you see a summary of the two modules that passed.
+2. To also run the example, enter `./progress-checks.exe --DRT-testmode=run-main` in PowerShell or `./progress-checks --DRT-testmode=run-main` in bash. After the checks pass, the program prints `Remaining lessons: 3`. A failed check stops that run. Keep checks enabled for this exercise.
+
+[D runtime test options](https://dlang.org/library/core/runtime/run_module_unit_tests.html)
 
 The `-unittest` switch includes the unittest blocks from both modules. Compiling only progress.d does not run the new batch checks. Keep the existing source file name because the import names that module.
 

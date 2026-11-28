@@ -108,3 +108,7 @@ The final answer is **not always one universal status**. Different organisations
 You can make a dated cash ladder, calculate simple interest under a stated day-count convention, recognise a funding gap, describe both legs of an FX swap, understand repo cash and collateral, and follow a trade towards settlement. Those are meaningful foundations for learning the Calypso object model and the software that manages it.
 
 In the next stage, we will examine reference data, trade workflows and how to read a real financial requirement before attempting any programming. **You do not need access to a licensed Calypso environment to complete these foundation lessons.**
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

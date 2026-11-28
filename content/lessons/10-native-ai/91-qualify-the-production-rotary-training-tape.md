@@ -68,3 +68,7 @@ A further acceptance requirement is memory safety: nodes created by a failed ope
 4. Why retain the decoder's original checkpoint codec? **This gradient test does not define a new model architecture or migration.**
 
 Continue with [Mathematics Unit 17](../11-maths-for-ai/17-backpropagation-from-a-small-example.md) for a slower chain-rule explanation, then study native tape memory and rollback in Lesson 92.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

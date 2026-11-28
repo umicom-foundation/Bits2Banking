@@ -141,3 +141,7 @@ Next: [Remember projects without deleting their files](29-remember-projects-with
 Shared services and application lifetimes · Lesson 4 of 6.
 
 [Previous: Close background work safely](10-close-background-work.md) · [Next: Follow protocol message boundaries](22-follow-protocol-message-boundaries.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Umicom Framework](index.md)

@@ -77,3 +77,7 @@ Run two independently reviewed plans with the **same evaluation source files and
 <details><summary>Knowledge check: are seeds enough?</summary><p>No. Equal random seeds do not guarantee comparable training if the source files, file order, model configuration, optimiser, compiler environment or training plan changes. Reproducibility depends on the entire recorded experimental context.</p></details>
 
 **Next:** learn what a checkpoint actually proves and what it does not.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

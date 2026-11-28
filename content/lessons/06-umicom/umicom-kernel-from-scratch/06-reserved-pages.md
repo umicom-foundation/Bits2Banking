@@ -38,3 +38,7 @@ The current normal bootstrap applies the firmware reservation table. Parsing eve
 [Previous: Read firmware bytes without following their addresses](05-firmware-metadata.md)
 
 [Next: How a program asks the Kernel for a service](07-native-system-calls.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

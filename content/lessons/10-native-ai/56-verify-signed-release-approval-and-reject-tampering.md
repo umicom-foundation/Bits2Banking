@@ -84,3 +84,7 @@ These tests use ephemeral Ed25519 private keys in disposable local test workspac
 4. Explain why checking just the batch SHA-256 without rechecking publisher policy would be insufficient.
 
 **Key point:** a reliable release gate requires agreement among approval-key trust, original signed publication integrity, current publisher policy, ordered batch identity and separately reviewed model readiness.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

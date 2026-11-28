@@ -109,3 +109,7 @@ Sammy Hegab · Umicom Foundation · MIT. Original learning material.
 Working with more information · Lesson 3 of 4.
 
 [Previous: Group related values in a structure](12-structures-and-complete-results.md) · [Next: Connect declarations, source files and the linker](15-headers-objects-and-linking.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Connect borrowed memory to bounded system input](11-bounded-spans-and-rejection.md)

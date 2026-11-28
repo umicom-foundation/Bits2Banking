@@ -49,3 +49,7 @@ After numeric, policy, evaluation and authorised release checks, not merely afte
 [Next](050-preserve-a-trusted-reference-tip-across-process-restarts.md) | [Course route](../../courses/distributed-learning/ledger-coordination-and-evidence.html) · [Previous lesson](048-complete-a-permissioned-worker-authentication-capstone.md)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

@@ -53,3 +53,7 @@ $LASTEXITCODE
 Expect `Syntax OK` and `0` again. A syntax check is one part of preparing a server configuration. After an actual start or reload, an HTTP check can confirm that the expected site responds on its configured port. The same difference matters in Umicom Webserver when a candidate configuration is checked before applying it.
 
 [Return to the Web Servers course](index.md) · [Read an HTTP exchange](02-read-an-http-exchange.md) · [Apache httpd command reference](https://httpd.apache.org/docs/2.4/en/programs/httpd.html)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Previous · Inspect a Red Hat JBoss EAP deployment](08-inspect-a-jboss-eap-deployment.md) · [Next · Choose the Servlet API for your server](10-choose-the-servlet-api-for-your-server.md)

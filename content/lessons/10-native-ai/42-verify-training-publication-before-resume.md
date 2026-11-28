@@ -120,3 +120,7 @@ source-lock verifier must compare an approved immutable snapshot separately.
 **Question:** Can the verifier turn unsigned hashes into proof of authorship?  
 **Answer:** No. Signatures, publisher identity, trusted keys and host reviews
 remain independent tasks.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

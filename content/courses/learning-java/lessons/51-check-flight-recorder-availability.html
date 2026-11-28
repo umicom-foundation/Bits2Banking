@@ -1,0 +1,66 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-java/lessons/51-check-flight-recorder-availability.html
+
+PURPOSE:
+Inspect the diagnostics a Java launch can reach before trying to collect events.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check Flight Recorder availability | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Check Flight Recorder availability</h1>
+<p>The previous lesson read a valid recording that contained zero report events. That is a different situation from starting a Java process that cannot use Flight Recorder. Use a small capability check to tell those situations apart before you try to collect events.</p>
+<h2>1. Check a full JDK</h2>
+<ol>
+<li>Save <a href="../../../labs/java-path/runtime-diagnostics/CheckFlightRecorder.java" download>CheckFlightRecorder.java</a> in a practice folder. Open PowerShell there.</li>
+<li>Run <code>java -version</code> and <code>javac -version</code>. Use a full OpenJDK 21 or newer and keep both commands on the same JDK.</li>
+<li>Compile and run the check.</li>
+</ol>
+<pre><code class="language-powershell">javac --release 21 -Xlint:all -Werror .\CheckFlightRecorder.java
+java -cp . CheckFlightRecorder
+</code></pre>
+<p>On a full JDK with Flight Recorder available, expect this line.</p>
+<pre><code class="language-text">Flight Recorder available.
+</code></pre>
+<h2>2. Launch with only the base module</h2>
+<p>A module is a named group of Java packages. <code>--limit-modules java.base</code> limits the modules the next launch can see. Try the same compiled program with that setting and inspect its exit code.</p>
+<pre><code class="language-powershell">java --limit-modules java.base -cp . CheckFlightRecorder
+$LASTEXITCODE
+</code></pre>
+<pre><code class="language-text">Flight Recorder module unavailable.
+0
+</code></pre>
+<p>Exit code <code>0</code> tells the shell that the probe finished. The text reports what the probe found. This run diagnosed a missing module in the launch configuration. A valid empty recording instead describes a collection that opened successfully and had no matching events.</p>
+<h2>3. Add Flight Recorder back for one launch</h2>
+<p>Keep the restricted launch and add <code>jdk.jfr</code> explicitly. This changes only the new Java process.</p>
+<pre><code class="language-powershell">java --limit-modules java.base,jdk.jfr --add-modules jdk.jfr -cp . CheckFlightRecorder
+</code></pre>
+<pre><code class="language-text">Flight Recorder available.
+</code></pre>
+<h2>4. Read the two checks</h2>
+<ol>
+<li><code>ModuleLayer.boot().findModule(&quot;jdk.jfr&quot;)</code> asks whether the module is in the running application's startup layer. If it is absent, the program prints the module status and returns before calling the recorder API.</li>
+<li><code>FlightRecorder.isAvailable()</code> then asks whether this JVM supports the recorder. A JVM with the module but without recorder capability prints <code>Flight Recorder unavailable in this JVM.</code></li>
+<li>The probe ends after reporting capability. To collect events, open a recording separately as you did in <a href="49-record-report-decisions-with-jfr.html">Record report decisions with JFR</a>.</li>
+</ol>
+<p>If the normal launch reports a missing module, try the explicit launch from step 3. If Java reports <code>Module jdk.jfr not found</code>, select a full JDK that contains it. If you only need a current heap measurement, continue to <a href="52-read-a-live-heap-snapshot.html">Read a live heap snapshot</a>.</p>
+<ul>
+<li><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/ModuleLayer.html">Java 21 ModuleLayer API</a></li>
+<li><a href="https://docs.oracle.com/en/java/javase/21/docs/api/jdk.jfr/jdk/jfr/FlightRecorder.html">Java 21 FlightRecorder API</a></li>
+<li><a href="https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html">Java 21 launcher options</a></li>
+</ul>
+<nav aria-label="Lesson navigation"><a href="50-count-report-decisions-in-a-recording.html">Previous lesson</a> · <a href="52-read-a-live-heap-snapshot.html">Next lesson</a> · <a href="../index.html">Java course</a> · <a href="../../../lessons/03-native-code/learning-java/51-check-flight-recorder-availability.md">Markdown edition</a></nav>
+</article></main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

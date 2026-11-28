@@ -109,3 +109,7 @@ Sammy Hegab · Umicom Foundation · MIT. Original learning material.
 Working with more information · Lesson 1 of 4.
 
 [Next: Group related values in a structure](12-structures-and-complete-results.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Let a function read memory you still own](10-pointers-and-borrowing.md)

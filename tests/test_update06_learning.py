@@ -29,16 +29,24 @@ NEW_VIDEOS = (
 )
 
 
-def test_new_chapters_exist_and_appear_in_navigation():
-    nav = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+# This check formerly searched the whole configuration, including commented menu history.
+# The shared fixture reads active destinations and preserves their order and duplicates.
+# def test_new_chapters_exist_and_appear_in_navigation():
+#     nav = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+def test_new_chapters_exist_and_appear_in_navigation(active_menu_paths):
+    nav = active_menu_paths
     for relative in NEW_LESSONS:
         assert (CONTENT / relative).is_file(), relative
         assert nav.count(relative) == 1, f"Missing or duplicated navigation: {relative}"
         assert (CONTENT / relative).read_text(encoding="utf-8").startswith("# ")
 
 
-def test_original_islam_volume_navigation_is_preserved():
-    nav = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+# This check formerly searched the whole configuration, including commented menu history.
+# The shared fixture reads active destinations and preserves their order and duplicates.
+# def test_original_islam_volume_navigation_is_preserved():
+#     nav = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+def test_original_islam_volume_navigation_is_preserved(active_menu_paths):
+    nav = active_menu_paths
     original = (
         "introduction_to_islam.md", "history_of_money.md", "decline_of_sound_money.md",
         "modern_banking_and_finance.md", "technology_and_banking.md",
@@ -92,9 +100,13 @@ def test_relative_links_in_new_reading_paths_resolve():
             assert (page.parent / ref).is_file(), f"{page}: broken relative link to {ref}"
 
 
-def test_video_scripts_are_linked_from_video_index():
+# Use the published menu for occurrence counts. The separate video index below is still checked.
+# def test_video_scripts_are_linked_from_video_index():
+def test_video_scripts_are_linked_from_video_index(active_menu_paths):
     index = (CONTENT / "videos" / "index.md").read_text(encoding="utf-8")
-    nav = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+    # The old text scan also matched paths in preserved YAML comments.
+    # nav = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+    nav = active_menu_paths
     for relative in NEW_VIDEOS:
         assert (CONTENT / relative).is_file()
         assert relative.removeprefix("videos/") in index

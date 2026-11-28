@@ -65,3 +65,7 @@ Sketch a negative test, a relevant resource or memory bound, and a realistic exp
 [Lesson 32](032-measure-verified-work-instead-of-gpu-hour-claims.md) · [Lesson 34](034-compare-privacy-of-individual-and-aggregated-updates.md) · [HTML study route](../../courses/distributed-learning/worker-messaging-and-replay.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

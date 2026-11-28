@@ -66,3 +66,7 @@ A matching hash of **unsigned** data is not independent evidence that the source
 3. Which layer should choose the policy in Umicom Studio? **An explicit application request checked by the shared Framework contract.**
 
 [Illustrated HTML lesson](../../courses/llm-from-scratch/lessons/77-bind-positions-to-checkpoint-identity.html) · [Mathematics: rotary position](../11-maths-for-ai/07-angles-and-rotary-position.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

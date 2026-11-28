@@ -68,3 +68,7 @@ A caller may stop requesting tokens and destroy the session. The Framework frees
 </details>
 
 **Companion reading:** [Illustrated Lesson 65](../../courses/llm-from-scratch/lessons/65-stream-native-llm-tokens-one-at-a-time.html) · [Previous: Parity and Bounded Memory](64-test-cached-generation-parity-and-memory.md) · [Next: Streaming Verification](66-test-streamed-generation-parity-and-cancellation.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

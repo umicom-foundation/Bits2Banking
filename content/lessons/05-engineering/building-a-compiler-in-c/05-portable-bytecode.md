@@ -54,3 +54,7 @@ Open `umicom-c/src/bytecode.c` in your Umicom source collection. Read the named 
 [Previous: Execute instructions with checked arithmetic](04-checked-execution.md)
 
 [Next: Explain failures and test the boundaries](06-errors-and-tests.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Compiler in C](index.md)

@@ -77,3 +77,7 @@ Look for the manifest entries for `train/account.c`, `train/notes.c` and `eval/p
 <details><summary>Reveal suggested answers</summary><p>UTF-8 uses one or more bytes per code point. ASCII `C` is byte 67 plus the reserved offset 4, giving ID 71. No: next-token training is not evidence of functional correctness, security or business-domain understanding.</p></details>
 
 **Next:** assemble the bytes into carefully shaped input and target windows.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

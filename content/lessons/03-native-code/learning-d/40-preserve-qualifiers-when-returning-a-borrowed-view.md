@@ -138,7 +138,9 @@ The supplied function returns a slice of caller-provided storage. Its safe use d
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd -unittest -checkaction=context -of=qualifier_preserving_views.exe qualifier_preserving_views.d
-& .\qualifier_preserving_views.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & .\qualifier_preserving_views.exe
+& .\qualifier_preserving_views.exe --DRT-testmode=run-main
 ~~~
 
 1. Open the native-language-boundary lab folder in your Bits2Banking checkout.

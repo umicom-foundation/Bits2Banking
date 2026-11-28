@@ -65,3 +65,7 @@ The Framework cache allocation planner supplies `cacheHeapBytes`. That excludes 
 **Key point:** First preserve numerical and positional correctness; then measure computational work and real performance separately.
 
 **Next:** [Compare inference performance with verified evidence](68-qualify-native-generation-performance.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

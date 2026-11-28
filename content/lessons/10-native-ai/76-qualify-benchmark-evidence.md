@@ -70,3 +70,7 @@ A useful negative test fills the output structure with a sentinel, makes a call 
 3. Does a SHA-256 digest prove who published a checkpoint? **No**; authenticity requires an independent trust and signature policy.
 
 [Illustrated HTML lesson](../../courses/llm-from-scratch/lessons/76-qualify-benchmark-evidence.html) · [Lesson 75: Benchmark a prefix](75-benchmark-native-prefix-inference.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

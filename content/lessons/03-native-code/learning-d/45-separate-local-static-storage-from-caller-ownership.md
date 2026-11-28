@@ -121,7 +121,9 @@ The local name state remains hidden outside the function, but its storage persis
 
 ~~~powershell
 dmd -unittest -g -of=local_storage-d.exe local_storage.d
-.\local_storage-d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\local_storage-d.exe
+.\local_storage-d.exe --DRT-testmode=run-main
 ~~~
 
 ~~~text

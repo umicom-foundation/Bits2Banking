@@ -110,3 +110,7 @@ A completed release review should also record unresolved items explicitly. For e
 The compiler checks source translation and linking. CTest executes selected tests. A complete platform release also requires integration, runtime, dependency and security review. `--no-tests=error` makes zero-test selections visible. An older receipt is not permission to skip fresh verification of the original signed evidence.
 
 **Conclusion:** Reliable native LLM engineering requires reproducible experiments, exact evidence identities, independently approved publisher keys and truthful release-validation records—not merely a plausible model output or a green result from one test category.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

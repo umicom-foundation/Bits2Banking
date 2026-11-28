@@ -147,3 +147,7 @@ requires an authenticated key-management process and a valid signature.
 write correct C23?  
 **Answer:** No. It binds an approved signing key to published file identities;
 model quality and test results must be assessed separately.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -126,3 +126,7 @@ Finally, change `eval_seed` only. The resulting held-out measurements can change
 5. Why should the training engine run without requiring Umicom Studio or a GUI?
 
 **Next:** [Supplement 16C — Reproducible checkpoint resume and scientific evidence](16c-resume-checkpoints-and-training-evidence.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

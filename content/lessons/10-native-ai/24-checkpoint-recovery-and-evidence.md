@@ -58,3 +58,7 @@ An eight-step AdamW experiment saves a combined snapshot after step 3, then cont
 <details><summary>Reveal the reasoning</summary><p>Restore model parameters, AdamW first and second moments, optimiser configuration and completed step count. The next update uses absolute step 4. A changed source manifest invalidates a claim of identical continuation even if the binary checkpoint itself decodes successfully.</p></details>
 
 **Next:** build an honest benchmark for a future specialised C23 assistant.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

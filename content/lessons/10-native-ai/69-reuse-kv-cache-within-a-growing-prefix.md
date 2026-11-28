@@ -72,3 +72,7 @@ The legacy generator's BOS padding, position shifts, sampling and checkpoint beh
 **Key point:** Reuse depends on invariant token positions, not simply on a cache existing in the program.
 
 **Next:** [Test prefix reuse against decoder logits](70-test-prefix-reuse-with-real-decoder.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

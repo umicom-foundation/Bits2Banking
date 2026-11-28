@@ -118,3 +118,7 @@ Cryptographic authenticity and application security remain different tasks.
 
 Return to the course map to review the complete native LLM engineering path,
 from byte tokenisation through reproducible training and release verification.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

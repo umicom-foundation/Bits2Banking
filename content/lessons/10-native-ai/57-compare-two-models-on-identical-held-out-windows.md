@@ -70,3 +70,7 @@ The training quality gate is **not a substitute for cryptographic publication ve
 4. Describe why a signed checkpoint can still fail a model quality assessment.
 
 **Key point:** compare both models on the same held-out questions, and keep model quality separate from signed provenance and release authorisation.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -49,3 +49,7 @@ RTT contributes the larger component; the two together already total 104 ms befo
 [Previous](057-learn-permissioned-ledger-ordering.md) | [Next](059-plan-a-privacy-aware-model-history.md) | [Course route](../../courses/distributed-learning/ledger-coordination-and-evidence.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

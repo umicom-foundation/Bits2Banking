@@ -64,3 +64,7 @@ If your answer differs, write each day's opening balance before adding that day'
 [Course contents](index.md) · [Next: Status, approval and evidence](02-status-approval-and-evidence.md)
 
 Sammy Hegab · Umicom Foundation · Original learning material.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../../courses/introduction-to-treasury-management-systems/index.html)

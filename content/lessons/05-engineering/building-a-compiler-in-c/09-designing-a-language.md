@@ -57,3 +57,7 @@ Open `umicom-c/docs/language.md` in your Umicom source collection. Read the name
 [Next: Read past a comment without crossing the input](10-read-past-a-comment-safely.md)
 
 [Previous: Understand architectures, firmware and boot media](08-architectures-and-boot-media.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Compiler in C](index.md)

@@ -79,3 +79,7 @@ Explain whether each proposed resume is acceptable:
 - The plan matches the policy, but the checkpoint bytes differ.
 
 Only the first case matches the recorded clipping policy and checkpoint identity. **Even that case requires an independent dataset and provenance review.**
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

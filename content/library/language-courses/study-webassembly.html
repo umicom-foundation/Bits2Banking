@@ -1,0 +1,19 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-webassembly.html
+
+PURPOSE:
+WebAssembly — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WebAssembly — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>WebAssembly — language course</h1><p><a href="subjects.md#compilers-hardware-and-specialized-tools">Compilers, hardware and specialized tools</a> · <a href="../course-index/letter-w.html#languages">Languages beginning with W</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Trace a binary module using its text form</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Trace a binary module using its text form</h2><pre><code>(module (func (export &quot;extra&quot;) (param i32) (result i32)
+  local.get 0
+  i32.const 2
+  i32.add))</code></pre><p>This text is a readable representation of a WebAssembly module. With argument 5 the first two instructions place 5 and 2 on the operand stack. Addition leaves 7 as the function's result.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change i32.const 2 to i32.const 4. The binary encoding changes when assembled and the call with 5 gives 9.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Interpretation.</strong> WABT's wasm-interp executes WebAssembly modules.</p><p><strong>Compilation.</strong> WABT wasm2c converts modules to C. Wasmtime can compile them to native code.</p><p><a href="https://github.com/WebAssembly/wabt">github.com</a> · <a href="https://wasmtime.dev/">wasmtime.dev</a></p><h3>Using C or assembly</h3><ul><li>WABT's wasm2c translates WebAssembly modules into C source plus a runtime interface. <a href="https://github.com/WebAssembly/wabt">github.com</a></li><li>A C host can load and run compatible modules through Wasmtime's C API. Wasmtime normally executes compiled machine code. <a href="https://docs.wasmtime.dev/c-api/">docs.wasmtime.dev</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-yacc-grammar.html">Compare a related language: Yacc grammar</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-wax.html">Previous: Wax</a> · <a href="study-wren.html">Next: Wren</a></nav></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

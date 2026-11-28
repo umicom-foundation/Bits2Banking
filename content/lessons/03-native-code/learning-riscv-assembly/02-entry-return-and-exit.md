@@ -60,3 +60,7 @@ After preparing the Kernel tools, run its `kernel.riscv64.executable_loading` te
 [Previous: Follow a system call from C into Assembly](01-follow-a-system-call.md)
 
 [Next: Preserve register values when execution is interrupted](03-preserving-interrupted-registers.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning RISC-V Assembly](index.md)

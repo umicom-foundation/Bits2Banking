@@ -54,7 +54,9 @@ struct ExportCount { mixin BoundedCount!6; }</code></pre>
 <p>Use a PowerShell terminal with the DMD compiler available. The -unittest option includes the unittest block, and -checkaction=context requests contextual failure reporting. The normal main function also checks acceptance and state through ordinary if branches and nonzero return codes. That keeps the demonstration’s observations visible even apart from unit assertions. The commands below assume the shown checkout path. Run separately and stop if compilation fails; do not execute an older binary as proof that the changed source works.</p>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd -unittest -checkaction=context typed_counter_mixins.d -of=typed-counter-mixins.exe
-.\typed-counter-mixins.exe</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\typed-counter-mixins.exe
+.\typed-counter-mixins.exe --DRT-testmode=run-main</code></pre>
 <h2>Compare the observations</h2>
 <p>Expect the three lines below. If dmd is not recognized, return to the compiler setup lesson and check the current terminal’s tool path. If a template error mentions the positive limit assertion, inspect the argument following the exclamation mark. If declarations conflict, check whether the receiving struct already has a field or method with the same name. Do not suppress a failed check merely to obtain output. These are D teaching sources requiring their own compiler and runtime qualification; Framework C tests do not establish that qualification.</p>
 <pre><code class="language-text">preview=2 remaining=1

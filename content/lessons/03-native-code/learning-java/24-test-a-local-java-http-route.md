@@ -42,3 +42,7 @@ GET /readings/extra 404
 The same three checks make a starting point for a native Umicom Webserver route test. Check the status, response headers and body before wiring in the code that produces the reading.
 
 [Return to Learning Java](index.md) · [Read a local database with JDBC](23-read-a-local-database-with-jdbc.md) · [JDK HTTP server API](https://docs.oracle.com/en/java/javase/21/docs/api/jdk.httpserver/com/sun/net/httpserver/HttpServer.html) · [Java HTTP client API](https://docs.oracle.com/en/java/javase/21/docs/api/java.net.http/java/net/http/HttpClient.html)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Filter and total readings with a stream](25-filter-and-total-readings-with-a-stream.md)

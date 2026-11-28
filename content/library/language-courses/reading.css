@@ -1,0 +1,25 @@
+/*
+ * Umicom Bits2Banking
+ * File: content/library/language-courses/reading.css
+ *
+ * PURPOSE: Keep language samples, letter links and reading sections usable on small screens.
+ *
+ * AUTHOR AND ORGANISATION: Sammy Hegab / Umicom Foundation
+ *
+ * LICENCE: MIT
+ */
+/* Reuse the course theme and let only wide source examples scroll. */
+.language-reader {min-width:0;max-width:76rem;margin-inline:auto;padding:clamp(1rem,3vw,2.5rem)}
+.language-reader nav,.language-reader footer {margin-block:1rem;line-height:1.85;overflow-wrap:anywhere}
+.language-reader pre {overflow-x:auto;max-width:100%;padding:1rem;background:#edf3f6;color:#162c40;border-radius:.3rem;tab-size:4}
+.language-reader article,.language-reader section {min-width:0}
+.language-reader p {max-width:80ch}
+.language-reader :target {scroll-margin-top:1.5rem}
+.language-reader footer {border-top:1px solid var(--border);padding-top:.8rem}
+.language-reader .chapter {margin-block:2.5rem;border-top:1px solid var(--border);padding-top:1rem}
+.language-reader .kind {color:var(--muted);font-size:.92em}
+/* Alphabet links wrap in reading order and the existing filter can hide empty groups. */
+.language-reader #subjects ul {display:flex;flex-wrap:wrap;gap:.25rem .65rem;list-style:none;padding:0}
+.language-reader #subjects a {display:inline-block;min-width:1.5rem;line-height:2}
+.language-reader input[type=search] {max-width:100%;min-height:2.2rem;font:inherit}
+.language-reader .directory-list li {margin-block:.3rem}

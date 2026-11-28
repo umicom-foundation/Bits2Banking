@@ -57,3 +57,7 @@ A fictional charity has **£2,000** in account A and **$1,250** in account B. Th
 Now we can examine the people and teams responsible for a financial transaction as it moves from agreement to settlement.
 
 *Reading connection: **Calypso Development and TMS Practical Refresher**, Chapters 1–3; **Volume 12**, Chapter 3 on financial values and dates.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

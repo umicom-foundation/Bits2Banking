@@ -66,3 +66,7 @@ No. B and C are different continuations. The safe routine refuses. Preserve C an
 ---
 
 [Read this lesson in HTML](../../../courses/introduction-to-version-control/lessons/03-remotes-and-safe-updates.html) · [Learning sequence](../../../start/learning-sequence.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Version Control](index.md)

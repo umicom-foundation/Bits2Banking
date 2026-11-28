@@ -198,3 +198,7 @@ These tests are run with ordinary compiler diagnostics and also under sanitizers
 ## What comes next
 
 We now have a native, source-aware training loop, but its dataset and parameter count are deliberately small. Subsequent lessons will address safe streaming of larger corpora, tokeniser improvements, optimisers, independent evaluation and finally the specialist models. Before calling anything an **Umicom C Expert**, we must measure its performance on previously unseen programming tasks with independently verified answers.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

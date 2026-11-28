@@ -65,3 +65,7 @@ These commands must run against the actual Framework checkout; this lesson does 
 **Review:** Why verify a result after the last update? Why record compiler/toolchain identity? Why use independently computed numerical gradients? Why is a SHA-256 content digest different from a trusted publisher's signature?
 
 **Next:** [Read the independent gradient acceptance lesson](../../courses/llm-from-scratch/lessons/89-audit-rotary-gradients-against-an-oracle.html).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

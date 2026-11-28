@@ -126,3 +126,7 @@ Then perform these experiments:
 **Batch 04 completes a bounded, one-block decoder with weights trained from scratch, stable logits, reproducible held-out partitions, checkpoint export/import and new-file publication.** It is still an educational research model. Subsequent batches can improve the tokenizer/corpus loader, multi-block depth, learning-rate scheduling and AdamW, and then introduce controlled inference sampling.
 
 Neither a successfully reloaded model nor low training loss means that it understands Umicom C23, Framework or Calypso. Those expert models need substantially more data, independent evaluations and explicit source grounding.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

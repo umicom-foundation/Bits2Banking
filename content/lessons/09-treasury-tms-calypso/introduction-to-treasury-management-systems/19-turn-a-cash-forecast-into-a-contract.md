@@ -49,3 +49,7 @@ ctest --test-dir <framework-build> --no-tests=error -R '^framework[.]open_tms[.]
 Replace `<framework-build>` with your configured build directory before running either command. Expect one passing case and a line reporting `Forward valuation 62.50 USD`. If CTest finds zero cases, check that the build enabled testing and contains the Open TMS module. Settlement instructions, forecast cash dates and accounting postings have separate admission checks. Keep the valuation evidence with the trade review and follow those controls before including a cash movement in a forecast or posting a journal entry.
 
 [Course contents](index.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../../courses/introduction-to-treasury-management-systems/index.html)

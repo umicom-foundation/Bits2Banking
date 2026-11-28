@@ -104,7 +104,9 @@ Use the full D runtime for this exercise. The new class objects, interface dispa
 Set-Location C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary
 dmd --version
 dmd -unittest -g -of=virtual_rules-d.exe virtual_rules.d
-.\virtual_rules-d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\virtual_rules-d.exe
+.\virtual_rules-d.exe --DRT-testmode=run-main
 ~~~
 
 

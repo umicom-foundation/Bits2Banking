@@ -77,3 +77,7 @@ A training run saved its checkpoint at step four with `train_seed=4477`, clippin
 **Check your answer:** cases 1 and 5 preserve the recorded run identity. Cases 2–4 should be rejected. Real-world approval additionally requires independent checking of the authorised source, toolchain and execution environment.
 
 **Next:** Lesson 38 tests disk checkpoint reloads and verifies that failed continuation does not silently modify the model or the original evidence.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

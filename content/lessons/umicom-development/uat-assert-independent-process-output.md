@@ -55,3 +55,7 @@ An exit code other than zero can be the expected outcome of a command that refus
 The report can name the channel that differed. This allows you to investigate a test in an appropriate private location without moving the captured bytes into a shared report. An empty expectation means the channel should produce zero bytes.
 
 If a mismatch disappears when you merge the two streams, rerun the original test and inspect the separately expected lengths. Check the source of those expectations before changing the fixture. Keep the failed operation and cleanup results separate. [Read the process fixture contract](https://github.com/umicom-foundation/umicom-framework/blob/main/include/umicom/testing/uat_process_fixture.h) · [Open the native regression source](https://github.com/umicom-foundation/umicom-framework/blob/main/tests/uat/test_process_fixture.c)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Umicom Framework](index.md)

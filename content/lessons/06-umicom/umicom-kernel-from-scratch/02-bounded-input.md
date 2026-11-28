@@ -35,3 +35,7 @@ Expected output begins `Accepted bounded value: 123`. Stop on errors. A missing 
 [Previous: Read a native kernel without booting it](01-native-kernel-and-host-models.md)
 
 [Next: Reject overflow before multiplying](03-overflow-and-ownership.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

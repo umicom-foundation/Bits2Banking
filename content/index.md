@@ -1,10 +1,24 @@
 # Bits to Banking
 
+[All courses A–Z](library/course-index/index.md) · [Programming language courses](library/language-courses/index.md) · [Interpreted and compiled languages](library/language-courses/execution.md)
+[Web, programming, data and systems tutorials](library/subjects/index.md)
+
+[Languages](library/languages/index.md) · [IDEs and Visual Basic](library/tools/index.md) · [Project user guides](library/projects/index.md) · [Build from scratch](library/build/index.md) · [Banking and Calypso](library/finance/index.md)
+
 ## A starting point for every learner
 
 Follow [Learning in Simple Steps](simple-steps/index.md) to set up PowerShell, check your computer and run your first C program. Then choose a [step-by-step course guide](simple-steps/course-guides/index.md).
 
 Begin with [Introduction to Computers](lessons/00-getting-started/index.md) if files, programs or commands are unfamiliar. No installation or previous coding is required. Use the [learning sequence](start/learning-sequence.md) to continue into existing chapters and courses.
+
+| What would you like to do? | Where to begin |
+| --- | --- |
+| Follow a course in order | [Choose a course](start/explore-courses.md). Each starting point below includes a first task. |
+| Do one task on my computer | [Open the step-by-step guides](simple-steps/course-guides/index.md). Choose a task and check the result at the end. |
+| Write my first Umicom C program | [Enter a value and return a result](courses/umicom-c-keyword-reference/lessons/01-enter-return-and-name-integers.html). |
+| Learn how treasury software works | [Begin with treasury operations](lessons/09-treasury-tms-calypso/introduction-to-treasury-management-systems/index.md), then [study a Calypso integration](simple-steps/course-guides/introduction-to-calypso-api-development.md). |
+| Build something with Umicom Framework | [Follow one counter from the terminal to a window](umicom/development-path.md). |
+| Look up a contributor workflow | [Open the Umicom wiki](wiki/index.md). |
 
 
 <!-- The earlier raster reference is retained for artwork comparison. The SVG below uses the shared wordmark sizing rule and stays legible on narrow displays.
@@ -21,6 +35,8 @@ Learn how computers work, how software is built, and how technology can serve pe
 Start with computer hardware and binary numbers. Progress to programming, operating systems, building real applications and contributing to open-source projects. Continue into accounting, banking, treasury management and trading systems when you are ready.
 
 Follow the [beginner sequence](start/learning-sequence.md), or choose a subject from the [course library](courses/index.html). Reference chapters and specialist subjects are separate from the beginner route.
+
+[Find a course by subject](courses/subject-directory.html) or [try a short project](courses/first-projects.html). To follow one example across Umicom C, Framework and GTK, start with [a program that returns a number](courses/umicom-c-keyword-reference/begin-here.html).
 
 ## Begin learning
 

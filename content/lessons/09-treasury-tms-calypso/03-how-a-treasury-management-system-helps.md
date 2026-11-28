@@ -57,3 +57,7 @@ Which record can another person investigate more easily? Why? Add one more field
 The next chapter explains why dates, currencies and account balances must be recorded carefully before we start modelling trades.
 
 *Reading connection: **Introduction to Treasury Management Systems Development**, Chapter 1, and **Calypso and TMS Training Manual**, Chapter 9.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../courses/introduction-to-treasury-management-systems/index.html)

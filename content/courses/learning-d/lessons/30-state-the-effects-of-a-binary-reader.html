@@ -43,7 +43,11 @@ Offsets 8..25: two nine-byte instructions</code></pre>
 <h2>Why this output uses ref rather than out</h2>
 <p>ref lets the function access the caller's existing EnvelopeInfo. The code leaves that value alone until all checks pass. An out parameter initializes its argument on entry, before the function body performs these checks. Using out here would therefore erase the previous result even when the first condition returns false. Parameter spelling is part of behavior, not just style.</p>
 <pre><code class="language-d">const sentinel = EnvelopeInfo(99, 77, 66);
-auto result = sentinel;
+// Keep the sentinel read-only for comparison. The inspector needs a writable
+// copy because it publishes a new result only after all its checks succeed.
+// The former declaration inferred the read-only type of the sentinel.
+// auto result = sentinel;
+EnvelopeInfo result = sentinel;
 assert(!inspectEnvelope(truncatedBytes, result));
 assert(result == sentinel);</code></pre>
 <p>The unit-test helper follows this pattern for each rejected input. The first assertion checks refusal; the second checks preservation. Testing only the return value would miss a function that correctly says false but has already overwritten useful state. This pattern also applies to a native settings preview or a proposed transaction that must not become visible until it is complete.</p>
@@ -72,7 +76,9 @@ return true;</code></pre>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary&quot;
 dmd --version
 dmd -unittest -g -checkaction=context inspect_umc_header.d -of=inspect_umc_header.exe
-&amp; &quot;.\inspect_umc_header.exe&quot;</code></pre>
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: &amp; &quot;.\inspect_umc_header.exe&quot;
+&amp; &quot;.\inspect_umc_header.exe&quot; --DRT-testmode=run-main</code></pre>
 <p>The expected summary reports profile 1, two instructions and 26 bytes. The unittest block runs before main in this normal D program when -unittest is enabled. A build without that option does not execute those tests. A printed summary is therefore not equivalent to recorded unit-test qualification. These commands remain unexecuted in the current authoring environment.</p>
 <h2>Understand the malformed cases</h2>
 <p>The tests pass every shorter prefix of the fixture to the refusal helper, then add a trailing byte and alter header fields one at a time. The half-open range 0 .. fixture.length includes zero and excludes the complete length. The slice fixture[0 .. length] borrows exactly that prefix. The reader must refuse it without changing the sentinel. The damaged-array cases use copies, preserving the original reference for the next case.</p>

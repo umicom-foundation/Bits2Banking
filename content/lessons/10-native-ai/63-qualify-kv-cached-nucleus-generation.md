@@ -85,3 +85,7 @@ An optimisation claim requires separate wall-clock measurements with identical m
 The Framework source and its regression tests, not this manuscript, establish what the implementation currently does. Inspect the real header and generated statistics when evaluating a change. Keep generation and training separate: generating tokens must not update decoder weights.
 
 **Companion reading:** [Illustrated Lesson 63](../../courses/llm-from-scratch/lessons/63-qualify-kv-cached-nucleus-generation.html) · [Previous: Decoder Compatibility](62-test-nucleus-sampling-and-decoder-compatibility.md) · [Next: Cache Parity and Memory](64-test-cached-generation-parity-and-memory.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

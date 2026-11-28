@@ -103,3 +103,7 @@ runtime security review.
 **Conclusion:** Digital signatures, independent release approval, regression
 testing and operational assurance answer different questions. Keeping their
 roles separate produces stronger, more understandable release decisions.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

@@ -91,3 +91,7 @@ Run `javac -g` again if `locals` cannot show variable names. In the debugger cal
 - [The JDK debugger commands](https://docs.oracle.com/en/java/javase/21/docs/specs/man/jdb.html)
 
 [Previous · Read a file and explain errors](16-read-a-file-and-explain-errors.md) · [Next · Handle each result with a pattern](18-handle-each-result-with-a-pattern.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Java](index.md)

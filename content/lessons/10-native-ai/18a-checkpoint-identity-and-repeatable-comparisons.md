@@ -94,3 +94,7 @@ This evidence foundation makes future expert-model comparisons more rigorous,
 but it cannot by itself establish reliable C23, Calypso or Umicom Framework
 expertise. Those claims will require representative benchmark tasks and
 independent execution results.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

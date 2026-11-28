@@ -78,3 +78,7 @@ Changing a case should change the reviewed-suite digest while leaving the model 
 Our byte-level benchmark does not compile or execute the model's generated source. It cannot establish whether a proposed account calculation is correct. In later lessons we will add an auditable JSON export and discuss how to review training provenance and Windows release signatures. **SHA-256 is not an Authenticode code-signing certificate.**
 
 **Next:** [Lesson 30 — Export and Compare Native Benchmark Evidence](30-export-and-review-benchmark-evidence.md).
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

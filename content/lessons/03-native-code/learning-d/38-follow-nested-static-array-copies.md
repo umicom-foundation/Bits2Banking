@@ -124,7 +124,9 @@ Use the D compiler installation from the setup lesson. Open PowerShell in the la
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd -unittest -checkaction=context -of=static_pixel_arrays.exe static_pixel_arrays.d
-& .\static_pixel_arrays.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: & .\static_pixel_arrays.exe
+& .\static_pixel_arrays.exe --DRT-testmode=run-main
 $LASTEXITCODE
 ~~~
 

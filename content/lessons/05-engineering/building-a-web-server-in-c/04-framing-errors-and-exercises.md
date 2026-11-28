@@ -87,3 +87,7 @@ Continue with [Umicom Framework Development](../../../courses/umicom-development
 Continue with [Requests are bytes, not packets](05-requests-are-bytes-not-packets.md).
 
 [Previous: Start and stop a local service safely](03-own-the-server-lifetime.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Web Server in C](index.md)

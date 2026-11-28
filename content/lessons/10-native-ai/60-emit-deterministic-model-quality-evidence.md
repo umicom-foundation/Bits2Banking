@@ -67,3 +67,7 @@ Successful quality evaluation does not independently verify the publisher's sign
 4. Name two additional checks required before distributing a model that passed a small held-out comparison.
 
 **Key point:** exact, deterministic JSON helps integrate evaluation with tools, but evidence formatting does not make unsigned measurements cryptographically authenticated or establish model competence.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

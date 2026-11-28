@@ -121,7 +121,9 @@ The D specification permits bool values true and false and warns that interpreti
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Bits2Banking\labs\languages\native-language-boundary"
 dmd -unittest -g -of=boolean-wire-d.exe boolean_wire.d
-.\boolean-wire-d.exe
+# Run the unit checks, then enter main to display the example output.
+# Earlier invocation: .\boolean-wire-d.exe
+.\boolean-wire-d.exe --DRT-testmode=run-main
 ~~~
 
 

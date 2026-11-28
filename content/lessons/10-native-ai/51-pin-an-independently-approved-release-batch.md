@@ -89,3 +89,7 @@ configuration key is rejected by the strict parser rather than ignored.
 **Next:** Lesson 52 demonstrates how the complete release gate refuses
 missing models, changed identities and untrusted publisher state without
 producing misleading success evidence.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

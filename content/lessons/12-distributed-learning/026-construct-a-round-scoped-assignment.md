@@ -65,3 +65,7 @@ Sketch a negative test, a relevant resource or memory bound, and a realistic exp
 [Lesson 25](025-identify-coordinator-worker-and-verifier-responsibilities.md) · [Lesson 27](027-serialise-metadata-without-leaking-pointers.md) · [HTML study route](../../courses/distributed-learning/worker-messaging-and-replay.html)
 
 *Service to Many Leads to Greatness.*
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Distributed Learning, Blockchain and Verifiable AI](../../courses/distributed-learning/index.html)

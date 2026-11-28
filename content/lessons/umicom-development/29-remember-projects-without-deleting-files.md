@@ -146,3 +146,7 @@ Project study: application workspaces · Lesson 1 of 4.
 [Next: Use Studio, Trader and Media workspaces](32-use-application-workspaces.md)
 
 [Previous: Open search results without losing your place](27-open-search-results-without-losing-your-place.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning Umicom Framework](index.md)

@@ -1,0 +1,41 @@
+<!--
+Umicom Bits2Banking
+File: content/library/languages/nim.md
+
+PURPOSE:
+Introduction to Nim.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material.
+-->
+
+# Introduction to Nim
+
+![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
+![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
+
+Nim uses indentation to show which instructions belong together. The word let names a value you will read again.
+
+[Open the Nim worked course](../language-courses/study-nim.html) · [All courses A–Z](../course-index/index.md)
+
+## Follow the example
+
+1. Save the following lines as width.nim.
+
+```text
+let width = 8
+let height = 3
+echo width * height
+```
+
+2. With Nim installed, run nim c -r width.nim.
+
+The calculation prints 24. Change height to 4 and run again to get 32.
+
+[Continue with the worked lesson](../../lessons/03-native-code/learning-nim/01-run-your-first-program.md)
+
+[Language introductions](index.md) · [Library](../index.md)

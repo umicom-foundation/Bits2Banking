@@ -129,3 +129,7 @@ the input limits and ownership rules used here. Keep the existing sequence;
 this orientation prepares you for it rather than replacing its lessons.
 
 [Next: Read a native kernel without booting it](01-native-kernel-and-host-models.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

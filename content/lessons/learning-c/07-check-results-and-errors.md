@@ -70,3 +70,7 @@ Sammy Hegab · Umicom Foundation · MIT. Original learning material.
 First programs · Lesson 7 of 7.
 
 [Previous: Writing and calling a function](06-functions-with-a-contract.md) · [Next: Keep several values in an array](09-arrays-and-valid-positions.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Move from small programs to OS and Kernel source](08-connect-to-systems-lessons.md)

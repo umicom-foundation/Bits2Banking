@@ -126,3 +126,7 @@ After antivirus review of the existing quarantined binaries, run the **full test
 The educational dataset sampler still bounds one training draw to four source sequences; larger effective draws require future sampler work. Our small C23 decoder is not a production coding assistant. The next meaningful work includes documenting corpus provenance and enforcing reviewed experiment identities at checkpoint acceptance, while developing a larger and more efficient native training runtime.
 
 **Service to Many Leads to Greatness.**
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

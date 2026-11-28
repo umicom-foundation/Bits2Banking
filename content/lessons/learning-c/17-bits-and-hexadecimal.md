@@ -89,3 +89,7 @@ Further study: systems programming · Lesson 5 of 7.
 ## Continue learning
 
 [Continue: Check a function at its boundaries](18-check-a-function-at-its-boundaries.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning C](index.md)

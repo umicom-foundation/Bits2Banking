@@ -29,3 +29,7 @@ Why can net be negative while inflow and outflow must be nonnegative? Answer: ea
 If a test prints the expected number but exits nonzero, preserve both facts. Output does not erase an error. If the C++ build fails while C succeeds, inspect the compiler/linkage boundary before altering treasury logic. An installed-consumer failure can reveal packaging or ABI problems unrelated to the financial formula.
 
 [Course contents](index.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Introduction to Treasury Management Systems](../../../courses/introduction-to-treasury-management-systems/index.html)

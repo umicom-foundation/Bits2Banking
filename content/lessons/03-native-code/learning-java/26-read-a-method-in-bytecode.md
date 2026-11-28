@@ -47,3 +47,7 @@ The number before each instruction is its byte offset within the method. The ope
 Use the same comparison when learning Umicom C. Keep one small calculation and its inputs, record the result, then inspect what the compiler produced. The JVM and Umicom C use their own instruction formats. [Compare a Java and C23 file contract](21-verify-a-java-and-c23-file-contract.md)
 
 [Return to Learning Java](index.md) · [The javap command](https://docs.oracle.com/en/java/javase/21/docs/specs/man/javap.html) · [JVM integer addition](https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-6.html#jvms-6.5.iadd)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Previous · Filter and total readings with a stream](25-filter-and-total-readings-with-a-stream.md) · [Next · Read the modules a Java app needs](27-read-the-modules-a-java-app-needs.md)

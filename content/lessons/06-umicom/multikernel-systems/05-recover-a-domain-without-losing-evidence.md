@@ -39,3 +39,7 @@ A supervisor needs to explain what happened to accepted work after the worker st
 4. Draw an independent recovery path for the host’s basic storage or console. Keep it usable when the normal Framework provider is unavailable.
 
 Barrelfish/DC offers a research example of an orderly transition that retains state. Recovery after an unexpected failure needs separate evidence. [Barrelfish/DC](https://www.usenix.org/conference/osdi14/technical-sessions/presentation/zellweger) · [Umicom OS foundation](https://github.com/umicom-foundation/umicom-os/blob/main/docs/foundation/architecture.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Previous · Track buffer ownership](04-track-buffer-ownership.md) · [Next · Qualify a kernel experiment](06-qualify-a-kernel-experiment.md) · [Course outline · Multikernel systems and workload isolation](index.md)

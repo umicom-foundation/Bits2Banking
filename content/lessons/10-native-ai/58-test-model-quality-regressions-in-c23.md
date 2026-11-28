@@ -82,3 +82,7 @@ A passing quality check is a narrow observation about next-token predictions on 
 4. Extend a local testing checklist to include real C23 compilation tasks and independently verified model provenance.
 
 **Key point:** trustworthy comparisons require both sound evaluation data and sound failure behaviour; quality and release authorisation are separate decisions.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

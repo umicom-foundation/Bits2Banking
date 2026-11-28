@@ -199,3 +199,7 @@ Only after those foundations are stable should we scale towards the Umicom C
 Expert, Framework Expert and Calypso/TMS Expert.
 
 **Reference:** [Native inference laboratory](https://github.com/umicom-foundation/umicom-framework/blob/main/learning/native-llm/GENERATION.md) in the separate Umicom Framework repository. The repository-relative file paths in this lesson help learners inspect the authoritative source from either project.
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · LLM from Scratch](../../courses/llm-from-scratch/index.html)

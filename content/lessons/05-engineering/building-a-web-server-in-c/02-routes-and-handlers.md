@@ -63,3 +63,7 @@ The caller can no longer distinguish an operation that succeeded from one that d
 [Previous: Follow a browser request into C](01-follow-a-request.md)
 
 [Next: Start and stop a local service safely](03-own-the-server-lifetime.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Building a Web Server in C](index.md)

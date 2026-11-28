@@ -30,3 +30,7 @@ Initialize the output to 73, try a field with a trailing question mark, and asse
 [Previous: A byte span is not a string](02-bounded-input.md)
 
 [Next: Never execute a damaged prefix](04-damaged-console-lines.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Umicom Kernel from Scratch](index.md)

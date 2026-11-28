@@ -1,0 +1,20 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-llvm-ir.html
+
+PURPOSE:
+LLVM IR — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LLVM IR — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>LLVM IR — language course</h1><p><a href="subjects.md#compilers-hardware-and-specialized-tools">Compilers, hardware and specialized tools</a> · <a href="../course-index/letter-l.html#languages">Languages beginning with L</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Trace a basic block</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Trace a basic block</h2><pre><code>define i32 @extra(i32 %n) {
+entry:
+  %sum = add i32 %n, 2
+  ret i32 %sum
+}</code></pre><p>The percent names are local values. The add instruction defines a new value rather than overwriting %n. With input 5, the return instruction yields 7.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change the constant 2 to 4. The same input now returns 9. llc can lower the block to instructions for a selected CPU.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Interpretation.</strong> lli supports interpretation as well as JIT execution when built with the relevant engine.</p><p><strong>Compilation.</strong> llc generates target assembly or object code. LLVM IR is an intermediate language.</p><p><a href="https://llvm.org/docs/CommandGuide/lli.html">llvm.org — lli.html</a> · <a href="https://llvm.org/docs/CommandGuide/llc.html">llvm.org — llc.html</a></p><h3>Using C or assembly</h3><ul><li>The independent LLVM C Backend project translates the LLVM IR versions and constructs it supports to C. <a href="https://github.com/JuliaHubOSS/llvm-cbe">github.com</a></li><li>llc emits target assembler, or binary objects when requested. <a href="https://llvm.org/docs/CommandGuide/llc.html">llvm.org</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-make.html">Compare a related language: Make</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-lean-4.html">Previous: Lean 4</a> · <a href="study-logo.html">Next: Logo</a></nav></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

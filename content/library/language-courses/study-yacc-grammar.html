@@ -1,0 +1,16 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/study-yacc-grammar.html
+
+PURPOSE:
+Yacc grammar — language course
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material. Upstream projects retain their own licences.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Yacc grammar — language course | Bits2Banking</title><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="reading.css"><link rel="icon" href="../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page language-reader"><nav aria-label="Course navigation"><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></nav><article><h1>Yacc grammar — language course</h1><p><a href="subjects.md#compilers-hardware-and-specialized-tools">Compilers, hardware and specialized tools</a> · <a href="../course-index/letter-y.html#languages">Languages beginning with Y</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Follow two symbols into one rule</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><section id="first"><h2>1. Follow two symbols into one rule</h2><pre><code>pair: NUMBER NUMBER { $$ = $1 + $2; };</code></pre><p>In a Bison/Yacc grammar the lexer supplies NUMBER tokens with semantic values. For values 4 and 7, $1 and $2 name the two inputs. The action assigns the sum 11 to the rule's result $$.</p></section><section id="change"><h2>2. Change one detail</h2><p>Reverse addition to subtraction. With the same token order, the resulting value is -3.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Compilation.</strong> GNU Bison accepts the Yacc grammar language and generates a parser, normally in C. The grammar can contain C actions.</p><p><a href="https://www.gnu.org/software/bison/manual/">gnu.org</a></p><h3>Using C or assembly</h3><ul><li>Bison's C parser skeleton produces C source from a Yacc-compatible grammar. <a href="https://www.gnu.org/software/bison/manual/">gnu.org</a></li><li>In a .y grammar, write C actions beside grammar rules. Run Bison first, then compile the resulting parser as C. <a href="https://www.gnu.org/software/bison/manual/">gnu.org</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="study-abap.html">Compare a related language: ABAP</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-xslt.html">Previous: XSLT</a> · <a href="study-zephir.html">Next: Zephir</a></nav></article><footer><a href="index.md">Language courses</a> · <a href="../course-index/index.md">All courses A–Z</a> · <a href="../../courses/subject-directory.html">Courses by subject</a></footer></main></body></html>

@@ -96,3 +96,7 @@ Open [umicom-kernel/kernel/console_file_range.inc](https://github.com/umicom-fou
 Further study: systems programming · Lesson 4 of 7.
 
 [Previous: Storage duration and freestanding code](14-storage-duration-and-freestanding-code.md) · [Next: Represent bytes with bits and hexadecimal](17-bits-and-hexadecimal.md)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Course outline · Learning C](index.md)

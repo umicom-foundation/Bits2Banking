@@ -41,3 +41,7 @@ If the provider is missing or an error reports that it cannot be found, check bo
 The same separation helps when building Umicom Framework applications. An application can call an agreed interface while it keeps the implementation in a selected adapter. This lab uses Java's class path and an implementation you built yourself.
 
 [Previous lesson](28-record-a-java-program-run.md) · [Java course](index.md) · [JDK ServiceLoader reference](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/ServiceLoader.html)
+
+
+<!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+[Next · Read report settings without rebuilding](30-read-report-settings.md)
