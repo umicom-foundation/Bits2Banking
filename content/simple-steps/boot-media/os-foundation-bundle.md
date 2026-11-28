@@ -76,3 +76,12 @@ If preparation reports a changed input or an occupied destination, leave the att
 2. In a shell with the Umicom OS image tool, enter **umicom-os-image legal-info-inventory --output "/path/to/prepared" --source YOUR_DIGEST**. Replace the quoted path and the digest with the values for your build.
 3. Read the **manifest.csv** entry. Write down its byte count and SHA-256. Repeat the command for another prepared workspace using that workspace’s own source digest.
 4. If the two file digests differ, the target package documents differ. Open the two documents to see which rows changed. Use the **host-manifest.csv** entries when comparing the tools used to produce the images.
+
+## Find the software that goes into an image
+
+1. In the prepared workspace example above, change the command name from **legal-info-inventory** to **legal-info-packages**. Keep the same output directory and source digest. The tool reads the two package lists for that build.
+2. Look under **target**, then **packages**. Pick a name and read the version on the same row. These are the packages recorded for the guest computer.
+3. Look under **host**, then **packages**. This list describes the tools on the computer used to make the image. The same name can appear in both lists. Its place tells you which job it had.
+4. Look at **sourceArchive** and **sourceSite** for one entry. If the entry says **not saved**, write that down. A package name by itself does not identify a file you can hand to someone else.
+
+[Step by step · Read the target and host package lists](../../courses/umicom-os-from-scratch/lessons/74-read-the-target-and-host-package-lists.html)

@@ -496,6 +496,12 @@
       "manuscript": "../../lessons/06-umicom/umicom-os-from-scratch/73-review-an-executable-before-os-packaging.md",
       "kind": "guided-lesson",
       "source": "https://github.com/umicom-foundation/umicom-framework/blob/main/src/os_image/cli.c"
+    },
+    {
+      "path": "lessons/74-read-the-target-and-host-package-lists.html",
+      "title": "Read the target and host package lists",
+      "manuscript": "../../simple-steps/boot-media/os-foundation-bundle.md",
+      "kind": "guided-lesson"
     }
   ],
   "claims": {
@@ -693,6 +699,14 @@
       "description": "Compare a standalone executable with reviewed bytes and record packaging and boot evidence separately.",
       "lessons": [
         "lessons/73-review-an-executable-before-os-packaging.html"
+      ]
+    },
+    {
+      "id": "read-the-target-and-host-package-lists",
+      "title": "Find the software recorded for an image",
+      "description": "Use the prepared Foundation records to trace a package to its version and source.",
+      "lessons": [
+        "lessons/74-read-the-target-and-host-package-lists.html"
       ]
     }
   ]

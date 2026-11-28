@@ -972,6 +972,12 @@
       "title": "Trace an EFI file through a diagnostic ISO",
       "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/145-trace-efi-through-a-diagnostic-iso.md",
       "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/146-follow-a-native-call-in-the-guest.html",
+      "title": "Follow a native function call in the guest",
+      "manuscript": "../../lessons/06-umicom/running-a-cvm-program.md",
+      "kind": "guided-lesson"
     }
   ],
   "claims": {
@@ -1383,6 +1389,14 @@
         "lessons/143-read-an-exact-efi-elf-pair.html",
         "lessons/144-admit-a-verified-optical-input.html",
         "lessons/145-trace-efi-through-a-diagnostic-iso.html"
+      ]
+    },
+    {
+      "id": "follow-a-native-call-in-the-guest",
+      "title": "Call a compiled function from the Kernel guest",
+      "description": "Follow a number into a compiled RISC-V function and read the status and result separately.",
+      "lessons": [
+        "lessons/146-follow-a-native-call-in-the-guest.html"
       ]
     }
   ]

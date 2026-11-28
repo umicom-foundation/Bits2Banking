@@ -58,3 +58,10 @@ The same car park can charge different prices on different schedules. The schedu
 2. Read the conditions from top to bottom. The lot has an opening marker and schedule 2 applies. The first matching price is 14 cents. Later choices are skipped.
 3. Type **umicom-c interpret examples/parking_schedule.c**. With three parking periods, expect 42. In a copy of the file, change the schedule to 1 and run it again. Expect 30. With schedule 3, expect 60.
 4. Follow the **#else** line. It gives the price for schedules with no earlier match. The last line of the function multiplies the chosen price by three just once.
+
+## Turn on a display with one option
+
+1. Open **examples/device_options.c** in the Umicom C repository. The clock uses option 1. The display uses option 4. Set both by giving **DEVICE_OPTIONS** the value 5.
+2. Look at **(DEVICE_OPTIONS & DISPLAY) != 0**. The single **&** keeps the positions that are set in both values. Five is **101** in binary. Four is **100**. The shared position is **100**, so the display is on.
+3. In the repository directory, enter **umicom-c interpret examples/device_options.c**. The expected result is **2**, the short reporting interval.
+4. In a copy, change **DEVICE_OPTIONS** to **1** and run the same command with the copy’s path. The value is now **001**. It shares no set position with **100**, so the expected interval is **10**. Keep the parentheses so the mask is calculated before the comparison.

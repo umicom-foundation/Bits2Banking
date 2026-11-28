@@ -107,3 +107,5 @@ Imagine an account with 40 units and a deposit of 2 units. One way to calculate 
 4. If you have a guest image built with the native input option, type `run /bin/umicom-cvm.elf 79` at the Kernel console. Look for `state=exited exit=49231`. This number reports that all the checks completed. The arithmetic answer itself was 42.
 
 If you see `exit=49156`, check which image was booted. The same command reaches the unknown-selector path on a guest built without the native example.
+
+[Step by step · Follow a native function call in the guest](../../courses/umicom-kernel-from-scratch/lessons/146-follow-a-native-call-in-the-guest.html)
