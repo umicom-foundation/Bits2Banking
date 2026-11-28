@@ -53,4 +53,36 @@ The recipe now receives the number of minutes from the tool that runs it. The to
 
 Use **exec-input** for this file. The ordinary **exec** command expects an artifact that can start without a host input. Using a different input with the right command leaves the saved artifact unchanged.
 
+## Follow one amount through two functions
+
+1. In the same PowerShell window, open the fee example supplied with your Umicom C checkout.
+
+   ~~~powershell
+   $FeeSource = Join-Path $UcSource 'examples/add_fee.c'
+   Get-Content $FeeSource
+   ~~~
+
+   Find `return add_fee(input, 2);`. For an input of 40, this asks the helper to add 2 to 40. Inside the helper, `balance` holds 40 and `fee` holds 2.
+2. Pass 40 to the program. Read the final result.
+
+   ~~~powershell
+   & $Uc interpret $FeeSource --input 40
+   ~~~
+
+   The expected result is **42**. Repeat the command with `--input 0`. This time the result should be **2**. The same source file handled both amounts.
+3. Run the first amount with `--step`. At the prompt, type `next` and press Enter to advance. Follow the input binding, the call, the addition inside the helper and the value returned to the caller.
+
+   ~~~powershell
+   & $Uc interpret $FeeSource --input 40 --step
+   ~~~
+
+4. Try `--input 2147483647`. This is the largest amount this integer type can hold. Adding 2 should produce an arithmetic error at the addition. Use 40 again to return to the working example. If the CLI prints its usage when you supply `--input`, check that `$Uc` points to the edition containing `interpret --input`.
+
+## Stop where the fee is added
+
+1. Start the previous `--input 40 --step` command again. At the prompt, type `functions` and press Enter. The two names are `add_fee` and `umicom_run`.
+2. Type `until-function add_fee`. The interpreter follows the call to the helper. Type `where` to read the function name and the line where the next statement begins.
+3. Type `show` to see the calculation. Type `run` to finish. The expected total is still **42**. Reading the function name did not change the amount.
+4. If the name is mistyped, the interpreter keeps the current pause. Type `functions` again and select the number next to `add_fee` with `until-function 1` in this example.
+
 [Previous step — Save and compare bytecode](02-save-and-compare.md) · [Next step — Trace, pause and diagnose](04-trace-and-diagnose.md)

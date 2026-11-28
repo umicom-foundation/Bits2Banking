@@ -37,3 +37,32 @@ A host can compile and run practice source directly in memory. The host owns ins
 This exercise uses the source targets exported by Umicom C. An independent project with the matching installed SDK can request the **Compiler** and **Runtime** components and link their namespaced targets. Review the [Umicom C repository and SDK documentation](https://github.com/umicom-foundation/umicom-c) for package versions and installation.
 
 [Previous step — Inspect and link native x64 output](07-link-a-constant.md) · [Next step — Display a number and a Boolean](09-print-and-return.md)
+
+## Find a function the way an editor does
+
+1. Use the tool and source folders from the [workshop setup](index.md). Ask the compiler which functions it found in the fee example.
+
+   ~~~powershell
+   $FeeSource = Join-Path $UcSource 'examples/add_fee.c'
+   $Index = & $Uc symbols $FeeSource --input-entry | ConvertFrom-Json
+   $Index.functions | Select-Object name, entry
+   ~~~
+
+   Expect two names. `add_fee` does the addition. `umicom_run` is the entry, where the program receives its starting amount.
+2. Display the names of the values that `add_fee` accepts.
+
+   ~~~powershell
+   $Helper = $Index.functions[0]
+   $Helper.parameters | Select-Object name, offset, length
+   ~~~
+
+   The names should be `balance` and `fee`. An offset counts bytes from the start of the file. The length tells an editor how many bytes to highlight.
+3. Use the first parameter's position to read its actual spelling from the file.
+
+   ~~~powershell
+   $Bytes = [System.IO.File]::ReadAllBytes($FeeSource)
+   $First = $Helper.parameters[0]
+   [System.Text.Encoding]::UTF8.GetString($Bytes, [int]$First.offset, [int]$First.length)
+   ~~~
+
+   The result should be `balance`. An editor can use the same information to jump to a definition. Repeat the first step after editing the file, because adding a comment can move every byte position below it.

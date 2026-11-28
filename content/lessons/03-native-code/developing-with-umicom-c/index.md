@@ -62,4 +62,6 @@ Use one practice recipe to learn how to check source, run it, save a compiled pr
 9. [Display a number and a Boolean](09-print-and-return.md)
 10. [Inspect objects before collecting them](10-inspect-objects.md)
 
+To follow one value from a source file into an application, [step through a two-unit fee](03-bind-one-input.md#follow-one-amount-through-two-functions), then [call the calculation from a Windows C program](07-link-a-constant.md#pass-an-amount-from-a-c-application).
+
 The workshop uses the bounded Umicom C profiles in the linked tool. Continue into the [checked integer keyword reference](../umicom-c-keyword-reference/index.md) for language details or [the compiler construction course](../../05-engineering/building-a-compiler-in-c/index.md) to read the implementation.

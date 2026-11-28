@@ -50,3 +50,28 @@ The first recipe has a known answer before execution. Umicom C can evaluate that
 If emission or object inspection reports an error, stop before linking. Use fresh output names when repeating the exercise. Select tools that use the object's architecture and format. The raw bytes are practice data. Native code inside a full operating system uses its own executable format and loading rules.
 
 [Previous step — Classify two language regions](06-classify-source.md) · [Next step — Call the compiler and runtime from C23](08-embed-and-test.md)
+
+## Pass an amount from a C application
+
+1. Use the Windows x64 GCC from the course setup. Open the [two-function fee exercise](03-bind-one-input.md#follow-one-amount-through-two-functions) first if the source is unfamiliar. In your workshop PowerShell window, choose an object filename that is free in your practice folder.
+
+   ~~~powershell
+   $FeeSource = Join-Path $UcSource 'examples/add_fee.c'
+   $FeeObject = Join-Path $Practice 'add_fee.obj'
+   & $Uc emit-input-x64-coff $FeeSource $FeeObject
+   ~~~
+
+   The object holds machine instructions. It still needs an application that calls its function.
+2. Read the application and link it with that object. Stop if either tool reports an error.
+
+   ~~~powershell
+   $Caller = Join-Path $UcSource 'examples/native_input_caller.c'
+   Get-Content $Caller
+   $FeeProgram = Join-Path $Practice 'fee_caller.exe'
+   gcc $Caller $FeeObject -o $FeeProgram
+   ~~~
+
+3. Run `& $FeeProgram`. Look for `40 -> 42`, `0 -> 2` and `-5 -> -3`. These are three calls to the same compiled function. In the C source, `&result` gives the function a place to write its answer. The caller checks the returned status before using that answer.
+4. Find the call with `INT32_MAX`. Adding the fee would exceed the signed range. The caller expects status 1 and checks that its earlier value, 19, is still there. If the linker reports a different machine type, use an x64 Windows compiler for this object.
+
+[Continue to the C23 SDK exercise](08-embed-and-test.md)
