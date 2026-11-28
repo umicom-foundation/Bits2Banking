@@ -37,11 +37,29 @@ Module Journey
 End Module
 ```
 
+<!-- The original step remains for review. The observed output below
+requires a successful launch.
 3. Save the file. Press **Ctrl+F5**. The console writes one line.
+-->
+
+3. Save the file. Press **Ctrl+F5**. A successful run displays one line.
 
 ```text
 900
 ```
+
+## If security software blocks the run
+
+Visual Studio can compile the source successfully and still be unable to
+start the resulting executable. If Windows security or an antivirus app
+blocks it, read the alert and record the filename, time and detection name.
+Keep the blocked file quarantined and use the antivirus vendor's official
+review process. Keep your Visual Basic source and build log so you can
+explain what you built.
+
+The calculation explains why **900** is expected. Record it as an observed
+result only after the approved program starts and prints it. If the file is
+missing after an alert, check the alert history before retrying the run.
 
 ## Read the program one step at a time
 
