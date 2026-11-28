@@ -15,6 +15,9 @@ MIT for original learning material. Upstream projects retain their own licences.
 
 # Programming language courses
 
+[Browse courses and tutorials by icon](../course-index/tutorials.html) · [Find a language and its syntax table](../course-index/tutorials.html#languages)
+
+
 Choose a language to follow a worked example. To explore a less familiar language or implementation, open its project-reading course.
 
 ![Umicom](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="190" }

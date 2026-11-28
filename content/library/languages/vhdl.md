@@ -37,3 +37,12 @@ The output is 1 only in the last row, when both inputs are 1. The linked course 
 [Continue with the worked lesson](../../lessons/03-native-code/learning-hdl-vhdl/01-signals-bits-and-circuits.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>&lt;=</code>](../language-courses/study-vhdl.html#syntax-line-1) | Schedule a signal assignment. |
+| [<code>and</code>](../language-courses/study-vhdl.html#syntax-line-1) | Combine the two input signals. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-vhdl.html#syntax).

@@ -36,3 +36,12 @@ The first result in w1 is 7. The second is 5. w0 supplies the same input for eit
 [Continue with the worked lesson](../../lessons/03-native-code/learning-aarch64-assembly/01-trace-a-register-write.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>mov</code>](../language-courses/syntax-aarch64.html#syntax-line-1) | Put seven in register w0. |
+| [<code>add</code>](../language-courses/syntax-aarch64.html#syntax-line-2) | Add the immediate value five. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-aarch64.html#syntax).

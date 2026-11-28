@@ -38,3 +38,14 @@ The name stays the same and the length normally grows. Length measures bytes, wh
 [Continue with the worked lesson](../../simple-steps/first-command.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>Where-Object</code>](../language-courses/study-powershell.html#syntax-line-2) | Keep each order whose predicate is true. |
+| [<code>$_</code>](../language-courses/study-powershell.html#syntax-line-2) | Read the pipeline’s current item. |
+| [<code>-gt</code>](../language-courses/study-powershell.html#syntax-line-2) | Compare it with four. |
+| [<code>.Count</code>](../language-courses/study-powershell.html#syntax-line-2) | Count the retained orders. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-powershell.html#syntax).

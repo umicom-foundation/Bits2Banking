@@ -23,3 +23,10 @@
 .language-reader #subjects a {display:inline-block;min-width:1.5rem;line-height:2}
 .language-reader input[type=search] {max-width:100%;min-height:2.2rem;font:inherit}
 .language-reader .directory-list li {margin-block:.3rem}
+
+/* A keyword link lands on the precise source line, including when opened with the keyboard. */
+.syntax-workshop table {border-collapse:collapse;max-width:100%}
+.syntax-workshop th,.syntax-workshop td {text-align:start;vertical-align:top;padding:.4em .6em;border-bottom:1px solid var(--border)}
+.syntax-workshop pre {max-width:100%;overflow-x:auto}
+.syntax-workshop span:target {text-decoration:underline;text-decoration-thickness:.15em;outline:2px solid currentColor;outline-offset:1px}
+.syntax-workshop summary {cursor:pointer;padding-block:.4rem}

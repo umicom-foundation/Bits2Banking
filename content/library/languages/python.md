@@ -39,3 +39,14 @@ The result is 7. If used changes to 3, the result becomes 9. Subtracting is appr
 [Continue with the worked lesson](../../lessons/02-programming/learning-python/01-names-lists-and-note-functions.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>for</code>](../language-courses/study-python.html#syntax-line-3) | Read each order once. |
+| [<code>in</code>](../language-courses/study-python.html#syntax-line-3) | Choose the sequence to traverse. |
+| [<code>if</code>](../language-courses/study-python.html#syntax-line-4) | Increase the counter only for a larger order. |
+| [<code>print</code>](../language-courses/study-python.html#syntax-line-6) | Display the number of matches. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-python.html#syntax).

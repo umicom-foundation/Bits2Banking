@@ -79,3 +79,14 @@ When a program needs the same calculation in two places, learn how to [move it i
 [Read D source one token at a time](../tools/d-source.md) · [Find a D keyword and its example](../tools/d-keywords.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>import</code>](../language-courses/study-d.html#syntax-line-1) | Bring the named output function into scope. |
+| [<code>foreach</code>](../language-courses/study-d.html#syntax-line-5) | Visit the three counts. |
+| [<code>+=</code>](../language-courses/study-d.html#syntax-line-5) | Keep their running total. |
+| [<code>writeln</code>](../language-courses/study-d.html#syntax-line-1) | Write the total. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-d.html#syntax).

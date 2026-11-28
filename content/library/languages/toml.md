@@ -37,3 +37,12 @@ The course table now contains title Java and seats 4. The quoted text and the nu
 [Continue with the worked lesson](../../wiki/toolchain.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>[booking]</code>](../language-courses/syntax-toml.html#syntax-line-1) | Start a table named booking. |
+| [<code>=</code>](../language-courses/syntax-toml.html#syntax-line-2) | Assign the integer on the right to its key. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-toml.html#syntax).

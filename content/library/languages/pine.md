@@ -35,3 +35,12 @@ The two changes are 2 and −1. Read the linked chart lesson before using a live
 [Continue with the worked lesson](../../lessons/07-practical-domains/learning-pinescript/01-a-chart-and-a-price-series.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>indicator</code>](../language-courses/syntax-pine.html#syntax-line-2) | Declare the chart indicator. |
+| [<code>plot</code>](../language-courses/syntax-pine.html#syntax-line-3) | Draw the computed value for each bar. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-pine.html#syntax).

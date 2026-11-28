@@ -37,3 +37,12 @@ The intended message and the return value serve different purposes. The template
 [Read the original Framework template](https://github.com/umicom-foundation/umicom-framework/blob/main/templates/compiler/uai/src/main.uai).
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>console.write_line</code>](../language-courses/syntax-uai.html#syntax-line-1) | Request a line of console output. |
+| [<code>&quot;12&quot;</code>](../language-courses/syntax-uai.html#syntax-line-1) | Supply the two digits as text. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-uai.html#syntax).

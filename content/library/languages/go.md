@@ -44,3 +44,13 @@ Four boxes of six give 24 items. Change boxes to 5 and the number becomes 30. Th
 [Continue with the worked lesson](../../lessons/04-web/go-statement-tools/01-read-and-validate-csv-rows.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>:=</code>](../language-courses/study-go.html#syntax-line-1) | Declare and initialize minutes inside a function. |
+| [<code>%</code>](../language-courses/study-go.html#syntax-line-2) | Read the remainder. |
+| [<code>fmt.Println</code>](../language-courses/study-go.html#syntax-line-2) | Display the remaining minutes. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-go.html#syntax).

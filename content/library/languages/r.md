@@ -38,3 +38,14 @@ The mean is 4. Adding a fourth observation of 8 produces a mean of 5. Both the t
 [Continue with the worked lesson](../../courses/projects/read-a-small-dataset.html#r)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>&lt;-</code>](../language-courses/study-r.html#syntax-line-1) | Bind the vector to a name. |
+| [<code>c</code>](../language-courses/study-r.html#syntax-line-1) | Combine three numbers into a vector. |
+| [<code>&gt;</code>](../language-courses/study-r.html#syntax-line-2) | Compare each element. |
+| [<code>sum</code>](../language-courses/study-r.html#syntax-line-2) | Count the TRUE results as ones. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-r.html#syntax).

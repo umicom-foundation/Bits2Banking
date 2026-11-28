@@ -39,3 +39,13 @@ The working value changes from 4 to 7. The store copies 7 to the destination.
 [Continue with the worked lesson](../../lessons/03-native-code/08-assembly.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>mov</code>](../language-courses/study-assembly-language.html#syntax-line-1) | Load the morning count into EAX in Intel x86 notation. |
+| [<code>add</code>](../language-courses/study-assembly-language.html#syntax-line-2) | Add the afternoon count to that register. |
+| [<code>ret</code>](../language-courses/study-assembly-language.html#syntax-line-3) | Return to the caller with EAX holding 12. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-assembly-language.html#syntax).

@@ -40,3 +40,15 @@ The result is 24. Try a width of 8 and height of 4. The new area is 32 square un
 [Continue with the worked lesson](../../lessons/02-programming/learning-pascal/01-write-and-run-a-program.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>:=</code>](../language-courses/study-pascal.html#syntax-line-1) | Assign a value. |
+| [<code>for</code>](../language-courses/study-pascal.html#syntax-line-2) | Start the counted loop. |
+| [<code>to</code>](../language-courses/study-pascal.html#syntax-line-1) | Include the upper bound. |
+| [<code>do</code>](../language-courses/study-pascal.html#syntax-line-2) | Introduce the body. |
+| [<code>writeln</code>](../language-courses/study-pascal.html#syntax-line-4) | Display the total. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-pascal.html#syntax).

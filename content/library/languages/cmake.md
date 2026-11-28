@@ -35,3 +35,13 @@ The status message contains The build tools are ready. The -P option reads the s
 [Continue with the worked lesson](../../lessons/05-engineering/learning-cmake/01-follow-source-to-program.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>set</code>](../language-courses/syntax-cmake.html#syntax-line-1) | Store a value under a name. |
+| [<code>math</code>](../language-courses/syntax-cmake.html#syntax-line-3) | Evaluate an integer expression. |
+| [<code>message</code>](../language-courses/syntax-cmake.html#syntax-line-4) | Show the total in the configure output. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-cmake.html#syntax).

@@ -35,3 +35,13 @@ The field seats now holds the number 6. Writing "6" would record text with a dif
 [Continue with the worked lesson](../../courses/projects/share-a-small-record.html#json)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>&quot;seats&quot;</code>](../language-courses/syntax-json.html#syntax-line-1) | Name the field with a quoted string. |
+| [<code>:</code>](../language-courses/syntax-json.html#syntax-line-1) | Separate the field name and its value. |
+| [<code>{</code>](../language-courses/syntax-json.html#syntax-line-1) | Open an object. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-json.html#syntax).

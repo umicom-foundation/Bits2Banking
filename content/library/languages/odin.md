@@ -42,3 +42,14 @@ The program prints 12. An extra row gives 16. The calculation and the instructio
 [Continue with the worked lesson](../../lessons/03-native-code/learning-odin/01-run-your-first-program.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>::</code>](../language-courses/study-odin.html#syntax-line-1) | Bind the procedure name. |
+| [<code>proc</code>](../language-courses/study-odin.html#syntax-line-1) | Introduce a procedure. |
+| [<code>-&gt;</code>](../language-courses/study-odin.html#syntax-line-1) | Declare the result type. |
+| [<code>return</code>](../language-courses/study-odin.html#syntax-line-2) | Return the product. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-odin.html#syntax).

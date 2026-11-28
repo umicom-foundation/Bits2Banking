@@ -36,3 +36,12 @@ r0 still holds 4 and r1 holds 7. In the second line the destination is r1 and th
 [Continue with the worked lesson](../../courses/projects/read-a-program.html#32-bit-arm-assembly)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>MOV</code>](../language-courses/syntax-arm32.html#syntax-line-1) | Put the starting value in R0. |
+| [<code>ADD</code>](../language-courses/syntax-arm32.html#syntax-line-2) | Add five to the value in R0. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-arm32.html#syntax).

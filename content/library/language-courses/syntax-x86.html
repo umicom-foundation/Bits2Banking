@@ -1,0 +1,19 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/syntax-x86.html
+
+PURPOSE:
+x86 Assembly syntax
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>x86 Assembly syntax | Bits2Banking</title><link rel="icon" href="../../assets/branding/umicom.ico"><link rel="icon" type="image/svg+xml" href="../../assets/branding/umicom-icon.svg"><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="../course-index/tutorials.css"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page atlas"><nav class="trail" aria-label="Learning library"><a href="../course-index/tutorials.html">Course cards</a> · <a href="../course-index/find.html">All courses A–Z</a> · <a href="../language-courses/browse.html">Language courses</a></nav><h1>x86 Assembly syntax</h1><section class="syntax-workshop" id="syntax"><h2>Syntax and examples</h2><table><thead><tr><th scope="col">Syntax</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row"><a href="#syntax-line-1"><code>mov</code></a></th><td>Load seven into the accumulator.</td></tr><tr><th scope="row"><a href="#syntax-line-2"><code>add</code></a></th><td>Add five to its current value.</td></tr></tbody></table><h3>Combine two deliveries</h3><p>Seven parcels arrived in the morning and five in the afternoon. The total is 12.</p><h3>Pseudocode</h3><pre><code>SET morning TO 7
+SET afternoon TO 5
+SHOW morning + afternoon</code></pre><h3>x86 Assembly example</h3><p>Intel syntax. Inspect EAX after the two instructions.</p><pre><code><span id="syntax-line-1">mov eax, 7</span>
+<span id="syntax-line-2">add eax, 5</span></code></pre><p><strong>Expected value: 12.</strong></p><details><summary>Compare this example in ten other languages</summary><ul><li><a href="compare-add.html#version-umicom-c">Umicom C</a></li><li><a href="compare-add.html#version-c">C</a></li><li><a href="compare-add.html#version-cpp">C++</a></li><li><a href="compare-add.html#version-csharp">C#</a></li><li><a href="compare-add.html#version-d">D</a></li><li><a href="compare-add.html#version-java">Java</a></li><li><a href="compare-add.html#version-javascript">JavaScript</a></li><li><a href="compare-add.html#version-python">Python</a></li><li><a href="compare-add.html#version-go">Go</a></li><li><a href="compare-add.html#version-rust">Rust</a></li></ul></details><p><a href="../course-index/tutorials.html">Choose another course</a></p></section><p><a href="../languages/x86.md">Return to the x86 Assembly introduction</a></p></main></body></html>

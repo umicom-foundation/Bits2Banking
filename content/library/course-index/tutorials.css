@@ -1,0 +1,108 @@
+/*
+ * Umicom Bits2Banking
+ * File: content/library/course-index/tutorials.css
+ *
+ * PURPOSE:
+ *   Lay out course cards, language comparisons and keyboard navigation.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ */
+
+/* Use the course theme for text and branding. Limit line length on wide screens. */
+.atlas {
+    max-width: 76rem;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 3rem);
+}
+
+.atlas h1 {
+    max-width: 30ch;
+}
+
+.atlas .jump,
+.atlas .trail {
+    line-height: 2;
+}
+
+/* Keep each letter group aligned with the next one, even when it has a single course. */
+.tutorial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+    gap: .8rem;
+    margin-block: 1rem 2rem;
+}
+
+/* Make the whole card one focusable link. The visible name also identifies its icon. */
+.tutorial-card {
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: .55rem;
+    min-height: 8rem;
+    padding: 1.1rem;
+    border: 1px solid #afbfcc;
+    border-radius: .65rem;
+    background: #fff;
+    color: #203548;
+    text-align: center;
+    text-decoration: none;
+}
+
+.tutorial-card strong {
+    font-size: 1.08rem;
+}
+
+.tutorial-card span {
+    color: #41586b;
+    line-height: 1.45;
+}
+
+.tutorial-card img {
+    object-fit: contain;
+}
+
+.tutorial-card:hover,
+.tutorial-card:focus-visible {
+    background: #eef5f7;
+    border-color: #336677;
+}
+
+.atlas a:focus-visible,
+.atlas summary:focus-visible {
+    outline: 3px solid #b25a13;
+    outline-offset: 2px;
+}
+
+/* Native disclosure controls remain usable when scripts are unavailable. */
+.course-group > summary {
+    cursor: pointer;
+    font-weight: 650;
+    padding: .6rem;
+}
+
+.atlas pre,
+.syntax-workshop pre {
+    max-width: 100%;
+    overflow: auto;
+}
+
+.syntax-workshop th,
+.syntax-workshop td {
+    padding: .35em .55em;
+    text-align: start;
+    vertical-align: top;
+}
+
+/* Show precisely which line the learner selected in the syntax table. */
+.syntax-workshop code span:target {
+    outline: 2px solid currentColor;
+}
+
+.atlas section:target {
+    scroll-margin-block-start: 1rem;
+}

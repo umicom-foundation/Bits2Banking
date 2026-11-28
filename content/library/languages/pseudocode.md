@@ -37,3 +37,14 @@ The totals are 20 minutes and 17 minutes. The sequence still works when either j
 [Continue with the worked lesson](../../lessons/03-native-code/pseudocode-to-native/index.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>SET</code>](../language-courses/syntax-pseudocode.html#syntax-line-1) | Give the total its starting value. |
+| [<code>FOR</code>](../language-courses/syntax-pseudocode.html#syntax-line-2) | Repeat for each delivery. |
+| [<code>ADD</code>](../language-courses/syntax-pseudocode.html#syntax-line-3) | Increase the running total. |
+| [<code>SHOW</code>](../language-courses/syntax-pseudocode.html#syntax-line-4) | Display the result. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-pseudocode.html#syntax).

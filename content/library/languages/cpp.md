@@ -41,3 +41,14 @@ It prints 12 parcels. Replace 3 with 5 and rebuild. The new line reads 20 parcel
 [Continue with the worked lesson](../../lessons/03-native-code/learning-cpp/01-objects-and-a-note-journal.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>std::array</code>](../language-courses/study-cpp.html#syntax-line-1) | Store three integers in a fixed-size container. |
+| [<code>for</code>](../language-courses/study-cpp.html#syntax-line-3) | Visit each element. |
+| [<code>:</code>](../language-courses/study-cpp.html#syntax-line-1) | Separate the element variable from the range. |
+| [<code>+=</code>](../language-courses/study-cpp.html#syntax-line-3) | Accumulate its value. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-cpp.html#syntax).

@@ -39,3 +39,14 @@ The calculation prints 24. Change height to 4 and run again to get 32.
 [Continue with the worked lesson](../../lessons/03-native-code/learning-nim/01-run-your-first-program.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>var</code>](../language-courses/study-nim.html#syntax-line-1) | Declare a variable that can change. |
+| [<code>for</code>](../language-courses/study-nim.html#syntax-line-2) | Visit each integer. |
+| [<code>..&lt;</code>](../language-courses/study-nim.html#syntax-line-2) | Exclude the upper bound. |
+| [<code>echo</code>](../language-courses/study-nim.html#syntax-line-4) | Write the total. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-nim.html#syntax).

@@ -37,3 +37,11 @@ The first line is the page heading. The new line is a smaller section heading. T
 [Continue with the worked lesson](../../contributing/index.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>**</code>](../language-courses/syntax-markdown.html#syntax-line-1) | Emphasise the ticket number using strong emphasis. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-markdown.html#syntax).

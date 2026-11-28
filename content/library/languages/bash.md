@@ -37,3 +37,13 @@ Each run prints one complete line. The quoted words form one value even though t
 [Continue with the worked lesson](../../lessons/02-programming/06-bash.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>=</code>](../language-courses/study-bash.html#syntax-line-1) | Assign without surrounding spaces. |
+| [<code>$((</code>](../language-courses/study-bash.html#syntax-line-3) | Start arithmetic expansion. |
+| [<code>printf</code>](../language-courses/study-bash.html#syntax-line-3) | Write the calculated number and a newline. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-bash.html#syntax).

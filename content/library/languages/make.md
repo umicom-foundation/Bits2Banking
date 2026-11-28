@@ -38,3 +38,14 @@ The recipe prints Ready. A line that looks indented with spaces can cause a miss
 [Continue with the worked lesson](../../lessons/05-engineering/learning-build-systems/01-tools-and-artifacts.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>ticket</code>](../language-courses/study-make.html#syntax-line-1) | Name the make target. |
+| [<code>:</code>](../language-courses/study-make.html#syntax-line-1) | Separate a target from its prerequisites. |
+| [<code>@</code>](../language-courses/study-make.html#syntax-line-2) | Hide the recipe command itself. |
+| [<code>echo</code>](../language-courses/study-make.html#syntax-line-2) | Write 12 using the recipe shell. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-make.html#syntax).

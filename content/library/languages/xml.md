@@ -35,3 +35,13 @@ The room is now B and the seat count remains 4. A reader knows which value is wh
 [Continue with the worked lesson](../../lessons/04-web/learning-xml/01-read-and-repair-a-document.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>&lt;booking&gt;</code>](../language-courses/syntax-xml.html#syntax-line-1) | Open the booking element. |
+| [<code>&lt;seats&gt;</code>](../language-courses/syntax-xml.html#syntax-line-1) | Open the child that holds the seat count. |
+| [<code>&lt;/seats&gt;</code>](../language-courses/syntax-xml.html#syntax-line-1) | End the child. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-xml.html#syntax).

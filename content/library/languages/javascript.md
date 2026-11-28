@@ -38,3 +38,13 @@ Eight minutes contains 480 seconds. The second expression gives 240. It reads th
 [Continue with the worked lesson](../../lessons/04-web/learning-javascript/01-events-and-visible-state.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>const</code>](../language-courses/study-javascript.html#syntax-line-1) | Bind the object to a name. |
+| [<code>seats</code>](../language-courses/study-javascript.html#syntax-line-1) | Name the property holding the count. |
+| [<code>console.log</code>](../language-courses/study-javascript.html#syntax-line-2) | Display the property. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-javascript.html#syntax).

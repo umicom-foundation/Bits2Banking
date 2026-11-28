@@ -38,3 +38,13 @@ The rule for .note contains the chosen colour. Change the value at the definitio
 [Continue with the worked lesson](../../courses/projects/reuse-a-page-style.html#sass)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>$boxes</code>](../language-courses/study-sass-scss.html#syntax-line-1) | Bind the input count. |
+| [<code>padding</code>](../language-courses/study-sass-scss.html#syntax-line-2) | Set the CSS property. |
+| [<code>*</code>](../language-courses/study-sass-scss.html#syntax-line-2) | Multiply six by two pixels. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-sass-scss.html#syntax).

@@ -37,3 +37,15 @@ The available_seats column first contains 24, then 32. This query needs no actua
 [Continue with the worked lesson](../../lessons/04-web/learning-sql/01-tables-rows-and-questions.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>WITH</code>](../language-courses/study-sql-sqlite-dialect.html#syntax-line-1) | Name a temporary result for this statement. |
+| [<code>VALUES</code>](../language-courses/study-sql-sqlite-dialect.html#syntax-line-1) | Supply three rows. |
+| [<code>SELECT</code>](../language-courses/study-sql-sqlite-dialect.html#syntax-line-2) | Choose the output expression. |
+| [<code>SUM</code>](../language-courses/study-sql-sqlite-dialect.html#syntax-line-2) | Add the column values. |
+| [<code>FROM</code>](../language-courses/study-sql-sqlite-dialect.html#syntax-line-2) | Name the source of the rows. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-sql-sqlite-dialect.html#syntax).

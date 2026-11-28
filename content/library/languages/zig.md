@@ -43,3 +43,13 @@ The test checks that 2 minutes gives 120 seconds. Change the expected value to 1
 [Continue with the worked lesson](../../lessons/03-native-code/learning-zig/01-types-and-a-small-check.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>fn</code>](../language-courses/study-zig.html#syntax-line-1) | Declare the function. |
+| [<code>i32</code>](../language-courses/study-zig.html#syntax-line-1) | Specify a signed integer type. |
+| [<code>return</code>](../language-courses/study-zig.html#syntax-line-2) | Return the doubled input. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-zig.html#syntax).

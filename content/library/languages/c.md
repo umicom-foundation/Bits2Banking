@@ -44,3 +44,13 @@ The screen reads 12 seats. Change rows to 5, save, compile again and run. The ne
 [Continue with the worked lesson](../../lessons/learning-c/01-read-your-first-program.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>int</code>](../language-courses/study-c.html#syntax-line-1) | Declare integer inputs and result. |
+| [<code>return</code>](../language-courses/study-c.html#syntax-line-2) | Send the remaining count to the caller. |
+| [<code>-</code>](../language-courses/study-c.html#syntax-line-2) | Subtract bookings from capacity. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-c.html#syntax).

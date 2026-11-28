@@ -41,3 +41,13 @@ You see 4 and 0. The second key is absent, so the expression uses its fallback v
 [Continue with the worked lesson](../../courses/projects/compare-small-programs.html#dart)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>final</code>](../language-courses/study-dart.html#syntax-line-1) | Bind the map to a name once. |
+| [<code>'seats'</code>](../language-courses/study-dart.html#syntax-line-1) | Use a string key to find the stored count. |
+| [<code>print</code>](../language-courses/study-dart.html#syntax-line-2) | Display the retrieved value. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-dart.html#syntax).

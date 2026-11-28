@@ -15,6 +15,9 @@ MIT for original learning material. Upstream projects retain their own licences.
 
 # All courses A–Z
 
+[Browse courses and tutorials by icon](tutorials.html) · [Find a language and its syntax table](tutorials.html#languages)
+
+
 Choose the first letter of a course title or language. Each letter lists full Bits2Banking courses, worked language courses and project-reading courses.
 
 ![Umicom](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="190" }

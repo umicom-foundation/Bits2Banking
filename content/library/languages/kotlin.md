@@ -41,3 +41,14 @@ The printed distance is 2000 metres. Calling metres(3) gives 3000. The parameter
 [Continue with the worked lesson](../../lessons/02-programming/learning-kotlin/01-tools-and-first-program.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>val</code>](../language-courses/study-kotlin.html#syntax-line-1) | Bind a read-only reference. |
+| [<code>listOf</code>](../language-courses/study-kotlin.html#syntax-line-1) | Create the list. |
+| [<code>count</code>](../language-courses/study-kotlin.html#syntax-line-2) | Count elements that satisfy the predicate. |
+| [<code>it</code>](../language-courses/study-kotlin.html#syntax-line-2) | Name the current element implicitly. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-kotlin.html#syntax).

@@ -36,3 +36,13 @@ There are now three top-level settings. Indenting the new line would change the 
 [Continue with the worked lesson](../../wiki/course-maintenance.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>booking</code>](../language-courses/syntax-yaml.html#syntax-line-1) | Name the outer mapping entry. |
+| [<code>seats</code>](../language-courses/syntax-yaml.html#syntax-line-2) | Name the inner entry. |
+| [<code>:</code>](../language-courses/syntax-yaml.html#syntax-line-1) | Separate a key from its value. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-yaml.html#syntax).

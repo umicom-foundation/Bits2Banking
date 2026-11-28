@@ -36,3 +36,13 @@ The coloured space inside the paragraph grows. The word count and the font size 
 [Continue with the worked lesson](../../lessons/04-web/learning-css/01-rules-colour-and-spacing.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>.label</code>](../language-courses/syntax-css.html#syntax-line-1) | Select elements with the class label. |
+| [<code>padding-left</code>](../language-courses/syntax-css.html#syntax-line-1) | Set the inner space on the left. |
+| [<code>calc</code>](../language-courses/syntax-css.html#syntax-line-1) | Add two lengths. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/syntax-css.html#syntax).

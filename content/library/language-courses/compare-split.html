@@ -1,0 +1,68 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/library/language-courses/compare-split.html
+
+PURPOSE:
+Find the leftover minutes
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material.
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Find the leftover minutes | Bits2Banking</title><link rel="icon" href="../../assets/branding/umicom.ico"><link rel="icon" type="image/svg+xml" href="../../assets/branding/umicom-icon.svg"><link rel="stylesheet" href="../../courses/assets/umicom-learning.css"><link rel="stylesheet" href="../course-index/tutorials.css"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../../courses/index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" width="150" alt="Umicom"></a><span>Bits to Banking</span></div></header><main id="main" class="simple-page atlas"><nav class="trail" aria-label="Learning library"><a href="../course-index/tutorials.html">Course cards</a> · <a href="../course-index/find.html">All courses A–Z</a> · <a href="../language-courses/browse.html">Language courses</a></nav><h1>Find the leftover minutes</h1><p>One hour uses 60 of the 75 minutes. The remainder is 15.</p><h2>Pseudocode</h2><pre><code>SET minutes TO 75
+SHOW remainder of minutes divided by 60</code></pre><p><strong>Expected value: 15.</strong></p><h2 id="versions">Language implementations</h2><nav aria-label="Compare languages"><a href="#version-umicom-c">Umicom C</a> · <a href="#version-c">C</a> · <a href="#version-cpp">C++</a> · <a href="#version-csharp">C#</a> · <a href="#version-d">D</a> · <a href="#version-java">Java</a> · <a href="#version-javascript">JavaScript</a> · <a href="#version-python">Python</a> · <a href="#version-go">Go</a> · <a href="#version-rust">Rust</a> · <a href="#version-typescript">TypeScript</a></nav><section id="version-umicom-c"><h2>Umicom C</h2><pre><code>int main(void) {
+    int minutes = 75;
+    print(minutes % 60);
+    return 0;
+}</code></pre><p><a href="study-umicom-c.html#syntax">Open the Umicom C syntax table</a> · <a href="#versions">Compare another language</a></p></section>
+<section id="version-c"><h2>C</h2><pre><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int minutes = 75;
+    printf(&quot;%d\n&quot;, minutes % 60);
+    return 0;
+}</code></pre><p><a href="study-c.html#syntax">Open the C syntax table</a> · <a href="#versions">Compare another language</a></p></section>
+<section id="version-cpp"><h2>C++</h2><pre><code>#include &lt;iostream&gt;
+
+int main() {
+    int minutes = 75;
+    std::cout &lt;&lt; (minutes % 60) &lt;&lt; &quot;\n&quot;;
+}</code></pre><p><a href="study-cpp.html#syntax">Open the C++ syntax table</a> · <a href="#versions">Compare another language</a></p></section>
+<section id="version-csharp"><h2>C#</h2><pre><code>using System;
+
+int minutes = 75;
+Console.WriteLine(minutes % 60);</code></pre><p><a href="study-csharp.html#syntax">Open the C# syntax table</a> · <a href="#versions">Compare another language</a></p></section>
+<section id="version-d"><h2>D</h2><pre><code>import std.stdio : writeln;
+
+void main() {
+    int minutes = 75;
+    writeln(minutes % 60);
+}</code></pre><p><a href="study-d.html#syntax">Open the D syntax table</a> · <a href="#versions">Compare another language</a></p></section>
+<section id="version-java"><h2>Java</h2><pre><code>class Main {
+    public static void main(String[] args) {
+        int minutes = 75;
+        System.out.println(minutes % 60);
+    }
+}</code></pre><p><a href="study-java.html#syntax">Open the Java syntax table</a> · <a href="#versions">Compare another language</a></p></section>
+<section id="version-javascript"><h2>JavaScript</h2><pre><code>let minutes = 75;
+console.log(minutes % 60);</code></pre><p><a href="study-javascript.html#syntax">Open the JavaScript syntax table</a> · <a href="#versions">Compare another language</a></p></section>
+<section id="version-python"><h2>Python</h2><pre><code>minutes = 75
+print(minutes % 60)</code></pre><p><a href="study-python.html#syntax">Open the Python syntax table</a> · <a href="#versions">Compare another language</a></p></section>
+<section id="version-go"><h2>Go</h2><pre><code>package main
+
+import &quot;fmt&quot;
+
+func main() {
+    minutes := 75
+    fmt.Println(minutes % 60)
+}</code></pre><p><a href="study-go.html#syntax">Open the Go syntax table</a> · <a href="#versions">Compare another language</a></p></section>
+<section id="version-rust"><h2>Rust</h2><pre><code>fn main() {
+    let minutes = 75;
+    println!(&quot;{}&quot;, minutes % 60);
+}</code></pre><p><a href="study-rust.html#syntax">Open the Rust syntax table</a> · <a href="#versions">Compare another language</a></p></section>
+<section id="version-typescript"><h2>TypeScript</h2><pre><code>let minutes: number = 75;
+console.log(minutes % 60);</code></pre><p><a href="study-typescript.html#syntax">Open the TypeScript syntax table</a> · <a href="#versions">Compare another language</a></p></section></main></body></html>

@@ -42,3 +42,13 @@ It displays 120. Change hours to 3 and repeat the command. You should see 180. T
 [Continue with the worked lesson](../../lessons/03-native-code/learning-java/11-install-the-jdk-and-run-a-class.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>int</code>](../language-courses/study-java.html#syntax-line-1) | Declare a whole number. |
+| [<code>%</code>](../language-courses/study-java.html#syntax-line-2) | Find the remainder after division. |
+| [<code>System.out.println</code>](../language-courses/study-java.html#syntax-line-2) | Display the remaining minutes. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-java.html#syntax).

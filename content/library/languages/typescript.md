@@ -38,3 +38,16 @@ The first assignment gives the expected numeric type. The quoted word is text. T
 [Continue with the worked lesson](../../courses/projects/share-a-small-record.html#typescript)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>function</code>](../language-courses/study-typescript.html#syntax-line-1) | Name a reusable calculation. |
+| [<code>number</code>](../language-courses/study-typescript.html#syntax-line-1) | Annotate the input and result. |
+| [<code>return</code>](../language-courses/study-typescript.html#syntax-line-2) | Send back the product. |
+| [<code>console.log</code>](../language-courses/study-typescript.html#syntax-line-4) | Display the returned number. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-typescript.html#syntax).
+
+[Continue the TypeScript course in lesson order](../language-courses/typescript-course.html).

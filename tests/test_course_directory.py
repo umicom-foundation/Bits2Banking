@@ -202,3 +202,93 @@ def test_language_course_finder_indexes_each_destination_and_keeps_aliases_disti
         # The protected course pages use standalone HTML which also works when the file is opened offline.
         # Earlier web-only route: assert any("library/course-index/index.md" in link for link in CoursePage(page).links)
         assert any("library/course-index/find.html" in link for link in CoursePage(page).links)
+
+
+def test_course_cards_keep_worked_languages_and_course_homes_reachable():
+    """The catalogue must work with ordinary links, including nested project courses."""
+    content = COURSES.parent
+    catalogue = content / "library/course-index/tutorials.html"
+    language_dir = content / "library/language-courses"
+    page = CoursePage(catalogue)
+    targets = set()
+    for address in page.links:
+        route = urlsplit(address)
+        if route.scheme or not route.path:
+            continue
+        target = (catalogue.parent / route.path).resolve()
+        assert target.is_file(), address
+        targets.add(target)
+    # A real lesson in the manifest and its course home are the admission criteria.
+    for manifest in COURSES.rglob("course.json"):
+        course = json.loads(manifest.read_bytes())
+        if any((manifest.parent / item["path"]).is_file() for item in course["lessons"]):
+            assert (manifest.parent / "index.html").resolve() in targets
+    for tutorial in language_dir.glob("study-*.html"):
+        assert tutorial.resolve() in targets
+    assert (language_dir / "typescript-course.html").resolve() in targets
+
+
+def test_syntax_examples_have_distinct_translations_and_real_keyword_targets():
+    """An example link must reach a code line or a corresponding language implementation."""
+    from functools import lru_cache
+
+    class SyntaxLinks(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.in_list = False
+            self.in_summary = False
+            self.compare_next = False
+            self.groups = []
+            self.lines = set()
+            self.ids = set()
+
+        def handle_starttag(self, tag, attrs):
+            values = dict(attrs)
+            if "id" in values:
+                self.ids.add(values["id"])
+            if tag == "summary":
+                self.in_summary = True
+            if tag == "ul" and self.compare_next:
+                self.groups.append([])
+                self.in_list = True
+                self.compare_next = False
+            if tag == "a":
+                address = values.get("href", "")
+                if self.in_list:
+                    self.groups[-1].append(address)
+                if address.startswith("#syntax-line-"):
+                    self.lines.add(address[1:])
+
+        def handle_data(self, value):
+            if self.in_summary and "Compare this example in ten other languages" in value:
+                self.compare_next = True
+
+        def handle_endtag(self, tag):
+            if tag == "summary":
+                self.in_summary = False
+            elif tag == "ul":
+                self.in_list = False
+
+    @lru_cache(maxsize=None)
+    def translation_anchors(path):
+        return CoursePage(path).ids
+
+    directory = COURSES.parent / "library/language-courses"
+    for source in sorted((*directory.glob("study-*.html"), *directory.glob("syntax-*.html"))):
+        reader = SyntaxLinks()
+        reader.feed(source.read_text(encoding="utf-8"))
+        reader.close()
+        assert reader.lines and reader.lines <= reader.ids, source
+        assert reader.groups, source
+        for addresses in reader.groups:
+            routes = [urlsplit(address) for address in addresses]
+            # Each translated program uses the same scenario, with its own language anchor.
+            assert len({route.path for route in routes}) == 1, source
+            languages = {route.fragment for route in routes}
+            assert len(routes) == len(languages) == 10, source
+            assert all(name.startswith("version-") for name in languages), source
+            assert "version-" + source.stem.removeprefix("study-").removeprefix("syntax-") not in languages, source
+            if source.stem != "study-umicom-c":
+                assert "version-umicom-c" in languages, source
+            for route in routes:
+                assert route.fragment in translation_anchors(directory / route.path), (source, route)

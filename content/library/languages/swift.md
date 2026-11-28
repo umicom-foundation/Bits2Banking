@@ -40,3 +40,14 @@ The result is 2000. At the call site fromKilometres identifies the input unit. I
 [Continue with the worked lesson](../../courses/projects/compare-small-programs.html#swift)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>func</code>](../language-courses/study-swift.html#syntax-line-1) | Define the function. |
+| [<code>for</code>](../language-courses/study-swift.html#syntax-line-1) | Label its argument at the call site. |
+| [<code>Int</code>](../language-courses/study-swift.html#syntax-line-1) | Use integer values. |
+| [<code>print</code>](../language-courses/study-swift.html#syntax-line-2) | Display the returned count. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-swift.html#syntax).

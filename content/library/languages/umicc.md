@@ -38,3 +38,16 @@ A recognised suffix lets the editor select a profile. Compiler checking is a sep
 [Read the Umicom C region example](https://github.com/umicom-foundation/umicom-c/blob/main/examples/language_regions.umc).
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+The current .uc examples use the following spellings.
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>int</code>](../language-courses/study-umicom-c.html#syntax-line-1) | Declare the whole-number values. |
+| [<code>void</code>](../language-courses/study-umicom-c.html#syntax-line-1) | Indicate that main takes no inputs. |
+| [<code>print</code>](../language-courses/study-umicom-c.html#syntax-line-4) | Display the integer result from a .uc program. |
+| [<code>return</code>](../language-courses/study-umicom-c.html#syntax-line-5) | Complete the entry function. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-umicom-c.html#syntax).

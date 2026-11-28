@@ -1,5 +1,28 @@
 # Bits to Banking
 
+[Browse courses and tutorials by icon](library/course-index/tutorials.html) · [Find a language and its syntax table](library/course-index/tutorials.html#languages)
+
+<div class="grid cards" markdown>
+
+-   [![ ](assets/course-icons/react.svg){ width="30" height="30" } **React**](courses/learning-react/index.html)
+
+    Build a component and change what its button displays.
+
+-   [![ ](assets/course-icons/typescript.svg){ width="30" height="30" } **TypeScript**](library/language-courses/typescript-course.html)
+
+    Catch a text value where a calculation expects a number.
+
+-   [![ ](assets/course-icons/sqlite.svg){ width="30" height="30" } **SQL**](courses/learning-sql/index.html)
+
+    Read rows, filter records and calculate a total.
+
+-   [![ ](assets/branding/umicom-icon.svg){ width="30" height="30" } **Umicom C**](library/language-courses/study-umicom-c.html#syntax)
+
+    Read a .uc program that calculates the number of free seats.
+
+</div>
+
+
 [All courses A–Z](library/course-index/index.md) · [Programming language courses](library/language-courses/index.md) · [Interpreted and compiled languages](library/language-courses/execution.md)
 [Web, programming, data and systems tutorials](library/subjects/index.md)
 

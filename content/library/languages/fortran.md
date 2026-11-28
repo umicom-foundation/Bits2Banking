@@ -43,3 +43,14 @@ It displays 20. Both lengths must have the same unit for the result to be an are
 [Continue with the worked lesson](../../lessons/03-native-code/learning-fortran/01-run-your-first-program.md)
 
 [Language introductions](index.md) · [Library](../index.md)
+
+## Syntax at a glance
+
+| Syntax | Example and meaning |
+| --- | --- |
+| [<code>integer</code>](../language-courses/study-fortran.html#syntax-line-1) | Declare the element type. |
+| [<code>::</code>](../language-courses/study-fortran.html#syntax-line-1) | Separate the type from the declaration. |
+| [<code>sum</code>](../language-courses/study-fortran.html#syntax-line-2) | Add all array elements. |
+| [<code>print</code>](../language-courses/study-fortran.html#syntax-line-2) | Write the result with list-directed formatting. |
+
+[Read the pseudocode and compare ten other languages](../language-courses/study-fortran.html#syntax).
