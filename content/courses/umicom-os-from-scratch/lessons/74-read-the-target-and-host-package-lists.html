@@ -30,5 +30,7 @@ MIT
 <li><strong>Trace its source.</strong> In that same entry, read <code>sourceArchive</code>, <code>sourceSite</code>, <code>license</code> and <code>licenseFiles</code>. Keep any missing information visible. If the archive field says <em>not saved</em>, record those words. An entry in the list alone cannot tell you whether someone still has the archive.</li>
 <li><strong>Check the build computer separately.</strong> Find <code>host</code> and repeat the lookup there. Mark your note “host tool” so a later reader knows where the tool was used. If the command refuses the workspace, confirm the source identifier and check for both original manifests under <code>build/legal-info</code>. Keep their column names and order intact.</li>
 </ol>
+<h2>Find the entries that need a follow-up</h2>
+<p>Replace <code>legal-info-packages</code> in the command with <code>legal-info-package-review</code>. Keep the same directory and source identifier. Look at <code>unrecorded</code> inside a package. If it lists <code>sourceArchive</code>, write down the package name and version and ask for the archive that was used. Exit 3 means you can read a completed report with a gap. A diagnostic about the source identifier means you need to check your inputs first.</p>
 <nav aria-label="Course lessons"><a href="73-review-an-executable-before-os-packaging.html">Previous lesson</a> · <a href="../index.html">Course contents</a></nav>
 </article></main></body></html>

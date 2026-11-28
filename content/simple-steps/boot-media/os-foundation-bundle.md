@@ -85,3 +85,5 @@ If preparation reports a changed input or an occupied destination, leave the att
 4. Look at **sourceArchive** and **sourceSite** for one entry. If the entry says **not saved**, write that down. A package name by itself does not identify a file you can hand to someone else.
 
 [Step by step · Read the target and host package lists](../../courses/umicom-os-from-scratch/lessons/74-read-the-target-and-host-package-lists.html)
+
+To pick one package to follow up, repeat the same command with **legal-info-package-review** in place of **legal-info-packages**. Find a package with a name in its **unrecorded** list. For example, **license** asks you to look up the actual licence for that package and version. An exit code of **3** means the report is available and contains a gap or an empty list.
