@@ -69,3 +69,10 @@ If preparation reports a changed input or an occupied destination, leave the att
 **Check yourself.** The x64 kernel is named `bzImage` and its matching initial filesystem is `umicom-rootfs.cpio.gz`. A separate RISC-V run uses `--arch riscv64`, a fresh output directory and produces `Image` in place of `bzImage`.
 
 [Previous · Kernel diagnostic ISO](kernel-diagnostic-iso.md) · [Next · Direct VM boot](os-direct-boot.md) · [Buildroot host requirements](https://buildroot.org/downloads/manual/manual.html#requirement)
+
+## Find which build documents you are comparing
+
+1. When someone shares a prepared Foundation workspace, ask for the source digest recorded for that build. A digest is a short, fixed-length identifier calculated from bytes.
+2. In a shell with the Umicom OS image tool, enter **umicom-os-image legal-info-inventory --output "/path/to/prepared" --source YOUR_DIGEST**. Replace the quoted path and the digest with the values for your build.
+3. Read the **manifest.csv** entry. Write down its byte count and SHA-256. Repeat the command for another prepared workspace using that workspace’s own source digest.
+4. If the two file digests differ, the target package documents differ. Open the two documents to see which rows changed. Use the **host-manifest.csv** entries when comparing the tools used to produce the images.

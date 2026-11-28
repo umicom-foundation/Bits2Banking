@@ -51,3 +51,15 @@ Use the workshop’s linked image and optical tools to evaluate real files and l
 **Check yourself.** You can explain why a complete log for a different ISO leaves the intended release’s boot unanswered. The same rule applies when one person builds two images at different times.
 
 [Previous · Physical readiness](physical-readiness.md) · [Workshop contents](index.md) · [Full algorithms course](../../courses/learning-algorithms/index.html)
+
+## Inspect a small record before comparing images
+
+1. Open PowerShell in the example folder. Type the command below. It shows the byte values for the letters in the word **boot**. You can follow the exercise without an ISO or a drive.
+
+   ~~~powershell
+   [Text.Encoding]::ASCII.GetBytes("boot")
+   ~~~
+
+2. Read the four numbers from top to bottom. They are 98, 111, 111 and 116. Each number identifies one letter.
+3. Now look at these five numbers on paper: 98, 111, 0, 111, 116. The extra zero occupies one full byte. It is different from the character **0**, whose byte value is 48.
+4. In an optical boot evidence file, a zero byte can interrupt a readable line. If the reviewer reports one, keep the original file and obtain the record from the same build again. Then return to the [optical boot guide](os-optical-vm.md) and use the matching image and records together.

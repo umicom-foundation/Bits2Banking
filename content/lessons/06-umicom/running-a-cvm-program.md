@@ -96,3 +96,14 @@ Why keep the interpreter budget and the Kernel timer? They bound different layer
 Does this demonstrate a complete C compiler or a general operating system? No. It demonstrates one small, checked language runtime inside an isolated native process. Variables, general functions, system libraries and additional hardware need their own implementations and tests.
 
 [Return to Developing with Umicom](index.md) · [Study process and stream ownership](supervise-service-ownership.md)
+
+## Follow a function into the processor
+
+Imagine an account with 40 units and a deposit of 2 units. One way to calculate the new amount is to compile an addition function and call it. This exercise follows the native version of the calculation.
+
+1. Open `examples/add_fee.c` in the Umicom C repository. Find `umicom_run`. It passes the starting amount and 2 to `add_fee`. With a starting amount of 40, the answer should be 42.
+2. Open `programs/cvm/native_input_call.S` in the Kernel repository. Find `call umicom_guest_fee`. The guest has put the starting amount in register `a0` and the address of a result box in `a1`. A register is a small storage location inside the processor.
+3. Follow `programs/cvm/native_input_checks.h`. After the call, `result` holds 42 and the status is 0. The second call starts with −5 so the result is −3. The third call tries to add 2 to the largest signed 32-bit integer. The function returns status 1 and leaves −3 in the box.
+4. If you have a guest image built with the native input option, type `run /bin/umicom-cvm.elf 79` at the Kernel console. Look for `state=exited exit=49231`. This number reports that all the checks completed. The arithmetic answer itself was 42.
+
+If you see `exit=49156`, check which image was booted. The same command reaches the unknown-selector path on a guest built without the native example.

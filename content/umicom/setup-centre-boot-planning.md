@@ -65,3 +65,23 @@ In a Windows Setup Centre build with boot review controls, select the same produ
 A file hash tells you which bytes you have. Keep it with the intended machine, firmware and medium. For hardware installation, look for a release-qualified installer, exact target support and a rehearsed recovery route. The current Foundation preview remains a diskless guest. The hosted application installer follows the [separate host Setup Centre guide](https://github.com/umicom-foundation/umicom-framework/blob/main/docs/learning/install-and-try-umicom.html).
 
 [Boot media workshop](../simple-steps/boot-media/index.md) · [Contributor workshop](../contributing/setup-centre/index.md)
+
+## Compare the outputs for one machine
+
+1. Open a terminal where the Umicom Setup Centre command is available.
+2. Enter this read-only request for the standalone Kernel on the RISC-V virtual board.
+
+   ~~~powershell
+   umicom-setup boot-plan --product kernel --arch riscv64 --source build --output list
+   ~~~
+
+3. Find the **qemu** line. The planner describes a RISC-V ELF, the program file QEMU can load for this board.
+4. Find the **usb** line. It reports **not-available** for this combination. A USB image for a physical board needs its own producer and boot support.
+5. To read the workflow for just the QEMU route, run the same command with `--output qemu`. The review leaves files, drives and virtual machines untouched.
+
+## Compare the same choices in Windows
+
+1. In Setup Centre, open the boot wizard. Select **Standalone Umicom Kernel** and advance to **Target machine**.
+2. Choose **RISC-V64 QEMU virt** and advance. On **Source and contents**, choose the reviewed precompiled files if you already have the Kernel ELF.
+3. Advance to **Output**. Read the five lines under the dropdown. QEMU has a documented workflow for this virtual board. The USB line describes a different medium and is unavailable for this selection.
+4. Select **QEMU virtual machine** and choose **Next**. The review identifies the required ELF and the documented workflow. Return with **Back** to review another choice.

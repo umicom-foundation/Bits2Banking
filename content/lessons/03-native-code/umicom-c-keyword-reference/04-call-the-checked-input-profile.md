@@ -58,3 +58,69 @@ Follow the WebServer lab only in a training workspace. Its exercise and this sma
 [Course contents](index.md) · [Previous · Repeat, skip and stop a counted loop](03-repeat-skip-and-stop.md) · [Browser edition](../../../courses/umicom-c-keyword-reference/lessons/04-call-the-checked-input-profile.html)
 
 [Next lesson: Guard calculations with AND and OR](05-guard-calculations-with-and-or.md)
+
+## Run the same file with two different inputs
+
+Use a matching Umicom C compiler and Framework preview command on your path. The optional Umicom OS hosted preview uses this same command. You can follow the values on paper before installing the tools.
+
+1. **Create the source.** In a practice folder, create a plain-text file named input.c. Enter the function below and save the file. Its only job is to return the number it receives.
+
+    ~~~c
+    int umicom_run(int value)
+    {
+        return value;
+    }
+    ~~~
+
+2. **Compile once.** From that folder, run the compile-input command. It creates input.umcb. If that name exists already, select a new output name and use it in the remaining commands.
+
+    ~~~powershell
+    umicom-c compile-input input.c input.umcb
+    ~~~
+
+3. **Read the instructions.** Run inspect-input. The compiler reports the structure of the artifact before you supply a number.
+
+    ~~~powershell
+    umicom-c inspect-input input.umcb
+    ~~~
+
+4. **Try both signs.** Run the two preview commands. The first should display -7 and the second should display 12. The plus sign belongs to the host argument. The file still contains the same instructions.
+
+    ~~~powershell
+    umicom-cvm-preview --bytecode input.umcb --input -7
+    umicom-cvm-preview --bytecode input.umcb --input +12
+    ~~~
+
+5. **Try a short allowance.** Run the last command. With only one instruction allowed, preview should end with an error and print no result. Repeat the earlier command with its normal allowance to get -7 again.
+
+    ~~~powershell
+    umicom-cvm-preview --bytecode input.umcb --input -7 --max-steps 1
+    ~~~
+
+## Follow a stock count through three functions
+
+1. **Start with boxes.** Create a plain-text file called stock.uc. Copy all three sections below into that file. The first section supplies the ten boxes that just arrived.
+
+    ~~~text
+    <?d
+    int answer() { return 10; }
+    ?>
+    <?c23
+    int umicom_run(int boxes) { return boxes * 3; }
+    ?>
+    <?c23
+    int umicom_run(int units) { return units - 4; }
+    ?>
+    ~~~
+
+2. **Count individual units.** Look at the multiplication in the second section. Each box contains three units, so ten boxes give 30 units. That output becomes the input to the next section.
+
+3. **Record the units issued.** The last section takes 30 units and subtracts the four that have been issued. The remaining stock is 26.
+
+4. **Run the file.** With a version of Umicom C that includes evaluate-pipeline on your path, open a terminal in the folder containing stock.uc. Run the command below. Expect one line containing 26.
+
+    ~~~powershell
+    umicom-c evaluate-pipeline stock.uc
+    ~~~
+
+5. **Change one number.** Change the 4 to a 6 in the last section and save the file. Run the same command again. The result should now be 24. If the compiler prints its usage and does not list evaluate-pipeline, check the compiler version you are using.

@@ -46,5 +46,12 @@ $LASTEXITCODE
 <li>Locate <code>tests/build_review/ctest_console_cli.cmake</code> in Framework. Explain how the fixture preserves the original file bytes and checks an exact outcome.</li>
 </ol>
 <p>If the command rejects a transcript, check for missing or repeated numbered rows and compare its planned count with the selected run. Keep the original CTest process exit, log and exact build identity alongside your report.</p>
+<section><h2>Find the host checks that still need evidence</h2>
+<ol>
+<li>Open the folder containing your coverage manifest and the saved JUnit reports it names. A manifest lists the tests required for each host and configuration.</li>
+<li>Run <code>umicom test-report --coverage source-A coverage.csv --outstanding-only</code>. Replace <code>source-A</code> with the exact source identity in your manifest.</li>
+<li>Read the whole-review counts first. If three tests are required and one passed, two rows still need attention. A skipped row may show <code>SKIP_RETURN_CODE=77</code>. Read its capability field to find the environment it needed. A missing-host row means the manifest has a requirement for that host with no matching host entry.</li>
+<li>In PowerShell, type <code>$LASTEXITCODE</code> immediately after the command. Zero means every listed requirement passed. One means requirements remain open or the manifest listed none. Two means the command could not read or write a usable review.</li>
+</ol></section>
 <nav aria-label="Lesson sequence"><a href="../index.html">Course contents</a> · <a href="read-a-32-bit-debugger-status.html">Previous lesson</a></nav></main>
 <footer>Umicom Foundation</footer></body></html>

@@ -38,4 +38,11 @@ The report now has two observed results with one pass and one skip. Exit 4 marks
 
 If the command rejects a transcript, check for missing or repeated numbered rows and compare its planned count with the selected run. Keep the original CTest process exit, log and exact build identity alongside your report.
 
+## Find the host checks that still need evidence
+
+1. Open the folder containing your coverage manifest and the saved JUnit reports it names. A manifest lists the tests required for each host and configuration.
+2. Run `umicom test-report --coverage source-A coverage.csv --outstanding-only`. Replace `source-A` with the exact source identity in your manifest.
+3. Read the whole-review counts first. If three tests are required and one passed, two rows still need attention. A skipped row may show `SKIP_RETURN_CODE=77`. Read its capability field to find the environment it needed. A missing-host row means the manifest has a requirement for that host with no matching host entry.
+4. In PowerShell, type `$LASTEXITCODE` immediately after the command. Zero means every listed requirement passed. One means requirements remain open or the manifest listed none. Two means the command could not read or write a usable review.
+
 [Previous lesson](read-a-32-bit-debugger-status.md) · [HTML edition](../../../../courses/framework-and-finance/studio-workflows/lessons/read-incomplete-ctest-console-results.html)

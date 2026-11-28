@@ -76,6 +76,9 @@ class LearningBranding(unittest.TestCase):
             with self.assertRaises(OSError) as failure:
                 BRAND.on_post_build(self.config)
         self.assertEqual(errno.ENOSPC, failure.exception.errno)
+        # Name the intended page even if the stream supplies no filename.
+        self.assertEqual(str(self.page), failure.exception.filename)
+        self.assertIsInstance(failure.exception.__cause__, OSError)
         self.assertEqual(original, self.page.read_bytes())
         self.assertEqual([self.page], list(self.page.parent.iterdir()))
         # A later build can finish with the same source page and approved logo.
