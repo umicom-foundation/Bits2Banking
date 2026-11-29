@@ -1,8 +1,14 @@
 # Start here
 
+1. Begin with [Introduction to Computers](../lessons/00-getting-started/index.md). Learn what a file is and how a computer follows instructions.
+2. [Follow a payment from two bits to Umicom TMS](first-payment-project.md). Start with two boxes on paper. When you are ready, put the same calculation into a small Umicom C program and work out the daily cash forecast.
+3. [Follow the learning sequence](learning-sequence.md) to use and extend a Framework application. Then choose a project in systems, treasury, machine learning or defensive security.
+
+<!-- The earlier introduction offered two starting points. The ordered route above adds a worked project with a result the reader can check before moving into the wider sequence.
 Begin with [Introduction to Computers](../lessons/00-getting-started/index.md). You can start on paper. Learn what a file is, what a computer does with instructions and how a bit stores one of two values.
 
 Follow [the learning sequence](learning-sequence.md) when you are ready to try code. It leads to your first Umicom C program, a small Framework application and a choice of projects in systems, treasury, machine learning or defensive security. Each stage gives you a result to check.
+-->
 
 - [Learn from first steps to an Umicom project](connected-learning.md)
 - [Explore technology by topic](technology-topic-map.md)

@@ -2,11 +2,21 @@
 
 Start with one bit, write a small program and build an application with Umicom Framework. Along the way, learn to use Umicom tools and practise the skills needed to contribute to Umicom Foundation.
 
+1. [Start with computers and files](lessons/00-getting-started/index.md) if you are new to computers or coding.
+2. [Follow one payment from two bits to Umicom TMS](start/first-payment-project.md). Start on paper, then try the calculation in Umicom C when you are ready.
+3. [Follow the learning sequence](start/learning-sequence.md) to build a Framework application, use Umicom software and prepare a first contribution.
+
+<!-- The earlier welcome linked the first lesson directly to the full sequence. The three steps above give readers a short worked project between those choices.
 [Start with the first lesson](lessons/00-getting-started/index.md) if computers or coding are new to you. [Follow the learning sequence](start/learning-sequence.md) for a route through Umicom C, the Framework, applications, operating systems and banking technology.
+-->
 
 ## Languages for Umicom development
 
+Start with Umicom C and C when you are ready to write code. Use the PowerShell or Bash route for your computer. Learn the other languages when you reach a project that uses them. Java leads into Calypso practice, Python into data and model exercises, and RISC-V Assembly into kernel work.
+
+<!-- The earlier directions let a learner choose any language at this point. The revised directions explain which choices prepare readers for specific Umicom projects.
 Start with Umicom C or C when you are ready to write code. Choose the others as your project needs them.
+-->
 
 <div class="grid cards" markdown>
 
@@ -53,6 +63,8 @@ Start with Umicom C or C when you are ready to write code. Choose the others as 
 </div>
 
 [Set up an editor and tools](start/language-first-steps.md) · [Browse courses and tutorials by icon](library/course-index/tutorials.html) · [Find a language and its syntax table](library/course-index/tutorials.html#languages)
+
+Use [PHP](courses/learning-php/index.html) for web applications and [SQL](courses/sql-statement-reconciliation/index.html) when a project asks you to check stored records. The [specialist routes](start/learning-sequence.md#9-choose-a-specialist-route) cover compiler construction, Umicom Kernel and OS, Linux from scratch, training and using language models, defensive cybersecurity, and treasury and Calypso development.
 
 <!-- Retain the first tutorial assortment for editorial history. The active choices now follow the Umicom developer sequence.
 [Start a programming language from the beginning](start/language-first-steps.md). Choose your editor, prepare the tools and run your first program.

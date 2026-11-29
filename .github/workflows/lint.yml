@@ -10,16 +10,45 @@ jobs:
 
     steps:
       - uses: actions/checkout@v5
-      - name: Markdownlint
-        uses: DavidAnson/markdownlint-cli2-action@v20
         with:
-          globs: "**/*.md !volumes/** !book/** !site/** !.github/ISSUE_TEMPLATE/** !.github/PULL_REQUEST_TEMPLATE.md"
+          # A baseline is required for authored chapters carried over from older editions.
+          fetch-depth: 0
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Check new Markdown diagnostics
+        env:
+          BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        shell: bash
+        run: |
+          baseline="$BEFORE"
+          if [[ -z "$baseline" || "$baseline" =~ ^0+$ ]]; then
+            if ! baseline="$(git merge-base "$GITHUB_SHA" "refs/remotes/origin/$DEFAULT_BRANCH")"; then
+              baseline="$(git hash-object -w -t tree --stdin </dev/null)"
+            fi
+          elif ! git cat-file -e "$baseline^{commit}"; then
+            git fetch --no-tags origin "$baseline"
+          fi
+          deps="$RUNNER_TEMP/bits2banking-markdownlint"
+          npm install --prefix "$deps" --no-package-lock --no-audit --no-fund markdownlint@0.42.2 jsonc-parser@3.3.1
+          node tools/check_markdown_regressions.mjs "$baseline" "$GITHUB_SHA" "$deps"
 
-      # Markdown lint
-      - name: markdownlint
-        uses: DavidAnson/markdownlint-cli2-action@v17
-        with:
-          globs: "**/*.md !volumes/** !book/** !site/** !.github/ISSUE_TEMPLATE/** !.github/PULL_REQUEST_TEMPLATE.md"
+      # The two former steps used Node 20 actions and passed the space-separated globs as one
+      # expression, which selected zero files. The comparison above lints edited Markdown and
+      # reports new diagnostics against the parent content without changing historical lessons.
+      # - uses: actions/checkout@v5
+      # - name: Markdownlint
+      # uses: DavidAnson/markdownlint-cli2-action@v20
+      # with:
+      # globs: "**/*.md !volumes/** !book/** !site/** !.github/ISSUE_TEMPLATE/** !.github/PULL_REQUEST_TEMPLATE.md"
+
+      # # Markdown lint
+      # - name: markdownlint
+      # uses: DavidAnson/markdownlint-cli2-action@v17
+      # with:
+      # globs: "**/*.md !volumes/** !book/** !site/** !.github/ISSUE_TEMPLATE/** !.github/PULL_REQUEST_TEMPLATE.md"
 
   typos:
     runs-on: ubuntu-latest

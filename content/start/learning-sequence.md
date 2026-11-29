@@ -12,7 +12,7 @@ Start at stage 1 if files, programs or commands are unfamiliar. Read at your own
 
 ## 1. Open, save and find your work
 
-[Introduction to Computers](../courses/learning-computer-architecture/index.html) starts with files and instructions. Once you can explain what goes into and comes out of a program, draw two boxes and try the [two-bit treasury exercise](../lessons/01-computers/02-bits-and-logic.md#try-a-two-bit-treasury-check). Each box holds a 0 or a 1. You can complete the exercise on paper.
+[Introduction to Computers](../courses/learning-computer-architecture/index.html) starts with files and instructions. Once you can explain what goes into and comes out of a program, draw two boxes and try the [two-bit treasury exercise](../lessons/01-computers/02-bits-and-logic.md#try-a-two-bit-treasury-check). Each box holds a 0 or a 1. You can complete the exercise on paper. In [From two bits to a payment](first-payment-project.md#1-draw-two-boxes), follow all four possible results before adding any code.
 
 ![Binary place values. The digits 1, 1, 0 and 1 stand for eight, four, zero and one.](../assets/diagrams/binary-13.svg)
 
@@ -26,7 +26,7 @@ Start at stage 1 if files, programs or commands are unfamiliar. Read at your own
 
 ## 2. Read and write a small program
 
-1. Try [a first Umicom C program](../courses/umicom-c-keyword-reference/begin-here.html). Read it first and write down the integer you expect it to return. The walkthrough shows where to check the result when the compiler is available.
+1. Try [a first Umicom C program](../courses/umicom-c-keyword-reference/begin-here.html). Read it first and write down the integer you expect it to return. The walkthrough shows where to check the result when the compiler is available. Then [turn the two payment checks into code](first-payment-project.md#2-give-the-same-calculation-to-umicom-c).
 2. Work through [Learning C](../courses/learning-c/index.html). Complete **First programs**, then **Working with more information**. Run one example and change one value.
 3. On Windows, use the [PowerShell setup guide](../simple-steps/powershell-setup.md) if you need a command window. It shows how to check which PowerShell you opened. On Linux, begin with the [terminal walkthrough](../lessons/08-system-administration/03-open-powershell-or-linux-terminal.md).
 
@@ -73,7 +73,7 @@ Start at stage 1 if files, programs or commands are unfamiliar. Read at your own
 ## 8. Use an Umicom application and extend one behaviour
 
 1. Open the [project user guides](../library/projects/index.md) and pick one workflow. In the [Umicom Treasury Management System guide](../library/projects/tms.md), build a two-day cash forecast from an opening balance. In the [Umicom OS application module guide](../library/projects/os.md), trace a request to open a note before trying the same action in a working Umicom environment.
-2. Write down what goes in and what should come out. If you have a working setup, repeat the workflow with sample data and compare what you observe.
+2. Write down what goes in and what should come out. If you have a working setup, repeat the workflow with sample data and compare what you observe. The [cash forecast exercise](first-payment-project.md#4-check-the-effect-on-cash) gives you the hand calculation to use as a comparison.
 3. In the [Framework counter project](../umicom/development-path.md), change one rule in your practice copy. Run the checks before and after, and explain which result changed.
 
 **Ready to continue when** you can describe where the application's screen ends and its reusable rule begins.
@@ -84,6 +84,10 @@ Start at stage 1 if files, programs or commands are unfamiliar. Read at your own
 
 1. Try [treasury operations](../simple-steps/course-guides/introduction-to-treasury-management-systems.md). Then use [Java](../courses/learning-java/index.html) to prepare for the [Calypso development exercises](../simple-steps/course-guides/introduction-to-calypso-api-development.md).
 2. Follow one fictional trade from entry to settlement. Explain which state changed and why.
+
+![A treasury workflow from trade capture and validation to confirmation, settlement and reconciliation.](../assets/diagrams/treasury-tms-lifecycle-update47.svg)
+
+After the treasury introduction, pick a stage in the illustration. Write down what it receives and who should check the result before the trade moves on.
 
 ### A compiler
 
@@ -110,9 +114,11 @@ Start at stage 1 if files, programs or commands are unfamiliar. Read at your own
 1. Start with [PHP](../courses/learning-php/index.html) or [SQL statement reconciliation](../courses/sql-statement-reconciliation/index.html). Explore [web and database tools](language-first-steps.md#web-and-database-tools) when your project needs them.
 2. Validate one form value or explain why two fictional statement totals differ.
 
+<!-- The earlier diagram and practice prompt appeared after the web route. The banking and treasury route now introduces the same illustration alongside trade and settlement.
 ![A treasury workflow from trade capture and validation to confirmation, settlement and reconciliation.](../assets/diagrams/treasury-tms-lifecycle-update47.svg)
 
 Use this diagram after the treasury introduction. Pick one stage and write down what it receives and who should check the result before it moves on.
+-->
 
 ## 10. Make your first contribution
 

@@ -33,4 +33,6 @@ A kernel archive contains the source used to build a kernel. A digest is a value
 
 Try explaining the two examples to another learner. Ask them which fact would still need checking after both file digests match. Keep the source result separate from later normal and recovery boot results.
 
+If an instructor gives you a prepared candidate, open **input-manifest.umi** in a text editor. Find **linux-tarball** and **linux-sha256**. Compare those fields with the reviewed archive. In **built.umi**, look for the record for the downloaded archive. You now have the recipe choice and the build's check of its input. Keep both beside the normal and recovery results.
+
 [Check what an OS image is ready for](read-a-foundation-release-boundary.md)

@@ -126,6 +126,7 @@ nav:
   - Get started:
       - Start here: start/index.md
       - "Learning sequence": start/learning-sequence.md
+      - "From two bits to a payment": start/first-payment-project.md
       # Each language has its own starting point so prerequisites stay with the course.
       - "Start a programming language":
           - "Choose a language": start/language-first-steps.md
@@ -157,10 +158,12 @@ nav:
               - "Set up your workspace": lessons/03-native-code/learning-rust/set-up-your-workspace.md
               - "Add two journey times": lessons/03-native-code/learning-rust/add-two-journey-times.md
               - "Choose a journey limit": lessons/03-native-code/learning-rust/choose-a-journey-limit.md
-          - "Pascal":
-              - "Set up your workspace": lessons/02-programming/learning-pascal/set-up-your-workspace.md
-              - "Add two journey times": lessons/02-programming/learning-pascal/add-two-journey-times.md
-              - "Choose a journey limit": lessons/02-programming/learning-pascal/choose-a-journey-limit.md
+          # The former Pascal shortcut is kept here for navigation review. Its three pages now appear
+          # after the chapters under Programming foundations and projects > Learning Pascal.
+          #           - "Pascal":
+          #               - "Set up your workspace": lessons/02-programming/learning-pascal/set-up-your-workspace.md
+          #               - "Add two journey times": lessons/02-programming/learning-pascal/add-two-journey-times.md
+          #               - "Choose a journey limit": lessons/02-programming/learning-pascal/choose-a-journey-limit.md
           - "FreeBASIC":
               - "Set up your workspace": lessons/03-native-code/learning-freebasic/set-up-your-workspace.md
               - "Add two journey times": lessons/03-native-code/learning-freebasic/add-two-journey-times.md
@@ -5184,6 +5187,10 @@ nav:
           - "Preserve caller state when an operation is refused": lessons/02-programming/learning-pascal/11-preserve-results-on-refusal.md
           - "Check that one course cannot change another": lessons/02-programming/learning-pascal/12-check-each-course-independently.md
           - "Design saving before adding file writes": lessons/02-programming/learning-pascal/13-design-the-next-persistence-step.md
+          # The setup-first exercises follow the manifest chapters so both reading routes stay available.
+          - "Set up your workspace": lessons/02-programming/learning-pascal/set-up-your-workspace.md
+          - "Add two journey times": lessons/02-programming/learning-pascal/add-two-journey-times.md
+          - "Choose a journey limit": lessons/02-programming/learning-pascal/choose-a-journey-limit.md
       - "Safer C Programming":
           - "Course guide": lessons/03-native-code/safer-c-programming/index.md
           - "Bounds and preserving state on failure": lessons/03-native-code/safer-c-programming/01-bounds-and-failure-preservation.md

@@ -16,7 +16,9 @@ extend-ignore-re = [
   '\bBA=\[\[',
   # Match only generated values in the JSON id field. Titles and prose
   # keep their normal spelling checks.
-  '"id"[ \t]*:[ \t]*"(?:resource-[0-9a-f]{22,24}|native-[0-9a-f]{20})"'
+  '"id"[ \t]*:[ \t]*"(?:resource-[0-9a-f]{22,24}|native-[0-9a-f]{20})"',
+  # The syntax highlighter uses nd for a decorator token, such as a Java annotation.
+  'class="nd"'
 ]
 
 [files]
@@ -66,3 +68,22 @@ rto = "rto"
 udid = "udid"
 rela = "rela"
 uncatalogued = "uncatalogued"
+
+# These catalogue and project-reading pages reproduce the source spellings of
+# named languages. Typos matches file types by filename. Spell checking stays
+# active for the surrounding text.
+[type.language-catalogue]
+extend-glob = [
+  "read-[efst].html",
+  "letter-[efst].html",
+  "find.html",
+]
+
+[type.language-catalogue.extend-words]
+effekt = "effekt"
+expresso = "expresso"
+fo = "fo"
+strat = "strat"
+streem = "streem"
+tht = "tht"
+toi = "toi"
