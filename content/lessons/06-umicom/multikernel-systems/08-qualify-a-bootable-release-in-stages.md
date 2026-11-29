@@ -34,6 +34,21 @@ An **ISO** is an optical disc image. A **raw USB image** contains bytes for a di
 Get-FileHash -Algorithm SHA256 -LiteralPath 'C:/Images/reviewed-release.iso'
 ```
 
+## Read one CI test attempt
+
+Continuous integration (CI) runs checks when developers change the source. CTest runs the individual checks. Its exit code is a number returned by the process. Umicom OS also records how many cases passed.
+
+1. Open the Umicom OS job’s `test.log`. Find the path ending in `test-results.json` and open that file.
+2. Find `ctest_exit` and then `counts.passed`. Use the example rows below to practise reading them.
+3. Open the `report` path in the receipt for the same attempt. If a case was skipped, read its reason before marking it as covered.
+
+| CTest exit | Passed | Skipped | What you can record |
+| --- | --- | --- | --- |
+| 0 | 1 | 0 | One test passed. |
+| 0 | 0 | 2 | Two tests skipped. The stage needs an executed pass. |
+
+In the second example, the display checks might have been set to skip when the CI runner has no display. Record “host tests unverified” on your worksheet and keep the boot result on its own row. Investigate a missing test executable separately.
+
 ## Practice
 
 Explain what each observation establishes. An ELF executable loaded by the QEMU RISC-V virt model shows one virtual-board path. A disc-image structure check shows that an expected structure exists. A restart from a freshly installed virtual disk provides separate evidence that the disk can start independently. No install or media write is required to complete the worksheet.

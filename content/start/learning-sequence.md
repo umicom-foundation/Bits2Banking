@@ -4,19 +4,41 @@
 
 A lesson teaches one idea. A course puts related lessons in a useful order. A book collects longer reading. A lab is a practical example you can inspect and try. Start with one course; you do not need to study every subject at once.
 
+Start at stage 1 if files, programs or commands are unfamiliar. Work through one stage at a time. First you will read and predict an answer, then try it and check what happened. After the Framework project, choose the branch that fits what you want to build.
+
+<!-- Retain the earlier introduction before the sequence gained specialist routes.
 Start at stage 1 if files, programs or commands are unfamiliar. Read at your own pace. The specialist subjects are choices after the foundations, not additional topics to learn at the same time.
+-->
 
 ## 1. Open, save and find your work
 
+[Introduction to Computers](../courses/learning-computer-architecture/index.html) starts with files and instructions. Once you can explain what goes into and comes out of a program, draw two boxes and try the [two-bit treasury exercise](../lessons/01-computers/02-bits-and-logic.md#try-a-two-bit-treasury-check). Each box holds a 0 or a 1. You can complete the exercise on paper.
+
+![Binary place values. The digits 1, 1, 0 and 1 stand for eight, four, zero and one.](../assets/diagrams/binary-13.svg)
+
+**Ready to continue when** you can find a saved file, explain input and output, and say why the treasury example holds a payment with one unchecked box.
+
+<!-- Retain the earlier checkpoint before the two-bit exercise was added.
 [Introduction to Computers](../courses/learning-computer-architecture/index.html). No prior knowledge. Follow its eight lessons in order.
 
 **Ready to continue when:** You can create a folder, recognise a file, and explain input, instructions and output.
+-->
 
 ## 2. Read and write a small program
 
+1. Try [a first Umicom C program](../courses/umicom-c-keyword-reference/begin-here.html). Read it first and write down the integer you expect it to return. The walkthrough shows where to check the result when the compiler is available.
+2. Work through [Learning C](../courses/learning-c/index.html). Complete **First programs**, then **Working with more information**. Run one example and change one value.
+3. On Windows, use the [PowerShell setup guide](../simple-steps/powershell-setup.md) if you need a command window. It shows how to check which PowerShell you opened. On Linux, begin with the [terminal walkthrough](../lessons/08-system-administration/03-open-powershell-or-linux-terminal.md).
+
+![Windows search shows Windows PowerShell as the best match and a separate PowerShell app under Apps.](../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+**Ready to continue when** you can change an input, explain the different output, and follow a C function that receives a value or a pointer. A pointer tells C where a value is stored.
+
+<!-- Retain the earlier C-only description. This stage now introduces both languages and shows what to check in the shell.
 [Learning C](../courses/learning-c/index.html). Complete First programs, then Working with more information.
 
 **Ready to continue when:** You can explain values, decisions, loops, functions, arrays, a pointer and the difference between a declaration and a definition.
+-->
 
 ## 3. Keep a history of changes
 
@@ -47,6 +69,54 @@ Start at stage 1 if files, programs or commands are unfamiliar. Read at your own
 [Framework services and application commands](../courses/umicom-development/index.html#services). Continue after the first application and diagnostic exercises.
 
 **Ready to continue when:** You can separate reusable behaviour in Framework from application presentation, then choose one specialist topic.
+
+## 8. Use an Umicom application and extend one behaviour
+
+1. Open the [project user guides](../library/projects/index.md) and pick one workflow. In the [Umicom Treasury Management System guide](../library/projects/tms.md), build a two-day cash forecast from an opening balance. In the [Umicom OS application module guide](../library/projects/os.md), trace a request to open a note before trying the same action in a working Umicom environment.
+2. Write down what goes in and what should come out. If you have a working setup, repeat the workflow with sample data and compare what you observe.
+3. In the [Framework counter project](../umicom/development-path.md), change one rule in your practice copy. Run the checks before and after, and explain which result changed.
+
+**Ready to continue when** you can describe where the application's screen ends and its reusable rule begins.
+
+## 9. Choose a specialist route
+
+### Banking and treasury software
+
+1. Try [treasury operations](../simple-steps/course-guides/introduction-to-treasury-management-systems.md). Then use [Java](../courses/learning-java/index.html) to prepare for the [Calypso development exercises](../simple-steps/course-guides/introduction-to-calypso-api-development.md).
+2. Follow one fictional trade from entry to settlement. Explain which state changed and why.
+
+### A compiler
+
+1. Work through [Building a Compiler in C](../courses/building-a-compiler-in-c/index.html), starting with one expression.
+2. List the tokens in a short input. A token is one piece of source text the parser can recognise.
+
+### A kernel or operating system
+
+1. Trace an instruction in [RISC-V Assembly](../lessons/03-native-code/learning-riscv-assembly/index.md), then choose [Umicom Kernel from Scratch](../courses/umicom-kernel-from-scratch/index.html), [Umicom OS from Scratch](../courses/umicom-os-from-scratch/index.html) or [Building Linux from Scratch](../courses/building-linux-from-scratch/index.html).
+2. Explain where the boot code hands over control. Work towards the first boot milestone in the course's practice environment.
+
+### Machine learning and language models
+
+1. Begin with the [prediction exercise](../courses/projects/check-a-prediction.html#machine-learning). Continue with [preparing training data](../courses/preparing-llm-training-data/index.html), [LLM from Scratch](../courses/llm-from-scratch/index.html) and the [Umicom LLM guide](../library/projects/llm.md).
+2. Keep training and checking examples separate. Train a small model in the course environment, then run it on an example it did not see during training.
+
+### Defensive cybersecurity
+
+1. In [Learning Cyber Security](../courses/learning-cyber-security/index.html), begin with permissions and safe software use. Apply them to a practice project you control.
+2. Check which accounts can read or change a test file and record the result.
+
+### Web applications and data
+
+1. Start with [PHP](../courses/learning-php/index.html) or [SQL statement reconciliation](../courses/sql-statement-reconciliation/index.html). Explore [web and database tools](language-first-steps.md#web-and-database-tools) when your project needs them.
+2. Validate one form value or explain why two fictional statement totals differ.
+
+![A treasury workflow from trade capture and validation to confirmation, settlement and reconciliation.](../assets/diagrams/treasury-tms-lifecycle-update47.svg)
+
+Use this diagram after the treasury introduction. Pick one stage and write down what it receives and who should check the result before it moves on.
+
+## 10. Make your first contribution
+
+Follow the [first contribution walkthrough](../teaching/first-contribution.md). Choose one small improvement to a lesson, test or Umicom application. Record the expected result, make the change in your own copy and include what you observed in your review notes.
 
 ## Keep your place
 

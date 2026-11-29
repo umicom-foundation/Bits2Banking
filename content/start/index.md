@@ -1,10 +1,9 @@
 # Start here
 
-[Learning in Simple Steps](../simple-steps/index.md) takes you from installing PowerShell to building a C program and saving it in Git. The [course guides](../simple-steps/course-guides/index.md) help you continue into any subject.
+Begin with [Introduction to Computers](../lessons/00-getting-started/index.md). You can start on paper. Learn what a file is, what a computer does with instructions and how a bit stores one of two values.
 
-Begin with [Your learning sequence](learning-sequence.md). It starts with computer basics and leads to a small C program, a Framework application and a GTK4 window. Each stage explains what you need to know before continuing.
+Follow [the learning sequence](learning-sequence.md) when you are ready to try code. It leads to your first Umicom C program, a small Framework application and a choice of projects in systems, treasury, machine learning or defensive security. Each stage gives you a result to check.
 
-- [Start learning](learning-sequence.md)
 - [Learn from first steps to an Umicom project](connected-learning.md)
 - [Explore technology by topic](technology-topic-map.md)
 - [Choose a course](../courses/index.html)
@@ -14,6 +13,15 @@ Begin with [Your learning sequence](learning-sequence.md). It starts with comput
 - [Practise a small example in the browser](../practice/index.md)
 - [Study Bits2Banking on any device](study-on-any-device.md)
 
+<!-- Retain the welcome and first link that preceded the ordered learning route.
+[Learning in Simple Steps](../simple-steps/index.md) takes you from installing PowerShell to building a C program and saving it in Git. The [course guides](../simple-steps/course-guides/index.md) help you continue into any subject.
+
+Begin with [Your learning sequence](learning-sequence.md). It starts with computer basics and leads to a small C program, a Framework application and a GTK4 window. Each stage explains what you need to know before continuing.
+
+- [Start learning](learning-sequence.md)
+-->
+
+<!-- Retain the previous subject overview in source history. The learning sequence now directs readers to the relevant lessons.
 <details>
 <summary>Earlier subject overview</summary>
 
@@ -53,3 +61,4 @@ You can also read [Islam: Blueprint for Life](../v001_islam_blueprint_for_life/i
 The [learning roadmap](../roadmap.md) links the practical Assembly, C23, build-engineering, web-server, Kernel and cross-language workshops. Begin with the computer chapters if machine instructions or memory are unfamiliar.
 
 </details>
+-->

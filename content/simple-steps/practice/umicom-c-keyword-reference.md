@@ -98,3 +98,29 @@ If your compiler rejects the first command at an arithmetic operator, check
 that the executable includes support for arithmetic in preprocessing
 conditions. If you get a zero-divisor error after editing the condition,
 check that the zero test remains first and still uses **&&**.
+
+## Pick a queue capacity before the program runs
+
+A queue holds requests while they wait to be handled. Imagine a practice
+application that can run on a computer or in a smaller recovery environment.
+The program chooses a queue size when the compiler reads its source.
+
+1. Open **examples/queue_capacity.c** in the Umicom C repository. Find the
+   operator written as **condition ? first : second**. The compiler uses
+   **first** when the condition is nonzero and **second** when it is zero.
+2. Find **1 << HOSTED_SLOT_BITS**, where the count is 3. Start with one slot
+   and double it three times. The result is 8. In the checkout, enter
+   **umicom-c interpret examples/queue_capacity.c** and expect **Result: 8**.
+3. Save a copy. Change **HOSTED_PROFILE** to **0** and run the command with
+   the copy's path. Now the compiler uses **16 >> RECOVERY_GROUP_BITS**.
+   Halve 16 twice to get 4. The program should report **Result: 4**.
+4. With recovery still selected, change **HOSTED_SLOT_BITS** to **31**. The
+   result stays 4. Now select the hosted profile again and add
+   **--check-only** to your command. The selected left shift is too large for
+   a signed 32-bit integer, so the compiler points at **<<**. Restore the
+   count to 3 and check that the program reports 8 again.
+
+This check happens while the compiler reads the source. A skipped arm must
+still be written correctly. You can see the difference by removing the
+colon. The compiler then reports a syntax error even when the arm you wanted
+to use would otherwise have worked.

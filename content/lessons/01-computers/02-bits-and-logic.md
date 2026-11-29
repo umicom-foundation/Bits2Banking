@@ -33,6 +33,26 @@ A login screen might allow access when a user is authenticated **AND** has permi
 
 Electrical logic gates perform these simple operations. Complex processors combine enormous numbers of elementary circuits to implement arithmetic, memory control and instruction execution.
 
+## Try a two-bit treasury check
+
+Imagine an Umicom Treasury Management System practice screen that lists payments for review. Use a fictional payment and two yes-or-no values. The first bit says whether the payment matches its invoice. The second bit says whether an approval was recorded.
+
+| Invoice matches | Approval recorded | Practice queue |
+| --- | --- | --- |
+| 0 | 0 | Hold |
+| 0 | 1 | Hold |
+| 1 | 0 | Hold |
+| 1 | 1 | Ready for review |
+
+1. Draw two boxes on paper. Label them **Invoice matches** and **Approval recorded**.
+2. Put a **1** in the first box and a **0** in the second. Look up that row. The payment stays on **Hold** because approval is missing.
+3. Change the second box to **1**. The row moves to **Ready for review**.
+4. Change the first box to **0**. Predict the result, then check the row. It goes back on **Hold**.
+
+If you got **Ready for review** with only one box set, look at the **AND** column above. Both values must be true. In this practice exercise, the result only chooses where to display the fictional payment.
+
+When you are ready to work with amounts and dates, use the [Umicom TMS daily forecast](../../library/projects/tms.md). It starts with one balance, one receipt and one payment.
+
 ## What about text and money?
 
 A text encoding describes how numbers become characters. **UTF-8** is a common encoding: the letter `A` can be stored using the byte `01000001`, while some characters require several bytes. A file is a sequence of bytes interpreted according to its format.

@@ -67,6 +67,8 @@ The arguments attach no disk, network card or host folder. `-bios` loads this bu
 
 Carry the marker, the reason and the image hash into the [boot release worksheet](../../lessons/06-umicom/multikernel-systems/08-qualify-a-bootable-release-in-stages.md).
 
+For a separate exercise about handing memory between harts, [read a secondary-hart stack receipt](kernel-secondary-hart-receipt.md).
+
 **Check yourself.** Your results identify two distinct image hashes and the startup path for each guest. Use the Kernel course for further console and hosted test exercises.
 
 [Choose a target](choose-a-target.md) · [Build a Kernel x64 UEFI preflight](kernel-uefi-preflight.md) · [Kernel course](../../courses/umicom-kernel-from-scratch/index.html) · [QEMU RISC-V firmware options](https://www.qemu.org/docs/master/system/target-riscv.html#risc-v-cpu-firmware)

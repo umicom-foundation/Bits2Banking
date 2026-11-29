@@ -27,6 +27,21 @@ MIT for original learning material.
 <li>For a future installer, add an independent storage trial with a disposable blank virtual disk. Confirm the target by identity and capacity, record the proposed changes, and boot again after removing the starting image. A real computer adds firmware, drivers, recovery and hardware qualification. Record unsupported or missing stages as pending.</li>
 </ol>
 <pre><code>Get-FileHash -Algorithm SHA256 -LiteralPath 'C:/Images/reviewed-release.iso'</code></pre>
+<h2>Read one CI test attempt</h2>
+<p>Continuous integration (CI) runs checks when developers change the source. CTest runs the individual checks. Its exit code is a number returned by the process. Umicom OS also records how many cases passed.</p>
+<ol>
+<li>Open the Umicom OS job’s <code>test.log</code>. Find the path ending in <code>test-results.json</code> and open that file.</li>
+<li>Find <code>ctest_exit</code> and then <code>counts.passed</code>. Use the example rows below to practise reading them.</li>
+<li>Open the <code>report</code> path in the receipt for the same attempt. If a case was skipped, read its reason before marking it as covered.</li>
+</ol>
+<table>
+<thead><tr><th scope="col">CTest exit</th><th scope="col">Passed</th><th scope="col">Skipped</th><th scope="col">What you can record</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>1</td><td>0</td><td>One test passed.</td></tr>
+<tr><td>0</td><td>0</td><td>2</td><td>Two tests skipped. The stage needs an executed pass.</td></tr>
+</tbody>
+</table>
+<p>In the second example, the display checks might have been set to skip when the CI runner has no display. Record “host tests unverified” on your worksheet and keep the boot result on its own row. Investigate a missing test executable separately.</p>
 <h2>Practice</h2>
 <p>Explain what each observation establishes. An ELF executable loaded by the QEMU RISC-V virt model shows one virtual-board path. A disc-image structure check shows that an expected structure exists. A restart from a freshly installed virtual disk provides separate evidence that the disk can start independently. No install or media write is required to complete the worksheet.</p>
 <h2>Apply it to Umicom</h2>

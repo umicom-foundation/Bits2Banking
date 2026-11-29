@@ -29,6 +29,15 @@ Likewise, a previously passed test is reusable only under a valid policy about i
 
 For a real investigation, save the command, source revision, toolchain identity, complete output and process exit status. Use a distinct timestamped log location for each run. If configure or build fails, do not present an older executable's behaviour as validation of the new source.
 
+## Trace a skipped test to the capability it needs
+
+1. Imagine your saved report lists `framework.vm_manager.real_qemu_protocol` and shows a configured skip. The test was selected, but it could not check the real QEMU monitor protocol.
+2. In `framework/tests/vm_manager`, open `test_real_qmp.c`. Find the branch that returns `77` when no QEMU executable was selected. Compare it with `SKIP_RETURN_CODE 77` in the adjacent `CMakeLists.txt`.
+3. Open `framework/docs/learning/examples/host-capability-coverage.csv`. Find the row for that exact test name. It asks for the `Debug-qemu` profile with an approved executable selected through `UMICOM_VM_TEST_QEMU`.
+4. Predict the coverage result before adding a report from that profile. It should be **missing host**. Only a passing result from that profile at the intended source identity can satisfy the row.
+
+For a test whose executable could not be found, go back to the build log. It may need a successful link before it can run. For a capability skip, first check what the target host can provide.
+
 ## Read a real Umicom source contract
 
 In a local checkout, open `C:\umicom\Umicom-Applications\framework\cmake\UmicomAutomaticTestsRun.cmake`. A **contract** states what an operation accepts, returns and promises. Read its comments before its implementation.
