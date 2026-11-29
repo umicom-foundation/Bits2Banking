@@ -124,3 +124,38 @@ This check happens while the compiler reads the source. A skipped arm must
 still be written correctly. You can see the difference by removing the
 colon. The compiler then reports a syntax error even when the arm you wanted
 to use would otherwise have worked.
+
+## Let a header choose the queue size
+
+A header is a source file read during compilation. In the next example,
+the program still returns a queue capacity. It reads the choice from two
+small headers in the Umicom C checkout.
+
+1. Open `examples/quoted-headers/queue.c` and find `RECOVERY_QUEUE 0`.
+   Follow `#include "config/queue.h"` to `config/queue.h` in the example
+   folder. The normal branch asks for `normal.h` beside that header.
+2. Open `config/normal.h`. It gives `QUEUE_CAPACITY` the value `8`.
+   From the Umicom C checkout, run the following lines in PowerShell.
+
+   ~~~powershell
+   $example = 'examples/quoted-headers'
+   umicom-c run "$example/queue.c" `
+     --header config/queue.h "$example/config/queue.h" `
+     --header config/normal.h "$example/config/normal.h"
+   ~~~
+
+   Each `--header` gives a logical name followed by a file path. Expect
+   `Result: 8`. The program returns the value set by the selected header.
+3. Save a practice copy of the main source as `queue-recovery.c` in that
+   checkout. Change `RECOVERY_QUEUE` to `1` in the copy. Use this command.
+
+   ~~~powershell
+   umicom-c run queue-recovery.c --header config/queue.h "$example/config/queue.h"
+   ~~~
+
+   Expect `Result: 4`. The recovery branch sets the value inside
+   `config/queue.h`, so the compiler does not need `normal.h`.
+4. Set `RECOVERY_QUEUE` back to `0` in the copy and try the same command.
+   The compiler should point to the request for `normal.h` in the header.
+   Add `--header config/normal.h "$example/config/normal.h"` and check
+   that the result returns to `8`.

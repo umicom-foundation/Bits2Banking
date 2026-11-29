@@ -33,6 +33,13 @@ Start with a virtual machine and keep the source files, output and captures in a
 11. [Decide whether a physical target is ready](physical-readiness.md). List the evidence still needed for a specific computer and medium.
 12. [Review the evidence in C](evidence-lab.md). Run a small C23 exercise that distinguishes structural, virtual boot and hardware claims.
 
+For the optional CVM image, [compare a requested recovery with a controlled Umicom C failure](check-a-controlled-cvm-exit.md).
+
+For the AArch64 QEMU board, [build the ARM64 Foundation and compare its two boot results](review-foundation-aarch64.md).
+
+For x64 Secure Boot, [compare allowed, foreign and revoked signatures in the firmware logs](review-secure-boot.md).
+Then [compare the unsigned and signed records for two Umicom Foundation boot files](compare-signed-release-entries.md).
+
 Before sharing a Foundation image, [check what the image is ready for](read-a-foundation-release-boundary.md).
 Record the release decision alongside the boot results. Then [find the source for an Umicom OS package](check-source-for-a-foundation-package.md) and check its review status. For a kernel source review, [check a Linux-libre archive](check-a-linux-libre-archive.md).
 

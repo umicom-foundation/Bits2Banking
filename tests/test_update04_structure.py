@@ -42,6 +42,36 @@ class PublishingStructureTest(unittest.TestCase):
         self.assertNotEqual(publisher["jobs"]["deploy"]["if"], "false")
         self.assertIn("pull_request", publisher["on"])
 
+    def test_site_workflows_check_offline_sources_before_rendering(self):
+        # A stale pack can survive a strict MkDocs build. Preview and publication
+        # must both check the people-facing course order and the bytes Studio loads.
+        folder = ROOT / ".github/workflows"
+        specifications = (
+            ("learning-site-check.yml", "build-site", "Build the complete MkDocs website"),
+            ("learning-pages.yml", "build", "Build existing BookForge catalogue"),
+        )
+        for filename, job_name, render_step in specifications:
+            with self.subTest(workflow=filename):
+                workflow = yaml.load((folder / filename).read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
+                for event in ("push", "pull_request"):
+                    paths = workflow["on"][event]["paths"]
+                    for pattern in ("content/**", "docs/**", "hooks/**", "labs/**",
+                                    "learning-packs/**", "tests/**"):
+                        with self.subTest(event=event, pattern=pattern):
+                            self.assertIn(pattern, paths)
+                    self.assertTrue(
+                        "tools/**" in paths or "tools/prepare_studio_learning_pack.py" in paths
+                    )
+                steps = workflow["jobs"][job_name]["steps"]
+                names = [step.get("name") for step in steps]
+                gate = "Verify course order and offline learning packs"
+                self.assertEqual(names.count(gate), 1)
+                self.assertLess(names.index(gate), names.index(render_step))
+                command = steps[names.index(gate)]["run"].split()
+                self.assertEqual(command[:3], ["python", "-m", "pytest"])
+                self.assertIn("tests/test_course_directory.py", command)
+                self.assertIn("tests/test_studio_learning_pack.py", command)
+
 
 if __name__ == "__main__":
     unittest.main()

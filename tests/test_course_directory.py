@@ -75,6 +75,21 @@ def test_subject_directory_includes_every_course_and_preserves_lesson_order():
     assert {course for page in lists.values() for course in page.sections} == homes
 
 
+def test_kernel_offline_guide_lists_every_manuscript_in_course_order():
+    # A resource can be admitted by the pack and still be unreachable from its guide.
+    root = COURSES.parents[1]
+    course = COURSES / "umicom-kernel-from-scratch"
+    guide = root / "learning-packs/umicom-kernel-from-scratch-manuscripts.html"
+    lessons = json.loads((course / "course.json").read_bytes())["lessons"]
+    targets = [
+        (guide.parent / href).resolve()
+        for href in CoursePage(guide).links
+        if href.startswith("../content/lessons/") and href.endswith(".md")
+    ]
+    assert targets == [(course / lesson["manuscript"]).resolve() for lesson in lessons]
+    assert all(target.is_file() for target in targets)
+
+
 def test_project_chooser_links_to_each_activity_and_its_answer():
     chooser = CoursePage(COURSES / "first-projects.html")
     projects = {link for link in chooser.links if link.startswith("projects/") and "#" not in link}

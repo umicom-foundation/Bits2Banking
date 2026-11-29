@@ -5,6 +5,10 @@ on:
     branches: [main]
     paths:
       - "content/**"
+      # Offline manifests also authenticate guides and lab files outside the site source.
+      - "docs/**"
+      - "labs/**"
+      - "learning-packs/**"
       - "dropzone/**"
       - "scripts/**"
       - "tools/**"
@@ -18,6 +22,10 @@ on:
   pull_request:
     paths:
       - "content/**"
+      # Use the same offline resource inputs on pull requests and on main.
+      - "docs/**"
+      - "labs/**"
+      - "learning-packs/**"
       - "dropzone/**"
       - "scripts/**"
       - "tools/**"
@@ -105,6 +113,11 @@ jobs:
           python -m unittest discover -s tests -p 'test_course_source_links.py' -v
           python -m unittest discover -s tests -p 'test_umicom_branding.py' -v
           python -m unittest discover -s tests -p 'test_update04_structure.py' -v
+
+      # A strict site build can still publish links to stale offline material.
+      # Check lesson order and manifest bytes inside the job that gates deployment.
+      - name: Verify course order and offline learning packs
+        run: python -m pytest -q -rs -p no:cacheprovider tests/test_course_directory.py tests/test_studio_learning_pack.py
 
       - name: Build existing BookForge catalogue
         run: python scripts/forge_all.py

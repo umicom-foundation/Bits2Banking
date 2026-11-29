@@ -1,3 +1,6 @@
+![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
+![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
+
 # Chapter 247 — Reject truncated, stale and incomplete build evidence
 
 **Bits to Banking · Engineering track · Umicom Foundation**  
@@ -34,6 +37,54 @@ Imagine Ninja exits with code 1 because a linker process crashes before printing
 Now imagine Ninja exits zero but a bounded Framework diagnostics list drops two oversized messages. The review reports `BTB_REVIEW_DROPPED_DIAGNOSTICS`. The caller should preserve the raw transcript and diagnose the capture limit, not reduce the dropped count to zero in order to proceed.
 
 Finally, imagine all 20 tests were registered but three are `Not Run`. The review distinguishes these from three tests that ran and returned a failure. Both conditions block a completeness claim; they require different fixes.
+
+## When a planned test driver disappears
+
+A test driver is a script that coordinates several steps. In a configured Umicom build, the generated driver can refresh configuration, build changed files and run tests. Studio and the `umicom verify` command use the same Framework service to choose the route before starting work.
+
+```text
+Driver selected and available   → driver handles configuration, build and tests
+Driver selected and unavailable → record a failed Test attempt before starting a tool
+New request with no driver     → run the ordinary build steps before CTest
+```
+
+1. If Studio stops, open **Output**. For `umicom verify`, open the verification log printed by the command.
+2. If it says `The selected automatic test driver is unavailable.`, record the failed attempt. There is no CTest invocation for that attempt. Plain CTest could otherwise find an executable left by an earlier build.
+3. Check which operation is changing the build directory. After it finishes, start a fresh verification request. If the driver is still absent, Studio schedules Configure and Build before Test. The CLI expects an already configured folder and schedules Build before Test.
+4. Look for the result of each scheduled stage. If Build stops with an error, the earlier executable can still be present. Keep that failure with the record for the source you tried to build. [CTest command reference](https://cmake.org/cmake/help/latest/manual/ctest.1.html)
+
+## When another workflow is using the build folder
+
+The build folder holds files Configure, Build and Test share. Imagine one request is replacing a program in that folder while another begins to test it. The test can start with files from different build attempts. Framework uses a lease, an exclusive open file handle, to let Studio and `umicom verify` take turns when they use the same explicit build folder.
+
+```text
+Studio holds the lease    → Configure → Build → Test → release
+CLI requests the folder   → busy → wait for Studio → start a fresh request
+```
+
+1. Read the Studio profile's build directory. Compare it with the CLI's `--build` path.
+2. If a request reports that the build directory is busy, keep that result with your logs. Record that the request stopped before running any build or test stage.
+3. Wait for the other workflow to finish. Keep `.umicom-build.lock` in place. The file can be present while the folder is available because the open handle is what holds the lease.
+4. Start a fresh request, then check the build and test outcomes for that request. If you run Ninja or CTest directly, use a separate build folder or wait for the active workflow to finish.
+
+Use an explicit build directory for this exercise. A CMake preset can choose its own directory, so Studio continues to use the preset's ordinary workflow for those profiles.
+
+## Compare the planned steps before running tools
+
+Use the Umicom command from a terminal where it is already available. From your project folder, replace `reader` with one target you build and a prefix of its registered CTest names.
+
+```powershell
+umicom build-test --build .\build\debug --target reader --tests '^reader' --dry-run
+umicom make --build .\build\debug --dry-run
+umicom deliver --build .\build\debug --prefix .\installed --dry-run
+```
+
+1. Read the first preview. Expect a build command and then a CTest command for the selected names. Choose this route when you already have the configuration you want.
+2. Read the second preview. Configure comes before Build and CTest. This route refreshes the project setup first.
+3. Read the third preview. Install and Package come after CTest. During actual execution, an earlier failure stops later stages.
+4. Compare those stage lists with Studio. With testing enabled and a generated driver available, Studio lets that driver handle the automatic workflow. Without a driver, Studio plans Configure, Build and ordinary CTest.
+
+Record the preview as a plan. Look for separate build and test outcomes when you execute it.
 
 ## Formal invariants
 

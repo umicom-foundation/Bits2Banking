@@ -40,6 +40,20 @@ Choose one firmware mode that the reviewed ISO’s El Torito catalogue supports.
 
 If firmware reports no medium, check optical attachment, boot order and the catalogue entry. Changing the firmware creates a new test combination, so use a new run record.
 
+## Read the four automatic QEMU results
+
+1. Ask the repository's workflow operator for an optical VM evidence archive from **Foundation x86-64 guest qualification** with **build_optical** and **boot_optical** selected. Use the archive from the same run that produced the reviewed ISO.
+2. Open `matrix.json`. Match the ISO's SHA-256 and byte count to your file review. Find the four combinations below. A complete result has an exit code of zero and a guest poweroff for each combination.
+
+   | Firmware | Mode | What the serial log should show |
+   | --- | --- | --- |
+   | BIOS | Normal | Two completed services |
+   | BIOS | Recovery | Zero completed services and the reason `requested` |
+   | UEFI | Normal | Two completed services |
+   | UEFI | Recovery | Zero completed services and the reason `requested` |
+
+3. Open a normal `console.log`, then a recovery `console.log`. Find each guest's report and `UMICOM_SHUTDOWN`. If `matrix.json` is missing, find the first failing stage or open `failure.txt` in the affected run directory. A missing result means the four-run check is incomplete. [Optical VM evidence walkthrough](https://github.com/umicom-foundation/umicom-os/blob/main/docs/foundation/optical-firmware-matrix.md#collect-the-four-qemu-runs-automatically)
+
 **Check yourself.** The firmware observation attaches the exact ISO as virtual optical media. Your two results identify the mode they actually reached. A quick prompt observation is only one stage of the full evidence check.
 
 [Previous · Create the optical image](os-optical-iso.md) · [Next · Prepare a UEFI disk file](os-uefi-disk-image.md) · [VirtualBox VM configuration](https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/create-vm.html) · [VirtualBox storage](https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/storage.html)

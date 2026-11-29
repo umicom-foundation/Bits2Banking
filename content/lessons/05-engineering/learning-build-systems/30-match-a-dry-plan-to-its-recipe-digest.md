@@ -123,6 +123,23 @@ if ($LASTEXITCODE -ne 0) { throw 'Review the plan refusal before comparing hashe
 
 The copy should produce the same recipe ID and stage order. Its digest should differ from the original and match the independent hash of the copy.
 
+## 5. Require the reviewed digest
+
+Use a version of `umicom` that lists `--expect-recipe-sha256` in `umicom recipe --help`. For this exercise, the original file you already checked is your reviewed copy.
+
+1. Save its hash in `$reviewed`. Run the first plan command below. Expect the same two stages and exit 0.
+2. Run the second plan command with the spaced copy. Keep the original hash. Expect a SHA-256 refusal, exit 1 and no plan.
+
+~~~powershell
+$reviewed = (Get-FileHash -LiteralPath $recipe -Algorithm SHA256).Hash
+umicom recipe plan --file $recipe --target check-labels --recipe-digest --expect-recipe-sha256 $reviewed
+$LASTEXITCODE
+umicom recipe plan --file $copy --target check-labels --recipe-digest --expect-recipe-sha256 $reviewed
+$LASTEXITCODE
+~~~
+
+When you expect the original plan, keep its digest. Review an intentional recipe edit before saving a new digest. This check pins the recipe text. Source files and toolchain files still have their own checks.
+
 ## Questions and answer key
 
 1. **What happens if you omit `--target check-labels`?** The scope becomes `all stages`. The order is `make-labels`, `check-labels` and `pack-labels`.

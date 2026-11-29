@@ -59,6 +59,18 @@ Add new lessons and manuscripts to the learning-packs manifest, retaining existi
 
 Keep each native pack within its documented resource capacity. Use an explicit companion pack when needed; do not silently drop resources. Increment a changed pack's revision and check source paths, hashes, resource IDs and catalogue counts together. A valid manifest is not an executed Studio import.
 
+The Pages build checks the course shelves and offline packs before publishing. Run the same checks from the repository root using the documentation environment.
+
+The site preview checks those files before it renders, too. A change to an offline lab or guide can make a pack stale even when the rendered lesson text stays the same.
+
+~~~powershell
+Set-Location "C:\umicom\Umicom-Bits2Banking"
+& ".\.venv\Scripts\python.exe" -m pip install pytest -r requirements-docs.txt
+& ".\.venv\Scripts\python.exe" -m pytest -q -rs -p no:cacheprovider tests/test_course_directory.py tests/test_studio_learning_pack.py
+~~~
+
+The expected result is a passing test summary. Read any skip reason. If a shelf lists the wrong lesson, compare its links with the order in the course's `course.json`. If a manifest reports a checksum mismatch, confirm the named file and its line endings before preparing a new revision. One file can appear in both a subject pack and a practice catalogue, so update each affected manifest and run the same checks again.
+
 ## 6. Qualify the source relationships
 
 The general gate examines every course.json under content/courses. It checks in-tree HTML/manuscript files, unique lesson routes, edition mapping and active manuscript navigation. Existing subject-specific course checks remain in place.

@@ -54,6 +54,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        id: checkout
       # Use the stable major tag to avoid pinning a non-existent version
       - name: Typos (spell check)
       # Typos (spell-check)
@@ -63,17 +64,25 @@ jobs:
 
       # Run pytest only if tests exist
       - name: Setup Python
-        if: ${{ hashFiles('tests/**/*.py') != '' }}
+        id: python
+        # Collect Python failures even if the spelling checker reports a failure.
+        # if: ${{ hashFiles('tests/**/*.py') != '' }}
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' && hashFiles('tests/**/*.py') != '' }}
         uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
       - name: Run tests (if any)
-        if: ${{ hashFiles('tests/**/*.py') != '' }}
+        # Python setup already checks for tests after a successful checkout.
+        # if: ${{ hashFiles('tests/**/*.py') != '' }}
+        if: ${{ !cancelled() && steps.python.outcome == 'success' }}
         run: |
           python -m pip install --upgrade pip
           # The suite imports PyYAML to check navigation and catalogue metadata.
           # Keep the former pytest-only install visible for workflow review.
           # pip install pytest
-          python -m pip install pytest "PyYAML>=6.0,<7"
-          pytest -q
+          # The strict source-link fixtures import MkDocs from the site dependency set.
+          # python -m pip install pytest "PyYAML>=6.0,<7"
+          # pytest -q
+          python -m pip install pytest -r requirements-docs.txt
+          python -m pytest -q -rs

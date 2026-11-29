@@ -47,10 +47,29 @@ A GPT disk image contains a partition map. An EFI System Partition is a FAT file
 
    Expect `UMICOM_X64_LIVE_UEFI_IMAGE 1`, `file-review=complete` and `firmware-boot=not-run`. Read the four payload matches. The x64 firmware fallback executable belongs at `EFI/BOOT/BOOTX64.EFI` on the partition. The remaining files are the kernel, initial filesystem and loader menu.
 
+4. Run step 2 again with a different output directory. Keep the same inputs and tools. This checks whether a fresh composition makes the same bytes. Save the SHA-256 from the first image. [Follow the repeat composition and VM walkthrough](https://github.com/umicom-foundation/umicom-os/blob/main/docs/foundation/live-uefi-drive-image.md#4-collect-separate-boot-evidence)
+
+5. Use the virtual USB review command in that walkthrough. Think of the VM as a spare computer that sees a USB stick. Your computer keeps the original file open for reading. The VM starts from the kernel and temporary root filesystem inside that image.
+
+   ~~~text
+   Raw image file
+      ↓ read-only virtual USB drive
+   UEFI firmware → GRUB menu → Umicom OS Foundation
+   ~~~
+
+6. Choose **normal** in the first GRUB window. Read the guest report in the terminal. Expect two completed services, then type `poweroff`. Choose **recovery** as soon as the second menu opens. Expect zero completed services and the reason `requested`. Type `poweroff` again. Open `review.umi` and check that it has two console digests and `raw-byte-comparison=equal`. If one run stops early, open that run's `console.log` and read the last message before retrying with a new evidence directory.
+
+<!-- The earlier VM handoff is retained for review. Steps 4–6 now show how to
+apply that read-only virtual USB attachment and check the resulting evidence.
 4. If your selected x64 UEFI VM setup supports presenting a raw image through a virtual USB controller, use a read-only attachment of this exact file. Keep the virtual firmware configuration, image digest, boot mode and serial capture with that check. A virtual optical drive uses a different path and must be tested with the optical ISO.
+-->
 
 If the tool stops, read the last stage and corresponding log before choosing a new output directory. A missing `result.umi` leaves the file check incomplete.
 
+<!-- Retain the file-only exercise for review. The check below also covers the VM evidence. The previous text was:
 **Check yourself.** This step gives you a reviewed disk-image file and its payload observations. Firmware acceptance, Secure Boot, persistent storage and installing onto a physical disk each need their own evidence.
+-->
+
+**Check yourself.** Which line proves the two raw files matched? Which two files show what the guest actually did? The two captures describe the selected virtual firmware. A physical machine and Secure Boot need their own checks.
 
 [Previous · Optical VM boot](os-optical-vm.md) · [Next · Rehearse a verified transfer](inspect-and-copy.md) · [UEFI removable-media files](https://uefi.org/specs/UEFI/2.11/13_Protocols_Media_Access.html)

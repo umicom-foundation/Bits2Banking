@@ -4,32 +4,46 @@ on:
   push:
     paths:
       - "content/**"
+      - "docs/**"
+      - "hooks/**"
+      - "labs/**"
+      - "learning-packs/**"
       - "mkdocs.yml"
       - "requirements-docs.txt"
       - "tools/validate_learning.py"
       - "tools/check_mkdocs_config.py"
-      - "tests/test_mkdocs_config07.py"
+      - "tools/prepare_studio_learning_pack.py"
+      # The course checks use shared test setup as well as individual test modules.
+      # - "tests/test_mkdocs_config07.py"
+      - "tests/**"
       - "tools/prepare_learning_site.py"
       - "scripts/Prepare-UmicomLearningSite.ps1"
       - "dropzone/documents/islam_blueprint_for_life/**"
       - "dropzone/images/**"
-      - "tests/test_learning_site.py"
-      - "tests/test_islam_volume_and_brand.py"
+      # - "tests/test_learning_site.py"
+      # - "tests/test_islam_volume_and_brand.py"
       - ".github/workflows/learning-site-check.yml"
   pull_request:
     paths:
       - "content/**"
+      - "docs/**"
+      - "hooks/**"
+      - "labs/**"
+      - "learning-packs/**"
       - "mkdocs.yml"
       - "requirements-docs.txt"
       - "tools/validate_learning.py"
       - "tools/check_mkdocs_config.py"
-      - "tests/test_mkdocs_config07.py"
+      - "tools/prepare_studio_learning_pack.py"
+      # The course checks use shared test setup as well as individual test modules.
+      # - "tests/test_mkdocs_config07.py"
+      - "tests/**"
       - "tools/prepare_learning_site.py"
       - "scripts/Prepare-UmicomLearningSite.ps1"
       - "dropzone/documents/islam_blueprint_for_life/**"
       - "dropzone/images/**"
-      - "tests/test_learning_site.py"
-      - "tests/test_islam_volume_and_brand.py"
+      # - "tests/test_learning_site.py"
+      # - "tests/test_islam_volume_and_brand.py"
       - ".github/workflows/learning-site-check.yml"
   workflow_dispatch:
 
@@ -76,6 +90,9 @@ jobs:
         run: python tools/validate_learning.py
       - name: Validate learning tests
         run: python -m pytest -q -p no:cacheprovider tests/test_learning_site.py tests/test_islam_volume_and_brand.py
+      # Preview uses the same course integrity checks as the build that publishes Pages.
+      - name: Verify course order and offline learning packs
+        run: python -m pytest -q -rs -p no:cacheprovider tests/test_course_directory.py tests/test_studio_learning_pack.py
       - name: Build the complete MkDocs website
         run: python -m mkdocs build --strict
       - name: Upload website preview

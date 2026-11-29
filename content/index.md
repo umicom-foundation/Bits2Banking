@@ -18,45 +18,47 @@ Start with Umicom C and C when you are ready to write code. Use the PowerShell o
 Start with Umicom C or C when you are ready to write code. Choose the others as your project needs them.
 -->
 
+<!-- Material reads this wrapper to render the list as cards. Keep linting enabled for the card text and links. -->
+<!-- markdownlint-disable-next-line MD033 -->
 <div class="grid cards" markdown>
 
--   [![ ](assets/branding/umicom-icon.svg){ width="30" height="30" } **Umicom C**](courses/umicom-c-keyword-reference/begin-here.html)
+- [![ ](assets/branding/umicom-icon.svg){ width="30" height="30" } **Umicom C**](courses/umicom-c-keyword-reference/begin-here.html)
 
     Read your first `.uc` program and predict the number it returns.
 
--   [![ ](assets/course-icons/c.svg){ width="30" height="30" } **C**](courses/learning-c/index.html)
+- [![ ](assets/course-icons/c.svg){ width="30" height="30" } **C**](courses/learning-c/index.html)
 
     Write a small function before building your first Umicom Framework application.
 
--   [![ ](assets/course-icons/riscv.svg){ width="30" height="30" } **Assembly**](lessons/03-native-code/learning-riscv-assembly/index.md)
+- [![ ](assets/course-icons/riscv.svg){ width="30" height="30" } **Assembly**](lessons/03-native-code/learning-riscv-assembly/index.md)
 
     Follow a few RISC-V instructions before exploring how Umicom Kernel starts.
 
--   [![ ](assets/course-icons/cplusplus.svg){ width="30" height="30" } **C++**](lessons/03-native-code/learning-cpp/index.md)
+- [![ ](assets/course-icons/cplusplus.svg){ width="30" height="30" } **C++**](lessons/03-native-code/learning-cpp/index.md)
 
     Set up a compiler and work through a small program with the same build habits used in native projects.
 
--   [![ ](assets/course-icons/d.svg){ width="30" height="30" } **D**](lessons/03-native-code/learning-d/index.md)
+- [![ ](assets/course-icons/d.svg){ width="30" height="30" } **D**](lessons/03-native-code/learning-d/index.md)
 
     Compile a small program and compare how D and C express the same calculation.
 
--   [![ ](assets/course-icons/python.svg){ width="30" height="30" } **Python**](lessons/02-programming/learning-python/index.md)
+- [![ ](assets/course-icons/python.svg){ width="30" height="30" } **Python**](lessons/02-programming/learning-python/index.md)
 
     Write a short calculation before working with sample statements or training data.
 
--   [![ ](assets/course-icons/openjdk.svg){ width="30" height="30" } **Java**](lessons/03-native-code/learning-java/index.md)
+- [![ ](assets/course-icons/openjdk.svg){ width="30" height="30" } **Java**](lessons/03-native-code/learning-java/index.md)
 
     Write a first Java program before reading the practice Calypso integration.
 
--   [![ ](assets/course-icons/gnubash.svg){ width="30" height="30" } **Bash**](library/language-courses/study-bash.html#syntax)
+- [![ ](assets/course-icons/gnubash.svg){ width="30" height="30" } **Bash**](library/language-courses/study-bash.html#syntax)
 
     Read a short script before using the Linux terminal for build work.
 
--   [![ ](assets/course-icons/topic-code.svg){ width="30" height="30" } **PowerShell**](simple-steps/powershell-setup.md)
+- [![ ](assets/course-icons/topic-code.svg){ width="30" height="30" } **PowerShell**](simple-steps/powershell-setup.md)
 
     Open a Windows shell and check it before running your first build command.
 
--   [![ ](assets/course-icons/topic-code.svg){ width="30" height="30" } **FreeBASIC**](lessons/03-native-code/learning-freebasic/index.md)
+- [![ ](assets/course-icons/topic-code.svg){ width="30" height="30" } **FreeBASIC**](lessons/03-native-code/learning-freebasic/index.md)
 
     Build a small BASIC program and compare the result with the same exercise in C.
 

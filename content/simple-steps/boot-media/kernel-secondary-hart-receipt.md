@@ -53,3 +53,5 @@ ctest --test-dir build/riscv64-secondary-receipt --verbose --no-tests=error -R '
 3. If the test reports that the target still owns its stack, record the preceding output. Check which fixture ELF and QEMU machine were selected. An owned stack must stay allocated until the target leaves it.
 
 Keep the two results separate in the [boot release worksheet](../../lessons/06-umicom/multikernel-systems/08-qualify-a-bootable-release-in-stages.md). For the ordinary parked outcome, use the Kernel's `kernel.riscv64.hardware_cpu_topology` test and look for `expired target-ack=unobserved`.
+
+Continue with [Run a small ELF on hart 1](kernel-secondary-domain-image.md) to follow the same stack loan through a real program load and return.

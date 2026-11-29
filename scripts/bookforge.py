@@ -424,6 +424,9 @@ def main() -> int:
                     str(out_manu/"book.md"),
                     "-o", str(base.with_suffix(".pdf")),
                     "--pdf-engine", engine,
+                    # HTML-based PDF engines read the page title from metadata.
+                    # The assembled manuscript already provides the visible book heading.
+                    "--metadata", f"pagetitle={title}",
                     "--resource-path", rpath
                 ])
             else:
