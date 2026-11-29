@@ -1,0 +1,62 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pascal/lessons/foundations/07-reserved-words-units-and-types.html
+
+PURPOSE:
+Complete the ObjFPC reserved-word index with units, classes and exceptions.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Pascal reserved words for units and types | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Free Pascal reserved words for units and types</h1>
+<p>The first part of the index covers decisions and values. Use this part when a source file uses a <strong>unit</strong> to share declarations, a <strong>class</strong> to group behaviour or an <strong>exception</strong> to report a failure.</p>
+<table><thead><tr><th scope="col">Word</th><th scope="col">What it does</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row"><code>as</code></th><td>Cast a class or interface reference after checking its type at run time.</td><td><code>Router := Item as TTicketRouter;</code></td></tr>
+<tr><th scope="row"><code>asm</code></th><td>Introduce an inline assembly block.</td><td><code>asm nop end;</code></td></tr>
+<tr><th scope="row"><code>class</code></th><td>Declare a reference type with fields and methods.</td><td><code>TTicketRouter = class end;</code></td></tr>
+<tr><th scope="row"><code>constructor</code></th><td>Declare a method that helps create or initialise an instance.</td><td><code>constructor Create(const QueueName: String);</code></td></tr>
+<tr><th scope="row"><code>cppclass</code></th><td>Declare a C++ class at a compiler interoperability boundary.</td><td><code>TReport = cppclass external name 'Report' end;</code></td></tr>
+<tr><th scope="row"><code>destructor</code></th><td>Declare a method that cleans up an instance.</td><td><code>destructor Destroy; override;</code></td></tr>
+<tr><th scope="row"><code>dispinterface</code></th><td>Declare a COM dispatch interface.</td><td><code>IStatus = dispinterface ['{C2033B6C-75EA-4D90-97A6-3F8845DDAD11}'] end;</code></td></tr>
+<tr><th scope="row"><code>except</code></th><td>Start the exception handlers for a <code>try</code> block.</td><td><code>try ReadReceipt; except on E: EInOutError do ShowReadError; end;</code></td></tr>
+<tr><th scope="row"><code>exports</code></th><td>List routines or variables made visible to a library's users.</td><td><code>exports RouteTicket;</code></td></tr>
+<tr><th scope="row"><code>finalization</code></th><td>Introduce code that runs when a unit is being shut down.</td><td><code>finalization CloseRoutes;</code></td></tr>
+<tr><th scope="row"><code>finally</code></th><td>Run cleanup when a <code>try</code> block ends, including after an exception.</td><td><code>try ReadReceipt; finally CloseFile(Receipt); end;</code></td></tr>
+<tr><th scope="row"><code>function</code></th><td>Declare a routine that returns a value.</td><td><code>function ValidReference(const Reference: String): Boolean;</code></td></tr>
+<tr><th scope="row"><code>implementation</code></th><td>Start a unit's private implementation section.</td><td><code>implementation</code> followed by the bodies of declared routines</td></tr>
+<tr><th scope="row"><code>inherited</code></th><td>Call an ancestor's method or constructor.</td><td><code>inherited Create;</code></td></tr>
+<tr><th scope="row"><code>initialization</code></th><td>Introduce code that runs when a unit is loaded by the program.</td><td><code>initialization OpenRoutes;</code></td></tr>
+<tr><th scope="row"><code>interface</code></th><td>Start a unit's public declarations or declare an interface type.</td><td><code>type IRouter = interface procedure Route; end;</code></td></tr>
+<tr><th scope="row"><code>is</code></th><td>Check whether a class instance has a compatible run-time type.</td><td><code>if Item is TTicketRouter then RouteItem(Item);</code></td></tr>
+<tr><th scope="row"><code>library</code></th><td>Name a source file that compiles as a shared library.</td><td><code>library TicketRules;</code></td></tr>
+<tr><th scope="row"><code>object</code></th><td>Declare an older Pascal object type with value-style storage.</td><td><code>TTicketState = object QueueCode: Integer; end;</code></td></tr>
+<tr><th scope="row"><code>operator</code></th><td>Declare how an operator works with your own type.</td><td><code>operator + (A, B: TTicketCount) Sum: TTicketCount;</code></td></tr>
+<tr><th scope="row"><code>procedure</code></th><td>Declare a routine without a return value.</td><td><code>procedure PrintReceipt(const Ticket: TTicketRoute);</code></td></tr>
+<tr><th scope="row"><code>property</code></th><td>Expose named access to a field or accessor.</td><td><code>property Queue: String read FQueue write FQueue;</code></td></tr>
+<tr><th scope="row"><code>raise</code></th><td>Throw an exception.</td><td><code>raise Exception.Create('Receipt is incomplete');</code></td></tr>
+<tr><th scope="row"><code>resourcestring</code></th><td>Declare text that can be translated separately.</td><td><code>resourcestring SNoQueue = 'That category has no queue.';</code></td></tr>
+<tr><th scope="row"><code>threadvar</code></th><td>Declare a separate instance of a variable for each thread.</td><td><code>threadvar CurrentTicket: LongInt;</code></td></tr>
+<tr><th scope="row"><code>try</code></th><td>Start a block with exception handling or guaranteed cleanup.</td><td><code>try PrintReceipt(Ticket); finally CloseOutput; end;</code></td></tr>
+<tr><th scope="row"><code>unit</code></th><td>Name a reusable Pascal source module.</td><td><code>unit TicketRules;</code></td></tr>
+<tr><th scope="row"><code>uses</code></th><td>Bring declarations from other units into scope.</td><td><code>uses SysUtils;</code></td></tr>
+</tbody></table>
+<p>The <code>asm</code> example uses an x86 instruction. A COM dispatch interface needs a Windows COM setting to do useful work, and a C++ declaration needs matching types and a compatible library. The snippets show the declaration form. The ticket exercise runs in ordinary ObjFPC mode without any of those integrations.</p>
+<p>Some references group reserved words with other language words. Free Pascal 3.2.2 gives words such as <code>out</code>, <code>on</code> and <code>inline</code> meaning in particular parts of a declaration or statement. Find those words in the <a href="08-contextual-words-and-built-in-names.html">contextual word index</a>.</p>
+<p><a href="06-reserved-words-programs-and-decisions.html">Previous · Free Pascal reserved words for programs and decisions</a> · <a href="08-contextual-words-and-built-in-names.html">Next · Free Pascal contextual words and built-in names</a></p>
+<p><a href="https://github.com/fpc/FPCSource/blob/release_3_2_2/compiler/tokens.pas">Free Pascal 3.2.2 token table</a> · <a href="https://www.freepascal.org/docs-html/ref/refse3.html">Free Pascal language reference</a></p>
+</article></main></body></html>

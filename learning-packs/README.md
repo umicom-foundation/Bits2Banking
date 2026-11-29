@@ -109,6 +109,31 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 
 | Course or collection | Manifest path | Lessons or exercises |
 | --- | --- | --- |
+| Core language foundations | `learning-packs/core-language-foundations.json` | 27 |
+| Web and data foundations | `learning-packs/web-data-foundations.json` | 11 |
+| Systems language foundations | `learning-packs/systems-language-foundations.json` | 12 |
+| Functional language foundations | `learning-packs/functional-language-foundations.json` | 14 |
+| Shell and text-processing foundations | `learning-packs/shell-text-foundations.json` | 12 |
+| Application languages and rules | `learning-packs/application-language-foundations.json` | 16 |
+| Arrays, graphics and parallel computing | `learning-packs/numerical-graphics-foundations.json` | 14 |
+| From computers to C | `learning-packs/computer-to-c.json` | 14 |
+| RISC-V Assembly in a Linux terminal | `learning-packs/computer-to-c-riscv64.json` | 4 |
+| Count classroom supplies in C | `learning-packs/classroom-stock.json` | 5 |
+| Learning C foundations | `learning-packs/c-language-foundations.json` | 5 |
+| Learning Python foundations | `learning-packs/python-language-foundations.json` | 4 |
+| Learning Java foundations | `learning-packs/java-language-foundations.json` | 4 |
+| Learning PHP foundations | `learning-packs/php-language-foundations.json` | 4 |
+| Learning C++ foundations | `learning-packs/cpp-language-foundations.json` | 5 |
+| Learning COBOL foundations | `learning-packs/cobol-language-foundations.json` | 6 |
+| Learning Erlang foundations | `learning-packs/erlang-language-foundations.json` | 6 |
+| Learning Fortran foundations | `learning-packs/fortran-language-foundations.json` | 6 |
+| Learning FreeBASIC foundations | `learning-packs/freebasic-language-foundations.json` | 5 |
+| Learning Go foundations | `learning-packs/go-language-foundations.json` | 4 |
+| Learning Haskell foundations | `learning-packs/haskell-language-foundations.json` | 6 |
+| Learning D foundations | `learning-packs/d-language-foundations.json` | 3 |
+| Umicom C foundations | `learning-packs/umicom-c-language-foundations.json` | 4 |
+| Assembly tools and first instructions | `learning-packs/assembly-foundations.json` | 3 |
+| Follow a cash forecast in C | `learning-packs/tms-cash-forecast-c.json` | 2 |
 | Programming languages and the alphabetical course finder | `learning-packs/language-course-finder.json` | 155 |
 | Language introductions, subject tutorials and project user guides | `learning-packs/library-guides.json` | 200 |
 | First projects in computing | `learning-packs/first-projects.json` | 15 |
@@ -165,13 +190,13 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning Java | `learning-packs/learning-java.json` | 55 |
 | Web development and web servers | `learning-packs/learning-web-servers.json` | 22 |
 | Learning JavaScript | `learning-packs/learning-javascript.json` | 13 |
-| Learning Kotlin | `learning-packs/learning-kotlin.json` | 12 |
+| Learning Kotlin | `learning-packs/learning-kotlin.json` | 20 |
 | Learning Laravel | `learning-packs/learning-laravel.json` | 2 |
 | Learning Linux Development | `learning-packs/learning-linux-development.json` | 3 |
 | Learning NoSQL and MongoDB | `learning-packs/learning-nosql.json` | 8 |
-| Learning Pascal | `learning-packs/learning-pascal.json` | 16 |
+| Learning Pascal | `learning-packs/learning-pascal.json` | 24 |
 | Learning PHP | `learning-packs/learning-php.json` | 12 |
-| Learning Pine Script | `learning-packs/learning-pinescript.json` | 2 |
+| Learning Pine Script | `learning-packs/learning-pinescript.json` | 10 |
 | Learning Python | `learning-packs/learning-python.json` | 14 |
 | Learning Qt | `learning-packs/learning-qt.json` | 24 |
 | Learning RabbitMQ and Message Queues | `learning-packs/learning-rabbitmq.json` | 13 |

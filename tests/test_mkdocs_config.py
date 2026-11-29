@@ -160,6 +160,18 @@ def test_programming_tab_contains_each_complete_course(active_menu_paths):
         expected = [(course / row["manuscript"]).resolve().relative_to(content).as_posix()
                     for row in outline["lessons"]]
         assert chapters[0] == {"Course guide": (folder / "index.md").relative_to(content).as_posix()}
-        assert paths[1:1 + len(expected)] == expected, name
-        assert set(paths) == {path.relative_to(content).as_posix() for path in folder.glob("*.md")}, name
+        # The earlier check preceded foundation manuscripts stored in a course subfolder.
+        # assert paths[1:1 + len(expected)] == expected, name
+        # assert set(paths) == {path.relative_to(content).as_posix() for path in folder.glob("*.md")}, name
+        foundation_folder = folder / "foundations"
+        openings = [(course / step["manuscript"]).resolve()
+                    for step in outline.get("gettingStarted", [])]
+        foundations = [path.relative_to(content).as_posix() for path in openings
+                       if path.parent == foundation_folder]
+        assert set(foundations) == {path.relative_to(content).as_posix()
+                                    for path in foundation_folder.glob("*.md")}, name
+        ordered = foundations + expected
+        assert paths[1:1 + len(ordered)] == ordered, name
+        manuscripts = {path.relative_to(content).as_posix() for path in folder.glob("*.md")}
+        assert set(paths) == manuscripts | set(foundations), name
         assert all(active_menu_paths.count(path) == 1 for path in paths), name

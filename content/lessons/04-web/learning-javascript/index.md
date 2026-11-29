@@ -1,5 +1,12 @@
 # Learning JavaScript
 
+## Before the first exercise
+
+JavaScript is a programming language that can make a web page respond to a visitor. It is also used in other environments, including servers.
+
+[Read the introduction to JavaScript](../../../start/language-introductions/web-data/javascript.md).
+
+
 ## Begin with one small project
 
 Prepare the tools for JavaScript, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.

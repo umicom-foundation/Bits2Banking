@@ -1,0 +1,53 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/foundations/06-trace-a-simulated-order.html
+
+PURPOSE:
+Explain order creation, simulated fills, costs and the limits of an example strategy.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trace a simulated order | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Trace a simulated order</h1>
+<p>A <strong>fill</strong> records when a simulated order was executed and at what price. To inspect a test report, start by distinguishing the bar that asked for an order from the bar that filled it.</p>
+<h2 id="read-the-timing-in-the-script">Read the timing in the script</h2>
+<pre><code class="language-pine">//@version=6
+strategy(&quot;Order timing demonstration&quot;, overlay = true, pyramiding = 0,
+         process_orders_on_close = false, calc_on_every_tick = false,
+         commission_type = strategy.commission.cash_per_order, commission_value = 1,
+         slippage = 0)
+
+if bar_index == 5
+    strategy.entry(&quot;Timing check&quot;, strategy.long, qty = 1)
+if bar_index == 8
+    strategy.close(&quot;Timing check&quot;)</code></pre>
+<p>The bar numbers are chosen only to make the timing easy to inspect. <code>bar_index</code> starts at 0 in the loaded data. This example creates market orders in the simulator. It has no broker connection, and it uses a position of one unit.</p>
+<p>With the normal bar-close calculation and the settings shown, the emulator fills a market order on the next available tick. In this historical trace that means the next bar's open.</p>
+<table><thead><tr><th scope="col">Bar and event</th><th scope="col">Invented value</th><th scope="col">What happens</th></tr></thead><tbody>
+<tr><th scope="row">Bar 5 closes</th><td>100</td><td>The entry order is created.</td></tr>
+<tr><th scope="row">Bar 6 opens</th><td>101</td><td>The simulator records the entry fill.</td></tr>
+<tr><th scope="row">Bar 8 closes</th><td>108</td><td>The exit order is created.</td></tr>
+<tr><th scope="row">Bar 9 opens</th><td>106</td><td>The simulator records the exit fill.</td></tr>
+</tbody></table>
+<h2 id="check-the-numbers">Check the numbers</h2>
+<p>Assume one price unit is worth one unit of account. Subtract the actual simulated entry price from the exit price. The gross change is <code>106 − 101 = 5</code>. The simulator charges one unit per order in this example, so the net change is <code>5 − 2 = 3</code>.</p>
+<p>If you used the two closes, you would calculate 8 before costs. The trace shows why the fill prices matter. If the chart uses a different instrument, point value, dataset or order settings, its amounts can differ. Record those assumptions before comparing results.</p>
+<p>Try changing the last open in the table to 102. The gross change becomes 1 and the net change becomes −1. No live order is needed for either calculation.</p>
+<p><a href="05-decide-when-to-send-a-chart-alert.html">Previous · Decide when to send a chart alert</a> · <a href="07-compare-a-chart-window-in-pine-and-c.html">Next · Compare a chart window in Pine and C</a></p>
+<p><a href="https://www.tradingview.com/pine-script-docs/concepts/strategies/">TradingView strategy execution and fills</a></p>
+</article></main></body></html>

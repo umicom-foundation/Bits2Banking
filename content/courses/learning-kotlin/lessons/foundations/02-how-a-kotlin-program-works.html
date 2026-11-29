@@ -1,0 +1,55 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-kotlin/lessons/foundations/02-how-a-kotlin-program-works.html
+
+PURPOSE:
+Explain how Kotlin/JVM runs and introduce the concepts used in the first program.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How a Kotlin program works | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>How a Kotlin program works</h1>
+<p>A workspace profile can give a team a short label for the reports it is reviewing. Someone enters a project name and a workspace key. The application checks both before showing the profile. You can understand how this works before opening an editor.</p>
+<h2 id="source-compiler-and-jvm">Source, compiler and JVM</h2>
+<p>A Kotlin source file contains text and usually ends in <code>.kt</code>. The Kotlin compiler checks the text and, for the JVM target, turns it into <strong>bytecode</strong>. Bytecode is a set of instructions for the Java virtual machine, or JVM.</p>
+<p>The Java launcher starts the JVM. The JVM loads the bytecode, runs it and can translate frequently used parts to machine instructions while the program runs. A <strong>JAR</strong> is an archive that can hold the compiled classes and supporting files.</p>
+<pre><code class="language-text">Kotlin source file → Kotlin compiler → JAR with JVM bytecode
+                                                 ↓
+                                      Java starts the JVM
+                                                 ↓
+                                     Program reads and prints</code></pre>
+<p>Kotlin also has other targets. The lessons here use Kotlin/JVM so that the same compiled program can run on Windows and Linux with the appropriate Java runtime.</p>
+<h2 id="values-names-and-types">Values, names and types</h2>
+<p>A <strong>value</strong> is information such as the name “Treasury Review” or the number 12. A <strong>type</strong> describes what kind of value it is. Kotlin can sometimes infer the type from the value you give it.</p>
+<table><thead><tr><th scope="col">You need</th><th scope="col">Kotlin type</th></tr></thead><tbody>
+<tr><th scope="row">Text such as a project name</th><td><code>String</code></td></tr>
+<tr><th scope="row">A whole number</th><td><code>Int</code></td></tr>
+<tr><th scope="row">A true or false answer</th><td><code>Boolean</code></td></tr>
+<tr><th scope="row">Text which may be absent</th><td><code>String?</code></td></tr>
+<tr><th scope="row">An ordered collection of text</th><td><code>List&lt;String&gt;</code></td></tr>
+</tbody></table>
+<p>Use <code>val</code> for a name that should keep referring to the same value. Use <code>var</code> when the name needs to receive a different value later. A read-only reference can still point at an object whose contents can change.</p>
+<p>A type with a question mark is <strong>nullable</strong>. A value of that type can contain text or be <code>null</code>, meaning there is no value. An empty string is text of length zero. It is different from a missing value.</p>
+<h2 id="functions-classes-and-objects">Functions, classes and objects</h2>
+<p>A <strong>function</strong> gives a task a name. It can accept a value and return another value. For example, a function can receive a workspace key and return whether it follows the rules.</p>
+<p>A <strong>class</strong> describes information and behaviour that belong together. An <strong>object</strong> is an instance of that class. A profile can have a project name and a workspace key, both stored as properties. Kotlin also lets you use functions on their own. The first exercise puts the key rule in its own function so you can review it separately from terminal input.</p>
+<h2 id="decisions-repetition-and-input">Decisions, repetition and input</h2>
+<p>A <strong>condition</strong> is a question with a true or false answer. A program can decide what to print based on the answer. A <strong>loop</strong> repeats an action for each item or while a condition holds. Kotlin also has functions that can ask the same question about each item in a collection or character in a string.</p>
+<p>Input is information the program reads. Output is information it sends somewhere, such as a line to the terminal. Reading can fail or end before a value arrives. Work out what the program should do in that case before thinking about the successful result.</p>
+<p><a href="01-set-up-kotlin.html">Previous · Set up Kotlin on your computer</a> · <a href="03-review-the-kotlin-basics.html">Next · Review the Kotlin basics</a></p>
+</article></main></body></html>

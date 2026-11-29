@@ -1,6 +1,10 @@
 # Your learning sequence
 
+Begin with computer basics. Then follow [From computers to C](computer-to-c/index.md) from hardware and binary to your first Assembly and C programs.
+
+<!-- The earlier opening led directly from the first lessons to setup. The hardware and binary course now sits between those steps.
 Begin at stage 1 if you’re new to computers. After the first lessons, you’ll set up a place to work and try a small program.
+-->
 
 <!-- Former introduction retained for review. The setup link now appears after the first computer lessons.
 [Start a programming language with its own editor and tools](language-first-steps.md). Each route begins with an empty project folder or a simulator and continues to a working example.
@@ -20,7 +24,13 @@ Read [Introduction to Computers](../lessons/00-getting-started/index.md). Start 
 
 ![Binary place values. The digits 1, 1, 0 and 1 stand for eight, four, zero and one.](../assets/diagrams/binary-13.svg)
 
+Continue with [computer parts, networks and binary](computer-to-c/index.md#computers-networks-and-binary). Then study [processor families and instruction execution](computer-to-c/index.md#processors-and-instructions). Work through the diagrams on paper.
+
+**Ready to continue when** you can find a saved file, convert a small number between bases and explain how a processor fetches an instruction.
+
+<!-- The earlier check covered files, input and output. The new check also covers the number and instruction lessons before setup.
 **Ready to continue when** you can find a saved file and explain what a program receives and what it produces.
+-->
 
 <!-- Former opening stage retained for review. The treasury example is linked from the later application stage.
 ## 1. Open, save and find your work
@@ -40,6 +50,12 @@ Read [Introduction to Computers](../lessons/00-getting-started/index.md). Start 
 
 ## 2. Set up your editor and terminal { #2-read-and-write-a-small-program }
 
+Read [How programming languages work](language-introductions/index.md). Then use the setup steps below before you try the Assembly programs.
+
+<!-- The earlier setup paragraph offered a choice of language at this step. The main computer sequence now continues with Assembly and C.
+Read [How programming languages work](language-introductions/index.md), then choose the introduction for the language you want to study.
+-->
+
 1. Create a folder for your practice files. Open a text editor, save a short note in that folder and reopen it. The [files lesson](../lessons/00-getting-started/03-files-folders-and-saving.md) shows how to check where it was saved.
 2. Open a terminal. On Windows, use the [PowerShell setup guide](../simple-steps/powershell-setup.md). On Linux, follow the [terminal walkthrough](../lessons/08-system-administration/03-open-powershell-or-linux-terminal.md).
 
@@ -47,7 +63,15 @@ Read [Introduction to Computers](../lessons/00-getting-started/index.md). Start 
 
 ### Try your first programming exercise
 
+Read [First Assembly instructions](computer-to-c/09-first-assembly-instructions.md), then open the greeting, input and loop lessons in order. The worked programs identify their architecture and operating system.
+
+After Assembly, start [Learning C](computer-to-c/13-start-learning-c.md) and [follow one C function into machine code](computer-to-c/14-c-to-machine-code.md).
+
+For another language, use the [language setup guides](language-first-steps.md).
+
+<!-- The earlier first exercise was an open choice. The main path now leads from Assembly into C, with other languages still available through their setup guides.
 Start with [From an idea to a working program](../lessons/02-programming/04-problems-and-algorithms.md). Work out the steps on paper. Then use the [setup guide for the course you choose](language-first-steps.md) to install its tools and run an example.
+-->
 
 <!-- Former first programming stage retained for review. Setup precedes the first code exercise and Umicom C appears later.
 ## 2. Read and write a small program

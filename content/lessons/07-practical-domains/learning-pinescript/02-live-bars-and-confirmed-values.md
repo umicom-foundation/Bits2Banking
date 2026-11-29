@@ -53,6 +53,8 @@ The early mean is (6 + 9 + 12) / 3 = 9. The confirmed mean is (6 + 9 + 15) / 3 =
 
 ## Continue learning
 
+[Read a chart input and its history](foundations/04-read-a-chart-input-and-its-history.md).
+
 Practise inputs, history references and missing values before alerts. Then study simulation assumptions, costs and data quality before any strategy experiment. Keep those exercises separate from connecting a broker account.
 
 [Review the prerequisite course](../../../courses/learning-c/index.html).

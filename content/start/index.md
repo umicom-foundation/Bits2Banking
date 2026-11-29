@@ -1,8 +1,14 @@
 # Start here
 
+1. [Introduction to Computers](../lessons/00-getting-started/index.md). Learn what a computer does and how to save and find a file.
+2. [From computers to C](computer-to-c/index.md). Follow the parts of a computer, binary and processors before trying Assembly and C.
+3. [Your learning sequence](learning-sequence.md). Find tool setup and choose a project when you are ready.
+
+<!-- The earlier list sent readers to setup before giving them the hardware and number-system route. The new course keeps setup close to the first program.
 1. Start with [Introduction to Computers](../lessons/00-getting-started/index.md). Learn what a computer does and how to save and find a file.
 2. [Set up your editor and terminal](learning-sequence.md#2-read-and-write-a-small-program).
 3. Continue with the [learning sequence](learning-sequence.md) to try your first programming exercise.
+-->
 
 <!-- Former starting links retained for review. The current order places setup before the first programming exercise.
 1. Begin with [Introduction to Computers](../lessons/00-getting-started/index.md). Learn what a file is and how a computer follows instructions.

@@ -1,5 +1,12 @@
 # Learning Rust
 
+## Before the first exercise
+
+Rust is a systems programming language used for tools, services and software that needs careful control over resources. A Rust compiler checks the source and produces machine code for the target platform.
+
+[Read the introduction to Rust](../../../start/language-introductions/rust.md)
+
+
 ## Begin with one small project
 
 Prepare the tools for Rust, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.

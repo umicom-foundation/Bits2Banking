@@ -1,0 +1,95 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-kotlin/lessons/foundations/01-set-up-kotlin.html
+
+PURPOSE:
+Install and check the JDK and the pinned Kotlin compiler on Windows or Ubuntu.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up Kotlin on your computer | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Set up Kotlin on your computer</h1>
+<p>These lessons use Kotlin 2.2.21 and Java 21 on Windows or Ubuntu 24.04. You will use a terminal and a plain-text editor. The Java Development Kit, or JDK, includes the tools and runtime that let you build and run JVM programs.</p>
+<p>Read the <a href="../../../../start/language-introductions/kotlin.md">introduction to Kotlin</a> before choosing your setup. Use <a href="#powershell-on-windows">PowerShell on Windows</a> or <a href="#bash-on-ubuntu">Bash on Ubuntu</a>.</p>
+<h2 id="powershell-on-windows">PowerShell on Windows</h2>
+<ol>
+<li>
+<p>Open Start and search for <strong>PowerShell</strong>.</p>
+<p><img alt="Windows Start search showing the PowerShell choices" src="../../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg"></p>
+<p>If you only have <strong>Windows PowerShell</strong>, open it and run <code>winget --version</code>. If you see a version number, you can install PowerShell 7.</p>
+<pre><code class="language-powershell">winget install --id Microsoft.PowerShell --exact --source winget</code></pre>
+<p>Open the <strong>PowerShell</strong> app from Start. Check that the following command shows <code>7</code> under <strong>Major</strong>.</p>
+<pre><code class="language-powershell">$PSVersionTable.PSVersion</code></pre>
+<p>If <code>winget</code> is unavailable, check for <strong>App Installer</strong> in the Microsoft Store app. On a managed computer, ask the administrator for help installing the tools.</p>
+</li>
+<li>
+<p>Install the Microsoft build of Java 21. If a JDK 21 is already installed and both version checks below show 21, you can use it.</p>
+<pre><code class="language-powershell">winget install --id Microsoft.OpenJDK.21 --exact --source winget</code></pre>
+<p>Close the terminal and open PowerShell again. Check that <code>java</code> and <code>javac</code> both report version 21. <code>java</code> runs JVM programs. The <code>javac</code> check confirms that the JDK tools are available.</p>
+<pre><code class="language-powershell">java -version
+javac -version</code></pre>
+<p>If the commands still show another version, check which installation PowerShell is finding with <code>Get-Command java, javac</code>. On a managed machine, ask the administrator to help select the JDK for your session.</p>
+</li>
+<li>
+<p>Create a new practice folder. If the folder already exists and is empty, skip the first command. If it contains files, choose another folder and keep using it in later lessons.</p>
+<pre><code class="language-powershell">New-Item -ItemType Directory -Path &quot;$HOME/bits2banking-kotlin&quot;
+Set-Location &quot;$HOME/bits2banking-kotlin&quot;</code></pre>
+</li>
+<li>
+<p>Save the pinned compiler from JetBrains and check the archive before opening it. Copy the entire download command as one line.</p>
+<pre><code class="language-powershell">Invoke-WebRequest -Uri 'https://github.com/JetBrains/kotlin/releases/download/v2.2.21/kotlin-compiler-2.2.21.zip' -OutFile 'kotlin-compiler-2.2.21.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath 'kotlin-compiler-2.2.21.zip'</code></pre>
+<p>Compare the printed hash with the value under <a href="#check-the-archive">Check the archive</a>. When they match, extract the files and check the compiler.</p>
+<pre><code class="language-powershell">Expand-Archive -LiteralPath 'kotlin-compiler-2.2.21.zip' -DestinationPath .
+.\kotlinc\bin\kotlinc.bat -version</code></pre>
+<p>The compiler should report <code>kotlinc-jvm 2.2.21</code>. This command uses the copy in your working folder, so there is no need to edit your Windows Path. Use Notepad to edit Kotlin source in the later lesson.</p>
+</li>
+</ol>
+<h2 id="bash-on-ubuntu">Bash on Ubuntu</h2>
+<ol>
+<li>
+<p>Open a terminal. Use Ubuntu's package manager to install Java, a download tool, an archive tool and a text editor.</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install openjdk-21-jdk curl unzip nano
+java -version
+javac -version</code></pre>
+<p>Check that <code>java</code> and <code>javac</code> both report version 21. If they report different versions, run <code>command -v java javac</code> and ask the administrator to check which JDK is selected.</p>
+</li>
+<li>
+<p>Make a new practice folder. If the folder already exists and is empty, skip the first command. If it contains files, choose another folder and use it for the rest of the course.</p>
+<pre><code class="language-bash">mkdir &quot;$HOME/bits2banking-kotlin&quot;
+cd &quot;$HOME/bits2banking-kotlin&quot;</code></pre>
+</li>
+<li>
+<p>Download the same compiler archive and check its hash. Copy the entire download command as one line.</p>
+<pre><code class="language-bash">curl --fail --location --output kotlin-compiler-2.2.21.zip https://github.com/JetBrains/kotlin/releases/download/v2.2.21/kotlin-compiler-2.2.21.zip
+sha256sum kotlin-compiler-2.2.21.zip</code></pre>
+<p>Compare the printed hash with the value below. When they match, extract the archive and check the compiler.</p>
+<pre><code class="language-bash">unzip kotlin-compiler-2.2.21.zip
+./kotlinc/bin/kotlinc -version</code></pre>
+<p>The compiler should report <code>kotlinc-jvm 2.2.21</code>. Use Nano for the source files in later lessons.</p>
+</li>
+</ol>
+<h2 id="check-the-archive">Check the archive</h2>
+<p>Both shells should display this SHA-256 value. PowerShell may display uppercase letters.</p>
+<pre><code class="language-text">a623871f1cd9c938946948b70ef9170879f0758043885bbd30c32f024e511714</code></pre>
+<p>If the hash differs, leave the archive unopened and download it again from the address in the command. If the compiler starts with a Java error, check the JDK version and whether <code>JAVA_HOME</code> points to an older installation.</p>
+<h2 id="before-you-move-on">Before you move on</h2>
+<p>You should have a practice folder, the <code>kotlinc</code> directory inside it and working version checks for the compiler and JDK. You will return to the same practice folder when you create a source file.</p>
+<p><a href="../../../../start/language-introductions/kotlin.md">Previous · Introduction to Kotlin</a> · <a href="02-how-a-kotlin-program-works.html">Next · How a Kotlin program works</a></p>
+</article></main></body></html>

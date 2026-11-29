@@ -17,6 +17,13 @@ MIT
 
 # Learning Nim
 
+## Before the first exercise
+
+Nim is a compiled programming language used for tasks such as command-line tools and native applications. It uses indentation to show which lines are grouped together.
+
+[Read the introduction to Nim](../../../start/language-introductions/systems/nim.md).
+
+
 Start with lesson one. Each chapter supplies steps, expected results, exercises and recovery guidance. Examples need separately installed compatible compilers; source availability is not executed qualification.
 
 1. [Run your first Nim program](01-run-your-first-program.md)

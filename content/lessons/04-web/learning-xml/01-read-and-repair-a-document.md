@@ -17,6 +17,9 @@ MIT
 
 # Read and repair an XML document
 
+New to XML? [Read the introduction first](../../../start/language-introductions/web-data/xml.md).
+
+
 ## Before you begin
 Open the supplied labs/build-tools/jvm-identity/pom.xml as text. Keep an unchanged copy for comparison. Use a plain text editor that preserves UTF-8 and shows line numbers. You can complete the first reading exercise without installing Maven or executing a build.
 

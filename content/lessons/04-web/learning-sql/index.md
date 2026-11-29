@@ -1,5 +1,12 @@
 # Learning SQL
 
+## Before the first exercise
+
+SQL is a language for working with relational databases. A **database engine** reads a SQL statement and plans how to carry it out.
+
+[Read the introduction to SQL](../../../start/language-introductions/sql.md)
+
+
 Start with the first module and follow its lessons in order. Later project modules build on the earlier ideas. Each exercise identifies the source files, setup, expected result and recovery steps; keep your practice work in a separate folder.
 
 ## Tables and transactions
@@ -41,7 +48,10 @@ Follow a saved report across a separate SQLite write, then test visibility after
 <details markdown="1">
 <summary>Additional explanations and reference links</summary>
 
+<!-- The second title repeated the heading above. The earlier heading is retained for review.
 # Learning SQL
+-->
+<span id="learning-sql_1"></span>
 
 Store and query a small learning catalogue, then group changes safely.
 

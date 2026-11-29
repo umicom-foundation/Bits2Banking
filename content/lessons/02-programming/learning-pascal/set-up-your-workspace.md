@@ -15,6 +15,8 @@ MIT
 
 # Set up your workspace in Pascal
 
+For the full setup on Windows or Ubuntu, begin with [Set up Free Pascal on your computer](foundations/01-set-up-free-pascal.md). This page prepares a workspace for the Journey exercises.
+
 Step 1 of 3. Prepare the tools and a place to keep your work.
 
 ## Open the editor

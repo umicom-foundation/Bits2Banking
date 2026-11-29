@@ -1,8 +1,17 @@
+<!-- The former introduction implied the scripts had recordings. The catalogue below opens the written scripts.
 # Watch and learn
+-->
+# Video scripts
 
+<!-- The former introduction implied the scripts had recordings. The catalogue below opens the written scripts.
 The video series follows the same subjects as the written lessons. Each script includes a spoken explanation, examples and suggested on-screen demonstrations. Read the corresponding lesson alongside the video and try the practical exercise after watching.
+-->
+Read a script for the explanation, examples and demonstration notes. The times are estimates for reading aloud.
 
+<!-- The first group is separated from the rest of the scripts by its topic.
 ## Video scripts
+-->
+## First scripts
 
 - [What is a computer?](scripts/01-what-is-a-computer.md) — about 7 minutes. [Written lesson](../lessons/01-computers/01-inside-a-computer.md).
 - [How Git keeps track of your work](scripts/02-git-and-your-first-change.md) — about 8 minutes. [Written lesson](../lessons/05-engineering/16-git.md).
@@ -10,7 +19,10 @@ The video series follows the same subjects as the written lessons. Each script i
 
 - [Service through knowledge and technology](scripts/04-service-through-technology.md) — approximately 8–10 minutes. [Faith and technology reading](../v001_islam_blueprint_for_life/faith-service-and-technology.md).
 
+<!-- The former introduction implied the scripts had recordings. The catalogue below opens the written scripts.
 The video pages can also be read as transcripts. Published video links can be added alongside the scripts as each recording becomes available.
+-->
+A recording link will be labelled separately if one is available.
 
 ## Build and boot episodes
 
@@ -144,3 +156,103 @@ The video pages can also be read as transcripts. Published video links can be ad
 
 - [Episode 56 — Why the Browser Can Reuse a Page](scripts/56-browser-cache-validation-in-c23.md), approximately 13–17 minutes: serve a file, compare entity tags, observe `304 Not Modified` and read the C23 parser.
 - [Episode 57 — When Too Many Requests Arrive](scripts/57-bounded-admission-and-service-ownership.md), approximately 14–18 minutes: bounded work, backpressure, ticket lifetimes, cancellation and how these contracts relate to Umicom services.
+
+
+## More numbered scripts
+
+<details markdown="1">
+<summary>Show episodes 58–148</summary>
+
+- [Episode 58 — Two Clients, One Nonblocking C23 Reactor](scripts/58-two-clients-one-nonblocking-reactor.md)
+- [Episode 59 — Deadlines and Graceful Shutdown in C23](scripts/59-deadlines-and-graceful-http-shutdown.md)
+- [Episode 60 — Who Owns a Request After Handoff](scripts/60-who-owns-a-request-after-handoff.md)
+- [Episode 61 — Cancellation, Late Completions and Shutdown](scripts/61-cancellation-late-completions-and-shutdown.md)
+- [Episode 62 — From Handoff to an Owned Completion](scripts/62-from-handoff-to-owned-completion.md)
+- [Episode 63 — When the Completion Queue Is Full](scripts/63-when-the-completion-queue-is-full.md)
+- [Episode 64 — Git: From Working Files to Reviewed `main`](scripts/64-git-from-working-files-to-main.md)
+- [Episode 65 — Rescue a Blocked Umicom Framework Submodule](scripts/65-rescue-a-blocked-framework-submodule.md)
+- [Episode 66 — Why a Git push was rejected](scripts/66-why-git-push-was-rejected.md)
+- [Episode 67 — Rescue a blocked Umicom Framework submodule](scripts/67-rescue-a-blocked-umicom-submodule.md)
+- [Episode 68 — From reviewed source to a reproducible Umicom release](scripts/68-from-source-to-reviewed-umicom-release.md)
+- [Episode 69 — Understand Git's commit graph with native C23](scripts/69-understand-git-history-with-c23.md)
+- [Episode 70 — Review the Git index before committing](scripts/70-review-the-git-index-before-commit.md)
+- [Episode 71 — Why a parent Git pull does not update Framework](scripts/71-why-a-parent-git-pull-does-not-update-framework.md)
+- [Episode 72 — Build and test release evidence gates in C23](scripts/72-release-evidence-gates-in-c23.md)
+- [Episode 73 — Publish and qualify an Umicom release safely](scripts/73-publish-and-qualify-umicom-release.md)
+- [Episode 74 — Why a clean Git status is not release proof](scripts/74-why-a-clean-git-status-is-not-release-proof.md)
+- [Episode 75 — Understand detached HEAD and a rejected Git push](scripts/75-understand-detached-head-and-rejected-push.md)
+- [Episode 76 — Build a C23 Git evidence timeline](scripts/76-build-a-c23-git-evidence-timeline.md)
+- [Episode 77 — Qualify the Umicom OS Framework gitlink](scripts/77-qualify-the-umicom-os-framework-gitlink.md)
+- [Episode 78 — Read the three versions behind a Git conflict](scripts/78-read-git-conflict-stages.md)
+- [Episode 79 — Build a safe C23 three-way review model](scripts/79-build-a-c23-three-way-review-model.md)
+- [Episode 80 — Recover a blocked Umicom OS Framework submodule](scripts/80-recover-a-blocked-umicom-os-submodule.md)
+- [Episode 81 — Review, commit and push an Umicom learning batch](scripts/81-review-and-push-an-umicom-learning-batch.md)
+- [Episode 82 — Why a Clean Git Status Is Not Proof of a Good Build](scripts/82-why-git-status-is-not-build-proof.md)
+- [Episode 83 — One Compiler Parser for Every Umicom Application](scripts/83-one-compiler-parser-across-umicom.md)
+- [Episode 84 — Compare Two C23 Build Evidence Snapshots](scripts/84-compare-two-c23-build-evidence-snapshots.md)
+- [Episode 85 — Qualify an Umicom Framework and OS Build Without Deleting Work](scripts/85-qualify-a-framework-os-build-without-deleting-work.md)
+- [Episode 86 — A shared Framework change does not end at compilation](scripts/86-a-shared-framework-change-does-not-end-at-compile.md)
+- [Episode 87 — From a dependency graph to C23 verification gates](scripts/87-from-dependency-graph-to-c23-verification-gates.md)
+- [Episode 88 — Where native Umicom builds really fail](scripts/88-where-native-umicom-builds-really-fail.md)
+- [Episode 89 — Preserve source, then publish Framework and OS in order](scripts/89-preserve-source-then-publish-framework-and-os.md)
+- [Episode 90 — Open the correct PowerShell on Windows](scripts/90-open-the-correct-powershell.md)
+- [Episode 91 — Read your computer's information safely](scripts/91-read-computer-information-safely.md)
+- [Episode 92 — Create a Git repository and publish it to GitHub](scripts/92-create-and-publish-first-git-repository.md)
+- [Episode 93 — Build your first native Umicom Notes programme in C23](scripts/93-build-your-first-umicom-notes-program.md)
+- [Episode 94 — Review Framework build impact and Git submodules safely](scripts/94-review-framework-build-and-gitlinks.md)
+- [Episode 95 — Which PowerShell should you open?](scripts/95-which-powershell-should-you-open.md)
+- [Episode 96 — Build your first safe practice folder](scripts/96-build-your-first-safe-practice-folder.md)
+- [Episode 97 — Inspect a computer without changing it](scripts/97-inspect-a-pc-without-changing-it.md)
+- [Episode 98 — Understand network failures and begin Linux administration](scripts/98-understand-network-failures-and-linux.md)
+- [Episode 99 — Publish your first private Git repository](scripts/99-publish-your-first-private-git-repository.md)
+- [Episode 100 — Understand a new Umicom module and build a C23 inspector](scripts/100-new-umicom-module-and-native-c23-lab.md)
+- [Episode 101 — An account is not permission](scripts/101-identity-is-not-permission.md)
+- [Episode 102 — Observe a service before deciding to restart](scripts/102-watch-services-before-restarting.md)
+- [Episode 103 — Plan an update and recognise an SSH host key](scripts/103-updates-ssh-and-host-verification.md)
+- [Episode 104 — Find the failing network layer and verify a backup restore](scripts/104-fix-network-symptoms-and-restore.md)
+- [Episode 105 — From a support incident to an honest C23 evidence report](scripts/105-from-support-check-to-c23-evidence.md)
+- [Episode 106 — Build a Safe Administration Laboratory](scripts/106-build-a-safe-administration-lab.md)
+- [Episode 107 — A Backup Is Not Proven Until It Restores](scripts/107-verify-backups-with-a-real-restore.md)
+- [Episode 108 — From a Website Name to a Port](scripts/108-from-dns-to-tcp-port.md)
+- [Episode 109 — Why Running Does Not Mean Ready](scripts/109-running-versus-ready-c23.md)
+- [Episode 110 — The Umicom Support Investigation Capstone](scripts/110-the-umicom-support-capstone.md)
+- [Episode 111 — A service can be running and still fail its job](scripts/111-why-running-does-not-mean-ready.md)
+- [Episode 112 — Who runs a service, and what starts it?](scripts/112-who-runs-a-service-and-when.md)
+- [Episode 113 — A backup copy is not proven until it restores](scripts/113-backup-copy-versus-verified-restore.md)
+- [Episode 114 — Observe, diagnose and escalate without deleting evidence](scripts/114-observe-diagnose-escalate.md)
+- [Episode 115 — C23 capstone: simulate a safe Umicom maintenance window](scripts/115-simulate-a-safe-umicom-maintenance-window.md)
+- [Episode 116 — Hosts, guests and the first safe VM laboratory](scripts/116-host-guest-and-the-first-safe-vm-lab.md)
+- [Episode 117 — QEMU, RISC-V, kernel boot and separate evidence](scripts/117-qemu-riscv-kernel-and-user-space-evidence.md)
+- [Episode 118 — Build, test and privately stage a C23 application](scripts/118-build-test-and-stage-c23-safely.md)
+- [Episode 119 — Services: why running does not mean ready](scripts/119-services-readiness-and-safe-launch-diagnostics.md)
+- [Episode 120 — C23 deployment evidence and the complete private-stage capstone](scripts/120-native-deployment-evidence-capstone.md)
+- [Episode 121 — Remote Administration: Trust Before Login](scripts/121-remote-administration-trust-before-login.md)
+- [Episode 122 — Listeners, Firewalls and the Network Path](scripts/122-listeners-firewalls-and-the-network-path.md)
+- [Episode 123 — SSH Keys and HTTPS Certificate Identity](scripts/123-ssh-keys-and-https-certificate-identity.md)
+- [Episode 124 — Safe File Transfer and a Useful Incident Timeline](scripts/124-safe-sftp-and-incident-evidence.md)
+- [Episode 125 — C23 Remote Access Review and Framework Reuse](scripts/125-c23-remote-access-review-and-framework-reuse.md)
+- [Episode 126 — Security operations: observe, review and decide](scripts/126-security-operations-means-observe-review-and-decide.md)
+- [Episode 127 — Configuration baselines, SHA-256 and safe patch plans](scripts/127-configuration-hashes-and-safe-patch-plans.md)
+- [Episode 128 — Credentials, certificates and network trust](scripts/128-credentials-certificates-and-network-trust.md)
+- [Episode 129 — Logs, recovery and privacy in an Umicom incident](scripts/129-incident-logs-recovery-and-privacy.md)
+- [Episode 130 — Build and test the C23 security-operations review](scripts/130-build-and-test-the-c23-security-review.md)
+- [Episode 131 — Scheduled Does Not Mean Completed](scripts/131-inspect-windows-tasks-and-linux-timers.md)
+- [Episode 132 — An Alert Needs an Owner and an Outcome](scripts/132-monitoring-alerts-and-oncall-ownership.md)
+- [Episode 133 — From a Capacity Trend to a Practical Runbook](scripts/133-capacity-trends-and-seven-day-runbooks.md)
+- [Episode 134 — A Backup Exists — Can You Restore It?](scripts/134-rpo-rto-backups-and-recovery.md)
+- [Episode 135 — Build a C23 Operational Review Without Touching a Server](scripts/135-c23-operational-resilience-and-capstone.md)
+- [Episode 136 — Two Computers, One Umicom Notes Service](scripts/136-two-computers-one-umicom-notes-service.md)
+- [Episode 137 — Why Running Does Not Mean Ready](scripts/137-why-running-does-not-mean-ready.md)
+- [Episode 138 — Package Identity, Disk Space and Network Evidence](scripts/138-package-identity-disk-space-and-network-evidence.md)
+- [Episode 139 — Timeline, Backup Restore and Two-Host Recovery](scripts/139-timeline-backup-restore-and-two-host-recovery.md)
+- [Episode 140 — C23 Fleet Review: Pending, Blocked and Restored Only](scripts/140-c23-fleet-review-pending-blocked-and-restored-only.md)
+- [Episode 141 — What treasury actually does](scripts/141-what-is-treasury-and-why-does-a-business-need-it.md)
+- [Episode 142 — Accounts, currencies and your first cash ladder](scripts/142-accounts-currencies-and-the-first-cash-ladder.md)
+- [Episode 143 — A product is not a trade](scripts/143-a-product-is-not-a-trade.md)
+- [Episode 144 — Following an FX forward from agreement to settlement](scripts/144-follow-an-fx-forward-from-trade-to-settlement.md)
+- [Episode 145 — Data, events and engines: how Calypso shares the work](scripts/145-how-calypso-uses-services-and-business-events.md)
+- [Episode 146 — Your first C23 cash-ladder demonstration](scripts/146-build-a-c23-cash-ladder-and-prove-the-results.md)
+- [Episode 147 — Can the business pay Thursday's bill?](scripts/147-can-the-business-pay-thursdays-bill.md)
+- [Episode 148 — Why a saved trade is not a settled trade](scripts/148-why-a-saved-trade-is-not-a-settled-trade.md)
+
+</details>

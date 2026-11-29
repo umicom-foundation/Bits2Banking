@@ -1,0 +1,49 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pascal/lessons/foundations/02-how-pascal-programs-are-organised.html
+
+PURPOSE:
+Explain Pascal source, declarations, types, blocks and decisions before assigning a coding exercise.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Pascal programs are organised | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>How Pascal programs are organised</h1>
+<p>When someone reports that a workshop computer is offline, the person reading the ticket needs to know which team handles it. A small program can read the kind of issue and show a queue where it can be reviewed. Before writing that program, decide what it reads, what it returns and what could go wrong.</p>
+<h2 id="a-compiled-procedural-language">A compiled, procedural language</h2>
+<p>A <strong>source file</strong> is a text file where you write the program. Pascal source files often end in <code>.pas</code>. The <strong>compiler</strong> checks the source and translates the instructions. A linker combines the compiled program with any library code it needs. After a successful build you can run the executable from Bash.</p>
+<pre><code class="language-text">Pascal source → compile → link → executable
+                                    ↓
+                        read input and show a result</code></pre>
+<p>Pascal is often used in a <strong>procedural</strong> style. You name the actions the program must perform and use them where they are needed. A procedure performs an action. A function gives back a result. Object Pascal also supports classes and methods. The first examples use procedures, functions and records.</p>
+<h2 id="declarations-and-blocks">Declarations and blocks</h2>
+<p>A <strong>declaration</strong> gives a name to something the program uses, such as a variable, a type or a function. A <strong>type</strong> says what sort of information a value can hold. A <strong>variable</strong> is a named place whose value may change while the program runs.</p>
+<table><thead><tr><th scope="col">Information</th><th scope="col">Pascal type</th></tr></thead><tbody>
+<tr><th scope="row">A whole number in a known range</th><td><code>Integer</code></td></tr>
+<tr><th scope="row">A character</th><td><code>Char</code></td></tr>
+<tr><th scope="row">Text such as a ticket reference</th><td><code>String</code></td></tr>
+<tr><th scope="row">A yes or no answer</th><td><code>Boolean</code></td></tr>
+</tbody></table>
+<p>The order matters when you read a Pascal file. Look for the declarations first, then the instructions that use them. A <strong>block</strong> groups instructions. Pascal often marks a block with <code>begin</code> and <code>end</code>.</p>
+<p>A <strong>record</strong> gives a group of values a single type name. For example, a ticket record can hold the ticket reference and the queue name. A <strong>unit</strong> collects related code so other Pascal files can use it.</p>
+<h2 id="input-choices-and-repetition">Input, choices and repetition</h2>
+<p>A program usually has something to read and something to show. <strong>Input</strong> can come from a keyboard or a file. <strong>Output</strong> can go to a terminal or a file. Always decide what happens if a value is missing.</p>
+<p>A <strong>condition</strong> is a question such as “Is the ticket reference empty?”. A <code>case</code> handles a choice among known values, such as the supported issue categories. A <strong>loop</strong> repeats work. For example, a loop can check each character of a ticket reference before the program accepts it.</p>
+<p>Free Pascal has several compatibility modes. The exercises use <strong>ObjFPC</strong> mode and show how to select it. A mode affects which features and reserved words the compiler recognises.</p>
+<p><a href="01-set-up-free-pascal.html">Previous · Set up Free Pascal on your computer</a> · <a href="03-review-the-pascal-basics.html">Next · Review the Pascal basics</a></p>
+</article></main></body></html>

@@ -20,6 +20,13 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Check a record with TypeScript
 
+## Before the first exercise
+
+TypeScript builds on JavaScript by letting programmers describe the types of values a program expects. The TypeScript toolchain checks types and can produce JavaScript.
+
+[Read the introduction to TypeScript](../../../start/language-introductions/typescript.md)
+
+
 Opening TypeScript for the first time? [Set up the browser editor and run a three-line program](../../../library/languages/typescript.md), then return here.
 
 

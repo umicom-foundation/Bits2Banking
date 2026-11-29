@@ -15,6 +15,13 @@ MIT for original learning material.
 
 # Introduction to 32-bit Arm Assembly
 
+## Before the first exercise
+
+Assembly gives names to instructions a processor can carry out. An **assembler** turns Assembly instructions into machine code.
+
+[Read about 32-bit Arm Assembly](../../start/language-introductions/assembly.md#arm32)
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
 

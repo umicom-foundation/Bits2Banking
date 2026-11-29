@@ -15,6 +15,13 @@ MIT for original learning material.
 
 # Introduction to R
 
+## Before the first exercise
+
+R is a language and environment for working with data, statistics and graphics. An R session evaluates commands as you enter them.
+
+[Read the introduction to R](../../start/language-introductions/r.md)
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
 

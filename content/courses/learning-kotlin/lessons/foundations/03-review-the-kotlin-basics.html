@@ -1,0 +1,71 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-kotlin/lessons/foundations/03-review-the-kotlin-basics.html
+
+PURPOSE:
+Trace the decisions in a workspace profile before writing Kotlin code.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review the Kotlin basics | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Review the Kotlin basics</h1>
+<p>Use this page to check that you understand how the workspace profile will behave. You can do the review on paper.</p>
+<h2 id="trace-a-workspace-profile">Trace a workspace profile</h2>
+<p>The profile needs a display name and a workspace key. The key must be 3 to 24 characters long. It can use lowercase ASCII letters, digits and single hyphens between letters or digits.</p>
+<ol>
+<li>
+<p>Check whether the display name and key were both supplied.</p>
+</li>
+<li>
+<p>Check that the display name has visible text after removing spaces at the start and end.</p>
+</li>
+<li>
+<p>Check the length of the key, then its characters and hyphens.</p>
+</li>
+<li>
+<p>Print the display name and key only when both are valid.</p>
+</li>
+</ol>
+<table><thead><tr><th scope="col">Display name</th><th scope="col">Key</th><th scope="col">Would the program accept the input?</th></tr></thead><tbody>
+<tr><th scope="row">Treasury Review</th><td><code>treasury-review</code></td><td></td></tr>
+<tr><th scope="row">Treasury Review</th><td><code>Treasury-Review</code></td><td></td></tr>
+<tr><th scope="row">Treasury Review</th><td><code>audit--desk</code></td><td></td></tr>
+<tr><th scope="row">A blank line</th><td><code>audit-desk</code></td><td></td></tr>
+<tr><th scope="row">Input ends at the first prompt</th><td>No key is read</td><td></td></tr>
+</tbody></table>
+<details>
+<summary>Check your answers</summary>
+<p>Only the first row is accepted. The second has uppercase letters. The third has adjacent hyphens. The fourth has no display name after trimming. In the last row the program should report that the input ended, even though it has never received an empty line.</p>
+</details>
+<h2 id="recap">Recap</h2>
+<ul>
+<li>
+<p>The compiler checks a Kotlin source file and produces bytecode. The JVM runs it.</p>
+</li>
+<li>
+<p>The type <code>String</code> holds text. A question mark after a type means the value can be missing.</p>
+</li>
+<li>
+<p>A function can check one rule and return a yes or no answer. A class can group related pieces of information.</p>
+</li>
+<li>
+<p>Decide how to handle missing and invalid values before showing the result.</p>
+</li>
+</ul>
+<p><a href="02-how-a-kotlin-program-works.html">Previous · How a Kotlin program works</a> · <a href="04-read-and-check-a-workspace-profile.html">Next · Read and check a workspace profile</a></p>
+</article></main></body></html>

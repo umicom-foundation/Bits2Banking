@@ -20,6 +20,18 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Umicom C checked integer keywords and syntax
 
+## Before the first exercise
+
+Umicom C is a language developed in the Umicom project. The course uses the Umicom C toolchain to check and run the supported source examples.
+
+[Read the introduction to Umicom C](../../../start/language-introductions/umicom-c.md)
+
+1. [Set up the Umicom C tools](foundations/01-set-up-the-umicom-c-tools.md)
+2. [Read an Umicom C program before writing one](foundations/02-understand-the-umicom-c-profiles.md)
+3. [Print your first line in Umicom C](foundations/03-print-your-first-line.md)
+4. [Check room for a boot image payload](foundations/04-check-a-boot-image-payload.md)
+
+
 ## Begin with one small project
 
 Prepare the tools for Umicom C, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.

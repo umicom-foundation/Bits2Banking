@@ -6,7 +6,11 @@ Understand what each tool does and stop at the stage that reports an error.
 
 If this is your first build, [build one C file with GCC](build-one-c-file.md) and then return here to see what CMake and Ninja add.
 
+<!-- The lesson already uses this destination. Its current title is shown below to match the page learners open.
 **Before you begin:** Read [Read a C program before running it](01-read-your-first-program.md), or return to it for a refresher.
+-->
+
+Read [Your first C program](01-read-your-first-program.md) before continuing.
 
 ## Use a reading route or a practical route
 
@@ -63,7 +67,11 @@ You can identify the stage that failed and distinguish an expected result from a
 
 [Course contents](index.md) · [Words explained](../../courses/learning-c/glossary.html) · [Practical lab guide](../../courses/learning-c/practical-guide.html) · [Connected learning routes](../../start/systems-learning.md)
 
+<!-- The lesson already uses this destination. Its current title is shown below to match the page learners open.
 **Previous:** [Read a C program before running it](01-read-your-first-program.md).
+-->
+
+**Previous:** [Your first C program](01-read-your-first-program.md).
 
 **Next:** [Give values names and calculate a result](03-values-and-calculations.md).
 

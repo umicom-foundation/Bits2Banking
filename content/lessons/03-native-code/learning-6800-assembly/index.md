@@ -1,5 +1,12 @@
 # Learning Motorola 6800 Assembly
 
+## Before the first exercise
+
+Assembly gives names to instructions a processor can carry out. An **assembler** turns Assembly instructions into machine code.
+
+[Read the introduction to Assembly](../../../start/language-introductions/assembly.md)
+
+
 Understand an 8-bit processor through accumulator, memory and branch traces.
 
 Learn bytes, hexadecimal and memory addresses in Introduction to Computers, then trace the 6800 accumulator examples on paper.

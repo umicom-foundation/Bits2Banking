@@ -15,6 +15,13 @@ MIT
 
 # Learning Nim
 
+## Before the first exercise
+
+Nim is a compiled programming language used for tasks such as command-line tools and native applications. It uses indentation to show which lines are grouped together.
+
+[Read the introduction to Nim](../../start/language-introductions/systems/nim.md).
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 

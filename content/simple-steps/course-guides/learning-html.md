@@ -15,6 +15,13 @@ MIT
 
 # Learning HTML
 
+## Before the first exercise
+
+HTML is a markup language for describing the structure of a web page. It tells the browser which pieces are headings, paragraphs, links, images and controls.
+
+[Read the introduction to HTML](../../start/language-introductions/web-data/html.md).
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 

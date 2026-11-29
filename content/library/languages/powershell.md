@@ -15,6 +15,13 @@ MIT for original learning material.
 
 # Introduction to PowerShell
 
+## Before the first exercise
+
+PowerShell is a shell and scripting language for automating work on a computer. The PowerShell runtime reads commands and scripts.
+
+[Read the introduction to PowerShell](../../start/language-introductions/powershell.md)
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
 

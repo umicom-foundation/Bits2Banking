@@ -16,6 +16,7 @@ MIT
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Set up your workspace in RISC-V Assembly | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="stylesheet" href="../../../assets/branding/umicom-brand.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to lesson</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header><main id="main" class="simple-page"><article class="article-content">
 <h1>Set up your workspace in RISC-V Assembly</h1>
 <p>Step 1 of 3. Prepare the tools and a place to keep your work.</p>
+<!-- The former browser-simulator instructions are retained for review. This lesson now uses a local editor and a register table.
 <h2>Open the editor</h2>
 <p>This route uses A desktop or laptop with a modern browser. Ripes is both the editor and the computer simulator for this lesson.</p>
 <ol><li>Open the <a href="https://ripes.me/">Ripes simulator</a> in a browser. Its Editor tab is the place to type instructions. Its Processor tab is where you will inspect registers. This exercise uses the simulator, so no cross-compiler or hardware board is required.</li></ol>
@@ -23,5 +24,18 @@ MIT
 <ol><li>In Ripes select a <strong>32-bit RISC-V single-cycle processor</strong>. A register is a numbered storage location inside that simulated processor. Choose the Editor tab and the Assembly input type.</li><li>Use the <a href="https://github.com/mortbopet/Ripes/blob/master/docs/introduction.md">Ripes editor and processor guide</a> to identify the Step control and the Registers panel. If the web edition fails to load, the <a href="https://github.com/mortbopet/Ripes/releases">desktop Ripes releases</a> offer the same exercise in the installed application.</li></ol>
 <h2>Check the setup</h2>
 <p>Look for an editor for Assembly instructions and a Processor view with a list of registers.</p>
+
+-->
+
+<h2>Open your text editor</h2>
+<ol>
+<li>Make a folder named <code>riscv-journey</code> inside your practice folder.</li>
+<li>Open a plain-text editor on your computer. On Windows you can use Notepad.</li>
+<li>Save a new file named <code>journey.s</code> in that folder. In Notepad, choose <strong>All files</strong> as the file type so it does not add <code>.txt</code>.</li>
+</ol>
+<h2>Make a register table</h2>
+<p>A register is a small place inside a processor that holds a value. Draw a table with three columns: instruction, register and value. Use paper or a second file in your editor. In RISC-V, register <code>x0</code> always reads as zero.</p>
+<h2>Check your setup</h2>
+<p>Reopen <code>journey.s</code> from your practice folder. You will type the Assembly instructions into that file in the next lesson, then use the table to follow the values by hand.</p>
 <nav aria-label="Lesson navigation"><p><a href="../index.html">Previous · Course contents</a> · <a href="../index.html">Course contents</a> · <a href="add-two-journey-times.html">Next · Add two journey times</a></p></nav>
 </article></main></body></html>

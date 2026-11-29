@@ -1,0 +1,61 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pascal/lessons/foundations/08-contextual-words-and-built-in-names.html
+
+PURPOSE:
+Distinguish common contextual syntax and built-in names from reserved words.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Pascal contextual words and built-in names | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Free Pascal contextual words and built-in names</h1>
+<p>A word can have meaning in a particular line without being reserved in every line. For example, a function can use <code>Result</code> to set what it returns. A declaration can use <code>virtual</code> to allow a method to be overridden.</p>
+<table><thead><tr><th scope="col">Word</th><th scope="col">What it does</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row"><code>absolute</code></th><td>Place a variable at another variable's location. Both names address the same storage.</td><td><code>AliasByte: Byte absolute FirstByte;</code></td></tr>
+<tr><th scope="row"><code>abstract</code></th><td>Declare a virtual method without a body for descendants to supply.</td><td><code>procedure Route; virtual; abstract;</code></td></tr>
+<tr><th scope="row"><code>break</code></th><td>Leave the enclosing loop.</td><td><code>if Found then Break;</code></td></tr>
+<tr><th scope="row"><code>cdecl</code></th><td>Use the C calling convention of the target.</td><td><code>procedure Route; cdecl; external;</code></td></tr>
+<tr><th scope="row"><code>continue</code></th><td>Skip to the next loop iteration.</td><td><code>if Line = '' then Continue;</code></td></tr>
+<tr><th scope="row"><code>default</code></th><td>Describe a property default or mark the default indexed property.</td><td><code>property Maximum: Integer read FMaximum write FMaximum default 24;</code></td></tr>
+<tr><th scope="row"><code>exit</code></th><td>Leave a procedure or function, optionally with a function result.</td><td><code>if Key = '' then Exit(False);</code></td></tr>
+<tr><th scope="row"><code>external</code></th><td>Import a declaration implemented outside the Pascal module.</td><td><code>procedure Route; cdecl; external 'ticket_rules';</code></td></tr>
+<tr><th scope="row"><code>forward</code></th><td>Declare a routine before writing its body in the same module.</td><td><code>procedure ReadTicket; forward;</code></td></tr>
+<tr><th scope="row"><code>generic</code></th><td>Introduce a type or routine with parameters standing in for types.</td><td><code>generic TBox&lt;T&gt; = record Value: T; end;</code></td></tr>
+<tr><th scope="row"><code>inline</code></th><td>Ask the compiler to consider expanding a routine at the call site.</td><td><code>function HasQueue: Boolean; inline;</code></td></tr>
+<tr><th scope="row"><code>on</code></th><td>Name an exception type in an <code>except</code> handler.</td><td><code>on E: EInOutError do WriteLn(StdErr, E.Message);</code></td></tr>
+<tr><th scope="row"><code>out</code></th><td>Use a parameter to supply a value back to the caller.</td><td><code>function ReadTicket(out Ticket: TTicketRoute): Boolean;</code></td></tr>
+<tr><th scope="row"><code>overload</code></th><td>Allow routines with one name and different parameter lists.</td><td><code>procedure ShowQueue(Code: Integer); overload;</code></td></tr>
+<tr><th scope="row"><code>override</code></th><td>Supply a new implementation of an inherited virtual method.</td><td><code>procedure Route; override;</code></td></tr>
+<tr><th scope="row"><code>private</code></th><td>Limit a member's visibility to the declaring unit in ordinary ObjFPC visibility.</td><td><code>private FQueue: String;</code></td></tr>
+<tr><th scope="row"><code>protected</code></th><td>Make a member available to descendants, with unit access in ordinary ObjFPC visibility.</td><td><code>protected procedure CheckQueue;</code></td></tr>
+<tr><th scope="row"><code>public</code></th><td>Expose members to code that can access the class.</td><td><code>public procedure Route;</code></td></tr>
+<tr><th scope="row"><code>read</code></th><td>Name a property field or method that supplies its value.</td><td><code>property Queue: String read FQueue;</code></td></tr>
+<tr><th scope="row"><code>reintroduce</code></th><td>Tell the compiler that hiding an inherited method is intentional.</td><td><code>procedure Route; reintroduce;</code></td></tr>
+<tr><th scope="row"><code>result</code></th><td>Refer to the return value inside a function in ObjFPC mode.</td><td><code>Result := Key &lt;&gt; '';</code></td></tr>
+<tr><th scope="row"><code>self</code></th><td>Refer to the current instance inside a method.</td><td><code>Self.FQueue := NewQueue;</code></td></tr>
+<tr><th scope="row"><code>specialize</code></th><td>Substitute a concrete type in a generic declaration.</td><td><code>type TTicketBox = specialize TBox&lt;TTicketRoute&gt;;</code></td></tr>
+<tr><th scope="row"><code>strict</code></th><td>Tighten the class visibility rules for <code>private</code> or <code>protected</code>.</td><td><code>strict private FQueue: String;</code></td></tr>
+<tr><th scope="row"><code>virtual</code></th><td>Allow an inherited method to be overridden.</td><td><code>procedure Route; virtual;</code></td></tr>
+<tr><th scope="row"><code>write</code></th><td>Name the field or method used to change a property.</td><td><code>property Queue: String read FQueue write FQueue;</code></td></tr>
+</tbody></table>
+<p>Read these fragments where they belong. A property needs a supporting field or method. <code>override</code> needs a virtual member declared by an ancestor. An imported routine needs a matching library before you can call it.</p>
+<p><code>Integer</code>, <code>Boolean</code>, <code>True</code>, <code>False</code>, <code>Halt</code>, <code>ReadLn</code> and <code>WriteLn</code> come from the language's runtime environment. You can recognise them by what they do. For instance, <code>ReadLn(Ticket.Reference)</code> reads a line into the reference field. Its behaviour comes from a routine. The compiler already knows the grammar of a word such as <code>begin</code>.</p>
+<p>Compiler directives are separate. The braces around <code>{$mode objfpc}</code> tell Free Pascal to select a language mode. The dollar sign tells the compiler that the text inside is a directive.</p>
+<p><a href="07-reserved-words-units-and-types.html">Previous · Free Pascal reserved words for units and types</a> · <a href="../01-write-and-run-a-program.html">Next · Write and run a Pascal program</a></p>
+<p><a href="https://www.freepascal.org/docs-html/ref/refsu3.html">Free Pascal reference on modifiers</a></p>
+</article></main></body></html>

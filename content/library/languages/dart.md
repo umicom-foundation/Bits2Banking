@@ -15,6 +15,13 @@ MIT for original learning material.
 
 # Introduction to Dart
 
+## Before the first exercise
+
+Dart is a typed language used for applications, including user interfaces built with Flutter. Its programs can work with records, collections and values that may be missing.
+
+[Read the introduction to Dart](../../start/language-introductions/applications/dart.md).
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
 

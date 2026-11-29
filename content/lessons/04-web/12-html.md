@@ -1,5 +1,8 @@
 # 12. HTML: give a web application structure
 
+New to HTML? [Read the introduction first](../../start/language-introductions/web-data/html.md).
+
+
 A web page is more than the colours and pictures you see in a browser. It contains a structure that describes the meaning of its content. **HTML** (HyperText Markup Language) gives that structure names: heading, paragraph, navigation, form, label, button, table and many others.
 
 We will begin a small **Umicom Task Board**. Its first version shows tasks and provides a form for adding new ones. CSS will improve its appearance in the next chapter, and JavaScript will make it interactive.
@@ -45,7 +48,10 @@ Save this file in a folder named `task-board`:
 </html>
 ```
 
+<!-- The earlier wording used “programme” for software. The active paragraph below uses “program”.
 Open `board.html` in your browser. The page works as a document even before you add CSS or JavaScript. You can read the headings, see the list and type into the input. The button will not yet save the task because the programme that handles it has not been written.
+-->
+Open `board.html` in your browser. The page works as a document even before you add CSS or JavaScript. You can read the headings, see the list and type into the input. The button will not yet save the task because the program that handles it has not been written.
 
 ## Understand the elements
 

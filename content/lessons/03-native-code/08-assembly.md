@@ -1,5 +1,12 @@
 # 8. Assembly: instructions the processor can execute
 
+## Before the first exercise
+
+Assembly gives names to instructions a processor can carry out. An **assembler** turns Assembly instructions into machine code.
+
+[Read the introduction to Assembly](../../start/language-introductions/assembly.md)
+
+
 You have already written expressions such as `remaining = total - completed`. In Python, PowerShell and Bash, those expressions are interpreted by software that works out how to perform them. A compiled C program takes a different route: a compiler translates the source into machine instructions for a particular processor architecture.
 
 **Assembly language** is a readable way to write or inspect those low-level instructions. It helps you understand registers, function calls, the stack and why the same source can produce different machine code on x86-64 and RISC-V.

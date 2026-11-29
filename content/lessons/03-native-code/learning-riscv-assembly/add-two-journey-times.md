@@ -30,7 +30,11 @@ show total
 
 ## Create your first file
 
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 Open the Ripes Editor tab and select **Assembly**. Enter the three instructions below with the .text line above them.
+-->
+
+Open `journey.s` in your editor. Type the lines below and save the file. Keep `.text` above the three instructions.
 
 ~~~asm
 .text
@@ -41,13 +45,27 @@ add  x7, x5, x6
 
 ## Read what each part does
 
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 1. .text marks a section containing instructions. x0 always reads as zero. The first addi adds 12 to zero and writes 12 into x5.
 2. The next addi writes 8 into x6. In the last line add reads the two named registers and writes the result into x7.
 3. Use the register panel to read x7. In decimal it is 20. In hexadecimal it is 0x00000014. The same value can be displayed in two ways.
+-->
 
+1. `.text` marks the section that holds instructions. `x0` always reads as zero. The first `addi` adds 12 to zero and writes 12 into `x5`.
+2. The second `addi` writes 8 into `x6`. The `add` reads the two registers and writes their sum into `x7`.
+3. Read `x7` in your table. It holds 20 in decimal and `0x14` in hexadecimal.
+
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 ## Run it and find the answer
+-->
 
+## Trace the instructions
+
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 Reset the processor. Use Step three times on the single-cycle processor. In Registers, inspect x7 (t2).
+-->
+
+Read the three instructions from top to bottom. After each one, write the changed register and its new value. Check your notes against the table.
 
 | After stepping | Register | Decimal value |
 |---|---|---:|
@@ -55,15 +73,23 @@ Reset the processor. Use Step three times on the single-cycle processor. In Regi
 | Second instruction | x6 | 8 |
 | Third instruction | x7 | 20 |
 
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 The expected number is **20**. Change the walk from **8** to **7**, save and run again. Expect **19**. Restore **8** for the next lesson.
+-->
+
+You should get 20 in `x7`. Change the walk from 8 to 7, save the file and trace the three instructions again. You should get 19. Change it back to 8 before the next lesson.
 
 ![Three instruction steps write 12 to x5, 8 to x6, then 20 to x7.](../../../assets/diagrams/journey-registers.svg)
 
 *Illustration of the register changes. Use the table above as a text version.*
 
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 Compare the controls with the [official Ripes processor screenshot](https://github.com/mortbopet/Ripes/blob/master/resources/images/processortab.png).
 
 If one step does not finish one instruction, check the selected processor. A pipelined processor may take extra cycles. Reset before stepping through the changed program.
+-->
+
+If your total is different, check that `x5` has 12 and `x6` has the walk time. The `add` instruction puts their sum in `x7`.
 
 [Previous · Set up your workspace](set-up-your-workspace.md) · [Course contents](index.md) · [Next · Choose a journey limit](choose-a-journey-limit.md)
 

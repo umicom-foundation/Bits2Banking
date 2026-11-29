@@ -15,6 +15,13 @@ MIT for original learning material.
 
 # Introduction to JavaScript
 
+## Before the first exercise
+
+JavaScript is a programming language that can make a web page respond to a visitor. It is also used in other environments, including servers.
+
+[Read the introduction to JavaScript](../../start/language-introductions/web-data/javascript.md).
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
 

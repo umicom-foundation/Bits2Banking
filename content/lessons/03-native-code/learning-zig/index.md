@@ -1,5 +1,12 @@
 # Learning Zig
 
+## Before the first exercise
+
+Zig is a systems programming language used for native tools and software that works closely with the operating system. A Zig compiler translates source to code for a selected target.
+
+[Read the introduction to Zig](../../../start/language-introductions/zig.md)
+
+
 Read typed operations and explicit error results with small Zig tests.
 
 Understand variables, functions and return values. Use documentation matching the installed Zig release.

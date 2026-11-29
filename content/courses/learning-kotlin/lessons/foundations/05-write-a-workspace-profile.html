@@ -1,0 +1,76 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-kotlin/lessons/foundations/05-write-a-workspace-profile.html
+
+PURPOSE:
+Teach reading and writing a UTF-8 file without overwriting an existing profile.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Write a workspace profile to a file | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Write a workspace profile to a file</h1>
+<p>The first program shows the profile in the terminal. Extend a practice copy so it saves the same details in a file and reads them back. The program will refuse to replace a file that already exists.</p>
+<h2 id="make-a-copy">Make a copy</h2>
+<ol>
+<li>
+<p>Return to the practice folder. Check whether <code>ProfileFile.kt</code> exists with <code>Get-ChildItem</code> in PowerShell or <code>ls</code> in Bash. Choose an unused filename if needed. In PowerShell, run <code>Copy-Item Profile.kt ProfileFile.kt</code>. In Bash, run <code>cp Profile.kt ProfileFile.kt</code>. If you chose a different filename, use it in the editor and compiler commands too.</p>
+</li>
+<li>
+<p>Open the copy in your editor. Add these imports above <code>import kotlin.system.exitProcess</code>.</p>
+<pre><code class="language-kotlin">import java.io.IOException
+import java.nio.file.FileAlreadyExistsException
+import java.nio.file.Files
+import java.nio.file.Path
+import java.nio.file.StandardOpenOption</code></pre>
+</li>
+<li>
+<p>Add the following function between <code>isValidKey</code> and <code>main</code>.</p>
+<pre><code class="language-kotlin">fun saveAndReadProfile(profile: WorkspaceProfile, path: Path): String {
+    val text = &quot;Name: ${profile.name}\nKey: ${profile.key}\n&quot;
+    Files.writeString(path, text, Charsets.UTF_8, StandardOpenOption.CREATE_NEW, StandardOpenOption.WRITE)
+    return Files.readString(path, Charsets.UTF_8)
+}</code></pre>
+<p><code>Path</code> identifies the file. The <code>\n</code> characters end the lines. Using UTF-8 for both operations makes sure the program reads characters the same way it wrote them. <code>CREATE_NEW</code> requests a new file and fails if that path already exists.</p>
+</li>
+<li>
+<p>Find <code>val profile = WorkspaceProfile(name, key)</code> near the end of <code>main</code>. Keep it and replace the three lines that print the profile in this practice copy with the block below.</p>
+<pre><code class="language-kotlin">    val output = Path.of(&quot;workspace-profile.txt&quot;)
+    try {
+        val saved = saveAndReadProfile(profile, output)
+        println(&quot;Saved workspace-profile.txt&quot;)
+        print(saved)
+    } catch (error: FileAlreadyExistsException) {
+        System.err.println(&quot;workspace-profile.txt already exists.&quot;)
+        exitProcess(1)
+    } catch (error: IOException) {
+        System.err.println(&quot;Could not finish writing or reading workspace-profile.txt.&quot;)
+        exitProcess(1)
+    }</code></pre>
+<p><code>try</code> runs the file work. The first <code>catch</code> handles an existing path. The second handles other input or output errors, such as a folder where you cannot write. An interrupted write can leave a partial file. If the terminal reports an error, check the file before relying on it.</p>
+</li>
+</ol>
+<h2 id="build-and-verify">Build and verify</h2>
+<p>Compile only the practice copy.</p>
+<pre><code class="language-powershell">.\kotlinc\bin\kotlinc.bat ProfileFile.kt -include-runtime -d profile-file.jar</code></pre>
+<pre><code class="language-bash">./kotlinc/bin/kotlinc ProfileFile.kt -include-runtime -d profile-file.jar</code></pre>
+<p>Run <code>java -jar profile-file.jar</code>. Enter the sample name <code>Treasury Review</code> and the key <code>treasury-review</code>. The output should show the saved filename and these two lines.</p>
+<pre><code class="language-text">Name: Treasury Review
+Key: treasury-review</code></pre>
+<p>Open the file with <code>Get-Content -Encoding utf8 workspace-profile.txt</code> in PowerShell or <code>cat workspace-profile.txt</code> in Bash. Run the program again with a different fictional name and a valid key. It should report that the file already exists. Open the first file again to confirm that its contents stayed the same.</p>
+<p><a href="04-read-and-check-a-workspace-profile.html">Previous · Read and check a workspace profile</a> · <a href="06-kotlin-22-reserved-tokens.html">Next · Read Kotlin 2.2 reserved tokens</a></p>
+</article></main></body></html>

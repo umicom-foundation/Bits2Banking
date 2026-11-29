@@ -1,0 +1,71 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/foundations/08-pine-script-v6-keywords.html
+
+PURPOSE:
+Index the documented Pine v6 spellings used for declarations, choices, repetition and libraries.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pine Script v6 keyword reference | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Pine Script v6 keyword reference</h1>
+<p>Pine source contains keywords, built-in names and names that you choose. <code>if</code> starts a rule. <code>close</code> is a value supplied by the chart. A name like <code>previousClose</code> describes a value in your own script.</p>
+<h2 id="read-the-language-words">Read the language words</h2>
+<p>Use these examples as short fragments. A loop, a type declaration and a branch each need a body. <code>ExampleUser/ReviewTools/1</code> is a placeholder for a published library identifier. An <code>export</code> declaration belongs in a library.</p>
+<table><thead><tr><th scope="col">Word</th><th scope="col">What it does</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row"><code>and</code></th><td>Require both conditions.</td><td><code>condition1 and condition2</code></td></tr>
+<tr><th scope="row"><code>or</code></th><td>Accept either condition.</td><td><code>condition1 or condition2</code></td></tr>
+<tr><th scope="row"><code>not</code></th><td>Reverse a Boolean condition.</td><td><code>not na(previous)</code></td></tr>
+<tr><th scope="row"><code>if</code></th><td>Choose which block runs.</td><td><code>if barstate.isconfirmed</code></td></tr>
+<tr><th scope="row"><code>else</code></th><td>Supply another branch.</td><td><code>else if na(previous)</code></td></tr>
+<tr><th scope="row"><code>switch</code></th><td>Choose among several cases.</td><td><code>switch displayMode</code></td></tr>
+<tr><th scope="row"><code>for</code></th><td>Start a counted loop or a collection loop.</td><td><code>for index = 0 to 2</code></td></tr>
+<tr><th scope="row"><code>to</code></th><td>Name the final counter value in a counted loop.</td><td><code>for index = 0 to 2</code></td></tr>
+<tr><th scope="row"><code>by</code></th><td>Supply the step of a counted loop.</td><td><code>for index = 0 to 4 by 2</code></td></tr>
+<tr><th scope="row"><code>in</code></th><td>Introduce a collection in a loop.</td><td><code>for value in samples</code></td></tr>
+<tr><th scope="row"><code>while</code></th><td>Repeat while a condition stays true.</td><td><code>while index &lt; array.size(samples)</code></td></tr>
+<tr><th scope="row"><code>break</code></th><td>Leave a loop.</td><td><code>break</code></td></tr>
+<tr><th scope="row"><code>continue</code></th><td>Skip the rest of the current loop iteration.</td><td><code>continue</code></td></tr>
+<tr><th scope="row"><code>var</code></th><td>Initialise a declaration once when its scope first runs and retain its committed value across bars.</td><td><code>var int confirmedCount = 0</code></td></tr>
+<tr><th scope="row"><code>varip</code></th><td>Preserve an eligible variable's changes across updates within an open bar.</td><td><code>varip int updates = 0</code></td></tr>
+<tr><th scope="row"><code>const</code></th><td>Require a value fixed when the script is compiled.</td><td><code>const string titleText = &quot;Review&quot;</code></td></tr>
+<tr><th scope="row"><code>simple</code></th><td>Allow a value established by the first bar that stays constant during the run.</td><td><code>periodFloor(simple int requested) =&gt; math.max(1, requested)</code></td></tr>
+<tr><th scope="row"><code>series</code></th><td>Allow a value that can change across script executions.</td><td><code>series float currentClose = close</code></td></tr>
+<tr><th scope="row"><code>bool</code></th><td>Declare a true-or-false value.</td><td><code>bool finalBar = barstate.isconfirmed</code></td></tr>
+<tr><th scope="row"><code>int</code></th><td>Declare a whole number.</td><td><code>int window = 3</code></td></tr>
+<tr><th scope="row"><code>float</code></th><td>Declare a number that can have a fractional part.</td><td><code>float previous = close[1]</code></td></tr>
+<tr><th scope="row"><code>color</code></th><td>Declare a colour value.</td><td><code>color stroke = color.blue</code></td></tr>
+<tr><th scope="row"><code>string</code></th><td>Declare text.</td><td><code>string caption = &quot;Confirmed value&quot;</code></td></tr>
+<tr><th scope="row"><code>array</code></th><td>Declare an indexed collection of items of one type.</td><td><code>array&lt;float&gt; samples = array.new&lt;float&gt;()</code></td></tr>
+<tr><th scope="row"><code>matrix</code></th><td>Declare a grid of rows and columns.</td><td><code>matrix&lt;float&gt; sampleGrid = matrix.new&lt;float&gt;(2, 2, 0.0)</code></td></tr>
+<tr><th scope="row"><code>map</code></th><td>Declare key-to-value pairs.</td><td><code>map&lt;string, float&gt; levels = map.new&lt;string, float&gt;()</code></td></tr>
+<tr><th scope="row"><code>type</code></th><td>Begin a user-defined type declaration.</td><td><code>type ReviewNote</code></td></tr>
+<tr><th scope="row"><code>enum</code></th><td>Begin a declaration of named choices.</td><td><code>enum ReviewState</code></td></tr>
+<tr><th scope="row"><code>method</code></th><td>Declare a function associated with a receiver type.</td><td><code>method countValues(array&lt;float&gt; values) =&gt; array.size(values)</code></td></tr>
+<tr><th scope="row"><code>export</code></th><td>Make a library declaration available to scripts that import it.</td><td><code>export scale(float amount) =&gt; amount / 10</code></td></tr>
+<tr><th scope="row"><code>import</code></th><td>Use a published version of a library.</td><td><code>import ExampleUser/ReviewTools/1</code></td></tr>
+<tr><th scope="row"><code>as</code></th><td>Set a local alias for a library import.</td><td><code>import ExampleUser/ReviewTools/1 as reviewTools</code></td></tr>
+</tbody></table>
+<p><code>true</code> and <code>false</code> are Boolean literals. <code>na</code> represents an unavailable value, and <code>na(previous)</code> tests for it. <code>indicator</code>, <code>plot</code> and <code>input.int</code> are built-in calls. <code>input</code> is also the name of a type qualifier in the documentation, but Pine does not provide a qualifier keyword spelled <code>input</code>. Use an input call to obtain a value with that qualifier.</p>
+<p>Special declarations can use type names such as <code>line</code>, <code>label</code>, <code>table</code>, <code>box</code>, <code>polyline</code> and <code>linefill</code>. For example, <code>var label latestNote = na</code> declares a variable that can hold a drawing label. Check the type reference when a script uses one of these names.</p>
+<h2 id="read-an-older-script">Read an older script</h2>
+<p>TradingView's v5 migration guide lists <code>catch</code>, <code>class</code>, <code>do</code>, <code>ellipse</code>, <code>in</code>, <code>is</code>, <code>polygon</code>, <code>range</code>, <code>return</code>, <code>struct</code>, <code>text</code>, <code>throw</code> and <code>try</code> as reserved for identifier use. In the current for-in loop, <code>in</code> has its own syntax. If a v4 script used a name such as <code>range</code>, give it a more descriptive name such as <code>barRange</code> before porting it. A word listed as reserved does not necessarily name a statement.</p>
+<p>This index covers the documented beginner syntax and the migration-list spellings above. The language reference includes additional types, operators and built-in functions.</p>
+<p><a href="07-compare-a-chart-window-in-pine-and-c.html">Previous · Compare a chart window in Pine and C</a> · <a href="../../../../courses/learning-pinescript/index.html">Course contents</a></p>
+<p><a href="https://www.tradingview.com/pine-script-docs/language/type-system/">Type and qualifier reference</a> · <a href="https://www.tradingview.com/pine-script-docs/migration-guides/to-pine-version-5/#reserved-keywords">Pine migration and reserved names</a></p>
+</article></main></body></html>

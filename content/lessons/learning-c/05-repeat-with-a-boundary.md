@@ -2,6 +2,7 @@ First programs · Lesson 5 of 7
 
 # Repeating work with a loop
 
+<!-- The earlier walkthrough printed Lesson 1 through Lesson 3. The active walkthrough uses the complete lab’s counter and exact Step output so the example, trace and answers agree.
 A **loop** repeats instructions. We will use one to display the numbers 1, 2 and 3. The important questions are where it starts, when it stops and what changes each time.
 
 ## 1. Write the repetition without a loop
@@ -53,6 +54,63 @@ You will often see `++lesson` instead of `lesson = lesson + 1`. In this position
 ### Answer
 
 The first change prints Lesson 2 and Lesson 3. The second prints Lesson 1 and Lesson 2: “less than 3” excludes 3, whereas “less than or equal to 3” includes it.
+
+## A stopping rule is part of the program
+
+If the value never changes, a true condition may stay true forever. If it grows without a suitable limit, a number can exceed the range of its type. Our loop stops at a small fixed value. When you write another loop, write its start, stopping rule and update in words before trying it.
+-->
+
+A **loop** repeats instructions. We will use one to display the numbers 1, 2 and 3. The important questions are where it starts, when it stops and what changes each time.
+
+## 1. Write the repetition without a loop
+
+```text
+printf("Step %d\n", 1);
+printf("Step %d\n", 2);
+printf("Step %d\n", 3);
+```
+
+Only the number changes. A loop can express that pattern without writing the same instruction three times.
+
+## 2. Read a for loop
+
+```text
+for (int step = 1; step <= 3; step = step + 1) {
+    printf("Step %d\n", step);
+}
+```
+
+The three parts inside parentheses are separated by semicolons. `int step = 1` sets the starting value and runs once. `step <= 3` asks whether step is less than or equal to 3. The program checks this before each repetition. `step = step + 1` increases the value after each completed repetition. The braces contain the repeated instructions, called the **loop body**.
+
+## 3. Trace every repetition
+
+| Value before the check | Is it at most 3? | What happens? |
+| --- | --- | --- |
+| 1 | Yes | Print Step 1. Increase to 2. |
+| 2 | Yes | Print Step 2. Increase to 3. |
+| 3 | Yes | Print Step 3. Increase to 4. |
+| 4 | No | Leave the loop. Nothing is printed for 4. |
+
+```text
+Step 1
+Step 2
+Step 3
+```
+
+The last check matters as much as the first. It is what ends the repetition.
+
+## 4. Recognise a common spelling
+
+You will often see `++step` instead of `step = step + 1`. In this position both increase the variable by one. You may also see loops that start at zero. Those are useful for arrays, which we will study later.
+
+## 5. Try two changes on paper
+
+1. Change the starting value from 1 to 2. Keep the condition unchanged. Write the output.
+2. Restore the starting value to 1. Change `<= 3` to `< 3`. Write the output.
+
+### Answer
+
+The first change prints Step 2 and Step 3. The second prints Step 1 and Step 2. The condition “less than 3” stops before Step 3.
 
 ## A stopping rule is part of the program
 

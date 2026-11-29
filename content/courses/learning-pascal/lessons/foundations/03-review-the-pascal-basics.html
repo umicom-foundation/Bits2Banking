@@ -1,0 +1,61 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pascal/lessons/foundations/03-review-the-pascal-basics.html
+
+PURPOSE:
+Trace a local ticket-routing decision before opening a Pascal source file.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review the Pascal basics | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Review the Pascal basics</h1>
+<p>Work through these tickets on paper. The program will ask for a reference and a category. The reference must have the form <code>IT-</code> followed by four digits. For this exercise, category names are <code>network</code>, <code>display</code> or <code>storage</code>.</p>
+<h2 id="choose-the-queue">Choose the queue</h2>
+<table><thead><tr><th scope="col">Category</th><th scope="col">Queue</th></tr></thead><tbody>
+<tr><th scope="row"><code>network</code></th><td>Network operations</td></tr>
+<tr><th scope="row"><code>display</code></th><td>Desktop support</td></tr>
+<tr><th scope="row"><code>storage</code></th><td>Storage operations</td></tr>
+</tbody></table>
+<p>Check the reference first. If it has the wrong length, prefix or characters, stop. If it is valid, find the category in the table. Stop with an explanation if the category is unknown.</p>
+<table><thead><tr><th scope="col">Reference</th><th scope="col">Category</th><th scope="col">What should happen?</th></tr></thead><tbody>
+<tr><th scope="row"><code>IT-0241</code></th><td><code>network</code></td><td></td></tr>
+<tr><th scope="row"><code>IT-02A1</code></th><td><code>storage</code></td><td></td></tr>
+<tr><th scope="row"><code>IT-0241</code></th><td><code>keyboard</code></td><td></td></tr>
+<tr><th scope="row">Input ends before a reference is read</th><td>No category is read</td><td></td></tr>
+</tbody></table>
+<details>
+<summary>Check your answers</summary>
+<p>The first ticket goes to Network operations. The second is refused because its reference includes a letter in the four-digit part. The third is refused because the category does not appear in the table. In the last row, the program should report that input ended before the reference.</p>
+</details>
+<h2 id="recap">Recap</h2>
+<ul>
+<li>
+<p>A compiler translates Pascal source before you run the executable.</p>
+</li>
+<li>
+<p>A declaration gives a name to a value, type or function. A block groups instructions.</p>
+</li>
+<li>
+<p>A condition checks one question. A loop can ask that question for each character or record.</p>
+</li>
+<li>
+<p>A function can check a reference. A procedure can print an explanation. A record can keep the reference and its queue together.</p>
+</li>
+</ul>
+<p><a href="02-how-pascal-programs-are-organised.html">Previous · How Pascal programs are organised</a> · <a href="04-route-a-support-ticket.html">Next · Route a support ticket</a></p>
+</article></main></body></html>

@@ -1,8 +1,27 @@
 # Learning Java
 
+## Before the first exercise
+
+Java is a general-purpose language used in services, desktop applications and other systems. A Java compiler usually produces **bytecode**.
+
+[Read the introduction to Java](../../../start/language-introductions/java.md)
+
+1. [Set up Java on your computer](foundations/01-set-up-java.md). Use PowerShell on Windows or Bash on Ubuntu.
+2. [Learn how a Java program works](foundations/02-how-java-programs-work.md). Follow source code through a compiler and the Java virtual machine.
+3. [Review the Java basics](foundations/03-review-the-java-basics.md). Check what the compiler, launcher, class and method do.
+4. [Preview a receipt label](foundations/04-preview-a-receipt-label.md). Compile a class, pass it a label and check the result.
+
+<span id="begin-with-one-small-project"></span>
+
+## Optional journey project
+
+Use the journey lessons to practise arithmetic and decisions in Visual Studio Code on Windows.
+
+<!-- This exercise previously came before the foundations. It remains available after the introduction and first program.
 ## Begin with one small project
 
 Prepare the tools for Java, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.
+-->
 
 1. [Set up your workspace](set-up-your-workspace.md)
 2. [Add two journey times](add-two-journey-times.md)
@@ -16,7 +35,11 @@ Prepare the tools for Java, then use the same journey to learn two things in ord
 <!-- Former heading: Start here. The introductory project now comes first. -->
 ## Continue with Java classes and projects
 
+The first lessons use JDK 21. Once you can run a class, you can practise loops, arrays and file input in the lessons below.
+
+<!-- The first lesson formerly introduced the terminal alongside the first program. The foundations now split those topics into separate steps.
 You can start with no programming experience. The first lesson explains the terminal and JDK, then guides you through one run. A JDK that supports Java 21 or newer is needed for the hands-on examples.
+-->
 
 [Java in simple steps](../../../simple-steps/course-guides/learning-java.md) · [Java keyword reference](../java-keyword-reference/index.md)
 

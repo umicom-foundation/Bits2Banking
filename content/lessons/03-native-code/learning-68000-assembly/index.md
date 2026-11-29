@@ -1,5 +1,12 @@
 # Learning Motorola 68000 Assembly
 
+## Before the first exercise
+
+Assembly gives names to instructions a processor can carry out. An **assembler** turns Assembly instructions into machine code.
+
+[Read the introduction to Assembly](../../../start/language-introductions/assembly.md)
+
+
 Assembly language gives readable names to instructions a processor can carry out. In this introduction you will follow a calculation, read a memory diagram and trace a loop. A pencil and paper are enough for every exercise here.
 
 Begin with [Introduction to Computers](../../../courses/computing-from-the-beginning/index.html) if files, programs or numbers stored in a computer are unfamiliar. The first lesson below introduces registers, bits and instruction notation before using them. You do not need to buy hardware or install an emulator.

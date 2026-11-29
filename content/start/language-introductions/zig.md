@@ -1,0 +1,32 @@
+<!--
+Umicom Bits2Banking
+File: content/start/language-introductions/zig.md
+
+PURPOSE:
+Explain what Zig is before the first worked lesson.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+# Introduction to Zig
+
+Zig is a systems programming language used for native tools and software that works closely with the operating system. It can also build for processors and platforms other than the one you develop on.
+
+## How it runs
+
+A Zig compiler translates source to code for a selected target. A **target** identifies the processor and operating environment that will use the result.
+
+## How it is organised
+
+The opening lessons use functions and types, then show how a program describes errors. Learn what a function needs and what it can return before working with memory or calling code written in C.
+
+## Continue learning
+
+[Open the Zig lessons](../../courses/learning-zig/index.html)
+
+[How programming languages work](index.md)

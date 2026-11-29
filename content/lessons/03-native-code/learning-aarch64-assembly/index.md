@@ -2,6 +2,13 @@
 
 # Learning AArch64 Assembly
 
+## Before the first exercise
+
+Assembly gives names to instructions a processor can carry out. An **assembler** turns Assembly instructions into machine code.
+
+[Read the introduction to Assembly](../../../start/language-introductions/assembly.md)
+
+
 Trace Arm registers and branches, then inspect and link AArch64 ELF and Windows ARM64 COFF objects.
 
 Start with the objects your computer can inspect. AArch64 is Arm’s 64-bit instruction set, called ARM64 on Windows. You can follow the first four lessons on paper. For the object exercises, install Clang, LLVM’s inspection tools and LLD, and confirm their names in your PowerShell session. The final two lessons use a built Umicom C that provides the AArch64 ELF and Windows ARM64 COFF commands. Keep each exercise in its own writable folder. Download its linked source files and keep the exact names used in the commands.

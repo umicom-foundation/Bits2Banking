@@ -15,6 +15,13 @@ MIT for original learning material.
 
 # Introduction to Sass
 
+## Before the first exercise
+
+Sass is a stylesheet language that adds ways to organise and reuse styles. SCSS is one way to write Sass source. Sass also has an indented syntax.
+
+[Read the introduction to Sass / SCSS](../../start/language-introductions/web-data/sass.md).
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
 

@@ -15,6 +15,9 @@ MIT for original learning material.
 
 # Introduction to Markdown
 
+New to Markdown? [Read the introduction first](../../start/language-introductions/web-data/markdown.md).
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
 

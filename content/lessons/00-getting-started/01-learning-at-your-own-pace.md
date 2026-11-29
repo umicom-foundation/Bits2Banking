@@ -47,6 +47,10 @@ You are ready to continue when you can find the course contents and name one que
 
 [Course contents](index.md) · [Words explained](../../courses/learning-computer-architecture/glossary.html) · [Connected learning routes](../../start/systems-learning.md)
 
+<!-- The linked title already ends with a question mark. The active navigation uses that punctuation.
 **Next:** [What does a computer do?](02-input-instructions-and-results.md).
+-->
+
+**Next:** [What does a computer do?](02-input-instructions-and-results.md)
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.

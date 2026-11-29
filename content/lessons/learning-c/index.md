@@ -1,5 +1,15 @@
 # Learning C
 
+## Before the first exercise
+
+C is a general-purpose programming language used in operating systems, embedded devices and libraries. A C **compiler** translates source into another form, usually machine code for a particular processor.
+
+[Read the introduction to C](../../start/language-introductions/c.md)
+
+1. [Set up the C tools](foundations/01-set-up-the-c-tools.md) in PowerShell or Bash.
+2. [Learn how a C program fits together](foundations/02-understand-c-building-blocks.md) before writing code.
+
+
 ## Begin with one small project
 
 Prepare the tools for C, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.
@@ -34,6 +44,10 @@ Learn arrays, structures, pointers and separate source files after the first pro
 3. [Let a function read memory you still own](10-pointers-and-borrowing.md)
 4. [Connect declarations, source files and the linker](15-headers-objects-and-linking.md)
 
+## Review and practise
+
+[Review the C basics](foundations/03-review-the-c-basics.md) after the first programs and the lessons on arrays, structures and pointers. Then [read and write a forecast note](foundations/04-read-and-write-a-forecast-note.md), [follow a cash forecast in C](../../start/computer-to-c/tms-cash-forecast/index.md) or [sketch a registration form and a login page](foundations/05-sketch-registration-and-login.md).
+
 ## Further study: systems programming
 
 Optional source studies after the introductory modules. These are not required to finish your first C programs.
@@ -53,7 +67,11 @@ The small examples are in `labs/native/first-c-programs`. Begin with `hello.c`. 
 
 ## Course outline: later topics
 
+Practise text input, ownership and error handling in [Count classroom supplies in C](../../start/computer-to-c/classroom-stock/index.md). Each step includes its complete source.
+
+<!-- The earlier outline listed these topics. The active link above leads to their worked console project.
 Text parsing, ownership, error handling and a complete console project.
+-->
 
 [Choose another subject](../../start/course-series.md).
 

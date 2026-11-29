@@ -28,6 +28,15 @@ No earlier coding class is needed. Start with pencil and paper. To run a program
 
 ## Follow the lessons
 
+Start with the foundations if you are setting up Go or writing your first command.
+
+1. [Set up Go on your computer](../../02-programming/learning-go/foundations/01-set-up-go.md). Prepare the compiler in PowerShell or Bash.
+2. [How a Go command works](../../02-programming/learning-go/foundations/02-how-go-commands-work.md). Read about packages, files and errors.
+3. [Review the Go basics](../../02-programming/learning-go/foundations/03-review-the-go-basics.md). Predict how a command should handle input.
+4. [Check a report header](../../02-programming/learning-go/foundations/04-check-a-report-header.md). Read one line and verify the column names.
+
+## Work through the keyword examples
+
 1. [Write a first Go program](01-write-a-first-go-program.md) Find the package, the entry function and two ways to give a value a name.
 1. [Choose and repeat with Go](02-choose-and-repeat.md) Carry a loop through a short list, then choose one way to respond to its total.
 1. [Describe data and behaviour](03-describe-data-and-behaviour.md) Group named fields, find values by a key and describe what an object can do.

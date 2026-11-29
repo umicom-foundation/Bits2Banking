@@ -13,6 +13,8 @@ on:
       - "tools/validate_learning.py"
       - "tools/check_mkdocs_config.py"
       - "tools/prepare_studio_learning_pack.py"
+      - "tools/written-course-catalogue/**"
+      - "knowledge/registries/maths-written-order.tsv"
       # The course checks use shared test setup as well as individual test modules.
       # - "tests/test_mkdocs_config07.py"
       - "tests/**"
@@ -35,6 +37,8 @@ on:
       - "tools/validate_learning.py"
       - "tools/check_mkdocs_config.py"
       - "tools/prepare_studio_learning_pack.py"
+      - "tools/written-course-catalogue/**"
+      - "knowledge/registries/maths-written-order.tsv"
       # The course checks use shared test setup as well as individual test modules.
       # - "tests/test_mkdocs_config07.py"
       - "tests/**"
@@ -57,6 +61,12 @@ jobs:
       # Use the Node.js 24 checkout action supported by hosted runners.
       # - uses: actions/checkout@v4
       - uses: actions/checkout@v5
+      - name: Check the written course catalogue
+        # Check the same source and regression fixtures as the Pages job.
+        run: |
+          cmake -S tools/written-course-catalogue -B "$RUNNER_TEMP/btb-written-catalogue" -DBUILD_TESTING=ON
+          cmake --build "$RUNNER_TEMP/btb-written-catalogue" --target btb-written-catalogue --parallel 2
+          ctest --test-dir "$RUNNER_TEMP/btb-written-catalogue" --output-on-failure --no-tests=error -R '^btb[.]education[.]written_catalogue'
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"

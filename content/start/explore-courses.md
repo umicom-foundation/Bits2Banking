@@ -19,6 +19,25 @@ MIT for original learning material.
 
 # Choose a course
 
+[Start with Introduction to Computers](../lessons/00-getting-started/index.md) if files, programs or commands are new to you. The [learning sequence](learning-sequence.md) shows what to do after those first lessons.
+
+## Find a subject
+
+[Start with the language foundations](language-introductions/index.md) to learn how programs run and choose an introduction.
+
+- [Programming languages A–Z](../index.md#languages-az).
+- [Browse courses by subject](../courses/subject-directory.html). Find programming, web development, operating systems, data and AI, and banking courses.
+- [Try a short project](../courses/first-projects.html). Pick an exercise with a result you can check.
+
+## Choose how to study
+
+- [Browser course introductions](../courses/index.html) show what each course covers.
+- [Written courses in reading order](written-courses.md) list the lessons to follow.
+- [Step-by-step course guides](../simple-steps/course-guides/index.md) show how to set up tools and try an exercise.
+
+[Compare the course formats](course-comparison.md) · [Find an editor or IDE](../library/tools/index.md) · [Project user guides](../library/projects/index.md)
+
+<!-- Keep the earlier course choices for review. The active links first offer beginners one route and distinguish a subject directory from a reading format.
 [Subject-by-subject tutorials](../library/subjects/index.md)
 
 [Language introductions](../library/languages/index.md) · [IDE installation and user guides](../library/tools/index.md) · [Product guides](../library/projects/index.md) · [Build from scratch](../library/build/index.md) · [Introduction to Calypso](../library/finance/calypso.md)
@@ -39,3 +58,4 @@ Use the [step-by-step course guides](../simple-steps/course-guides/index.md) if 
 Use the [course format comparison](course-comparison.md) to choose between browser lessons, written material and practical exercises.
 
 [Browse all browser courses by subject](../courses/subject-directory.html) or [choose a short project tutorial](../courses/first-projects.html). Each tutorial gives you something to try and a result to check.
+-->

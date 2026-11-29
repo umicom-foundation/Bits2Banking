@@ -1,5 +1,12 @@
 # Learning CSS
 
+## Before the first exercise
+
+CSS is a stylesheet language. Its rules tell a browser how to present a document, including its spacing, type, colour and layout.
+
+[Read the introduction to CSS](../../../start/language-introductions/web-data/css.md).
+
+
 Style readable pages that adapt to the available space.
 
 Complete the first HTML lessons before styling a page.

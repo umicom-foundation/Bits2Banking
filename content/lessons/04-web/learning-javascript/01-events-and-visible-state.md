@@ -1,5 +1,8 @@
 # Events and visible state
 
+New to JavaScript? [Read the introduction first](../../../start/language-introductions/web-data/javascript.md).
+
+
 JavaScript can react to actions in a browser page. In the task-board lab, submitting a form changes a list of task titles.
 
 ## Find the three elements

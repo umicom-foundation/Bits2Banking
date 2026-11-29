@@ -1,0 +1,66 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/foundations/03-review-bars-and-earlier-values.html
+
+PURPOSE:
+Trace values from completed and live bars before reading Pine source.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review bars and earlier values | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Review bars and earlier values</h1>
+<p>Use your notes file. A chart reviewer wants to see the change from two bars earlier. Write down what is available at each step.</p>
+<table><thead><tr><th scope="col">Bar</th><th scope="col">Current close</th><th scope="col">State</th><th scope="col">Close from two bars earlier</th></tr></thead><tbody>
+<tr><th scope="row">1</th><td>102</td><td>Confirmed</td><td></td></tr>
+<tr><th scope="row">2</th><td>105</td><td>Confirmed</td><td></td></tr>
+<tr><th scope="row">3</th><td>107</td><td>Still open</td><td></td></tr>
+<tr><th scope="row">3</th><td>109</td><td>Confirmed</td><td></td></tr>
+<tr><th scope="row">4</th><td>106</td><td>Confirmed</td><td></td></tr>
+</tbody></table>
+<ol>
+<li>
+<p>Find the first row with a close from two bars earlier.</p>
+</li>
+<li>
+<p>Find the changes at the two updates of bar 3. The reviewer only wants the confirmed result.</p>
+</li>
+<li>
+<p>Predict the displayed change at bar 4.</p>
+</li>
+</ol>
+<details>
+<summary>Check your answers</summary>
+<p>Bars 1 and 2 have no earlier value at this distance. The two rows for bar 3 are updates to the same bar. Both compare with bar 1, whose close is 102. The unfinished change is 5 and stays hidden. At confirmation, the change is 7. Bar 4 compares with bar 2 and displays 1.</p>
+</details>
+<h2 id="recap">Recap</h2>
+<ul>
+<li>
+<p>Each bar represents an interval, and the last open bar can change.</p>
+</li>
+<li>
+<p>A series records successive values. The first few entries may have no earlier value to read.</p>
+</li>
+<li>
+<p>Compute the value and then decide whether it is ready to show.</p>
+</li>
+<li>
+<p>Use the same bar interval, observation and window when comparing results.</p>
+</li>
+</ul>
+<p><a href="02-how-pine-reads-a-chart.html">Previous · How Pine Script reads a chart</a> · <a href="../01-a-chart-and-a-price-series.html">Next · A chart and a price series</a></p>
+</article></main></body></html>

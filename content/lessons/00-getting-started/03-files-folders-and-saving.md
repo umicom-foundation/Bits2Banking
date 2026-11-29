@@ -47,7 +47,11 @@ Continue when you can explain how you would find a saved practice note again wit
 
 [Course contents](index.md) · [Words explained](../../courses/learning-computer-architecture/glossary.html) · [Connected learning routes](../../start/systems-learning.md)
 
+<!-- The linked title already ends with a question mark. The active navigation uses that punctuation.
 **Previous:** [What does a computer do?](02-input-instructions-and-results.md).
+-->
+
+**Previous:** [What does a computer do?](02-input-instructions-and-results.md)
 
 **Next:** [What the computer keeps while it works](04-memory-storage-and-information.md).
 

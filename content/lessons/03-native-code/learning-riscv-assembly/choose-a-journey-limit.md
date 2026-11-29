@@ -33,7 +33,11 @@ otherwise
 
 ## Edit the same program
 
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 Open the Ripes Editor tab and select **Assembly**. Keep the first three instructions. Add the last three lines and watch the new registers in the next step.
+-->
+
+Reopen `journey.s` in your editor. Keep the first three instructions. Add the last three lines below and save the file.
 
 ~~~asm
 .text
@@ -47,17 +51,39 @@ xori x29, x29, 1
 
 ## Read what each part does
 
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 1. The next addi writes 8 into x6. In the last line add reads the two named registers and writes the result into x7.
 2. x28 holds the limit. slt stores 1 in x29 when total is less than the limit and 0 otherwise. xori with 1 reverses that single bit, so x29 now answers “at least 20?”.
 3. The first three instructions leave the total in x7. The last three leave the yes-or-no result in x29.
+-->
 
+1. The first three instructions add the bus and walk times and leave 20 in `x7`.
+2. `x28` holds the limit. `slt` writes 1 to `x29` when the total is less than the limit. Otherwise it writes 0.
+3. `xori` reverses that one bit. Now `x29` holds 1 if the journey reaches the limit and 0 if it is shorter.
+
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 ## Run it and find the answer
+-->
 
+## Trace the instructions
+
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 Reset the single-cycle processor, then step six instructions. Find x29 (t4) in the Registers panel. It should hold 1.
+-->
 
+Start a fresh register table. After the fourth instruction, `x28` holds 20. The fifth writes 0 to `x29` because 20 is equal to the limit. The sixth changes that 0 to 1.
+
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 With **12** and **8**, expect **1**. Change the walk to **7** and run again. The total drops to 19, so the answer becomes **0**.
+-->
 
+Change the walk time to 7, save the file and trace all six instructions again. The total is now 19. The fifth instruction writes 1 and the sixth turns it into 0.
+
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 If one step does not finish one instruction, check the selected processor. A pipelined processor may take extra cycles. Reset before stepping through the changed program.
+-->
+
+If you get a different answer, check `x7` and `x28` before `slt`. Write down the value of `x29` both before and after `xori`.
 
 [Previous · Add two journey times](add-two-journey-times.md) · [Course contents](index.md) · [Next · Registers, memory and instructions](../learning-riscv/01-registers-and-memory.md)
 

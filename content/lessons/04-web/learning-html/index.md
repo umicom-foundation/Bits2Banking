@@ -1,5 +1,12 @@
 # Learning HTML
 
+## Before the first exercise
+
+HTML is a markup language for describing the structure of a web page. It tells the browser which pieces are headings, paragraphs, links, images and controls.
+
+[Read the introduction to HTML](../../../start/language-introductions/web-data/html.md).
+
+
 Give a web page a meaningful structure and make its controls understandable.
 
 Begin with files, folders and opening a saved page. No programming knowledge is needed for the first HTML lesson.

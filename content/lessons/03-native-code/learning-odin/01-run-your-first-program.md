@@ -17,6 +17,9 @@ MIT
 
 # Run your first Odin program
 
+New to Odin? [Read the introduction first](../../../start/language-introductions/systems/odin.md).
+
+
 [Course contents](index.md) · [Next](02-connect-values-to-c.md)
 
 ## Start here

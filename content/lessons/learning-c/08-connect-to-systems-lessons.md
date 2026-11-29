@@ -1,6 +1,10 @@
 # Move from small programs to OS and Kernel source
 
+<!-- The old introduction suggested choosing the next required lesson here. The course outline supplies that step.
 Choose the next prerequisite deliberately and recognise the limits of a hosted lab.
+-->
+
+See where the OS and Kernel routes lead. Then continue Learning C with strings.
 
 **Before you begin:** Read [Test what you promised and understand failures](07-check-results-and-errors.md), or return to it for a refresher.
 
@@ -42,7 +46,11 @@ Do not begin by modifying a live operating system, deleting partitions or replac
 
 ## Try it step by step
 
+<!-- The following choice is for further reading.
 1. Choose the next route: note-saving C, safer memory, OS services or native Kernel.
+-->
+
+1. Pick a topic to read about later: note-saving C, safer memory, OS services or native Kernel.
 2. List the unfamiliar terms in that route's first lesson and find their prerequisite chapters.
 3. Write one small exercise with an expected result and a way to check it.
 4. Keep your last completed activity and next action in a private notebook or bookmark.
@@ -67,13 +75,15 @@ You can choose a next lesson and describe what its checks would and would not es
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
 
+<!-- The current Previous and Next links above follow the course outline. The earlier module links are retained for review.
 ## Continue this module
 
 Further study: systems programming · Lesson 7 of 7.
 
 [Previous: Check a function at its boundaries](18-check-a-function-at-its-boundaries.md) · [Module complete: return to contents](index.md)
-
-
+-->
 
 <!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+<!-- The earlier edition used a different sequence. The active Learning C links are above.
 [Next · Keep several values in an array](09-arrays-and-valid-positions.md)
+-->

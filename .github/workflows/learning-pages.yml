@@ -9,6 +9,7 @@ on:
       - "docs/**"
       - "labs/**"
       - "learning-packs/**"
+      - "knowledge/registries/maths-written-order.tsv"
       - "dropzone/**"
       - "scripts/**"
       - "tools/**"
@@ -26,6 +27,7 @@ on:
       - "docs/**"
       - "labs/**"
       - "learning-packs/**"
+      - "knowledge/registries/maths-written-order.tsv"
       - "dropzone/**"
       - "scripts/**"
       - "tools/**"
@@ -61,6 +63,13 @@ jobs:
         # Use the Node.js 24 checkout action supported by hosted runners.
         # uses: actions/checkout@v4
         uses: actions/checkout@v5
+
+      - name: Check the written course catalogue
+        # Refuse a damaged reading list before preparing the site or books.
+        run: |
+          cmake -S tools/written-course-catalogue -B "$RUNNER_TEMP/btb-written-catalogue" -DBUILD_TESTING=ON
+          cmake --build "$RUNNER_TEMP/btb-written-catalogue" --target btb-written-catalogue --parallel 2
+          ctest --test-dir "$RUNNER_TEMP/btb-written-catalogue" --output-on-failure --no-tests=error -R '^btb[.]education[.]written_catalogue'
 
       # The runner could not read the separate Framework repository.
       # Site preparation uses the reviewed artwork from this checkout.

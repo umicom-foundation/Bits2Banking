@@ -1,0 +1,68 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/foundations/01-prepare-a-local-chart-workspace.html
+
+PURPOSE:
+Set up a local folder and show where Pine Script actually runs.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prepare a local chart workspace | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Prepare a local chart workspace</h1>
+<p>You can follow the first exercises in a text editor with the sample data on these pages. A browser account is only needed if you choose to run Pine scripts in TradingView. The editor on your computer can save and display a script file. TradingView compiles and executes Pine Script on its own systems.</p>
+<p>Begin with the <a href="../../../../start/language-introductions/pine-script.md">introduction to Pine Script</a>. Choose the steps for your computer.</p>
+<h2 id="powershell-on-windows">PowerShell on Windows</h2>
+<ol>
+<li>
+<p>Open Start and search for <strong>PowerShell</strong>. If you only have <strong>Windows PowerShell</strong>, open it and enter <code>winget --version</code>. A version number means Windows Package Manager is available.</p>
+<p><img alt="Windows Start search showing the PowerShell choices" src="../../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg"></p>
+<pre><code class="language-powershell">winget install --id Microsoft.PowerShell --exact --source winget</code></pre>
+<p>Open <strong>PowerShell</strong> from Start. Check that <code>$PSVersionTable.PSVersion</code> reports major version 7. If Windows cannot find <code>winget</code>, check for <strong>App Installer</strong> in the Microsoft Store app, or ask the person who manages the computer.</p>
+</li>
+<li>
+<p>Create and open a practice folder. If the folder already exists, skip the first command.</p>
+<pre><code class="language-powershell">New-Item -ItemType Directory -Path &quot;$HOME/bits2banking-chart&quot;
+Set-Location &quot;$HOME/bits2banking-chart&quot;
+Get-Location</code></pre>
+</li>
+<li>
+<p>Run <code>notepad chart-notes.txt</code>. Save the file in the practice folder. Use <code>Get-Content chart-notes.txt</code> when you want to read it without opening the editor.</p>
+</li>
+</ol>
+<h2 id="bash-on-ubuntu">Bash on Ubuntu</h2>
+<ol>
+<li>
+<p>If you use Ubuntu 24.04 and need an editor, install Nano from Ubuntu's repositories.</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install nano</code></pre>
+<p>Check that <code>nano --version</code> prints a version.</p>
+</li>
+<li>
+<p>Create the practice folder and check where you are.</p>
+<pre><code class="language-bash">mkdir -p &quot;$HOME/bits2banking-chart&quot;
+cd &quot;$HOME/bits2banking-chart&quot;
+pwd</code></pre>
+</li>
+<li>
+<p>Run <code>nano chart-notes.txt</code>. Use <strong>Ctrl+O</strong>, <strong>Enter</strong>, then <strong>Ctrl+X</strong> to save the file and return to Bash. Read it with <code>cat chart-notes.txt</code>.</p>
+</li>
+</ol>
+<h2 id="check-your-folder">Check your folder</h2>
+<p>In either shell, the printed path should end in <code>bits2banking-chart</code>. Write a line in the notes file, save it and use the shell command to read it back. You will use this file to record expected results from small, invented charts.</p>
+<p><a href="../../../../start/language-introductions/pine-script.md">Previous · Introduction to Pine Script</a> · <a href="02-how-pine-reads-a-chart.html">Next · How Pine Script reads a chart</a></p>
+</article></main></body></html>

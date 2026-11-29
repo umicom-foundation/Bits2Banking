@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/start/computer-to-c/08-follow-an-instruction.md
+
+PURPOSE:
+Teach instruction fetch, decoding, execution, data movement and the program counter.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+# 8. Follow one instruction through the processor
+
+When a program runs, its instructions and data can be held in memory. The **program counter** keeps track of an instruction address. A **register** is a small place inside the processor that can hold a value for an instruction.
+
+```text
+Program counter ── address ──► instruction memory
+                                      │
+                          instruction bytes
+                                      ▼
+                              Decode the bytes
+                                      │
+                                      ▼
+                    Execute using registers or memory
+                                      │
+                                      ▼
+                         Keep the result and continue
+```
+
+The processor uses the address to request bytes through its memory system. The bytes may already be in a **cache**, a small, fast store close to the processor. Otherwise the request can reach main memory. A real processor can overlap parts of this work. This diagram follows one instruction at a time so you can see what changes.
+
+## Trace a tiny example
+
+Use an imaginary processor for the table. Each of its instructions takes four bytes. The names below describe the instructions in words.
+
+| Instruction address | Work to do | Result |
+| --- | --- | --- |
+| `0x0100` | Load the value at data address `0x0200` into register R1 | If the stored value is 7, R1 becomes 7. |
+| `0x0104` | Add 1 to R1 | R1 becomes 8. |
+| `0x0108` | Store R1 at data address `0x0204` | Memory at `0x0204` holds 8. |
+
+1. **Fetch.** The processor gets the instruction bytes for the address in the program counter.
+2. **Decode.** It works out the operation and which registers, addresses or values it uses.
+3. **Execute.** It does the work. In the first row, the instruction refers to a separate memory address that holds data.
+4. **Continue.** The next instruction in this example starts four bytes later. A branch can choose a different address.
+
+**Your turn.** Start with 12 at `0x0200`. What ends up at `0x0204`? The stored result is 13. Point to the exact instruction that writes it.
+
+[Previous: Processor families](07-processor-families.md) · [Next: Read your first Assembly instructions](09-first-assembly-instructions.md)
+

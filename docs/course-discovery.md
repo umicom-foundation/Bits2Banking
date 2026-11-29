@@ -96,3 +96,34 @@ Discovery checks establish source relationships. They do not establish a website
 Preserve the first diagnostic and exact revision. source_missing often indicates a misspelled path or wrong nesting depth. edition_missing indicates disagreement with the registry. navigation_missing means no admitted nav destination names the manuscript. Fix the relevant record, refresh affected pack hashes and rerun the matching qualification.
 
 Read [the checker](../tests/content_integrity/course_discovery.cmake), [the fixtures](../tests/content_integrity/test_course_discovery.cmake) and [the shared editor lab](../labs/native/shared-editor/README.md).
+
+## 8. Update the written maths catalogue
+
+Each maths record in `knowledge/registries/maths-written-order.tsv` has three
+tab-separated fields. Enter the unit number, the title to show in the catalogue,
+and the manuscript filename. Use the same number at the start of the filename.
+Give each unit a short title. The words in the lesson heading can be different.
+
+Build the catalogue tool from the repository root. It reads the course files
+and prints the list for review.
+
+```powershell
+cmake -S tools/written-course-catalogue -B build/written-course-catalogue -G Ninja
+cmake --build build/written-course-catalogue --target btb-written-catalogue
+.\build\written-course-catalogue\btb-written-catalogue.exe --emit-maths .\content .\knowledge\registries\maths-written-order.tsv .\build\written-course-catalogue\maths-manuscripts.txt
+```
+
+When the command succeeds, compare the output with the numbered
+**Mathematics for AI** list in `content/start/written-courses.md`. Keep the
+description and earlier material. Update the active numbered entries from
+the output, then check the result.
+
+```powershell
+ctest --test-dir build/written-course-catalogue --output-on-failure --no-tests=error -R '^btb[.]education[.]written_catalogue'
+```
+
+On success the tool prints the numbers of checked lesson links and maths
+units. If a maths row differs, compare the record at that unit with the
+manuscript filename and the catalogue. If a link points to a missing
+manuscript, correct the path in the active list. For a newly added manuscript,
+add its record and rebuild to refresh the inventory.

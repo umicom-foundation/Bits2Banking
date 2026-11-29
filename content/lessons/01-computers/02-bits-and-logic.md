@@ -1,5 +1,12 @@
 # 2. Bits, bytes and digital logic
 
+## Before the first exercise
+
+Binary is a way of representing information with two digits, zero and one.
+
+[Read the introduction to binary](../../start/language-introductions/binary.md)
+
+
 Computers represent information using two distinguishable states. We write them as **0** and **1** and call each state a **bit**. Electrical circuits, memory cells and storage devices implement those states in different physical ways, but software can work with them using the same binary notation.
 
 Eight bits make one **byte**. A byte can represent 256 different patterns, from `00000000` to `11111111`. The pattern does not tell us by itself whether it represents a number, a letter, part of a photograph or an instruction. The program and the chosen data format give the pattern meaning.

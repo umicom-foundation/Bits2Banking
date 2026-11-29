@@ -65,12 +65,15 @@ You can distinguish build errors, behaviour mismatches, skips and executed passe
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
 
+<!-- The current Previous and Next links above follow the course outline. The earlier module links are retained for review.
 ## Continue this module
 
 First programs · Lesson 7 of 7.
 
 [Previous: Writing and calling a function](06-functions-with-a-contract.md) · [Next: Keep several values in an array](09-arrays-and-valid-positions.md)
-
+-->
 
 <!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
+<!-- The earlier edition used a different sequence. The active Learning C links are above.
 [Next · Move from small programs to OS and Kernel source](08-connect-to-systems-lessons.md)
+-->

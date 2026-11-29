@@ -2,9 +2,29 @@
 
 # Learning FreeBASIC
 
+## Before the first exercise
+
+FreeBASIC is a compiled language in the BASIC family. A FreeBASIC compiler translates a saved source file into code for the target computer.
+
+[Read the introduction to FreeBASIC](../../../start/language-introductions/freebasic.md)
+
+1. [Set up FreeBASIC on your computer](foundations/01-set-up-freebasic.md). Check the compiler on Windows or Ubuntu.
+2. [How a FreeBASIC program works](foundations/02-how-freebasic-programs-work.md). Follow the source, types and decisions.
+3. [Review the FreeBASIC basics](foundations/03-review-the-freebasic-basics.md). Check what the program will do before writing it.
+4. [Check a settlement report status](foundations/04-check-a-settlement-status.md). Read a line and report the result.
+5. [Read FreeBASIC keywords](foundations/05-read-freebasic-keywords.md). Look up the words recognised in the selected dialect.
+
+<span id="begin-with-one-small-project"></span>
+
+## Optional journey project
+
+Use the journey lessons for extra practice with arithmetic and decisions on Windows.
+
+<!-- The earlier opening used the journey as the first exercise. The foundations above now teach the tools and language before the status example. The journey remains available for extra practice.
 ## Begin with one small project
 
 Prepare the tools for FreeBASIC, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.
+-->
 
 1. [Set up your workspace](set-up-your-workspace.md)
 2. [Add two journey times](add-two-journey-times.md)

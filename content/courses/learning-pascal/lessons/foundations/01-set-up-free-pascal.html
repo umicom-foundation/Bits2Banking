@@ -1,0 +1,78 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pascal/lessons/foundations/01-set-up-free-pascal.html
+
+PURPOSE:
+Install Free Pascal 3.2.2 and a text editor for the local Pascal lessons.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up Free Pascal on your computer | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Set up Free Pascal on your computer</h1>
+<p>These lessons use Free Pascal 3.2.2 on Ubuntu 24.04. On Windows, use PowerShell to start Ubuntu through the Windows Subsystem for Linux, or WSL. If you already use Ubuntu 24.04, go to <a href="#install-free-pascal-in-bash">Install Free Pascal in Bash</a>.</p>
+<p>Start with the <a href="../../../../start/language-introductions/pascal.md">introduction to Pascal</a>. If this is your first time in a terminal, see <a href="../../../../lessons/08-system-administration/03-open-powershell-or-linux-terminal.md">Open PowerShell or a Linux terminal</a>.</p>
+<h2 id="open-ubuntu-from-powershell">Open Ubuntu from PowerShell</h2>
+<ol>
+<li>
+<p>Open Start and search for <strong>PowerShell</strong>. If you already have the <strong>PowerShell</strong> app, open it. If you only have <strong>Windows PowerShell</strong>, open it and run <code>winget --version</code>. A version number means you can install PowerShell 7.</p>
+<p><img alt="Windows Start search showing PowerShell choices" src="../../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg"></p>
+<pre><code class="language-powershell">winget install --id Microsoft.PowerShell --exact --source winget</code></pre>
+<p>Close that terminal and open <strong>PowerShell</strong> from Start. Use <code>$PSVersionTable.PSVersion</code> to check that the major version is 7. If Windows cannot find <code>winget</code>, check for <strong>App Installer</strong> in the Microsoft Store app or ask the computer administrator to make Windows Package Manager available.</p>
+</li>
+<li>
+<p>Check whether Ubuntu 24.04 is already installed.</p>
+<pre><code class="language-powershell">wsl --list --verbose</code></pre>
+<p>If <code>Ubuntu-24.04</code> appears with version 2, go to step 4. If the list shows version 1, back up any files in that Ubuntu installation before converting it with <code>wsl --set-version Ubuntu-24.04 2</code>.</p>
+</li>
+<li>
+<p>If Ubuntu 24.04 is missing, open PowerShell with <strong>Run as administrator</strong> and list the distributions you can install.</p>
+<pre><code class="language-powershell">wsl --list --online</code></pre>
+<p>When you see <code>Ubuntu-24.04</code>, install it.</p>
+<pre><code class="language-powershell">wsl --install Ubuntu-24.04</code></pre>
+<p>Restart Windows if asked. Ubuntu may ask you to create a Linux username and password the first time it opens. It keeps password characters hidden while you type. If Windows reports that WSL 2 is unavailable, ask the administrator to check whether virtualisation is enabled.</p>
+</li>
+<li>
+<p>From a normal PowerShell window, open your Ubuntu home folder.</p>
+<pre><code class="language-powershell">wsl --distribution Ubuntu-24.04 --cd ~</code></pre>
+<p>You are now in an Ubuntu terminal. Use Bash for the rest of this lesson and for building the practice programs.</p>
+</li>
+</ol>
+<h2 id="install-free-pascal-in-bash">Install Free Pascal in Bash</h2>
+<ol>
+<li>
+<p>Update Ubuntu's package list. Install the Free Pascal compiler and Nano, a plain-text editor.</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install fp-compiler nano</code></pre>
+<p>If Ubuntu cannot locate the compiler package, check the network connection and whether the Ubuntu Universe repository is enabled. Run <code>apt-cache policy fp-compiler</code> to see whether Ubuntu has found a package you can install.</p>
+</li>
+<li>
+<p>Confirm that the compiler and editor respond.</p>
+<pre><code class="language-bash">fpc -iV
+nano --version</code></pre>
+<p>The compiler should print <code>3.2.2</code>. Nano prints its version and other details. If Bash says <code>fpc</code> is missing, check whether the previous install finished.</p>
+</li>
+<li>
+<p>Create a separate folder where you can save practice files.</p>
+<pre><code class="language-bash">mkdir -p &quot;$HOME/bits2banking-pascal&quot;
+cd &quot;$HOME/bits2banking-pascal&quot;
+pwd</code></pre>
+<p>Check that the last part of the path is <code>bits2banking-pascal</code>. Use the same <code>cd</code> command to return to this folder in a new terminal.</p>
+</li>
+</ol>
+<p><a href="../../../../start/language-introductions/pascal.md">Previous · Introduction to Pascal</a> · <a href="02-how-pascal-programs-are-organised.html">Next · How Pascal programs are organised</a></p>
+</article></main></body></html>

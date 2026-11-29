@@ -26,7 +26,11 @@ if total is at least 20
 otherwise
     show 0</code></pre>
 <h2>Edit the same program</h2>
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 <p>Open the Ripes Editor tab and select <strong>Assembly</strong>. Keep the first three instructions. Add the last three lines and watch the new registers in the next step.</p>
+-->
+
+<p>Reopen <code>journey.s</code> in your editor. Keep the first three instructions. Add the last three lines below and save the file.</p>
 <pre><code>.text
 addi x5, x0, 12
 addi x6, x0, 8
@@ -35,11 +39,35 @@ addi x28, x0, 20
 slt  x29, x7, x28
 xori x29, x29, 1</code></pre>
 <h2>Read what each part does</h2>
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 <ol><li>The next addi writes 8 into x6. In the last line add reads the two named registers and writes the result into x7.</li><li>x28 holds the limit. slt stores 1 in x29 when total is less than the limit and 0 otherwise. xori with 1 reverses that single bit, so x29 now answers “at least 20?”.</li><li>The first three instructions leave the total in x7. The last three leave the yes-or-no result in x29.</li></ol>
+-->
+
+<ol>
+<li>The first three instructions add the bus and walk times and leave 20 in <code>x7</code>.</li>
+<li><code>x28</code> holds the limit. <code>slt</code> writes 1 to <code>x29</code> when the total is less than the limit. Otherwise it writes 0.</li>
+<li><code>xori</code> reverses that one bit. Now <code>x29</code> holds 1 if the journey reaches the limit and 0 if it is shorter.</li>
+</ol>
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 <h2>Run it and find the answer</h2>
+-->
+
+<h2>Trace the instructions</h2>
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 <p>Reset the single-cycle processor, then step six instructions. Find x29 (t4) in the Registers panel. It should hold 1.</p>
+-->
+
+<p>Start a fresh register table. After the fourth instruction, <code>x28</code> holds 20. The fifth writes 0 to <code>x29</code> because 20 is equal to the limit. The sixth changes that 0 to 1.</p>
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 <p>With <strong>12</strong> and <strong>8</strong>, expect <strong>1</strong>. Change the walk to <strong>7</strong> and run again. The total drops to 19, so the answer becomes <strong>0</strong>.</p>
+-->
+
+<p>Change the walk time to 7, save the file and trace all six instructions again. The total is now 19. The fifth instruction writes 1 and the sixth turns it into 0.</p>
+<!-- This example now follows each instruction in a local register table. The earlier simulator steps are retained for review.
 <p>If one step does not finish one instruction, check the selected processor. A pipelined processor may take extra cycles. Reset before stepping through the changed program.</p>
+-->
+
+<p>If you get a different answer, check <code>x7</code> and <code>x28</code> before <code>slt</code>. Write down the value of <code>x29</code> both before and after <code>xori</code>.</p>
 <nav aria-label="Lesson navigation"><p><a href="add-two-journey-times.html">Previous · Add two journey times</a> · <a href="../index.html">Course contents</a> · <a href="../../learning-riscv/lessons/01-registers-and-memory.html">Next · Registers, memory and instructions</a></p></nav>
 <h2>Compare the same step in ten other languages</h2>
 <p>Stay with RISC-V Assembly using Next. Open an example below when you want to compare how another language expresses the same idea. In an offline reader, open the other course pack for its complete program.</p>

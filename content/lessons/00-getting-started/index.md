@@ -17,4 +17,8 @@ Keep a private note of your place; this course does not track progress automatic
 
 ## Continue into first programming
 
+Continue with [From computers to C](../../start/computer-to-c/index.md). Begin with the parts of a computer, networking and binary. Learn how processors follow instructions before trying Assembly and C.
+
+<!-- The earlier link jumped directly to C. The ordered course teaches the computer, binary and Assembly foundations before reaching the C lessons.
 [Learning C: For beginners](../learning-c/index.md) follows this foundation with small worked programs. Every new concept is introduced before the OS and Kernel source exercises use it.
+-->

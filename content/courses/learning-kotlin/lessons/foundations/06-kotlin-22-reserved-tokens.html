@@ -1,0 +1,65 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-kotlin/lessons/foundations/06-kotlin-22-reserved-tokens.html
+
+PURPOSE:
+Explain each Kotlin hard keyword and reserved spelling with an example.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kotlin 2.2 reserved tokens | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Kotlin 2.2 reserved tokens</h1>
+<p>You have used <code>fun</code>, <code>val</code>, <code>if</code> and other keywords in the profile program. A <strong>hard keyword</strong> has a fixed meaning to the Kotlin compiler. A small number of the reserved tokens below are written as operators or literals. An ordinary name such as <code>keyLength</code> is free for you to choose.</p>
+<p>The table follows the Kotlin hard-keyword list for the spellings supported by the course's Kotlin 2.2 compiler. Read the examples as fragments. For instance, <code>super</code> belongs in a subclass that has inherited the named member. The examples use values such as <code>keys</code>, <code>valid</code> and <code>entry</code> that a surrounding program would supply.</p>
+<table><thead><tr><th scope="col">Token</th><th scope="col">What it does</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row"><code>as</code></th><td>Cast a value to a type, or give an import a local alias.</td><td><code>val report = entry as ReviewReport</code></td></tr>
+<tr><th scope="row"><code>as?</code></th><td>Try a cast and get <code>null</code> on a mismatch.</td><td><code>val report = entry as? ReviewReport</code></td></tr>
+<tr><th scope="row"><code>break</code></th><td>Leave the nearest loop.</td><td><code>for (key in keys) { if (key == wanted) break }</code></td></tr>
+<tr><th scope="row"><code>class</code></th><td>Declare a class.</td><td><code>class ReviewReport(val title: String)</code></td></tr>
+<tr><th scope="row"><code>continue</code></th><td>Skip the rest of this loop iteration.</td><td><code>for (key in keys) { if (key.isEmpty()) continue; println(key) }</code></td></tr>
+<tr><th scope="row"><code>do</code></th><td>Start a loop whose first action happens before the condition is checked.</td><td><code>do { pending-- } while (pending &gt; 0)</code></td></tr>
+<tr><th scope="row"><code>else</code></th><td>Provide the other branch of an <code>if</code> or the fallback in a <code>when</code>.</td><td><code>if (valid) &quot;Ready&quot; else &quot;Check the key&quot;</code></td></tr>
+<tr><th scope="row"><code>false</code></th><td>Write the Boolean value for a negative answer.</td><td><code>val saved = false</code></td></tr>
+<tr><th scope="row"><code>for</code></th><td>Repeat work for the values in a collection or range.</td><td><code>for (key in keys) println(key)</code></td></tr>
+<tr><th scope="row"><code>fun</code></th><td>Declare a function.</td><td><code>fun keyLength(key: String): Int = key.length</code></td></tr>
+<tr><th scope="row"><code>if</code></th><td>Choose a branch using a condition.</td><td><code>if (key.isEmpty()) println(&quot;A key is required&quot;)</code></td></tr>
+<tr><th scope="row"><code>in</code></th><td>Check membership, introduce the collection in a <code>for</code> loop or mark a type parameter as input-only.</td><td><code>val allowed = key.length in 3..24</code></td></tr>
+<tr><th scope="row"><code>!in</code></th><td>Check that a value falls outside a range or collection.</td><td><code>if (key.length !in 3..24) println(&quot;Check the length&quot;)</code></td></tr>
+<tr><th scope="row"><code>interface</code></th><td>Describe operations that a class or object agrees to provide.</td><td><code>interface ProfileReader { fun read(): String }</code></td></tr>
+<tr><th scope="row"><code>is</code></th><td>Check the runtime type of a value.</td><td><code>if (entry is ReviewReport) println(entry.title)</code></td></tr>
+<tr><th scope="row"><code>!is</code></th><td>Check that a value does not have the given type.</td><td><code>if (entry !is ReviewReport) println(&quot;Expected a report&quot;)</code></td></tr>
+<tr><th scope="row"><code>null</code></th><td>Write the value that represents absence.</td><td><code>val savedKey: String? = null</code></td></tr>
+<tr><th scope="row"><code>object</code></th><td>Declare a single shared instance, or construct an anonymous object.</td><td><code>object DefaultReview { val title = &quot;Pending review&quot; }</code></td></tr>
+<tr><th scope="row"><code>package</code></th><td>Name the package for this source file.</td><td><code>package training.review</code></td></tr>
+<tr><th scope="row"><code>return</code></th><td>Leave a function and supply its result when required.</td><td><code>fun hasKey(key: String): Boolean { return key.isNotEmpty() }</code></td></tr>
+<tr><th scope="row"><code>super</code></th><td>Use a superclass implementation or constructor.</td><td><code>override fun label() = super.label().trim()</code></td></tr>
+<tr><th scope="row"><code>this</code></th><td>Refer to the current object or call another constructor in the same class.</td><td><code>fun String.reviewLabel() = this.trim()</code></td></tr>
+<tr><th scope="row"><code>throw</code></th><td>Signal an error by throwing an exception.</td><td><code>throw IllegalArgumentException(&quot;Workspace key is empty&quot;)</code></td></tr>
+<tr><th scope="row"><code>true</code></th><td>Write the Boolean value for a positive answer.</td><td><code>val previewReady = true</code></td></tr>
+<tr><th scope="row"><code>try</code></th><td>Start a block in which exceptions can be handled.</td><td><code>val report = try { loadReport() } catch (error: java.io.IOException) { null }</code></td></tr>
+<tr><th scope="row"><code>typealias</code></th><td>Give an existing type another name.</td><td><code>typealias WorkspaceKey = String</code></td></tr>
+<tr><th scope="row"><code>typeof</code></th><td>Reserved for future use in Kotlin 2.2. There is no corresponding expression.</td><td><code>val typeof = &quot;Review&quot;</code> is rejected. Use <code>val kind = &quot;Review&quot;</code>.</td></tr>
+<tr><th scope="row"><code>val</code></th><td>Declare a local name or property that cannot be reassigned through that name.</td><td><code>val key = &quot;audit-desk&quot;</code></td></tr>
+<tr><th scope="row"><code>var</code></th><td>Declare a local name or property that can be reassigned.</td><td><code>var retryCount = 0</code></td></tr>
+<tr><th scope="row"><code>when</code></th><td>Choose among several cases.</td><td><code>val status = when (pending) { 0 -&gt; &quot;Ready&quot;; else -&gt; &quot;Waiting&quot; }</code></td></tr>
+<tr><th scope="row"><code>while</code></th><td>Repeat while a condition is true, checking the condition before each pass.</td><td><code>while (pending &gt; 0) pending--</code></td></tr>
+</tbody></table>
+<p>Kotlin allows some otherwise reserved spellings as names when you put backticks around them. Prefer an ordinary descriptive name in new code. <code>typeof</code> remains reserved in source even though Kotlin 2.2 gives it no operation.</p>
+<p><a href="05-write-a-workspace-profile.html">Previous · Write a workspace profile to a file</a> · <a href="07-kotlin-22-contextual-keywords.html">Next · Kotlin 2.2 contextual keywords</a></p>
+<p><a href="https://kotlinlang.org/docs/keyword-reference.html">Official Kotlin keyword reference</a></p>
+</article></main></body></html>

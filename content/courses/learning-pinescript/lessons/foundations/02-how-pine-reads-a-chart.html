@@ -1,0 +1,40 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/foundations/02-how-pine-reads-a-chart.html
+
+PURPOSE:
+Describe chart bars, values, series, missing values and execution before writing code.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Pine Script reads a chart | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>How Pine Script reads a chart</h1>
+<p>A chart can show what changed over time. An <strong>indicator</strong> reads chart data and displays a value or a marker. A <strong>strategy</strong> asks the platform to simulate orders. The early examples in this course only calculate and display data.</p>
+<h2 id="read-one-bar">Read one bar</h2>
+<p>A <strong>bar</strong> groups activity in an interval such as a minute or a day. Its open is the first price recorded in that interval. Its high and low are the interval's extremes. Its close is the last price recorded so far. An unfinished bar can still change. A <strong>confirmed</strong> bar has reached its closing update on the chart.</p>
+<pre><code class="language-text">Bar 1              Bar 2                 Bar 3
+closed at 102      closed at 105         last price 107
+[ confirmed ]      [ confirmed ]         [ still open ]</code></pre>
+<h2 id="know-what-your-values-mean">Know what your values mean</h2>
+<p>A <strong>variable</strong> gives a value a name. A <strong>type</strong> describes the information a value holds. A price may be a decimal number. A number of bars is a whole number. A check such as “Is this bar complete?” gives a true or false answer. A label is text.</p>
+<p>A <strong>series</strong> is the history of a value on successive bars. The previous bar's close is a different observation from the current close. Early in a chart there may be no observation at the requested distance. A missing value should stay missing in the calculation.</p>
+<h2 id="follow-the-script-through-time">Follow the script through time</h2>
+<p>Pine evaluates calculations across the chart from older bars to newer bars. An indicator can also run again when an unfinished bar updates. A <strong>function</strong> gives a calculation a name. An <strong>input</strong> lets the person using the script change a setting such as the size of a window. A <strong>condition</strong> lets a script choose a result or skip an action. A <strong>loop</strong> repeats work within one script calculation. A chart-wide history is built as the platform evaluates the script on successive bars.</p>
+<p>A series calculation can have a value while the display leaves the point hidden. This is useful if the chart should show only confirmed results.</p>
+<p><a href="01-prepare-a-local-chart-workspace.html">Previous · Prepare a local chart workspace</a> · <a href="03-review-bars-and-earlier-values.html">Next · Review bars and earlier values</a></p>
+</article></main></body></html>

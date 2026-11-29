@@ -31,8 +31,13 @@ This route uses Windows 10 or 11 on an x64 PC. An editor saves instructions as t
 
 ## Install the language tools
 
+<!-- The earlier instructions assumed the compiler was named fbc.exe. The combined Windows archive uses fbc64.exe and the separate Windows x64 package can use fbc.exe. Both paths work with the same PowerShell variable below.
 1. Follow the [FreeBASIC Windows installation guide](https://www.freebasic.net/wiki/CompilerInstalling). Choose the Windows x64 standalone distribution. Extract the whole archive into a folder you can find again. In File Explorer, locate **fbc.exe** inside that folder. Keep the other extracted directories beside it.
 2. In PowerShell type **$fbc = Read-Host "Path to fbc.exe"**. At the prompt, paste the full filename, without surrounding quotation marks, then press Enter.
+-->
+
+1. Follow the [FreeBASIC Windows installation guide](https://www.freebasic.net/wiki/CompilerInstalling) or use the [version-pinned setup](foundations/01-set-up-freebasic.md). Extract the whole archive. Use **fbc64.exe** from the combined Windows archive or **fbc.exe** from the separate x64 package. Keep the other extracted files beside it.
+2. In the terminal in Visual Studio Code, enter **$fbc = Read-Host "Full compiler path"**. Paste the full path to the compiler without surrounding quotation marks, then press Enter.
 
 ## Check the setup
 

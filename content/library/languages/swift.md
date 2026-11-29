@@ -15,6 +15,13 @@ MIT for original learning material.
 
 # Introduction to Swift
 
+## Before the first exercise
+
+Swift is a compiled programming language used to write applications and other native programs. Its types help describe values that may be present or absent.
+
+[Read the introduction to Swift](../../start/language-introductions/applications/swift.md).
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="200" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="200" }
 

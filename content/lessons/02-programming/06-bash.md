@@ -1,5 +1,12 @@
 # 6. Bash: working in a Linux terminal
 
+## Before the first exercise
+
+Bash is a shell. When you give Bash a script, Bash reads and interprets its commands.
+
+[Read the introduction to Bash scripting](../../start/language-introductions/bash.md)
+
+
 Bash is a command shell widely used on Linux and other Unix-like systems. It lets you navigate directories, start programs, connect their output and automate routine operations. Many Umicom build tools work on both Windows and Linux; the terminal commands differ even when the underlying CMake project is the same.
 
 ## Find where you are

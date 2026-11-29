@@ -17,6 +17,9 @@ MIT
 
 # Run your first Nim program
 
+New to Nim? [Read the introduction first](../../../start/language-introductions/systems/nim.md).
+
+
 [Course contents](index.md) · [Next](02-connect-values-to-c.md)
 
 ## Start here

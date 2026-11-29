@@ -1,6 +1,30 @@
 # Learning Pascal
 
+## Before the first exercise
+
+Pascal is a language for writing structured programs. A Pascal compiler translates source to a program that can run on its target.
+
+[Read the introduction to Pascal](../../../start/language-introductions/pascal.md)
+
+
+## Pascal foundations
+
+1. [Set up Free Pascal on your computer](foundations/01-set-up-free-pascal.md)
+2. [How Pascal programs are organised](foundations/02-how-pascal-programs-are-organised.md)
+3. [Review the Pascal basics](foundations/03-review-the-pascal-basics.md)
+4. [Route a support ticket](foundations/04-route-a-support-ticket.md)
+5. [Save a ticket-routing receipt](foundations/05-save-a-ticket-routing-receipt.md)
+
+## Free Pascal keyword reference
+
+1. [Free Pascal reserved words for programs and decisions](foundations/06-reserved-words-programs-and-decisions.md)
+2. [Free Pascal reserved words for units and types](foundations/07-reserved-words-units-and-types.md)
+3. [Free Pascal contextual words and built-in names](foundations/08-contextual-words-and-built-in-names.md)
+
+<!-- Keep the earlier opening heading with the original journey material for review.
 ## Begin with one small project
+-->
+## More practice with journey times
 
 Prepare the tools for Pascal, then use the same journey to learn two things in order. Ubuntu 24.04 desktop is the setup used here.
 
@@ -53,7 +77,10 @@ Umicom Foundation
 LICENCE:
 MIT
 -->
+<!-- The second title repeated the heading above. The earlier heading is retained for review.
 # Learning Pascal
+-->
+<span id="learning-pascal_1"></span>
 
 ## About this course
 Write, compile and check Pascal console programs using values, decisions, functions and loops.

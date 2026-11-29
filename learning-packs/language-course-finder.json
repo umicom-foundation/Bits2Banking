@@ -5,7 +5,7 @@
   "title": "Programming languages and the alphabetical course finder",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 5,
+  "revision": 19,
   "compatibility": {
     "minimum": [
       0,
@@ -19,6 +19,14 @@
     ]
   },
   "resources": [
+    {
+      "id": "resource-1b14eee8efbe6f2c69c94eea",
+      "title": "How programming languages work",
+      "topic": "core-language-foundations",
+      "path": "content/start/language-introductions/index.md",
+      "kind": "guide",
+      "sha256": "c66ffb641ecf546e4990076be4e4ffc54ae3290098f4f361634d62b4f4a40fef"
+    },
     {
       "id": "resource-ee4b625533fd740a1dd4536e",
       "title": "Browse programming languages",
@@ -252,12 +260,20 @@
       "sha256": "7497fb40af46266a2eb28f0d9fb3e2e001848cbb2432951cf57d896a00e9dc26"
     },
     {
+      "id": "resource-28994c3831d988b6460098af",
+      "title": "Application languages and rules",
+      "topic": "application-language-foundations",
+      "path": "content/start/language-introductions/applications/index.md",
+      "kind": "guide",
+      "sha256": "5783356f980d140ef6f3516ab54d9137a666a59d8d134e583b7501fa23374d14"
+    },
+    {
       "id": "resource-374c85c872bcd552f52d7f19",
       "title": "ABAP — language course",
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-abap.html",
       "kind": "lesson",
-      "sha256": "772d62729d25b26cc3aac1a9cf2756e3500e6414b9d385b6cfd63b69b858ea7a"
+      "sha256": "5267d14b68b8445d73d764733eee0f4e097ed94d45af45cf1139b2f7bff73eef"
     },
     {
       "id": "resource-0d508d05f23333f04c385e0e",
@@ -268,12 +284,20 @@
       "sha256": "d0ea34f650f8eca7ab120ce0895f2be5a7753a3aca6f7b825859e53f2b5a2f1a"
     },
     {
+      "id": "resource-d4cd376455e88de3216f7211",
+      "title": "Systems languages and runtimes",
+      "topic": "systems-language-foundations",
+      "path": "content/start/language-introductions/systems/index.md",
+      "kind": "guide",
+      "sha256": "a68e32f093d73505e09c6098ae38d91274a3ecf5315868e568360ae247aa9629"
+    },
+    {
       "id": "resource-f6e783e8a3160ef5fb5a0028",
       "title": "Ada — language course",
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-ada.html",
       "kind": "lesson",
-      "sha256": "d05013b500956aa84ca1a5e1f6e05daba41544a44ffb93fa21b91faa6044e8a9"
+      "sha256": "165a7683b03eef7564d2a8420080111a8a07978e4b8e838916bcfc26d9553fb9"
     },
     {
       "id": "resource-e30dd0f5972b4860d17caa54",
@@ -308,12 +332,20 @@
       "sha256": "468ec601a7445c9651bcd3d12170c6f43deb6a62375b799e7bc3749dff68175d"
     },
     {
+      "id": "resource-bbe7b48263b7f005157e5e88",
+      "title": "Arrays, graphics and parallel computing",
+      "topic": "numerical-graphics-foundations",
+      "path": "content/start/language-introductions/numerical/index.md",
+      "kind": "guide",
+      "sha256": "1b072a555a56cf231d9a8319c24ee3f8dc4b1f95e6147d1e3c6b4077bd28b2c3"
+    },
+    {
       "id": "resource-c2221830dcaedd589d94885f",
       "title": "APL — language course",
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-apl.html",
       "kind": "lesson",
-      "sha256": "1254f9ec6beeedb6bbe8997e4ffc3067757f5fb2ed57cbd0c34f57296ecb4aee"
+      "sha256": "8ec61c0182b7b61d4b36bd85c6fbc60178bda07838408bc1bbc16b811654a420"
     },
     {
       "id": "resource-323fce62a36a53e521cfc99f",
@@ -321,7 +353,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-assembly-language.html",
       "kind": "lesson",
-      "sha256": "cd52f08de2cf5117805e80dd6d4c89e9f9bdc44c1f33522fff1c1a40e6e0febc"
+      "sha256": "06895f1c5aa2f87811ab09c5982f7b75c58767726dfbe9c9032b5b5225b908ac"
     },
     {
       "id": "resource-fab4f9de405ee7bbd8fa2a65",
@@ -340,12 +372,20 @@
       "sha256": "f91e55cc531af9ca3651c10ce408a520673818cbfd91c38a0179ca927b7ead70"
     },
     {
+      "id": "resource-9699afbf85f530d7ce8a67df",
+      "title": "Shells and text processing",
+      "topic": "shell-text-foundations",
+      "path": "content/start/language-introductions/shell-text/index.md",
+      "kind": "guide",
+      "sha256": "569690ccf8ca92b15a24f0d4cb8f65146e43b427d1350a7d22ccc9725d003ebe"
+    },
+    {
       "id": "resource-9940e63e361705bb08a7fbb2",
       "title": "AWK — language course",
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-awk.html",
       "kind": "lesson",
-      "sha256": "e62a9a8162a1e4f03191879ebbb66e3f85269e90bb497efd9e0dd7c3db3be6be"
+      "sha256": "22d2385e5e9cba43a6ad9f44128e1215f7ecda62bca13563ad0d33b48a09dc26"
     },
     {
       "id": "resource-e36852cb296b837b2e116bc7",
@@ -353,7 +393,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-bash.html",
       "kind": "lesson",
-      "sha256": "c8c154884809fea8ccfbd7d1c0ad6f87e5a356f3fb94463f332791616d5da167"
+      "sha256": "a3e88d0d33ec968b7f51472c16f67e73814861e88195110a9fca855bdb1d2b39"
     },
     {
       "id": "resource-390c02eef1436748cd06afcf",
@@ -377,7 +417,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-bqn.html",
       "kind": "lesson",
-      "sha256": "3a440de722e0589856bbe97c916b94f6fba75a318605bbb3e5cbecf199aa0832"
+      "sha256": "cd3611c07aa4c219c8cf8c4059bad1131fb6317a45903341be9ed65770ef6e70"
     },
     {
       "id": "resource-da9dcefac1cd1f996122a4c6",
@@ -393,7 +433,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-c-cforall.html",
       "kind": "lesson",
-      "sha256": "2be3fcd79b555ddf44c8985262dba8180ede6f848048f9dd2082ae298ecbce45"
+      "sha256": "86dc169d4a67234ce8ea93d7c17c1ef4ddc81d6c90cf6a4f12ca1f8eb08dd44f"
     },
     {
       "id": "resource-bc07d6b0db9fec83f5808a40",
@@ -401,7 +441,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-c.html",
       "kind": "lesson",
-      "sha256": "e85944e12d85c5cd4123790d5787d6e9e70f51aaf633f3e5b42a562ea5d03fcb"
+      "sha256": "7e020e8e1fdfdcdc7e7e950ad411b2aef9dede236c4feb110f36c0cc6b0c645f"
     },
     {
       "id": "resource-1bafd3d66cf5b1b640dcd449",
@@ -409,7 +449,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-c3.html",
       "kind": "lesson",
-      "sha256": "cb7395d938c9e417763f1da56aa8c8a95635d107f194be6ee17a09fe1e242aef"
+      "sha256": "e7a98feeea70af8c9e9b8b3999b186abdc52c561b0e8dab0b8bf33a08cc380ea"
     },
     {
       "id": "resource-ac89eb00cf66556662261569",
@@ -425,7 +465,15 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-chapel.html",
       "kind": "lesson",
-      "sha256": "8f77736a78d4c4b056ab9f25fbd79578a95763a73f8e150db7d23334eeb1d51f"
+      "sha256": "71aefb448bfb823df45047620a0fa16739d8bb2e9dcc637200b55df1c095e71c"
+    },
+    {
+      "id": "resource-cdbf719196613c5990288f95",
+      "title": "Functional programming and Lisp",
+      "topic": "functional-language-foundations",
+      "path": "content/start/language-introductions/functional/index.md",
+      "kind": "guide",
+      "sha256": "8b45e1d29d6f604d2b14731518827b0dd87360d485df422c2b4eecd345522a44"
     },
     {
       "id": "resource-b985863b382b0ef66c628fc3",
@@ -433,7 +481,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-clojure.html",
       "kind": "lesson",
-      "sha256": "d109119f9a2a9302ee7dc6f964892d7f6de95273f9f2260e1b7bc149a15d62d1"
+      "sha256": "330a385b26303e8f5cecee5e4fd127c6cea9fa4d97390f04f75d4c4e8f2f88a0"
     },
     {
       "id": "resource-9a4e16b93a3ae466f106ca2c",
@@ -441,7 +489,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-clojurescript.html",
       "kind": "lesson",
-      "sha256": "0d2b0caa41ddb2eb441eb2a2410dabc43ebc992b01029b5f509ae43c8f216070"
+      "sha256": "06e7d1bfd66c97a8a8d7f24f01f96c27ef4f643268f29ec556ae4bf673cb3239"
     },
     {
       "id": "resource-1fd217a12657e5d62bf0cdc8",
@@ -449,7 +497,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-cobol.html",
       "kind": "lesson",
-      "sha256": "85dacfdfde3b745728ba3b3b5d494c7f6b3b7f33b81450b8ce6b4afb58729d1a"
+      "sha256": "8aa35fbbbb0fec54ba762a4ed1022bc9189be419ecb4bbbdf648fe803bb5818b"
     },
     {
       "id": "resource-d1ff9203d0fc164921a7e720",
@@ -473,7 +521,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-common-lisp.html",
       "kind": "lesson",
-      "sha256": "ddb7bdf18c7087e92042b1d64c0b315266db3bce296a8da745fea7de2db82835"
+      "sha256": "13a65bb993da5f438aba33771e4d3ae7756fe6b728c66e1739e66446b5d66b9a"
     },
     {
       "id": "resource-36fc43f916d5a4efdc6c89f8",
@@ -481,7 +529,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-cpp.html",
       "kind": "lesson",
-      "sha256": "b89947fca38408249a1d023db093caba417e813664f899a2636393bf6ce15c26"
+      "sha256": "1aed39984da7d4d3d966f3835676d42e74b87c82655f65692219203effe5e40c"
     },
     {
       "id": "resource-90fdf715dd7e0d3a36b74c5a",
@@ -497,7 +545,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-csharp.html",
       "kind": "lesson",
-      "sha256": "34ebf923b0a4aee11e0b85f7094f708f8449f6b0b2e7e878846017bb46f74f8a"
+      "sha256": "340da639a0b08b5c94b21d445e037289d81abc3bff8af43366f250fe0918695c"
     },
     {
       "id": "resource-f7f80028faff1cfbd63fe460",
@@ -505,7 +553,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-cuda-cpp.html",
       "kind": "lesson",
-      "sha256": "558cd5a565a3b24c00a751f822bc30108bd9d17f6883806717837963b7228163"
+      "sha256": "5123c858bbd63bbd35a9f1f8ff35af471b3ac5df40824e7b2acec97e21ff7305"
     },
     {
       "id": "resource-b6a935d8c3c017b4b6ae94a6",
@@ -513,7 +561,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-cyclone.html",
       "kind": "lesson",
-      "sha256": "5ae3e3db8ca97130678441614a565a4357d86195de6e1e89f843c7b120f07bfb"
+      "sha256": "1782ebaf2a4fc583eb2723f2cb0137e5577e13b17be562bf3fe222cfe97b9c72"
     },
     {
       "id": "resource-5e1d845cd396d1b6273db7f2",
@@ -529,7 +577,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-d.html",
       "kind": "lesson",
-      "sha256": "5ec422188f473c45e4dd05962140d00f1c5541a0684e9294fbbad0ee6a6dd7a3"
+      "sha256": "f5fb2235c4c21138302cfaaf553159b6942c752c3bbf0da124b2c20fde4a7dfd"
     },
     {
       "id": "resource-17eb25fd025b67f6ae7eea59",
@@ -537,7 +585,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-dart.html",
       "kind": "lesson",
-      "sha256": "a417aef6d7468e135cd0607397abd09145cf0edc8af0dcee8e8d72ea26a785da"
+      "sha256": "e62a42fe1a1157ea5203b45812c375ed20713f2f299d378177a4702b6bec5b17"
     },
     {
       "id": "resource-71c8281382501a7ce3aea0b4",
@@ -545,7 +593,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-datalog.html",
       "kind": "lesson",
-      "sha256": "1248f48615897c3407528875ff7792d2f79a4eb7f97300c93d3a65c0d3efb7da"
+      "sha256": "ec72d918a97e5d0c62a7592da24c7dcc1b883a89624707432f7715f9b0ab320f"
     },
     {
       "id": "resource-b9560808224843731cea0267",
@@ -569,7 +617,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-eiffel.html",
       "kind": "lesson",
-      "sha256": "5f1c90a35e7e8291a948c7ef7c9ab37d9884c1e2d3dbcb8a319d3508c13e22ac"
+      "sha256": "2925f9ea9afad29bf214ab84b533c1e48406fd80abce080aae7a22bb94a59347"
     },
     {
       "id": "resource-773bbced53d3ff31d64285f0",
@@ -577,7 +625,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-elixir.html",
       "kind": "lesson",
-      "sha256": "8854ba2700820f8567e67c3bf476b40cf596af7559a7d831ebcc7fba040e6641"
+      "sha256": "2ee51d8ff87e9c48a3b547dc54f8e7fa08e4d009d54113a598d969bedd3496b5"
     },
     {
       "id": "resource-765fb54af18cfd964377946a",
@@ -585,7 +633,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-elm.html",
       "kind": "lesson",
-      "sha256": "523f57af24fef87fc2deffe0ccd6d44dca480f4a17ed4df0c423330f70e97f2b"
+      "sha256": "56bb66d3f9b38dfa8aeb94953a8b0a791980c343422337dd7e770b4318379176"
     },
     {
       "id": "resource-3ff6e642dd146ecac123299c",
@@ -601,7 +649,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-erlang.html",
       "kind": "lesson",
-      "sha256": "9ed5d65d5ec7e57dcd41f692d9e4a7e05905f64243402ca2f6a8ad1af30dac51"
+      "sha256": "87bd8e072349b23d39173136cc5418430b5de7cf03d46ad6989fc656ed945f05"
     },
     {
       "id": "resource-d620dff6282788470c5b1ddf",
@@ -609,7 +657,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-faust.html",
       "kind": "lesson",
-      "sha256": "75089ec4f14272eea1f538110e72ad770e34960700b5684f1aa31caf8c3fa6a8"
+      "sha256": "6ed7e04ada5cbc5f862c38f6a1aec3a2c245266074d2d33f2c9f8839f87a6495"
     },
     {
       "id": "resource-4132d02b24cd88997ea996d9",
@@ -617,7 +665,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-fennel.html",
       "kind": "lesson",
-      "sha256": "f6c449d8f9af8aeaaea74c6f86fa3b90d25021a470d262c4586e2839197da082"
+      "sha256": "a6322e6ef62c866c05e64afccbd08a4959c5e3a03fc8f0e68f0b13bbf1a27ec0"
     },
     {
       "id": "resource-d01815eb0d0fddb7952a3a9e",
@@ -625,7 +673,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-fish.html",
       "kind": "lesson",
-      "sha256": "45a17756ddbc464d0e45c869904f8ab5ae5cd1e5c7eae395f36eae546adb0124"
+      "sha256": "9e22318f0741de7b6e31e6e5c911ac612f841edc05e9b514297d6d56dfbcee62"
     },
     {
       "id": "resource-2b154c9a37dbe3bde9e534b2",
@@ -633,7 +681,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-forth.html",
       "kind": "lesson",
-      "sha256": "eb0eeaf1c2a732791f9952a0357332db1a3b6423916ace801633cf5e6b87d067"
+      "sha256": "d62e2620d3d269cbf567305007fe9450a278d7a486705a9876f61a48ea5031db"
     },
     {
       "id": "resource-a7293b15d09e26a06dcdaf13",
@@ -641,7 +689,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-fortran.html",
       "kind": "lesson",
-      "sha256": "73122bbe63e3e03222a8f8c8cf9a2a05f9c55d67b846f492d86220f032ac1330"
+      "sha256": "f30870a796c72bf0bdb374deb84a246f9ea03c94e20daf20de1f7f2da633bd58"
     },
     {
       "id": "resource-e65d224f0ca6a8bbfd868f2f",
@@ -649,7 +697,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-fsharp.html",
       "kind": "lesson",
-      "sha256": "1ed1dced246ff910d9c65566257f3792a1264acf66f42b38fba650c10becb801"
+      "sha256": "7c4170dd882ccf59aa52de17fe26187923fc206176b2cbcfc1239d0232abea43"
     },
     {
       "id": "resource-ba25ecb2199f481a0499fa27",
@@ -657,7 +705,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-futhark.html",
       "kind": "lesson",
-      "sha256": "2b0dd0748d77f289060c799603b4ee1cd747da43b0f9f5d9bafeef77db466b48"
+      "sha256": "2f0b17bb9e53dd3c4806f382c25637db791654414c526d1776c1bc7ab510ef25"
     },
     {
       "id": "resource-f4d1e877667bf3ca3c315cda",
@@ -665,7 +713,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-gambas.html",
       "kind": "lesson",
-      "sha256": "af882c4e953d93ca5f503317b8808d8d7f2554e595df89572ecad49d964c618a"
+      "sha256": "b375b7cdf999f507f8c3959517d07534b1bc72d7de06a0ea9138f6f3fd2e2861"
     },
     {
       "id": "resource-7ded8ff61bc3f11933a51ea0",
@@ -689,7 +737,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-gleam.html",
       "kind": "lesson",
-      "sha256": "bbd9070f4b6d6ab7cb0839dff54aef37a7f2d9e7412d6f3e1aaf7eea5b21fbd6"
+      "sha256": "d0123ac5e5f3e09fe122f38fddc552037e6c42636ec9478540afd3850f87ba11"
     },
     {
       "id": "resource-06c64c8fc5a40568844c6396",
@@ -697,7 +745,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-glsl.html",
       "kind": "lesson",
-      "sha256": "d280c843ca3fd0e1999314f8688d751b3005000f0002b381b7752d58bb2757c9"
+      "sha256": "81b4449e4dd957bda160272f72c5ec6206770dc27ef16fcf507f105cef6841cf"
     },
     {
       "id": "resource-921f05bf0117d771000df564",
@@ -705,7 +753,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-go.html",
       "kind": "lesson",
-      "sha256": "2bb3071cd84a6b1d2d6e61e5328778c9a79782be102b938680d448829d5abd40"
+      "sha256": "cc82e1cfecb4656507ef95a20094159e06524823efb824a766afa2899872172c"
     },
     {
       "id": "resource-649a17a1a9ebc26e6336130d",
@@ -713,7 +761,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-groovy.html",
       "kind": "lesson",
-      "sha256": "453e2e9db21dfe5e5eee816b06b3ad5541ffb621aa2898220347bf2780d0d8f0"
+      "sha256": "d5d5cb51b4e37c3af8315e4b0b9421b1f7a7f65624681c26fd941115b53543f7"
     },
     {
       "id": "resource-e4510806dba9e36d70d2ce0d",
@@ -729,7 +777,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-haskell.html",
       "kind": "lesson",
-      "sha256": "69beabc3114ee5464898c35ede314ead01e38bbadf09a0de32b37d3b7b9b3a56"
+      "sha256": "8e4ec98a525d838d054fa9230f3843d87ec6e278deeb1a049353f366f283a2c1"
     },
     {
       "id": "resource-f7a42741b5d6ed0033c244f6",
@@ -737,7 +785,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-haxe.html",
       "kind": "lesson",
-      "sha256": "0ce0a62928564e708bad38e499db11644752c47fcff79ec4c014a5917a8a0c3f"
+      "sha256": "400625e6a847feb748a99189599823894a1a64b0393b0297688895ae047ce71c"
     },
     {
       "id": "resource-6add30ccd98892f3f825307e",
@@ -745,7 +793,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-hlsl.html",
       "kind": "lesson",
-      "sha256": "6513a4eb29ab4df21aaff371fdcfe08d08ef03ea0a256ad4dc5bbd130c0de0c3"
+      "sha256": "7b1312317903e06e529fa727083d8bc9950aed25fe34a6097811c9f19fc9f22f"
     },
     {
       "id": "resource-f1d27ce7487cad71bd74efb9",
@@ -785,7 +833,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-ispc.html",
       "kind": "lesson",
-      "sha256": "5fb4975a8d96093cbbe969277341598409e89ff295ec693894bfe19380e96aa5"
+      "sha256": "1dd7b67971f792eefee0aa56788f8b9d8e56be4b330f50c281656ef58714a5c5"
     },
     {
       "id": "resource-beed98fe883cb0b9a9cb04bf",
@@ -793,7 +841,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-j.html",
       "kind": "lesson",
-      "sha256": "64b1917370bb0ac2ce592fcdfcb170a836f4fb81c48be41241709b174a2565ec"
+      "sha256": "283839d1b158346ec6319cce84fe5d470a5acfe7a812df7c69c14e737c72634d"
     },
     {
       "id": "resource-467b12f16c3319d3f2532fc0",
@@ -801,7 +849,15 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-java.html",
       "kind": "lesson",
-      "sha256": "93c17a7448e3406062e447fad0c4aaffb7fc3f9846ee776b6827af0b02ba649b"
+      "sha256": "9e2508a82a24376b56ec642ccd0910719afa400a117d342f94bd4f081d260255"
+    },
+    {
+      "id": "resource-7835aeaa44f6f57a86e57398",
+      "title": "Introduction to JavaScript",
+      "topic": "javascript",
+      "path": "content/start/language-introductions/web-data/javascript.md",
+      "kind": "guide",
+      "sha256": "c880c7c5d9cb317dc6b78b1ed58ccff46e1c7759bc8a7a07653c95cc8a6b4ad7"
     },
     {
       "id": "resource-db0ad3488ce6120fafcba7ba",
@@ -809,7 +865,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-javascript.html",
       "kind": "lesson",
-      "sha256": "78a55ec3f2eca4eb23886a294a3f14f0e83fba112fe4bd79d574e3bb3af93edf"
+      "sha256": "890172e7a3fd152275fe31c615299d82c6f59429491b78d6ac36107b9f6c8fd4"
     },
     {
       "id": "resource-936f58550b3bfe089a781b78",
@@ -817,7 +873,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-jq.html",
       "kind": "lesson",
-      "sha256": "7c78bb38113451ea3edb017c9fbad46e25c360687276858354e4475272421518"
+      "sha256": "8c45af69c64342b55074184a77d7ffccd87fb871283e45c89d1dcbeb27be9b32"
     },
     {
       "id": "resource-cd3c10902b19c46d44fe578f",
@@ -825,7 +881,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-julia.html",
       "kind": "lesson",
-      "sha256": "7c5b24bc1e224f7a54be594146c10f11d914d4ad09ee332f3074b61d19ed864d"
+      "sha256": "b1c03dbc56652609c695756a889d8dbc0dd5498ad6232eabf48667be4a4bee59"
     },
     {
       "id": "resource-87f7b4f8cbfa63c440d3b0eb",
@@ -833,7 +889,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-k.html",
       "kind": "lesson",
-      "sha256": "df0c699ad42d654dd349a1254e5683c0cea1bfb814e11a2b86a272fcfcea4f58"
+      "sha256": "1139dd18ff9df46b3a944225c9411236802d7154d35c296e663c75e38dd7e4c7"
     },
     {
       "id": "resource-29bba0d0bb61651e5051e4fe",
@@ -849,7 +905,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-kotlin.html",
       "kind": "lesson",
-      "sha256": "733210ddc412c1a566652bcb632d598e3851f1a7bec554efff23b43084098796"
+      "sha256": "ed0097cc486f8ab870a2abf1a69c98772b1694bf1fe9ca6501a0b841307b4321"
     },
     {
       "id": "resource-85a938d711d9111437730274",
@@ -897,7 +953,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-lua.html",
       "kind": "lesson",
-      "sha256": "1a82cda827a0beedcbdbebfd57e9b79ac331f311a19a1d1d3659ff3c9495fbe6"
+      "sha256": "9d336ceeb53db0e6c3dfe5abda610bc7ae89826f373293ca304c1a54d793e111"
     },
     {
       "id": "resource-2398259761c14a9b8a635eac",
@@ -929,7 +985,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-modula-2.html",
       "kind": "lesson",
-      "sha256": "fc9f30dc92b445fa6f39d61f6b567caaffe5e6acd4dc31a8601892262548d808"
+      "sha256": "4c88472b2b13e1a33b06df556bacf374b048722512ee9fb8f4ad0e5538ad43a9"
     },
     {
       "id": "resource-b96e71bdd0b462ac6bb7176f",
@@ -961,7 +1017,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-nim.html",
       "kind": "lesson",
-      "sha256": "4652667e111af4eadd7570364c655e2ca89ab44ec82822beed6492ef39daa748"
+      "sha256": "342115d2c183b5b6e0809356e1c609666f7ece072a29b7312affddefa3e3e7f2"
     },
     {
       "id": "resource-e14d709395009657b57e6906",
@@ -977,7 +1033,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-oberon-oberon-2.html",
       "kind": "lesson",
-      "sha256": "7611474e4300e2645f7fd4b9c454b3177cf7c222790f7bf8cd52bb7b582f7d6c"
+      "sha256": "dab394686bc3412f71e64104d1a666603c108e6faf51ee687c78198b6009f488"
     },
     {
       "id": "resource-6edebba48d1e720b453316fa",
@@ -985,7 +1041,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-objective-c.html",
       "kind": "lesson",
-      "sha256": "894b7caed48074e517a46302a5a0aec6fa1b433faac27e7db827e36d4d4511f5"
+      "sha256": "49d6ee83b74b839556a86ff14bd9e31be8be65a902f2352752d0e97b2d0d42dd"
     },
     {
       "id": "resource-4e996d23d654f1e7cc760177",
@@ -993,7 +1049,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-objective-cpp.html",
       "kind": "lesson",
-      "sha256": "3b4357effa78524fe9f9b44016a63d29108ad91427ba08ff9b39bc298575ee16"
+      "sha256": "961444bd374e71f9846a34e4eae571125a38af13efa5e26c409846185309e1fd"
     },
     {
       "id": "resource-22c1bbe5a0502e51920f773b",
@@ -1001,7 +1057,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-ocaml.html",
       "kind": "lesson",
-      "sha256": "4bc53fb5565ba5fd6f7e0f051a636f9af1a6bb8d2828a21673e99ea6f0ee25db"
+      "sha256": "1d13c8ae99fe2fa52e4ce2807f19f857283f9485967c6a878b543e3e6c865cc0"
     },
     {
       "id": "resource-7998cc7f6dd38013f00b4535",
@@ -1009,7 +1065,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-octave.html",
       "kind": "lesson",
-      "sha256": "6cd7d4e60a296bbe93f84a588913d9aaa30c4b05f4d1e69a2bfa2e0d886d2f5a"
+      "sha256": "6739c9c94416c5ad03acff9a6d8d1833b52a30c960e642380adff3463dedc07e"
     },
     {
       "id": "resource-8bba50b76dd14f0309c5e269",
@@ -1017,7 +1073,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-odin.html",
       "kind": "lesson",
-      "sha256": "281e4d77126a2ea1bed01765cebfde24d2ac44ed152ae9eaf67f4cbace2abe79"
+      "sha256": "abec61691a9213b3f08030543f52bca149f852bbd2b5a7e304a9c3db0ba18e02"
     },
     {
       "id": "resource-8fb0514dcaa847346e88e480",
@@ -1033,7 +1089,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-opencl-c.html",
       "kind": "lesson",
-      "sha256": "77f50a07404b0e0bc50b7ab240432cd3c2415fd2700d142613ac62f6db1de457"
+      "sha256": "0376f9d209d97d82fdcf769e43d63454cc69b552640c8e5efdbad401239e9e92"
     },
     {
       "id": "resource-3cafa9f895ad99f5a013ba14",
@@ -1049,7 +1105,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-pascal.html",
       "kind": "lesson",
-      "sha256": "afad9910c136a1bddf68b79b28761494137095ad4a42795ef94e3331b81721d3"
+      "sha256": "5e13750612040ef16798cb61b78906270cfb8a3b2dfc6ad0b465ac3b48e19ec6"
     },
     {
       "id": "resource-d432ffdf4e96184cbc69fbd1",
@@ -1065,7 +1121,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-perl.html",
       "kind": "lesson",
-      "sha256": "07891b02cb58c4335ced3f9847fee48bd5a35dd72994352ebe30023c743e91ee"
+      "sha256": "168fab4b96e1e97a807119685d535cda5944e780548a682897ea6e531c80dfaf"
     },
     {
       "id": "resource-5e4e18131c537ae6a2cc2de5",
@@ -1073,7 +1129,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-php.html",
       "kind": "lesson",
-      "sha256": "8b94ebaadc699104e666430c58adb75704ddd466978245902ed4e1559bc90e24"
+      "sha256": "a24e4459ea848542c7ca1a73d65a17a621928e0d7f3e43fc9e990ed139ca23dc"
     },
     {
       "id": "resource-367c139b934ff098f76151a8",
@@ -1105,7 +1161,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-postscript.html",
       "kind": "lesson",
-      "sha256": "c3919f7506752b1faffe52b99689bcecdaf7d20ae6b6b4bbe0f4d7628b1c9ad4"
+      "sha256": "6636c8bc5bdba961b39048552ca7971608849bf7706217d7d869521b010a8d24"
     },
     {
       "id": "resource-aa3810c2dd65b2ffd5590675",
@@ -1113,7 +1169,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-powershell.html",
       "kind": "lesson",
-      "sha256": "6f5fca8964f964a526717e2d1499c83080818225346698f65e68489708fdb89b"
+      "sha256": "bc616607d2b776d10e964f6de30249e6118b19cc1540fd9a7eefbf1b4566b16c"
     },
     {
       "id": "resource-702716a373948a6f404ec05b",
@@ -1121,7 +1177,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-processing-java-mode.html",
       "kind": "lesson",
-      "sha256": "fd39249a7e3f7ee29e5c550cb6d1ac075677782868d85b0f2a0efbba135e23ff"
+      "sha256": "dda35d7b527b89519b1232742a6273e92c5e84f4b339c109de0c3b214db8e15c"
     },
     {
       "id": "resource-7b2bd7729770412fbebab588",
@@ -1129,7 +1185,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-prolog.html",
       "kind": "lesson",
-      "sha256": "dccdca0f279d3ded9705e1abf0a7db7c398b40ecbfea6bd3425b5ab2e6fba3b9"
+      "sha256": "b1f598a2b4ec8e7f02613bd4c8c5946791ada3991f412e481bcde322c594e220"
     },
     {
       "id": "resource-173a72a1093fc9b9c4c0336e",
@@ -1137,7 +1193,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-purescript.html",
       "kind": "lesson",
-      "sha256": "3eef4be3399cb8c38e0cb475436d1c3fa25329a2a99563eee06dc73c47fe4da9"
+      "sha256": "e6c1087680c1de94ea61db8d384e1a922abf4e942af3ec8c7b30bdeb0eefdbee"
     },
     {
       "id": "resource-66c52148ae1fafd65a8a62b5",
@@ -1145,7 +1201,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-python.html",
       "kind": "lesson",
-      "sha256": "581c785020205b27e1ed745a66b944e7b29ae40b25193bcfe4b777c0830d3c0f"
+      "sha256": "4350db3c4ac664a69a13736af7718b0fc43dfa6f08cdef0ec64221892480fa11"
     },
     {
       "id": "resource-b4f3267d4d2289fede0fc680",
@@ -1153,7 +1209,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-r.html",
       "kind": "lesson",
-      "sha256": "b9ab625c03be8939f9efca9941b9c5302663f7b15e8cade517fcf7ffe58b05f7"
+      "sha256": "9f86cfb660a882ad7be24a4bdbc50ccf1982afd80c6ba47b27385df11ae92214"
     },
     {
       "id": "resource-7ac1f51dbc1f379fa471fbfa",
@@ -1161,7 +1217,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-racket.html",
       "kind": "lesson",
-      "sha256": "d94d6ac38aa7d35a2312d371323f4ab4011c3c8821be2534154a5b841c78ce41"
+      "sha256": "0f86bf984aabb112354619ebd3a10a73018055148327dd85d7b3a3cde21e0189"
     },
     {
       "id": "resource-08a2ec58ffd7760bfe763c8f",
@@ -1177,7 +1233,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-raku.html",
       "kind": "lesson",
-      "sha256": "dba14459daeb230a439f0abd1ec66550f895a0db7f9ec0724f6f38afd6452db1"
+      "sha256": "e4c3e528905022bd8c473b6a5932bf6488a2547aa10f7c3de3b4f7b18580377b"
     },
     {
       "id": "resource-0c8e6173c22444afd7239646",
@@ -1193,7 +1249,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-rebol.html",
       "kind": "lesson",
-      "sha256": "a4e7febeb01fa8476aa8086c41f1a397567f3234e185c997bf0750c00e45abd2"
+      "sha256": "6728f8350ebf25ee68f29ede71edcaec6a2148445a372adb6fc70e83a6fe00c0"
     },
     {
       "id": "resource-f8a0f235b0d2d8ecbfe8ec1b",
@@ -1209,7 +1265,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-rexx.html",
       "kind": "lesson",
-      "sha256": "fb72a1913de1c031556a842f0d1819286ce6d910d2882ff42bc22309954e48b6"
+      "sha256": "2b4dbdf4365ec7c15bddc62718d1fddc03bc75719e6a3a212bd36d50b48d968b"
     },
     {
       "id": "resource-02389bcbe144fa976d2fd928",
@@ -1217,7 +1273,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-ruby.html",
       "kind": "lesson",
-      "sha256": "ff1f9269ec1323709bb6e5472758f2aea54420fa3e41565ef02cc9df7b886397"
+      "sha256": "b95f63f49d6ec1b6a24d4a0ecba67bc08cc906d03257cc7887f9d20b0faef36f"
     },
     {
       "id": "resource-d94da780f85c27d8b48941a1",
@@ -1225,7 +1281,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-rust.html",
       "kind": "lesson",
-      "sha256": "5b4e941013b464dee1f6fe19f54685a38f2a2df76cb4daa00f963129b8977e96"
+      "sha256": "833cfcb0455fb14fcc52fd1175b53c359d641c4b89279daf1b4a96ac592124b8"
     },
     {
       "id": "resource-d39b8b4c11e29ac12d9bf7be",
@@ -1236,12 +1292,20 @@
       "sha256": "c226fc87151b732280ab45a2c163395e5a5c2e3d3bcb45df02eea2fe9d7869ef"
     },
     {
+      "id": "resource-58545ea9e51b4fbb84d34875",
+      "title": "Introduction to Sass / SCSS",
+      "topic": "sass",
+      "path": "content/start/language-introductions/web-data/sass.md",
+      "kind": "guide",
+      "sha256": "f3b888d40210d56f5fd25eec3ef196572378927b9a402a1080e25cff21545623"
+    },
+    {
       "id": "resource-87dc7fa1a0c308d2c5d5a835",
       "title": "Sass / SCSS — language course",
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-sass-scss.html",
       "kind": "lesson",
-      "sha256": "0d79e02832d23a373fb1cdcf0c2498bc3574897b2e89473d03d6aaeb6c00230c"
+      "sha256": "0d39f6fa7c217fad4c75e53dbff3352705022d929cd9e98f79e87a47f4be1994"
     },
     {
       "id": "resource-b029dbe819964e5730118a2d",
@@ -1249,7 +1313,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-scala.html",
       "kind": "lesson",
-      "sha256": "18b46c358eeeeaf72551917409c396f6c2ec9816ea4b40e344ae90c1c9878f3b"
+      "sha256": "555b7f16ec75f82db7d29845527b3885326a789feab0739746d692666e9b97b9"
     },
     {
       "id": "resource-ebd71cd373c5bc7355ea212f",
@@ -1257,7 +1321,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-scheme.html",
       "kind": "lesson",
-      "sha256": "413ced0b09b1b2944a92fdf27dab04490dd84db2fa31bfac516bbebff16b40ab"
+      "sha256": "ca541c671956673f3519a6109d7c3232155337f529b4e56aa8c4274c4361e3ca"
     },
     {
       "id": "resource-8c6b05ddf353928555e5c56d",
@@ -1273,7 +1337,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-sed.html",
       "kind": "lesson",
-      "sha256": "093d8198753f5001ac8544b4e019c6dca8e85b206f6510ac98cae0249e198bab"
+      "sha256": "e2372acadd6559700901fc5a5e1aa2e2b2cabc9dddefe44f00d5bb84a8e858ed"
     },
     {
       "id": "resource-dbdc4af631b901306f2a0bed",
@@ -1281,7 +1345,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-simula.html",
       "kind": "lesson",
-      "sha256": "151db9da29b1e66bc50edf6a5b99f698efa5f0eec65c321206afa22063fdd700"
+      "sha256": "af570f00953326cfb0de86fe953757471b42fc8e5ceabfd055c6cf4b4575094f"
     },
     {
       "id": "resource-5013aa9c849db43e2f865cde",
@@ -1289,7 +1353,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-smalltalk.html",
       "kind": "lesson",
-      "sha256": "b5eb9917fd8c9d8d9a303aee80c9045b3b5923c8dc9138bed89435210e184562"
+      "sha256": "c5c1342fce774b1525bbbbe0ad1396429b303e0bddbb66347d202970bbae0aba"
     },
     {
       "id": "resource-8dc55a4625c7411618b0c332",
@@ -1305,7 +1369,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-sql-sqlite-dialect.html",
       "kind": "lesson",
-      "sha256": "cfc0f7a19145f665ba8068e88c3133f06f5bc9c52f9a96183705c17175ead332"
+      "sha256": "00da9478d6366570eb7d5e8d65e6b120d7e825e5b8ddcdeedb5ada135be2984d"
     },
     {
       "id": "resource-83e9aebdf3e2343e15b5289f",
@@ -1321,7 +1385,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-standard-ml.html",
       "kind": "lesson",
-      "sha256": "c75a2dac720788722f150349920a9874732a1098e7fb63fc9bd6485c3432802a"
+      "sha256": "5edd072184e30b0a4b7334702fd6a047203f6577e281fc2965c94590fca098fe"
     },
     {
       "id": "resource-6c84b5da520346f57d8dd40b",
@@ -1337,7 +1401,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-swift.html",
       "kind": "lesson",
-      "sha256": "4dbf13f06e72cfd321490177dabedf22b8f12f87c91951887122b629429a7e3f"
+      "sha256": "07633db1c02680005a42ffc9073a63ff10693617ec89fa617097743daeb8c297"
     },
     {
       "id": "resource-3dba78f91a2f435c2f9056c1",
@@ -1345,7 +1409,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-tcl.html",
       "kind": "lesson",
-      "sha256": "dd50876d00aece8440eba6baadd955ca82b6027469bd42276625cb87f16ee6f4"
+      "sha256": "08f3bc3068f77f61e1beb875a62655c14b53de5a8a3ef636ccac07c17bf8c05a"
     },
     {
       "id": "resource-39adc667eac23c81a579c991",
@@ -1361,7 +1425,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-typescript.html",
       "kind": "lesson",
-      "sha256": "acefb1320871fe8a88e41caf022b83df350201dd783e740551b4b63c6537866a"
+      "sha256": "b026a2c1a960318646f89af7f217e26f0977e9b5af07d8d7601c94857fb20d32"
     },
     {
       "id": "resource-ab6c88df7eab17855ed38b2e",
@@ -1369,7 +1433,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-umicom-c.html",
       "kind": "lesson",
-      "sha256": "9166f7a53b294a48eb99080b44debaa9d3f93b334facf603d9b3da0a3285592e"
+      "sha256": "db173aa4f7264921324199fdbe9289cb8e116a338f0b22760cadc6824a3c930e"
     },
     {
       "id": "resource-143f2025754e13b83ea55e5d",
@@ -1377,7 +1441,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-v.html",
       "kind": "lesson",
-      "sha256": "ebbf1a9116127045cf11fac348175eaef02c180602dcb9b8187f8eae6542c9e7"
+      "sha256": "7181b2989047838f68d4991a41555487bf49137ccf4f7286d79dd92ef7b74aad"
     },
     {
       "id": "resource-e628694b3260403d3af6d5ed",
@@ -1385,7 +1449,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-vala.html",
       "kind": "lesson",
-      "sha256": "2cbadda0ad2bc6869b0b0abcd29ddd94d9afd3479a407522d129b5c0e2438dca"
+      "sha256": "1ad763059a82ec705dc99d45f5e3112894d8b39f82417b1ba20fbbc2fe1de5c8"
     },
     {
       "id": "resource-722fb8243e766746dc8e6b4b",
@@ -1393,7 +1457,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-verilog.html",
       "kind": "lesson",
-      "sha256": "6471e0a33984e3799de0f90778ef6a31986fab1d5eb9bc23bf542e6b7020867e"
+      "sha256": "73d40438472dffc474157e3e69bd81f3f3ef61c1f2b65b3ff69818042664e2ce"
     },
     {
       "id": "resource-47dad5058357a9528ea92737",
@@ -1409,7 +1473,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-visual-basic-net.html",
       "kind": "lesson",
-      "sha256": "760da406d0331590cb82c4556e1a9284c09cfa4cdacbfd803bfa9ca1aad80045"
+      "sha256": "ac46d6d9e3a6060d2cba96b41a9c193f47c081081fa2da25555757dca8fe0adf"
     },
     {
       "id": "resource-4798ea321bf563d5c8eaf962",
@@ -1417,7 +1481,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-wat-webassembly-text.html",
       "kind": "lesson",
-      "sha256": "4436bc08310988e7f73d262294c78338b80e0246441f5d883e7d795ee1383e9a"
+      "sha256": "0d2f4d580169738a7a71d351fea4c4f27b4b2d32dca6283922db429191ce4570"
     },
     {
       "id": "resource-aace970a8cd304f30b76d184",
@@ -1444,12 +1508,28 @@
       "sha256": "e78ad3c3e6b534e8f71c9d4369c828abf3ae7053a41e91b4797e146caa57d6a0"
     },
     {
+      "id": "resource-b6d5e1ffd92abf72324fd076",
+      "title": "Introduction to XQuery",
+      "topic": "xquery",
+      "path": "content/start/language-introductions/web-data/xquery.md",
+      "kind": "guide",
+      "sha256": "a4c427da3fcc6a05387e9bb1d30012333e9cd5c85c576cece6f26e365907856d"
+    },
+    {
       "id": "resource-6b7d0e103e8ec151e3d4003a",
       "title": "XQuery — language course",
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-xquery.html",
       "kind": "lesson",
-      "sha256": "0d93f2cbdba4e837021d0a4d1d8a5a397f86fe533ee86b8c3c4c884ad0876237"
+      "sha256": "0c6b90f9e85ff2d0dfff75fb7619683a000b98496c7ba6e7b328be9b6775258c"
+    },
+    {
+      "id": "resource-f45e432a58a305c006e95dd1",
+      "title": "Introduction to XSLT",
+      "topic": "xslt",
+      "path": "content/start/language-introductions/web-data/xslt.md",
+      "kind": "guide",
+      "sha256": "cdb05bfd93fe65644c4eb78cb847eabf74c3f41d07961c831c03d4ca5d01e68b"
     },
     {
       "id": "resource-88d5ab4da294a36bc82e5eca",
@@ -1457,7 +1537,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-xslt.html",
       "kind": "lesson",
-      "sha256": "431f964b4558448911c9eedd72ef740be3f37a03dd03b57b78e72b2ed9360d53"
+      "sha256": "036cc1f913e2081c1c2a8e4c39593211dc40434d2000ca949e6f841176a24e1c"
     },
     {
       "id": "resource-edb3fd97bad2878f917c0e78",
@@ -1481,7 +1561,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-zig.html",
       "kind": "lesson",
-      "sha256": "7fd68d590e37a2ad21a6dd4216e57375138a5cc185972fb500b2708cc2e13803"
+      "sha256": "4c0d3b76a5eee9153cc90b5021a0203fc22427462098f05fbfc925cd90837447"
     },
     {
       "id": "resource-43e38d33078a6f27eab0809f",
@@ -1489,7 +1569,7 @@
       "topic": "language-course-finder",
       "path": "content/library/language-courses/study-zsh.html",
       "kind": "lesson",
-      "sha256": "ef1bb78bac765d7eaffd9e03ce32f6b167cddd44a6f51c490ff8493a6e4a27e4"
+      "sha256": "da05575a19a749a302aefb2403cdb55eb564f5b12694c6bd2e6d9b2e92424452"
     },
     {
       "id": "resource-d8541d27ecc422ba82483450",
@@ -1809,7 +1889,7 @@
       "topic": "typescript",
       "path": "content/library/language-courses/typescript-course.html",
       "kind": "guide",
-      "sha256": "edbf6e0c95a08bfd227da60aa34f85318a04a67a6007c639963bb1e7a976137d"
+      "sha256": "2fe221d1b8185ef43a15eec52efded6a4e4d3b54cd181d60e4d4b35bb095266f"
     },
     {
       "id": "resource-148846bd4f724957c345ad2e",

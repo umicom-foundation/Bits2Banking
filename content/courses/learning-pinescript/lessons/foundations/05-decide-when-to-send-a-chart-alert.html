@@ -1,0 +1,51 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/foundations/05-decide-when-to-send-a-chart-alert.html
+
+PURPOSE:
+Trace an alert rule based on a confirmed change using local sample data.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decide when to send a chart alert | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Decide when to send a chart alert</h1>
+<p>Suppose a market-data reviewer wants to mark large changes for inspection. The rule looks at the size of the difference from the previous bar and waits until the current bar is confirmed. Work with invented observations in your local notes.</p>
+<h2 id="separate-the-rule-from-the-message">Separate the rule from the message</h2>
+<pre><code class="language-pine">//@version=6
+indicator(&quot;Confirmed move for review&quot;)
+float limit = input.float(4.0, &quot;Review threshold&quot;, minval = 0.01)
+float previous = close[1]
+float sizeOfMove = math.abs(close - previous)
+bool review = barstate.isconfirmed and not na(previous) and sizeOfMove &gt;= limit
+
+plotshape(review, title = &quot;Review mark&quot;, style = shape.circle, location = location.top)
+if review
+    alert(&quot;Confirmed change: &quot; + str.tostring(sizeOfMove), alert.freq_once_per_bar_close)</code></pre>
+<p><code>math.abs</code> removes the sign so a rise and fall of the same size receive the same treatment. <code>review</code> controls both the mark and the message. <code>str.tostring</code> turns the number into text. The alert call requests at most one alert on the bar's closing update.</p>
+<table><thead><tr><th scope="col">Previous close</th><th scope="col">Current value</th><th scope="col">Confirmed?</th><th scope="col">Review mark?</th></tr></thead><tbody>
+<tr><th scope="row">Missing</th><td>102</td><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">102</th><td>105</td><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">105</th><td>111</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">105</th><td>109</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">109</th><td>105</td><td>Yes</td><td>Yes</td></tr>
+</tbody></table>
+<p>An alert event and a running alert are different. The script provides an event to TradingView. A running platform alert uses a saved copy of its script and settings, and sends notifications on real-time bars. Historical marks can show where the rule was true. They do not send historical notifications.</p>
+<p>Try changing the threshold to 5 in your notes. Both confirmed marks disappear. Keep the calculation and the alert delivery check separate when investigating a mismatch.</p>
+<p><a href="04-read-a-chart-input-and-its-history.html">Previous · Read a chart input and its history</a> · <a href="06-trace-a-simulated-order.html">Next · Trace a simulated order</a></p>
+<p><a href="https://www.tradingview.com/pine-script-docs/concepts/alerts/">TradingView alert behaviour</a></p>
+</article></main></body></html>

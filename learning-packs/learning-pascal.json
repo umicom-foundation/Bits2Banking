@@ -5,7 +5,7 @@
   "title": "Learning Pascal",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 6,
+  "revision": 8,
   "compatibility": {
     "minimum": [
       0,
@@ -20,12 +20,148 @@
   },
   "resources": [
     {
+      "id": "resource-c850959190a9bac5106c3474",
+      "title": "Introduction to Pascal",
+      "topic": "pascal",
+      "path": "content/start/language-introductions/pascal.md",
+      "kind": "guide",
+      "sha256": "8e06294620ceaaf4f2bdeecca1b04166ca2eae22e5e8571049d2dc516abf788b"
+    },
+    {
       "id": "resource-6d96b34fe813e5a2ee00051d",
       "title": "Learning Pascal — course guide",
       "topic": "learning-pascal",
       "path": "content/courses/learning-pascal/index.html",
       "kind": "guide",
-      "sha256": "dc4dfb5b16e6ccc8ae8a575d1519f9db7f12dc5e60bde421bb65d4e5e4e9b300"
+      "sha256": "3172972786dfa7c23945ecefe6c53e6b55374e96fed4f1fae830741ac6585fef"
+    },
+    {
+      "id": "resource-9405bcaa940d21df1e4cbc",
+      "title": "Set up Free Pascal on your computer",
+      "topic": "learning-pascal",
+      "path": "content/courses/learning-pascal/lessons/foundations/01-set-up-free-pascal.html",
+      "kind": "lesson",
+      "sha256": "8f5773766cbbda8610131a6a2c26e581ee0756fe6fb9c9ec934dd806f7440a89"
+    },
+    {
+      "id": "resource-d3a6f79e0cf3530fa7ab18",
+      "title": "Set up Free Pascal on your computer — Markdown manuscript",
+      "topic": "learning-pascal",
+      "path": "content/lessons/02-programming/learning-pascal/foundations/01-set-up-free-pascal.md",
+      "kind": "lesson",
+      "sha256": "a185662170caa36292b1cbb81c7e450184a3cf09b4e659d4d31f51fadfd4ff91"
+    },
+    {
+      "id": "resource-e7a3efc3c2aaa159769906",
+      "title": "How Pascal programs are organised",
+      "topic": "learning-pascal",
+      "path": "content/courses/learning-pascal/lessons/foundations/02-how-pascal-programs-are-organised.html",
+      "kind": "lesson",
+      "sha256": "5c8b8b04fb28ffb1dfe37f11a0409bd4602154b8904d59b27380bb4e684de3fe"
+    },
+    {
+      "id": "resource-4097a05834e81af1bb9488",
+      "title": "How Pascal programs are organised — Markdown manuscript",
+      "topic": "learning-pascal",
+      "path": "content/lessons/02-programming/learning-pascal/foundations/02-how-pascal-programs-are-organised.md",
+      "kind": "lesson",
+      "sha256": "28e32f202d62d051ec4c9048f69a7dcbc8525e8501e1df8ee0e117715ccdd23f"
+    },
+    {
+      "id": "resource-5f696ba63c038f33720e47",
+      "title": "Review the Pascal basics",
+      "topic": "learning-pascal",
+      "path": "content/courses/learning-pascal/lessons/foundations/03-review-the-pascal-basics.html",
+      "kind": "lesson",
+      "sha256": "9b6590a66df761e3bb7ffcfaace4ce0f9b0ae1a42c22f32d2a6b1ba02b9895f7"
+    },
+    {
+      "id": "resource-aac7ce9c67f0005a5d9b5f",
+      "title": "Review the Pascal basics — Markdown manuscript",
+      "topic": "learning-pascal",
+      "path": "content/lessons/02-programming/learning-pascal/foundations/03-review-the-pascal-basics.md",
+      "kind": "lesson",
+      "sha256": "2044f20a04ea0c9a898bd48caf11107cf150531163b73e1ca2e5a8a65aaf9730"
+    },
+    {
+      "id": "resource-d9b170bf8ac6c070623635",
+      "title": "Route a support ticket",
+      "topic": "learning-pascal",
+      "path": "content/courses/learning-pascal/lessons/foundations/04-route-a-support-ticket.html",
+      "kind": "lesson",
+      "sha256": "be42ad96651198fccb32302542c1e65c6516b4f5b68f2898e13b118f01732e15"
+    },
+    {
+      "id": "resource-c5f974dcad0206da59fa86",
+      "title": "Route a support ticket — Markdown manuscript",
+      "topic": "learning-pascal",
+      "path": "content/lessons/02-programming/learning-pascal/foundations/04-route-a-support-ticket.md",
+      "kind": "lesson",
+      "sha256": "d0a6dfb2eea18e889228c01135f8ddcf11fced1283d1a59cad5fc8a11358869b"
+    },
+    {
+      "id": "resource-503a4ad28053671fecc178",
+      "title": "Save a ticket-routing receipt",
+      "topic": "learning-pascal",
+      "path": "content/courses/learning-pascal/lessons/foundations/05-save-a-ticket-routing-receipt.html",
+      "kind": "lesson",
+      "sha256": "94f207788508fef593a4f53d330099327164332d2be883b24bad394a8f2c0493"
+    },
+    {
+      "id": "resource-50098e5bd66586b5e66be9",
+      "title": "Save a ticket-routing receipt — Markdown manuscript",
+      "topic": "learning-pascal",
+      "path": "content/lessons/02-programming/learning-pascal/foundations/05-save-a-ticket-routing-receipt.md",
+      "kind": "lesson",
+      "sha256": "ef8ac6d96252d72f3be3899e21487f7fcfec8ca17cd66c7f58905769674bac8a"
+    },
+    {
+      "id": "resource-9c1bcf703bab4d10ba96d2",
+      "title": "Free Pascal reserved words for programs and decisions",
+      "topic": "learning-pascal",
+      "path": "content/courses/learning-pascal/lessons/foundations/06-reserved-words-programs-and-decisions.html",
+      "kind": "lesson",
+      "sha256": "bf13de716e880f49341a3b64979ff0c557e373e5dc62ee4a50f5a96de645b0d2"
+    },
+    {
+      "id": "resource-b15cf0f4ab896776770ec5",
+      "title": "Free Pascal reserved words for programs and decisions — Markdown manuscript",
+      "topic": "learning-pascal",
+      "path": "content/lessons/02-programming/learning-pascal/foundations/06-reserved-words-programs-and-decisions.md",
+      "kind": "lesson",
+      "sha256": "477544dc26f1442dc8227df2afe406e2670b31f59d032e84dab915b0ea13f080"
+    },
+    {
+      "id": "resource-c57af14aeaed20f8b52a58",
+      "title": "Free Pascal reserved words for units and types",
+      "topic": "learning-pascal",
+      "path": "content/courses/learning-pascal/lessons/foundations/07-reserved-words-units-and-types.html",
+      "kind": "lesson",
+      "sha256": "17d7184955675235175d66b6c80e4906054a51fd87543d40cfa72fd116b537a1"
+    },
+    {
+      "id": "resource-62a5f634b0ff28075266ec",
+      "title": "Free Pascal reserved words for units and types — Markdown manuscript",
+      "topic": "learning-pascal",
+      "path": "content/lessons/02-programming/learning-pascal/foundations/07-reserved-words-units-and-types.md",
+      "kind": "lesson",
+      "sha256": "90058239f9f01efe07efdc3dbc90fe0f8ec594bde55e204b3a9bcc29ecb8803a"
+    },
+    {
+      "id": "resource-3a25552757aafe3e8c13a4",
+      "title": "Free Pascal contextual words and built-in names",
+      "topic": "learning-pascal",
+      "path": "content/courses/learning-pascal/lessons/foundations/08-contextual-words-and-built-in-names.html",
+      "kind": "lesson",
+      "sha256": "9a8319c753edf0983711d7ce8ec23a759ef9e64005177a86ec81df71663d74e6"
+    },
+    {
+      "id": "resource-f864d0b747b013272b4510",
+      "title": "Free Pascal contextual words and built-in names — Markdown manuscript",
+      "topic": "learning-pascal",
+      "path": "content/lessons/02-programming/learning-pascal/foundations/08-contextual-words-and-built-in-names.md",
+      "kind": "lesson",
+      "sha256": "627f7ecb5669433fed97def17c6bbf6b1080370d80797b4dab98d1dcee033bc8"
     },
     {
       "id": "resource-e1b7d0d44503077e45eb74d3",
@@ -33,7 +169,7 @@
       "topic": "learning-pascal",
       "path": "content/courses/learning-pascal/lessons/set-up-your-workspace.html",
       "kind": "lesson",
-      "sha256": "3104bfe7deb2f39a1651bd1009b2fb774dff656be2bfbcb7245c0a3b9dbda259"
+      "sha256": "7e046fb16766a8ee9b419c00ce1a451d7e2d253a99cc60a844a3a43388ddeadc"
     },
     {
       "id": "resource-f81cd56b1477b870823a0a65",
@@ -41,7 +177,7 @@
       "topic": "learning-pascal",
       "path": "content/lessons/02-programming/learning-pascal/set-up-your-workspace.md",
       "kind": "lesson",
-      "sha256": "12993a30aae57484fff22fd9c6afb603424b077382d8a2290c8224acd14c98b5"
+      "sha256": "80a8763820ffd9f571d3e50435eeec60b94848c164e8f734d3c34c83551141cf"
     },
     {
       "id": "resource-a638cf4de4964da7cc764886",
@@ -306,6 +442,14 @@
       "path": "content/simple-steps/practice/learning-pascal.md",
       "kind": "guide",
       "sha256": "0f817951d21c76ee415de68ccbf461ba07822ef1868f8d419bc0d73078a987f4"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058cc",
+      "title": "Windows Start search showing PowerShell choices",
+      "topic": "learning-pascal",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
     }
   ]
 }

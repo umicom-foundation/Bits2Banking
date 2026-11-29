@@ -1,0 +1,110 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-kotlin/lessons/foundations/04-read-and-check-a-workspace-profile.html
+
+PURPOSE:
+Teach terminal input, validation, exit status and output through a local profile example.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read and check a workspace profile | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read and check a workspace profile</h1>
+<p>A workspace profile gives a team a label and a short key for a set of reports. This training program uses fictional information. It shows the accepted details on the screen for review. Keep passwords and private project data out of the example.</p>
+<h2 id="create-the-source-file">Create the source file</h2>
+<ol>
+<li>
+<p>Return to the practice folder from <a href="01-set-up-kotlin.html">setup</a>. In PowerShell, run <code>notepad Profile.kt</code>. In Bash, run <code>nano Profile.kt</code>.</p>
+</li>
+<li>
+<p>Enter the code below. Save the file as <code>Profile.kt</code>. In Notepad, check that Windows has not added a <code>.txt</code> extension. In Nano, press <strong>Ctrl+O</strong>, <strong>Enter</strong>, then <strong>Ctrl+X</strong>.</p>
+<pre><code class="language-kotlin">import kotlin.system.exitProcess
+
+data class WorkspaceProfile(val name: String, val key: String)
+
+fun isValidKey(key: String): Boolean {
+    if (key.length !in 3..24) return false
+    if (key.startsWith('-') || key.endsWith('-') || &quot;--&quot; in key) return false
+    return key.all { character -&gt;
+        character in 'a'..'z' || character in '0'..'9' || character == '-'
+    }
+}
+
+fun main() {
+    println(&quot;Workspace name&quot;)
+    val enteredName = readlnOrNull()
+    if (enteredName == null) {
+        System.err.println(&quot;Input ended before the workspace name.&quot;)
+        exitProcess(1)
+    }
+    val name = enteredName.trim()
+    if (name.isEmpty()) {
+        System.err.println(&quot;Enter a workspace name.&quot;)
+        exitProcess(1)
+    }
+
+    println(&quot;Workspace key&quot;)
+    val key = readlnOrNull()
+    if (key == null) {
+        System.err.println(&quot;Input ended before the workspace key.&quot;)
+        exitProcess(1)
+    }
+    if (!isValidKey(key)) {
+        System.err.println(&quot;Use 3 to 24 lowercase letters, digits or single hyphens.&quot;)
+        exitProcess(1)
+    }
+
+    val profile = WorkspaceProfile(name, key)
+    println(&quot;Workspace ready for review&quot;)
+    println(&quot;Name: ${profile.name}&quot;)
+    println(&quot;Key: ${profile.key}&quot;)
+}</code></pre>
+<p><code>readlnOrNull</code> reads a line. It returns <code>null</code> if the input has ended. The first check handles missing input. After that check, Kotlin can use <code>enteredName</code> as a <code>String</code> and trim it. The program uses the untrimmed key so that stray spaces cause a clear error.</p>
+<p><code>isValidKey</code> first checks the length and hyphens, then uses <code>all</code> to check each character. The program keeps this rule separate from input and creates a <code>WorkspaceProfile</code> only after both fields pass. A <code>data class</code> groups the two values.</p>
+</li>
+</ol>
+<h2 id="compile-and-run-in-the-practice-folder">Compile and run in the practice folder</h2>
+<p>In PowerShell, compile with the tool you installed in the current folder.</p>
+<pre><code class="language-powershell">.\kotlinc\bin\kotlinc.bat Profile.kt -include-runtime -d profile.jar</code></pre>
+<p>In Bash, use the Bash launcher.</p>
+<pre><code class="language-bash">./kotlinc/bin/kotlinc Profile.kt -include-runtime -d profile.jar</code></pre>
+<p>The compiler should finish without errors and produce <code>profile.jar</code>. If you see a source error, fix it before running the next command. A JAR from an earlier run may still be in the folder.</p>
+<p>Run this command in either shell.</p>
+<pre><code class="language-text">java -jar profile.jar</code></pre>
+<p>Enter <code>Treasury Review</code> at the first prompt and <code>treasury-review</code> at the second. This example shows what the interaction should look like. Your typing appears below each prompt.</p>
+<pre><code class="language-text">Workspace name
+Treasury Review
+Workspace key
+treasury-review
+Workspace ready for review
+Name: Treasury Review
+Key: treasury-review</code></pre>
+<h2 id="check-the-other-outcomes">Check the other outcomes</h2>
+<table><thead><tr><th scope="col">Try this</th><th scope="col">Expected result</th></tr></thead><tbody>
+<tr><th scope="row">Enter a blank name</th><td>The program asks for a workspace name and stops.</td></tr>
+<tr><th scope="row">Enter the key <code>Treasury-Review</code></th><td>The key is rejected.</td></tr>
+<tr><th scope="row">Enter the key <code>audit--desk</code></th><td>The key is rejected.</td></tr>
+<tr><th scope="row">Enter the key <code>desk </code> with a trailing space</th><td>The key is rejected.</td></tr>
+<tr><th scope="row">Run with an empty input stream</th><td>The program reports that input ended before the workspace name.</td></tr>
+</tbody></table>
+<p>To check the last case, save a zero-byte file named <code>empty-input.txt</code> in the practice folder. In PowerShell, use the command below to pass that file to Java and check the process exit code. In Bash, use <code>java -jar profile.jar &lt; empty-input.txt</code>, then <code>echo $?</code>.</p>
+<pre><code class="language-powershell">$run = Start-Process java -ArgumentList '-jar','profile.jar' -NoNewWindow -Wait -PassThru -RedirectStandardInput .\empty-input.txt
+$run.ExitCode</code></pre>
+<p>For interactive runs, check <code>$LASTEXITCODE</code> in PowerShell or <code>echo $?</code> in Bash immediately after running the program. The successful run returns <code>0</code>. The rejected cases return <code>1</code>.</p>
+<p><a href="03-review-the-kotlin-basics.html">Previous · Review the Kotlin basics</a> · <a href="05-write-a-workspace-profile.html">Next · Write a workspace profile to a file</a></p>
+<p><a href="../03-convert-command-line-text.html">Continue with Kotlin command-line input</a> · <a href="../../../../lessons/09-treasury-tms-calypso/introduction-to-treasury-management-systems/22-use-one-native-service-from-java-and-kotlin.md">See Java and Kotlin call the same native service</a></p>
+</article></main></body></html>

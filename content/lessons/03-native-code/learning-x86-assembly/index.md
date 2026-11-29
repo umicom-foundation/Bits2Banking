@@ -2,6 +2,15 @@
 
 # Learning x86 Assembly
 
+## Before the first exercise
+
+Assembly gives names to instructions a processor can carry out. An **assembler** turns Assembly instructions into machine code.
+
+[Read the introduction to Assembly](../../../start/language-introductions/assembly.md)
+
+[Set up the tools and read registers, memory and branches](../../../start/computer-to-c/assembly-foundations/index.md) before the first exercise. After the introductory examples, [check an Umicom C bytecode signature](../../../start/computer-to-c/assembly-foundations/03-check-an-umicom-c-bytecode-signature.md).
+
+
 Trace registers and a small x86-64 function before attempting platform-specific programs.
 
 Read Introduction to Computers and C integer/function lessons. Begin with paper traces before assembling any code.

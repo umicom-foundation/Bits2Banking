@@ -1,0 +1,41 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/foundations/04-read-a-chart-input-and-its-history.html
+
+PURPOSE:
+Explain configurable history, missing values and confirmed output in Pine v6.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read a chart input and its history | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read a chart input and its history</h1>
+<p>The <a href="../01-a-chart-and-a-price-series.html">first chart example</a> calculates an average. Here you will read one earlier observation and compare it with the latest close. You can trace the result using the local data from <a href="03-review-bars-and-earlier-values.html">the review</a>.</p>
+<h2 id="read-a-number-from-the-settings">Read a number from the settings</h2>
+<pre><code class="language-pine">//@version=6
+indicator(&quot;Confirmed change from earlier close&quot;)
+int lookback = input.int(2, &quot;Bars back&quot;, minval = 1, maxval = 20)
+float earlier = close[lookback]
+float change = na(earlier) ? na : close - earlier
+float displayed = barstate.isconfirmed ? change : na
+plot(displayed, title = &quot;Confirmed change&quot;, style = plot.style_linebr)</code></pre>
+<p><code>input.int</code> supplies a whole number from the indicator settings. It starts at 2 and accepts values from 1 to 20. <code>close[lookback]</code> reads that many bars back from the current bar. The script checks for a missing observation before subtracting. The last choice leaves a gap while the current bar is open.</p>
+<h2 id="trace-the-output">Trace the output</h2>
+<p>With the default setting, the first two rows have no value. The confirmed closes 109 and 106 display changes of 7 and 1. Change the distance to 1 on paper. The three published changes become 3, 4 and −3. The opening gap now lasts one bar.</p>
+<p>The plot displays a change in the same price units as the input. A negative result describes a drop over the chosen distance. A gap describes a result that is unavailable or intentionally withheld by this display rule.</p>
+<p><a href="../02-live-bars-and-confirmed-values.html">Previous · Live bars and confirmed values</a> · <a href="05-decide-when-to-send-a-chart-alert.html">Next · Decide when to send a chart alert</a></p>
+</article></main></body></html>

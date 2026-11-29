@@ -16,18 +16,46 @@ MIT
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Making decisions with if — Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
 </head><body><a href="#main">Skip to lesson</a><header><strong>Bits2Banking · Learning C</strong></header><main id="main"><p>First programs · Lesson 4 of 7</p><h1>Making decisions with if</h1><aside aria-label="Course position"><p>First programs · Lesson 4 of 7.</p><p>Before this lesson: <a href="03-values-and-calculations.html">Variables and simple calculations</a>.</p></aside>
-<p>A program sometimes needs to choose between two actions. This lesson uses <code>if</code> to decide whether a completed-lesson count makes sense before subtracting it.</p><h2>1. State the rule in ordinary words</h2><p>If a plan contains five lessons, a count of two completed lessons makes sense. A count of seven does not fit that plan. A negative completed count does not make sense either. We want to accept counts from zero up to the total, including both ends.</p><pre>completed:  -1   0   1   2   3   4   5   6
-valid?       no  yes yes yes yes yes yes  no</pre><p><strong>Validation</strong> means checking that information follows a rule before using it. It does not mean guessing what an incorrect value was meant to be.</p><h2>2. Read a comparison</h2><pre><code>completed &gt; total</code></pre><p><code>&gt;</code> asks whether the left value is greater than the right value. The result is either true or false. With completed 7 and total 5 it is true. With completed 2 and total 5 it is false. Other comparisons include <code>&lt;</code> (less than), <code>==</code> (equal) and <code>!=</code> (not equal). The two equals signs compare values; one equals sign assigns a value.</p><h2>3. Choose an action</h2><pre><code>if (completed &gt; total) {
+<p>A program sometimes needs to choose between two actions. This lesson uses <code>if</code> to decide whether a completed-lesson count makes sense before subtracting it.</p><h2>1. State the rule in ordinary words</h2><!-- The walkthrough now uses the complete lab’s count limit and rejection message.
+<p>If a plan contains five lessons, a count of two completed lessons makes sense. A count of seven does not fit that plan. A negative completed count does not make sense either. We want to accept counts from zero up to the total, including both ends.</p>
+-->
+<p>A plan can contain from 0 to 1,000 lessons. The completed count can be any number from 0 to the total. For a plan of five lessons, two completed lessons is valid and seven is out of range.</p><pre>completed:  -1   0   1   2   3   4   5   6
+valid?       no  yes yes yes yes yes yes  no</pre><p><strong>Validation</strong> means checking that information follows a rule before using it. It does not mean guessing what an incorrect value was meant to be.</p><h2>2. Read a comparison</h2><pre><code>completed &gt; total</code></pre><p><code>&gt;</code> asks whether the left value is greater than the right value. The result is either true or false. With completed 7 and total 5 it is true. With completed 2 and total 5 it is false. Other comparisons include <code>&lt;</code> (less than), <code>==</code> (equal) and <code>!=</code> (not equal). The two equals signs compare values; one equals sign assigns a value.</p><h2>3. Choose an action</h2><!-- The walkthrough now uses the complete lab’s count limit and rejection message.
+<pre><code>if (completed &gt; total) {
     puts("The completed count is too large.");
 } else {
     int remaining = total - completed;
     printf("Remaining: %d\n", remaining);
-}</code></pre><p>The expression in parentheses after <code>if</code> is the <strong>condition</strong>. If it is true, run the first block between braces. Otherwise, <code>else</code> selects the second block. Only one of those blocks runs for this decision.</p><h2>4. Check all invalid counts</h2><pre><code>if (total &lt; 0 || completed &lt; 0 || completed &gt; total) {
+}</code></pre>
+-->
+<pre><code>if (completed &gt; total) {
+    puts("Counts do not fit the rule.");
+} else {
+    int remaining = total - completed;
+    printf("Remaining: %d\n", remaining);
+}</code></pre><p>The expression in parentheses after <code>if</code> is the <strong>condition</strong>. If it is true, run the first block between braces. Otherwise, <code>else</code> selects the second block. Only one of those blocks runs for this decision.</p><h2>4. Check all invalid counts</h2><!-- The walkthrough now uses the complete lab’s count limit and rejection message.
+<pre><code>if (total &lt; 0 || completed &lt; 0 || completed &gt; total) {
     puts("Please check the counts.");
 } else {
     int remaining = total - completed;
     printf("Remaining: %d\n", remaining);
-}</code></pre><p><code>||</code> means “or”. The condition is true when any of the three comparisons is true. Read it aloud: “total is negative, or completed is negative, or completed is greater than total”. We subtract only after all those problems have been ruled out. For nonnegative <code>int</code> values with completed no greater than total, the subtraction also stays within the range of <code>int</code>.</p><h2>5. Work through examples</h2><table><tr><th>Total</th><th>Completed</th><th>Action</th></tr><tr><td>5</td><td>2</td><td>Display Remaining: 3</td></tr><tr><td>5</td><td>5</td><td>Display Remaining: 0</td></tr><tr><td>5</td><td>7</td><td>Display Please check the counts.</td></tr><tr><td>5</td><td>-1</td><td>Display Please check the counts.</td></tr></table><h2>Try it</h2><p>Predict the result for total 0 and completed 0. Then predict total -2 and completed 0.</p><h3>Answer</h3><p>Zero and zero is valid and gives zero remaining. A negative total fails the first comparison, so the program asks you to check the counts.</p><h2>Where Umicom uses this idea</h2><p>The Bits2Banking file <code>labs/native/first-c-programs/decisions.c</code> introduces checks before calculation. Framework applies the same principle when checking a requested file position or the size of an input. You do not need those larger implementations yet: being able to trace this decision is the objective of this lesson.</p><section><h2>Complete laboratory source</h2><p>The short example introduces the instructions. Expand this file to compare the complete source, including its purpose and licence comment, with your local laboratory.</p><details><summary>labs/native/first-c-programs/decisions.c</summary><pre><code>/*-----------------------------------------------------------------------------
+}</code></pre>
+-->
+<pre><code>if (total &lt; 0 || total &gt; 1000 || completed &lt; 0 || completed &gt; total) {
+    puts("Counts do not fit the rule.");
+} else {
+    int remaining = total - completed;
+    printf("Remaining: %d\n", remaining);
+}</code></pre><!-- The walkthrough now uses the complete lab’s count limit and rejection message.
+<p><code>||</code> means “or”. The condition is true when any of the three comparisons is true. Read it aloud: “total is negative, or completed is negative, or completed is greater than total”. We subtract only after all those problems have been ruled out. For nonnegative <code>int</code> values with completed no greater than total, the subtraction also stays within the range of <code>int</code>.</p>
+-->
+<p><code>||</code> means “or”. The condition is true if any check fails: the total is below 0 or above 1,000, or the completed count is below 0 or above the total. Subtract only after the checks pass.</p><h2>5. Work through examples</h2><!-- The walkthrough now uses the complete lab’s count limit and rejection message.
+<table><tr><th>Total</th><th>Completed</th><th>Action</th></tr><tr><td>5</td><td>2</td><td>Display Remaining: 3</td></tr><tr><td>5</td><td>5</td><td>Display Remaining: 0</td></tr><tr><td>5</td><td>7</td><td>Display Please check the counts.</td></tr><tr><td>5</td><td>-1</td><td>Display Please check the counts.</td></tr></table>
+-->
+<table><tr><th>Total</th><th>Completed</th><th>Action</th></tr><tr><td>5</td><td>2</td><td>Display Remaining: 3</td></tr><tr><td>5</td><td>5</td><td>Display Remaining: 0</td></tr><tr><td>5</td><td>7</td><td>Display Counts do not fit the rule.</td></tr><tr><td>5</td><td>-1</td><td>Display Counts do not fit the rule.</td></tr><tr><td>1001</td><td>0</td><td>Display Counts do not fit the rule.</td></tr></table><h2>Try it</h2><p>Predict the result for total 0 and completed 0. Then predict total -2 and completed 0.</p><h3>Answer</h3><!-- The walkthrough now uses the complete lab’s count limit and rejection message.
+<p>Zero and zero is valid and gives zero remaining. A negative total fails the first comparison, so the program asks you to check the counts.</p>
+-->
+<p>A total of 0 and a completed count of 0 prints “Remaining: 0”. A total of −2 prints “Counts do not fit the rule.”</p><h2>Where Umicom uses this idea</h2><p>The Bits2Banking file <code>labs/native/first-c-programs/decisions.c</code> introduces checks before calculation. Framework applies the same principle when checking a requested file position or the size of an input. You do not need those larger implementations yet: being able to trace this decision is the objective of this lesson.</p><section><h2>Complete laboratory source</h2><p>The short example introduces the instructions. Expand this file to compare the complete source, including its purpose and licence comment, with your local laboratory.</p><details><summary>labs/native/first-c-programs/decisions.c</summary><pre><code>/*-----------------------------------------------------------------------------
  * Bits2Banking
  * File: labs/native/first-c-programs/decisions.c
  *

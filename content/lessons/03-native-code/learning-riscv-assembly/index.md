@@ -2,9 +2,24 @@
 
 # Learning RISC-V Assembly
 
+[Start with the RV64 Linux terminal lessons](../../../start/computer-to-c/riscv64/index.md) to practise output, input, arithmetic and branches before working with Umicom system calls.
+
+## Before the first exercise
+
+Assembly gives names to instructions a processor can carry out. An **assembler** turns Assembly instructions into machine code.
+
+[Read the introduction to Assembly](../../../start/language-introductions/assembly.md)
+
+[Set up the tools and read registers, memory and branches](../../../start/computer-to-c/assembly-foundations/index.md) before the first exercise. After the introductory examples, [check an Umicom C bytecode signature](../../../start/computer-to-c/assembly-foundations/03-check-an-umicom-c-bytecode-signature.md).
+
+
 ## Begin with one small project
 
+<!-- The earlier setup description referred to a browser simulator. The current lessons use a text editor and a register table.
 Prepare the tools for RISC-V Assembly, then use the same journey to learn two things in order. A desktop or laptop with a modern browser is the setup used here.
+-->
+
+Use a local text editor and a register table to follow a journey through addition and a decision.
 
 1. [Set up your workspace](set-up-your-workspace.md)
 2. [Add two journey times](add-two-journey-times.md)

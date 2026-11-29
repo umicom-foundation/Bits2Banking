@@ -126,6 +126,164 @@ nav:
   - Get started:
       - Start here: start/index.md
       - "Learning sequence": start/learning-sequence.md
+      - "From computers to C":
+          - "Overview": start/computer-to-c/index.md
+          - "What is inside a computer?": start/computer-to-c/01-parts-of-a-computer.md
+          - "Ports, USB and networks": start/computer-to-c/02-ports-and-networks.md
+          - "Follow data through the network layers": start/computer-to-c/03-network-layers.md
+          - "Decimal, binary and hexadecimal": start/computer-to-c/04-number-systems.md
+          - "Add two binary numbers": start/computer-to-c/05-add-binary.md
+          - "Store numbers, text and addresses": start/computer-to-c/06-bits-in-memory.md
+          - "Processor families and microcontrollers": start/computer-to-c/07-processor-families.md
+          - "Follow one instruction through the processor": start/computer-to-c/08-follow-an-instruction.md
+          - "Read your first Assembly instructions": start/computer-to-c/09-first-assembly-instructions.md
+          - "Print Hello, world! in Assembly": start/computer-to-c/10-assembly-hello.md
+          - "Read and echo input in Assembly": start/computer-to-c/11-assembly-input.md
+          - "Add, compare and repeat in Assembly": start/computer-to-c/12-assembly-add-compare-loop.md
+          - "Assembly tools and first instructions":
+              - "Overview": start/computer-to-c/assembly-foundations/index.md
+              - "Set up the Assembly tools": start/computer-to-c/assembly-foundations/01-set-up-the-assembly-tools.md
+              - "Read registers, memory and branches": start/computer-to-c/assembly-foundations/02-read-registers-memory-and-branches.md
+              - "Check an Umicom C bytecode signature": start/computer-to-c/assembly-foundations/03-check-an-umicom-c-bytecode-signature.md
+          - "RISC-V Assembly in a Linux terminal":
+              - "Overview": start/computer-to-c/riscv64/index.md
+              - "Print a greeting on RV64": start/computer-to-c/riscv64/01-print-a-greeting.md
+              - "Read bytes and echo them": start/computer-to-c/riscv64/02-read-and-echo.md
+              - "Load, add and branch": start/computer-to-c/riscv64/03-load-add-and-branch.md
+              - "Read a number and check a limit": start/computer-to-c/riscv64/04-read-a-number.md
+          - "Start learning C": start/computer-to-c/13-start-learning-c.md
+          - "Follow a cash forecast in C":
+              - "Overview": start/computer-to-c/tms-cash-forecast/index.md
+              - "Work out the closing balance": start/computer-to-c/tms-cash-forecast/01-calculate-by-hand.md
+              - "Build and check the forecast report": start/computer-to-c/tms-cash-forecast/02-build-and-check-the-report.md
+          - "Count classroom supplies in C":
+              - "Overview": start/computer-to-c/classroom-stock/index.md
+              - "Name values and display a count": start/computer-to-c/classroom-stock/01-name-values-and-display-a-count.md
+              - "Read a count from the terminal": start/computer-to-c/classroom-stock/02-read-a-count.md
+              - "Choose a stock message": start/computer-to-c/classroom-stock/03-choose-a-stock-message.md
+              - "Keep records in an array": start/computer-to-c/classroom-stock/04-keep-records-in-an-array.md
+              - "Allocate space for readings": start/computer-to-c/classroom-stock/05-allocate-space-for-readings.md
+          - "Follow C into machine code": start/computer-to-c/14-c-to-machine-code.md
+      - "Language foundations":
+          - "How programming languages work": start/language-introductions/index.md
+          - "Assembly": start/language-introductions/assembly.md
+          - "Bash scripting": start/language-introductions/bash.md
+          - "Binary": start/language-introductions/binary.md
+          - "C": start/language-introductions/c.md
+          - "C++": start/language-introductions/cpp.md
+          - "COBOL": start/language-introductions/cobol.md
+          - "D": start/language-introductions/d.md
+          - "Erlang": start/language-introductions/erlang.md
+          - "Fortran": start/language-introductions/fortran.md
+          - "FreeBASIC": start/language-introductions/freebasic.md
+          - "Go": start/language-introductions/go.md
+          - "Haskell": start/language-introductions/haskell.md
+          - "Java": start/language-introductions/java.md
+          - "Kotlin": start/language-introductions/kotlin.md
+          - "Pascal": start/language-introductions/pascal.md
+          - "PHP": start/language-introductions/php.md
+          - "Pine Script": start/language-introductions/pine-script.md
+          - "PowerShell": start/language-introductions/powershell.md
+          - "Python": start/language-introductions/python.md
+          - "R": start/language-introductions/r.md
+          - "Rust": start/language-introductions/rust.md
+          - "Scala": start/language-introductions/scala.md
+          - "SQL": start/language-introductions/sql.md
+          - "TypeScript": start/language-introductions/typescript.md
+          - "Umicom C": start/language-introductions/umicom-c.md
+          - "Verilog": start/language-introductions/verilog.md
+          - "Zig": start/language-introductions/zig.md
+          - "Web pages and data files":
+              - "Overview": start/language-introductions/web-data/index.md
+              - "HTML": start/language-introductions/web-data/html.md
+              - "CSS": start/language-introductions/web-data/css.md
+              - "JavaScript": start/language-introductions/web-data/javascript.md
+              - "Sass / SCSS": start/language-introductions/web-data/sass.md
+              - "Markdown": start/language-introductions/web-data/markdown.md
+              - "JSON": start/language-introductions/web-data/json.md
+              - "TOML": start/language-introductions/web-data/toml.md
+              - "YAML": start/language-introductions/web-data/yaml.md
+          - "Systems languages and runtimes":
+              - "Overview": start/language-introductions/systems/index.md
+              - "Ada": start/language-introductions/systems/ada.md
+              - "C∀ (Cforall)": start/language-introductions/systems/cforall.md
+              - "C3": start/language-introductions/systems/c3.md
+              - "Cyclone": start/language-introductions/systems/cyclone.md
+              - "Forth": start/language-introductions/systems/forth.md
+              - "Modula-2": start/language-introductions/systems/modula-2.md
+              - "Nim": start/language-introductions/systems/nim.md
+              - "Oberon and Oberon-2": start/language-introductions/systems/oberon.md
+              - "Odin": start/language-introductions/systems/odin.md
+              - "V": start/language-introductions/systems/v.md
+              - "Vala": start/language-introductions/systems/vala.md
+              - "WebAssembly text": start/language-introductions/systems/wat.md
+          - "Functional programming and Lisp":
+              - "Overview": start/language-introductions/functional/index.md
+              - "Clojure": start/language-introductions/functional/clojure.md
+              - "ClojureScript": start/language-introductions/functional/clojurescript.md
+              - "Common Lisp": start/language-introductions/functional/common-lisp.md
+              - "Elixir": start/language-introductions/functional/elixir.md
+              - "Elm": start/language-introductions/functional/elm.md
+              - "F#": start/language-introductions/functional/fsharp.md
+              - "Fennel": start/language-introductions/functional/fennel.md
+              - "Futhark": start/language-introductions/functional/futhark.md
+              - "Gleam": start/language-introductions/functional/gleam.md
+              - "OCaml": start/language-introductions/functional/ocaml.md
+              - "PureScript": start/language-introductions/functional/purescript.md
+              - "Racket": start/language-introductions/functional/racket.md
+              - "Scheme": start/language-introductions/functional/scheme.md
+              - "Standard ML": start/language-introductions/functional/standard-ml.md
+          - "Shells and text processing":
+              - "Overview": start/language-introductions/shell-text/index.md
+              - "AWK": start/language-introductions/shell-text/awk.md
+              - "fish": start/language-introductions/shell-text/fish.md
+              - "jq": start/language-introductions/shell-text/jq.md
+              - "Lua": start/language-introductions/shell-text/lua.md
+              - "Perl": start/language-introductions/shell-text/perl.md
+              - "Raku": start/language-introductions/shell-text/raku.md
+              - "Rebol": start/language-introductions/shell-text/rebol.md
+              - "Rexx": start/language-introductions/shell-text/rexx.md
+              - "Ruby": start/language-introductions/shell-text/ruby.md
+              - "sed": start/language-introductions/shell-text/sed.md
+              - "Tcl": start/language-introductions/shell-text/tcl.md
+              - "Zsh": start/language-introductions/shell-text/zsh.md
+          - "Application languages and rules":
+              - "Overview": start/language-introductions/applications/index.md
+              - "ABAP": start/language-introductions/applications/abap.md
+              - "C#": start/language-introductions/applications/csharp.md
+              - "Dart": start/language-introductions/applications/dart.md
+              - "Datalog": start/language-introductions/applications/datalog.md
+              - "Eiffel": start/language-introductions/applications/eiffel.md
+              - "Gambas": start/language-introductions/applications/gambas.md
+              - "Groovy": start/language-introductions/applications/groovy.md
+              - "Haxe": start/language-introductions/applications/haxe.md
+              - "Objective-C": start/language-introductions/applications/objective-c.md
+              - "Objective-C++": start/language-introductions/applications/objective-cpp.md
+              - "Processing (Java mode)": start/language-introductions/applications/processing-java.md
+              - "Prolog": start/language-introductions/applications/prolog.md
+              - "Simula": start/language-introductions/applications/simula.md
+              - "Smalltalk": start/language-introductions/applications/smalltalk.md
+              - "Swift": start/language-introductions/applications/swift.md
+              - "Visual Basic .NET": start/language-introductions/applications/visual-basic-net.md
+          - "Arrays, graphics and parallel computing":
+              - "Overview": start/language-introductions/numerical/index.md
+              - "APL": start/language-introductions/numerical/apl.md
+              - "BQN": start/language-introductions/numerical/bqn.md
+              - "Chapel": start/language-introductions/numerical/chapel.md
+              - "CUDA C++": start/language-introductions/numerical/cuda-cpp.md
+              - "Faust": start/language-introductions/numerical/faust.md
+              - "GLSL": start/language-introductions/numerical/glsl.md
+              - "HLSL": start/language-introductions/numerical/hlsl.md
+              - "ISPC": start/language-introductions/numerical/ispc.md
+              - "J": start/language-introductions/numerical/j.md
+              - "Julia": start/language-introductions/numerical/julia.md
+              - "K": start/language-introductions/numerical/k.md
+              - "Octave": start/language-introductions/numerical/octave.md
+              - "OpenCL C": start/language-introductions/numerical/opencl-c.md
+              - "PostScript": start/language-introductions/numerical/postscript.md
+              - "XML": start/language-introductions/web-data/xml.md
+              - "XQuery": start/language-introductions/web-data/xquery.md
+              - "XSLT": start/language-introductions/web-data/xslt.md
       # Former navigation label retained for review. The revised title names the two exercises.
       # - "From two bits to a payment": start/first-payment-project.md
       - "Check a payment and forecast cash": start/first-payment-project.md
@@ -324,6 +482,11 @@ nav:
                   - "Present a raster in GTK4": lessons/03-native-code/graphics-from-scratch/06-present-with-gtk4.md
               - "Umicom C checked integer keywords and syntax":
                   - Overview: lessons/03-native-code/umicom-c-keyword-reference/index.md
+                  - "Before writing code":
+                      - "Set up the Umicom C tools": lessons/03-native-code/umicom-c-keyword-reference/foundations/01-set-up-the-umicom-c-tools.md
+                      - "Read an Umicom C program before writing one": lessons/03-native-code/umicom-c-keyword-reference/foundations/02-understand-the-umicom-c-profiles.md
+                      - "Print your first line in Umicom C": lessons/03-native-code/umicom-c-keyword-reference/foundations/03-print-your-first-line.md
+                      - "Check room for a boot image payload": lessons/03-native-code/umicom-c-keyword-reference/foundations/04-check-a-boot-image-payload.md
                   - "Enter the program and return a whole number": lessons/03-native-code/umicom-c-keyword-reference/01-enter-return-and-name-integers.md
                   - "Choose with if, else, true, and false": lessons/03-native-code/umicom-c-keyword-reference/02-choose-with-if-and-literals.md
                   - "Repeat, skip and stop a counted loop": lessons/03-native-code/umicom-c-keyword-reference/03-repeat-skip-and-stop.md
@@ -355,10 +518,21 @@ nav:
                   - "Read word forms of operators": lessons/03-native-code/cpp20-keyword-reference/08-alternative-operator-tokens.md
               - "Go Keywords for Beginners":
                   - Overview: lessons/03-native-code/go-keyword-reference/index.md
+                  - "Set up Go on your computer": lessons/02-programming/learning-go/foundations/01-set-up-go.md
+                  - "How a Go command works": lessons/02-programming/learning-go/foundations/02-how-go-commands-work.md
+                  - "Review the Go basics": lessons/02-programming/learning-go/foundations/03-review-the-go-basics.md
+                  - "Check a report header": lessons/02-programming/learning-go/foundations/04-check-a-report-header.md
                   - "Write a first Go program": lessons/03-native-code/go-keyword-reference/01-write-a-first-go-program.md
                   - "Choose and repeat with Go": lessons/03-native-code/go-keyword-reference/02-choose-and-repeat.md
                   - "Describe data and behaviour": lessons/03-native-code/go-keyword-reference/03-describe-data-and-behaviour.md
                   - "Pass a result between workers": lessons/03-native-code/go-keyword-reference/04-pass-a-result-between-workers.md
+              - "Learning Haskell foundations":
+                  - "Set up Haskell on your computer": lessons/02-programming/learning-haskell/foundations/01-set-up-haskell.md
+                  - "How Haskell programs are put together": lessons/02-programming/learning-haskell/foundations/02-how-haskell-programs-are-put-together.md
+                  - "Review the Haskell basics": lessons/02-programming/learning-haskell/foundations/03-review-the-haskell-basics.md
+                  - "Check a statement import count": lessons/02-programming/learning-haskell/foundations/04-check-a-statement-import-count.md
+                  - "Read counts and show the result": lessons/02-programming/learning-haskell/foundations/05-read-counts-and-show-the-result.md
+                  - "Haskell 2010 keyword index": lessons/02-programming/learning-haskell/foundations/06-haskell-2010-keywords.md
               - "Python 3.14 keyword reference":
                   - Overview: lessons/04-web/python-keyword-reference/index.md
                   - "Values and yes-or-no questions": lessons/04-web/python-keyword-reference/01-values-and-questions.md
@@ -403,6 +577,9 @@ nav:
                   - "Check the posted total": lessons/02-programming/first-csharp-statements/04-check-the-total.md
           - "Learning C":
               - Overview: lessons/learning-c/index.md
+              - "Before the first program":
+                  - "Set up the C tools": lessons/learning-c/foundations/01-set-up-the-c-tools.md
+                  - "How a C program fits together": lessons/learning-c/foundations/02-understand-c-building-blocks.md
               - "First programs":
                   - "Your first C program": lessons/learning-c/01-read-your-first-program.md
                   - "Build and run your first C program": lessons/learning-c/02-build-and-run-one-step.md
@@ -416,6 +593,10 @@ nav:
                   - "Group related values in a structure": lessons/learning-c/12-structures-and-complete-results.md
                   - "Let a function read memory you still own": lessons/learning-c/10-pointers-and-borrowing.md
                   - "Connect declarations, source files and the linker": lessons/learning-c/15-headers-objects-and-linking.md
+              - "Review and practise":
+                  - "Review the C basics": lessons/learning-c/foundations/03-review-the-c-basics.md
+                  - "Read and write a forecast note": lessons/learning-c/foundations/04-read-and-write-a-forecast-note.md
+                  - "Sketch a registration form and a login page": lessons/learning-c/foundations/05-sketch-registration-and-login.md
               - "Further study: systems programming":
                   - "Connect borrowed memory to bounded system input": lessons/learning-c/11-bounded-spans-and-rejection.md
                   - "Pass a function to separate policy from mechanism": lessons/learning-c/13-function-pointers-and-test-doubles.md
@@ -432,6 +613,10 @@ nav:
               - "Learning Java from your first program":
                   - "Course overview": lessons/03-native-code/learning-java/index.md
                   - "Quick start exercises": simple-steps/course-guides/learning-java.md
+                  - "Set up Java on your computer": lessons/03-native-code/learning-java/foundations/01-set-up-java.md
+                  - "How a Java program works": lessons/03-native-code/learning-java/foundations/02-how-java-programs-work.md
+                  - "Review the Java basics": lessons/03-native-code/learning-java/foundations/03-review-the-java-basics.md
+                  - "Preview a receipt label": lessons/03-native-code/learning-java/foundations/04-preview-a-receipt-label.md
                   - "Install the JDK and run a class": lessons/03-native-code/learning-java/11-install-the-jdk-and-run-a-class.md
                   - "Add values in a loop": lessons/03-native-code/learning-java/12-add-values-in-a-loop.md
                   - "Total an array with a method": lessons/03-native-code/learning-java/13-total-an-array-with-a-method.md
@@ -1264,9 +1449,26 @@ nav:
                   - "Understand append and repeated saves": lessons/03-native-code/learning-cpp/04-understand-append-and-repeated-save.md
                   - "Call an existing C model from C++": lessons/03-native-code/learning-cpp/05-call-a-framework-c-boundary.md
                   - "Check a language boundary with explicit cases": lessons/03-native-code/learning-cpp/06-test-a-language-boundary.md
+                  - "Set up C++ on your computer": lessons/03-native-code/learning-cpp/foundations/01-set-up-cpp.md
+                  - "How a C++ program works": lessons/03-native-code/learning-cpp/foundations/02-how-cpp-programs-work.md
+                  - "Review the C++ basics": lessons/03-native-code/learning-cpp/foundations/03-review-the-cpp-basics.md
+                  - "Preview a journal title": lessons/03-native-code/learning-cpp/foundations/04-preview-a-journal-title.md
+                  - "Read a handover file": lessons/03-native-code/learning-cpp/foundations/05-read-a-handover-file.md
                   - "Objects and a note journal": lessons/03-native-code/learning-cpp/01-objects-and-a-note-journal.md
                   - "Streams and file lifetime": lessons/03-native-code/learning-cpp/02-streams-and-file-lifetime.md
                   - "Check a file operation": lessons/03-native-code/learning-cpp/03-check-a-file-operation.md
+                  - "Set up GnuCOBOL on your computer": lessons/03-native-code/learning-cobol/foundations/01-set-up-gnucobol.md
+                  - "How a COBOL program works": lessons/03-native-code/learning-cobol/foundations/02-how-cobol-programs-work.md
+                  - "Review the COBOL basics": lessons/03-native-code/learning-cobol/foundations/03-review-the-cobol-basics.md
+                  - "Read a close report status": lessons/03-native-code/learning-cobol/foundations/04-read-a-close-report-status.md
+                  - "Check an amount against its field size": lessons/03-native-code/learning-cobol/foundations/05-check-a-close-amount.md
+                  - "Find GnuCOBOL reserved words": lessons/03-native-code/learning-cobol/foundations/06-find-gnucobol-reserved-words.md
+                  - "Set up Erlang on your computer": lessons/02-programming/learning-erlang/foundations/01-set-up-erlang.md
+                  - "How an Erlang program works": lessons/02-programming/learning-erlang/foundations/02-how-erlang-programs-work.md
+                  - "Review the Erlang basics": lessons/02-programming/learning-erlang/foundations/03-review-the-erlang-basics.md
+                  - "Classify a close report": lessons/02-programming/learning-erlang/foundations/04-classify-a-close-report.md
+                  - "Match a reply to its request": lessons/02-programming/learning-erlang/foundations/05-match-a-review-reply.md
+                  - "Find Erlang reserved words": lessons/02-programming/learning-erlang/foundations/06-find-erlang-reserved-words.md
                   - "Check a ledger invariant": lessons/03-native-code/learning-java/04-check-a-ledger-invariant.md
                   - "Compare a decimal value and its representation": lessons/03-native-code/learning-java/05-compare-value-and-representation.md
                   - "Make rounding an explicit decision": lessons/03-native-code/learning-java/06-make-rounding-an-explicit-decision.md
@@ -1277,9 +1479,19 @@ nav:
                   - "Records and a journal": lessons/03-native-code/learning-java/01-records-and-a-journal.md
                   - "Decimal values and checks": lessons/03-native-code/learning-java/02-decimal-values-and-checks.md
                   - "Values, methods and checks": lessons/03-native-code/learning-java/03-values-methods-and-checks.md
-                  - "Validate records before saving": lessons/02-programming/learning-python/03-validate-records-before-saving.md
+                  # Earlier Python menu order. The first three Notes chapters now follow the foundations and their own reading order.
+                  # - "Validate records before saving": lessons/02-programming/learning-python/03-validate-records-before-saving.md
+                  # - "Names, lists and note functions": lessons/02-programming/learning-python/01-names-lists-and-note-functions.md
+                  # - "JSON files and error boundaries": lessons/02-programming/learning-python/02-json-files-and-error-boundaries.md
+                  - "Python foundations":
+                      - "Set up Python on your computer": lessons/02-programming/learning-python/foundations/01-set-up-python.md
+                      - "How a Python program works": lessons/02-programming/learning-python/foundations/02-how-python-programs-work.md
+                      - "Review the Python basics": lessons/02-programming/learning-python/foundations/03-review-the-python-basics.md
+                      - "Save a handover note": lessons/02-programming/learning-python/foundations/04-save-a-handover-note.md
+                      - "Python keyword index": lessons/02-programming/learning-python/foundations/python-keywords.md
                   - "Names, lists and note functions": lessons/02-programming/learning-python/01-names-lists-and-note-functions.md
                   - "JSON files and error boundaries": lessons/02-programming/learning-python/02-json-files-and-error-boundaries.md
+                  - "Validate records before saving": lessons/02-programming/learning-python/03-validate-records-before-saving.md
                   - "Inspect a record before reading it": lessons/02-programming/learning-python/04-inspect-a-record-before-reading-it.md
                   - "Distinguish booleans and identifiers": lessons/02-programming/learning-python/05-distinguish-booleans-and-identifiers.md
                   - "Use a set to find repeated identities": lessons/02-programming/learning-python/06-use-a-set-to-find-repeated-identities.md
@@ -2171,6 +2383,12 @@ nav:
                   - "Use the examples in Umicom Studio IDE": "lessons/03-native-code/native-language-interoperability/12-use-the-course-in-studio.md"
               - "Learning Fortran":
                   - "Course contents": "lessons/03-native-code/learning-fortran/index.md"
+                  - "Set up Fortran on your computer": "lessons/03-native-code/learning-fortran/foundations/01-set-up-fortran.md"
+                  - "How a Fortran program works": "lessons/03-native-code/learning-fortran/foundations/02-how-fortran-programs-work.md"
+                  - "Review the Fortran basics": "lessons/03-native-code/learning-fortran/foundations/03-review-the-fortran-basics.md"
+                  - "Read a reconciliation count": "lessons/03-native-code/learning-fortran/foundations/04-read-a-reconciliation-count.md"
+                  - "Summarise three reconciliation batches": "lessons/03-native-code/learning-fortran/foundations/05-summarise-reconciliation-batches.md"
+                  - "Read Fortran statements and keywords": "lessons/03-native-code/learning-fortran/foundations/06-read-fortran-keywords.md"
                   - "Run your first Fortran program": "lessons/03-native-code/learning-fortran/01-run-your-first-program.md"
                   - "Connect Fortran values to the C contract": "lessons/03-native-code/learning-fortran/02-connect-values-to-c.md"
               - "Learning Odin":
@@ -2244,6 +2462,11 @@ nav:
 # |       - "Trace an executable entry to its file bytes": lessons/06-umicom/multikernel-systems/11-trace-a-file-backed-entry.md
               - "Learning FreeBASIC — guided sequence":
                   - "Course contents": "lessons/03-native-code/learning-freebasic/index.md"
+                  - "Set up FreeBASIC on your computer": "lessons/03-native-code/learning-freebasic/foundations/01-set-up-freebasic.md"
+                  - "How a FreeBASIC program works": "lessons/03-native-code/learning-freebasic/foundations/02-how-freebasic-programs-work.md"
+                  - "Review the FreeBASIC basics": "lessons/03-native-code/learning-freebasic/foundations/03-review-the-freebasic-basics.md"
+                  - "Check a settlement report status": "lessons/03-native-code/learning-freebasic/foundations/04-check-a-settlement-status.md"
+                  - "Read FreeBASIC keywords": "lessons/03-native-code/learning-freebasic/foundations/05-read-freebasic-keywords.md"
                   - "From typed text to a running FreeBASIC program": "lessons/03-native-code/learning-freebasic/01-from-text-to-a-running-program.md"
                   - "Names, values and number types": "lessons/03-native-code/learning-freebasic/02-names-values-and-number-types.md"
                   - "Text input, strings and validation": "lessons/03-native-code/learning-freebasic/03-text-input-and-validation.md"
@@ -2423,6 +2646,15 @@ nav:
           - "Mobile and native-language starter courses":
               - "Learning Kotlin":
                   - "Course contents": lessons/02-programming/learning-kotlin/index.md
+                  - "Kotlin foundations and keyword reference":
+                      - "Set up Kotlin on your computer": lessons/02-programming/learning-kotlin/foundations/01-set-up-kotlin.md
+                      - "How a Kotlin program works": lessons/02-programming/learning-kotlin/foundations/02-how-a-kotlin-program-works.md
+                      - "Review the Kotlin basics": lessons/02-programming/learning-kotlin/foundations/03-review-the-kotlin-basics.md
+                      - "Read and check a workspace profile": lessons/02-programming/learning-kotlin/foundations/04-read-and-check-a-workspace-profile.md
+                      - "Write a workspace profile to a file": lessons/02-programming/learning-kotlin/foundations/05-write-a-workspace-profile.md
+                      - "Kotlin 2.2 reserved tokens": lessons/02-programming/learning-kotlin/foundations/06-kotlin-22-reserved-tokens.md
+                      - "Kotlin 2.2 contextual keywords": lessons/02-programming/learning-kotlin/foundations/07-kotlin-22-contextual-keywords.md
+                      - "Kotlin 2.2 declaration modifiers": lessons/02-programming/learning-kotlin/foundations/08-kotlin-22-declaration-modifiers.md
                   - "Lesson 1": lessons/02-programming/learning-kotlin/01-tools-and-first-program.md
                   - "Lesson 2": lessons/02-programming/learning-kotlin/02-values-functions-and-checks.md
                   - "Convert command-line text into checked values": lessons/02-programming/learning-kotlin/03-convert-command-line-text.md
@@ -2437,6 +2669,10 @@ nav:
                   - "Keep language adapters small": lessons/02-programming/learning-kotlin/12-keep-language-adapters-small.md
               - "Learning D Language":
                   - "Course contents": lessons/03-native-code/learning-d/index.md
+                  - "Before the first programs":
+                      - "Set up the D tools": lessons/03-native-code/learning-d/foundations/01-set-up-the-d-tools.md
+                      - "Read the parts of a D program": lessons/03-native-code/learning-d/foundations/02-read-the-parts-of-a-d-program.md
+                      - "Read a build result with D": lessons/03-native-code/learning-d/foundations/03-read-a-build-result.md
                   - "Lesson 1": lessons/03-native-code/learning-d/01-install-and-run.md
                   - "Lesson 2": lessons/03-native-code/learning-d/02-contracts-and-unit-tests.md
                   - "Apply an existing function to a sequence": lessons/03-native-code/learning-d/03-apply-a-function-to-a-sequence.md
@@ -3711,6 +3947,11 @@ nav:
                   - "Cash, timing and a treasury system": "lessons/09-treasury-tms-calypso/introduction-to-treasury-management-systems/01-cash-timing-and-a-system.md"
                   - "Status, approval and evidence": "lessons/09-treasury-tms-calypso/introduction-to-treasury-management-systems/02-status-approval-and-evidence.md"
               - "Learning PHP":
+                  - "Set up PHP on your computer": "lessons/04-web/learning-php/foundations/01-set-up-php.md"
+                  - "How a PHP program works": "lessons/04-web/learning-php/foundations/02-how-php-programs-work.md"
+                  - "Review the PHP basics": "lessons/04-web/learning-php/foundations/03-review-the-php-basics.md"
+                  - "Preview a task title": "lessons/04-web/learning-php/foundations/04-preview-a-task-title.md"
+                  - "PHP 8.3 keyword index": "lessons/04-web/learning-php/foundations/php-keywords.md"
                   - "Requests and task input": "lessons/04-web/learning-php/01-requests-and-task-input.md"
                   - "Validation and HTML output": "lessons/04-web/learning-php/02-validation-and-html-output.md"
               - "Learning Build Systems":
@@ -4029,8 +4270,16 @@ nav:
                   - "Components and their inputs": "lessons/04-web/learning-react/01-components-and-inputs.md"
                   - "Clicks and visible state": "lessons/04-web/learning-react/02-clicks-and-visible-state.md"
               - "Learning Pine Script":
+                  - "Prepare a local chart workspace": "lessons/07-practical-domains/learning-pinescript/foundations/01-prepare-a-local-chart-workspace.md"
+                  - "How Pine Script reads a chart": "lessons/07-practical-domains/learning-pinescript/foundations/02-how-pine-reads-a-chart.md"
+                  - "Review bars and earlier values": "lessons/07-practical-domains/learning-pinescript/foundations/03-review-bars-and-earlier-values.md"
                   - "A chart and a price series": "lessons/07-practical-domains/learning-pinescript/01-a-chart-and-a-price-series.md"
                   - "Live bars and confirmed values": "lessons/07-practical-domains/learning-pinescript/02-live-bars-and-confirmed-values.md"
+                  - "Read a chart input and its history": "lessons/07-practical-domains/learning-pinescript/foundations/04-read-a-chart-input-and-its-history.md"
+                  - "Decide when to send a chart alert": "lessons/07-practical-domains/learning-pinescript/foundations/05-decide-when-to-send-a-chart-alert.md"
+                  - "Trace a simulated order": "lessons/07-practical-domains/learning-pinescript/foundations/06-trace-a-simulated-order.md"
+                  - "Compare a chart window in Pine and C": "lessons/07-practical-domains/learning-pinescript/foundations/07-compare-a-chart-window-in-pine-and-c.md"
+                  - "Pine Script v6 keyword reference": "lessons/07-practical-domains/learning-pinescript/foundations/08-pine-script-v6-keywords.md"
               - "Learning GTK4":
                   - "Identify a control independently of its caption": "lessons/06-umicom/learning-gtk4/12-identify-a-control.md"
                   - "Understand the logical widget tree": "lessons/06-umicom/learning-gtk4/13-understand-the-logical-widget-tree.md"
@@ -5180,6 +5429,14 @@ nav:
           - "Use idempotence as an extra check": lessons/02-programming/learning-algorithms/09-use-idempotence-as-an-extra-check.md
       - "Learning Pascal":
           - "Course guide": lessons/02-programming/learning-pascal/index.md
+          - "Set up Free Pascal on your computer": lessons/02-programming/learning-pascal/foundations/01-set-up-free-pascal.md
+          - "How Pascal programs are organised": lessons/02-programming/learning-pascal/foundations/02-how-pascal-programs-are-organised.md
+          - "Review the Pascal basics": lessons/02-programming/learning-pascal/foundations/03-review-the-pascal-basics.md
+          - "Route a support ticket": lessons/02-programming/learning-pascal/foundations/04-route-a-support-ticket.md
+          - "Save a ticket-routing receipt": lessons/02-programming/learning-pascal/foundations/05-save-a-ticket-routing-receipt.md
+          - "Free Pascal reserved words for programs and decisions": lessons/02-programming/learning-pascal/foundations/06-reserved-words-programs-and-decisions.md
+          - "Free Pascal reserved words for units and types": lessons/02-programming/learning-pascal/foundations/07-reserved-words-units-and-types.md
+          - "Free Pascal contextual words and built-in names": lessons/02-programming/learning-pascal/foundations/08-contextual-words-and-built-in-names.md
           - "Write and run a Pascal program": lessons/02-programming/learning-pascal/01-write-and-run-a-program.md
           - "Values, functions and input validation": lessons/02-programming/learning-pascal/02-values-functions-and-validation.md
           - "Loops and checkable results": lessons/02-programming/learning-pascal/03-loops-and-checkable-results.md

@@ -15,6 +15,7 @@
 import importlib.util
 import hashlib
 import json
+import re
 from pathlib import Path
 import pytest
 
@@ -375,14 +376,82 @@ def _course_lesson_count(manifest_name):
     # Written collections have numbered manuscripts without an HTML course manifest.
     # Check their chapter coverage independently of the offline pack and catalogue.
     written_collections = {
+        "c-language-foundations.json": "learning-c/foundations",
+        "python-language-foundations.json": "02-programming/learning-python/foundations",
+        "java-language-foundations.json": "03-native-code/learning-java/foundations",
+        "php-language-foundations.json": "04-web/learning-php/foundations",
+        "cpp-language-foundations.json": "03-native-code/learning-cpp/foundations",
+        "cobol-language-foundations.json": "03-native-code/learning-cobol/foundations",
+        "erlang-language-foundations.json": "02-programming/learning-erlang/foundations",
+        "fortran-language-foundations.json": "03-native-code/learning-fortran/foundations",
+        "freebasic-language-foundations.json": "03-native-code/learning-freebasic/foundations",
+        "go-language-foundations.json": "02-programming/learning-go/foundations",
+        "haskell-language-foundations.json": "02-programming/learning-haskell/foundations",
+        "d-language-foundations.json": "03-native-code/learning-d/foundations",
+        "umicom-c-language-foundations.json": "03-native-code/umicom-c-keyword-reference/foundations",
         "daily-cash-practice.json": "07-practical-domains/daily-cash-practice",
         "shell-practice.json": "02-programming/shell-practice",
         "web-graphics.json": "04-web/web-graphics",
+    }
+    foundation_collections = {
+        "core-language-foundations.json": ".",
+        "web-data-foundations.json": "web-data",
+        "systems-language-foundations.json": "systems",
+        "functional-language-foundations.json": "functional",
+        "shell-text-foundations.json": "shell-text",
+        "application-language-foundations.json": "applications",
+        "numerical-graphics-foundations.json": "numerical",
+    }
+    computer_collections = {
+        "computer-to-c.json": "computer-to-c",
+        "computer-to-c-riscv64.json": "computer-to-c/riscv64",
+        "classroom-stock.json": "computer-to-c/classroom-stock",
+        "tms-cash-forecast-c.json": "computer-to-c/tms-cash-forecast",
+        "assembly-foundations.json": "computer-to-c/assembly-foundations",
     }
     if manifest_name in written_collections:
         directory = ROOT / "content/lessons" / written_collections[manifest_name]
         expected = {path.relative_to(ROOT).as_posix()
                     for path in directory.glob("[0-9][0-9]-*.md")}
+        kind = "lesson"
+    # The core pack previously supplied the only directory here. Both packs
+    # now use the same source inventory and opening-guide check.
+    # Superseded single-pack selection preserved for review.
+    # elif manifest_name == "core-language-foundations.json":
+    #     directory = ROOT / "content/start/language-introductions"
+    # The earlier branch covered the core pack and the web and data pack.
+    # Select the source directory by manifest so all foundation packs use
+    # the same opening-guide and complete-lesson checks below.
+    # elif manifest_name in ("core-language-foundations.json", "web-data-foundations.json"):
+    #     directory = ROOT / "content/start/language-introductions"
+    #     if manifest_name == "web-data-foundations.json":
+    #         directory = directory / "web-data"
+    # The earlier branch kept all foundations under language-introductions.
+    # The computer route has its own directory and uses the same inventory check.
+    # elif manifest_name in foundation_collections:
+    #     directory = ROOT / "content/start/language-introductions" / foundation_collections[manifest_name]
+    # The earlier branch handled one computer course directory.
+    # Both tracks now share the existing lesson inventory and overview checks.
+    # elif manifest_name in foundation_collections or manifest_name == "computer-to-c.json":
+    #     if manifest_name == "computer-to-c.json":
+    #         directory = ROOT / "content/start/computer-to-c"
+    elif manifest_name in foundation_collections or manifest_name in computer_collections:
+        if manifest_name in computer_collections:
+            directory = ROOT / "content/start" / computer_collections[manifest_name]
+        else:
+            directory = ROOT / "content/start/language-introductions" / foundation_collections[manifest_name]
+        expected = {path.relative_to(ROOT).as_posix() for path in directory.glob("*.md")
+                    if path.name != "index.md"}
+        manifest = json.loads((ROOT / "learning-packs" / manifest_name).read_text(encoding="utf-8"))
+        first = manifest["resources"][0]
+        # The earlier assertion was specific to the core pack. The guide
+        # is still the index, now derived from the selected directory.
+        # assert first["path"] == "content/start/language-introductions/index.md"
+        assert first["path"] == (directory / "index.md").relative_to(ROOT).as_posix()
+        assert first["kind"] == "guide"
+        if manifest_name in computer_collections:
+            ordered = [entry["path"] for entry in manifest["resources"] if entry["kind"] == "lesson"]
+            assert ordered == sorted(expected)
         kind = "lesson"
     elif manifest_name == "study-on-any-device.json":
         # This collection opens complete guides. Its catalogue total counts
@@ -416,6 +485,19 @@ def _course_lesson_count(manifest_name):
     return len(value.get("gettingStarted", [])) + len(value["lessons"])
 
 
+def test_riscv_journey_keeps_simulator_links_in_comments():
+    """The retired browser simulator remains available in source history."""
+    locations = (
+        (ROOT / "content/courses/learning-riscv-assembly/lessons", ".html"),
+        (ROOT / "content/lessons/03-native-code/learning-riscv-assembly", ".md"),
+    )
+    for directory, extension in locations:
+        for stem in ("set-up-your-workspace", "add-two-journey-times", "choose-a-journey-limit"):
+            page = directory / (stem + extension)
+            active = re.sub(r"<!--.*?-->", "", page.read_text(encoding="utf-8"), flags=re.DOTALL)
+            assert "https://ripes.me" not in active.casefold(), page
+            assert "https://github.com/mortbopet/ripes" not in active.casefold(), page
+
 @pytest.mark.parametrize("course_name", ["learning-c","learning-cpp","learning-java","learning-python","learning-javascript","learning-d","learning-rust","learning-pascal","learning-freebasic","umicom-c-keyword-reference","learning-riscv-assembly"])
 def test_course_starts_open_in_order_in_both_offline_editions(course_name):
     """A learner can open setup, arithmetic and a decision in order from the local pack."""
@@ -426,7 +508,12 @@ def test_course_starts_open_in_order_in_both_offline_editions(course_name):
     # Check lesson resources so an image, guide or website-only link cannot stand in for a missing step.
     resources = {item["path"] for item in manifest["resources"] if item["kind"] == "lesson"}
     starts = registry["gettingStarted"]
-    assert [Path(step["path"]).stem for step in starts] == [
+    # The Journey list can follow a longer foundation route in the same manifest.
+    # assert [Path(step["path"]).stem for step in starts] == [
+    #     "set-up-your-workspace", "add-two-journey-times", "choose-a-journey-limit"
+    # ]
+    journey = [step for step in starts if not step["path"].startswith("lessons/foundations/")]
+    assert [Path(step["path"]).stem for step in journey] == [
         "set-up-your-workspace", "add-two-journey-times", "choose-a-journey-limit"
     ]
     for step in starts:
@@ -434,6 +521,77 @@ def test_course_starts_open_in_order_in_both_offline_editions(course_name):
             lesson = (course / step[field]).resolve()
             assert lesson.is_file() and lesson.relative_to(ROOT).as_posix() in resources
 
+
+def test_kotlin_foundations_precede_existing_lessons_in_both_editions():
+    course = ROOT / "content/courses/learning-kotlin"
+    registry = json.loads((course / "course.json").read_text(encoding="utf-8"))
+    pack = json.loads((ROOT / "learning-packs/learning-kotlin.json").read_text(encoding="utf-8"))
+    starts = registry["gettingStarted"]
+    assert [Path(step["path"]).stem for step in starts] == [
+        "01-set-up-kotlin",
+        "02-how-a-kotlin-program-works",
+        "03-review-the-kotlin-basics",
+        "04-read-and-check-a-workspace-profile",
+        "05-write-a-workspace-profile",
+        "06-kotlin-22-reserved-tokens",
+        "07-kotlin-22-contextual-keywords",
+        "08-kotlin-22-declaration-modifiers",
+    ]
+    assert len(registry["lessons"]) == 12
+    opening_paths = [(course / step[field]).resolve() for step in starts
+                     for field in ("path", "manuscript")]
+    resources = [row["path"] for row in pack["resources"] if row["kind"] == "lesson"]
+    assert all(path.is_file() for path in opening_paths)
+    assert resources[:len(opening_paths)] == [path.relative_to(ROOT).as_posix() for path in opening_paths]
+    assert resources[len(opening_paths)] == (course / registry["lessons"][0]["path"]).relative_to(ROOT).as_posix()
+
+def test_pascal_foundations_precede_the_journey_in_the_offline_pack():
+    course = ROOT / "content/courses/learning-pascal"
+    registry = json.loads((course / "course.json").read_text(encoding="utf-8"))
+    pack = json.loads((ROOT / "learning-packs/learning-pascal.json").read_text(encoding="utf-8"))
+    starts = registry["gettingStarted"]
+    assert [Path(step["path"]).stem for step in starts] == [
+        "01-set-up-free-pascal",
+        "02-how-pascal-programs-are-organised",
+        "03-review-the-pascal-basics",
+        "04-route-a-support-ticket",
+        "05-save-a-ticket-routing-receipt",
+        "06-reserved-words-programs-and-decisions",
+        "07-reserved-words-units-and-types",
+        "08-contextual-words-and-built-in-names",
+        "set-up-your-workspace",
+        "add-two-journey-times",
+        "choose-a-journey-limit",
+    ]
+    assert len(registry["lessons"]) == 13
+    opening_paths = [(course / step[field]).resolve().relative_to(ROOT).as_posix()
+                     for step in starts for field in ("path", "manuscript")]
+    resources = [row["path"] for row in pack["resources"] if row["kind"] == "lesson"]
+    assert resources[:len(opening_paths)] == opening_paths
+
+def test_pine_script_pack_keeps_foundations_before_the_original_indicators():
+    course = ROOT / "content/courses/learning-pinescript"
+    registry = json.loads((course / "course.json").read_text(encoding="utf-8"))
+    pack = json.loads((ROOT / "learning-packs/learning-pinescript.json").read_text(encoding="utf-8"))
+    sequence = registry["gettingStarted"] + registry["lessons"]
+    assert [Path(step["path"]).stem for step in sequence] == [
+        "01-prepare-a-local-chart-workspace",
+        "02-how-pine-reads-a-chart",
+        "03-review-bars-and-earlier-values",
+        "01-a-chart-and-a-price-series",
+        "02-live-bars-and-confirmed-values",
+        "04-read-a-chart-input-and-its-history",
+        "05-decide-when-to-send-a-chart-alert",
+        "06-trace-a-simulated-order",
+        "07-compare-a-chart-window-in-pine-and-c",
+        "08-pine-script-v6-keywords",
+    ]
+    available = [(course / step[field]).resolve() for step in sequence
+                 for field in ("path", "manuscript")]
+    assert all(file.is_file() for file in available)
+    assert [row["path"] for row in pack["resources"] if row["kind"] == "lesson"] == [
+        file.relative_to(ROOT).as_posix() for file in available
+    ]
 
 def test_offline_html_catalogue_uses_current_lesson_counts():
     from html.parser import HTMLParser

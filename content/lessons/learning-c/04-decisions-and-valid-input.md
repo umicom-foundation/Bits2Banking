@@ -6,7 +6,11 @@ A program sometimes needs to choose between two actions. This lesson uses `if` t
 
 ## 1. State the rule in ordinary words
 
+<!-- The walkthrough now uses the complete lab’s count limit and rejection message.
 If a plan contains five lessons, a count of two completed lessons makes sense. A count of seven does not fit that plan. A negative completed count does not make sense either. We want to accept counts from zero up to the total, including both ends.
+-->
+
+A plan can contain from 0 to 1,000 lessons. The completed count can be any number from 0 to the total. For a plan of five lessons, two completed lessons is valid and seven is out of range.
 
 ```text
 completed:  -1   0   1   2   3   4   5   6
@@ -25,9 +29,20 @@ completed > total
 
 ## 3. Choose an action
 
+<!-- The walkthrough now uses the complete lab’s count limit and rejection message.
 ```text
 if (completed > total) {
     puts("The completed count is too large.");
+} else {
+    int remaining = total - completed;
+    printf("Remaining: %d\n", remaining);
+}
+```
+-->
+
+```text
+if (completed > total) {
+    puts("Counts do not fit the rule.");
 } else {
     int remaining = total - completed;
     printf("Remaining: %d\n", remaining);
@@ -38,6 +53,7 @@ The expression in parentheses after `if` is the **condition**. If it is true, ru
 
 ## 4. Check all invalid counts
 
+<!-- The walkthrough now uses the complete lab’s count limit and rejection message.
 ```text
 if (total < 0 || completed < 0 || completed > total) {
     puts("Please check the counts.");
@@ -46,17 +62,41 @@ if (total < 0 || completed < 0 || completed > total) {
     printf("Remaining: %d\n", remaining);
 }
 ```
+-->
 
+```text
+if (total < 0 || total > 1000 || completed < 0 || completed > total) {
+    puts("Counts do not fit the rule.");
+} else {
+    int remaining = total - completed;
+    printf("Remaining: %d\n", remaining);
+}
+```
+
+<!-- The walkthrough now uses the complete lab’s count limit and rejection message.
 `||` means “or”. The condition is true when any of the three comparisons is true. Read it aloud: “total is negative, or completed is negative, or completed is greater than total”. We subtract only after all those problems have been ruled out. For nonnegative `int` values with completed no greater than total, the subtraction also stays within the range of `int`.
+-->
+
+`||` means “or”. The condition is true if any check fails: the total is below 0 or above 1,000, or the completed count is below 0 or above the total. Subtract only after the checks pass.
 
 ## 5. Work through examples
 
+<!-- The walkthrough now uses the complete lab’s count limit and rejection message.
 | Total | Completed | Action |
 | --- | --- | --- |
 | 5 | 2 | Display Remaining: 3 |
 | 5 | 5 | Display Remaining: 0 |
 | 5 | 7 | Display Please check the counts. |
 | 5 | -1 | Display Please check the counts. |
+-->
+
+| Total | Completed | Action |
+| --- | --- | --- |
+| 5 | 2 | Display Remaining: 3 |
+| 5 | 5 | Display Remaining: 0 |
+| 5 | 7 | Display Counts do not fit the rule. |
+| 5 | -1 | Display Counts do not fit the rule. |
+| 1001 | 0 | Display Counts do not fit the rule. |
 
 ## Try it
 
@@ -64,7 +104,11 @@ Predict the result for total 0 and completed 0. Then predict total -2 and comple
 
 ### Answer
 
+<!-- The walkthrough now uses the complete lab’s count limit and rejection message.
 Zero and zero is valid and gives zero remaining. A negative total fails the first comparison, so the program asks you to check the counts.
+-->
+
+A total of 0 and a completed count of 0 prints “Remaining: 0”. A total of −2 prints “Counts do not fit the rule.”
 
 ## Where Umicom uses this idea
 

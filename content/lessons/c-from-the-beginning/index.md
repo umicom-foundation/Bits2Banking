@@ -1,5 +1,12 @@
 # Learning C: For beginners
 
+## Before the first exercise
+
+C is a general-purpose programming language used in operating systems, embedded devices and libraries. A C **compiler** translates source into another form, usually machine code for a particular processor.
+
+[Read the introduction to C](../../start/language-introductions/c.md)
+
+
 Read small programs, predict results and learn one concept at a time. No previous programming experience is assumed. If files or commands are unfamiliar, start with [Introduction to Computers](../00-getting-started/index.md). Reading and paper tracing need no installation.
 
 1. [Read a C program before running it](../learning-c/01-read-your-first-program.md)

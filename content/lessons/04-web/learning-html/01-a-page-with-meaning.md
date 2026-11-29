@@ -1,5 +1,8 @@
 # A page with meaning
 
+New to HTML? [Read the introduction first](../../../start/language-introductions/web-data/html.md).
+
+
 HTML describes the structure and meaning of a web page. A browser reads this text and presents headings, paragraphs, links and other elements.
 
 ## See the page and its source

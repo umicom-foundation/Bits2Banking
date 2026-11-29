@@ -1,0 +1,59 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pascal/lessons/foundations/05-save-a-ticket-routing-receipt.html
+
+PURPOSE:
+Read a practice file, route the ticket and save the receipt while preserving an existing copy.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Save a ticket-routing receipt | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Save a ticket-routing receipt</h1>
+<p>The <a href="04-route-a-support-ticket.html">routing program</a> reads two lines and prints the result. You can give it the same input from a small file. This is useful when you need to repeat a check on exactly the same ticket.</p>
+<h2 id="write-an-input-file">Write an input file</h2>
+<p>Open <code>nano ticket-input.txt</code> in the practice folder. Enter the two lines below and save the file. If the filename already exists, keep that file and use a new name in this lesson.</p>
+<pre><code class="language-text">IT-0319
+storage</code></pre>
+<p>The first line supplies the ticket reference. The second line supplies the category.</p>
+<h2 id="read-from-the-file">Read from the file</h2>
+<pre><code class="language-bash">./route_ticket &lt; ticket-input.txt</code></pre>
+<p>The <code>&lt;</code> tells Bash to use the file as the program's input. You should still see the prompts in the terminal, followed by the ticket number and the Storage operations queue.</p>
+<h2 id="save-the-result-in-a-new-file">Save the result in a new file</h2>
+<ol>
+<li>
+<p>Use the following Bash command. The part in parentheses runs in a separate shell environment. <code>set -C</code> tells that shell to refuse an ordinary <code>&gt;</code> redirection if the regular output file already exists.</p>
+<pre><code class="language-bash">(set -C &amp;&amp; ./route_ticket &lt; ticket-input.txt &gt; ticket-receipt.txt)</code></pre>
+<p>Check <code>echo $?</code> before opening the file. A non-zero status means the check failed or Bash could not open the output path. On a refused ticket, the shell may have already created an empty file. Keep that file separate from successful receipts.</p>
+</li>
+<li>
+<p>Read the receipt.</p>
+<pre><code class="language-bash">cat ticket-receipt.txt</code></pre>
+<p>Look for exactly these two lines.</p>
+<pre><code class="language-text">Ticket: IT-0319
+Queue: Storage operations</code></pre>
+<p>The prompts stayed in the terminal because the program sent them to standard error. The <code>&gt;</code> operator copied only standard output to the receipt.</p>
+</li>
+<li>
+<p>Run the save command again. Bash should refuse to replace <code>ticket-receipt.txt</code>. Check that the first receipt still contains the same two lines.</p>
+</li>
+</ol>
+<h2 id="try-missing-input">Try missing input</h2>
+<p>Create a different input file with only the first line. Run <code>./route_ticket</code> with that file as input and no output redirection. The program should report that input ended before the category.</p>
+<p><a href="04-route-a-support-ticket.html">Previous · Route a support ticket</a> · <a href="06-reserved-words-programs-and-decisions.html">Next · Free Pascal reserved words for programs and decisions</a></p>
+<p><a href="../05-share-a-unit-and-preserve-state.html">Continue with Pascal units and failure handling</a></p>
+</article></main></body></html>

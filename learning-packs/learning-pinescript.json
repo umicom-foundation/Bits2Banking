@@ -5,7 +5,7 @@
   "title": "Learning Pine Script",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 4,
+  "revision": 6,
   "compatibility": {
     "minimum": [
       0,
@@ -20,12 +20,68 @@
   },
   "resources": [
     {
+      "id": "resource-394a7450913bc44e576e7587",
+      "title": "Introduction to Pine Script",
+      "topic": "pine-script",
+      "path": "content/start/language-introductions/pine-script.md",
+      "kind": "guide",
+      "sha256": "d3c1fa0beb61eeefb280b0982f51f2d5a70d8ebcb05c808fa585bc6c16c05849"
+    },
+    {
       "id": "resource-6384eed47f16325da399b19f",
       "title": "Learning Pine Script — course guide",
       "topic": "learning-pinescript",
       "path": "content/courses/learning-pinescript/index.html",
       "kind": "guide",
-      "sha256": "20c0e246af54244745e0d551e49d274fc3e5d42fa262903bbd0643f966b2d792"
+      "sha256": "5498a8628b492d69e785833a35b5c000951dc6ba6e44e90188a2a6bafcba979a"
+    },
+    {
+      "id": "resource-6d75dc72a4b3b45269f8a5",
+      "title": "Prepare a local chart workspace",
+      "topic": "learning-pinescript",
+      "path": "content/courses/learning-pinescript/lessons/foundations/01-prepare-a-local-chart-workspace.html",
+      "kind": "lesson",
+      "sha256": "1c4a310f15d14c705de5a74f285a85f10e286922c7569b4edd783d3fdea89d7a"
+    },
+    {
+      "id": "resource-4426650b3b38bb22564cbc",
+      "title": "Prepare a local chart workspace — Markdown manuscript",
+      "topic": "learning-pinescript",
+      "path": "content/lessons/07-practical-domains/learning-pinescript/foundations/01-prepare-a-local-chart-workspace.md",
+      "kind": "lesson",
+      "sha256": "59fab176a6ad4f203ddff60b256a79c5395dd122d8906755387643c4eca090d8"
+    },
+    {
+      "id": "resource-a50de280205cfe4d624cc8",
+      "title": "How Pine Script reads a chart",
+      "topic": "learning-pinescript",
+      "path": "content/courses/learning-pinescript/lessons/foundations/02-how-pine-reads-a-chart.html",
+      "kind": "lesson",
+      "sha256": "1c244b8938395df99fc626bd852c3a38032fb6cb724d87f9c979a3f0017921ba"
+    },
+    {
+      "id": "resource-6879bb448cb74d8e406ddc",
+      "title": "How Pine Script reads a chart — Markdown manuscript",
+      "topic": "learning-pinescript",
+      "path": "content/lessons/07-practical-domains/learning-pinescript/foundations/02-how-pine-reads-a-chart.md",
+      "kind": "lesson",
+      "sha256": "e2d8bce80be2a7874a6f5b4c560ef3172c75aeabf6df7e250a14a88371336e6b"
+    },
+    {
+      "id": "resource-956e535fd9e2870e2a766d",
+      "title": "Review bars and earlier values",
+      "topic": "learning-pinescript",
+      "path": "content/courses/learning-pinescript/lessons/foundations/03-review-bars-and-earlier-values.html",
+      "kind": "lesson",
+      "sha256": "7d865e587a4c6015fbdb8849136bcc683b9067fe6ccac6b1ea56cb6b50f10fdb"
+    },
+    {
+      "id": "resource-0632e7a4b04992e70a5b76",
+      "title": "Review bars and earlier values — Markdown manuscript",
+      "topic": "learning-pinescript",
+      "path": "content/lessons/07-practical-domains/learning-pinescript/foundations/03-review-bars-and-earlier-values.md",
+      "kind": "lesson",
+      "sha256": "d6482d441e3763687812361acd84f4f2b3a7e97da343b28e1dfb4f450dcabb9b"
     },
     {
       "id": "resource-678ef6112078aee935c1909d",
@@ -49,7 +105,7 @@
       "topic": "learning-pinescript",
       "path": "content/courses/learning-pinescript/lessons/02-live-bars-and-confirmed-values.html",
       "kind": "lesson",
-      "sha256": "0e56b5c06f58ec6e99e4a69e80b6604f2cc76e3e97d52c69f468fabb706d8347"
+      "sha256": "6b4898acba0608587807224f8efb93889971b8e012b9db7e6b9262a761a429b1"
     },
     {
       "id": "resource-e402c8ea37b22ed096a79089",
@@ -57,7 +113,87 @@
       "topic": "learning-pinescript",
       "path": "content/lessons/07-practical-domains/learning-pinescript/02-live-bars-and-confirmed-values.md",
       "kind": "lesson",
-      "sha256": "8fbe56e74b3b60fe431af2a90183b95dc6666b6681c8dcc0218c80b03fcee1f3"
+      "sha256": "e5f854689f7b0f0e29457866ef716d4e401e7bad3145e0657ecd390600dc41a1"
+    },
+    {
+      "id": "resource-0b199f16fb0deeec8bcd09",
+      "title": "Read a chart input and its history",
+      "topic": "learning-pinescript",
+      "path": "content/courses/learning-pinescript/lessons/foundations/04-read-a-chart-input-and-its-history.html",
+      "kind": "lesson",
+      "sha256": "8bebcbe5bf942c85786908c37e3d23a2c579a74960853292b432c809a7b4b557"
+    },
+    {
+      "id": "resource-7ca10e13f7dd245d649863",
+      "title": "Read a chart input and its history — Markdown manuscript",
+      "topic": "learning-pinescript",
+      "path": "content/lessons/07-practical-domains/learning-pinescript/foundations/04-read-a-chart-input-and-its-history.md",
+      "kind": "lesson",
+      "sha256": "04a2b8c68f6966077885770ad3dd94ced10e9a87aee26cc9c39dbc97c4ccc022"
+    },
+    {
+      "id": "resource-d7d41305fee0ecd0eaaf0e",
+      "title": "Decide when to send a chart alert",
+      "topic": "learning-pinescript",
+      "path": "content/courses/learning-pinescript/lessons/foundations/05-decide-when-to-send-a-chart-alert.html",
+      "kind": "lesson",
+      "sha256": "a977e0144210dab3de3f38d9aa0dd2e87b928717bd4bb6d13664baed23c12604"
+    },
+    {
+      "id": "resource-fb7d378ab5c73f89af67fc",
+      "title": "Decide when to send a chart alert — Markdown manuscript",
+      "topic": "learning-pinescript",
+      "path": "content/lessons/07-practical-domains/learning-pinescript/foundations/05-decide-when-to-send-a-chart-alert.md",
+      "kind": "lesson",
+      "sha256": "22d76322250641b6245606f5bb95cb72e8269bd95dc69acaa3d2a6872f3a3af1"
+    },
+    {
+      "id": "resource-51c5d2f18952c4c4c0442a",
+      "title": "Trace a simulated order",
+      "topic": "learning-pinescript",
+      "path": "content/courses/learning-pinescript/lessons/foundations/06-trace-a-simulated-order.html",
+      "kind": "lesson",
+      "sha256": "7af0c153ca9f176cec1eecd5ffea85b585c12341a82e1d8c69a1f656dbb610f7"
+    },
+    {
+      "id": "resource-d421b856e3f95422fc8e20",
+      "title": "Trace a simulated order — Markdown manuscript",
+      "topic": "learning-pinescript",
+      "path": "content/lessons/07-practical-domains/learning-pinescript/foundations/06-trace-a-simulated-order.md",
+      "kind": "lesson",
+      "sha256": "42656338cdccdeed7dc8cf5da5ed538aad1a9a9bd1e097824f44b4fa85b9d796"
+    },
+    {
+      "id": "resource-df56155377469ddce46cf1",
+      "title": "Compare a chart window in Pine and C",
+      "topic": "learning-pinescript",
+      "path": "content/courses/learning-pinescript/lessons/foundations/07-compare-a-chart-window-in-pine-and-c.html",
+      "kind": "lesson",
+      "sha256": "3ee3d77624618986b951fd90cdc5d41c093f1167e5bc2884904bbd31e9ddebbf"
+    },
+    {
+      "id": "resource-463f01e24bf30550527d22",
+      "title": "Compare a chart window in Pine and C — Markdown manuscript",
+      "topic": "learning-pinescript",
+      "path": "content/lessons/07-practical-domains/learning-pinescript/foundations/07-compare-a-chart-window-in-pine-and-c.md",
+      "kind": "lesson",
+      "sha256": "fef603e70c8f462509ce1d540f84c996d3e580cc104e74661b25359590fc967f"
+    },
+    {
+      "id": "resource-de9853dd2fbcbb6a7dcb43",
+      "title": "Pine Script v6 keyword reference",
+      "topic": "learning-pinescript",
+      "path": "content/courses/learning-pinescript/lessons/foundations/08-pine-script-v6-keywords.html",
+      "kind": "lesson",
+      "sha256": "8e99a956ba92f824ae8345edeb059c1bbb4a83f894537000a510dfe8d2d8c16b"
+    },
+    {
+      "id": "resource-e0735369a8ad8055243a51",
+      "title": "Pine Script v6 keyword reference — Markdown manuscript",
+      "topic": "learning-pinescript",
+      "path": "content/lessons/07-practical-domains/learning-pinescript/foundations/08-pine-script-v6-keywords.md",
+      "kind": "lesson",
+      "sha256": "b35471dc02e09f76ca04f1060ca5b1dbf2f329e4ee49626937c1cac9a69ee92f"
     },
     {
       "id": "resource-e9ab6825eeb80211424d2e3d",
@@ -66,6 +202,22 @@
       "path": "content/simple-steps/practice/learning-pinescript.md",
       "kind": "guide",
       "sha256": "f74d79a890c1cb952b4a8490eb691b12d33c52405c1f8051bc036cdd7f95b588"
+    },
+    {
+      "id": "resource-8ce0faf10c2e4842e31b27",
+      "title": "Inspect four candles using Umicom Framework",
+      "topic": "learning-pinescript",
+      "path": "content/labs/pine-script/inspect-candle-studies.c",
+      "kind": "example",
+      "sha256": "cf1536d3b6ed5160714361c939724158dd26adaadbff006358cd449f7107d11c"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058cc",
+      "title": "Windows Start search showing the PowerShell choices",
+      "topic": "learning-pinescript",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
     }
   ]
 }

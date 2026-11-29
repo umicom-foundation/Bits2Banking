@@ -15,6 +15,13 @@ MIT
 
 # Learning XML
 
+## Before the first exercise
+
+XML is a markup language for structured documents and data. It lets a document use named elements for its own subject, such as products in a catalogue or results in a test report.
+
+[Read the introduction to XML](../../start/language-introductions/web-data/xml.md).
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 

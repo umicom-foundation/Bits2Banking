@@ -17,6 +17,13 @@ MIT
 
 # Learning Odin
 
+## Before the first exercise
+
+Odin is a compiled systems language. It lets programmers work directly with how data is laid out and how programs use memory. Some projects use it for graphics and native tools.
+
+[Read the introduction to Odin](../../../start/language-introductions/systems/odin.md).
+
+
 Start with lesson one. Each chapter supplies steps, expected results, exercises and recovery guidance. Examples need separately installed compatible compilers; source availability is not executed qualification.
 
 1. [Run your first Odin program](01-run-your-first-program.md)

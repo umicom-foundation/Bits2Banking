@@ -1,0 +1,63 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-kotlin/lessons/foundations/07-kotlin-22-contextual-keywords.html
+
+PURPOSE:
+Explain Kotlin's contextual spellings, annotation targets and platform-specific syntax.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kotlin 2.2 contextual keywords | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Kotlin 2.2 contextual keywords</h1>
+<p>Some names have a special meaning only in certain places. These are called <strong>soft keywords</strong>. For example, <code>get</code> after a property can introduce a getter. It can also be the name of a normal function.</p>
+<p>The fragments below show where each keyword belongs. Some concern features beyond the workspace exercise.</p>
+<table><thead><tr><th scope="col">Keyword</th><th scope="col">What it does</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row"><code>by</code></th><td>Delegate a property or the implementation of an interface.</td><td><code>val helpText by lazy { &quot;Review workspace settings&quot; }</code></td></tr>
+<tr><th scope="row"><code>catch</code></th><td>Handle an exception of a specified type.</td><td><code>try { openReport() } catch (error: java.io.IOException) { println(&quot;Could not open report&quot;) }</code></td></tr>
+<tr><th scope="row"><code>constructor</code></th><td>Declare a constructor for a class.</td><td><code>class Desk constructor(val key: String)</code></td></tr>
+<tr><th scope="row"><code>context</code></th><td>Declare a value the caller supplies as a context parameter.</td><td><code>context(clock: java.time.Clock) fun reviewTime() = clock.instant()</code></td></tr>
+<tr><th scope="row"><code>delegate</code></th><td>Direct an annotation to the delegate field of a property.</td><td><code>@delegate:kotlin.jvm.Transient val label by lazy { &quot;Review&quot; }</code></td></tr>
+<tr><th scope="row"><code>dynamic</code></th><td>Use a type from Kotlin/JS whose operations are checked when it runs.</td><td><code>fun recordLabel(record: dynamic) = record.label</code></td></tr>
+<tr><th scope="row"><code>field</code></th><td>Direct an annotation to a property's backing field. Inside a getter or setter, it can also name that field.</td><td><code>@field:JvmFieldMarker val key = &quot;review-desk&quot;</code></td></tr>
+<tr><th scope="row"><code>file</code></th><td>Apply an annotation to the whole file.</td><td><code>@file:JvmName(&quot;ReviewTools&quot;)</code></td></tr>
+<tr><th scope="row"><code>finally</code></th><td>Run a block when leaving <code>try</code>, including after an exception.</td><td><code>try { readReport() } finally { closeReader() }</code></td></tr>
+<tr><th scope="row"><code>get</code></th><td>Declare a getter, the operation that reads a property.</td><td><code>val label: String get() = &quot;Review&quot;</code></td></tr>
+<tr><th scope="row"><code>import</code></th><td>Bring a name from another package into this file.</td><td><code>import java.nio.file.Path</code></td></tr>
+<tr><th scope="row"><code>init</code></th><td>Run a block as an instance is created.</td><td><code>class Desk(val key: String) { init { require(key.isNotEmpty()) } }</code></td></tr>
+<tr><th scope="row"><code>param</code></th><td>Direct an annotation to a constructor parameter.</td><td><code>class Desk(@param:ReviewArgument val key: String)</code></td></tr>
+<tr><th scope="row"><code>property</code></th><td>Direct an annotation to the Kotlin property.</td><td><code>@property:ReviewLabel val key = &quot;review-desk&quot;</code></td></tr>
+<tr><th scope="row"><code>receiver</code></th><td>Apply an annotation to the receiver of an extension.</td><td><code>fun @receiver:ReviewArgument String.cleanKey() = trim()</code></td></tr>
+<tr><th scope="row"><code>set</code></th><td>Declare a setter, the operation that assigns to a property.</td><td><code>var label = &quot;Review&quot;</code> followed by <code>private set</code> on the next line</td></tr>
+<tr><th scope="row"><code>setparam</code></th><td>Apply an annotation to a property's setter parameter.</td><td><code>@setparam:ReviewArgument var label = &quot;Review&quot;</code></td></tr>
+<tr><th scope="row"><code>value</code></th><td>Declare a value class, which wraps a value in a separate type.</td><td><code>@JvmInline value class WorkspaceKey(val text: String)</code></td></tr>
+<tr><th scope="row"><code>where</code></th><td>Supply constraints for a generic type parameter.</td><td><code>fun &lt;T&gt; format(value: T): String where T : CharSequence, T : Comparable&lt;T&gt; = value.toString()</code></td></tr>
+</tbody></table>
+<p>An <strong>annotation</strong> attaches information to a declaration. A property can generate a field and methods, so the targets in the table tell Kotlin which part to annotate. For the fragments with named annotations, a file could declare them this way.</p>
+<pre><code class="language-kotlin">@Target(AnnotationTarget.FIELD)
+annotation class JvmFieldMarker
+
+@Target(AnnotationTarget.VALUE_PARAMETER)
+annotation class ReviewArgument
+
+@Target(AnnotationTarget.PROPERTY)
+annotation class ReviewLabel</code></pre>
+<p>The <code>context</code> fragment uses a Kotlin 2.2 preview feature that requires the <code>-Xcontext-parameters</code> compiler flag. The <code>dynamic</code> fragment belongs in Kotlin/JS. The course exercises use Kotlin/JVM without a preview flag.</p>
+<p>Two names also take on a special meaning without being general keywords. <code>field</code> inside an accessor names the property value kept by that property, as in <code>get() = field.trim()</code>. <code>it</code> can name the single implicit argument to a lambda, as in <code>keys.filter { it.isNotEmpty() }</code>.</p>
+<p><a href="06-kotlin-22-reserved-tokens.html">Previous · Kotlin 2.2 reserved tokens</a> · <a href="08-kotlin-22-declaration-modifiers.html">Next · Kotlin 2.2 declaration modifiers</a></p>
+<p><a href="https://kotlinlang.org/docs/keyword-reference.html">Official Kotlin keyword reference</a> · <a href="https://kotlinlang.org/docs/whatsnew22.html">Kotlin 2.2 release notes</a></p>
+</article></main></body></html>

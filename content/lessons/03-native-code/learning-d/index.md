@@ -1,5 +1,18 @@
 # Learning D Language
 
+## Before the first exercise
+
+D is a general-purpose language used for native applications and systems software. D normally compiles to native machine code for the selected platform.
+
+[Read the introduction to D](../../../start/language-introductions/d.md)
+
+1. [Set up the D tools](foundations/01-set-up-the-d-tools.md) in PowerShell or Bash.
+2. [Read the parts of a D program](foundations/02-read-the-parts-of-a-d-program.md) before writing code.
+3. [Read a build result with D](foundations/03-read-a-build-result.md) when you can explain the input, decision and output.
+
+Keep [D keywords with examples](../../../library/tools/d-keywords.md) available as you work.
+
+
 ## Begin with one small project
 
 Prepare the tools for D, then use the same journey to learn two things in order. Ubuntu 24.04 desktop is the setup used here.
@@ -43,7 +56,10 @@ Allocate once, follow partial failure and test the empty-input case.
 <details markdown="1">
 <summary>Additional explanations and reference links</summary>
 
+<!-- The second title repeated the heading above. The earlier heading is retained for review.
 # Learning D Language
+-->
+<span id="learning-d-language_1"></span>
 
 Create a native program with the D compiler. Learn how source becomes an executable, then check a function with input validation and unit tests.
 

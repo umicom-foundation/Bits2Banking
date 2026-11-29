@@ -336,7 +336,11 @@ Our project—**education** plus **ethical finance**—aims to **serve people** 
 
 With belief, revelation, justice, unity, the Five Pillars, and the ethics of jihād clarified—we next examine how money and markets can enable or destroy justice. Continue to **History of Money** to see how just exchange and sound money kept communities stable, and how manipulation corrupted markets and states.
 
+<!-- The earlier line showed the source filename. The chapter title now links directly to the next chapter.
 **Next chapter:** *History of Money* → `history_of_money.md`
+-->
+
+[Read the next chapter, History of Money](history_of_money.md).
 
 ## Summary (Refresher)
 
@@ -347,7 +351,11 @@ With belief, revelation, justice, unity, the Five Pillars, and the ethics of jih
 - **Jihād** is comprehensive striving: self-reform, knowledge, service, environmental care, and ethical defense against aggression—**without transgression**.
 - **One human family**; racism and supremacism are satanic diseases.
 - **No compulsion**: guidance is clear; choice is free; judgment is Allah’s.
+<!-- The earlier sentence uses “to” with “blueprint”. The active line uses “for” and keeps the author’s point.
 - **Prophets** called to tawḥīd and justice (ISLAM - The Complete Way of Life/The Perfect Blueprint to a successful life); **Qur’an’s signs** invite reflection, **knowledge** strengthens faith.
+-->
+
+- **Prophets** called to tawḥīd and justice (ISLAM - The Complete Way of Life/The perfect blueprint for a successful life); **Qur’an’s signs** invite reflection, **knowledge** strengthens faith.
 - **Trade permitted, riba forbidden**; fairness in exchange is worship.
 - **Money** should track **real value** and **share risk**; we’ll propose **Umicom Financial Markets and Interensic Based Money** later.
 - **Stand firm in justice**; verify news; stop oppression—including by those “on our side”.

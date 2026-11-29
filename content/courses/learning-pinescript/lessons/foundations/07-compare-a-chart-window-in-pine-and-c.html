@@ -1,0 +1,65 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/foundations/07-compare-a-chart-window-in-pine-and-c.html
+
+PURPOSE:
+Compare a confirmed three-bar range with Umicom Framework's native Donchian study.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare a chart window in Pine and C | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Compare a chart window in Pine and C</h1>
+<p>A range or <strong>channel</strong> shows the lowest low and highest high in a window of bars. Its centre is halfway between those bounds. In this exercise, both calculations include the current confirmed bar.</p>
+<h2 id="work-out-the-expected-windows">Work out the expected windows</h2>
+<table><thead><tr><th scope="col">Bar</th><th scope="col">Time in ms</th><th scope="col">Open</th><th scope="col">High</th><th scope="col">Low</th><th scope="col">Close</th><th scope="col">Volume</th></tr></thead><tbody>
+<tr><th scope="row">1</th><td>60000</td><td>100</td><td>106</td><td>98</td><td>102</td><td>1</td></tr>
+<tr><th scope="row">2</th><td>120000</td><td>102</td><td>108</td><td>100</td><td>105</td><td>2</td></tr>
+<tr><th scope="row">3</th><td>180000</td><td>105</td><td>111</td><td>103</td><td>109</td><td>3</td></tr>
+<tr><th scope="row">4</th><td>240000</td><td>109</td><td>112</td><td>104</td><td>106</td><td>4</td></tr>
+</tbody></table>
+<p>With a window of three, bar 3 includes bars 1 through 3. Its bounds are 98 and 111, and its centre is 104.5. Bar 4 includes bars 2 through 4. Its bounds are 100 and 112, and its centre is 106. No complete window exists at bars 1 or 2.</p>
+<h2 id="read-the-pine-calculation">Read the Pine calculation</h2>
+<pre><code class="language-pine">//@version=6
+indicator(&quot;Confirmed three-bar channel&quot;, overlay = true)
+int window = 3
+float windowLow = ta.lowest(low, window)
+float windowHigh = ta.highest(high, window)
+bool showWindow = bar_index &gt;= window - 1 and barstate.isconfirmed
+plot(showWindow ? windowLow : na, title = &quot;Low&quot;, style = plot.style_linebr)
+plot(showWindow ? windowHigh : na, title = &quot;High&quot;, style = plot.style_linebr)
+plot(showWindow ? (windowLow + windowHigh) / 2 : na, title = &quot;Centre&quot;, style = plot.style_linebr)</code></pre>
+<p>Both series calculations run before the display condition. The condition waits for enough bars and shows output only on confirmation. The Pine indicator reads whichever chart it is attached to. Trace the table on paper when the chart has different data.</p>
+<h2 id="inspect-the-same-input-locally">Inspect the same input locally</h2>
+<p>The <a href="../../../../labs/pine-script/inspect-candle-studies.c">native C example</a> supplies these four candles to Umicom Framework. It calls <code>UmiChartCandleStudyCompute</code> with the Donchian study kind and prints the completed samples. The Framework function handles candle validation and calculates the window. The example holds the output on the heap because the result structure can hold many samples.</p>
+<p>To compile the optional example, use Clang with C23 support and a local copy of Bits2Banking next to <code>Umicom-Applications</code>. From the Bits2Banking folder in PowerShell, run:</p>
+<pre><code class="language-powershell">$chartFramework = Join-Path (Get-Location) '../Umicom-Applications/framework'
+clang -std=c23 &quot;-I$chartFramework/include&quot; content/labs/pine-script/inspect-candle-studies.c &quot;$chartFramework/src/chart/candle.c&quot; &quot;$chartFramework/src/chart/candle_study.c&quot; -o inspect-candle-studies.exe
+.\inspect-candle-studies.exe</code></pre>
+<p>Or run these commands in Bash:</p>
+<pre><code class="language-bash">chart_framework=../Umicom-Applications/framework
+clang -std=c23 -I&quot;$chart_framework/include&quot; content/labs/pine-script/inspect-candle-studies.c &quot;$chart_framework/src/chart/candle.c&quot; &quot;$chart_framework/src/chart/candle_study.c&quot; -lm -o inspect-candle-studies
+./inspect-candle-studies</code></pre>
+<p>Fix any compiler error before running the command on the last line. If the compiler cannot find a Framework file, check that the repositories are next to each other. See <a href="../../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up your C tools</a> if you are new to compiling C.</p>
+<p>The native program should print:</p>
+<pre><code class="language-text">time_ms,low,high,centre
+180000,98.00,111.00,104.50
+240000,100.00,112.00,106.00</code></pre>
+<h2 id="know-what-you-have-compared">Know what you have compared</h2>
+<p>A comparison needs the same bars, window and rule for missing values. The C program supplies only confirmed rows. On a live chart the Pine calculation can run on an open bar, but its output is hidden until the bar closes. The four invented rows show how to compare the mathematics on known data. To compare platform outputs numerically, you would first need the exact same series on both sides.</p>
+<p><a href="06-trace-a-simulated-order.html">Previous · Trace a simulated order</a> · <a href="08-pine-script-v6-keywords.html">Next · Pine Script v6 keyword reference</a></p>
+</article></main></body></html>

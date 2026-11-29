@@ -15,6 +15,13 @@ MIT
 
 # Learning Odin
 
+## Before the first exercise
+
+Odin is a compiled systems language. It lets programmers work directly with how data is laid out and how programs use memory. Some projects use it for graphics and native tools.
+
+[Read the introduction to Odin](../../start/language-introductions/systems/odin.md).
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 

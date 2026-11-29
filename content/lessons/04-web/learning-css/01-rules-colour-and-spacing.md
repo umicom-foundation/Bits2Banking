@@ -1,5 +1,8 @@
 # Rules, colour and spacing
 
+New to CSS? [Read the introduction first](../../../start/language-introductions/web-data/css.md).
+
+
 CSS describes how a document is presented. HTML provides the structure; CSS chooses spacing, colours, type and layout.
 
 ## Read one rule

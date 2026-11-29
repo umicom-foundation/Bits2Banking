@@ -1,5 +1,16 @@
 # Learning PHP
 
+## Before the first exercise
+
+PHP is a scripting language often used on web servers. A PHP runtime executes scripts.
+
+[Read the introduction to PHP](../../../start/language-introductions/php.md)
+
+1. [Set up PHP on your computer](foundations/01-set-up-php.md). Use PowerShell to set up Ubuntu on Windows, or open Bash on Ubuntu.
+2. [Learn how a PHP program works](foundations/02-how-php-programs-work.md). Follow a task title from input to output.
+3. [Review the PHP basics](foundations/03-review-the-php-basics.md). Check what the terminal, server and browser do.
+4. [Preview a task title](foundations/04-preview-a-task-title.md). Read text from the terminal and check the result.
+
 Follow the reading order below. Each lesson gives its own setup recap and links to supporting material. Later lessons use the ideas introduced earlier; return to the named prerequisite when a term is unfamiliar.
 
 ## Reading order
@@ -9,6 +20,8 @@ Follow the reading order below. Each lesson gives its own setup recap and links 
 3. [Count text at the right boundary](03-count-text-at-the-right-boundary.md)
 
 ## PHP keywords in practice
+
+[PHP 8.3 keyword index](foundations/php-keywords.md)
 
 Compare the PHP Manual keyword categories with original PHP, pseudocode and native C examples.
 
@@ -25,3 +38,5 @@ Compare the PHP Manual keyword categories with original PHP, pseudocode and nati
 [PHP Manual keyword list](https://www.php.net/manual/en/reserved.keywords.php) · [Parser tokens](https://www.php.net/manual/en/tokens.php) · [Native C23 lab](../../../labs/native/php-keyword-comparison/main.c)
 
 [Open the illustrated course](../../../courses/learning-php/index.html).
+
+[Design registration and sign-in forms](../../05-engineering/learning-cyber-security/16-design-registration-and-web-login.md) after working through form input and validation.

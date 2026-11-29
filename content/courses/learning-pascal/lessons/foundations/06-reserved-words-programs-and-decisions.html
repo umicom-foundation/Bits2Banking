@@ -1,0 +1,73 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pascal/lessons/foundations/06-reserved-words-programs-and-decisions.html
+
+PURPOSE:
+Index ObjFPC reserved words for declarations, values, blocks and decisions.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Pascal reserved words for programs and decisions | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Free Pascal reserved words for programs and decisions</h1>
+<p>Free Pascal recognises these spellings without regard to capital letters. In ObjFPC mode, <code>Begin</code> and <code>begin</code> both start a block. A <strong>reserved word</strong> has a meaning the compiler already knows. Use a different name for a new variable or routine.</p>
+<p>This page and the next cover the reserved words in Free Pascal 3.2.2 with its default ObjFPC mode switches. Some examples are fragments from a larger program. For example, a loop with <code>CheckRow</code> assumes the surrounding file declares that routine.</p>
+<table><thead><tr><th scope="col">Word</th><th scope="col">What it does</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row"><code>and</code></th><td>Require both Boolean conditions, or combine bits.</td><td><code>HasReference and HasCategory</code></td></tr>
+<tr><th scope="row"><code>array</code></th><td>Store elements you can access by index.</td><td><code>Counts: array[1..3] of Integer;</code></td></tr>
+<tr><th scope="row"><code>begin</code></th><td>Open a group of statements.</td><td><code>begin CheckReference; SelectQueue; end;</code></td></tr>
+<tr><th scope="row"><code>bitpacked</code></th><td>Allow Free Pascal to represent elements using only the bits they need.</td><td><code>Flags: bitpacked array[1..8] of Boolean;</code></td></tr>
+<tr><th scope="row"><code>case</code></th><td>Choose a branch using a value.</td><td><code>case Priority of 1: ShowUrgent; 2: ShowNormal; end;</code></td></tr>
+<tr><th scope="row"><code>const</code></th><td>Declare a constant or a read-only parameter.</td><td><code>const ReferenceLength = 7;</code></td></tr>
+<tr><th scope="row"><code>div</code></th><td>Divide integers and return the integer quotient.</td><td><code>FullPages := TicketCount div PageSize;</code></td></tr>
+<tr><th scope="row"><code>do</code></th><td>Introduce the statement controlled by a loop or <code>with</code>.</td><td><code>while HasMore do ReadNext;</code></td></tr>
+<tr><th scope="row"><code>downto</code></th><td>Make a <code>for</code> loop count down to the final value.</td><td><code>for Row := LastRow downto 1 do CheckRow(Row);</code></td></tr>
+<tr><th scope="row"><code>else</code></th><td>Choose the other branch of <code>if</code>, or the fallback of <code>case</code>.</td><td><code>if Valid then ShowQueue else ShowError;</code></td></tr>
+<tr><th scope="row"><code>end</code></th><td>Close a block or a declaration that uses one.</td><td><code>begin WriteLn(Queue); end;</code></td></tr>
+<tr><th scope="row"><code>file</code></th><td>Declare a typed file or use the untyped file type.</td><td><code>Routes: file of LongInt;</code></td></tr>
+<tr><th scope="row"><code>for</code></th><td>Repeat over a range or a collection.</td><td><code>for Row := 1 to Count do ShowRow(Row);</code></td></tr>
+<tr><th scope="row"><code>goto</code></th><td>Jump to a label in the same block in the normal ObjFPC setup.</td><td><code>if Cancelled then goto Done;</code></td></tr>
+<tr><th scope="row"><code>if</code></th><td>Choose what to run based on a condition.</td><td><code>if IsValid then PrintReceipt;</code></td></tr>
+<tr><th scope="row"><code>in</code></th><td>Check membership in a set, or introduce a collection in a <code>for</code> loop.</td><td><code>IsDigit := CurrentChar in ['0'..'9'];</code></td></tr>
+<tr><th scope="row"><code>label</code></th><td>Declare a name for a jump target.</td><td><code>label Done;</code></td></tr>
+<tr><th scope="row"><code>mod</code></th><td>Return the integer remainder.</td><td><code>LastPageRows := TicketCount mod PageSize;</code></td></tr>
+<tr><th scope="row"><code>nil</code></th><td>Represent a pointer or reference that points to no object.</td><td><code>if Reader = nil then ShowError;</code></td></tr>
+<tr><th scope="row"><code>not</code></th><td>Invert a Boolean value or individual bits.</td><td><code>if not IsValid then ShowError;</code></td></tr>
+<tr><th scope="row"><code>of</code></th><td>Introduce the element type or the branches of a <code>case</code>.</td><td><code>type TCounts = array[1..3] of Integer;</code></td></tr>
+<tr><th scope="row"><code>or</code></th><td>Test whether at least one condition holds, or combine bits.</td><td><code>NeedsReview := MissingQueue or MissingReference;</code></td></tr>
+<tr><th scope="row"><code>otherwise</code></th><td>Mark the fallback branch of a <code>case</code> in Free Pascal.</td><td><code>case Code of 1: ShowUrgent; otherwise ShowError; end;</code></td></tr>
+<tr><th scope="row"><code>packed</code></th><td>Request tighter storage for a structured type.</td><td><code>type TCodeBytes = packed array[1..4] of Char;</code></td></tr>
+<tr><th scope="row"><code>program</code></th><td>Name an executable program source.</td><td><code>program RouteTicket;</code></td></tr>
+<tr><th scope="row"><code>record</code></th><td>Group several named fields in one type.</td><td><code>TTicketRoute = record Reference, Queue: String; end;</code></td></tr>
+<tr><th scope="row"><code>repeat</code></th><td>Begin a loop that tests after its body.</td><td><code>repeat ReadNext until ReachedEnd;</code></td></tr>
+<tr><th scope="row"><code>set</code></th><td>Declare a collection of members of an ordinal type.</td><td><code>type TAllowedDigit = set of '0'..'9';</code></td></tr>
+<tr><th scope="row"><code>shl</code></th><td>Shift the bits of an integer to the left.</td><td><code>HighBits := Word(Flags) shl 4;</code></td></tr>
+<tr><th scope="row"><code>shr</code></th><td>Shift the bits of an integer to the right.</td><td><code>VersionBits := Header shr 4;</code></td></tr>
+<tr><th scope="row"><code>string</code></th><td>Declare a text value.</td><td><code>var Queue: String;</code></td></tr>
+<tr><th scope="row"><code>then</code></th><td>Introduce the matching branch of an <code>if</code>.</td><td><code>if Valid then SaveReceipt;</code></td></tr>
+<tr><th scope="row"><code>to</code></th><td>Make a <code>for</code> loop count up to the final value.</td><td><code>for Row := 1 to Count do CheckRow(Row);</code></td></tr>
+<tr><th scope="row"><code>type</code></th><td>Introduce a type declaration.</td><td><code>type TTicketReference = String;</code></td></tr>
+<tr><th scope="row"><code>until</code></th><td>End a <code>repeat</code> loop once the condition is true.</td><td><code>repeat ReadNext until ReachedEnd;</code></td></tr>
+<tr><th scope="row"><code>var</code></th><td>Declare variables or allow a parameter to update the caller's variable.</td><td><code>var Ticket: TTicketRoute;</code></td></tr>
+<tr><th scope="row"><code>while</code></th><td>Repeat while a condition remains true, checking first.</td><td><code>while HasMore do ReadNext;</code></td></tr>
+<tr><th scope="row"><code>with</code></th><td>Use members of a record or object without writing its name each time.</td><td><code>with Ticket do WriteLn(Reference);</code></td></tr>
+<tr><th scope="row"><code>xor</code></th><td>Test whether exactly one Boolean condition holds, or combine differing bits.</td><td><code>OneSelected := LocalQueue xor SharedQueue;</code></td></tr>
+</tbody></table>
+<p>The jump examples need <code>{$GOTO ON}</code> and a label named <code>Done</code> in the same block. The ticket program uses structured loops and decisions. <code>WriteLn</code>, <code>Boolean</code> and <code>True</code> are names supplied by Free Pascal rather than reserved words.</p>
+<p><a href="05-save-a-ticket-routing-receipt.html">Previous · Save a ticket-routing receipt</a> · <a href="07-reserved-words-units-and-types.html">Next · Free Pascal reserved words for units and types</a></p>
+<p><a href="https://github.com/fpc/FPCSource/blob/release_3_2_2/compiler/tokens.pas">Free Pascal 3.2.2 token table</a> · <a href="https://github.com/fpc/FPCSource/blob/release_3_2_2/compiler/globals.pas">ObjFPC mode settings</a></p>
+</article></main></body></html>

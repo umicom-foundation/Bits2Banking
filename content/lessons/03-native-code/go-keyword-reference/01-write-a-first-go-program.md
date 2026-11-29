@@ -5,6 +5,8 @@ File: content/lessons/03-native-code/go-keyword-reference/01-write-a-first-go-pr
 PURPOSE:
 Find the package, the entry function and two ways to give a value a name.
 
+If you have not yet installed Go, follow [Set up Go on your computer](../../02-programming/learning-go/foundations/01-set-up-go.md). The [Go basics recap](../../02-programming/learning-go/foundations/03-review-the-go-basics.md) reviews packages and errors before the worked programs.
+
 AUTHOR AND ORGANISATION:
 Sammy Hegab
 Umicom Foundation

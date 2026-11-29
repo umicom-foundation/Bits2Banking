@@ -1,0 +1,62 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-kotlin/lessons/foundations/08-kotlin-22-declaration-modifiers.html
+
+PURPOSE:
+Show how Kotlin modifiers change declarations and identify the settings that some examples require.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kotlin 2.2 declaration modifiers | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Kotlin 2.2 declaration modifiers</h1>
+<p>A <strong>modifier</strong> tells the compiler something about a class, function, property or parameter. For example, <code>private</code> limits who can call a function. These are short fragments for reference. Start with <code>data</code>, <code>private</code> and <code>override</code> if you are reading an application for the first time.</p>
+<table><thead><tr><th scope="col">Modifier</th><th scope="col">What it does</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row"><code>abstract</code></th><td>Require a subclass to implement a declaration that has no body.</td><td><code>abstract class ReportReader { abstract fun read(): String }</code></td></tr>
+<tr><th scope="row"><code>actual</code></th><td>Provide a platform declaration that matches a common declaration.</td><td><code>actual fun reportFolder(): String = &quot;reports&quot;</code></td></tr>
+<tr><th scope="row"><code>annotation</code></th><td>Declare an annotation type.</td><td><code>annotation class ReviewLabel</code></td></tr>
+<tr><th scope="row"><code>companion</code></th><td>Declare an object associated with a class itself.</td><td><code>class Desk { companion object { const val DEFAULT_KEY = &quot;review&quot; } }</code></td></tr>
+<tr><th scope="row"><code>const</code></th><td>Declare a value the compiler can use as a constant.</td><td><code>const val KEY_LIMIT = 24</code></td></tr>
+<tr><th scope="row"><code>crossinline</code></th><td>Prevent a lambda passed to an inline function from returning out of the caller.</td><td><code>inline fun asTask(crossinline action: () -&gt; Unit): Runnable = Runnable { action() }</code></td></tr>
+<tr><th scope="row"><code>data</code></th><td>Generate members such as equality, <code>toString</code> and <code>copy</code> from primary constructor properties.</td><td><code>data class ReviewReport(val title: String)</code></td></tr>
+<tr><th scope="row"><code>enum</code></th><td>Declare a type with a fixed set of named entries.</td><td><code>enum class ReviewState { READY, WAITING }</code></td></tr>
+<tr><th scope="row"><code>expect</code></th><td>Declare an API in common code whose implementation is required for each target.</td><td><code>expect fun reportFolder(): String</code></td></tr>
+<tr><th scope="row"><code>external</code></th><td>Declare a function supplied from outside Kotlin.</td><td><code>external fun nativeReportCount(): Int</code></td></tr>
+<tr><th scope="row"><code>final</code></th><td>Disallow further overrides of a member.</td><td><code>final override fun label(): String = &quot;Archived&quot;</code></td></tr>
+<tr><th scope="row"><code>infix</code></th><td>Allow a one-argument function call without a dot and parentheses.</td><td><code>infix fun String.hasPart(part: String): Boolean = contains(part)</code></td></tr>
+<tr><th scope="row"><code>inline</code></th><td>Allow the compiler to put the function and appropriate lambda bodies at the call site.</td><td><code>inline fun review(action: () -&gt; Unit) = action()</code></td></tr>
+<tr><th scope="row"><code>inner</code></th><td>Let a nested class reach the outer instance.</td><td><code>class Desk(val key: String) { inner class Label { fun text() = key } }</code></td></tr>
+<tr><th scope="row"><code>internal</code></th><td>Make a declaration available inside its compilation module.</td><td><code>internal fun normaliseKey(key: String) = key.trim()</code></td></tr>
+<tr><th scope="row"><code>lateinit</code></th><td>Delay assigning a non-null property of a supported reference type.</td><td><code>lateinit var pendingReport: ReviewReport</code></td></tr>
+<tr><th scope="row"><code>noinline</code></th><td>Keep a lambda parameter as a separate callable value in an inline function.</td><td><code>inline fun bind(run: () -&gt; Unit, noinline followUp: () -&gt; Unit): () -&gt; Unit { run(); return followUp }</code></td></tr>
+<tr><th scope="row"><code>open</code></th><td>Allow a class to be extended or a member to be overridden.</td><td><code>open class ProfileReader</code></td></tr>
+<tr><th scope="row"><code>operator</code></th><td>Define an operation with Kotlin operator or indexing syntax.</td><td><code>operator fun ReviewList.get(index: Int): String = names[index]</code></td></tr>
+<tr><th scope="row"><code>out</code></th><td>Mark a type parameter as safe to use in an output position.</td><td><code>interface Source&lt;out T&gt; { fun read(): T }</code></td></tr>
+<tr><th scope="row"><code>override</code></th><td>Provide a new implementation for an inherited member.</td><td><code>override fun read(): String = &quot;Treasury Review&quot;</code></td></tr>
+<tr><th scope="row"><code>private</code></th><td>Keep access within the enclosing class or, for a top-level declaration, the same file.</td><td><code>private fun validKey(key: String) = key.isNotEmpty()</code></td></tr>
+<tr><th scope="row"><code>protected</code></th><td>Allow access from the declaring class and its subclasses.</td><td><code>protected fun resetReader() { currentIndex = 0 }</code></td></tr>
+<tr><th scope="row"><code>public</code></th><td>Make the declaration visible wherever the enclosing declaration can be used.</td><td><code>public fun describeWorkspace() = &quot;Review&quot;</code></td></tr>
+<tr><th scope="row"><code>reified</code></th><td>Make a type parameter available for runtime type tests inside an inline function.</td><td><code>inline fun &lt;reified T&gt; matches(value: Any): Boolean = value is T</code></td></tr>
+<tr><th scope="row"><code>sealed</code></th><td>Restrict which declarations may directly extend a class or interface.</td><td><code>sealed interface ReviewOutcome</code></td></tr>
+<tr><th scope="row"><code>suspend</code></th><td>Allow a function to call suspending operations and be used in coroutine code.</td><td><code>suspend fun readNext(): String = &quot;Next report&quot;</code></td></tr>
+<tr><th scope="row"><code>tailrec</code></th><td>Ask the compiler to turn eligible tail recursion into a loop.</td><td><code>tailrec fun countDown(left: Int): Int = if (left &lt;= 0) 0 else countDown(left - 1)</code></td></tr>
+<tr><th scope="row"><code>vararg</code></th><td>Accept a variable number of values at a call site.</td><td><code>fun showKeys(vararg keys: String) = println(keys.joinToString())</code></td></tr>
+</tbody></table>
+<p><code>expect</code> and <code>actual</code> belong in different parts of a multiplatform project. The common part declares the operation, and each platform supplies an implementation. The <code>external</code> example shows a declaration only. A Kotlin/JVM program that calls it needs the corresponding native library loaded. The <code>final override</code> and <code>override</code> fragments belong in a subclass or a class that implements an interface.</p>
+<p><a href="07-kotlin-22-contextual-keywords.html">Previous · Kotlin 2.2 contextual keywords</a> · <a href="../03-convert-command-line-text.html">Next · Convert command-line text into checked values</a></p>
+<p><a href="https://kotlinlang.org/docs/keyword-reference.html">Official Kotlin keyword reference</a></p>
+</article></main></body></html>

@@ -5,7 +5,7 @@
   "title": "Learning Kotlin",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 4,
+  "revision": 6,
   "compatibility": {
     "minimum": [
       0,
@@ -20,12 +20,148 @@
   },
   "resources": [
     {
+      "id": "resource-7d43d00572d6d51fcd3b6207",
+      "title": "Introduction to Kotlin",
+      "topic": "kotlin",
+      "path": "content/start/language-introductions/kotlin.md",
+      "kind": "guide",
+      "sha256": "f64bced2ddeef00c9b7d5f93116d00a5de121a39aed6899f4f4ad899d3dd69a1"
+    },
+    {
       "id": "resource-908730e71a068f3e03ce7643",
       "title": "Learning Kotlin — course guide",
       "topic": "learning-kotlin",
       "path": "content/courses/learning-kotlin/index.html",
       "kind": "guide",
-      "sha256": "950c703ffb3e8868a4a1e8a14df7040653af0388f6db2ab4ec4d5144f66c14b5"
+      "sha256": "3b6a772a00f41ff084715e8e1f63a4d17fdb6c5b4a8301944cc7d172d3f480eb"
+    },
+    {
+      "id": "resource-28ee5a4743e95d47b732aa",
+      "title": "Set up Kotlin on your computer",
+      "topic": "learning-kotlin",
+      "path": "content/courses/learning-kotlin/lessons/foundations/01-set-up-kotlin.html",
+      "kind": "lesson",
+      "sha256": "62466046de64336e02726e123825a924f35cfd58b9343f773b40c3221461040b"
+    },
+    {
+      "id": "resource-0d4ff371b73d16d4f2b49c",
+      "title": "Set up Kotlin on your computer — Markdown manuscript",
+      "topic": "learning-kotlin",
+      "path": "content/lessons/02-programming/learning-kotlin/foundations/01-set-up-kotlin.md",
+      "kind": "lesson",
+      "sha256": "ace237b03d0eeb4acdc719fa94d6484c04ab67893bc7f83e88588f54a45e8dbd"
+    },
+    {
+      "id": "resource-de89e76574610828dcb44b",
+      "title": "How a Kotlin program works",
+      "topic": "learning-kotlin",
+      "path": "content/courses/learning-kotlin/lessons/foundations/02-how-a-kotlin-program-works.html",
+      "kind": "lesson",
+      "sha256": "1ef02a415dceeb2aca3ff63bfdf5778f19c9e3dbb13bfd2acc39786fd0fc8642"
+    },
+    {
+      "id": "resource-063126a1a89d928e4c5c81",
+      "title": "How a Kotlin program works — Markdown manuscript",
+      "topic": "learning-kotlin",
+      "path": "content/lessons/02-programming/learning-kotlin/foundations/02-how-a-kotlin-program-works.md",
+      "kind": "lesson",
+      "sha256": "b3318e37375fd55facaf81089d4a538425888505fd5deff3da66675a83fb0c35"
+    },
+    {
+      "id": "resource-05b6df5285b01783c4e750",
+      "title": "Review the Kotlin basics",
+      "topic": "learning-kotlin",
+      "path": "content/courses/learning-kotlin/lessons/foundations/03-review-the-kotlin-basics.html",
+      "kind": "lesson",
+      "sha256": "47b586276ef6b6098805d0922f9350c8d7dd43d7a707eb519a9e5cd64351e888"
+    },
+    {
+      "id": "resource-12de8fdc6e3d3fbf99e359",
+      "title": "Review the Kotlin basics — Markdown manuscript",
+      "topic": "learning-kotlin",
+      "path": "content/lessons/02-programming/learning-kotlin/foundations/03-review-the-kotlin-basics.md",
+      "kind": "lesson",
+      "sha256": "f30fb2efe07887e0450a63a1adb25182697114b8419ebd91c770285d55bf719d"
+    },
+    {
+      "id": "resource-838900dfaf96f4bc3d5a55",
+      "title": "Read and check a workspace profile",
+      "topic": "learning-kotlin",
+      "path": "content/courses/learning-kotlin/lessons/foundations/04-read-and-check-a-workspace-profile.html",
+      "kind": "lesson",
+      "sha256": "66d4769dd2c98395a64f8e686618d01b2f8314d771a066bee3fcb5bf71120120"
+    },
+    {
+      "id": "resource-6e035ac1fc50828a2c72fe",
+      "title": "Read and check a workspace profile — Markdown manuscript",
+      "topic": "learning-kotlin",
+      "path": "content/lessons/02-programming/learning-kotlin/foundations/04-read-and-check-a-workspace-profile.md",
+      "kind": "lesson",
+      "sha256": "2a787283fc09035812c4d8ddbdd6e92b13142efac6b788df1591e888a9c68817"
+    },
+    {
+      "id": "resource-7976db11ccaca04e2f081d",
+      "title": "Write a workspace profile to a file",
+      "topic": "learning-kotlin",
+      "path": "content/courses/learning-kotlin/lessons/foundations/05-write-a-workspace-profile.html",
+      "kind": "lesson",
+      "sha256": "4cdcb134f60d8d0ffc3e0be31ee79f56a65f2d15394798000642ccdf2c2ac0cc"
+    },
+    {
+      "id": "resource-81bffdf8eea1c6fee90cc9",
+      "title": "Write a workspace profile to a file — Markdown manuscript",
+      "topic": "learning-kotlin",
+      "path": "content/lessons/02-programming/learning-kotlin/foundations/05-write-a-workspace-profile.md",
+      "kind": "lesson",
+      "sha256": "d85b63b3c37263cec802e9ec6f55b301b461d13234c6242e5a69fb26c6ca7c2c"
+    },
+    {
+      "id": "resource-c9f67d023d979a3a4f5dd1",
+      "title": "Kotlin 2.2 reserved tokens",
+      "topic": "learning-kotlin",
+      "path": "content/courses/learning-kotlin/lessons/foundations/06-kotlin-22-reserved-tokens.html",
+      "kind": "lesson",
+      "sha256": "038f35a170025d67d90b92c41da9eb3c74ce23ff335d0cfe17848e0dcf05d36b"
+    },
+    {
+      "id": "resource-a69046cbb03949d16bc29e",
+      "title": "Kotlin 2.2 reserved tokens — Markdown manuscript",
+      "topic": "learning-kotlin",
+      "path": "content/lessons/02-programming/learning-kotlin/foundations/06-kotlin-22-reserved-tokens.md",
+      "kind": "lesson",
+      "sha256": "7385e96b6e9e8a822f02f0fda450f3836612fdc7c73832be0e99a1dee6a98174"
+    },
+    {
+      "id": "resource-ca58bd12f22a7c1dad1909",
+      "title": "Kotlin 2.2 contextual keywords",
+      "topic": "learning-kotlin",
+      "path": "content/courses/learning-kotlin/lessons/foundations/07-kotlin-22-contextual-keywords.html",
+      "kind": "lesson",
+      "sha256": "d97a8e12abe1e1d34a8953622dceebfef66c6f3baf7e512561a6c91d94e9c1fb"
+    },
+    {
+      "id": "resource-34016ad720b6520e6d8d36",
+      "title": "Kotlin 2.2 contextual keywords — Markdown manuscript",
+      "topic": "learning-kotlin",
+      "path": "content/lessons/02-programming/learning-kotlin/foundations/07-kotlin-22-contextual-keywords.md",
+      "kind": "lesson",
+      "sha256": "fdd7ab857b35e897599b6356f9cde7f6e5e250975e7401710548ee0a19c0c75a"
+    },
+    {
+      "id": "resource-4784de2224994b6e0837d4",
+      "title": "Kotlin 2.2 declaration modifiers",
+      "topic": "learning-kotlin",
+      "path": "content/courses/learning-kotlin/lessons/foundations/08-kotlin-22-declaration-modifiers.html",
+      "kind": "lesson",
+      "sha256": "4317f478511b743366c7f3e4bf61fc39522cf42ab614f2e392b73773db835741"
+    },
+    {
+      "id": "resource-b88fea04a872a4f83a4805",
+      "title": "Kotlin 2.2 declaration modifiers — Markdown manuscript",
+      "topic": "learning-kotlin",
+      "path": "content/lessons/02-programming/learning-kotlin/foundations/08-kotlin-22-declaration-modifiers.md",
+      "kind": "lesson",
+      "sha256": "9599697a0367fa325f2eafffd1172b0e88814ccc977bc5751209a270b7771874"
     },
     {
       "id": "resource-0fdab142da03c2273e982110",
@@ -33,7 +169,7 @@
       "topic": "learning-kotlin",
       "path": "content/courses/learning-kotlin/lessons/01-tools-and-first-program.html",
       "kind": "lesson",
-      "sha256": "ef22238be67c31a27e94fe0ce1d22be64b00bd56d79921dc15c57fd2c95b8853"
+      "sha256": "c47f6057563a9eeaededad2ee531164e1e5173804e7a23cefc516c51172eb867"
     },
     {
       "id": "resource-cacaf487b158d36dc636e3c6",
@@ -41,7 +177,7 @@
       "topic": "learning-kotlin",
       "path": "content/lessons/02-programming/learning-kotlin/01-tools-and-first-program.md",
       "kind": "lesson",
-      "sha256": "3444245327fe40c368de695bb0dc1abf5074d93637b29eae39febcf64163ec80"
+      "sha256": "67e94a2737ceac7e88749d2aa442d94ab33debb51e63265ac677d76018b038c5"
     },
     {
       "id": "resource-081aaad5f526145ab2f8e501",
@@ -226,6 +362,14 @@
       "path": "content/simple-steps/practice/learning-kotlin.md",
       "kind": "guide",
       "sha256": "c12361cfa2a6c49179523c78137ba13c9137219887a8d44fe6e7ee0cf0af3651"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058cc",
+      "title": "Windows Start search showing the PowerShell choices",
+      "topic": "learning-kotlin",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
     }
   ]
 }

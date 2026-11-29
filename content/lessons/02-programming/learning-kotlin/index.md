@@ -1,5 +1,28 @@
 # Learning Kotlin
 
+## Before the first exercise
+
+Kotlin is a general-purpose language used for Android applications and other software. Kotlin has several build targets.
+
+[Read the introduction to Kotlin](../../../start/language-introductions/kotlin.md)
+
+## Kotlin foundations
+
+1. [Set up Kotlin on your computer](foundations/01-set-up-kotlin.md)
+2. [How a Kotlin program works](foundations/02-how-a-kotlin-program-works.md)
+3. [Review the Kotlin basics](foundations/03-review-the-kotlin-basics.md)
+4. [Read and check a workspace profile](foundations/04-read-and-check-a-workspace-profile.md)
+5. [Write a workspace profile to a file](foundations/05-write-a-workspace-profile.md)
+
+## Kotlin keyword reference
+
+1. [Kotlin 2.2 reserved tokens](foundations/06-kotlin-22-reserved-tokens.md)
+2. [Kotlin 2.2 contextual keywords](foundations/07-kotlin-22-contextual-keywords.md)
+3. [Kotlin 2.2 declaration modifiers](foundations/08-kotlin-22-declaration-modifiers.md)
+
+## Continue to the worked lessons
+
+
 Start with the first module and follow its lessons in order. Later project modules build on the earlier ideas. Each exercise identifies the source files, setup, expected result and recovery steps; keep your practice work in a separate folder.
 
 ## First programme and input
@@ -34,7 +57,10 @@ Explain nullable results, exception ownership and the programme entry point.
 <details markdown="1">
 <summary>Additional explanations and reference links</summary>
 
+<!-- The second title repeated the heading above. The earlier heading is retained for review.
 # Learning Kotlin
+-->
+<span id="learning-kotlin_1"></span>
 
 Write and check a small lesson-progress program. Start with installing a JDK and the Kotlin compiler, then create a file, compile it and explain its values and functions.
 

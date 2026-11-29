@@ -1,0 +1,329 @@
+# Umicom Bits2Banking
+# File: knowledge/registries/maths-written-order.tsv
+#
+# PURPOSE:
+#   Maintain the displayed titles and manuscript order for Mathematics for AI.
+#
+# AUTHOR AND ORGANISATION:
+# Sammy Hegab
+# Umicom Foundation
+#
+# LICENCE:
+# MIT
+unit	title	manuscript
+1	Numbers, fractions and percentages	01-counting-ratios-and-percentages.md
+2	Variables, expressions and functions	02-variables-and-functions.md
+3	Vectors, coordinates and dot products	03-vectors-and-dot-products.md
+4	Matrices, shapes and multiplication	04-matrices-and-shapes.md
+5	Probability, softmax and learning loss	05-probability-softmax-and-loss.md
+6	Derivatives, gradients and the chain rule	06-derivatives-and-chain-rule.md
+7	Angles, sine, cosine and rotary position	07-angles-and-rotary-position.md
+8	Attention, token positions and KV-cache work	08-attention-and-kv-work.md
+9	Reading mathematical formulas in native C23	09-reading-maths-in-code.md
+10	Gradient descent and the learning rate	10-gradient-descent-and-learning-rate.md
+11	From matrix projections to trainable weights	11-matrix-weights-and-training.md
+12	Finite differences, numerical tolerance and fair tests	12-finite-differences-and-floating-point.md
+13	From attention scores to a weighted answer	13-attention-scores-and-causal-masks.md
+14	Verify gradients independently	14-independent-gradient-checks.md
+15	Repeatability, precision and trustworthy evidence	15-repeatability-and-precision.md
+16	Tensor shapes, rows and attention heads	16-tensor-shapes-and-indexing.md
+17	Backpropagation with one understandable example	17-backpropagation-from-a-small-example.md
+18	Memory budgets, peak allocation and safe rollback	18-memory-budgets-and-rollback.md
+19	Evidence and Numerical Tolerances	19-evidence-thresholds-and-uncertainty.md
+20	Chain Rule and Computation Graphs	20-matrix-chain-rule-and-computation-graphs.md
+21	Cross-entropy for next-token learning	21-cross-entropy-for-native-fine-tuning.md
+22	Low-rank residuals and frozen models	22-low-rank-residuals-and-frozen-models.md
+23	Projection Adapters and Parameter Counts	23-projection-adapters-and-parameter-counts.md
+24	Gradients Through Low-Rank Projections	24-gradients-through-low-rank-projections.md
+25	Loss Masks and Next-Token Alignment	25-loss-masks-and-next-token-alignment.md
+26	Gradient Flow Through Selected Rows	26-gradient-flow-through-selected-rows.md
+27	Selected Gradients Through a Transformer	27-selected-gradient-paths-in-transformers.md
+28	Parameter Budgets and Evaluation Loss	28-parameter-budgets-and-evaluation-loss.md
+29	A Fair Average Across Answer Tokens	29-token-weighted-loss.md
+30	Accuracy and Perplexity Are Different	30-accuracy-and-perplexity.md
+31	Shuffle Training Examples Without Repeating Them	31-permutations-without-replacement.md
+32	Count Safely and Identify Experiments	32-integer-bounds-and-evidence-identities.md
+33	Epoch Cursors and Integer Invariants	33-epoch-cursors-and-integer-invariants.md
+34	Hashes, Content Identity and Signatures	34-hashes-content-identity-and-signatures.md
+35	SGD, AdamW and Restart State	35-sgd-and-adamw-state-for-restarts.md
+36	Token-Weighted Held-Out Averages	36-token-weighted-held-out-averages.md
+37	Quality Thresholds and Honest Trade-offs	37-quality-thresholds-and-tradeoffs.md
+38	Binary Layouts and Safe Capacity	38-binary-layouts-and-safe-capacity.md
+39	Counting neural network parameters	39-model-parameter-counts-and-shapes.md
+40	The arithmetic of low-rank adapters	40-low-rank-factorisation-counts.md
+41	Compute KV cache memory	41-attention-cache-and-memory-units.md
+42	Working out optimiser storage	42-moments-gradients-and-storage.md
+43	Why attention work grows quadratically	43-attention-score-matrix-growth.md
+44	Convert timing observations into rates	44-training-throughput-and-uncertainty.md
+45	Comparing models with multiple objectives	45-loss-accuracy-and-objective-tradeoffs.md
+46	Overflow-safe multiplication and addition	46-safe-capacity-arithmetic.md
+47	Count parameters in several Transformer layers	47-count-parameters-in-transformer-layers.md
+48	Track tensor shapes from embeddings to logits	48-track-tensor-shapes-through-the-stack.md
+49	Prove that future tokens do not change earlier outputs	49-prove-causal-prefix-independence.md
+50	Combine cross-entropy for selected answer tokens	50-combine-selected-token-cross-entropies.md
+51	Understand deterministic training permutations	51-understand-deterministic-training-permutations.md
+52	Measure a portable stacked-model checkpoint	52-measure-portable-stacked-checkpoint-sizes.md
+53	Compare training loss with held-out loss	53-compare-training-and-heldout-loss.md
+54	Estimate full-context generation work across layers	54-estimate-full-context-generation-work.md
+55	Unit 55 — Logit rankings and the most likely token	55-logit-rankings-and-the-most-likely-token.md
+56	Unit 56 — Temperature and probability concentration	56-temperature-and-probability-concentration.md
+57	Unit 57 — Top-K versus top-p nucleus membership	57-topk-versus-topp-nucleus-membership.md
+58	Unit 58 — Left-padding and token position indices	58-left-padding-and-token-position-indices.md
+59	Unit 59 — Count full-context token-layer work	59-count-full-context-token-layer-work.md
+60	Unit 60 — Weighted selected-token loss and perplexity	60-weighted-selected-token-loss-and-perplexity.md
+61	Unit 61 — Hash ordered tokens independently of the CPU word size	61-hash-ordered-tokens-portably.md
+62	Unit 62 — Absolute loss thresholds versus accuracy thresholds	62-absolute-loss-thresholds-versus-accuracy.md
+63	Unit 63 — Prefill and decoding work, counted carefully	63-prefill-and-decoding-row-arithmetic.md
+64	Unit 64 — Why the attention score table grows quadratically	64-quadratic-attention-and-causal-mask.md
+65	Unit 65 — Distinguish saved activations from stored weights	65-activation-memory-is-not-parameter-memory.md
+66	Unit 66 — Understand quantisation as a controlled numerical approximation	66-quantisation-error-and-the-accuracy-budget.md
+67	Unit 67 — Calculate tokens per second without hiding prefill	67-throughput-first-token-and-decode-time.md
+68	Unit 68 — Combine numerical gates without confusing their meanings	68-loss-thresholds-and-model-admission.md
+69	Unit 69 — Count UTF-8 bytes separately from displayed characters	69-utf8-byte-sequences-and-character-counts.md
+70	Unit 70 — Calculate capacity for streamed Unicode scalars	70-safe-buffer-capacity-for-streamed-utf8.md
+71	Mathematics for AI · Unit 71 — Count Token-Layer Rows in a Proposed Cache	71-count-token-layer-rows-in-a-cache-plan.md
+72	Mathematics for AI · Unit 72 — Calculate What a Causal Prefix Can and Cannot See	72-calculate-causal-prefix-invariance.md
+73	Mathematics for AI · Unit 73 — Separate Logit Agreement from Token Agreement	73-separate-logit-parity-from-token-agreement.md
+74	Mathematics for AI · Unit 74 — Keep Absolute Token Positions Distinct from Ring Slots	74-keep-absolute-positions-through-rolling-windows.md
+75	Mathematics for AI · Unit 75 — Budget Raw Key/Value Storage Across Transformer Layers	75-budget-key-value-memory-across-layers.md
+76	Mathematics for AI · Unit 76 — Measure Inference Timing Without Confusing Workload and Speed	76-measure-time-and-uncertainty-honestly.md
+77	Mathematics for AI · Unit 77 — Calculate Complete HTML and Markdown Course Coverage	77-calculate-html-and-markdown-coverage.md
+78	Mathematics for AI · Unit 78 — Calculate Source-Preserving HTML Output Capacity	78-calculate-source-preserving-html-output-capacity.md
+79	Mathematics for AI · Unit 79 — Read The Right Logit Row	79-read-the-right-logit-row.md
+80	Mathematics for AI · Unit 80 — Causal Suffix Invariance	80-causal-suffix-invariance.md
+81	Mathematics for AI · Unit 81 — Pending Samples And Append Counts	81-pending-samples-and-append-counts.md
+82	Mathematics for AI · Unit 82 — Calculate Real Token Layer Work	82-calculate-real-token-layer-work.md
+83	Mathematics for AI · Unit 83 — Compare Actual And Planned Cache Work	83-compare-actual-and-planned-cache-work.md
+84	Mathematics for AI · Unit 84 — Count Evictions After Context Fills	84-count-evictions-after-context-fills.md
+85	Mathematics for AI · Unit 85 — Read Content Hash Identities	85-read-content-hash-identities.md
+86	Mathematics for AI · Unit 86 — Budget Key Value Memory	86-budget-key-value-memory.md
+87	Mathematics for AI · Unit 87 — Choose A Numerical Parity Tolerance	87-choose-a-numerical-parity-tolerance.md
+88	Mathematics for AI · Unit 88 — Interpret Nucleus Membership	88-interpret-nucleus-membership.md
+89	Mathematics for AI · Unit 89 — Track UTF-8 As Bytes	89-track-utf8-as-bytes.md
+90	Mathematics for AI · Unit 90 — Design Independent Regression Evidence	90-design-independent-regression-evidence.md
+91	Mathematics for AI — Unit 91: Calculate a Three-Dimensional K/V Shape	91-calculate-a-three-dimensional-k-v-shape.md
+92	Mathematics for AI — Unit 92: Count Appends and Full Rebuilds	92-count-appends-and-full-rebuilds.md
+93	Mathematics for AI — Unit 93: Verify a One-Step Rolling Sequence	93-verify-a-one-step-rolling-sequence.md
+94	Mathematics for AI — Unit 94: Convert K/V Floats into Memory Bytes	94-convert-k-v-floats-into-memory-bytes.md
+95	Mathematics for AI — Unit 95: Reject Unsafe Capacity Multiplication	95-reject-unsafe-capacity-multiplication.md
+96	Mathematics for AI — Unit 96: Distinguish Finite Values From NaN	96-distinguish-finite-values-from-nan.md
+97	Mathematics for AI — Unit 97: Separate SHA-256 Content Identity From Trust	97-separate-sha-256-content-identity-from-trust.md
+98	Mathematics for AI — Unit 98: Locate a Row in Layer-Major Storage	98-locate-a-row-in-layer-major-storage.md
+99	Mathematics for AI — Unit 99: Compare Predicted and Observed Row Counts	99-compare-predicted-and-observed-row-counts.md
+100	Mathematics for AI — Unit 100: Calculate Failure-Atomic Replacement	100-calculate-failure-atomic-replacement.md
+101	Mathematics for AI — Unit 101: Distinguish Attention Scores From Values	101-distinguish-attention-scores-from-values.md
+102	Mathematics for AI — Unit 102: Keep Softmax Numerically Stable	102-keep-softmax-numerically-stable.md
+103	Mathematics for AI — Unit 103: Compare Full-Context and Prefix Work	103-compare-full-context-and-prefix-work.md
+104	Mathematics for AI — Unit 104: Distinguish Latency From Workload	104-distinguish-latency-from-workload.md
+105	Mathematics for AI — Unit 105: Count every K/V projection element	105-count-projection-tensor-elements.md
+106	Mathematics for AI — Unit 106: Compare fixed-position prefix rows numerically	106-compare-multilayer-prefix-rows.md
+107	Mathematics for AI — Unit 107: Understand frozen checkpoint fingerprints	107-interpret-frozen-checkpoint-identities.md
+108	Mathematics for AI — Unit 108: Measure numerical error without claiming speed	108-measure-error-without-claiming-speed.md
+109	Mathematics for AI — Unit 109: Separate stored K/V rows from executed token-layer work	109-separate-stored-from-executed-token-rows.md
+110	Mathematics for AI — Unit 110: Check layer-major address arithmetic	110-check-layer-major-address-arithmetic.md
+111	Mathematics for AI — Unit 111: Understand temporary graph memory and rollback	111-understand-memory-rollback-and-peak.md
+112	Mathematics for AI — Unit 112: Design controlled inference benchmarks	112-design-controlled-inference-benchmarks.md
+113	Count multi-layer Q/K/V tensor shapes	113-count-multilayer-qkv-tensor-shapes.md
+114	Calculate one-query causal attention by hand	114-calculate-one-query-attention-by-hand.md
+115	Keep softmax stable by subtracting the maximum	115-keep-softmax-stable-by-subtracting-the-maximum.md
+116	Extract the last attention row with a selector	116-extract-the-last-attention-row-with-a-selector.md
+117	Calculate layer normalisation by hand	117-calculate-layer-normalisation-by-hand.md
+118	Follow residual connections and ReLU	118-follow-residual-connections-and-relu.md
+119	Measure logit parity with an absolute tolerance	119-measure-logit-parity-with-an-absolute-tolerance.md
+120	Understand seeded nucleus sampling	120-understand-seeded-nucleus-sampling.md
+121	Separate projection work from attention work	121-separate-projection-work-from-attention-work.md
+122	Distinguish byte tokens from UTF-8 characters	122-distinguish-byte-tokens-from-utf8-characters.md
+123	Count full-window rollovers correctly	123-count-full-window-rollovers-correctly.md
+124	Compare Release timings with uncertainty	124-compare-release-timings-with-uncertainty.md
+125	Identify single-query attention dimensions	125-identify-single-query-attention-dimensions.md
+126	Calculate scaled dot products and temperature	126-calculate-scaled-dot-products-and-temperature.md
+127	Derive stable online softmax	127-derive-stable-online-softmax.md
+128	Accumulate weighted value vectors	128-accumulate-weighted-values.md
+129	Reason about masked softmax and invalid rows	129-reason-about-masked-softmax.md
+130	Reconstruct multi-head output shapes	130-reconstruct-multihead-output-shapes.md
+131	Calculate absolute and relative parity errors	131-calculate-absolute-and-relative-parity-errors.md
+132	Calculate cache and scratch memory separately	132-calculate-cache-and-scratch-memory.md
+133	Prove prefix-position invariance for appends	133-prove-prefix-position-invariance.md
+134	Count rollover rebuilds for bounded context	134-count-rollover-rebuilds-for-bounded-context.md
+135	Estimate attention arithmetic and memory traffic	135-estimate-attention-arithmetic-and-memory-traffic.md
+136	Read paired latency measurements and uncertainty	136-read-paired-latency-measurements.md
+137	Mathematics for AI — Unit 137: Derive a stable softmax normaliser	137-derive-a-stable-softmax-normaliser.md
+138	Mathematics for AI — Unit 138: Calculate a probability-weighted value vector	138-calculate-a-weighted-value-vector.md
+139	Mathematics for AI — Unit 139: Count prefill and decode score pairs	139-count-prefill-and-decode-score-pairs.md
+140	Mathematics for AI — Unit 140: Map grouped-query head indices	140-map-grouped-query-head-indices.md
+141	Mathematics for AI — Unit 141: Calculate model-wide KV-cache bytes	141-calculate-model-wide-kv-cache-bytes.md
+142	Mathematics for AI — Unit 142: Quantise a float with a symmetric scale	142-quantise-a-float-with-a-symmetric-scale.md
+143	Mathematics for AI — Unit 143: Measure absolute and scale-aware error	143-measure-absolute-and-scale-aware-error.md
+144	Mathematics for AI — Unit 144: Calculate paged KV internal fragmentation	144-calculate-paged-kv-internal-fragmentation.md
+145	Mathematics for AI — Unit 145: Rotate a two-dimensional positional pair	145-rotate-a-two-dimensional-position-pair.md
+146	Mathematics for AI — Unit 146: Compare arithmetic intensity with bandwidth	146-compare-arithmetic-intensity-with-bandwidth.md
+147	Mathematics for AI — Unit 147: Follow greedy speculative token verification	147-follow-greedy-speculative-token-verification.md
+148	Mathematics for AI — Unit 148: Separate TTFT, TPOT and throughput	148-separate-ttft-tpot-and-throughput.md
+149	Mathematics for AI — Unit 149: Locate the newest query row	149-locate-the-newest-query-row.md
+150	Mathematics for AI — Unit 150: Calculate final-row attention weights	150-calculate-final-row-attention-weights.md
+151	Mathematics for AI — Unit 151: Count single-query head operations	151-count-single-query-head-operations.md
+152	Mathematics for AI — Unit 152: Compare full-query rows with one row	152-compare-full-query-rows-with-one-row.md
+153	Mathematics for AI — Unit 153: Calculate operator scratch bytes	153-calculate-operator-scratch-bytes.md
+154	Mathematics for AI — Unit 154: Compute absolute-plus-relative error	154-compute-absolute-plus-relative-error.md
+155	Mathematics for AI — Unit 155: Track window-rollover position indices	155-track-window-rollover-position-indices.md
+156	Mathematics for AI — Unit 156: Calculate grouped-query cache ratios	156-calculate-gqa-cache-head-ratio.md
+157	Mathematics for AI — Unit 157: Estimate KV read bandwidth floors	157-estimate-kv-read-bandwidth-floor.md
+158	Mathematics for AI — Unit 158: Bound reused prefix validity	158-bound-reused-prefix-validity.md
+159	Mathematics for AI — Unit 159: Distinguish logit and token agreement	159-distinguish-logit-and-token-agreement.md
+160	Mathematics for AI — Unit 160: Construct an integrated evidence matrix	160-construct-the-integrated-evidence-matrix.md
+161	Calculate TTFT and end-to-end latency	161-calculate-time-to-first-token-vs-end-to-end.md
+162	Convert monotonic timestamps to milliseconds	162-convert-monotonic-timestamps-to-milliseconds.md
+163	Calculate paired runtime ratios	163-calculate-paired-runtime-ratios.md
+164	Compare alternating A/B run orders	164-compare-alternating-ab-run-orders.md
+165	Compute medians and simple spread	165-compute-medians-and-spread.md
+166	Apply absolute plus relative logit tolerances	166-apply-absolute-plus-relative-logit-tolerances.md
+167	Estimate actual KV payload bytes	167-estimate-actual-kv-payload-bytes.md
+168	Count rollover transitions with pending samples	168-count-rollover-transitions-with-pending-samples.md
+169	Calculate publication gate coverage	169-calculate-release-gate-coverage.md
+170	Separate system throughput from user latency	170-separate-system-throughput-from-user-latency.md
+171	Model shared-prefix reference counts	171-model-shared-prefix-reference-counts.md
+172	Compare MHA and GQA cache capacity	172-compare-mha-and-gqa-cache-capacity.md
+173	Mathematics for AI — Unit 173: Evaluate an absolute-plus-relative threshold	173-evaluate-an-absolute-plus-relative-threshold.md
+174	Mathematics for AI — Unit 174: Count active-prefix vocabulary logits	174-count-active-prefix-vocabulary-logits.md
+175	Mathematics for AI — Unit 175: Count unchanged causal-prefix checks	175-count-unchanged-causal-prefix-checks.md
+176	Mathematics for AI — Unit 176: Calculate layer-major K/V scalar offsets	176-calculate-layer-major-kv-scalar-offsets.md
+177	Mathematics for AI — Unit 177: Count proposed vocabulary logits	177-count-proposed-vocabulary-logits.md
+178	Mathematics for AI — Unit 178: Count layered key/value proposal scalars	178-count-layered-key-value-proposal-scalars.md
+179	Mathematics for AI — Unit 179: Count complete cache readback values	179-count-complete-cache-readback-values.md
+180	Mathematics for AI — Unit 180: Calculate full-window replacement counts	180-calculate-full-window-replacement-counts.md
+181	Mathematics for AI — Unit 181: Handle zero and small logit scales	181-handle-zero-and-small-logit-scales.md
+182	Mathematics for AI — Unit 182: Distinguish deterministic replay from sampling	182-distinguish-deterministic-replay-from-sampling.md
+183	Mathematics for AI — Unit 183: Interpret small paired latency samples	183-interpret-small-paired-latency-samples.md
+184	Mathematics for AI — Unit 184: Calculate release-matrix coverage	184-calculate-release-matrix-coverage.md
+185	Mathematics for AI — Unit 185 — Multiply kv cache dimensions	185-multiply-kv-cache-dimensions.md
+186	Mathematics for AI — Unit 186 — Convert bytes to mib without rounding	186-convert-bytes-to-mib-without-rounding.md
+187	Mathematics for AI — Unit 187 — Derive head grouping ratios	187-derive-head-grouping-ratios.md
+188	Mathematics for AI — Unit 188 — Compare full mha and grouped kv bytes	188-compare-full-mha-and-grouped-kv-bytes.md
+189	Mathematics for AI — Unit 189 — Apply budget floor division	189-apply-budget-floor-division.md
+190	Mathematics for AI — Unit 190 — Compare reserved and active context	190-compare-reserved-and-active-context.md
+191	Mathematics for AI — Unit 191 — Protect size products from overflow	191-protect-size-products-from-overflow.md
+192	Mathematics for AI — Unit 192 — Calculate query kv group memory ratio	192-calculate-query-kv-group-memory-ratio.md
+193	Mathematics for AI — Unit 193 — Compare fp32 and half width storage	193-compare-fp32-and-half-width-storage.md
+194	Mathematics for AI — Unit 194 — Calculate append and rebuild work	194-calculate-append-and-rebuild-work.md
+195	Mathematics for AI — Unit 195 — Apply absolute relative numerical tolerance	195-apply-absolute-relative-numerical-tolerance.md
+196	Mathematics for AI — Unit 196 — Calculate peak concurrent cache pressure	196-calculate-peak-concurrent-cache-pressure.md
+197	Mathematics for AI — Unit 197: Derive one FP32 K/V reservation	197-derive-one-fp32-kv-reservation.md
+198	Mathematics for AI — Unit 198: Convert a budget into admitted session count	198-convert-a-budget-into-admitted-session-count.md
+199	Mathematics for AI — Unit 199: Distinguish reserved capacity from occupied tokens	199-distinguish-reserved-capacity-from-occupied-tokens.md
+200	Mathematics for AI — Unit 200: Explain generation counters and the ABA hazard	200-explain-generation-counters-and-the-aba-hazard.md
+201	Mathematics for AI — Unit 201: Prove reservation accounting across a release	201-prove-reservation-accounting-across-a-release.md
+202	Mathematics for AI — Unit 202: Check multiplication before it overflows size_t	202-check-multiplication-before-it-overflows-size-t.md
+203	Mathematics for AI — Unit 203: Index layer-major stored projections	203-index-layer-major-stored-projections.md
+204	Mathematics for AI — Unit 204: Write a failure-atomic state invariant	204-write-a-failure-atomic-state-invariant.md
+205	Mathematics for AI — Unit 205: Count projected rows at a full-window rollover	205-count-projected-rows-at-a-full-window-rollover.md
+206	Mathematics for AI — Unit 206: Estimate the limits of shared-prefix savings	206-estimate-the-limits-of-shared-prefix-savings.md
+207	Mathematics for AI — Unit 207: Separate admission time from generation latency	207-separate-admission-time-from-generation-latency.md
+208	Mathematics for AI — Unit 208: Build a bounded session-memory evidence table	208-build-a-bounded-session-memory-evidence-table.md
+209	Mathematics for AI — Unit 209: Derive raw K/V payload per store	209-derive-raw-kv-payload-per-store.md
+210	Mathematics for AI — Unit 210: Prove active plus idle equals physical payload	210-prove-active-plus-idle-equals-physical-payload.md
+211	Mathematics for AI — Unit 211: Admit warm stores under a raw budget	211-admit-warm-stores-under-a-raw-budget.md
+212	Mathematics for AI — Unit 212: Calculate the idle-store reuse fraction	212-calculate-the-idle-store-reuse-fraction.md
+213	Mathematics for AI — Unit 213: Bound hypothetical allocation savings	213-bound-hypothetical-allocation-savings.md
+214	Mathematics for AI — Unit 214: Combine session-slot and memory ceilings	214-combine-session-slot-and-memory-ceilings.md
+215	Mathematics for AI — Unit 215: Measure the peak physical-memory watermark	215-measure-the-peak-physical-memory-watermark.md
+216	Mathematics for AI — Unit 216: Count reset FP32 elements and state	216-count-reset-fp32-elements-and-state.md
+217	Mathematics for AI — Unit 217: Analyse lease generations across slot reuse	217-analyse-lease-generation-across-slot-reuse.md
+218	Mathematics for AI — Unit 218: Compare warm and cold median latencies	218-compare-warm-and-cold-median-latencies.md
+219	Mathematics for AI — Unit 219: Compute idle trimming with live leases	219-compute-idle-trimming-with-live-leases.md
+220	Mathematics for AI — Unit 220: Complete a cache-reuse accounting table	220-complete-a-cache-reuse-accounting-table.md
+221	Mathematics for AI — Unit 221: Calculate effective admission capacity	221-calculate-effective-admission-capacity.md
+222	Mathematics for AI — Unit 222: Order a FIFO queue independently of slot number	222-order-a-fifo-queue-independently-of-slot-number.md
+223	Mathematics for AI — Unit 223: Derive round-robin dispatch sequences	223-derive-round-robin-dispatch-sequences.md
+224	Mathematics for AI — Unit 224: Reconcile waiting, ready and in-flight state	224-reconcile-waiting-ready-and-in-flight-state.md
+225	Mathematics for AI — Unit 225: Reconcile active, idle and physical cache bytes	225-reconcile-active-idle-and-physical-cache-bytes.md
+226	Mathematics for AI — Unit 226: Calculate layer-major K/V store size	226-calculate-layer-major-k-v-store-size.md
+227	Mathematics for AI — Unit 227: Understand generation-count identity limits	227-understand-generation-count-identity-limits.md
+228	Mathematics for AI — Unit 228: Calculate warm reuse admission under pressure	228-calculate-warm-reuse-admission-under-pressure.md
+229	Mathematics for AI — Unit 229: Distinguish step fairness from service rate	229-distinguish-step-fairness-from-service-rate.md
+230	Mathematics for AI — Unit 230: Explain why serial dispatch is not tensor batching	230-explain-why-serial-dispatch-is-not-tensor-batching.md
+231	Mathematics for AI — Unit 231: Model acknowledgement and retry conservation	231-model-acknowledgement-and-retry-conservation.md
+232	Mathematics for AI — Unit 232: Complete a multi-session admission and fairness table	232-complete-a-multi-session-admission-and-fairness-table.md
+233	Mathematics for AI — Unit 233: Calculate a three-worker FedAvg update	233-calculate-a-three-worker-fedavg-update.md
+234	Mathematics for AI — Unit 234: Compare simple and sample-weighted means	234-compare-unweighted-and-sample-weighted-averages.md
+235	Mathematics for AI — Unit 235: Prove the LoRA factor-averaging counterexample	235-prove-the-lora-factor-averaging-counterexample.md
+236	Mathematics for AI — Unit 236: Count LoRA parameters and transfer bytes	236-count-lora-trainable-parameters-and-bytes.md
+237	Mathematics for AI — Unit 237: Calculate dense versus LoRA communication	237-calculate-dense-versus-low-rank-communication.md
+238	Mathematics for AI — Unit 238: Quantify non-IID client mixtures	238-quantify-non-iid-client-mixtures.md
+239	Mathematics for AI — Unit 239: Compute WAN transfer and RTT lower bounds	239-compute-wan-transfer-and-rtt-lower-bounds.md
+240	Mathematics for AI — Unit 240: Calculate L2 norm and clipping factor	240-calculate-l2-norm-and-clipping-scale.md
+241	Mathematics for AI — Unit 241: Estimate challenge-sampling detection probability	241-estimate-random-verification-detection-chance.md
+242	Mathematics for AI — Unit 242: Separate aggregate totals from private components	242-separate-secure-sum-from-private-inputs.md
+243	Mathematics for AI — Unit 243: Compare on-chain commitments with model tensors	243-compare-hash-receipts-with-raw-tensors.md
+244	Mathematics for AI — Unit 244: Evaluate time-to-target and verification cost	244-evaluate-time-to-target-and-verification-overhead.md
+245	Reserve bytes for concurrent worker assignments	245-reserve-bytes-for-concurrent-worker-assignments.md
+246	Calculate a two-parameter sample-weighted FedAvg delta	246-calculate-two-parameter-sample-weighted-fedavg.md
+247	Avoid size_t overflow in admission accounts	247-avoid-size-overflow-in-admission-accounts.md
+248	Account for cancelled workers without fake zero deltas	248-account-for-cancelled-workers-without-zero-deltas.md
+249	Model WAN transmission lower bounds	249-model-wan-transfer-serialization-and-rtt.md
+250	Compare ordinary weights with illustrative stale-update decay	250-compare-constant-and-staleness-decayed-weights.md
+251	Calculate delta L2 norm and distinguish clipping from rejection	251-calculate-delta-l2-norm-and-clipping.md
+252	Compute random challenge detection probability	252-compute-probability-of-random-challenge-detection.md
+253	Compare verification GPU-seconds with training cost	253-compare-verification-gpu-seconds-to-training-cost.md
+254	Derive the LoRA factor-averaging counterexample	254-derive-lora-product-vs-factor-average.md
+255	Quantify non-IID domain skew between two workers	255-quantify-domain-skew-between-two-workers.md
+256	Compare time-to-target quality with raw throughput	256-compare-time-to-target-quality-vs-raw-throughput.md
+257	Unit 257 — Calculate fixed and variable wire-frame bytes	257-calculate-fixed-and-variable-wire-frame-bytes.md
+258	Unit 258 — Read network-order integers safely	258-read-network-order-integers-safely.md
+259	Unit 259 — Relate FP32 representation to numeric validity	259-relate-fp32-representation-to-numeric-validity.md
+260	Unit 260 — Count commitment space without confusing it with authentication	260-count-commitment-space-without-confusing-it-with-authentication.md
+261	Unit 261 — Estimate birthday collision probability for public IDs	261-estimate-birthday-collision-probability-for-public-ids.md
+262	Unit 262 — Estimate serialization latency and bandwidth	262-estimate-serialization-latency-and-bandwidth.md
+263	Unit 263 — Distinguish RTT from serialization time	263-distinguish-rtt-from-serialization-time.md
+264	Unit 264 — Recompute sample-weighted model deltas	264-recompute-sample-weighted-model-deltas.md
+265	Unit 265 — Bound the L2 norm of vector updates	265-bound-the-l2-norm-of-vector-updates.md
+266	Unit 266 — Use Little’s Law for queued worker jobs	266-use-little-s-law-for-queued-worker-jobs.md
+267	Unit 267 — Calculate sampled-challenge detection odds	267-calculate-sampled-challenge-detection-odds.md
+268	Unit 268 — Compare cost of verification with useful work	268-compare-cost-of-verification-with-useful-work.md
+269	Mathematics for AI — Unit 269: Count SHA-256 block padding in HMAC	269-count-sha-256-block-padding-in-hmac.md
+270	Mathematics for AI — Unit 270: Compute the size of an authenticated assignment frame	270-compute-the-size-of-an-authenticated-assignment-frame.md
+271	Mathematics for AI — Unit 271: Calculate authenticated result size from vector length	271-calculate-authenticated-result-size-from-vector-length.md
+272	Mathematics for AI — Unit 272: Calculate MAC transport overhead	272-calculate-mac-transport-overhead.md
+273	Mathematics for AI — Unit 273: Interpret a 256-bit MAC security target	273-interpret-a-256-bit-mac-security-target.md
+274	Mathematics for AI — Unit 274: Calculate independent sampled-challenge detection odds	274-calculate-independent-sampled-challenge-detection-odds.md
+275	Mathematics for AI — Unit 275: Model retry counts with exactly-once admission	275-model-retry-counts-with-exactly-once-admission.md
+276	Mathematics for AI — Unit 276: Estimate time for authenticated payload transmission	276-estimate-time-for-authenticated-payload-transmission.md
+277	Mathematics for AI — Unit 277: Compute verified sample-weighted aggregation	277-compute-verified-sample-weighted-aggregation.md
+278	Mathematics for AI — Unit 278: Compare cryptographic checks and model replay cost	278-compare-cryptographic-checks-and-model-replay-cost.md
+279	Mathematics for AI — Unit 279: Check expected epoch and sequence identity separately	279-check-expected-epoch-and-sequence-identity-separately.md
+280	Mathematics for AI — Unit 280: Construct a bounded multi-gate acceptance table	280-construct-a-bounded-multi-gate-acceptance-table.md
+281	Mathematics Unit 281 — Calculate fixed digest overhead	281-calculate-fixed-digest-overhead.md
+282	Mathematics Unit 282 — Locate binary fields without native structure padding	282-locate-binary-fields-without-native-structure-padding.md
+283	Mathematics Unit 283 — Compute Merkle tree proof lengths	283-compute-merkle-tree-proof-lengths.md
+284	Mathematics Unit 284 — Quantify double-spend accounting errors	284-quantify-double-spend-accounting-errors.md
+285	Mathematics Unit 285 — Estimate toy proof-of-work success probability	285-estimate-toy-proof-of-work-success-probability.md
+286	Mathematics Unit 286 — Calculate simple stake-vote thresholds	286-calculate-simple-stake-vote-thresholds.md
+287	Mathematics Unit 287 — Apply a common BFT replica bound	287-apply-a-common-bft-replica-bound.md
+288	Mathematics Unit 288 — Calculate receipts under replication	288-calculate-receipts-under-replication.md
+289	Mathematics Unit 289 — Distinguish network propagation from consensus delay	289-distinguish-network-propagation-from-consensus-delay.md
+290	Mathematics Unit 290 — Compare audit receipt and model-update bandwidth	290-compare-audit-receipt-and-model-update-bandwidth.md
+291	Mathematics Unit 291 — Compute independent verification workload	291-compute-independent-verification-workload.md
+292	Mathematics Unit 292 — Assess total useful-work economics	292-assess-total-useful-work-economics.md
+293	Mathematics for AI — Lesson 293: Calculate Merkle proof height from leaf count	293-calculate-merkle-proof-height.md
+294	Mathematics for AI — Lesson 294: Count Merkle leaf, parent and root hash operations	294-count-hash-operations-for-a-merkle-batch.md
+295	Mathematics for AI — Lesson 295: Calculate Merkle proof storage including metadata	295-calculate-a-proof-size-with-metadata.md
+296	Mathematics for AI — Lesson 296: Derive the duplicate-last rule for odd numbers of leaves	296-derive-odd-leaf-duplication.md
+297	Mathematics for AI — Lesson 297: Quantify exact-count binding of a Merkle root	297-bind-logical-count-to-a-root.md
+298	Mathematics for AI — Lesson 298: Compare bandwidth for full lists and inclusion proofs	298-compare-full-digest-lists-and-membership-paths.md
+299	Mathematics for AI — Lesson 299: Distinguish collision probability from random-guess success	299-estimate-random-hash-collision-probability.md
+300	Mathematics for AI — Lesson 300: Calculate a majority for crash-fault-tolerant Raft	300-calculate-validator-majority-in-raft.md
+301	Mathematics for AI — Lesson 301: Derive the classic 3f+1 Byzantine quorum model	301-derive-bft-validator-thresholds.md
+302	Mathematics for AI — Lesson 302: Explain stake-weighted finality thresholds	302-estimate-epoch-attestation-fraction.md
+303	Mathematics for AI — Lesson 303: Model ledger latency separately from training throughput	303-model-ledger-latency-versus-training-time.md
+304	Mathematics for AI — Lesson 304: Construct a Merkle audit cost and assurance table	304-build-a-cost-evidence-comparison.md
+305	Mathematics for AI — Unit 305: Count Merkle sibling hashes for 1000 leaves	305-count-merkle-sibling-hashes-for-1000-leaves.md
+306	Mathematics for AI — Unit 306: Calculate verification sampling detection probability	306-calculate-verification-sampling-detection-probability.md
+307	Mathematics for AI — Unit 307: Derive Byzantine quorum sizes	307-derive-byzantine-quorum-sizes.md
+308	Mathematics for AI — Unit 308: Compute majority overlap for crash-fault replication	308-compute-majority-overlap-for-crash-fault-replication.md
+309	Mathematics for AI — Unit 309: Convert canonical evidence payload units	309-convert-canonical-evidence-payload-units.md
+310	Mathematics for AI — Unit 310: Distinguish committed and replicated bytes	310-distinguish-committed-and-replicated-bytes.md
+311	Mathematics for AI — Unit 311: Compute batch acceptance rates carefully	311-compute-batch-acceptance-rates-carefully.md
+312	Mathematics for AI — Unit 312: Estimate confirmation and finality latency	312-estimate-confirmation-and-finality-latency.md
+313	Mathematics for AI — Unit 313: Estimate transfer overhead for signatures and Merkle proofs	313-estimate-transfer-overhead-for-signatures-and-merkle-proofs.md
+314	Mathematics for AI — Unit 314: Model verification economic break-even	314-model-verification-economic-break-even.md
+315	Mathematics for AI — Unit 315: Calculate weighted mean after rejection	315-calculate-weighted-mean-after-rejection.md
+316	Mathematics for AI — Unit 316: Quantify rollback and evidence finality	316-quantify-rollback-and-evidence-finality.md

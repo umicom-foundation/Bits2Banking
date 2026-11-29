@@ -1,5 +1,7 @@
 # Install Kotlin and run a first program
 
+If you are new to the course, begin with [Set up Kotlin on your computer](foundations/01-set-up-kotlin.md) and [How a Kotlin program works](foundations/02-how-a-kotlin-program-works.md).
+
 Kotlin is a programming language. A source file is a text file containing instructions written in that language. In this lesson a compiler translates those instructions into a form that the Java runtime can execute. The result will be one line of text in a terminal.
 
 You need no previous Kotlin or Java experience. You need permission to install software, an internet connection for the downloads, and a folder in which you can save files. Reading this lesson needs only a browser. A terminal is a window for entering commands; the shell interprets those commands. The examples below use PowerShell on Windows and bash on Linux.

@@ -15,6 +15,13 @@ MIT
 
 # Learning CSS
 
+## Before the first exercise
+
+CSS is a stylesheet language. Its rules tell a browser how to present a document, including its spacing, type, colour and layout.
+
+[Read the introduction to CSS](../../start/language-introductions/web-data/css.md).
+
+
 ![Umicom Foundation](../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="215" }
 ![Umicom Foundation](../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="215" }
 
