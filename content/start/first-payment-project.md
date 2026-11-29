@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/first-payment-project.md
 
 PURPOSE:
-Work through payment checks from two bits to a small Umicom C program and an Umicom TMS cash forecast.
+Record two payment checks and calculate a two-day cash forecast using fictional figures.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,9 +13,17 @@ LICENCE:
 MIT for original learning material.
 -->
 
+# Check a payment and forecast cash
+
+Your club plans to pay a bill of 65 on Wednesday. The amount has been checked. The date still needs a check. Record those two checks, then calculate Wednesday’s cash balance.
+
+<!-- Former purpose, title and opening retained for review. The current title describes the two exercises.
+Work through payment checks from two bits to a small Umicom C program and an Umicom TMS cash forecast.
+
 # From two bits to a payment
 
 Imagine your club has to pay 65 units on Wednesday. You have written down the amount. Someone still needs to check the date. Start with paper and a pencil. You can add the code when you are ready.
+-->
 
 ## 1. Draw two boxes
 
@@ -64,13 +72,19 @@ On Windows, compare the entries with this screenshot and follow the setup walkth
 
 Change only `date_checked` to `1`. Save and run the same two commands again. Expect **3**. If you still see **2**, open the saved file from the folder where you ran the commands and check the value in that copy.
 
+## 3. Read the result { #3-try-one-small-change-in-an-application }
+
+Suppose someone writes **2** beside the payment in your notes. Use the table to tell them which check is still open. The answer is the date. Leave room beside the result to record the actual date and amount.
+
+<!-- The old step linked out to the Framework example. The example now appears as optional practice at the end.
 ## 3. Try one small change in an application
 
 Open the [Umicom Framework activity counter](../umicom/development-path.md). In the example, the console and the GTK4 window both use one shared counting rule. In the section **Make and inspect a small change**, start at two, add one and check that the console shows three. The same habit applies to your payment program. Change one input, predict the result, then check what the application actually shows.
+-->
 
 ## 4. Check the effect on cash
 
-Open the [Umicom TMS user guide exercise](../library/projects/tms.md) and draw a row for each day. A forecast is an estimate of the money you expect to have later. Use the fictional figures here or in the guide.
+Start with 100 in the bank on Tuesday morning. The club expects to receive 40 that day and pay 65 on Wednesday. This is a cash forecast because the two movements are expected. Draw a row for each day.
 
 | Day | Money at the start | Expected movement | Money at the end |
 | --- | ---: | ---: | ---: |
@@ -79,10 +93,20 @@ Open the [Umicom TMS user guide exercise](../library/projects/tms.md) and draw a
 
 First add 40 to 100. That gives Tuesday's closing balance of **140**. Carry 140 into Wednesday, then subtract the scheduled payment of 65. That gives Wednesday's closing balance of **75**. This forecast uses the recorded payment date. Keep the forecast and the payment's review checks as separate records.
 
+On a new copy of the table, move the payment of 65 to Tuesday. Both movements now happen on Tuesday, so its closing balance is **75**. Wednesday starts and ends at **75** because it has no new movement. To try the same figures in a practice installation, use the [Umicom TMS user guide](../library/projects/tms.md).
+
+<!-- Earlier forecast directions retained for review. The current version gives the figures before the practice link.
+Open the [Umicom TMS user guide exercise](../library/projects/tms.md) and draw a row for each day. A forecast is an estimate of the money you expect to have later. Use the fictional figures here or in the guide.
+
 On a new copy of the table, move the 65-unit payment to Tuesday. Both movements now happen on Tuesday, so its closing balance is **75**. Wednesday starts and ends at **75** because it has no new movement. If you have access to an Umicom TMS practice environment, follow the product guide with those sample values and compare the daily balances with your table.
+-->
 
 ## 5. Write a note someone else can check
 
 Write three lines in your practice notes. Say what you changed, what you expected and what you observed. If you worked on paper, say so. Help the next reader by recording one detail they would need to repeat your work.
 
+For another exercise where you can change an input and check the result, try [the Framework activity counter](../umicom/development-path.md). If you spot a mistake in an exercise, the [first contribution walkthrough](../teaching/first-contribution.md) shows how to report it with enough detail for someone else to check.
+
+<!-- Earlier closing links retained for review.
 Continue with [the learning sequence](learning-sequence.md) for Framework, operating systems and banking or the [first contribution walkthrough](../teaching/first-contribution.md) when you are ready to share a small change.
+-->

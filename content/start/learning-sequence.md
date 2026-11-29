@@ -1,15 +1,28 @@
 # Your learning sequence
 
+Begin at stage 1 if you’re new to computers. After the first lessons, you’ll set up a place to work and try a small program.
+
+<!-- Former introduction retained for review. The setup link now appears after the first computer lessons.
 [Start a programming language with its own editor and tools](language-first-steps.md). Each route begins with an empty project folder or a simulator and continues to a working example.
 
 A lesson teaches one idea. A course puts related lessons in a useful order. A book collects longer reading. A lab is a practical example you can inspect and try. Start with one course; you do not need to study every subject at once.
 
 Start at stage 1 if files, programs or commands are unfamiliar. Work through one stage at a time. First you will read and predict an answer, then try it and check what happened. After the Framework project, choose the branch that fits what you want to build.
+-->
 
 <!-- Retain the earlier introduction before the sequence gained specialist routes.
 Start at stage 1 if files, programs or commands are unfamiliar. Read at your own pace. The specialist subjects are choices after the foundations, not additional topics to learn at the same time.
 -->
 
+## 1. Learn what a computer does { #1-open-save-and-find-your-work }
+
+Read [Introduction to Computers](../lessons/00-getting-started/index.md). Start by looking at what goes into a computer, what it does and what comes out. Then learn to save and find a file and see how a computer stores information.
+
+![Binary place values. The digits 1, 1, 0 and 1 stand for eight, four, zero and one.](../assets/diagrams/binary-13.svg)
+
+**Ready to continue when** you can find a saved file and explain what a program receives and what it produces.
+
+<!-- Former opening stage retained for review. The treasury example is linked from the later application stage.
 ## 1. Open, save and find your work
 
 [Introduction to Computers](../courses/learning-computer-architecture/index.html) starts with files and instructions. Once you can explain what goes into and comes out of a program, draw two boxes and try the [two-bit treasury exercise](../lessons/01-computers/02-bits-and-logic.md#try-a-two-bit-treasury-check). Each box holds a 0 or a 1. You can complete the exercise on paper. In [From two bits to a payment](first-payment-project.md#1-draw-two-boxes), follow all four possible results before adding any code.
@@ -17,6 +30,7 @@ Start at stage 1 if files, programs or commands are unfamiliar. Read at your own
 ![Binary place values. The digits 1, 1, 0 and 1 stand for eight, four, zero and one.](../assets/diagrams/binary-13.svg)
 
 **Ready to continue when** you can find a saved file, explain input and output, and say why the treasury example holds a payment with one unchecked box.
+-->
 
 <!-- Retain the earlier checkpoint before the two-bit exercise was added.
 [Introduction to Computers](../courses/learning-computer-architecture/index.html). No prior knowledge. Follow its eight lessons in order.
@@ -24,6 +38,18 @@ Start at stage 1 if files, programs or commands are unfamiliar. Read at your own
 **Ready to continue when:** You can create a folder, recognise a file, and explain input, instructions and output.
 -->
 
+## 2. Set up your editor and terminal { #2-read-and-write-a-small-program }
+
+1. Create a folder for your practice files. Open a text editor, save a short note in that folder and reopen it. The [files lesson](../lessons/00-getting-started/03-files-folders-and-saving.md) shows how to check where it was saved.
+2. Open a terminal. On Windows, use the [PowerShell setup guide](../simple-steps/powershell-setup.md). On Linux, follow the [terminal walkthrough](../lessons/08-system-administration/03-open-powershell-or-linux-terminal.md).
+
+![Windows search shows Windows PowerShell as the best match and a separate PowerShell app under Apps.](../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+### Try your first programming exercise
+
+Start with [From an idea to a working program](../lessons/02-programming/04-problems-and-algorithms.md). Work out the steps on paper. Then use the [setup guide for the course you choose](language-first-steps.md) to install its tools and run an example.
+
+<!-- Former first programming stage retained for review. Setup precedes the first code exercise and Umicom C appears later.
 ## 2. Read and write a small program
 
 1. Try [a first Umicom C program](../courses/umicom-c-keyword-reference/begin-here.html). Read it first and write down the integer you expect it to return. The walkthrough shows where to check the result when the compiler is available. Then [turn the two payment checks into code](first-payment-project.md#2-give-the-same-calculation-to-umicom-c).
@@ -33,6 +59,7 @@ Start at stage 1 if files, programs or commands are unfamiliar. Read at your own
 ![Windows search shows Windows PowerShell as the best match and a separate PowerShell app under Apps.](../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
 
 **Ready to continue when** you can change an input, explain the different output, and follow a C function that receives a value or a pointer. A pointer tells C where a value is stored.
+-->
 
 <!-- Retain the earlier C-only description. This stage now introduces both languages and shows what to check in the shell.
 [Learning C](../courses/learning-c/index.html). Complete First programs, then Working with more information.
@@ -93,6 +120,7 @@ After the treasury introduction, pick a stage in the illustration. Write down wh
 
 1. Work through [Building a Compiler in C](../courses/building-a-compiler-in-c/index.html), starting with one expression.
 2. List the tokens in a short input. A token is one piece of source text the parser can recognise.
+3. Try [an Umicom C program](../courses/umicom-c-keyword-reference/begin-here.html) and check the number it returns.
 
 ### A kernel or operating system
 

@@ -1,10 +1,16 @@
 # Bits to Banking
 
+New to computers? Start with [Introduction to Computers](lessons/00-getting-started/index.md). Learn what a computer does, how it follows instructions and how to save a file.
+
+Next, use the [learning sequence](start/learning-sequence.md) to set up your tools and try a first programming exercise.
+
+<!-- Former welcome and route retained for review. The current introduction puts computer basics and setup first.
 Start with one bit, write a small program and build an application with Umicom Framework. Along the way, learn to use Umicom tools and practise the skills needed to contribute to Umicom Foundation.
 
 1. [Start with computers and files](lessons/00-getting-started/index.md) if you are new to computers or coding.
 2. [Follow one payment from two bits to Umicom TMS](start/first-payment-project.md). Start on paper, then try the calculation in Umicom C when you are ready.
 3. [Follow the learning sequence](start/learning-sequence.md) to build a Framework application, use Umicom software and prepare a first contribution.
+-->
 
 <!-- The earlier welcome linked the first lesson directly to the full sequence. The three steps above give readers a short worked project between those choices.
 [Start with the first lesson](lessons/00-getting-started/index.md) if computers or coding are new to you. [Follow the learning sequence](start/learning-sequence.md) for a route through Umicom C, the Framework, applications, operating systems and banking technology.
@@ -12,7 +18,13 @@ Start with one bit, write a small program and build an application with Umicom F
 
 ## Languages for Umicom development
 
+<!-- Earlier course introduction and descriptions retained for review. The current course cards describe their own exercises.
 Start with Umicom C and C when you are ready to write code. Use the PowerShell or Bash route for your computer. Learn the other languages when you reach a project that uses them. Java leads into Calypso practice, Python into data and model exercises, and RISC-V Assembly into kernel work.
+
+    Write a small function before building your first Umicom Framework application.
+
+    Follow a few RISC-V instructions before exploring how Umicom Kernel starts.
+-->
 
 <!-- The earlier directions let a learner choose any language at this point. The revised directions explain which choices prepare readers for specific Umicom projects.
 Start with Umicom C or C when you are ready to write code. Choose the others as your project needs them.
@@ -28,11 +40,11 @@ Start with Umicom C or C when you are ready to write code. Choose the others as 
 
 - [![ ](assets/course-icons/c.svg){ width="30" height="30" } **C**](courses/learning-c/index.html)
 
-    Write a small function before building your first Umicom Framework application.
+    Write a function that takes a number and returns a result.
 
 - [![ ](assets/course-icons/riscv.svg){ width="30" height="30" } **Assembly**](lessons/03-native-code/learning-riscv-assembly/index.md)
 
-    Follow a few RISC-V instructions before exploring how Umicom Kernel starts.
+    Step through a few RISC-V instructions and watch the register values change.
 
 - [![ ](assets/course-icons/cplusplus.svg){ width="30" height="30" } **C++**](lessons/03-native-code/learning-cpp/index.md)
 
