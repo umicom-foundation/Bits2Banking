@@ -1,0 +1,100 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-typescript/lessons/foundations/01-set-up-typescript.html
+
+PURPOSE:
+Install Node.js and a local TypeScript compiler, then prepare the practice folder.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up TypeScript on your computer | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Set up TypeScript on your computer</h1>
+<p>TypeScript checks the source you write. Node.js runs the JavaScript it produces. Set up both tools and make a folder for the course. The first TypeScript file comes later.</p>
+<h2 id="powershell-on-windows">PowerShell on Windows</h2>
+<ol>
+<li>
+<p>Open Start and search for <strong>PowerShell</strong>. If you only see Windows PowerShell 5.1, follow <a href="../../../../simple-steps/powershell-setup.md">Install PowerShell 7</a>.</p>
+<p><img alt="Windows Start search showing the PowerShell choices" src="../../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg"></p>
+</li>
+<li>
+<p>If you already have Node.js 24 or later, check <code>node --version</code> and move to the next step. Otherwise, use the Windows package manager.</p>
+<pre><code class="language-powershell">winget --version
+winget install --id OpenJS.NodeJS.LTS --exact --source winget</code></pre>
+<p>If WinGet is missing, check that Windows <strong>App Installer</strong> is installed and up to date. After installing Node.js, reopen PowerShell.</p>
+</li>
+<li>
+<p>Check the tools and create the project folder.</p>
+<pre><code class="language-powershell">node --version
+npm.cmd --version
+New-Item -ItemType Directory -Force -Path &quot;$env:USERPROFILE\bits2banking\typescript-statement&quot;
+Set-Location &quot;$env:USERPROFILE\bits2banking\typescript-statement&quot;</code></pre>
+<p>Expect a Node.js version of at least 24 and an npm version. The <code>.cmd</code> launcher works from PowerShell without changing its script execution policy.</p>
+</li>
+<li>
+<p>Run these commands inside the new folder.</p>
+<pre><code class="language-powershell">npm.cmd init -y
+npm.cmd install --save-dev --save-exact typescript@5.9.3 @types/node@24.19.4
+.\node_modules\.bin\tsc.cmd --version</code></pre>
+</li>
+</ol>
+<h2 id="bash-on-ubuntu">Bash on Ubuntu</h2>
+<ol>
+<li>
+<p>If <code>node --version</code> reports at least 24 and <code>npm --version</code> works, go to step 4. Otherwise, install the tools for the archive and check your architecture.</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install curl ca-certificates xz-utils coreutils nano
+uname -m</code></pre>
+<p>Choose the matching Node.js 24 archive and digest.</p>
+<table><thead><tr><th scope="col">Architecture</th><th scope="col">Archive</th><th scope="col">SHA-256</th></tr></thead><tbody>
+<tr><th scope="row">x86_64</th><td><code>node-v24.21.0-linux-x64.tar.xz</code></td><td><code>fd8e59d5a511510f6a298afb548f18c7d2b1be404d8b4a27d94fbe49f56cb2d6</code></td></tr>
+<tr><th scope="row">aarch64</th><td><code>node-v24.21.0-linux-arm64.tar.xz</code></td><td><code>6ad1325edbdb5649c379b75a237147a666c95d4f9ae8d340fef2d1575d289ad2</code></td></tr>
+</tbody></table>
+</li>
+<li>
+<p>Set the two entries below for your architecture. These lines show the x86_64 values. For aarch64, replace both values using the table.</p>
+<pre><code class="language-bash">mkdir -p &quot;$HOME/.local/share/btb-node&quot;
+cd &quot;$HOME/.local/share/btb-node&quot;
+archive=node-v24.21.0-linux-x64.tar.xz
+sha=fd8e59d5a511510f6a298afb548f18c7d2b1be404d8b4a27d94fbe49f56cb2d6</code></pre>
+</li>
+<li>
+<p>Download from the publisher’s release, check the digest and unpack the archive.</p>
+<pre><code class="language-bash">curl --fail --location --proto '=https' --output &quot;$archive&quot; \
+    &quot;https://nodejs.org/download/release/v24.21.0/$archive&quot; &amp;&amp;
+printf '%s  %s\n' &quot;$sha&quot; &quot;$archive&quot; | sha256sum --check &amp;&amp;
+tar -xJf &quot;$archive&quot;</code></pre>
+<p>Continue after the check prints <code>OK</code> and extraction finishes. If the check fails, the command stops before extracting anything. Check the architecture, filename and digest.</p>
+<pre><code class="language-bash">export PATH=&quot;$HOME/.local/share/btb-node/${archive%.tar.xz}/bin:$PATH&quot;
+node --version
+npm --version</code></pre>
+<p>Repeat the export in a fresh Bash window if you installed Node.js this way. Set the same archive name again first.</p>
+</li>
+<li>
+<p>Create the project folder and install TypeScript in it.</p>
+<pre><code class="language-bash">mkdir -p ~/bits2banking/typescript-statement
+cd ~/bits2banking/typescript-statement
+npm init -y
+npm install --save-dev --save-exact typescript@5.9.3 @types/node@24.19.4
+./node_modules/.bin/tsc --version</code></pre>
+</li>
+</ol>
+<h2 id="check-the-compiler">Check the compiler</h2>
+<p>Expect <code>Version 5.9.3</code>. The dependency install needs an internet connection. The TypeScript package supplies the checker. The Node declarations describe the built-in Node APIs to that checker. Both are installed in the project folder.</p>
+<p>Save the <a href="../../../../labs/languages/typescript-statement/tsconfig.json">course compiler settings</a> as <code>tsconfig.json</code> next to the <code>package.json</code> made by npm. If you see that a command or file is missing, check your current folder and the previous command’s result before continuing.</p>
+<p><a href="../../index.html">Course contents</a> · <a href="02-how-typescript-runs.html">Next · How TypeScript runs</a></p>
+</article></main></body></html>

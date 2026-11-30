@@ -1,0 +1,86 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/foundations/11-keywords-on-to-reindex.html
+
+PURPOSE:
+Explain the use of SQLite grammar words in this alphabetical range.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SQLite keywords from ON to REINDEX | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>SQLite keywords from ON to REINDEX</h1>
+<p>Look up the word you saw in a query, error or source file. The examples are fragments from different situations. Some use tables that the practice outbox does not create. SQLite recognises the words according to the features in the installed build. Other SQL engines may use a different list.</p>
+<h2 id="look-up-a-word">Look up a word</h2>
+<ul>
+<li>
+<p><code>ON</code> appears in <code>FROM outbox JOIN route ON outbox.id = route.id</code>. Introduces the condition connecting the two inputs.</p>
+</li>
+<li>
+<p><code>OR</code> appears in <code>WHERE state = 'queued' OR state = 'failed'</code>. Accepts a row if either condition is true.</p>
+</li>
+<li>
+<p><code>ORDER</code> appears in <code>ORDER BY id</code>. Sorts a query result by the named column.</p>
+</li>
+<li>
+<p><code>OTHERS</code> appears in <code>ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW EXCLUDE NO OTHERS</code>. Keeps every row that would ordinarily belong to this window frame.</p>
+</li>
+<li>
+<p><code>OUTER</code> appears in <code>FROM outbox LEFT OUTER JOIN route ON outbox.id = route.id</code>. Shows that unmatched rows from the preserved side are retained.</p>
+</li>
+<li>
+<p><code>OVER</code> appears in <code>COUNT(*) OVER (PARTITION BY state)</code>. Uses a window calculation without collapsing the result to one row per group.</p>
+</li>
+<li>
+<p><code>PARTITION</code> appears in <code>COUNT(*) OVER (PARTITION BY state)</code>. Divides the window input into separate groups by state.</p>
+</li>
+<li>
+<p><code>PLAN</code> appears in <code>EXPLAIN QUERY PLAN SELECT id FROM outbox;</code>. Requests the estimated access plan.</p>
+</li>
+<li>
+<p><code>PRAGMA</code> appears in <code>PRAGMA foreign_keys = ON;</code>. Enables foreign-key enforcement for this connection.</p>
+</li>
+<li>
+<p><code>PRECEDING</code> appears in <code>ROWS BETWEEN 2 PRECEDING AND CURRENT ROW</code>. Starts the frame up to two rows earlier in the ordered input.</p>
+</li>
+<li>
+<p><code>PRIMARY</code> appears in <code>PRIMARY KEY (id)</code>. Declares the column used as the table’s primary identifier.</p>
+</li>
+<li>
+<p><code>QUERY</code> appears in <code>EXPLAIN QUERY PLAN SELECT id FROM outbox;</code>. Introduces the query-plan form of EXPLAIN.</p>
+</li>
+<li>
+<p><code>RAISE</code> appears in <code>SELECT RAISE(ABORT, 'Invalid state');</code>. Reports an error from inside a trigger.</p>
+</li>
+<li>
+<p><code>RANGE</code> appears in <code>RANGE BETWEEN 1 PRECEDING AND CURRENT ROW</code>. Uses a distance in the ordered value, for example one day-number unit, for this window frame.</p>
+</li>
+<li>
+<p><code>RECURSIVE</code> appears in <code>WITH RECURSIVE seq(n) AS (SELECT 1 UNION ALL SELECT n + 1 FROM seq WHERE n &lt; 3)</code>. Lets a named calculation refer to its earlier results. This example stops at 3.</p>
+</li>
+<li>
+<p><code>REFERENCES</code> appears in <code>route_id INTEGER REFERENCES route(id)</code>. Names the parent table and column for the foreign key.</p>
+</li>
+<li>
+<p><code>REGEXP</code> appears in <code>WHERE label REGEXP '^[0-9]+$'</code>. Asks the supplied regular-expression function to match the label. That function must be available in the connection.</p>
+</li>
+<li>
+<p><code>REINDEX</code> appears in <code>REINDEX outbox_state_index;</code>. Recreates the named index from the current table data.</p>
+</li>
+</ul>
+<p><a rel="prev" href="10-keywords-index-to-offset.html">SQLite keywords from INDEX to OFFSET</a> · <a rel="next" href="12-keywords-release-to-table.html">SQLite keywords from RELEASE to TABLE</a></p>
+</article></main></body></html>

@@ -30,6 +30,10 @@ Umicom C is a language developed in the Umicom project. The course uses the Umic
 2. [Read an Umicom C program before writing one](foundations/02-understand-the-umicom-c-profiles.md)
 3. [Print your first line in Umicom C](foundations/03-print-your-first-line.md)
 4. [Check room for a boot image payload](foundations/04-check-a-boot-image-payload.md)
+5. [Link a native Umicom C text object](foundations/05-link-a-native-text-object.md)
+6. [Compare the native text output bytes](foundations/06-compare-native-text-output.md)
+7. [Link a Windows starter object](foundations/07-link-a-windows-starter-object.md)
+8. [Link a RISC-V starter object](foundations/08-link-a-risc-v-starter-object.md)
 
 
 ## Begin with one small project

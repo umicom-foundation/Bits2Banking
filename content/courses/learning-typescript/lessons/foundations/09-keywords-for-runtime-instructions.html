@@ -1,0 +1,140 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-typescript/lessons/foundations/09-keywords-for-runtime-instructions.html
+
+PURPOSE:
+Give reading examples for the TypeScript 5.9.3 grammar spellings in this group.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keywords for runtime instructions | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Keywords for runtime instructions</h1>
+<p>This index follows the spellings recognised by the TypeScript 5.9.3 scanner. Some are reserved words, some describe types, and some have special meaning only in certain positions. Read the short fragments with their explanations. A few show a deliberate compiler error or use a different module setting from the practice project.</p>
+<h2 id="find-a-word">Find a word</h2>
+<ul>
+<li>
+<p><code>async</code> appears in <code>async function load() { return &quot;ready&quot;; }</code>. Defines a function that returns a promise.</p>
+</li>
+<li>
+<p><code>await</code> appears in <code>const report = await load();</code>. Waits for a promise inside an async function or an eligible module.</p>
+</li>
+<li>
+<p><code>break</code> appears in <code>if (matched) break;</code>. Leaves the enclosing loop in this fragment.</p>
+</li>
+<li>
+<p><code>case</code> appears in <code>case &quot;pending&quot;: pending += 1;</code>. Introduces a branch of a switch.</p>
+</li>
+<li>
+<p><code>catch</code> appears in <code>try { parse(); } catch { reportError(); }</code>. Handles an exception from the try block.</p>
+</li>
+<li>
+<p><code>const</code> appears in <code>const path = &quot;statement.json&quot;;</code>. Binds a name that cannot be reassigned.</p>
+</li>
+<li>
+<p><code>continue</code> appears in <code>if (alreadySeen) continue;</code>. Skips the rest of the current loop iteration.</p>
+</li>
+<li>
+<p><code>debugger</code> appears in <code>debugger;</code>. Pauses when an attached debugger handles the statement.</p>
+</li>
+<li>
+<p><code>default</code> appears in <code>default: reportUnknown();</code>. Selects the fallback branch of a switch.</p>
+</li>
+<li>
+<p><code>delete</code> appears in <code>delete optional.note;</code>. Removes an optional property from an object.</p>
+</li>
+<li>
+<p><code>do</code> appears in <code>do { check(); } while (retry);</code>. Starts a loop whose body runs before its first condition check.</p>
+</li>
+<li>
+<p><code>else</code> appears in <code>if (valid) accept(); else refuse();</code>. Starts the alternative branch.</p>
+</li>
+<li>
+<p><code>false</code> appears in <code>const ready = false;</code>. Uses the Boolean value for a negative result.</p>
+</li>
+<li>
+<p><code>finally</code> appears in <code>try { read(); } finally { close(); }</code>. Runs the cleanup when control leaves the try block.</p>
+</li>
+<li>
+<p><code>for</code> appears in <code>for (const item of entries) review(item);</code>. Repeats a step for each entry.</p>
+</li>
+<li>
+<p><code>function</code> appears in <code>function count(): number { return 0; }</code>. Defines a named function.</p>
+</li>
+<li>
+<p><code>if</code> appears in <code>if (id &gt; 0) accept();</code>. Runs the statement when its condition is true.</p>
+</li>
+<li>
+<p><code>in</code> appears in <code>if (&quot;id&quot; in value) inspect(value);</code>. Tests whether an object has the named property, including properties it inherits.</p>
+</li>
+<li>
+<p><code>instanceof</code> appears in <code>if (error instanceof Error) show(error.message);</code>. Checks whether the object fits the class’s runtime prototype test.</p>
+</li>
+<li>
+<p><code>let</code> appears in <code>let pending = 0;</code>. Introduces a block-scoped binding that can be reassigned.</p>
+</li>
+<li>
+<p><code>new</code> appears in <code>const seen = new Set&lt;number&gt;();</code>. Creates a Set instance here.</p>
+</li>
+<li>
+<p><code>null</code> appears in <code>const result = null;</code>. Represents an explicitly absent value.</p>
+</li>
+<li>
+<p><code>of</code> appears in <code>for (const item of entries) review(item);</code>. Connects the binding to the values produced by an iterable.</p>
+</li>
+<li>
+<p><code>return</code> appears in <code>return { ok: true, entries };</code>. Leaves the function and supplies a result.</p>
+</li>
+<li>
+<p><code>switch</code> appears in <code>switch (entry.status) { case &quot;posted&quot;: break; }</code>. Selects branches based on one expression.</p>
+</li>
+<li>
+<p><code>this</code> appears in <code>return this.id;</code>. Refers to the current method receiver in this example.</p>
+</li>
+<li>
+<p><code>throw</code> appears in <code>throw new Error(&quot;Invalid record&quot;);</code>. Raises an exception.</p>
+</li>
+<li>
+<p><code>true</code> appears in <code>return true;</code>. Returns the Boolean value for a positive result.</p>
+</li>
+<li>
+<p><code>try</code> appears in <code>try { parse(); } catch { reportError(); }</code>. Starts the block whose exception the catch handles.</p>
+</li>
+<li>
+<p><code>typeof</code> appears in <code>typeof cents === &quot;number&quot;</code>. Checks a value’s runtime category here.</p>
+</li>
+<li>
+<p><code>undefined</code> appears in <code>if (entry.note === undefined) showMissing();</code>. Compares the property with the undefined value.</p>
+</li>
+<li>
+<p><code>var</code> appears in <code>var attemptCount = 0;</code>. Declares a legacy binding scoped to the function or script context.</p>
+</li>
+<li>
+<p><code>void</code> appears in <code>function show(): void { console.log(&quot;Ready&quot;); }</code>. Tells callers the function supplies no usable result.</p>
+</li>
+<li>
+<p><code>while</code> appears in <code>while (pending &gt; 0) pending -= 1;</code>. Checks the condition before each iteration.</p>
+</li>
+<li>
+<p><code>with</code> appears in <code>with (record) { show(id); }</code>. Shows the older JavaScript statement. TypeScript rejects this example in a strict module.</p>
+</li>
+<li>
+<p><code>yield</code> appears in <code>function* ids() { yield 4; }</code>. Supplies one value to the caller of a generator.</p>
+</li>
+</ul>
+<p><a href="08-try-statement-boundary-cases.html">Previous · Try the statement boundary cases</a> · <a href="10-keywords-for-types-and-checks.html">Keywords for types and checks</a></p>
+</article></main></body></html>

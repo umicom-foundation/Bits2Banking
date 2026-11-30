@@ -1,0 +1,52 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-rust/lessons/foundations/03-review-the-rust-basics.html
+
+PURPOSE:
+Introduce input, values, functions and decisions before the first program.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review the Rust basics | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Review the Rust basics</h1>
+<p>A build handoff might say that the build passed, the tests failed or packaging has not happened yet. Before writing Rust, decide what the program will accept and what it will report.</p>
+<h2 id="plan-a-single-check">Plan a single check</h2>
+<table><thead><tr><th scope="col">Term</th><th scope="col">What it means here</th></tr></thead><tbody>
+<tr><th scope="row">Input</th><td>One line of text from a terminal or file.</td></tr>
+<tr><th scope="row">Value</th><td>A piece of data, such as the text <code>tests</code> or the number of checks reviewed.</td></tr>
+<tr><th scope="row">Type</th><td>The set of values and operations allowed. A number can be counted. A Boolean answers yes or no.</td></tr>
+<tr><th scope="row">Variable</th><td>A name for a value that the program can refer to again. A Rust binding is immutable unless the code marks it as mutable.</td></tr>
+<tr><th scope="row">Condition</th><td>A question with a true or false answer, such as whether a line is empty.</td></tr>
+<tr><th scope="row">Branch</th><td>The step the program takes for a particular answer.</td></tr>
+<tr><th scope="row">Loop</th><td>A way to repeat a step, such as reading each line of a handoff.</td></tr>
+<tr><th scope="row">Function</th><td>A named operation. It can receive values, perform work and return a result.</td></tr>
+<tr><th scope="row">Output</th><td>A line for the person reviewing the handoff, or an error message that tells them what to correct.</td></tr>
+</tbody></table>
+<h2 id="decide-what-your-input-means">Decide what your input means</h2>
+<p>Write <code>build=pass</code> on paper. The left side names the check. The right side reports its result. Use <code>build</code>, <code>tests</code> or <code>package</code> for the check. Use <code>pass</code>, <code>fail</code> or <code>pending</code> for its result. Each line describes one check.</p>
+<table><thead><tr><th scope="col">Input</th><th scope="col">What the reviewer should learn</th></tr></thead><tbody>
+<tr><th scope="row"><code>build=pass</code></th><td>The build passed.</td></tr>
+<tr><th scope="row"><code>tests=pending</code></th><td>The tests are still open.</td></tr>
+<tr><th scope="row"><code>package=unknown</code></th><td>The status needs correcting.</td></tr>
+<tr><th scope="row">An empty line from the terminal</th><td>The user supplied no check on that line.</td></tr>
+</tbody></table>
+<h2 id="read-the-building-blocks-in-order">Read the building blocks in order</h2>
+<p>Remember three questions as you read the next example. Where does a value come from? Which part of the program owns it? What happens if the value is absent or invalid?</p>
+<p>The first program will read and repeat one line. In the following lesson you will make it check the two fields. Later you will read a handoff file and decide whether all three checks are ready.</p>
+<p><a href="02-how-a-rust-program-runs.html">Previous · How a Rust program runs</a> · <a href="04-read-one-check-from-the-terminal.html">Next · Read one check from the terminal</a></p>
+</article></main></body></html>

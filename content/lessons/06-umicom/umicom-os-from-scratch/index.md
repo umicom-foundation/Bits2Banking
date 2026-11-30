@@ -187,3 +187,4 @@ Claim a temporary name, follow the checked save stages and read what a replaceme
 Compare a standalone executable with reviewed bytes and record packaging and boot evidence separately.
 
 - [Review an executable before OS packaging](73-review-an-executable-before-os-packaging.md)
+- [Read the target and host package lists](74-read-the-target-and-host-package-lists.md)

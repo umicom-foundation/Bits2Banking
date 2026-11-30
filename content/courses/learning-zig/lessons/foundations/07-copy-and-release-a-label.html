@@ -1,0 +1,79 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-zig/lessons/foundations/07-copy-and-release-a-label.html
+
+PURPOSE:
+Teach ownership, defer and errdefer through a two-copy label.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Copy and release a label | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Copy and release a label</h1>
+<p>A statement reader may need to keep a source label after the input buffer is reused. This example makes an original copy and an uppercase display copy. Both copies belong to the returned label.</p>
+<h2 id="decide-who-releases-the-memory">Decide who releases the memory</h2>
+<p>An <strong>allocator</strong> supplies and frees memory. The caller provides it so the operation can be tested with a controlled amount of memory. The label’s <code>deinit</code> method releases the two slices with that same allocator. Call it once when you are finished.</p>
+<p>Save <a href="../../../../labs/languages/zig-import-review/source_label.zig">source_label.zig</a>. In <code>init</code>, the first copy must be released if the second allocation fails. <code>errdefer</code> sets up that cleanup. When the function returns both copies successfully, <code>errdefer</code> does not run. The caller uses <code>defer</code> for the successful path.</p>
+<pre><code class="language-zig">const std = @import(&quot;std&quot;);
+
+pub const SourceLabel = struct {
+    original: []u8,
+    display: []u8,
+
+    pub fn init(allocator: std.mem.Allocator, text: []const u8) !SourceLabel {
+        if (text.len == 0) return error.EmptyName;
+        const original = try allocator.dupe(u8, text);
+
+        // The caller can take ownership only after both copies exist.
+        errdefer allocator.free(original);
+        const display = try allocator.dupe(u8, text);
+        for (display) |*byte| byte.* = std.ascii.toUpper(byte.*);
+
+        return .{ .original = original, .display = display };
+    }
+
+    pub fn deinit(self: SourceLabel, allocator: std.mem.Allocator) void {
+        // Release in reverse allocation order for stack-like allocators.
+        allocator.free(self.display);
+        allocator.free(self.original);
+    }
+};
+
+test &quot;keep the spelling and an uppercase display copy&quot; {
+    const allocator = std.testing.allocator;
+    const label = try SourceLabel.init(allocator, &quot;Import-a&quot;);
+    defer label.deinit(allocator);
+    try std.testing.expectEqualStrings(&quot;Import-a&quot;, label.original);
+    try std.testing.expectEqualStrings(&quot;IMPORT-A&quot;, label.display);
+    try std.testing.expectError(error.EmptyName, SourceLabel.init(allocator, &quot;&quot;));
+}
+
+test &quot;a failed second copy releases the first copy&quot; {
+    var backing: [6]u8 = undefined;
+    var fixed = std.heap.FixedBufferAllocator.init(&amp;backing);
+    const allocator = fixed.allocator();
+    // Each copy needs four bytes. Only the first fits.
+    try std.testing.expectError(error.OutOfMemory, SourceLabel.init(allocator, &quot;stmt&quot;));
+    // A full allocation exercises the cleanup without inspecting allocator fields.
+    const available = try allocator.alloc(u8, backing.len);
+    defer allocator.free(available);
+    try std.testing.expectEqual(@as(usize, backing.len), available.len);
+}</code></pre>
+<h2 id="check-the-cleanup">Check the cleanup</h2>
+<pre><code class="language-text">zig test source_label.zig</code></pre>
+<p>The normal case checks both spellings. In the failure case, two four-byte copies cannot fit in six bytes. After the call returns an error, the test tries to allocate the full six bytes. It can only do that if the first copy was released. Try removing the <code>errdefer</code> in a practice copy and see which test fails.</p>
+<p>The example folds ASCII letters for display. Its original bytes remain available for the source name. Keep display formatting separate from the stored name.</p>
+<nav aria-label="Lesson navigation"><a href="../../index.html">Course contents</a> · <a rel="prev" href="06-sum-batches-with-a-slice.html">Previous lesson</a> · <a rel="next" href="08-build-the-import-review-command.html">Next lesson</a> · <a href="01-set-up-zig.html">Tool setup</a></nav>
+</article></main></body></html>

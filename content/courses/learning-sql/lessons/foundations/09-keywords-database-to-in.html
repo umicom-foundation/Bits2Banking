@@ -1,0 +1,140 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/foundations/09-keywords-database-to-in.html
+
+PURPOSE:
+Explain the use of SQLite grammar words in this alphabetical range.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SQLite keywords from DATABASE to IN | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>SQLite keywords from DATABASE to IN</h1>
+<p>Look up the word you saw in a query, error or source file. The examples are fragments from different situations. Some use tables that the practice outbox does not create. SQLite recognises the words according to the features in the installed build. Other SQL engines may use a different list.</p>
+<h2 id="look-up-a-word">Look up a word</h2>
+<ul>
+<li>
+<p><code>DATABASE</code> appears in <code>ATTACH DATABASE ':memory:' AS scratch;</code>. Identifies the kind of object being attached.</p>
+</li>
+<li>
+<p><code>DEFAULT</code> appears in <code>attempts INTEGER NOT NULL DEFAULT 0</code>. Supplies a count when the insert leaves that column out.</p>
+</li>
+<li>
+<p><code>DEFERRABLE</code> appears in <code>REFERENCES route(id) DEFERRABLE INITIALLY DEFERRED</code>. Lets this foreign-key check wait until commit.</p>
+</li>
+<li>
+<p><code>DEFERRED</code> appears in <code>BEGIN DEFERRED;</code>. Defers the start of actual database access until the first statement that needs it.</p>
+</li>
+<li>
+<p><code>DELETE</code> appears in <code>DELETE FROM outbox WHERE id = 104;</code>. Removes rows matching the condition.</p>
+</li>
+<li>
+<p><code>DESC</code> appears in <code>ORDER BY attempts DESC</code>. Sorts from higher to lower attempt counts.</p>
+</li>
+<li>
+<p><code>DETACH</code> appears in <code>DETACH DATABASE scratch;</code>. Removes the named attached database from the connection.</p>
+</li>
+<li>
+<p><code>DISTINCT</code> appears in <code>SELECT DISTINCT destination FROM outbox;</code>. Returns each destination value once.</p>
+</li>
+<li>
+<p><code>DO</code> appears in <code>ON CONFLICT (id) DO UPDATE SET state = 'queued'</code>. Introduces what happens when the uniqueness conflict is handled.</p>
+</li>
+<li>
+<p><code>DROP</code> appears in <code>DROP VIEW IF EXISTS queued_items;</code>. Removes the named view if it is present.</p>
+</li>
+<li>
+<p><code>EACH</code> appears in <code>FOR EACH ROW</code>. Describes row-by-row trigger execution.</p>
+</li>
+<li>
+<p><code>ELSE</code> appears in <code>CASE WHEN attempts = 0 THEN 'new' ELSE 'tried' END</code>. Gives the result when no earlier condition matches.</p>
+</li>
+<li>
+<p><code>END</code> appears in <code>CASE WHEN attempts = 0 THEN 'new' ELSE 'tried' END</code>. Closes the conditional expression.</p>
+</li>
+<li>
+<p><code>ESCAPE</code> appears in <code>WHERE code LIKE 'IT!_%' ESCAPE '!'</code>. Makes the underscore after the escape character match literally.</p>
+</li>
+<li>
+<p><code>EXCEPT</code> appears in <code>SELECT id FROM scheduled EXCEPT SELECT id FROM finished;</code>. Returns distinct IDs present in the first result and absent from the second.</p>
+</li>
+<li>
+<p><code>EXCLUDE</code> appears in <code>ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING EXCLUDE CURRENT ROW</code>. Leaves the current row out of a window frame.</p>
+</li>
+<li>
+<p><code>EXCLUSIVE</code> appears in <code>BEGIN EXCLUSIVE;</code>. Starts a write transaction under the exclusive rules of the current journal mode.</p>
+</li>
+<li>
+<p><code>EXISTS</code> appears in <code>WHERE EXISTS (SELECT 1 FROM route WHERE route.id = outbox.id)</code>. Matches if the inner query produces at least one row.</p>
+</li>
+<li>
+<p><code>EXPLAIN</code> appears in <code>EXPLAIN QUERY PLAN SELECT id FROM outbox WHERE state = 'queued';</code>. Shows the planned table and index access.</p>
+</li>
+<li>
+<p><code>FAIL</code> appears in <code>UPDATE OR FAIL route SET name = 'archive' WHERE id &gt; 0;</code>. Stops on an applicable constraint error while retaining prior changes from the same statement.</p>
+</li>
+<li>
+<p><code>FILTER</code> appears in <code>COUNT(*) FILTER (WHERE state = 'failed')</code>. Lets only failed rows contribute to that count.</p>
+</li>
+<li>
+<p><code>FIRST</code> appears in <code>ORDER BY sent_at NULLS FIRST</code>. Places missing timestamps before non-missing timestamps.</p>
+</li>
+<li>
+<p><code>FOLLOWING</code> appears in <code>ROWS BETWEEN CURRENT ROW AND 1 FOLLOWING</code>. Includes the next row in the window frame when one is available.</p>
+</li>
+<li>
+<p><code>FOR</code> appears in <code>FOR EACH ROW</code>. Introduces the row-level trigger clause.</p>
+</li>
+<li>
+<p><code>FOREIGN</code> appears in <code>FOREIGN KEY (route_id) REFERENCES route(id)</code>. Requires the child key to refer to a valid parent where the rule applies.</p>
+</li>
+<li>
+<p><code>FROM</code> appears in <code>SELECT id FROM outbox;</code>. Names the table that supplies the query input.</p>
+</li>
+<li>
+<p><code>FULL</code> appears in <code>FROM planned FULL OUTER JOIN actual ON planned.id = actual.id</code>. Keeps unmatched rows from both sides of the join.</p>
+</li>
+<li>
+<p><code>GENERATED</code> appears in <code>total INTEGER GENERATED ALWAYS AS (units * price)</code>. Marks the column as derived from an expression.</p>
+</li>
+<li>
+<p><code>GLOB</code> appears in <code>WHERE id_text GLOB 'RUN-[0-9]*'</code>. Matches the specified pattern using SQLite’s glob rules.</p>
+</li>
+<li>
+<p><code>GROUP</code> appears in <code>GROUP BY state</code>. Collects matching states into groups for calculation.</p>
+</li>
+<li>
+<p><code>GROUPS</code> appears in <code>GROUPS BETWEEN 1 PRECEDING AND CURRENT ROW</code>. Measures a window frame using groups of tied ordering values.</p>
+</li>
+<li>
+<p><code>HAVING</code> appears in <code>GROUP BY state HAVING COUNT(*) &gt; 1</code>. Keeps only groups with more than one row.</p>
+</li>
+<li>
+<p><code>IF</code> appears in <code>CREATE TABLE IF NOT EXISTS route (id INTEGER PRIMARY KEY);</code>. Makes the statement conditional on whether the object already exists.</p>
+</li>
+<li>
+<p><code>IGNORE</code> appears in <code>INSERT OR IGNORE INTO route (id) VALUES (104);</code>. Skips an offending row for an applicable constraint instead of stopping the statement.</p>
+</li>
+<li>
+<p><code>IMMEDIATE</code> appears in <code>BEGIN IMMEDIATE;</code>. Starts a write transaction without waiting for the first write statement.</p>
+</li>
+<li>
+<p><code>IN</code> appears in <code>WHERE state IN ('queued', 'failed')</code>. Matches a value from the list.</p>
+</li>
+</ul>
+<p><a rel="prev" href="08-keywords-abort-to-current-timestamp.html">SQLite keywords from ABORT to CURRENT_TIMESTAMP</a> · <a rel="next" href="10-keywords-index-to-offset.html">SQLite keywords from INDEX to OFFSET</a></p>
+</article></main></body></html>

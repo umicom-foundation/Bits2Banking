@@ -1,0 +1,47 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-verilog/lessons/03-read-a-module-before-writing-one.html
+
+PURPOSE:
+Distinguish circuit descriptions, simulation, synthesis, nets and procedural variables.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read a module before writing one | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read a module before writing one</h1>
+<p>A <strong>module</strong> names a piece of hardware and lists the signals at its boundary. An <strong>input</strong> brings a value in. An <strong>output</strong> takes a value out. Connecting a module into a larger circuit makes an <strong>instance</strong> of that module. Two instances can work at the same time.</p>
+<h2 id="follow-the-connections">Follow the connections</h2>
+<p>Think of a device inside a small computer. The processor puts an address on a bus. A decoder uses the address to choose a device. The chosen device can receive a read request. The first lab describes the last step in that chain.</p>
+<p>A <strong>net</strong> connects a driver to other parts of the circuit. A <strong>procedural variable</strong> receives values from statements inside a block. Later you will see the names <code>wire</code> and <code>reg</code> for these roles. A variable declared as <code>reg</code> can describe either a calculated output or clocked storage. The surrounding block tells you which.</p>
+<h2 id="think-about-time">Think about time</h2>
+<ul>
+<li>
+<p><strong>Combinational logic</strong> calculates its output from its current inputs.</p>
+</li>
+<li>
+<p><strong>Clocked logic</strong> can remember a value. Its output can depend on inputs sampled on an earlier clock edge.</p>
+</li>
+<li>
+<p>A <strong>testbench</strong> supplies inputs over simulated time and checks the result. It lives beside the device design so you can tell which code describes the circuit.</p>
+</li>
+</ul>
+<h2 id="from-a-file-to-a-circuit">From a file to a circuit</h2>
+<p>The <strong>compiler</strong> reads Verilog and prepares the simulation. The simulator then follows events such as an input change or a rising clock edge. <strong>Synthesis</strong> turns suitable parts of the design into a hardware representation, using a particular tool and target. The testbench’s print statements and delays belong to the simulation.</p>
+<p>Verilog supports different ways to describe hardware. Some statements explicitly connect parts, some continuously calculate a signal, and some run inside a procedural block. Those blocks can still run concurrently with other parts of the design.</p>
+<p>Before you write anything, predict the first lab’s rule. The device accepts a read if it is selected and the read request is high. If the request goes high while the device is unselected, the result stays low.</p>
+<nav aria-label="Lesson navigation"><a href="../index.html">Course guide</a> · <a rel="prev" href="02-read-signals-and-buses.html">Previous lesson</a> · <a rel="next" href="04-run-the-request-gate.html">Next lesson</a> · <a href="01-set-up-verilog.html">Tool setup</a></nav>
+</article></main></body></html>

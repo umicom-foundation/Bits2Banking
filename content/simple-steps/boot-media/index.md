@@ -35,6 +35,10 @@ Start with a virtual machine and keep the source files, output and captures in a
 
 For the optional CVM image, [compare a requested recovery with a controlled Umicom C failure](check-a-controlled-cvm-exit.md).
 
+After configuring the Foundation, [read an edition plan](read-an-os-edition-plan.md) to compare minimal, recovery and developer uses of the existing build recipes.
+After building, [match the build to its configuration](read-a-foundation-build-receipt.md) before preparing the bundle for boot checks.
+After packing, [check which programs are in the bundle](read-a-foundation-bundle-inventory.md).
+
 For the AArch64 QEMU board, [build the ARM64 Foundation and compare its two boot results](review-foundation-aarch64.md).
 
 For x64 Secure Boot, [compare allowed, foreign and revoked signatures in the firmware logs](review-secure-boot.md).

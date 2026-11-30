@@ -1,0 +1,76 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-rust/lessons/foundations/01-set-up-rust.html
+
+PURPOSE:
+Install and check the local tools used by the Rust 2024 lessons.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up Rust on your computer | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Set up Rust on your computer</h1>
+<p>You will need a terminal, a text editor and a Rust compiler. The compiler checks a source file and turns it into a program your computer can run. Today you will set up those tools and make an empty practice folder.</p>
+<p>These instructions use Ubuntu 24.04 on a computer running Linux, or Ubuntu 24.04 through Windows Subsystem for Linux (WSL). The same Bash commands work in both. The <a href="../set-up-your-workspace.html">existing native Windows exercise</a> uses a different toolchain.</p>
+<h2 id="open-ubuntu-from-powershell">Open Ubuntu from PowerShell</h2>
+<ol>
+<li>
+<p>Open Start and search for <strong>PowerShell</strong>. If you only see Windows PowerShell 5.1, follow <a href="../../../../simple-steps/powershell-setup.md">Install PowerShell 7</a>.</p>
+<p><img alt="Windows Start search showing the PowerShell choices" src="../../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg"></p>
+</li>
+<li>
+<p>In PowerShell, check your installed distributions.</p>
+<pre><code class="language-powershell">wsl --list --verbose</code></pre>
+<p>If the list shows <code>Ubuntu-24.04</code> with version 2, continue to step 4. If it shows version 1, back up that Ubuntu installation before running <code>wsl --set-version Ubuntu-24.04 2</code>.</p>
+</li>
+<li>
+<p>If Ubuntu 24.04 is missing, open PowerShell as administrator. Confirm that the distribution is available, then install it.</p>
+<pre><code class="language-powershell">wsl --list --online
+wsl --install Ubuntu-24.04</code></pre>
+<p>If Windows asks you to restart, do so before returning to PowerShell. At Ubuntu’s first start, create a Linux username and password. The terminal can accept the password without displaying dots or letters.</p>
+</li>
+<li>
+<p>Return to a regular PowerShell window and open Ubuntu.</p>
+<pre><code class="language-powershell">wsl --distribution Ubuntu-24.04 --cd ~</code></pre>
+<p>The prompt now belongs to Ubuntu. Use it for the Bash commands below.</p>
+</li>
+</ol>
+<h2 id="install-the-compiler-in-bash">Install the compiler in Bash</h2>
+<ol>
+<li>
+<p>Open a terminal in native Ubuntu 24.04 or continue in the WSL terminal you just opened. Install the compiler and linker tools from Ubuntu’s package repository.</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install rustc-1.85 build-essential nano</code></pre>
+<p><code>rustc-1.85</code> selects the Ubuntu package used here. <code>build-essential</code> includes the tools needed to link a native executable. Nano is the text editor used in the lessons.</p>
+</li>
+<li>
+<p>Check the tools.</p>
+<pre><code class="language-bash">rustc-1.85 --version
+cc --version
+nano --version</code></pre>
+<p>The first line should begin with <code>rustc 1.85</code>. That compiler supports Rust 2024. If the package cannot be located, run <code>apt-cache policy rustc-1.85</code> and check that Ubuntu 24.04 has its Universe and updates repositories enabled.</p>
+</li>
+<li>
+<p>Create a practice folder in your Linux home directory.</p>
+<pre><code class="language-bash">mkdir -p ~/bits2banking/rust-handoff
+cd ~/bits2banking/rust-handoff
+pwd</code></pre>
+<p>Expect a path ending in <code>bits2banking/rust-handoff</code>. If it differs, repeat the <code>cd</code> line. Keep this folder for the later exercises.</p>
+</li>
+</ol>
+<p><a href="../../index.html">Course contents</a> · <a href="02-how-a-rust-program-runs.html">Next · How a Rust program runs</a></p>
+</article></main></body></html>

@@ -15,7 +15,11 @@ MIT for original learning material.
 
 # TypeScript tutorial
 
+<!-- The earlier instructions used a browser editor. The active steps use the local TypeScript project and retain the original exercise.
 Opening TypeScript for the first time? [Set up the browser editor and run a three-line program](../languages/typescript.md), then return here.
+-->
+
+[Set up TypeScript on your computer](../../lessons/04-web/learning-typescript/foundations/01-set-up-typescript.md) before trying this example.
 
 
 

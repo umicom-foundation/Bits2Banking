@@ -1,0 +1,72 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-scala/lessons/foundations/07-save-a-review-report.html
+
+PURPOSE:
+Read the source file and create a report only after the handoff is accepted.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Save a separate review report | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Save a separate review report</h1>
+<p>The import file and its review have different jobs. Keep both. The program will read the input as text, check all rows and create one output file with a new name.</p>
+<p>Save this program as <code>ReviewImport.scala</code>. Keep <code>ImportRow.scala</code>, <code>ImportBatch.scala</code> and <code>import-runs.txt</code> in the same practice folder.</p>
+<pre><code class="language-scala">import java.io.IOException
+import java.nio.charset.StandardCharsets.UTF_8
+import java.nio.file.{FileAlreadyExistsException, Files, InvalidPathException, Path}
+import java.nio.file.StandardOpenOption.{CREATE_NEW, WRITE}
+
+@main def reviewImport(input: String, output: String): Unit =
+  try
+    val source = Files.readString(Path.of(input), UTF_8)
+    ImportBatch.parse(source) match
+      case Left(reason) =&gt;
+        Console.err.println(reason)
+        sys.exit(2)
+      case Right(rows) =&gt;
+        val accepted = rows.count(_.status == RunStatus.Accepted)
+        val needsReview = rows.count(_.status == RunStatus.Review)
+        val reported = rows.map(_.count.toLong).sum
+        val summary =
+          s&quot;Accepted runs: $accepted\nRuns to review: $needsReview\n&quot; +
+            s&quot;Reported rows: $reported\n&quot;
+
+        Files.writeString(Path.of(output), summary, UTF_8, CREATE_NEW, WRITE)
+        println(s&quot;Saved $output&quot;)
+  catch
+    case _: FileAlreadyExistsException =&gt;
+      Console.err.println(&quot;A report already exists. Choose a new output name.&quot;)
+      sys.exit(3)
+    case error: IOException =&gt;
+      Console.err.println(s&quot;Could not read or write the file: ${error.getMessage}&quot;)
+      sys.exit(3)
+    case error: InvalidPathException =&gt;
+      Console.err.println(s&quot;Invalid file path: ${error.getMessage}&quot;)
+      sys.exit(3)</code></pre>
+<p><code>Path.of</code> makes a path from text. <code>readString</code> reads the file and decodes UTF-8. A successful parse gives the program the vector it needs to count the two statuses. Each row count becomes a <code>Long</code> before adding, so adding two large <code>Int</code> values does not overflow an <code>Int</code>.</p>
+<p><code>CREATE_NEW</code> asks the filesystem to refuse an existing path. The program asks for the output file only after parsing succeeds. A write error, such as a full disk, can leave a partial output file. Check it before using it and choose a fresh name for the next run.</p>
+<h2 id="run-it-and-read-the-output">Run it and read the output</h2>
+<p>In PowerShell or Bash, run this command from the course folder.</p>
+<pre><code class="language-text">scala-cli run ImportRow.scala ImportBatch.scala ReviewImport.scala --scala 3.9.0 --jvm 17 --server=false -- import-runs.txt review.txt</code></pre>
+<p>The two names after <code>--</code> belong to your program. With the sample handoff, expect <code>Saved review.txt</code>. Open the file with <code>Get-Content review.txt</code> in PowerShell or <code>cat review.txt</code> in Bash.</p>
+<pre><code class="language-text">Accepted runs: 2
+Runs to review: 1
+Reported rows: 15</code></pre>
+<p>Run the same command again. It should refuse to replace the file. Then create a copy of the input with a repeated identifier and use a fresh output name. Expect the line number and no new report. The program returns 2 for invalid input and 3 for file or path errors. To read the code, use <code>$LASTEXITCODE</code> in PowerShell or <code>$?</code> in Bash immediately after the command.</p>
+<p><a href="06-check-a-complete-handoff.html">Previous · Check a complete import handoff</a> · <a href="08-check-the-import-examples.html">Next · Check the import examples</a></p>
+</article></main></body></html>

@@ -1,0 +1,45 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/148-check-text-through-a-guest-callback.html
+
+PURPOSE:
+Trace counted Umicom C text into a RISC-V C writer and read the guest result.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check text through a guest callback | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check text through a guest callback</h1>
+<p>In <a href="146-follow-a-native-call-in-the-guest.html">Follow a native function call in the guest</a>, a C program called a function compiled by Umicom C to work with a number. This time it supplies a second C function, called a <strong>callback</strong>, to receive text.</p>
+<h2>Follow a line through the program</h2>
+<p>Open <code>programs/cvm/native_starter_fixture.uc</code> in your Kernel checkout. The first <code>print</code> supplies <code>Umicom Kernel guest ready</code>. The second supplies <code>Review</code>, a tab and <code>complete</code>. The compiler adds a line feed after each print. It places the bytes alongside the native function <code>umc_starter_write</code> in the object file.</p>
+<pre><code>Kernel guest C code → umc_starter_write → C writer checks the bytes
+                    ← writer's status ←</code></pre>
+<p>The writer receives three things from the compiled function. The context identifies the caller’s state, the address points to the first byte, and the count says how many bytes to read. The Kernel fixture checks both lines in memory. The normal console shows the program’s exit value.</p>
+<h2>Try the guest check</h2>
+<p>Use the <a href="../../../lessons/03-native-code/umicom-c-keyword-reference/foundations/08-link-a-risc-v-starter-object.md">RISC-V starter object lesson</a> to check that your Umicom C executable supports <code>emit-starter-rv64-elf</code>. Set up the RISC-V Clang toolchain and QEMU from the earlier guest exercise. These commands use PowerShell. Enter your local checkout paths if they differ. Stop if any command reports an error.</p>
+<pre><code>Set-Location 'C:/umicom/umicom-kernel'
+$cSource = 'C:/umicom/umicom-c'
+$hostCompiler = Join-Path $cSource 'build/windows-ucrt64-debug/bin/umicom-c.exe'
+$build = 'build/riscv64-cvm-native-starter'
+cmake --preset riscv64-clang-debug -B $build -DUMICOM_KERNEL_CVM=ON -DUMICOM_KERNEL_CVM_NATIVE_STARTER=ON "-DUMICOM_C_SOURCE_DIR=$cSource" "-DUMICOM_KERNEL_CVM_HOST_COMPILER=$hostCompiler"
+cmake --build $build --parallel 2
+ctest --test-dir $build --no-tests=error -V -R '^kernel[.]riscv64[.]cvm$'</code></pre>
+<p>Find <code>cvm.case=80 complete</code> under both <code>cvm.optimization=O0</code> and <code>cvm.optimization=O2</code>. <code>O0</code> and <code>O2</code> are two ways to build the C portions of the guest. Both link the same Umicom C object. The guest checks that a writer can return a negative status and that selecting no writer returns the missing-writer status.</p>
+<p>If CTest finds no matching test, check QEMU discovery and the build folder. If the native object differs from its compiler receipt, rebuild from the chosen compiler and source before trying again. In a matching normal console image, <code>run /bin/umicom-cvm.elf 80</code> should report <code>state=exited exit=49232</code>.</p>
+<p><strong>Quick check.</strong> Where do you choose between displaying the text and storing it in a memory buffer? The C caller chooses the writer. The starter program supplies the same bytes either way.</p>
+<nav aria-label="Lesson links"><a href="147-read-the-live-uefi-services.html">Previous · Read the live UEFI services</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/148-check-text-through-a-guest-callback.md">Markdown edition</a></nav>
+</article></main></body></html>

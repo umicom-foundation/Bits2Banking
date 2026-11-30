@@ -1,0 +1,90 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-scala/lessons/foundations/01-set-up-scala.html
+
+PURPOSE:
+Prepare Scala CLI and a local practice folder from PowerShell or Bash.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up Scala on your computer | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Set up Scala on your computer</h1>
+<p>Scala CLI is the tool you will use to compile and run the examples. Install it, check that your terminal can find it and create an empty folder for the course. You will write your first Scala file in a later lesson.</p>
+<h2 id="powershell-on-windows">PowerShell on Windows</h2>
+<ol>
+<li>
+<p>Open Start and search for <strong>PowerShell</strong>. If you only have Windows PowerShell 5.1, follow <a href="../../../../simple-steps/powershell-setup.md">Install PowerShell 7</a>.</p>
+<p><img alt="Windows Start search showing the PowerShell choices" src="../../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg"></p>
+</li>
+<li>
+<p>Open PowerShell and check that Windows Package Manager is available.</p>
+<pre><code class="language-powershell">winget --version</code></pre>
+<p>Continue when you see a version number. If the command is missing, check whether <strong>App Installer</strong> is installed and up to date on Windows. Close and reopen PowerShell after installing it.</p>
+</li>
+<li>
+<p>Install Scala CLI from the named package.</p>
+<pre><code class="language-powershell">winget install --id VirtusLab.ScalaCLI --exact --source winget</code></pre>
+<p>Read the installer’s messages before continuing. Open a new PowerShell window and run these commands.</p>
+<pre><code class="language-powershell">scala-cli version
+New-Item -ItemType Directory -Force -Path &quot;$env:USERPROFILE\bits2banking\scala-import-review&quot;
+Set-Location &quot;$env:USERPROFILE\bits2banking\scala-import-review&quot;
+Get-Location</code></pre>
+<p>Look for a Scala CLI version and a path ending in <code>scala-import-review</code>. The version display also lists a default language version. The course commands select Scala 3.9.0 explicitly.</p>
+</li>
+</ol>
+<h2 id="bash-on-ubuntu">Bash on Ubuntu</h2>
+<ol>
+<li>
+<p>Install the download and text editor tools. Identify your processor architecture.</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install curl ca-certificates gzip coreutils nano
+uname -m</code></pre>
+<p>The launchers below cover <code>x86_64</code> and <code>aarch64</code>. Pick only the pair that matches your result.</p>
+<table><thead><tr><th scope="col">Architecture</th><th scope="col">Archive</th><th scope="col">SHA-256</th></tr></thead><tbody>
+<tr><th scope="row">x86_64</th><td><code>scala-cli-x86_64-pc-linux.gz</code></td><td><code>eb41442f870bcae75aa5d6622ac96a173dae14fed59f71c97125eb21536bb060</code></td></tr>
+<tr><th scope="row">aarch64</th><td><code>scala-cli-aarch64-pc-linux.gz</code></td><td><code>a9e5d10b4bb623839d1697518102d5b6a81d8f9ed8031b10b97f87f35a63ae68</code></td></tr>
+</tbody></table>
+</li>
+<li>
+<p>Create a folder for the launcher. Enter the two settings below for your architecture. The lines shown are for <code>x86_64</code>. For <code>aarch64</code>, replace both values with the entries from its row.</p>
+<pre><code class="language-bash">mkdir -p &quot;$HOME/.local/share/btb-scala/launcher-1.18.0&quot;
+cd &quot;$HOME/.local/share/btb-scala/launcher-1.18.0&quot;
+asset=scala-cli-x86_64-pc-linux.gz
+sha=eb41442f870bcae75aa5d6622ac96a173dae14fed59f71c97125eb21536bb060</code></pre>
+</li>
+<li>
+<p>Download Scala CLI 1.18.0 from the publisher’s release and check its archive before unpacking it.</p>
+<pre><code class="language-bash">curl --fail --location --proto '=https' --output &quot;$asset&quot; \
+    &quot;https://github.com/VirtusLab/scala-cli/releases/download/v1.18.0/$asset&quot; &amp;&amp;
+printf '%s  %s\n' &quot;$sha&quot; &quot;$asset&quot; | sha256sum --check &amp;&amp;
+gzip -dc &quot;$asset&quot; &gt; scala-cli &amp;&amp;
+chmod u+x scala-cli</code></pre>
+<p>Expect the archive name followed by <code>OK</code>. If the check fails, the block stops before unpacking. Check the architecture, filename and checksum against the table before trying again.</p>
+</li>
+<li>
+<p>Add the launcher location to this terminal and create your practice folder.</p>
+<pre><code class="language-bash">export PATH=&quot;$HOME/.local/share/btb-scala/launcher-1.18.0:$PATH&quot;
+scala-cli version
+mkdir -p ~/bits2banking/scala-import-review
+cd ~/bits2banking/scala-import-review
+pwd</code></pre>
+<p>You will need the <code>export PATH</code> command again in a new Bash window. The exercise commands select Java 17. Scala CLI may need an internet connection on the first run to fetch Java, the Scala compiler and the standard library. If downloads fail, check your connection and read the first reported address or error before changing the example.</p>
+</li>
+</ol>
+<p><a href="../../index.html">Course contents</a> · <a href="02-how-scala-runs-a-program.html">Next · How Scala runs a program</a></p>
+</article></main></body></html>

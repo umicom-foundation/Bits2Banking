@@ -5,7 +5,7 @@
   "title": "Learning Rust",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 8,
+  "revision": 9,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "rust",
       "path": "content/start/language-introductions/rust.md",
       "kind": "guide",
-      "sha256": "49ed6efcd4310aa6580d6b14d492d02b89890f81881a47d3c3a0fb11046c27a3"
+      "sha256": "6e1a50f6f0c1b47f108bbc7fdad4a452478b6f7bb241d737b02fe5bacb50a3c6"
     },
     {
       "id": "resource-a21f85b173d4d091bfa07c73",
@@ -33,7 +33,135 @@
       "topic": "learning-rust",
       "path": "content/courses/learning-rust/index.html",
       "kind": "guide",
-      "sha256": "c88d3e50a6a2d3d7df3a1ec29d976fff67e9cb4c343d627138f6696efd2cc5fa"
+      "sha256": "2964b4b2fff13feb90918cad7f453697b6ace4351ce533b37cd71d2277e1c283"
+    },
+    {
+      "id": "resource-4dfb989ced442dbdbfa855",
+      "title": "Set up Rust on your computer",
+      "topic": "learning-rust",
+      "path": "content/courses/learning-rust/lessons/foundations/01-set-up-rust.html",
+      "kind": "lesson",
+      "sha256": "36a542a1d559cc5908e3aa754397b898bd0f73fce8f5b7895d10d5a426bb0cd0"
+    },
+    {
+      "id": "resource-fd13d820fed7ae5e1cb5f2",
+      "title": "Set up Rust on your computer — Markdown manuscript",
+      "topic": "learning-rust",
+      "path": "content/lessons/03-native-code/learning-rust/foundations/01-set-up-rust.md",
+      "kind": "lesson",
+      "sha256": "e2155d72ac8b38de14ad0e130d3458e14a59e3890be23596c2abd077d399a7c0"
+    },
+    {
+      "id": "resource-c5ec87d23a5ff55fba51cf",
+      "title": "How a Rust program runs",
+      "topic": "learning-rust",
+      "path": "content/courses/learning-rust/lessons/foundations/02-how-a-rust-program-runs.html",
+      "kind": "lesson",
+      "sha256": "97270d5b31208d6dcfdd5c76168b6638c40f57e95a1256c686238b95f16638c9"
+    },
+    {
+      "id": "resource-dc7e1a96ca1681bbd5b43a",
+      "title": "How a Rust program runs — Markdown manuscript",
+      "topic": "learning-rust",
+      "path": "content/lessons/03-native-code/learning-rust/foundations/02-how-a-rust-program-runs.md",
+      "kind": "lesson",
+      "sha256": "d25f0503cd6b32367c8b3aec9f29a0d5a7bfe6ed071cdfa72b0b290767b4bb21"
+    },
+    {
+      "id": "resource-3c243ccfef064eabb5a18f",
+      "title": "Review the Rust basics",
+      "topic": "learning-rust",
+      "path": "content/courses/learning-rust/lessons/foundations/03-review-the-rust-basics.html",
+      "kind": "lesson",
+      "sha256": "12c72c4aab3a93656c9dbf73676c9c0a4164cfbc38ea4e6215b41355bcf7e5d4"
+    },
+    {
+      "id": "resource-0fa39158aa6795f1fffd42",
+      "title": "Review the Rust basics — Markdown manuscript",
+      "topic": "learning-rust",
+      "path": "content/lessons/03-native-code/learning-rust/foundations/03-review-the-rust-basics.md",
+      "kind": "lesson",
+      "sha256": "8defe02ad9bb191550d85e882966960622c3f7aa3de991620ad38d8f84d39dac"
+    },
+    {
+      "id": "resource-3391c8128432833f834bee",
+      "title": "Read one check from the terminal",
+      "topic": "learning-rust",
+      "path": "content/courses/learning-rust/lessons/foundations/04-read-one-check-from-the-terminal.html",
+      "kind": "lesson",
+      "sha256": "61bf69ef961a67ed92e8c6cea4358921f9b1419b87a36543ae37f3c379000f1d"
+    },
+    {
+      "id": "resource-db833bfac4f2d0509176ee",
+      "title": "Read one check from the terminal — Markdown manuscript",
+      "topic": "learning-rust",
+      "path": "content/lessons/03-native-code/learning-rust/foundations/04-read-one-check-from-the-terminal.md",
+      "kind": "lesson",
+      "sha256": "8951b925afc8d1b9a77dcf8dd8a1f54f97070fa846e2b5f754cc162b5e1ed828"
+    },
+    {
+      "id": "resource-661b74cf2eea64542bdecd",
+      "title": "Check the two fields",
+      "topic": "learning-rust",
+      "path": "content/courses/learning-rust/lessons/foundations/05-check-the-two-fields.html",
+      "kind": "lesson",
+      "sha256": "f578326578a34d3f8dcf0013ea5f1c7558177c1df0676a6b4f300e3ec0921043"
+    },
+    {
+      "id": "resource-f58412f6ee0d2bd4336696",
+      "title": "Check the two fields — Markdown manuscript",
+      "topic": "learning-rust",
+      "path": "content/lessons/03-native-code/learning-rust/foundations/05-check-the-two-fields.md",
+      "kind": "lesson",
+      "sha256": "298d45a8f1858e6d96239f6e89df41eb248b5ceafd1a604aa70b491d0152f203"
+    },
+    {
+      "id": "resource-23e0f63c412c152733ab1c",
+      "title": "Review several checks",
+      "topic": "learning-rust",
+      "path": "content/courses/learning-rust/lessons/foundations/06-review-several-checks.html",
+      "kind": "lesson",
+      "sha256": "b43df9183816d5c2b94a6e565f2df54a1b36e42ef85e8ba8c1b9f64abd88456f"
+    },
+    {
+      "id": "resource-ac82302524b8134eca92cf",
+      "title": "Review several checks — Markdown manuscript",
+      "topic": "learning-rust",
+      "path": "content/lessons/03-native-code/learning-rust/foundations/06-review-several-checks.md",
+      "kind": "lesson",
+      "sha256": "b9d47b3f179c4c43538fe6c8d6e1f8167391747eb8fc5c446ec0fefe3ff8d1ea"
+    },
+    {
+      "id": "resource-1f171a35e62d3a04eba205",
+      "title": "Read a handoff file",
+      "topic": "learning-rust",
+      "path": "content/courses/learning-rust/lessons/foundations/07-read-a-handoff-file.html",
+      "kind": "lesson",
+      "sha256": "7f12c43b687aaf75cc8f0329f52c80a223dcc967be66cd974e6338d85142295e"
+    },
+    {
+      "id": "resource-48d535a7bf444a4911f8e1",
+      "title": "Read a handoff file — Markdown manuscript",
+      "topic": "learning-rust",
+      "path": "content/lessons/03-native-code/learning-rust/foundations/07-read-a-handoff-file.md",
+      "kind": "lesson",
+      "sha256": "7246b72fe2cfdb5fc7f35845694b3807ea03973ca47ae929467a4789672292bc"
+    },
+    {
+      "id": "resource-2eee440a66bd2aae35f8de",
+      "title": "Test the handoff rules",
+      "topic": "learning-rust",
+      "path": "content/courses/learning-rust/lessons/foundations/08-test-the-handoff-rules.html",
+      "kind": "lesson",
+      "sha256": "51238d4a4ab4edfe4424c4200cc74098c9a2fcc2a402ed114b43549e8748a758"
+    },
+    {
+      "id": "resource-15a61a2c259bcf9fd5e5ba",
+      "title": "Test the handoff rules — Markdown manuscript",
+      "topic": "learning-rust",
+      "path": "content/lessons/03-native-code/learning-rust/foundations/08-test-the-handoff-rules.md",
+      "kind": "lesson",
+      "sha256": "d6da5bf51b1f30a9fe85a1ef579191cc8f747497d7c6c079466ddff7693cbae7"
     },
     {
       "id": "resource-226b2171aa9e52b0b9588cd0",
@@ -41,7 +169,7 @@
       "topic": "learning-rust",
       "path": "content/courses/learning-rust/lessons/set-up-your-workspace.html",
       "kind": "lesson",
-      "sha256": "b2171e91935f5775c53ec514b846907f991a877fd9f902c02d28eaedb88849ca"
+      "sha256": "83b43b197df95305ceb3af7783246cac6bd55abfb35339207265f2e0894142ce"
     },
     {
       "id": "resource-8fa093104ed8d4975ebabce0",
@@ -49,7 +177,7 @@
       "topic": "learning-rust",
       "path": "content/lessons/03-native-code/learning-rust/set-up-your-workspace.md",
       "kind": "lesson",
-      "sha256": "4a94f15c61aa923c5da895471d7e97087633aa1ab7f45b969967916430e4a594"
+      "sha256": "752ecd13e3c80102ef37566e9a56f9567abebebe7b207d90eab5f599996a3855"
     },
     {
       "id": "resource-e64addcc9e0b7711f0be37ba",
@@ -105,7 +233,7 @@
       "topic": "learning-rust",
       "path": "content/courses/learning-rust/lessons/01-values-and-a-first-program.html",
       "kind": "lesson",
-      "sha256": "7ff77598586adfd24b64c81dbf1b7966c4c434d38fccf1a431362f9da685c332"
+      "sha256": "d608ecb42741517f26ae5776658a1a14d37346bfb0f677655f2df64f5cdd7552"
     },
     {
       "id": "resource-83d67e2e0ae2c0ed732882b3",
@@ -113,7 +241,7 @@
       "topic": "learning-rust",
       "path": "content/lessons/03-native-code/learning-rust/01-values-and-a-first-program.md",
       "kind": "lesson",
-      "sha256": "a51ea725b6b8b32ae63a37b16b31ead971c533d0ef31146ab60e6e9b3b646bab"
+      "sha256": "c755f45e37757888420bb116c06afa99716add77362749400c275600d4243425"
     },
     {
       "id": "resource-b572d6d34ad7738bdade83a6",
@@ -202,6 +330,22 @@
       "path": "content/simple-steps/practice/learning-rust.md",
       "kind": "guide",
       "sha256": "758785e9fe54380db6632fed1ff49d4926064cd4c8cc196c01bc1d08506e7cf7"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058cc",
+      "title": "Windows Start search showing the PowerShell choices",
+      "topic": "learning-rust",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "resource-efc07dcca1f9fe5277d013",
+      "title": "Install PowerShell 7",
+      "topic": "learning-rust",
+      "path": "content/simple-steps/powershell-setup.md",
+      "kind": "guide",
+      "sha256": "fea2e2a2633b940654dc739bf44e419db1941f296fb05247ed60ec8db135ebc2"
     }
   ]
 }

@@ -1,0 +1,29 @@
+<!--
+Umicom Bits2Banking
+File: content/labs/hardware/verilog-device/first-simulation.svg
+
+PURPOSE:
+Show the expected terminal layout for the first Verilog simulation.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 200" role="img" aria-labelledby="title description">
+  <title id="title">Terminal mock-up for the first simulation</title>
+  <desc id="description">The first line compiles the two source files with Icarus Verilog. The second runs vvp. The result is PASS request gate.</desc>
+  <rect width="790" height="200" rx="12" fill="#172637"/>
+  <rect width="790" height="43" rx="12" fill="#203247"/>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#fff">
+    <text x="20" y="28">Terminal mock-up</text>
+  </g>
+  <g font-family="monospace" font-size="16" fill="#e9f1f9">
+    <text x="20" y="78">iverilog -g2005 -Wall -s request_gate_tb -o request_gate.vvp</text>
+    <text x="38" y="101">request_gate.v request_gate_tb.v</text>
+    <text x="20" y="136">vvp request_gate.vvp</text>
+    <text x="20" y="167" fill="#9fe0c5">PASS request gate</text>
+  </g>
+</svg>

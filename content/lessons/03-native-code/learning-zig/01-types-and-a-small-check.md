@@ -4,7 +4,10 @@
 
 ## Let the expected result be visible
 
+<!-- The extended course documents one tested-version target. The original introduction remains here for review.
 Zig is a systems programming language with explicit types and built-in test declarations. This first lesson uses a test rather than version-sensitive console I/O. Install a stable Zig release from its official distribution and select the matching version of the language reference. Record `zig version`; development documentation can differ from an installed stable compiler.
+-->
+This exercise uses Zig’s built-in test runner. Check that `zig version` prints `0.15.2` before running it. [Local setup](foundations/01-set-up-zig.md) · [Review the previous lesson](foundations/09-check-what-crosses-the-boundary.md)
 
 Save this as `progress.zig`:
 

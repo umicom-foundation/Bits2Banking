@@ -18,7 +18,23 @@ MIT for original learning material. Upstream projects retain their own licences.
 <h2>Before the first exercise</h2>
 <p>R is a language and environment for working with data, statistics and graphics. An R session evaluates commands as you enter them.</p>
 <p><a href="../../start/language-introductions/r.md">Read the introduction to R</a></p>
+<h3>Learn the basics and practise</h3>
+<ol>
+<li><a href="../../lessons/02-programming/learning-r/foundations/01-set-up-r.md">Set up R on your computer</a></li>
+<li><a href="../../lessons/02-programming/learning-r/foundations/02-how-r-works-with-a-table.md">How R works with a table</a></li>
+<li><a href="../../lessons/02-programming/learning-r/foundations/03-review-the-r-basics.md">Review the R basics</a></li>
+<li><a href="../../lessons/02-programming/learning-r/foundations/04-read-a-benchmark-table.md">Read a benchmark table in R</a></li>
+<li><a href="../../lessons/02-programming/learning-r/foundations/05-compare-completed-runs.md">Compare completed runs</a></li>
+<li><a href="../../lessons/02-programming/learning-r/foundations/06-save-the-timing-review.md">Save the timing review</a></li>
+<li><a href="../../lessons/02-programming/learning-r/foundations/07-decide-what-a-row-needs.md">Decide what a row needs</a></li>
+</ol>
+<h3>R reserved words</h3>
+<ol>
+<li><a href="../../lessons/02-programming/learning-r/foundations/08-r-433-reserved-words.md">R 4.3.3 reserved words</a></li>
+</ol>
+<p><a href="../../../learning-packs/r-language-foundations.json">Read the foundations in Studio</a></p>
 </section>
+<h2>More practice with vectors</h2>
 <p><a href="subjects.md#arrays-calculations-and-data-queries">Arrays, calculations and data queries</a> · <a href="../course-index/letter-r.html#languages">Languages beginning with R</a></p><nav aria-label="Lessons in this course"><a href="#first">1. Select values with a logical vector</a> · <a href="#change">2. Change one detail</a> · <a href="#implementation">3. Follow the implementation</a></nav><p><a href="#syntax">Look up syntax and compare examples</a></p><section id="first"><h2>1. Select values with a logical vector</h2><pre><code>counts &lt;- c(2, 5, 8)
 counts[counts &gt; 4]</code></pre><p>The comparison produces FALSE, TRUE, TRUE. Square brackets keep the corresponding second and third entries, so the result contains 5 and 8.</p></section><section id="change"><h2>2. Change one detail</h2><p>Change the comparison to counts == 5. Only the middle entry remains.</p></section><section id="implementation"><h2>3. Follow the implementation</h2><p><strong>Interpretation.</strong> GNU R evaluates expressions and can interpret R bytecode.</p><p><strong>Compilation.</strong> R's compiler package generates bytecode.</p><p><a href="https://stat.ethz.ch/R-manual/R-devel/library/compiler/html/compile.html">stat.ethz.ch</a></p><h3>Using C or assembly</h3><ul><li>R documents embedding and runtime initialization for C hosts, with platform-specific details. <a href="https://cran.r-project.org/doc/manuals/r-release/R-exts.html#Embedding-R-under-Unix_002dalikes">cran.r-project.org</a></li></ul></section><section><h2>Continue learning</h2><ul><li><a href="../languages/r.md">Bits2Banking introduction with step-by-step instructions</a></li><li><a href="../../courses/maths-for-ai/index.html">Mathematics for AI</a></li><li><a href="study-sql-sqlite-dialect.html">Compare a related language: SQL (SQLite dialect)</a></li><li><a href="execution.md">Compare interpreters and compilers</a></li></ul></section><nav aria-label="Adjacent worked language courses"><a href="study-python.html">Previous: Python</a> · <a href="study-racket.html">Next: Racket</a></nav><section><h2>Language record</h2><ul><li data-registry-id="r"><a href="https://pldb.io/concepts/r.html">R in PLDB</a></li></ul></section><section class="syntax-workshop" id="syntax"><h2>Syntax and examples</h2><table><thead><tr><th scope="col">Syntax</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row"><a href="#syntax-line-1"><code>&lt;-</code></a></th><td>Bind the vector to a name.</td></tr><tr><th scope="row"><a href="#syntax-line-1"><code>c</code></a></th><td>Combine three numbers into a vector.</td></tr><tr><th scope="row"><a href="#syntax-line-2"><code>&gt;</code></a></th><td>Compare each element.</td></tr><tr><th scope="row"><a href="#syntax-line-2"><code>sum</code></a></th><td>Count the TRUE results as ones.</td></tr><tr><th scope="row"><a href="#syntax-practice-1"><code>for</code></a></th><td>Add the first three deliveries.</td></tr></tbody></table><h3>Count the larger orders</h3><p>Only 5 and 8 from the orders 2, 5 and 8 are above four. There are two matching orders.</p><h3>Pseudocode</h3><pre><code>SET matches TO 0
 FOR EACH size IN [2, 5, 8]

@@ -1,0 +1,51 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/introduction-to-calypso-api-development/lessons/13-run-a-native-settlement-review.html
+
+PURPOSE:
+Teach how to run a native settlement review.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run a native settlement review | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Run a native settlement review</h1>
+<p>You will compare the readback with a fictional confirmed trade in Umicom Framework. Framework derives both expected cashflows. The C23 program checks the local text file and shows where each row agrees or differs.</p>
+<h2>Prepare the local tools</h2>
+<p>Use a C23 compiler, CMake 3.25 or later, Ninja and an installed Umicom Framework SDK with the finance and platform components. Start with <a href="../../../simple-steps/framework-sdk-venue-report/">the Framework SDK setup</a> if CMake or your compiler is unfamiliar. If you have the Bits2Banking checkout, the project is in <code>content/labs/finance/fx-settlement-readback</code>.</p>
+<p>You can also put the project files in one new folder. Save <a href="../../../labs/finance/fx-settlement-readback/CMakeLists.txt">CMakeLists.txt</a>, <a href="../../../labs/finance/fx-settlement-readback/main.c">main.c</a>, <a href="../../../labs/finance/fx-settlement-readback/readback.c">readback.c</a>, <a href="../../../labs/finance/fx-settlement-readback/readback.h">readback.h</a>, <a href="../../../labs/finance/fx-settlement-readback/expected.c">expected.c</a> and <a href="../../../labs/finance/fx-settlement-readback/check_readback.cmake">check_readback.cmake</a> alongside <a href="../../../labs/finance/fx-settlement-readback/matched.txt">matched.txt</a>, <a href="../../../labs/finance/fx-settlement-readback/amount-break.txt">amount-break.txt</a>, <a href="../../../labs/finance/fx-settlement-readback/stale-version.txt">stale-version.txt</a>, <a href="../../../labs/finance/fx-settlement-readback/repeated-direction.txt">repeated-direction.txt</a>, <a href="../../../labs/finance/fx-settlement-readback/wrong-scale.txt">wrong-scale.txt</a> and <a href="../../../labs/finance/fx-settlement-readback/date-break.txt">date-break.txt</a>.</p>
+<h2>Build in PowerShell</h2>
+<p>Open PowerShell at the root of your Bits2Banking checkout. Enter the path to the installed SDK when prompted. If you saved the files separately, set <code>$Lab</code> to that folder. Run each command separately and stop on errors.</p>
+<pre><code class="language-powershell">$Lab = Join-Path $PWD 'content/labs/finance/fx-settlement-readback'
+$Sdk = Read-Host 'Framework SDK installation root'
+cmake -S &quot;$Lab&quot; -B build/fx-settlement-readback -G Ninja &quot;-DCMAKE_PREFIX_PATH=$Sdk&quot;
+cmake --build build/fx-settlement-readback
+&amp; '.\build\fx-settlement-readback\fx-settlement-readback.exe' (Join-Path $Lab 'matched.txt')</code></pre>
+<h2>Build in Bash</h2>
+<p>Open Bash in the Bits2Banking checkout on Linux or WSL. Use a Framework SDK built for that environment. Change <code>lab</code> if you saved the files in a separate folder.</p>
+<pre><code class="language-bash">lab=&quot;$PWD/content/labs/finance/fx-settlement-readback&quot;
+read -r -p 'Framework SDK installation root: ' sdk
+cmake -S &quot;$lab&quot; -B build/fx-settlement-readback -G Ninja &quot;-DCMAKE_PREFIX_PATH=$sdk&quot;
+cmake --build build/fx-settlement-readback
+build/fx-settlement-readback/fx-settlement-readback &quot;$lab/matched.txt&quot;</code></pre>
+<h2>Read the result</h2>
+<pre><code class="language-text">Trade: FX-TRAINING-2041 version 7
+PAY: match
+RECEIVE: match
+Result: match</code></pre>
+<p>The file lists RECEIVE first. The report lists PAY first because the program matches rows by direction. Read <a href="../../../labs/finance/fx-settlement-readback/expected.c">expected.c</a> to see the exact USD notional, the agreed GBP per USD rate and the value date passed to Framework.</p>
+<p>If CMake cannot find UmicomFrameworkConfig.cmake, check that the path is the installation root and contains the finance and platform components. If the program cannot read the sample, give it the absolute path to the saved text file.</p>
+<nav aria-label="Lesson links"><a href="../index.html">Course contents</a> · <a rel="prev" href="12-map-a-settlement-readback.html">Previous lesson</a> · <a rel="next" href="14-investigate-a-settlement-break.html">Next lesson</a></nav>
+</article></main></body></html>

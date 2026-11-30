@@ -1,0 +1,45 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-scala/lessons/foundations/02-how-scala-runs-a-program.html
+
+PURPOSE:
+Distinguish the compiler, JVM, runtime and styles of organising code.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Scala runs a program | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>How Scala runs a program</h1>
+<p>A Scala file contains instructions written as text. In this course, Scala CLI asks the Scala compiler to check that text and produce JVM bytecode. The Java Virtual Machine (JVM) loads and runs the bytecode.</p>
+<pre><code class="language-text">Scala source       Scala compiler        JVM bytecode       Java Virtual Machine
+ImportRow.scala -&gt; checks and compiles -&gt; .class files   -&gt; runs the instructions</code></pre>
+<p>Bytecode is an instruction format for the JVM. A compiled program can still need a runtime. It can also fail at runtime, for example when it tries to open an input file that is missing. A type error such as treating an import identifier as a number can be caught sooner by the compiler.</p>
+<h2 id="three-ways-to-organise-the-work">Three ways to organise the work</h2>
+<table><thead><tr><th scope="col">Style</th><th scope="col">Example in the import review</th></tr></thead><tbody>
+<tr><th scope="row">Procedural</th><td>Read the file, check its rows, then write the review. The steps have an order.</td></tr>
+<tr><th scope="row">Object-oriented</th><td>Keep a row’s identifier, status and count together. Define operations that make sense for that kind of value.</td></tr>
+<tr><th scope="row">Functional</th><td>Give a function one line of text and get back a checked row or a reason it could not be read. That function does not need to open the file itself.</td></tr>
+</tbody></table>
+<p>Scala supports these styles in the same program. A <strong>class</strong> describes a kind of object. A <strong>case class</strong> is convenient for data with named fields. A <strong>function</strong> describes an operation that can take inputs and return a result. An <strong>expression</strong> produces a value. A single expression can choose between two values.</p>
+<h2 id="check-your-understanding">Check your understanding</h2>
+<p>At what stage might you see an error about a missing file? Where would you expect to learn that a number was used where text was required?</p>
+<details>
+<summary>Check your answers</summary>
+<p>The file error occurs while the program is running. The compiler can catch the type error before the program starts.</p>
+</details>
+<p><a href="01-set-up-scala.html">Previous · Set up Scala</a> · <a href="03-review-the-scala-basics.html">Next · Review the Scala basics</a></p>
+</article></main></body></html>

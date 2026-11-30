@@ -1,0 +1,44 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/foundations/07-read-a-group-summary.html
+
+PURPOSE:
+Count rows and attempts by state, then follow the related native C lab.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read a group summary | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read a group summary</h1>
+<p>Use the outbox after committing the edit to item 104. A reviewer may need a summary, then the original rows that explain it. Start by counting how many items are in each state and adding their attempts.</p>
+<pre><code class="language-sql">SELECT state, COUNT(*) AS items, SUM(attempts) AS total_attempts
+FROM outbox
+GROUP BY state
+ORDER BY state;</code></pre>
+<p><code>GROUP BY</code> puts rows with the same state together for the calculation. <code>COUNT(*)</code> counts group members. <code>SUM</code> adds the attempts. The output has one row per state.</p>
+<pre><code class="language-text">state   items  total_attempts
+------  -----  --------------
+failed  1      2
+queued  1      0
+sent    2      2</code></pre>
+<p>If you rolled back the practice edit, queued has two items and sent has one. Read the original rows with <code>SELECT id, state, attempts FROM outbox ORDER BY id;</code> to see which state produced the difference.</p>
+<h2 id="try-a-different-question">Try a different question</h2>
+<p>Which states contain more than one item? Add <code>HAVING COUNT(*) &gt; 1</code> after <code>GROUP BY state</code> and before <code>ORDER BY state</code>. With the committed edit, the result contains sent. <code>WHERE</code> filters input rows before groups are formed. <code>HAVING</code> can filter the completed groups.</p>
+<h2 id="continue-the-course">Continue the course</h2>
+<p>The <a href="../12-read-one-committed-database-view.html">native C outbox lesson</a> shows how an application can read several values from one committed snapshot. It has its own C and SQLite development prerequisites. Use <a href="01-set-up-sqlite.html#check-which-prompt-you-are-using">.quit</a> when finished with this temporary shell.</p>
+<p><a rel="prev" href="06-edit-one-item-inside-a-transaction.html">Previous · Edit one item inside a transaction</a> · <a rel="next" href="08-keywords-abort-to-current-timestamp.html">Next · SQLite keywords from ABORT to CURRENT_TIMESTAMP</a></p>
+</article></main></body></html>

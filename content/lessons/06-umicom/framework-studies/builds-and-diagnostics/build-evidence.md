@@ -38,6 +38,49 @@ For a real investigation, save the command, source revision, toolchain identity,
 
 For a test whose executable could not be found, go back to the build log. It may need a successful link before it can run. For a capability skip, first check what the target host can provide.
 
+### Find the exact test to run
+
+From the Framework checkout, use the current `umicom` command to read the plan. You can do this before installing or starting QEMU.
+
+```text
+umicom test-report --coverage-test-list docs/learning/examples/host-capability-coverage.csv windows Debug-qemu
+```
+
+The output should be one line, `framework.vm_manager.real_qemu_protocol`. Try `debug-qemu` in lowercase. The command reports that the host and profile have no requirements because it matches the plan exactly. Once you have a configured and built host, CTest 3.29 or later can take that list with `--tests-from-file`. Compare the discovered names with the list before running. Save the JUnit report and check whether the required test passed, skipped or could not run.
+
+### Check that the test is registered
+
+CTest reads the tests registered in your configured build directory. Save that list before starting the QEMU test. In PowerShell 7.4 or later, run these from the Framework checkout. Use the path to your configured QEMU Debug build in the first command.
+
+```powershell
+ctest --test-dir build/your-qemu-debug-tree -C Debug --show-only=json-v1 > qemu-registration.json
+umicom test-report --coverage-inventory docs/learning/examples/host-capability-coverage.csv windows Debug-qemu qemu-registration.json
+```
+
+Run one command at a time and stop on a nonzero exit code. Expect one required test and one match. If the name is missing, check which build folder and configuration you selected. If it is registered twice, check where each definition was added. After you run the test, read its saved result separately.
+
+### Check whether CTest has a command for it
+
+Use the same saved file to check whether the required test has a command and is enabled.
+
+```powershell
+umicom test-report --coverage-readiness docs/learning/examples/host-capability-coverage.csv windows Debug-qemu qemu-registration.json
+```
+
+For this plan, look for `Required: 1; ready: 1`. If the test is disabled, check the settings for the QEMU profile. If there is no command, check that you built the test target for Debug. Save a fresh catalogue after either fix. A ready test still needs to run. Read the JUnit report to see whether it passed.
+
+### Record the saved result
+
+1. In your evidence folder, save a copy of the eight-column capability plan as `coverage.csv`. Put the finished JUnit report beside it as `qemu-debug.xml`.
+2. In that folder, run the command below. Use the source identity you saved when you built the test in place of `source-from-run`.
+
+   ```text
+   umicom test-report --coverage-capture coverage.csv windows Debug-qemu source-from-run qemu-debug.xml
+   ```
+
+3. Copy the printed line to the end of `coverage.csv`. The last field is a SHA-256 digest of the XML bytes. Keep this line with the original report. If the pair already has a host row, keep it in the earlier plan and use a new evidence copy for the new run.
+4. Run `umicom test-report --coverage source-from-run coverage.csv --outstanding-only` to read the results. A skipped QEMU check stays outstanding even though its report was saved successfully.
+
 ## Read a real Umicom source contract
 
 In a local checkout, open `C:\umicom\Umicom-Applications\framework\cmake\UmicomAutomaticTestsRun.cmake`. A **contract** states what an operation accepts, returns and promises. Read its comments before its implementation.

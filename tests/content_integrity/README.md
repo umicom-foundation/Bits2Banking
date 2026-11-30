@@ -36,9 +36,38 @@ the complete generated `index.html`, `course-map.html` and relationship TSV.
 Before that merge, the full navigation test correctly reports missing links.
 The standalone self-test can be run before merging.
 
+### Recheck the LLM course navigation
+
+CTest runs the checker already in the build directory. After changing the
+checker, rebuild it before running either navigation test. If the build fails,
+stop and fix that error before interpreting CTest's output.
+
+```powershell
+cmake --build '.\build\content-integrity' --target btb-lesson-navigation
+ctest --test-dir '.\build\content-integrity' --output-on-failure --no-tests=error -R '^btb[.]education[.]navigation([.]selftest)?$'
+```
+
+The self-test checks how the checker reads links. The navigation test checks the
+course pages. A link kept in an HTML comment for source history does not appear
+on the page and does not count toward the one link expected for each numbered
+lesson. Before running the full suite, run the full build from the Windows
+PowerShell instructions to refresh the other test executables as well.
+
 Use the exact merge workflow in `docs/BITS2BANKING_BATCH03.md`. The staging
 executable never modifies original course pages: it reads from the current
 repository and creates complete proposed copies in an explicit external folder.
+
+### Check the full LLM sequence
+
+The full course map links the existing topic guides in lesson order.
+`btb.education.navigation.full-series` reads the ranges from that map and
+checks that each guide links to every lesson in its range, in order. It also
+checks that the local lesson files exist. Run it after configuring and
+rebuilding the same native checker.
+
+```powershell
+ctest --test-dir '.\build\content-integrity' --output-on-failure --no-tests=error -R '^btb[.]education[.]navigation[.]full-series$'
+```
 
 ## Connected beginner and systems learning
 

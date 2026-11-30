@@ -60,3 +60,5 @@ Read `labs/native/collections/collections.c` in the Bits2Banking checkout. The l
 [Course contents](index.md) · [Previous: Insertion sort and a promise kept at every step](02-insertion-sort-and-invariants.md)
 
 [Continue: Test sorting without trusting another sort](04-test-order-and-preservation.md)
+
+For a small fixed example, [test a receipt lookup in five languages](../../05-engineering/automated-testing-with-umicom/19-test-a-receipt-lookup.md). The lesson checks both halves, the split point and a missing receipt.

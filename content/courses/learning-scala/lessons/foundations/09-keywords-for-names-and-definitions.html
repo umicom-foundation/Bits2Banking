@@ -1,0 +1,107 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-scala/lessons/foundations/09-keywords-for-names-and-definitions.html
+
+PURPOSE:
+Give examples for regular Scala words that define and organise code.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keywords for names and definitions | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Keywords for names and definitions</h1>
+<p>Scala reserves words such as <code>val</code> and <code>class</code> for the grammar. The examples below are source fragments. Read them in the surrounding kind of definition described by each entry.</p>
+<h2 id="find-a-keyword">Find a keyword</h2>
+<ul>
+<li>
+<p><code>abstract</code> appears in <code>abstract class ImportSource</code>. Leaves part of a type for another class to implement.</p>
+</li>
+<li>
+<p><code>class</code> appears in <code>class ImportSource(val path: String)</code>. Defines a type for values that carry an import path.</p>
+</li>
+<li>
+<p><code>def</code> appears in <code>def valid(count: Int): Boolean = count &gt;= 0</code>. Defines a method that answers a question.</p>
+</li>
+<li>
+<p><code>enum</code> appears in <code>enum ReviewState { case Ready, Pending }</code>. Defines named alternatives for review state.</p>
+</li>
+<li>
+<p><code>export</code> appears in <code>export parser.parse</code>. Makes a member of a stable parser value available through the enclosing object.</p>
+</li>
+<li>
+<p><code>extends</code> appears in <code>class LocalSource extends ImportSource</code>. Names a parent type. The example assumes a parent with no required constructor arguments.</p>
+</li>
+<li>
+<p><code>final</code> appears in <code>final case class Row(id: String)</code>. Prevents another class from extending this class.</p>
+</li>
+<li>
+<p><code>given</code> appears in <code>given Ordering[String] = Ordering.String</code>. Makes an ordering available to code that asks for one by type.</p>
+</li>
+<li>
+<p><code>implicit</code> appears in <code>implicit val limit: Int = 10</code>. Makes a value available to implicit lookup. Scala 3 code can use given for new contextual definitions.</p>
+</li>
+<li>
+<p><code>import</code> appears in <code>import java.nio.file.Files</code>. Brings the name Files into this scope.</p>
+</li>
+<li>
+<p><code>lazy</code> appears in <code>lazy val report = readReport()</code>. Evaluates the expression when the value is first needed.</p>
+</li>
+<li>
+<p><code>new</code> appears in <code>new ImportSource(&quot;runs.txt&quot;)</code>. Creates an instance by calling its constructor.</p>
+</li>
+<li>
+<p><code>object</code> appears in <code>object ImportRow</code>. Defines one object. It can hold the parser for the matching class.</p>
+</li>
+<li>
+<p><code>override</code> appears in <code>override def toString: String = id</code>. Replaces an inherited method with the declared implementation.</p>
+</li>
+<li>
+<p><code>package</code> appears in <code>package umicom.learning</code>. Groups names under a shared package path.</p>
+</li>
+<li>
+<p><code>private</code> appears in <code>private def checkCount(text: String) = text.toIntOption</code>. Keeps a helper inside its permitted scope.</p>
+</li>
+<li>
+<p><code>protected</code> appears in <code>protected def sourceName: String</code>. Makes a member available in the class and its subclasses.</p>
+</li>
+<li>
+<p><code>sealed</code> appears in <code>sealed trait ImportNotice</code>. Keeps direct subclasses of the trait in the same source file.</p>
+</li>
+<li>
+<p><code>super</code> appears in <code>super.toString</code>. Refers to an inherited member.</p>
+</li>
+<li>
+<p><code>this</code> appears in <code>this.id</code>. Refers to the current object and selects its id field.</p>
+</li>
+<li>
+<p><code>trait</code> appears in <code>trait ImportReader { def read(): String }</code>. Defines a capability that more than one type can implement.</p>
+</li>
+<li>
+<p><code>type</code> appears in <code>type RunId = String</code>. Gives a type another name.</p>
+</li>
+<li>
+<p><code>val</code> appears in <code>val label = &quot;Review&quot;</code>. Binds the name without permitting reassignment.</p>
+</li>
+<li>
+<p><code>var</code> appears in <code>var pending = 0</code>. Binds a name that can be assigned another compatible value.</p>
+</li>
+<li>
+<p><code>with</code> appears in <code>class LocalReader extends BaseReader with ImportReader</code>. Adds a trait to a class that already extends a parent.</p>
+</li>
+</ul>
+<p><a href="08-check-the-import-examples.html">Previous · Check the import examples</a> · <a href="10-keywords-for-decisions-and-errors.html">Next · Keywords for decisions and errors</a></p>
+</article></main></body></html>

@@ -1,0 +1,29 @@
+<!--
+Umicom Bits2Banking
+File: content/labs/hardware/verilog-device/address-and-data.svg
+
+PURPOSE:
+Explain the address, status and data widths at a device decoder.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" role="img" aria-labelledby="title description">
+  <title id="title">Signals at a device decoder</title>
+  <desc id="description">A two-bit address and an eight-bit status feed the decoder. An eight-bit data value and a one-bit mapped flag leave it.</desc>
+  <rect width="720" height="230" rx="12" fill="#f2f6fa"/>
+  <rect x="275" y="49" width="170" height="130" rx="10" fill="#203247"/>
+  <g font-family="system-ui, sans-serif" font-size="20" fill="#203247">
+    <text x="27" y="72">Address (2 bits)</text>
+    <text x="27" y="142">Status (8 bits)</text>
+    <text x="486" y="72">Read data (8 bits)</text>
+    <text x="486" y="142">Mapped (1 bit)</text>
+    <text x="360" y="122" text-anchor="middle" fill="#fff">Device decoder</text>
+  </g>
+  <path d="M27 89H269m-12-7 12 7-12 7M27 159H269m-12-7 12 7-12 7M445 89H688m-12-7 12 7-12 7M445 159H688m-12-7 12 7-12 7"
+        fill="none" stroke="#166579" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

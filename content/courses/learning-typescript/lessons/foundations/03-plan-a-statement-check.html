@@ -1,0 +1,45 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-typescript/lessons/foundations/03-plan-a-statement-check.html
+
+PURPOSE:
+Identify required fields, valid values and refusal cases before writing code.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plan the statement check | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Plan the statement check</h1>
+<p>A review tool may need to read a statement exported by another program. First decide which fields the reader expects and what it should do if something is wrong. This course uses invented statement records.</p>
+<h2 id="describe-one-entry">Describe one entry</h2>
+<table><thead><tr><th scope="col">Field</th><th scope="col">Rule</th></tr></thead><tbody>
+<tr><th scope="row">id</th><td>A positive, safe whole number. Each entry must have its own ID.</td></tr>
+<tr><th scope="row">status</th><td>The exact text posted or pending.</td></tr>
+<tr><th scope="row">cents</th><td>A signed, safe whole number. A negative value can represent an outgoing amount.</td></tr>
+</tbody></table>
+<p>A <strong>field</strong> is a named value in an object. A <strong>type</strong> explains which values belong there. A <strong>binding</strong> gives a value a name so you can refer to it later. A <strong>list</strong> holds entries in order. A <strong>condition</strong> asks a yes-or-no question, such as whether the ID is positive. A <strong>loop</strong> repeats a step for the entries in the list.</p>
+<p>JavaScript represents ordinary numbers using a fixed amount of precision. A <strong>safe integer</strong> is a whole number JavaScript can represent without rounding it to a neighbouring integer. The exercises use small values, but the checker also rejects numbers that fall outside the safe range.</p>
+<h2 id="predict-the-outcome">Predict the outcome</h2>
+<table><thead><tr><th scope="col">Example</th><th scope="col">What the reader should do</th></tr></thead><tbody>
+<tr><th scope="row">ID 4, posted, 125 cents</th><td>Accept the entry.</td></tr>
+<tr><th scope="row">ID 5, pending, −50 cents</th><td>Accept the entry.</td></tr>
+<tr><th scope="row">ID 6, waiting, 200 cents</th><td>Report an invalid status.</td></tr>
+<tr><th scope="row">A second entry with ID 4</th><td>Report a repeated ID before showing a summary.</td></tr>
+</tbody></table>
+<p>The course begins with one known entry. Later you will check data read from a file, where the next value may have a missing field or an unexpected type.</p>
+<p><a href="02-how-typescript-runs.html">Previous · How TypeScript runs</a> · <a href="04-check-one-known-record.html">Next · Check one known record</a></p>
+</article></main></body></html>

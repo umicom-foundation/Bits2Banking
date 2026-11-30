@@ -120,6 +120,12 @@
       "title": "Separate a skip from a test that could not start",
       "manuscript": "../../lessons/05-engineering/automated-testing-with-umicom/18-separate-a-skip-from-a-test-that-could-not-start.md",
       "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/19-test-a-receipt-lookup.html",
+      "title": "Test the same receipt lookup in five languages",
+      "manuscript": "../../lessons/05-engineering/automated-testing-with-umicom/19-test-a-receipt-lookup.md",
+      "kind": "practical-lab"
     }
   ],
   "modules": [
@@ -152,6 +158,11 @@
         "lessons/17-check-available-build-and-temporary-space.html",
         "lessons/18-separate-a-skip-from-a-test-that-could-not-start.html"
       ]
+    },
+    {
+      "id": "unit-checks-in-ci",
+      "title": "Unit tests and continuous integration",
+      "lessons": ["lessons/19-test-a-receipt-lookup.html"]
     }
   ],
   "claims": {

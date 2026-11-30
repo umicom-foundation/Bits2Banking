@@ -27,6 +27,10 @@ TypeScript keeps the programming styles of JavaScript. The first lesson focuses 
 
 ## Continue learning
 
+[Follow Learning TypeScript](../../lessons/04-web/learning-typescript/index.md) for local setup and a statement review.
+
+[Browser course](../../courses/learning-typescript/index.html)
+
 [Open the TypeScript lessons](../../lessons/04-web/practical-web-and-data-foundations/03-check-a-record-with-typescript.md)
 
 [How programming languages work](index.md)

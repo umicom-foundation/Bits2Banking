@@ -1,0 +1,104 @@
+{
+  "schema": "umicom.learning.course",
+  "version": 1,
+  "title": "Learning TypeScript",
+  "status": "introductory-lessons-available",
+  "requiresAccount": false,
+  "requiresInstallation": false,
+  "practicalRequirements": "The local exercises use Node.js and the pinned TypeScript compiler. The course starts with installation steps.",
+  "lessons": [
+    {
+      "path": "lessons/foundations/01-set-up-typescript.html",
+      "title": "Set up TypeScript on your computer",
+      "manuscript": "../../lessons/04-web/learning-typescript/foundations/01-set-up-typescript.md"
+    },
+    {
+      "path": "lessons/foundations/02-how-typescript-runs.html",
+      "title": "How TypeScript runs",
+      "manuscript": "../../lessons/04-web/learning-typescript/foundations/02-how-typescript-runs.md"
+    },
+    {
+      "path": "lessons/foundations/03-plan-a-statement-check.html",
+      "title": "Plan the statement check",
+      "manuscript": "../../lessons/04-web/learning-typescript/foundations/03-plan-a-statement-check.md"
+    },
+    {
+      "path": "lessons/foundations/04-check-one-known-record.html",
+      "title": "Check one known record",
+      "manuscript": "../../lessons/04-web/learning-typescript/foundations/04-check-one-known-record.md"
+    },
+    {
+      "path": "lessons/foundations/05-check-a-field-at-runtime.html",
+      "title": "Check a field at runtime",
+      "manuscript": "../../lessons/04-web/learning-typescript/foundations/05-check-a-field-at-runtime.md"
+    },
+    {
+      "path": "lessons/foundations/06-check-the-whole-statement.html",
+      "title": "Check the whole statement",
+      "manuscript": "../../lessons/04-web/learning-typescript/foundations/06-check-the-whole-statement.md"
+    },
+    {
+      "path": "lessons/foundations/07-read-an-export-from-disk.html",
+      "title": "Read an export from disk",
+      "manuscript": "../../lessons/04-web/learning-typescript/foundations/07-read-an-export-from-disk.md"
+    },
+    {
+      "path": "lessons/foundations/08-try-statement-boundary-cases.html",
+      "title": "Try the statement boundary cases",
+      "manuscript": "../../lessons/04-web/learning-typescript/foundations/08-try-statement-boundary-cases.md"
+    },
+    {
+      "path": "lessons/foundations/09-keywords-for-runtime-instructions.html",
+      "title": "Keywords for runtime instructions",
+      "manuscript": "../../lessons/04-web/learning-typescript/foundations/09-keywords-for-runtime-instructions.md"
+    },
+    {
+      "path": "lessons/foundations/10-keywords-for-types-and-checks.html",
+      "title": "Keywords for types and checks",
+      "manuscript": "../../lessons/04-web/learning-typescript/foundations/10-keywords-for-types-and-checks.md"
+    },
+    {
+      "path": "lessons/foundations/11-keywords-for-modules-and-classes.html",
+      "title": "Keywords for modules and classes",
+      "manuscript": "../../lessons/04-web/learning-typescript/foundations/11-keywords-for-modules-and-classes.md"
+    }
+  ],
+  "modules": [
+    {
+      "id": "setup-and-concepts",
+      "title": "Set up and read the basics",
+      "lessons": [
+        "lessons/foundations/01-set-up-typescript.html",
+        "lessons/foundations/02-how-typescript-runs.html",
+        "lessons/foundations/03-plan-a-statement-check.html"
+      ]
+    },
+    {
+      "id": "check-a-statement",
+      "title": "Check a statement export",
+      "lessons": [
+        "lessons/foundations/04-check-one-known-record.html",
+        "lessons/foundations/05-check-a-field-at-runtime.html",
+        "lessons/foundations/06-check-the-whole-statement.html",
+        "lessons/foundations/07-read-an-export-from-disk.html",
+        "lessons/foundations/08-try-statement-boundary-cases.html"
+      ]
+    },
+    {
+      "id": "keyword-reference",
+      "title": "TypeScript keyword reference",
+      "lessons": [
+        "lessons/foundations/09-keywords-for-runtime-instructions.html",
+        "lessons/foundations/10-keywords-for-types-and-checks.html",
+        "lessons/foundations/11-keywords-for-modules-and-classes.html"
+      ]
+    }
+  ],
+  "claims": {
+    "fullCourseComplete": false,
+    "hardwareQualified": false
+  },
+  "courseSeriesTitle": "Learning TypeScript",
+  "seriesPrerequisites": "Know how to open a folder. The first lesson walks through the local terminal setup.",
+  "nextTopics": "Asynchronous input, browser interfaces and typed boundaries with a native service."
+}

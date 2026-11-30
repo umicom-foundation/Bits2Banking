@@ -5,7 +5,7 @@
   "title": "Introduction to Calypso API Development",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 6,
+  "revision": 7,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "introduction-to-calypso-api-development",
       "path": "content/courses/introduction-to-calypso-api-development/index.html",
       "kind": "guide",
-      "sha256": "4942aa49233743df02a962f6835700dc6aa13e6b1d803f5ba6e291f3cde9ce16"
+      "sha256": "9eaed05b0d4bd8738402eef48c660df7fedbf6a36f749f7c729f29f8c2d5efb8"
     },
     {
       "id": "resource-a839598452475a3a3ac700dc",
@@ -193,7 +193,7 @@
       "path": "content/courses/introduction-to-calypso-api-development/lessons/11-review-and-qualify-a-custom-extension.html",
       "title": "Review and qualify a custom extension",
       "kind": "lesson",
-      "sha256": "b45dd12c23d041fd17c548e25c97ea5a3a13b47afa33f1dff113dd917127d3a6"
+      "sha256": "63cf1e9c8376f854b55767e5c1b84aad91183fd2ef8bfb31b1590e2aa9b53659"
     },
     {
       "id": "resource-bd1b306bff65d1104aa66a59",
@@ -201,7 +201,7 @@
       "path": "content/lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/11-review-and-qualify-a-custom-extension.md",
       "title": "Review and qualify a custom extension — manuscript",
       "kind": "lesson",
-      "sha256": "9f0503c84e769afa97d9ff101f6c43c8e70383e6f3d5fe9743716f58c24d5682"
+      "sha256": "641f2ff82bdcc36c5d6ff6ce23a6a3b83970f7dfe595b47705be8c05fcc00a95"
     },
     {
       "id": "resource-1fe7d3a51d7baef66556a2fc",
@@ -234,6 +234,160 @@
       "path": "content/simple-steps/practice/introduction-to-calypso-api-development.md",
       "kind": "guide",
       "sha256": "e78c2c43596da4ee0ec06c5c5fc92270c4712af24954ffae6ad52cd1ed4eb9ee"
+    },
+    {
+      "id": "resource-75613091458912d7c468da",
+      "title": "Map a settlement readback",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/courses/introduction-to-calypso-api-development/lessons/12-map-a-settlement-readback.html",
+      "kind": "lesson",
+      "sha256": "fa8d0e901d523bf9814d138bac18c014ccadbf9386e0dde26bc9b7c43fc1e4ea"
+    },
+    {
+      "id": "resource-0a26005969de7e2eb65555",
+      "title": "Map a settlement readback — Markdown manuscript",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/12-map-a-settlement-readback.md",
+      "kind": "lesson",
+      "sha256": "365b3494877dd905c65f781ba9678b4c2dee8f3017c16cbc5a60871224afb15a"
+    },
+    {
+      "id": "resource-495bedd330d9ae96ce50c8",
+      "title": "Run a native settlement review",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/courses/introduction-to-calypso-api-development/lessons/13-run-a-native-settlement-review.html",
+      "kind": "lesson",
+      "sha256": "84acbfb43aefd85c2a9f5a0e9fbc09cf19c961732bfe9163e2bb4dcb05425092",
+      "example": "fx-settlement-readback-project"
+    },
+    {
+      "id": "resource-3af86fdf4f3913c3320364",
+      "title": "Run a native settlement review — Markdown manuscript",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/13-run-a-native-settlement-review.md",
+      "kind": "lesson",
+      "sha256": "1e86038405a9273c83ae4c6e1f40668f1179f3efc9d4cf0c126ee78aab3ef30b",
+      "example": "fx-settlement-readback-project"
+    },
+    {
+      "id": "resource-c2ec72f1e831dbbaa27d6d",
+      "title": "Investigate a settlement break",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/courses/introduction-to-calypso-api-development/lessons/14-investigate-a-settlement-break.html",
+      "kind": "lesson",
+      "sha256": "f990dcb23b917a2cc4fa6b563861ff952f9c16b0f390b7136f8f079c21fd8d93"
+    },
+    {
+      "id": "resource-8dfaf5db21e83b5b31babf",
+      "title": "Investigate a settlement break — Markdown manuscript",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/14-investigate-a-settlement-break.md",
+      "kind": "lesson",
+      "sha256": "fd4b20f94cdc1fdda818b2368807175eea3b57cb436ca95d4cef8ce91d41ebb6"
+    },
+    {
+      "id": "resource-a901ee3ef58b52b8d1d781",
+      "title": "CMakeLists.txt",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/CMakeLists.txt",
+      "kind": "example",
+      "sha256": "b7e33c64d3bd77e61628ec67352e9b2c1b4df6be11bcff99859b3d92f73121e0"
+    },
+    {
+      "id": "resource-b6d0ff2c02023361eba5c2",
+      "title": "main.c",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/main.c",
+      "kind": "example",
+      "sha256": "49237bcc0896e3956837ec07642319f8d19f02f3e004146978e9209bfe0a9a6a"
+    },
+    {
+      "id": "resource-618bdae90da22602eae5ce",
+      "title": "readback.h",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/readback.h",
+      "kind": "example",
+      "sha256": "b2bff75f0c0d0d4e7acae07851462f305f36a73f672b9afec6426a4165fd5c00"
+    },
+    {
+      "id": "resource-a006119e51847d8c312aea",
+      "title": "readback.c",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/readback.c",
+      "kind": "example",
+      "sha256": "12b63b3990117626d1178d752f54a33336730f21722d640b32377b732f896dc9"
+    },
+    {
+      "id": "resource-b94706f3e25e0b263b14c0",
+      "title": "expected.c",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/expected.c",
+      "kind": "example",
+      "sha256": "235104d54093dee5d5d503b46a4f5a5b18e0d0305bfd16d3c72639479d81393d"
+    },
+    {
+      "id": "resource-89e3ad3bd5f70a0de1dfc6",
+      "title": "check_readback.cmake",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/check_readback.cmake",
+      "kind": "example",
+      "sha256": "09518e1bac1c1f4dcebbe40c52c70ef0e0a810bacc343f3de91a69234e956573"
+    },
+    {
+      "id": "resource-bca1505e6c8b87072f84fd",
+      "title": "matched.txt",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/matched.txt",
+      "kind": "example",
+      "sha256": "8c34cd899e7a73ffda6681fb9edca8dba331f02c021c9ca54bcae626539bf44d"
+    },
+    {
+      "id": "resource-e5463345d27b8be541abb3",
+      "title": "amount-break.txt",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/amount-break.txt",
+      "kind": "example",
+      "sha256": "20437c26c8cd6d05591ec16e93df0be08a1db1b992fe1e7820f5baaf07602e28"
+    },
+    {
+      "id": "resource-346cfabbc919c8fd17105b",
+      "title": "stale-version.txt",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/stale-version.txt",
+      "kind": "example",
+      "sha256": "e37ecbb5bfc68f0005890ce3e08c4f3e2027f6f2f8ca5e3b991493f0aa4da098"
+    },
+    {
+      "id": "resource-b536e5f1510831ea50078a",
+      "title": "repeated-direction.txt",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/repeated-direction.txt",
+      "kind": "example",
+      "sha256": "b8c1d3967cefcdcf1729a2598cbaac276fb7c08967f46db5c45f6ed8002465fa"
+    },
+    {
+      "id": "resource-7d873cb8efa65c7b622538",
+      "title": "wrong-scale.txt",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/wrong-scale.txt",
+      "kind": "example",
+      "sha256": "0161c870b687b95a90dae5ef0b32cc8ba857049ec0662ba0bc88960118ac99c4"
+    },
+    {
+      "id": "resource-4f8a50e3a5b2ba217f4910",
+      "title": "date-break.txt",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/date-break.txt",
+      "kind": "example",
+      "sha256": "9527cf4b6c2f593dd9db9caa3bb2fb91bbd2e7975e6e0a2f5ca1f08c65d6b21b"
+    },
+    {
+      "id": "fx-settlement-readback-project",
+      "title": "FX settlement readback project",
+      "topic": "introduction-to-calypso-api-development",
+      "path": "content/labs/finance/fx-settlement-readback/fx-settlement-readback.umicom-practice.json",
+      "kind": "example",
+      "sha256": "805ea9fbff9898d6e8abf32fc62c1565a389714dcf1206f9a68816a9f9c26699"
     }
   ]
 }

@@ -1,0 +1,42 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-typescript/lessons/foundations/02-how-typescript-runs.html
+
+PURPOSE:
+Explain compile-time checking, emitted JavaScript and runtime input.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How TypeScript runs | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>How TypeScript runs</h1>
+<p>TypeScript adds type information to JavaScript. The TypeScript checker can tell you that a field declared as a number received text. The checker reads source code before you run the program.</p>
+<pre><code class="language-text">TypeScript source -&gt; type checker and compiler -&gt; JavaScript -&gt; Node.js executes it
+                                                           |
+                                             reads an input file while running</code></pre>
+<p>The compiler can emit JavaScript after checking the source. The JavaScript contains the operations the program performs. A type annotation describes a value to the checker and disappears from the emitted code. Node.js does not get that annotation when it opens a JSON file.</p>
+<h2 id="organise-a-small-program">Organise a small program</h2>
+<p>A <strong>procedure</strong> is a sequence of steps. The statement reader will open a file, check its records and print a result. A <strong>function</strong> groups a step into a named operation. Some functions transform data and return a value. An <strong>object</strong> stores related fields and can also provide methods. TypeScript can describe the input and output as well as the shape of the object.</p>
+<p>A TypeScript program can use these ideas together. For example, a check can take one unknown value and return an accepted record or an explanation. The caller decides whether to print that explanation.</p>
+<h2 id="check-your-understanding">Check your understanding</h2>
+<p>If a developer assigns the text <code>&quot;12&quot;</code> to a field of type number, which tool can object before the program runs? If the same text appears in a JSON file, what part of the program is responsible?</p>
+<details>
+<summary>Check your answers</summary>
+<p>The compiler can report the first mistake in the source. A runtime check must examine values read from the JSON file.</p>
+</details>
+<p><a href="01-set-up-typescript.html">Previous · Set up TypeScript</a> · <a href="03-plan-a-statement-check.html">Next · Plan the statement check</a></p>
+</article></main></body></html>

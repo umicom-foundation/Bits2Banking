@@ -88,3 +88,27 @@ These commands build and test the **Kernel repository**, not the hosted Bits2Ban
 Write down which component owns each of the following: the scheduled task's saved frame; the queued message's copied payload; the live message handle and its rights; the waiting receive's target address; the virtual-to-physical memory mapping. Compare your answers with the Kernel interfaces and source commentary.
 
 Finally, read the [previous IPC ownership lesson](101-follow-umicom-kernel-ipc-ownership.md) and explain what the new blocking/wake-up layer adds beyond an ordinary nonblocking queue.
+
+## 8. Read what happens when a waiting buffer changes
+
+Use the Kernel build from step 6. From the Kernel checkout, run this one
+test and read the console records it saves.
+
+~~~powershell
+ctest --preset riscv64-clang-debug --verbose --no-tests=error -R '^kernel[.]riscv64[.]blocking_ipc$'
+~~~
+
+1. Find `blocking-ipc.case=blocked-receive-destination-recheck`. The receive
+   first waits with a destination spanning two writable pages.
+2. The fixture changes the second page to read-only and then lets a sender
+   queue a message. Find `blocking-ipc.destination-recheck=refused`. The
+   first page still has its original bytes. A second process also keeps its
+   own bytes at the same virtual address because it owns a different frame.
+3. Find `blocking-ipc.destination-retry=delivered waits=released`. The task
+   reads the same message into a writable buffer, then the Kernel releases
+   the task and channel resources.
+
+Open `kernel/blocking_ipc_boundary.inc` in the same checkout and compare
+those observations with the page change and retry. The receive cannot rely
+on its first permission check once a task has waited. If the new case is
+missing, compare the checkout and build revision before interpreting the run.

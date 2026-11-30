@@ -1,0 +1,50 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-typescript/lessons/foundations/04-check-one-known-record.html
+
+PURPOSE:
+Use a type to describe a record, then compare valid and invalid source.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check one known record | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check one known record</h1>
+<p>Open the project folder from <a href="01-set-up-typescript.html">Set up TypeScript</a>. Make a folder named <code>src</code> within it. Create <code>src/known-entry.ts</code> and enter this example.</p>
+<pre><code class="language-typescript">type Status = &quot;posted&quot; | &quot;pending&quot;;
+
+type KnownEntry = {
+  id: number;
+  status: Status;
+  cents: number;
+};
+
+const entry: KnownEntry = { id: 4, status: &quot;posted&quot;, cents: 125 };
+console.log(&quot;Entry &quot; + entry.id + &quot; is &quot; + entry.status + &quot;.&quot;);</code></pre>
+<p>A <strong>type alias</strong> gives a type a name. The bar in <code>Status</code> means either exact string is allowed. The record type describes three required fields. The compiler checks that the value assigned to <code>entry</code> has those fields.</p>
+<h2 id="compile-from-powershell-or-bash">Compile from PowerShell or Bash</h2>
+<p>Run the command for your terminal from the project folder. Continue only if compilation succeeds.</p>
+<pre><code class="language-powershell">.\node_modules\.bin\tsc.cmd --project tsconfig.json
+node build/known-entry.js</code></pre>
+<pre><code class="language-bash">./node_modules/.bin/tsc --project tsconfig.json
+node build/known-entry.js</code></pre>
+<p>Expect <code>Entry 4 is posted.</code>. Open <code>build/known-entry.js</code> in your editor. Find the object and the print statement. The two type declarations are absent because the compiler used them to check the source.</p>
+<h2 id="read-a-type-error">Read a type error</h2>
+<p>Change the status in the object from <code>&quot;posted&quot;</code> to <code>&quot;waiting&quot;</code>. Compile again. The checker should point to the object and explain that the new text does not match <code>Status</code>. The course settings ask the compiler to stop before emitting files if it finds an error. An earlier JavaScript file can still be present. Read the compiler’s result before trying to run it.</p>
+<p>Restore <code>&quot;posted&quot;</code>, compile again and check the original output. Keep the corrected file for the rest of the course.</p>
+<p><a href="03-plan-a-statement-check.html">Previous · Plan the statement check</a> · <a href="05-check-a-field-at-runtime.html">Next · Check a field at runtime</a></p>
+</article></main></body></html>

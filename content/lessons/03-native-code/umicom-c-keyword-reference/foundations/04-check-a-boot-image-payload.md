@@ -73,4 +73,4 @@ Enter negative numbers with the ordinary keyboard hyphen, as in `-1`. A result o
 
 The caller supplied the input, `if` chose whether to subtract, and `return` gave the outcome back. Use [Choose with if, else, true, and false](../02-choose-with-if-and-literals.md) to practise another decision. See the [Umicom Setup Centre guide](../../../../library/projects/setup-centre.md) for the role of a boot plan.
 
-[Previous · Print your first line](03-print-your-first-line.md) · [Course contents](../index.md)
+[Previous · Print your first line](03-print-your-first-line.md) · [Course contents](../index.md) · [Next · Link a native Umicom C text object](05-link-a-native-text-object.md)

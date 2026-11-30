@@ -1,10 +1,19 @@
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: tools/course_navigation_stage.c
+ *
+ * PURPOSE:
+ *   Stage and verify source-preserving HTML course navigation in C23.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
 /*
- * Umicom Foundation — Bits2Banking
- * Owner / Author: Sammy Hegab / Umicom Foundation
- * Licence: MIT
- *
- * Source-preserving, test-only HTML course navigation staging tool (C23).
- *
  * Architecture:
  * - READS existing, human-authored course pages and the 94-item catalogue.
  * - WRITES complete derived files ONLY to an explicit external staging folder.
@@ -17,6 +26,7 @@
  * CLI:
  *   btb-lesson-navigation --stage <repository-root> <staging-parent>
  *   btb-lesson-navigation --verify <repository-root>
+ *   btb-lesson-navigation --verify-series <repository-root>
  *   btb-lesson-navigation --self-test
  *
  * A future Framework-owned publishing API may replace this standalone,
@@ -47,6 +57,8 @@
 #define BTB_LAST_LESSON 94
 #define BTB_ALL_LESSONS 94
 #define BTB_ALL_MATHS 20
+#define BTB_PUBLISHED_SERIES 488U
+#define BTB_SERIES_NUMBER_LIMIT 999999U
 
 #define BTB_BEGIN "<!-- BEGIN UMICOM_BTB_LESSON_69_94_NAV: append-only course navigation -->"
 #define BTB_END "<!-- END UMICOM_BTB_LESSON_69_94_NAV -->"
@@ -61,6 +73,8 @@ static const char *const kInventoryPath =
     "knowledge/inventories/course-html-pages.tsv";
 static const char *const kRelationsPath =
     "knowledge/relationships/lesson-source-coverage.tsv";
+static const char *const kSeriesDirectory =
+    "content/courses/llm-from-scratch";
 
 /* All sizes and paths are bounded; return an error rather than truncating. */
 static bool PathJoin(char *out, size_t capacity, const char *left,
@@ -240,6 +254,43 @@ static int CountToken(const char *text, const char *token)
     return count;
 }
 
+/* Retained course links in HTML comments are source history. Find visible
+ * markup without changing the raw scan used to identify staging comments. */
+static const char *FindUncommentedToken(const char *text, const char *token)
+{
+    const char *cursor = text;
+    while (true) {
+        const char *match = strstr(cursor, token);
+        if (match == NULL) {
+            return NULL;
+        }
+        const char *comment = strstr(cursor, "<!--");
+        if (comment == NULL || match < comment) {
+            return match;
+        }
+        const char *end = strstr(comment + 4U, "-->");
+        if (end == NULL) {
+            return NULL;
+        }
+        cursor = end + 3U;
+    }
+}
+
+static int CountUncommentedToken(const char *text, const char *token)
+{
+    const size_t width = strlen(token);
+    if (width == 0U) {
+        return -1;
+    }
+    int count = 0;
+    for (const char *cursor = text;
+         (cursor = FindUncommentedToken(cursor, token)) != NULL;
+         cursor += width) {
+        ++count;
+    }
+    return count;
+}
+
 /* Match each lesson against the existing catalogue, without rewriting it. */
 static bool ParseLesson(const char *catalogue, int lesson,
                         char *href, size_t hrefCapacity,
@@ -250,6 +301,8 @@ static bool ParseLesson(const char *catalogue, int lesson,
     if (written < 0 || (size_t)written >= sizeof(needle)) {
         return false;
     }
+    /* Keep the former raw scan for review. The active scan skips retained catalogue rows. */
+#if 0
     const char *record = strstr(catalogue, needle);
     if (record == NULL || CountToken(catalogue, needle) != 1) {
         fprintf(stderr, "Catalogue must contain lesson %d exactly once\n", lesson);
@@ -257,6 +310,14 @@ static bool ParseLesson(const char *catalogue, int lesson,
     }
     const char *end = strstr(record, "</li>");
     const char *anchor = strstr(record, "<a href=\"");
+#endif
+    const char *record = FindUncommentedToken(catalogue, needle);
+    if (record == NULL || CountUncommentedToken(catalogue, needle) != 1) {
+        fprintf(stderr, "Catalogue must contain lesson %d exactly once\n", lesson);
+        return false;
+    }
+    const char *end = FindUncommentedToken(record, "</li>");
+    const char *anchor = FindUncommentedToken(record, "<a href=\"");
     if (end == NULL || anchor == NULL || anchor >= end) {
         return false;
     }
@@ -557,13 +618,23 @@ static bool VerifyPage(const char *root, const char *relative)
     if (html == NULL) {
         return false;
     }
+    /* Staging markers live in comments. The catalogue link must be visible. */
+#if 0
     bool ok = CountToken(html, BTB_BEGIN) == 1 &&
               CountToken(html, BTB_END) == 1 &&
               CountToken(html, "href=\"all-lessons.html\"") >= 1;
+#endif
+    bool ok = CountToken(html, BTB_BEGIN) == 1 &&
+              CountToken(html, BTB_END) == 1 &&
+              CountUncommentedToken(html, "href=\"all-lessons.html\"") >= 1;
     for (int n = 1; n <= BTB_LAST_LESSON; ++n) {
         char needle[32];
         (void)snprintf(needle, sizeof(needle), "href=\"lessons/%02d-", n);
+        /* Keep the raw count for review. It reported links from retained comments. */
+#if 0
         int count = CountToken(html, needle);
+#endif
+        int count = CountUncommentedToken(html, needle);
         if (count != 1) {
             fprintf(stderr, "%s: lesson %02d has %d links (expected 1)\n",
                     relative, n, count);
@@ -572,6 +643,160 @@ static bool VerifyPage(const char *root, const char *relative)
     }
     if (!ok) {
         fprintf(stderr, "Course navigation failed: %s\n", relative);
+    }
+    free(html);
+    return ok;
+}
+
+/* Parse the numbered course's decimal identifiers without accepting signs
+ * or overflowing. A leading zero belongs to the original lesson filenames. */
+static bool ReadSeriesNumber(const char **cursor, unsigned *number)
+{
+    const char *next = *cursor;
+    unsigned value = 0U;
+    while (*next >= '0' && *next <= '9') {
+        value = value * 10U + (unsigned)(*next - '0');
+        if (value > BTB_SERIES_NUMBER_LIMIT) {
+            return false;
+        }
+        ++next;
+    }
+    if (value == 0U) {
+        return false;
+    }
+    *cursor = next;
+    *number = value;
+    return true;
+}
+
+/* A sequence can reference a local HTML file in one directory. Keep the
+ * route format narrow so a URL, query or parent path cannot pass this check. */
+static bool IsSeriesFile(const char *first, const char *last)
+{
+    if (last - first <= 5 || memcmp(last - 5, ".html", 5U) != 0) {
+        return false;
+    }
+    for (const char *p = first; p < last - 5; ++p) {
+        if ((*p < 'a' || *p > 'z') && (*p < '0' || *p > '9') &&
+            *p != '-' && *p != '_') {
+            return false;
+        }
+    }
+    return true;
+}
+
+static bool VerifySeriesLessons(const char *html, unsigned first, unsigned last,
+                                const char *directory, const char *route)
+{
+    const char *prefix = "<a href=\"lessons/";
+    const size_t prefixLength = strlen(prefix);
+    unsigned expected = first;
+    for (const char *p = html; (p = FindUncommentedToken(p, prefix)) != NULL;) {
+        const char *filename = p + prefixLength;
+        const char *end = strchr(filename, '"');
+        const char *slug = filename;
+        unsigned number = 0U;
+        if (end == NULL || !ReadSeriesNumber(&slug, &number) || *slug != '-' ||
+            !IsSeriesFile(slug + 1, end) || expected > last || number != expected) {
+            fprintf(stderr, "%s: expected lesson %u in range %u–%u; found %u\n",
+                    route, expected, first, last, number);
+            return false;
+        }
+        if (directory != NULL) {
+            char path[BTB_MAX_PATH];
+            const char *relative = filename - (sizeof("lessons/") - 1U);
+            const size_t length = (size_t)(end - relative);
+            int written = length < sizeof(path)
+                ? snprintf(path, sizeof(path), "%s/%.*s", directory, (int)length, relative)
+                : -1;
+            if (written < 0 || (size_t)written >= sizeof(path) || !FileExists(path)) {
+                fprintf(stderr, "%s: cannot open lesson %u\n", route, expected);
+                return false;
+            }
+        }
+        ++expected;
+        p = end + 1;
+    }
+    if (expected != last + 1U) {
+        fprintf(stderr, "%s: missing lesson %u in range %u–%u\n",
+                route, expected, first, last);
+        return false;
+    }
+    return true;
+}
+
+static bool ReadSeriesRange(const char *cursor, unsigned expected, unsigned *last)
+{
+    unsigned first = 0U;
+    if (!ReadSeriesNumber(&cursor, &first) || first != expected || *cursor != '-') {
+        return false;
+    }
+    ++cursor;
+    return ReadSeriesNumber(&cursor, last) && *last >= first &&
+           strncmp(cursor, "\">", 2U) == 0;
+}
+
+/* Use the visible ordered course map as the route inventory so maintaining
+ * a lesson page does not also require a duplicate list in the checker. */
+static bool VerifyFullSeries(const char *root)
+{
+    const char *map = "complete-learning-path.html";
+    const char *anchor = "<a href=\"";
+    const char *range = " data-lesson-range=\"";
+    char directory[BTB_MAX_PATH];
+    if (!PathJoin(directory, sizeof(directory), root, kSeriesDirectory)) {
+        return false;
+    }
+    char *html = ReadRepositoryFile(directory, map);
+    if (html == NULL) {
+        return false;
+    }
+    bool ok = true;
+    unsigned next = 1U;
+    int routes = 0;
+    for (const char *p = html; (p = FindUncommentedToken(p, anchor)) != NULL;) {
+        const char *filename = p + strlen(anchor);
+        const char *end = strchr(filename, '"');
+        if (end == NULL) {
+            ok = false;
+            break;
+        }
+        p = end + 1;
+        if (strncmp(p, range, strlen(range)) != 0) {
+            continue;
+        }
+        unsigned last = 0U;
+        char route[BTB_MAX_PATH];
+        const size_t length = (size_t)(end - filename);
+        if (length >= sizeof(route) || !IsSeriesFile(filename, end) ||
+            !ReadSeriesRange(p + strlen(range), next, &last)) {
+            fprintf(stderr, "%s: invalid route beginning at lesson %u\n", map, next);
+            ok = false;
+            break;
+        }
+        memcpy(route, filename, length);
+        route[length] = '\0';
+        char *lessons = ReadRepositoryFile(directory, route);
+        if (lessons == NULL) {
+            ok = false;
+            break;
+        }
+        ok = VerifySeriesLessons(lessons, next, last, directory, route);
+        free(lessons);
+        if (!ok) {
+            break;
+        }
+        ++routes;
+        next = last + 1U;
+    }
+    if (ok && (next <= BTB_PUBLISHED_SERIES ||
+               routes != CountUncommentedToken(html, range))) {
+        fprintf(stderr, "%s: verified through lesson %u, expected at least %u and every range\n",
+                map, next - 1U, BTB_PUBLISHED_SERIES);
+        ok = false;
+    }
+    if (ok) {
+        printf("LLM course sequence: lessons 1–%u across %d routes\n", next - 1U, routes);
     }
     free(html);
     return ok;
@@ -603,12 +828,48 @@ static bool VerifyCoverage(const char *root)
     return rows == BTB_ALL_LESSONS + BTB_ALL_MATHS;
 }
 
+static bool VerifySeriesFixture(void)
+{
+    const char *first = "<a href=\"lessons/01-first.html\">First</a>";
+    const char *second = "<a href=\"lessons/02-second.html\">Second</a>";
+    char html[512];
+    unsigned last = 0U;
+    snprintf(html, sizeof(html), "<!-- %s -->%s%s", second, first, second);
+    if (!VerifySeriesLessons(html, 1U, 2U, NULL, "series fixture")) {
+        return false;
+    }
+    snprintf(html, sizeof(html), "%s%s", second, first);
+    if (VerifySeriesLessons(html, 1U, 2U, NULL, "out-of-order fixture")) {
+        return false;
+    }
+    snprintf(html, sizeof(html), "%s%s%s", first, second, second);
+    return !VerifySeriesLessons(html, 1U, 2U, NULL, "duplicate fixture") &&
+           !VerifySeriesLessons(first, 1U, 2U, NULL, "missing fixture") &&
+           !VerifySeriesLessons("<a href=\"lessons/01-../missing.html\">Bad</a>",
+                                1U, 1U, NULL, "bad filename fixture") &&
+           ReadSeriesRange("1-2\">", 1U, &last) && last == 2U &&
+           !ReadSeriesRange("3-4\">", 2U, &last) &&
+           !ReadSeriesRange("1-9999999\">", 1U, &last) &&
+           !ReadSeriesRange("1-2extra\">", 1U, &last);
+}
+
 static bool SelfTest(void)
 {
+    if (!VerifySeriesFixture()) {
+        return false;
+    }
     /* Parser and additive placement basic regression (no repository writes). */
     const char *fixture =
         "<ol><li value=\"69\"><a href=\"lessons/69-native.html\">" 
         "Native &amp; checked</a></li></ol>";
+    const char *withHistory =
+        "<!-- <li value=\"69\"><a href=\"lessons/69-native.html\">Earlier label</a></li> -->"
+        "<li value=\"69\"><a href=\"lessons/69-native.html\">Current label</a></li>";
+    const char *activeDuplicate =
+        "<a href=\"lessons/69-native.html\">One</a>"
+        "<!-- retained navigation note -->"
+        "<a href=\"lessons/69-native.html\">Two</a>";
+    const char *lessonNeedle = "href=\"lessons/69-";
     char href[128];
     char title[128];
     const char *page = "<main><div class=\"path-grid\">x</div></main><footer>y";
@@ -617,6 +878,12 @@ static bool SelfTest(void)
            strcmp(title, "Native &amp; checked") == 0 &&
            FindLast(page, "</div></main>") != NULL &&
            CountToken(page, BTB_BEGIN) == 0 &&
+           CountToken(withHistory, lessonNeedle) == 2 &&
+           CountUncommentedToken(withHistory, lessonNeedle) == 1 &&
+           CountUncommentedToken(activeDuplicate, lessonNeedle) == 2 &&
+           CountUncommentedToken("<!-- href=\"lessons/69-old.html\"", lessonNeedle) == 0 &&
+           ParseLesson(withHistory, 69, href, sizeof(href), title, sizeof(title)) &&
+           strcmp(title, "Current label") == 0 &&
            !ParseLesson("<li value=\"69\"><a href=\"../evil.html\">x</a></li>",
                         69, href, sizeof(href), title, sizeof(title));
 }
@@ -627,6 +894,7 @@ static void PrintUsage(const char *program)
             "Usage:\n  %s --stage <repository-root> <staging-parent>\n"
             "  %s --verify <repository-root>\n  %s --self-test\n",
             program, program, program);
+    fprintf(stderr, "  %s --verify-series <repository-root>\n", program);
 }
 
 int main(int argc, char **argv)
@@ -644,6 +912,9 @@ int main(int argc, char **argv)
         printf("Full LLM navigation (1–94) / source coverage (114): %s\n",
                indexOK && mapOK && coverageOK ? "PASS" : "FAIL");
         return indexOK && mapOK && coverageOK ? EXIT_SUCCESS : EXIT_FAILURE;
+    }
+    if (argc == 3 && strcmp(argv[1], "--verify-series") == 0) {
+        return VerifyFullSeries(argv[2]) ? EXIT_SUCCESS : EXIT_FAILURE;
     }
     if (argc != 4 || strcmp(argv[1], "--stage") != 0) {
         PrintUsage(argv[0]);

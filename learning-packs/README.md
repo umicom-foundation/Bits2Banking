@@ -107,6 +107,35 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning Java | `learning-packs/learning-java.json` | 48 |
 -->
 
+<!-- The nine-lesson count preceded the Rust foundations.
+| Learning Rust | `learning-packs/learning-rust.json` | 9 |
+-->
+
+<!-- Before the outbox foundations and keyword reference, the SQL course had fourteen lessons.
+| Learning SQL | `learning-packs/learning-sql.json` | 14 |
+-->
+
+<!-- The catalogue had twenty-seven lessons before the migration module.
+| Learning SQL | `learning-packs/learning-sql.json` | 27 |
+-->
+
+<!-- The starter foundations had four lessons before native ELF practice.
+| Umicom C foundations | `learning-packs/umicom-c-language-foundations.json` | 4 |
+-->
+
+<!-- The previous catalogue count is retained for review. The pack now includes the Windows object lesson.
+| Umicom C foundations | `learning-packs/umicom-c-language-foundations.json` | 6 |
+-->
+
+<!-- Previous catalogue counts kept for comparison with declared lesson resources.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 147 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 147 |
+-->
+
+<!-- Earlier Calypso lesson count retained before the settlement module.
+| Introduction to Calypso API Development | `learning-packs/introduction-to-calypso-api-development.json` | 11 |
+-->
+
 | Course or collection | Manifest path | Lessons or exercises |
 | --- | --- | --- |
 | Core language foundations | `learning-packs/core-language-foundations.json` | 27 |
@@ -130,8 +159,10 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning FreeBASIC foundations | `learning-packs/freebasic-language-foundations.json` | 5 |
 | Learning Go foundations | `learning-packs/go-language-foundations.json` | 4 |
 | Learning Haskell foundations | `learning-packs/haskell-language-foundations.json` | 6 |
+| Learning R foundations | `learning-packs/r-language-foundations.json` | 8 |
+| Learning PowerShell foundations | `learning-packs/powershell-language-foundations.json` | 8 |
 | Learning D foundations | `learning-packs/d-language-foundations.json` | 3 |
-| Umicom C foundations | `learning-packs/umicom-c-language-foundations.json` | 4 |
+| Umicom C foundations | `learning-packs/umicom-c-language-foundations.json` | 7 |
 | Assembly tools and first instructions | `learning-packs/assembly-foundations.json` | 3 |
 | Follow a cash forecast in C | `learning-packs/tms-cash-forecast-c.json` | 2 |
 | Programming languages and the alphabetical course finder | `learning-packs/language-course-finder.json` | 155 |
@@ -163,7 +194,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Introduction to Bitcoin | `learning-packs/introduction-to-bitcoin.json` | 3 |
 | Introduction to Bitcoin Source Code | `learning-packs/introduction-to-bitcoin-source-code.json` | 3 |
 | Introduction to Blockchain | `learning-packs/introduction-to-blockchain.json` | 3 |
-| Introduction to Calypso API Development | `learning-packs/introduction-to-calypso-api-development.json` | 11 |
+| Introduction to Calypso API Development | `learning-packs/introduction-to-calypso-api-development.json` | 14 |
 | Introduction to Operating Systems | `learning-packs/introduction-to-operating-systems.json` | 12 |
 | Introduction to Programming | `learning-packs/introduction-to-programming.json` | 16 |
 | Introduction to Treasury Management Systems | `learning-packs/introduction-to-treasury-management-systems.json` | 25 |
@@ -203,19 +234,22 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning React | `learning-packs/learning-react.json` | 2 |
 | Introduction to RISC-V | `learning-packs/learning-riscv.json` | 20 |
 | Learning RISC-V Assembly | `learning-packs/learning-riscv-assembly.json` | 24 |
-| Learning Rust | `learning-packs/learning-rust.json` | 9 |
+| Learning Rust | `learning-packs/learning-rust.json` | 17 |
+| Learning Scala | `learning-packs/learning-scala.json` | 11 |
+| Learning TypeScript | `learning-packs/learning-typescript.json` | 11 |
 | Learning Spring Framework | `learning-packs/learning-spring-framework.json` | 2 |
-| Learning SQL | `learning-packs/learning-sql.json` | 14 |
+| Learning SQL | `learning-packs/learning-sql.json` | 31 |
 | Learning Wt | `learning-packs/learning-wt.json` | 16 |
 | Learning x86 Assembly | `learning-packs/learning-x86-assembly.json` | 9 |
 | Learning Zend Framework | `learning-packs/learning-zend-framework.json` | 2 |
-| Learning Zig | `learning-packs/learning-zig.json` | 6 |
+| Learning Verilog | `learning-packs/learning-verilog.json` | 12 |
+| Learning Zig | `learning-packs/learning-zig.json` | 17 |
 | LLM from Scratch | `learning-packs/llm-from-scratch.json` | 144 |
 | LLM from Scratch — Markdown manuscripts | `learning-packs/llm-from-scratch-manuscripts.json` | 144 |
 | Safer C Programming | `learning-packs/safer-c-programming.json` | 43 |
 | Learning Umicom Framework | `learning-packs/umicom-development.json` | 208 |
 | Learning Umicom Framework — Markdown manuscripts | `learning-packs/umicom-development-manuscripts.json` | 208 |
-| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 147 |
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 148 |
 | Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 74 |
 | Learning Build Systems | `learning-packs/learning-build-systems.json` | 32 |
 | Multikernel systems and workload isolation | `learning-packs/multikernel-systems.json` | 11 |
@@ -228,7 +262,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning FreeBASIC | `learning-packs/learning-freebasic.json` | 48 |
 | Native languages through C and assembly | `learning-packs/native-language-interoperability.json` | 12 |
 | Preparing Data for LLM Training | `learning-packs/preparing-llm-training-data.json` | 34 |
-| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 147 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 148 |
 | Accessible Statement Review | `learning-packs/accessible-statement-review.json` | 2 |
 | AngularJS and Legacy Statement Screens | `learning-packs/angularjs-legacy-statements.json` | 3 |
 | Banking Technology Foundations | `learning-packs/banking-technology-foundations.json` | 4 |
@@ -704,4 +738,8 @@ The Practice by course collection reports the number of exercises. Open its guid
 | Learning FreeBASIC | `learning-packs/learning-freebasic.json` | 45 |
 | Umicom C checked integer keywords and syntax | `learning-packs/umicom-c-keyword-reference.json` | 7 |
 | Learning RISC-V Assembly | `learning-packs/learning-riscv-assembly.json` | 21 |
+-->
+
+<!-- The previous Zig count is retained after extending the course.
+| Learning Zig | `learning-packs/learning-zig.json` | 6 |
 -->

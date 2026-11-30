@@ -59,5 +59,5 @@ The next useful extension is a screen that displays success or refusal while ret
 
 [Open the example source](https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/languages/zig-activity/activity.zig). Keep the source revision with your exercise notes so later changes can be compared.
 
-[Course contents](index.md) · [Previous lesson](05-build-a-mixed-language-program.md)
+[Course contents](index.md) · [Previous lesson](05-build-a-mixed-language-program.md) · [Keyword reference](foundations/10-keywords-for-values-and-results.md)
 

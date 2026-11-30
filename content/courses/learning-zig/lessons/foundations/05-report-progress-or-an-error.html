@@ -1,0 +1,80 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-zig/lessons/foundations/05-report-progress-or-an-error.html
+
+PURPOSE:
+Return a typed result only when the target and processed counts agree.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Report progress or an error | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Report progress or an error</h1>
+<p>Save <a href="../../../../labs/languages/zig-import-review/import_progress.zig">import_progress.zig</a> beside the first file. The review function turns two counts into one result.</p>
+<pre><code class="language-zig">const std = @import(&quot;std&quot;);
+
+pub const Progress = struct {
+    processed: u32,
+    remaining: u32,
+    state: State,
+};
+
+pub const State = enum { pending, complete };
+
+pub fn review(target: u32, processed: u32) error{ProcessedExceedsTarget}!Progress {
+    if (processed &gt; target) return error.ProcessedExceedsTarget;
+
+    // Once the pair is valid, subtraction cannot underflow.
+    const remaining = target - processed;
+    return .{
+        .processed = processed,
+        .remaining = remaining,
+        .state = if (remaining == 0) .complete else .pending,
+    };
+}
+
+test &quot;review reports the completed amount and the remainder&quot; {
+    const progress = try review(10, 7);
+    try std.testing.expectEqual(@as(u32, 7), progress.processed);
+    try std.testing.expectEqual(@as(u32, 3), progress.remaining);
+    try std.testing.expectEqual(State.pending, progress.state);
+}
+
+test &quot;zero work is complete and excess processing is refused&quot; {
+    try std.testing.expectEqual(State.complete, (try review(0, 0)).state);
+    try std.testing.expectEqual(State.complete, (try review(10, 10)).state);
+    try std.testing.expectError(error.ProcessedExceedsTarget, review(10, 11));
+}</code></pre>
+<h2 id="read-the-function-from-top-to-bottom">Read the function from top to bottom</h2>
+<ol>
+<li>
+<p><code>pub</code> makes the review function visible to another file. <code>fn</code> starts the declaration.</p>
+</li>
+<li>
+<p><code>error{ProcessedExceedsTarget}!Progress</code> means the function returns the named error or a progress structure.</p>
+</li>
+<li>
+<p>The first guard refuses the pair before unsigned subtraction. This leaves invalid input with no progress value.</p>
+</li>
+<li>
+<p>The result contains the processed count and remainder. The <code>enum</code> gives the state two named possibilities.</p>
+</li>
+</ol>
+<h2 id="check-the-boundary">Check the boundary</h2>
+<pre><code class="language-text">zig test import_progress.zig</code></pre>
+<p>The tests should pass for a partial import, a full import and zero work. The excess-count test should find the exact named error. If that test fails, look for subtraction before the guard. Swapping the guard and calculation would let invalid counts reach arithmetic that assumes a valid pair.</p>
+<p>A function can report what went wrong without deciding how to display a message. The command-line lesson makes that decision at the edge of the program.</p>
+<nav aria-label="Lesson navigation"><a href="../../index.html">Course contents</a> · <a rel="prev" href="04-run-the-first-check.html">Previous lesson</a> · <a rel="next" href="06-sum-batches-with-a-slice.html">Next lesson</a> · <a href="01-set-up-zig.html">Tool setup</a></nav>
+</article></main></body></html>

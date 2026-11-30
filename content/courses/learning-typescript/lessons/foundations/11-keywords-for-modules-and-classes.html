@@ -1,0 +1,107 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-typescript/lessons/foundations/11-keywords-for-modules-and-classes.html
+
+PURPOSE:
+Give reading examples for the TypeScript 5.9.3 grammar spellings in this group.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keywords for modules and classes | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Keywords for modules and classes</h1>
+<p>This index follows the spellings recognised by the TypeScript 5.9.3 scanner. Some are reserved words, some describe types, and some have special meaning only in certain positions. Read the short fragments with their explanations. A few show a deliberate compiler error or use a different module setting from the practice project.</p>
+<h2 id="find-a-word">Find a word</h2>
+<ul>
+<li>
+<p><code>abstract</code> appears in <code>abstract class Reader { abstract read(): string; }</code>. Declares a class or member that needs a concrete implementation.</p>
+</li>
+<li>
+<p><code>accessor</code> appears in <code>class Review { accessor count = 0; }</code>. Declares an auto-accessor that provides property access with backing storage.</p>
+</li>
+<li>
+<p><code>assert</code> appears in <code>import data from &quot;./statement.json&quot; assert { type: &quot;json&quot; };</code>. Shows the older import assertion spelling. For modern import attributes, check the module settings and use with.</p>
+</li>
+<li>
+<p><code>class</code> appears in <code>class Report { count = 0; }</code>. Defines a class whose instances can carry state.</p>
+</li>
+<li>
+<p><code>constructor</code> appears in <code>constructor(readonly path: string) {}</code>. Receives the path when creating an instance.</p>
+</li>
+<li>
+<p><code>declare</code> appears in <code>declare function readExport(): unknown;</code>. Tells the checker that a function exists elsewhere. It does not provide that function.</p>
+</li>
+<li>
+<p><code>defer</code> appears in <code>import defer * as review from &quot;./review.js&quot;;</code>. Uses the deferred import syntax supported by TypeScript 5.9 for compatible module settings. It is a reading example outside this course’s Node16 output mode.</p>
+</li>
+<li>
+<p><code>export</code> appears in <code>export function readId(): number { return 4; }</code>. Makes the named function available from its module.</p>
+</li>
+<li>
+<p><code>from</code> appears in <code>import { readId } from &quot;./review&quot;;</code>. Identifies the module providing the imported name.</p>
+</li>
+<li>
+<p><code>get</code> appears in <code>get count(): number { return this.entries.length; }</code>. Computes a property value when it is read.</p>
+</li>
+<li>
+<p><code>global</code> appears in <code>declare global { var reviewLimit: number; }</code>. Adds a type declaration to the global scope from a module.</p>
+</li>
+<li>
+<p><code>import</code> appears in <code>import { parseStatement } from &quot;./statement&quot;;</code>. Brings a module’s exported name into scope.</p>
+</li>
+<li>
+<p><code>module</code> appears in <code>declare module &quot;legacy-reader&quot; {}</code>. Describes an ambient module by name. It does not install a library.</p>
+</li>
+<li>
+<p><code>namespace</code> appears in <code>namespace Review { export type Id = number; }</code>. Groups names under Review in this fragment.</p>
+</li>
+<li>
+<p><code>out</code> appears in <code>interface Reader&lt;out T&gt; { read(): T; }</code>. Marks a covariant type parameter for comparisons between instances of this generic type.</p>
+</li>
+<li>
+<p><code>override</code> appears in <code>override read(): string { return &quot;ready&quot;; }</code>. Checks that the member overrides one declared by the base class.</p>
+</li>
+<li>
+<p><code>package</code> appears in <code>let package = &quot;review&quot;;</code>. Shows an identifier that is reserved in strict code. Use another binding name.</p>
+</li>
+<li>
+<p><code>private</code> appears in <code>private count = 0;</code>. Restricts access under TypeScript’s class checks. JavaScript private fields use a different syntax, beginning with a hash.</p>
+</li>
+<li>
+<p><code>protected</code> appears in <code>protected count = 0;</code>. Allows class and subclass access under TypeScript’s checks.</p>
+</li>
+<li>
+<p><code>public</code> appears in <code>public read(): string { return &quot;ready&quot;; }</code>. Makes the method accessible to callers of an instance.</p>
+</li>
+<li>
+<p><code>require</code> appears in <code>import io = require(&quot;node:fs&quot;);</code>. Uses TypeScript’s CommonJS-style import assignment in a compatible module.</p>
+</li>
+<li>
+<p><code>set</code> appears in <code>set count(value: number) { this.stored = value; }</code>. Runs the code when a caller assigns to the property.</p>
+</li>
+<li>
+<p><code>static</code> appears in <code>static format = &quot;review-v1&quot;;</code>. Declares a property on the class itself.</p>
+</li>
+<li>
+<p><code>super</code> appears in <code>super.read();</code>. Calls the base class’s implementation from a subclass.</p>
+</li>
+<li>
+<p><code>using</code> appears in <code>using handle = openDisposable();</code>. Arranges disposal at scope exit when the object provides the required disposal method.</p>
+</li>
+</ul>
+<p><a href="10-keywords-for-types-and-checks.html">Keywords for types and checks</a> · <a href="../../index.html">Course contents</a></p>
+</article></main></body></html>

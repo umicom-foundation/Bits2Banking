@@ -1,0 +1,114 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-zig/lessons/foundations/10-keywords-for-values-and-results.html
+
+PURPOSE:
+Reference the Zig keywords used for types, declarations, loops, and errors.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zig keywords for values and results | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Zig keywords for values and results</h1>
+<p>Use these fragments to recognise the keyword in context. The course exercises contain the complete files you can run.</p>
+<h2 id="const-var"><code>const</code>, <code>var</code></h2>
+<p>Bind a fixed target and a count that can change.</p>
+<pre><code class="language-zig">const target: u32 = 10;
+var processed: u32 = 0;
+processed += 1;</code></pre>
+<h2 id="pub-fn-return"><code>pub</code>, <code>fn</code>, <code>return</code></h2>
+<p>Make a function available to a file that imports this module, then return its result.</p>
+<pre><code class="language-zig">pub fn complete(remaining: u32) bool {
+    return remaining == 0;
+}</code></pre>
+<h2 id="struct-enum"><code>struct</code>, <code>enum</code></h2>
+<p>Give related fields one type, and give a status a fixed set of names.</p>
+<pre><code class="language-zig">const State = enum { pending, complete };
+const Review = struct { remaining: u32, state: State };</code></pre>
+<h2 id="union"><code>union</code></h2>
+<p>Give a tagged result one of several forms. Only the active field can be read.</p>
+<pre><code class="language-zig">const Outcome = union(enum) {
+    count: u32,
+    refusal: []const u8,
+};</code></pre>
+<h2 id="if-else"><code>if</code>, <code>else</code></h2>
+<p>Choose a value or a block according to a condition.</p>
+<pre><code class="language-zig">const state: State = if (remaining == 0) .complete else .pending;</code></pre>
+<h2 id="switch"><code>switch</code></h2>
+<p>Choose a branch by a value. For an enum, cover all of its possible values.</p>
+<pre><code class="language-zig">const message = switch (state) {
+    .pending =&gt; &quot;work remains&quot;,
+    .complete =&gt; &quot;import complete&quot;,
+};</code></pre>
+<h2 id="for-continue"><code>for</code>, <code>continue</code></h2>
+<p>Visit items in order. Skip the rest of an iteration for an empty batch.</p>
+<pre><code class="language-zig">for (counts) |count| {
+    if (count == 0) continue;
+    try validate(count);
+}</code></pre>
+<h2 id="while-break"><code>while</code>, <code>break</code></h2>
+<p>Repeat while a condition holds. Leave the loop early at a known boundary.</p>
+<pre><code class="language-zig">while (cursor &lt; counts.len) : (cursor += 1) {
+    if (counts[cursor] == limit) break;
+}</code></pre>
+<h2 id="and-or"><code>and</code>, <code>or</code></h2>
+<p>Combine Boolean conditions. The right-hand side is evaluated only if needed.</p>
+<pre><code class="language-zig">const zero_work = target == 0 and processed == 0;
+const invalid = over_limit or invalid_spelling;</code></pre>
+<h2 id="orelse"><code>orelse</code></h2>
+<p>Choose a fallback when an optional value is null.</p>
+<pre><code class="language-zig">const label = selected_label orelse &quot;unnamed source&quot;;</code></pre>
+<h2 id="error-try-catch"><code>error</code>, <code>try</code>, <code>catch</code></h2>
+<p>Construct a named error, forward an error, or handle it at the call site.</p>
+<pre><code class="language-zig">if (processed &gt; target) return error.ProcessedExceedsTarget;
+const result = try review(target, processed);
+const parsed = parseCount(text) catch return error.InvalidCount;</code></pre>
+<h2 id="defer-errdefer"><code>defer</code>, <code>errdefer</code></h2>
+<p>Run cleanup when leaving a scope, or only when that scope exits with an error.</p>
+<pre><code class="language-zig">const label = try SourceLabel.init(allocator, text);
+defer label.deinit(allocator);
+
+// Inside a function returning both allocations:
+const first = try allocator.dupe(u8, source);
+errdefer allocator.free(first);
+const second = try allocator.dupe(u8, source);
+return .{ .first = first, .second = second };</code></pre>
+<h2 id="test"><code>test</code></h2>
+<p>Name an executable check for the Zig test runner.</p>
+<pre><code class="language-zig">test &quot;empty import is complete&quot; {
+    try std.testing.expectEqual(State.complete, (try review(0, 0)).state);
+}</code></pre>
+<h2 id="unreachable"><code>unreachable</code></h2>
+<p>Tell the compiler that execution cannot reach this branch. Use a regular error for invalid input that can occur.</p>
+<pre><code class="language-zig">const known: ?u32 = 7;
+const count = known orelse unreachable;</code></pre>
+<h2 id="comptime-anytype"><code>comptime</code>, <code>anytype</code></h2>
+<p>Require a parameter at compile time, or let a parameter’s type be inferred at its call site.</p>
+<pre><code class="language-zig">fn zeros(comptime N: usize) [N]u8 {
+    return [_]u8{0} ** N;
+}
+fn itemCount(items: anytype) usize {
+    return items.len;
+}</code></pre>
+<h2 id="inline-noinline"><code>inline</code>, <code>noinline</code></h2>
+<p>Require loop unrolling or prevent a specific helper from being inlined.</p>
+<pre><code class="language-zig">inline for (.{ &quot;TARGET&quot;, &quot;PROCESSED&quot; }) |field| {
+    std.debug.print(&quot;{s}\n&quot;, .{field});
+}
+noinline fn keepStep(value: u32) u32 {
+    return value;
+}</code></pre>
+<nav aria-label="Lesson navigation"><a href="../../index.html">Course contents</a> · <a rel="prev" href="../06-check-the-interface-contract.html">Previous lesson</a> · <a rel="next" href="11-keywords-for-native-interfaces.html">Next lesson</a></nav>
+</article></main></body></html>

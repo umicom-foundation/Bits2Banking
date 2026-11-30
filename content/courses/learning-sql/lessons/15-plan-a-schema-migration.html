@@ -1,0 +1,49 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/15-plan-a-schema-migration.html
+
+PURPOSE:
+Identify the schema version, retained data and rules before upgrading a copy.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plan a schema migration | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html">
+<img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Plan a schema migration</h1>
+<p>The first outbox stores an ID, a destination, a state and the attempt count. The second version can also store a failure note. This lesson plans the change before you run it.</p>
+<p>A <strong>schema</strong> defines the tables, columns and rules. A <strong>migration</strong> takes a database from one known schema to another. An application needs to know which schema it has before deciding what to do next. SQLite lets an application store a number for that purpose in <code>PRAGMA user_version</code>. In this exercise the number starts at 1 and becomes 2 after the change commits.</p>
+<h2 id="decide-what-to-preserve">Decide what to preserve</h2>
+<table><thead><tr><th scope="col">Question</th><th scope="col">Decision for the outbox</th></tr></thead><tbody>
+<tr><th scope="row">Which database may be upgraded?</th><td>A practice copy with version 1 and the expected four columns.</td></tr>
+<tr><th scope="row">Which data must survive?</th><td>The original IDs, destinations, states and attempt counts.</td></tr>
+<tr><th scope="row">What should old rows say about errors?</th><td>The new note is <code>NULL</code>. Version 1 recorded no failure notes.</td></tr>
+<tr><th scope="row">Which rule applies to new notes?</th><td>Only a failed row may contain a non-null failure note.</td></tr>
+<tr><th scope="row">When may the database say it is version 2?</th><td>Once the same transaction commits the new column and index.</td></tr>
+</tbody></table>
+<h2 id="follow-the-order">Follow the order</h2>
+<pre><code class="language-text">Keep the original -&gt; open a working copy -&gt; acquire a write transaction
+-&gt; check its version and columns -&gt; change the schema and version -&gt; commit
+-&gt; open again and check the result</code></pre>
+<p>Two connections can take turns writing the same SQLite database. A version read before obtaining the write transaction is a preview. Another writer could change that version before your transaction begins. Version 2 is already finished when an inspector sees it. The version-1 script should refuse that second request without applying the changes again.</p>
+<h2 id="check-your-plan">Check your plan</h2>
+<p>An older row says it failed but contains no failure note. What should the new column contain? What would you inspect if an upgrade stopped before reporting success?</p>
+<details>
+<summary>Check your answers</summary>
+<p>The note should stay NULL. Reopen the working copy and inspect its version, columns and rows. Keep the original copy available until you know the result.</p>
+</details>
+<p><a href="../index.html">Course contents</a> · <a rel="prev" href="14-apply-an-observed-version-edit.html">Previous · Apply an edit to the version you observed</a> · <a rel="next" href="16-prepare-and-copy-a-version-one-outbox.html">Next · Prepare and copy a version-one outbox</a></p>
+</article></main></body></html>

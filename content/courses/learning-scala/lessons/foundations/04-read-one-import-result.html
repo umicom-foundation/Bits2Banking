@@ -1,0 +1,60 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-scala/lessons/foundations/04-read-one-import-result.html
+
+PURPOSE:
+Read input and handle an empty line or the end of the input.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read one import result | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read one import result</h1>
+<p>Open your course folder in PowerShell or Bash. Create a plain text file named <code>ReadResult.scala</code>. Use Notepad or another text editor on Windows. In Ubuntu, type <code>nano ReadResult.scala</code>. If your editor adds a file extension, make sure you save exactly <code>ReadResult.scala</code>.</p>
+<pre><code class="language-scala">import scala.io.StdIn
+
+@main def readResult(): Unit =
+  println(&quot;Enter one import result.&quot;)
+  Option(StdIn.readLine()) match
+    case Some(line) if line.trim.nonEmpty =&gt;
+      println(s&quot;You entered: ${line.trim}&quot;)
+    case Some(_) =&gt;
+      println(&quot;The line was empty.&quot;)
+    case None =&gt;
+      println(&quot;No input was received.&quot;)</code></pre>
+<p>Save the file. In the course folder run this command in PowerShell or Bash.</p>
+<pre><code class="language-text">scala-cli run ReadResult.scala --scala 3.9.0 --jvm 17 --server=false</code></pre>
+<p>The first run may show compiler download messages. When you see <code>Enter one import result.</code>, type <code>RUN-41,accepted,12</code> and press <strong>Enter</strong>. Expect <code>You entered: RUN-41,accepted,12</code>.</p>
+<h2 id="follow-the-input">Follow the input</h2>
+<ul>
+<li>
+<p><code>@main</code> identifies the function to start. <code>Unit</code> means it does its work without returning a result value to the code that called it.</p>
+</li>
+<li>
+<p><code>Option</code> represents a value that may be absent. <code>Some(line)</code> holds a line. <code>None</code> is the end of the input.</p>
+</li>
+<li>
+<p><code>match</code> selects a case. The first case uses an extra condition to require text after trimming spaces.</p>
+</li>
+<li>
+<p>The <code>s</code> just before the opening quotation mark lets Scala insert an expression in a string.</p>
+</li>
+</ul>
+<p>Run it again and press only <strong>Enter</strong>. Expect <code>The line was empty.</code>. The program still accepts <code>RUN-41,unknown,12</code> as text. The next lesson will check the fields so the program can distinguish a record from invalid input.</p>
+<p>If Scala CLI cannot find the file, list your folder and check the exact name. If the compiler points at a case, check that the three case labels have the same indentation.</p>
+<p><a href="03-review-the-scala-basics.html">Previous · Review the Scala basics</a> · <a href="05-check-the-import-fields.html">Next · Check the fields of an import result</a></p>
+</article></main></body></html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-verilog/lessons/01-set-up-verilog.html
+
+PURPOSE:
+Set up a local Verilog simulator before opening a circuit file.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up Verilog on your computer | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Set up Verilog on your computer</h1>
+<p>Verilog describes a circuit. A simulator lets you give that circuit inputs and see what it does. This course uses Icarus Verilog. You will use <code>iverilog</code> to prepare each simulation and <code>vvp</code> to run it. Both run in a terminal on your computer.</p>
+<h2 id="on-windows">On Windows</h2>
+<p><img alt="Windows Start search showing Windows PowerShell and PowerShell 7" src="../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg"></p>
+<ol>
+<li>
+<p>Open PowerShell from the Start menu as shown above. Windows PowerShell is enough for the setup. If you want to install PowerShell 7 and <code>winget</code> is available, run <code>winget install --id Microsoft.PowerShell --exact --source winget</code>, then open PowerShell 7 from Start.</p>
+</li>
+<li>
+<p>If you already have MSYS2, open <strong>MSYS2 UCRT64</strong> from Start. Run <code>pacman -Syu</code>. If it tells you to close the terminal, reopen <strong>MSYS2 UCRT64</strong> and run the update again.</p>
+</li>
+<li>
+<p>In MSYS2 UCRT64, run <code>pacman -S mingw-w64-ucrt-x86_64-iverilog</code>. Read the package list before accepting it. Then open PowerShell to check the tools.</p>
+</li>
+</ol>
+<pre><code class="language-powershell">$env:Path = 'C:\msys64\ucrt64\bin;' + $env:Path
+Get-Command iverilog, vvp
+iverilog -V
+vvp -V</code></pre>
+<p>Use your actual MSYS2 location if you installed it in a different folder. The PATH change is for this PowerShell window. Run it again in a new window. <code>Get-Command</code> should show both executables under the UCRT64 installation.</p>
+<p>If you do not have MSYS2, you can use Ubuntu on Windows through Windows Subsystem for Linux (WSL). From an administrator PowerShell window, run <code>wsl --install -d Ubuntu</code>. Restart if Windows asks, then open Ubuntu from Start and create your Linux user at the prompts. Use the Bash steps below in the Ubuntu window.</p>
+<h2 id="on-ubuntu-including-ubuntu-on-windows">On Ubuntu, including Ubuntu on Windows</h2>
+<p>Open the terminal. It runs Bash in a standard Ubuntu installation. Enter each command separately.</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install iverilog
+command -v iverilog
+command -v vvp
+iverilog -V
+vvp -V</code></pre>
+<p>Both tools should report an Icarus Verilog version. If Ubuntu cannot locate the package, check that its normal Universe repository is enabled. If PowerShell cannot find the commands, check the installation path or do all the exercises in the Ubuntu window.</p>
+<h2 id="make-a-practice-folder">Make a practice folder</h2>
+<p>Keep the source files in the same environment that runs the tools. Use a Windows folder with PowerShell or a Linux folder with Bash.</p>
+<p>In PowerShell, run <code>New-Item -ItemType Directory -Path &quot;$HOME\verilog-device&quot; -Force</code>, then <code>Set-Location &quot;$HOME\verilog-device&quot;</code>. In Bash, run <code>mkdir -p &quot;$HOME/verilog-device&quot;</code>, then <code>cd &quot;$HOME/verilog-device&quot;</code>. Open that folder in your editor. Use plain text and save source files with the <code>.v</code> extension.</p>
+<p>You are ready when both version commands work and you can find your practice folder again. The next lesson starts with a picture of the circuit.</p>
+<nav aria-label="Lesson navigation"><a href="../index.html">Course guide</a> · <a rel="next" href="02-read-signals-and-buses.html">Next lesson</a></nav>
+</article></main></body></html>

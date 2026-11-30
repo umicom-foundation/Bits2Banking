@@ -1,0 +1,70 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/foundations/01-set-up-sqlite.html
+
+PURPOSE:
+Install the local SQLite command-line tool and open a temporary practice database.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up SQLite on your computer | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Set up SQLite on your computer</h1>
+<p>SQLite is the database engine for this course. Its command-line tool lets you ask questions and see the results in your terminal. Install SQLite 3.39 or later. This covers the course’s strict tables and both outer join examples.</p>
+<h2 id="powershell-on-windows">PowerShell on Windows</h2>
+<ol>
+<li>
+<p>Open Start and search for <strong>PowerShell</strong>. If you only have Windows PowerShell 5.1, follow <a href="../../../../simple-steps/powershell-setup.md">Install PowerShell 7</a>.</p>
+<p><img alt="Windows Start search showing the PowerShell choices" src="../../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg"></p>
+</li>
+<li>
+<p>In PowerShell, check whether the package manager is available.</p>
+<pre><code class="language-powershell">winget --version</code></pre>
+<p>Continue if you see a version number. If the command is missing, check that Windows <strong>App Installer</strong> is installed and up to date.</p>
+</li>
+<li>
+<p>Install the SQLite package and read the result before opening a fresh terminal.</p>
+<pre><code class="language-powershell">winget install --id SQLite.SQLite --exact --source winget</code></pre>
+</li>
+<li>
+<p>In the fresh PowerShell window, check SQLite and open a temporary database.</p>
+<pre><code class="language-powershell">sqlite3 --version
+sqlite3 :memory:</code></pre>
+</li>
+</ol>
+<h2 id="bash-on-ubuntu">Bash on Ubuntu</h2>
+<ol>
+<li>
+<p>Open a terminal and install the SQLite command-line package.</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install sqlite3</code></pre>
+</li>
+<li>
+<p>Check the version and open a temporary database.</p>
+<pre><code class="language-bash">sqlite3 --version
+sqlite3 :memory:</code></pre>
+</li>
+</ol>
+<h2 id="check-which-prompt-you-are-using">Check which prompt you are using</h2>
+<p>The first command prints a version. The second opens SQLite. Look for <code>sqlite&gt;</code>, then type <code>.quit</code> to return to PowerShell or Bash.</p>
+<pre><code class="language-text">SQLite version 3.45.1 ...
+sqlite&gt; .quit</code></pre>
+<p>This is example output. Your version and startup text may differ. The word <code>sqlite&gt;</code> is the prompt. Type only the command that follows it.</p>
+<p><code>:memory:</code> starts a new database for that connection. Closing the connection discards it. Use this mode while you practise. No file or account is needed.</p>
+<p>If Windows reports that <code>sqlite3</code> is unknown, close the terminal, open a new one and run <code>Get-Command sqlite3</code>. If Ubuntu cannot find the package, check whether <code>apt update</code> succeeded. If PowerShell or Bash treats <code>.quit</code> as a file name, start SQLite first.</p>
+<p><a href="../../index.html">Course contents</a> · <a rel="next" href="02-how-a-database-answers-a-query.html">Next · How a database answers a query</a></p>
+</article></main></body></html>

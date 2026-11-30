@@ -1,0 +1,44 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-verilog/lessons/07-hold-a-device-response.html
+
+PURPOSE:
+Use a one-entry request/response handshake to teach acceptance and backpressure.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hold a device response | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Hold a device response</h1>
+<p>The address decoder can compute a byte immediately. The caller might need more time before it can take that byte. A single storage slot can hold the result until both sides are ready.</p>
+<p><img alt="The caller offers an address and the device holds a response during a pause" src="../../../labs/hardware/verilog-device/request-and-response.svg"></p>
+<h2 id="follow-the-clock-edges">Follow the clock edges</h2>
+<p>A request transfers on a rising edge when <code>req_valid</code> and <code>req_ready</code> are both high. A response transfers on a rising edge when <code>rsp_valid</code> and <code>rsp_ready</code> are both high with reset clear. Think of them as two separate agreements.</p>
+<table><thead><tr><th scope="col">Edge</th><th scope="col">What the caller does</th><th scope="col">What the device does</th></tr></thead><tbody>
+<tr><th scope="row">1</th><td>Requests status</td><td>Captures the status byte and fills the slot</td></tr>
+<tr><th scope="row">2</th><td>Offers another address and keeps response ready low</td><td>Holds the first result</td></tr>
+<tr><th scope="row">3</th><td>Raises response ready</td><td>Releases the first result</td></tr>
+<tr><th scope="row">4</th><td>Keeps offering the second address</td><td>Captures the next result</td></tr>
+</tbody></table>
+<p>The slot is full at the start of edge 3. The second request can first transfer at edge 4. While a caller waits for request ready, it keeps request valid and the address stable.</p>
+<h2 id="read-the-files-and-run-the-test">Read the files and run the test</h2>
+<p>Keep <code>device_read.v</code> from lesson 5. Save <a href="../../../labs/hardware/verilog-device/device_response.v">device_response.v</a> and <a href="../../../labs/hardware/verilog-device/device_response_tb.v">device_response_tb.v</a>. The response module instantiates the decoder with named port connections. Its stored <code>rsp_valid</code> bit represents the two states, empty and full.</p>
+<pre><code class="language-text">iverilog -g2005 -Wall -s device_response_tb -o device_response.vvp device_read.v device_response.v device_response_tb.v
+vvp device_response.vvp</code></pre>
+<p>Look for <code>PASS device response</code>. The test also resets the device while a response is pending. That reset clears the slot. The requester may submit another address after reset and see that an unmapped result still counts as a response. The <code>rsp_mapped</code> bit tells the caller whether the returned byte came from a mapped address.</p>
+<p>If compilation cannot find <code>device_read</code>, check that the command includes the decoder file. If a ready check fails, ask whether it is being measured before or after the edge. Check response data only when <code>rsp_valid</code> is high.</p>
+<nav aria-label="Lesson navigation"><a href="../index.html">Course guide</a> · <a rel="prev" href="06-store-a-value-at-a-clock-edge.html">Previous lesson</a> · <a rel="next" href="08-read-a-waveform-and-find-a-fault.html">Next lesson</a> · <a href="01-set-up-verilog.html">Tool setup</a></nav>
+</article></main></body></html>

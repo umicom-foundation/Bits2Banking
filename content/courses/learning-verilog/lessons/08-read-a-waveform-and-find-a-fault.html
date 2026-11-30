@@ -1,0 +1,50 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-verilog/lessons/08-read-a-waveform-and-find-a-fault.html
+
+PURPOSE:
+Use a waveform and a deliberately broken practice copy to locate a transfer failure.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read a waveform and find a fault | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read a waveform and find a fault</h1>
+<p>A waveform records when a signal changes. This lab uses a VCD file, a text record of the signal changes. Use the compiled output from the previous lesson or compile it again using the same three files.</p>
+<h2 id="record-one-run">Record one run</h2>
+<p>Run this from the practice folder in PowerShell or Bash.</p>
+<pre><code class="language-text">vvp device_response.vvp +trace</code></pre>
+<p>The testbench sees <code>+trace</code> and creates <code>device_response.vcd</code>. It should still report <code>PASS device response</code>. Open the file in a text editor. Find <code>$timescale</code> near the top to see the unit used for timestamps. The declarations map compact symbols to signal names. Lines that begin with <code>#</code> give a new time. Values remain unchanged until the next entry for that signal.</p>
+<h2 id="check-a-pause">Check a pause</h2>
+<p>Use the first accepted request and the next two clock edges. Find <code>clk</code>, <code>rsp_valid</code>, <code>rsp_ready</code> and <code>rsp_data</code> in the testbench scope. The data remains 3C while ready is 0 and valid is 1. Once the device receives the ready signal on a rising edge, valid drops. If you already have a waveform viewer, open the same VCD file and add those signals to compare the edges visually.</p>
+<h2 id="make-a-failing-copy">Make a failing copy</h2>
+<ol>
+<li>
+<p>Copy the three Verilog files into a separate folder. Leave the working version available.</p>
+</li>
+<li>
+<p>Change <code>req_ready</code> in the copied response module to <code>!reset</code>. This makes the device appear ready even with a full slot.</p>
+</li>
+<li>
+<p>Compile in that folder and run the new output. Expect a <code>FAIL response</code> line with the signal values. In PowerShell, check <code>$LASTEXITCODE</code> right after <code>vvp</code>. In Bash, check <code>echo $?</code>. The Icarus-specific <code>$finish_and_return</code> system task lets the test return status 1 on a mismatch.</p>
+</li>
+<li>
+<p>Restore the ready condition, recompile and run again. The response must hold until the caller accepts it.</p>
+</li>
+</ol>
+<p>Keep both the expected values and the emitted trace when reporting a failure. It is easier to reproduce a bug with the inputs and the exact edge that failed.</p>
+<nav aria-label="Lesson navigation"><a href="../index.html">Course guide</a> · <a rel="prev" href="07-hold-a-device-response.html">Previous lesson</a> · <a rel="next" href="09-review-the-design-before-a-board.html">Next lesson</a> · <a href="01-set-up-verilog.html">Tool setup</a></nav>
+</article></main></body></html>

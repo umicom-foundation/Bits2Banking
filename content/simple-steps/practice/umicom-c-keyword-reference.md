@@ -159,3 +159,83 @@ small headers in the Umicom C checkout.
    The compiler should point to the request for `normal.h` in the header.
    Add `--header config/normal.h "$example/config/normal.h"` and check
    that the result returns to `8`.
+
+## Use the capacity under another name
+
+An alias gives an existing setting another name. Open
+`examples/quoted-headers/alias-queue.c` and find this line.
+
+~~~c
+#define ACTIVE_QUEUE_CAPACITY QUEUE_CAPACITY
+~~~
+
+The alias comes before the include. The compiler follows
+`ACTIVE_QUEUE_CAPACITY` when it reads the condition and again when it reads
+the return expression. By then, the selected header has supplied the
+capacity.
+
+1. Repeat the normal queue command above with `alias-queue.c` in place of
+   `queue.c`. Expect `Result: 16`. Eight slots can hold two packets each.
+2. Save a practice copy. Set `RECOVERY_QUEUE` to `1` and supply only
+   `config/queue.h` as before. Expect `Result: 8`.
+3. In that copy, change the alias target to `QUEUE_CAPACITY_MISSING` and
+   rerun the command. The compiler should point to `ACTIVE_QUEUE_CAPACITY`
+   in the return expression and say the alias has no defined integer value.
+   Restore `QUEUE_CAPACITY` and check for `Result: 8` again.
+
+## Keep the first queue setting with a header guard
+
+A header guard lets a header apply its settings once during a compile. Open
+`examples/quoted-headers/guarded-queue.c` and
+`examples/quoted-headers/config/guarded-queue.h` in your Umicom C checkout.
+
+1. Find `#ifndef UMC_GUARDED_QUEUE_SETTINGS_H` at the start of the header.
+   On the first read, the name is absent. The next line defines it without a
+   replacement value. That is enough for the second read to skip the body.
+2. From the checkout, run the guarded queue.
+
+   ~~~powershell
+   $example = 'examples/quoted-headers'
+   umicom-c run "$example/guarded-queue.c" `
+     --header config/guarded-queue.h "$example/config/guarded-queue.h"
+   ~~~
+
+   Expect `Result: 24`. The program includes the header twice and keeps the
+   first setting of eight slots. Each slot can hold three packets.
+3. In a practice copy, add `#undef UMC_GUARDED_QUEUE_SETTINGS_H` just after
+   `#undef OPEN_QUEUE`. Run the copy with the same header input. On the
+   second read, the header tries to set the capacity to four. Find the
+   diagnostic at that definition, then remove the added line and run again.
+
+Use `#ifdef NAME` or `#if defined(NAME)` to check an empty flag. If you write
+`#if NAME`, expansion leaves the directive without an expression.
+
+## Continue a queue condition on the next line
+
+Open `examples/quoted-headers/continued-queue.c` and
+`examples/quoted-headers/config/continued-queue.h` in your Umicom C checkout.
+Find this condition in the header.
+
+~~~c
+#if RING_VERSION >= 2 && \
+    MAX_PACKETS_PER_SLOT == 3
+~~~
+
+The backslash joins the two lines before the compiler reads the condition.
+Both comparisons still belong to the same `#if`.
+
+1. Run the example from the checkout.
+
+   ~~~powershell
+   $example = 'examples/quoted-headers'
+   umicom-c run "$example/continued-queue.c" `
+     --header config/continued-queue.h "$example/config/continued-queue.h"
+   ~~~
+
+   Expect `Result: 24` for eight slots with three packets in each slot.
+2. In a practice copy of the main file, set `RING_VERSION` to `1`.
+   Run it with the same header. The condition selects four slots and the
+   expected result is `12`.
+3. If you get an error at the end of the condition, make sure there is no
+   space after the backslash. Use the file and line in the error message
+   to find it.

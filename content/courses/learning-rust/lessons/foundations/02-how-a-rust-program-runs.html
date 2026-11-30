@@ -1,0 +1,48 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-rust/lessons/foundations/02-how-a-rust-program-runs.html
+
+PURPOSE:
+Explain native compilation, linking and the role of types and ownership.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How a Rust program runs | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>How a Rust program runs</h1>
+<p>Rust is a general-purpose programming language often used for command-line tools, services and systems software. This course uses it to read and check the short handoff a build team might leave for its next reviewer.</p>
+<h2 id="follow-a-file-from-the-editor-to-the-terminal">Follow a file from the editor to the terminal</h2>
+<pre><code class="language-text">Editor saves text    Compiler checks and translates it    Linker joins the parts
+read_check.rs  ---&gt;  machine code and references     ---&gt;  read-check executable
+                                                               |
+                                                               v
+                                                    operating system runs it</code></pre>
+<p>The compiler checks that operations make sense for the types involved. The linker connects the compiled parts with the libraries they need. When you launch the executable, the operating system loads it and starts the program. We will use the compiler directly for small programs. Larger Rust projects often use Cargo to organise dependencies, builds and tests.</p>
+<h2 id="how-rust-organises-work">How Rust organises work</h2>
+<p>A <strong>procedure</strong> is a series of steps. A Rust <strong>function</strong> can express those steps and may return a value. Functions can also take other functions as input. This is one idea found in functional programming.</p>
+<p>A <strong>struct</strong> groups related fields. An <strong>enum</strong> describes a set of named alternatives. A method belongs to a type. A <strong>trait</strong> describes behaviour that different types can provide. Combining types, methods and traits lets Rust organise code around data and behaviour without requiring a hierarchy of classes.</p>
+<h2 id="who-looks-after-a-value">Who looks after a value</h2>
+<p>A Rust value has an owner. A different part of the program can borrow access without taking ownership. A shared borrow lets it read. An exclusive mutable borrow lets it change the value while the rules of that borrow are in force.</p>
+<p>Imagine a terminal program holding the handoff line the user typed. A reading function can borrow that line, identify the result and return a small value. The caller still owns the original line. Rust checks the borrow rules before the program runs.</p>
+<h2 id="check-your-understanding">Check your understanding</h2>
+<p>Which tool complains if you use a number where the program expects text? Which tool reports a missing reference when the program is being joined together?</p>
+<details>
+<summary>Check your answers</summary>
+<p>The compiler checks the type of the expression. The linker reports an unresolved reference when the required implementation cannot be found.</p>
+</details>
+<p><a href="01-set-up-rust.html">Previous · Set up Rust</a> · <a href="03-review-the-rust-basics.html">Next · Review the Rust basics</a></p>
+</article></main></body></html>

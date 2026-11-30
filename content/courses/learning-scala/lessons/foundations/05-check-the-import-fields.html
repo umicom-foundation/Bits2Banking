@@ -1,0 +1,74 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-scala/lessons/foundations/05-check-the-import-fields.html
+
+PURPOSE:
+Name the two statuses and return a checked row or a reason for refusing it.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check the fields of an import result | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check the fields of an import result</h1>
+<p>Create <code>ImportRow.scala</code> in the course folder. This file contains the import rules. Keep them in one place so both the terminal and file examples can use them.</p>
+<pre><code class="language-scala">enum RunStatus:
+  case Accepted, Review
+
+final case class ImportRow(id: String, status: RunStatus, count: Int)
+
+object ImportRow:
+  def parse(line: String): Either[String, ImportRow] =
+    line.split(&quot;,&quot;, -1).map(_.trim) match
+      case Array(id, statusText, countText) =&gt;
+        for
+          checkedId &lt;-
+            Either.cond(id.matches(&quot;RUN-[0-9]+&quot;), id, &quot;Expected an ID such as RUN-41.&quot;)
+          status &lt;- parseStatus(statusText)
+          count &lt;- parseCount(countText)
+        yield ImportRow(checkedId, status, count)
+      case _ =&gt;
+        Left(&quot;Expected three comma-separated fields.&quot;)
+
+  private def parseStatus(text: String): Either[String, RunStatus] =
+    text match
+      case &quot;accepted&quot; =&gt; Right(RunStatus.Accepted)
+      case &quot;review&quot;   =&gt; Right(RunStatus.Review)
+      case _          =&gt; Left(&quot;Expected accepted or review.&quot;)
+
+  private def parseCount(text: String): Either[String, Int] =
+    val count = if text.matches(&quot;[0-9]+&quot;) then text.toIntOption else None
+    count.toRight(&quot;Expected a whole number from 0 to 2147483647.&quot;)</code></pre>
+<p>An <strong>enum</strong> names the allowed statuses. A <strong>case class</strong> groups three fields into one value. The <strong>companion object</strong> has the same name as the class and holds the function that builds a row from text.</p>
+<p><code>Either[String, ImportRow]</code> has two outcomes. <code>Left</code> holds an explanation. <code>Right</code> holds a valid record. In the <code>for</code> expression, each step takes the value from a <code>Right</code>. Finding a <code>Left</code> stops the sequence before a record is built. The split keeps trailing empty fields so a missing count can be diagnosed.</p>
+<h2 id="try-the-rules-at-the-terminal">Try the rules at the terminal</h2>
+<p>Create a separate file named <code>CheckRow.scala</code>.</p>
+<pre><code class="language-scala">import scala.io.StdIn
+
+@main def checkRow(): Unit =
+  println(&quot;Enter one import result.&quot;)
+  Option(StdIn.readLine()) match
+    case None       =&gt; println(&quot;No input was received.&quot;)
+    case Some(line) =&gt;
+      ImportRow.parse(line) match
+        case Right(row) =&gt; println(s&quot;${row.id}: ${row.status} (${row.count} rows)&quot;)
+        case Left(reason) =&gt; Console.err.println(reason)</code></pre>
+<pre><code class="language-text">scala-cli run ImportRow.scala CheckRow.scala --scala 3.9.0 --jvm 17 --server=false</code></pre>
+<p>Enter <code>RUN-42,review,0</code>. Expect <code>RUN-42: Review (0 rows)</code>. Run it again with <code>RUN-42,review,</code> and expect a count error. Try <code>RUN-42,review,2147483648</code> and see the same error. The number is too large for an <code>Int</code>.</p>
+<p>The format here has exactly three simple fields. A comma always separates fields. Full CSV rules for quoted fields and embedded commas are outside this exercise.</p>
+<p>If you see <code>Not found: ImportRow</code>, confirm that the command names both source files and that both are in the current folder.</p>
+<p><a href="04-read-one-import-result.html">Previous · Read one import result</a> · <a href="06-check-a-complete-handoff.html">Next · Check a complete import handoff</a></p>
+</article></main></body></html>

@@ -8,6 +8,71 @@
   "practicalRequirements": "Reading and paper exercises need no installation. Each lesson states the tools or platform account required for optional practical work.",
   "lessons": [
     {
+      "path": "lessons/foundations/01-set-up-sqlite.html",
+      "title": "Set up SQLite on your computer",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/01-set-up-sqlite.md"
+    },
+    {
+      "path": "lessons/foundations/02-how-a-database-answers-a-query.html",
+      "title": "How a database answers a query",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/02-how-a-database-answers-a-query.md"
+    },
+    {
+      "path": "lessons/foundations/03-plan-an-outbox-table.html",
+      "title": "Plan a small outbox table",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/03-plan-an-outbox-table.md"
+    },
+    {
+      "path": "lessons/foundations/04-create-the-practice-outbox.html",
+      "title": "Create the practice outbox",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/04-create-the-practice-outbox.md"
+    },
+    {
+      "path": "lessons/foundations/05-find-the-queued-items.html",
+      "title": "Find the queued items",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/05-find-the-queued-items.md"
+    },
+    {
+      "path": "lessons/foundations/06-edit-one-item-inside-a-transaction.html",
+      "title": "Edit one item inside a transaction",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/06-edit-one-item-inside-a-transaction.md"
+    },
+    {
+      "path": "lessons/foundations/07-read-a-group-summary.html",
+      "title": "Read a group summary",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/07-read-a-group-summary.md"
+    },
+    {
+      "path": "lessons/foundations/08-keywords-abort-to-current-timestamp.html",
+      "title": "SQLite keywords from ABORT to CURRENT_TIMESTAMP",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/08-keywords-abort-to-current-timestamp.md"
+    },
+    {
+      "path": "lessons/foundations/09-keywords-database-to-in.html",
+      "title": "SQLite keywords from DATABASE to IN",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/09-keywords-database-to-in.md"
+    },
+    {
+      "path": "lessons/foundations/10-keywords-index-to-offset.html",
+      "title": "SQLite keywords from INDEX to OFFSET",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/10-keywords-index-to-offset.md"
+    },
+    {
+      "path": "lessons/foundations/11-keywords-on-to-reindex.html",
+      "title": "SQLite keywords from ON to REINDEX",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/11-keywords-on-to-reindex.md"
+    },
+    {
+      "path": "lessons/foundations/12-keywords-release-to-table.html",
+      "title": "SQLite keywords from RELEASE to TABLE",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/12-keywords-release-to-table.md"
+    },
+    {
+      "path": "lessons/foundations/13-keywords-temp-to-without.html",
+      "title": "SQLite keywords from TEMP to WITHOUT",
+      "manuscript": "../../lessons/04-web/learning-sql/foundations/13-keywords-temp-to-without.md"
+    },
+    {
       "path": "lessons/01-tables-rows-and-questions.html",
       "title": "Tables, rows and questions",
       "source": "content/courses/framework-and-finance/framework-boundaries/lessons/shared-services.html",
@@ -100,6 +165,26 @@
       "source": "content/labs/native/sqlite-outbox-snapshot/main.c",
       "manuscript": "../../lessons/04-web/learning-sql/14-apply-an-observed-version-edit.md",
       "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/15-plan-a-schema-migration.html",
+      "title": "Plan a schema migration",
+      "manuscript": "../../lessons/04-web/learning-sql/15-plan-a-schema-migration.md"
+    },
+    {
+      "path": "lessons/16-prepare-and-copy-a-version-one-outbox.html",
+      "title": "Prepare and copy a version-one outbox",
+      "manuscript": "../../lessons/04-web/learning-sql/16-prepare-and-copy-a-version-one-outbox.md"
+    },
+    {
+      "path": "lessons/17-apply-and-verify-the-outbox-upgrade.html",
+      "title": "Apply and verify the outbox upgrade",
+      "manuscript": "../../lessons/04-web/learning-sql/17-apply-and-verify-the-outbox-upgrade.md"
+    },
+    {
+      "path": "lessons/18-rehearse-an-upgrade-failure.html",
+      "title": "Rehearse an upgrade failure",
+      "manuscript": "../../lessons/04-web/learning-sql/18-rehearse-an-upgrade-failure.md"
     }
   ],
   "claims": {
@@ -107,9 +192,36 @@
     "hardwareQualified": false
   },
   "courseSeriesTitle": "Learning SQL",
-  "nextTopics": "Keys and relationships; joins; parameter binding; transactions and migrations.",
+  "nextTopics": "Next, compare the recovery rules and migration tools of another database engine.",
   "seriesPrerequisites": "Understand files and a table of rows and columns. No programming language is required; the first SQL lesson introduces the table.",
   "modules": [
+    {
+      "id": "sqlite-foundations",
+      "title": "Work with a local outbox",
+      "description": "Install SQLite and practise reading and changing a small in-memory database.",
+      "lessons": [
+        "lessons/foundations/01-set-up-sqlite.html",
+        "lessons/foundations/02-how-a-database-answers-a-query.html",
+        "lessons/foundations/03-plan-an-outbox-table.html",
+        "lessons/foundations/04-create-the-practice-outbox.html",
+        "lessons/foundations/05-find-the-queued-items.html",
+        "lessons/foundations/06-edit-one-item-inside-a-transaction.html",
+        "lessons/foundations/07-read-a-group-summary.html"
+      ]
+    },
+    {
+      "id": "sqlite-keyword-reference",
+      "title": "SQLite keyword reference",
+      "description": "Look up the terms used by SQLite’s grammar.",
+      "lessons": [
+        "lessons/foundations/08-keywords-abort-to-current-timestamp.html",
+        "lessons/foundations/09-keywords-database-to-in.html",
+        "lessons/foundations/10-keywords-index-to-offset.html",
+        "lessons/foundations/11-keywords-on-to-reindex.html",
+        "lessons/foundations/12-keywords-release-to-table.html",
+        "lessons/foundations/13-keywords-temp-to-without.html"
+      ]
+    },
     {
       "id": "sequence-1-3",
       "title": "Tables and transactions",
@@ -150,6 +262,17 @@
         "lessons/12-read-one-committed-database-view.html",
         "lessons/13-refresh-a-consistent-outbox-report.html",
         "lessons/14-apply-an-observed-version-edit.html"
+      ]
+    },
+    {
+      "id": "sqlite-outbox-schema-upgrade",
+      "title": "Upgrade an outbox schema",
+      "description": "Copy a practice database, apply a versioned change and check the result after both a commit and a failure.",
+      "lessons": [
+        "lessons/15-plan-a-schema-migration.html",
+        "lessons/16-prepare-and-copy-a-version-one-outbox.html",
+        "lessons/17-apply-and-verify-the-outbox-upgrade.html",
+        "lessons/18-rehearse-an-upgrade-failure.html"
       ]
     }
   ]

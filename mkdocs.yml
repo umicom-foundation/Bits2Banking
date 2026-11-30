@@ -386,6 +386,9 @@ nav:
           - "Read a Secure Boot decision": simple-steps/boot-media/review-secure-boot.md
           - "Compare two signed boot files": simple-steps/boot-media/compare-signed-release-entries.md
           - "Check why Umicom OS entered recovery": simple-steps/boot-media/check-a-controlled-cvm-exit.md
+          - "Read an Umicom OS edition plan": simple-steps/boot-media/read-an-os-edition-plan.md
+          - "Match an OS build to its configuration": simple-steps/boot-media/read-a-foundation-build-receipt.md
+          - "Check which programs are in a Foundation bundle": simple-steps/boot-media/read-a-foundation-bundle-inventory.md
           - "Plan the coffee program on paper": simple-steps/paper.md
           - "Convert brew time in D": simple-steps/d.md
           - "Convert brew time in FreeBASIC": simple-steps/basic.md
@@ -487,6 +490,10 @@ nav:
                       - "Read an Umicom C program before writing one": lessons/03-native-code/umicom-c-keyword-reference/foundations/02-understand-the-umicom-c-profiles.md
                       - "Print your first line in Umicom C": lessons/03-native-code/umicom-c-keyword-reference/foundations/03-print-your-first-line.md
                       - "Check room for a boot image payload": lessons/03-native-code/umicom-c-keyword-reference/foundations/04-check-a-boot-image-payload.md
+                      - "Link a native Umicom C text object": lessons/03-native-code/umicom-c-keyword-reference/foundations/05-link-a-native-text-object.md
+                      - "Compare the native text output bytes": lessons/03-native-code/umicom-c-keyword-reference/foundations/06-compare-native-text-output.md
+                      - "Link a Windows starter object": lessons/03-native-code/umicom-c-keyword-reference/foundations/07-link-a-windows-starter-object.md
+                      - "Link a RISC-V starter object": lessons/03-native-code/umicom-c-keyword-reference/foundations/08-link-a-risc-v-starter-object.md
                   - "Enter the program and return a whole number": lessons/03-native-code/umicom-c-keyword-reference/01-enter-return-and-name-integers.md
                   - "Choose with if, else, true, and false": lessons/03-native-code/umicom-c-keyword-reference/02-choose-with-if-and-literals.md
                   - "Repeat, skip and stop a counted loop": lessons/03-native-code/umicom-c-keyword-reference/03-repeat-skip-and-stop.md
@@ -533,6 +540,28 @@ nav:
                   - "Check a statement import count": lessons/02-programming/learning-haskell/foundations/04-check-a-statement-import-count.md
                   - "Read counts and show the result": lessons/02-programming/learning-haskell/foundations/05-read-counts-and-show-the-result.md
                   - "Haskell 2010 keyword index": lessons/02-programming/learning-haskell/foundations/06-haskell-2010-keywords.md
+              - "Learning R foundations":
+                  - "Set up R on your computer": lessons/02-programming/learning-r/foundations/01-set-up-r.md
+                  - "How R works with a table": lessons/02-programming/learning-r/foundations/02-how-r-works-with-a-table.md
+                  - "Review the R basics": lessons/02-programming/learning-r/foundations/03-review-the-r-basics.md
+                  - "Read a benchmark table in R": lessons/02-programming/learning-r/foundations/04-read-a-benchmark-table.md
+                  - "Compare completed runs": lessons/02-programming/learning-r/foundations/05-compare-completed-runs.md
+                  - "Save the timing review": lessons/02-programming/learning-r/foundations/06-save-the-timing-review.md
+                  - "Decide what a row needs": lessons/02-programming/learning-r/foundations/07-decide-what-a-row-needs.md
+                  - "R 4.3.3 reserved words": lessons/02-programming/learning-r/foundations/08-r-433-reserved-words.md
+              - "Learning Scala":
+                  - "Course guide": lessons/02-programming/learning-scala/index.md
+                  - "Set up Scala on your computer": lessons/02-programming/learning-scala/foundations/01-set-up-scala.md
+                  - "How Scala runs a program": lessons/02-programming/learning-scala/foundations/02-how-scala-runs-a-program.md
+                  - "Review the Scala basics": lessons/02-programming/learning-scala/foundations/03-review-the-scala-basics.md
+                  - "Read one import result": lessons/02-programming/learning-scala/foundations/04-read-one-import-result.md
+                  - "Check the fields of an import result": lessons/02-programming/learning-scala/foundations/05-check-the-import-fields.md
+                  - "Check a complete import handoff": lessons/02-programming/learning-scala/foundations/06-check-a-complete-handoff.md
+                  - "Save a separate review report": lessons/02-programming/learning-scala/foundations/07-save-a-review-report.md
+                  - "Check the import examples": lessons/02-programming/learning-scala/foundations/08-check-the-import-examples.md
+                  - "Keywords for names and definitions": lessons/02-programming/learning-scala/foundations/09-keywords-for-names-and-definitions.md
+                  - "Keywords for decisions and errors": lessons/02-programming/learning-scala/foundations/10-keywords-for-decisions-and-errors.md
+                  - "Symbols and contextual keywords": lessons/02-programming/learning-scala/foundations/11-symbols-and-contextual-keywords.md
               - "Python 3.14 keyword reference":
                   - Overview: lessons/04-web/python-keyword-reference/index.md
                   - "Values and yes-or-no questions": lessons/04-web/python-keyword-reference/01-values-and-questions.md
@@ -1538,20 +1567,21 @@ nav:
                   - "Release a request after an error": lessons/04-web/learning-php/10-release-a-request-after-an-error.md
                   - "Stream values and read source markers": lessons/04-web/learning-php/11-stream-values-and-read-source-markers.md
                   - "Use types and contextual words": lessons/04-web/learning-php/12-use-types-and-contextual-words.md
-                  - "Read a transaction as one unit of work": lessons/04-web/learning-sql/03-read-a-transaction-as-a-unit.md
-                  - "Tables, rows and questions": lessons/04-web/learning-sql/01-tables-rows-and-questions.md
-                  - "Changes and transactions": lessons/04-web/learning-sql/02-changes-and-transactions.md
-                  - "Create a small course database": lessons/04-web/learning-sql/04-create-a-small-course-database.md
-                  - "Read, filter and order rows": lessons/04-web/learning-sql/05-read-filter-and-order-rows.md
-                  - "Connect related rows with joins": lessons/04-web/learning-sql/06-connect-related-rows-with-joins.md
-                  - "Summarise enrolments with aggregates": lessons/04-web/learning-sql/07-summarise-enrolments-with-aggregates.md
-                  - "Change records with rollback": lessons/04-web/learning-sql/08-change-records-with-rollback.md
-                  - "Use savepoints for a local experiment": lessons/04-web/learning-sql/09-use-savepoints-for-a-local-experiment.md
-                  - "Diagnose a constraint failure": lessons/04-web/learning-sql/10-diagnose-a-constraint-failure.md
-                  - "Check application rules and structural health": lessons/04-web/learning-sql/11-check-application-rules-and-structural-health.md
-                  - "Read one committed database view": lessons/04-web/learning-sql/12-read-one-committed-database-view.md
-                  - "Refresh a consistent outbox report": lessons/04-web/learning-sql/13-refresh-a-consistent-outbox-report.md
-                  - "Apply an edit to the version you observed": lessons/04-web/learning-sql/14-apply-an-observed-version-edit.md
+# The earlier SQL lesson list is retained here for menu review. The active course is under Courses > Web and databases > Learning SQL.
+#                   - "Read a transaction as one unit of work": lessons/04-web/learning-sql/03-read-a-transaction-as-a-unit.md
+#                   - "Tables, rows and questions": lessons/04-web/learning-sql/01-tables-rows-and-questions.md
+#                   - "Changes and transactions": lessons/04-web/learning-sql/02-changes-and-transactions.md
+#                   - "Create a small course database": lessons/04-web/learning-sql/04-create-a-small-course-database.md
+#                   - "Read, filter and order rows": lessons/04-web/learning-sql/05-read-filter-and-order-rows.md
+#                   - "Connect related rows with joins": lessons/04-web/learning-sql/06-connect-related-rows-with-joins.md
+#                   - "Summarise enrolments with aggregates": lessons/04-web/learning-sql/07-summarise-enrolments-with-aggregates.md
+#                   - "Change records with rollback": lessons/04-web/learning-sql/08-change-records-with-rollback.md
+#                   - "Use savepoints for a local experiment": lessons/04-web/learning-sql/09-use-savepoints-for-a-local-experiment.md
+#                   - "Diagnose a constraint failure": lessons/04-web/learning-sql/10-diagnose-a-constraint-failure.md
+#                   - "Check application rules and structural health": lessons/04-web/learning-sql/11-check-application-rules-and-structural-health.md
+#                   - "Read one committed database view": lessons/04-web/learning-sql/12-read-one-committed-database-view.md
+#                   - "Refresh a consistent outbox report": lessons/04-web/learning-sql/13-refresh-a-consistent-outbox-report.md
+#                   - "Apply an edit to the version you observed": lessons/04-web/learning-sql/14-apply-an-observed-version-edit.md
                   - "Reject an invalid port before starting a server": lessons/05-engineering/building-a-web-server-in-c/08-reject-an-invalid-port-before-launch.md
                   - "Follow a browser request into C": lessons/05-engineering/building-a-web-server-in-c/01-follow-a-request.md
                   - "Connect routes to ordinary C functions": lessons/05-engineering/building-a-web-server-in-c/02-routes-and-handlers.md
@@ -1847,6 +1877,23 @@ nav:
 # |           - "Budget execution and publish results": lessons/05-engineering/building-a-compiler-in-c/16-budget-execution-and-publish-results.md
 
           - "Platforms, circuits and shared C":
+              - "Learning Verilog":
+                  - "Course guide": lessons/03-native-code/learning-verilog/index.md
+                  - "Setup and foundations":
+                      - "Set up Verilog on your computer": lessons/03-native-code/learning-verilog/01-set-up-verilog.md
+                      - "Read signals and buses": lessons/03-native-code/learning-verilog/02-read-signals-and-buses.md
+                      - "Read a module before writing one": lessons/03-native-code/learning-verilog/03-read-a-module-before-writing-one.md
+                  - "A device on a small bus":
+                      - "Run the request gate": lessons/03-native-code/learning-verilog/04-run-the-request-gate.md
+                      - "Decode a device address": lessons/03-native-code/learning-verilog/05-decode-a-device-address.md
+                      - "Store a value at a clock edge": lessons/03-native-code/learning-verilog/06-store-a-value-at-a-clock-edge.md
+                      - "Hold a device response": lessons/03-native-code/learning-verilog/07-hold-a-device-response.md
+                      - "Read a waveform and find a fault": lessons/03-native-code/learning-verilog/08-read-a-waveform-and-find-a-fault.md
+                      - "Review the design before a board": lessons/03-native-code/learning-verilog/09-review-the-design-before-a-board.md
+                  - "Verilog-2005 keyword reference":
+                      - "Verilog keywords for modules and values": lessons/03-native-code/learning-verilog/10-keywords-for-modules-and-values.md
+                      - "Verilog keywords for blocks and tests": lessons/03-native-code/learning-verilog/11-keywords-for-blocks-and-tests.md
+                      - "Verilog keywords for gates and timing": lessons/03-native-code/learning-verilog/12-keywords-for-gates-and-timing.md
               - "Learning HDL and VHDL":
                   - "Course guide": lessons/03-native-code/learning-hdl-vhdl/index.md
                   - "Describe a circuit with signals": lessons/03-native-code/learning-hdl-vhdl/01-signals-bits-and-circuits.md
@@ -1989,6 +2036,15 @@ nav:
 
           - "Learning Rust":
               - "Course guide": lessons/03-native-code/learning-rust/index.md
+              - "Rust foundations":
+                  - "Set up Rust on your computer": lessons/03-native-code/learning-rust/foundations/01-set-up-rust.md
+                  - "How a Rust program runs": lessons/03-native-code/learning-rust/foundations/02-how-a-rust-program-runs.md
+                  - "Review the Rust basics": lessons/03-native-code/learning-rust/foundations/03-review-the-rust-basics.md
+                  - "Read one check from the terminal": lessons/03-native-code/learning-rust/foundations/04-read-one-check-from-the-terminal.md
+                  - "Check the two fields": lessons/03-native-code/learning-rust/foundations/05-check-the-two-fields.md
+                  - "Review several checks": lessons/03-native-code/learning-rust/foundations/06-review-several-checks.md
+                  - "Read a handoff file": lessons/03-native-code/learning-rust/foundations/07-read-a-handoff-file.md
+                  - "Test the handoff rules": lessons/03-native-code/learning-rust/foundations/08-test-the-handoff-rules.md
               - "Values and a first program": lessons/03-native-code/learning-rust/01-values-and-a-first-program.md
               - "Borrow a title": lessons/03-native-code/learning-rust/02-borrow-a-title.md
               - "Represent success and refusal": lessons/03-native-code/learning-rust/03-represent-success-and-refusal.md
@@ -2008,12 +2064,25 @@ nav:
 
           - "Learning Zig":
               - "Course guide": lessons/03-native-code/learning-zig/index.md
+              - "Build a statement import review":
+                  - "Set up Zig on your computer": lessons/03-native-code/learning-zig/foundations/01-set-up-zig.md
+                  - "Read types and functions": lessons/03-native-code/learning-zig/foundations/02-read-types-and-functions.md
+                  - "Plan valid and refused input": lessons/03-native-code/learning-zig/foundations/03-plan-valid-and-refused-input.md
+                  - "Run the first check": lessons/03-native-code/learning-zig/foundations/04-run-the-first-check.md
+                  - "Report progress or an error": lessons/03-native-code/learning-zig/foundations/05-report-progress-or-an-error.md
+                  - "Sum batches with a slice": lessons/03-native-code/learning-zig/foundations/06-sum-batches-with-a-slice.md
+                  - "Copy and release a label": lessons/03-native-code/learning-zig/foundations/07-copy-and-release-a-label.md
+                  - "Build the import review command": lessons/03-native-code/learning-zig/foundations/08-build-the-import-review-command.md
+                  - "Check what crosses the boundary": lessons/03-native-code/learning-zig/foundations/09-check-what-crosses-the-boundary.md
               - "Types and a small check": lessons/03-native-code/learning-zig/01-types-and-a-small-check.md
               - "Return an explicit error": lessons/03-native-code/learning-zig/02-return-an-explicit-error.md
               - "Call the shared C model": lessons/03-native-code/learning-zig/03-call-the-shared-c-model.md
               - "Handle an error and continue": lessons/03-native-code/learning-zig/04-handle-an-error-and-continue.md
               - "Build a mixed-language program": lessons/03-native-code/learning-zig/05-build-a-mixed-language-program.md
               - "Check the interface contract": lessons/03-native-code/learning-zig/06-check-the-interface-contract.md
+              - "Zig 0.15.2 keyword reference":
+                  - "Zig keywords for values and results": lessons/03-native-code/learning-zig/foundations/10-keywords-for-values-and-results.md
+                  - "Zig keywords for native interfaces": lessons/03-native-code/learning-zig/foundations/11-keywords-for-native-interfaces.md
 
           # Continue existing course chapters in the published manuscript reader.
           # These entries use their source identities; no standalone HTML is replaced.
@@ -2639,6 +2708,15 @@ nav:
           - "Programming and command lines":
               - Overview: lessons/02-programming/index.md
               - "4. From an idea to a working program": lessons/02-programming/04-problems-and-algorithms.md
+              - "PowerShell foundations":
+                  - "Set up PowerShell on your computer": lessons/02-programming/learning-powershell/foundations/01-set-up-powershell-on-your-computer.md
+                  - "How PowerShell runs a command": lessons/02-programming/learning-powershell/foundations/02-how-powershell-runs-a-command.md
+                  - "Review the PowerShell basics": lessons/02-programming/learning-powershell/foundations/03-review-the-powershell-basics.md
+                  - "Inspect a build evidence folder": lessons/02-programming/learning-powershell/foundations/04-inspect-a-build-evidence-folder.md
+                  - "Write a build handoff inventory": lessons/02-programming/learning-powershell/foundations/05-write-a-build-handoff-inventory.md
+                  - "Check an external program's exit code": lessons/02-programming/learning-powershell/foundations/06-check-an-external-programs-exit-code.md
+                  - "PowerShell 7.6 keywords for commands and decisions": lessons/02-programming/learning-powershell/foundations/07-powershell-76-keywords-for-decisions.md
+                  - "PowerShell 7.6 declaration and reserved words": lessons/02-programming/learning-powershell/foundations/08-powershell-76-declaration-and-reserved-words.md
               - "5. PowerShell: your first commands and scripts": lessons/02-programming/05-powershell.md
               - "6. Bash: working in a Linux terminal": lessons/02-programming/06-bash.md
               - "7. Python: build a note-taking program": lessons/02-programming/07-python.md
@@ -2844,6 +2922,59 @@ nav:
 # |                   - "Validate stack shape before execution": lessons/05-engineering/building-a-compiler-in-c/15-validate-stack-shape-before-execution.md
 # |                   - "Budget execution and publish results": lessons/05-engineering/building-a-compiler-in-c/16-budget-execution-and-publish-results.md
       - Web and databases:
+          - "Learning SQL":
+              - "Course guide": lessons/04-web/learning-sql/index.md
+              - "Work with a local outbox":
+                  - "Set up SQLite on your computer": lessons/04-web/learning-sql/foundations/01-set-up-sqlite.md
+                  - "How a database answers a query": lessons/04-web/learning-sql/foundations/02-how-a-database-answers-a-query.md
+                  - "Plan a small outbox table": lessons/04-web/learning-sql/foundations/03-plan-an-outbox-table.md
+                  - "Create the practice outbox": lessons/04-web/learning-sql/foundations/04-create-the-practice-outbox.md
+                  - "Find the queued items": lessons/04-web/learning-sql/foundations/05-find-the-queued-items.md
+                  - "Edit one item inside a transaction": lessons/04-web/learning-sql/foundations/06-edit-one-item-inside-a-transaction.md
+                  - "Read a group summary": lessons/04-web/learning-sql/foundations/07-read-a-group-summary.md
+              - "SQLite keyword reference":
+                  - "SQLite keywords from ABORT to CURRENT_TIMESTAMP": lessons/04-web/learning-sql/foundations/08-keywords-abort-to-current-timestamp.md
+                  - "SQLite keywords from DATABASE to IN": lessons/04-web/learning-sql/foundations/09-keywords-database-to-in.md
+                  - "SQLite keywords from INDEX to OFFSET": lessons/04-web/learning-sql/foundations/10-keywords-index-to-offset.md
+                  - "SQLite keywords from ON to REINDEX": lessons/04-web/learning-sql/foundations/11-keywords-on-to-reindex.md
+                  - "SQLite keywords from RELEASE to TABLE": lessons/04-web/learning-sql/foundations/12-keywords-release-to-table.md
+                  - "SQLite keywords from TEMP to WITHOUT": lessons/04-web/learning-sql/foundations/13-keywords-temp-to-without.md
+              - "Earlier SQL lessons":
+                  - "Tables, rows and questions": lessons/04-web/learning-sql/01-tables-rows-and-questions.md
+                  - "Changes and transactions": lessons/04-web/learning-sql/02-changes-and-transactions.md
+                  - "Read a transaction as one unit of work": lessons/04-web/learning-sql/03-read-a-transaction-as-a-unit.md
+                  - "Create a small course database": lessons/04-web/learning-sql/04-create-a-small-course-database.md
+                  - "Read, filter and order rows": lessons/04-web/learning-sql/05-read-filter-and-order-rows.md
+                  - "Connect related rows with joins": lessons/04-web/learning-sql/06-connect-related-rows-with-joins.md
+                  - "Summarise enrolments with aggregates": lessons/04-web/learning-sql/07-summarise-enrolments-with-aggregates.md
+                  - "Change records with rollback": lessons/04-web/learning-sql/08-change-records-with-rollback.md
+                  - "Use savepoints for a local experiment": lessons/04-web/learning-sql/09-use-savepoints-for-a-local-experiment.md
+                  - "Diagnose a constraint failure": lessons/04-web/learning-sql/10-diagnose-a-constraint-failure.md
+                  - "Check application rules and structural health": lessons/04-web/learning-sql/11-check-application-rules-and-structural-health.md
+                  - "Read one committed database view": lessons/04-web/learning-sql/12-read-one-committed-database-view.md
+                  - "Refresh a consistent outbox report": lessons/04-web/learning-sql/13-refresh-a-consistent-outbox-report.md
+                  - "Apply an edit to the version you observed": lessons/04-web/learning-sql/14-apply-an-observed-version-edit.md
+              - "Upgrade an outbox schema":
+                  - "Plan a schema migration": lessons/04-web/learning-sql/15-plan-a-schema-migration.md
+                  - "Prepare and copy a version-one outbox": lessons/04-web/learning-sql/16-prepare-and-copy-a-version-one-outbox.md
+                  - "Apply and verify the outbox upgrade": lessons/04-web/learning-sql/17-apply-and-verify-the-outbox-upgrade.md
+                  - "Rehearse an upgrade failure": lessons/04-web/learning-sql/18-rehearse-an-upgrade-failure.md
+          - "Learning TypeScript":
+              - "Course guide": lessons/04-web/learning-typescript/index.md
+              - "Set up and read the basics":
+                  - "Set up TypeScript on your computer": lessons/04-web/learning-typescript/foundations/01-set-up-typescript.md
+                  - "How TypeScript runs": lessons/04-web/learning-typescript/foundations/02-how-typescript-runs.md
+                  - "Plan the statement check": lessons/04-web/learning-typescript/foundations/03-plan-a-statement-check.md
+              - "Check a statement export":
+                  - "Check one known record": lessons/04-web/learning-typescript/foundations/04-check-one-known-record.md
+                  - "Check a field at runtime": lessons/04-web/learning-typescript/foundations/05-check-a-field-at-runtime.md
+                  - "Check the whole statement": lessons/04-web/learning-typescript/foundations/06-check-the-whole-statement.md
+                  - "Read an export from disk": lessons/04-web/learning-typescript/foundations/07-read-an-export-from-disk.md
+                  - "Try the statement boundary cases": lessons/04-web/learning-typescript/foundations/08-try-statement-boundary-cases.md
+              - "TypeScript keyword reference":
+                  - "Keywords for runtime instructions": lessons/04-web/learning-typescript/foundations/09-keywords-for-runtime-instructions.md
+                  - "Keywords for types and checks": lessons/04-web/learning-typescript/foundations/10-keywords-for-types-and-checks.md
+                  - "Keywords for modules and classes": lessons/04-web/learning-typescript/foundations/11-keywords-for-modules-and-classes.md
           - "Native web and browser adapters":
               - "React and Native Statement Data":
                   - Overview: lessons/04-web/react-native-statements/index.md
@@ -3097,6 +3228,9 @@ nav:
               - "Design scheduled tasks and reports with control totals": lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/09-scheduled-tasks-reports-and-control-totals.md
               - "Connect Kotlin and native code through explicit boundaries": lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/10-kotlin-and-native-integration-boundaries.md
               - "Review and qualify a custom extension": lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/11-review-and-qualify-a-custom-extension.md
+              - "Map a settlement readback": lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/12-map-a-settlement-readback.md
+              - "Run a native settlement review": lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/13-run-a-native-settlement-review.md
+              - "Investigate a settlement break": lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/14-investigate-a-settlement-break.md
 
           - "Introduction to Treasury Management Systems — practical continuation":
               - "Turn a cash forecast into a data contract": lessons/09-treasury-tms-calypso/introduction-to-treasury-management-systems/19-turn-a-cash-forecast-into-a-contract.md
@@ -3124,6 +3258,7 @@ nav:
               - "Check a shorter Windows build path": lessons/05-engineering/automated-testing-with-umicom/16-check-a-shorter-windows-build-path.md
               - "Check available build and temporary space": lessons/05-engineering/automated-testing-with-umicom/17-check-available-build-and-temporary-space.md
               - "Separate a skip from a test that could not start": lessons/05-engineering/automated-testing-with-umicom/18-separate-a-skip-from-a-test-that-could-not-start.md
+              - "Test the same receipt lookup in five languages": lessons/05-engineering/automated-testing-with-umicom/19-test-a-receipt-lookup.md
           - "Software engineering and administration":
               - Overview: lessons/05-engineering/index.md
               - "16. Git: remember and review your changes": lessons/05-engineering/16-git.md
@@ -3666,6 +3801,7 @@ nav:
               - "Claim a temporary name for a boot report": lessons/06-umicom/umicom-os-from-scratch/71-claim-a-temporary-boot-report-name.md
               - "Keep a complete report through replacement": lessons/06-umicom/umicom-os-from-scratch/72-keep-a-complete-report-through-replacement.md
               - "Review an executable before OS packaging": lessons/06-umicom/umicom-os-from-scratch/73-review-an-executable-before-os-packaging.md
+              - "Read the target and host package lists": lessons/06-umicom/umicom-os-from-scratch/74-read-the-target-and-host-package-lists.md
 
           - "Multikernel systems and workload isolation":
               - "Course guide": lessons/06-umicom/multikernel-systems/index.md
@@ -3786,6 +3922,9 @@ nav:
               - "Read an exact EFI and ELF pair": lessons/06-umicom/umicom-kernel-from-scratch/143-read-an-exact-efi-elf-pair.md
               - "Admit a verified optical input": lessons/06-umicom/umicom-kernel-from-scratch/144-admit-a-verified-optical-input.md
               - "Trace an EFI file through a diagnostic ISO": lessons/06-umicom/umicom-kernel-from-scratch/145-trace-efi-through-a-diagnostic-iso.md
+              - "Follow a native function call in the guest": lessons/06-umicom/running-a-cvm-program.md
+              - "Read the live UEFI services": lessons/06-umicom/umicom-kernel-from-scratch/147-read-the-live-uefi-services.md
+              - "Check text through a guest callback": lessons/06-umicom/umicom-kernel-from-scratch/148-check-text-through-a-guest-callback.md
       - Faith and service:
           - "Volume 1 — Islam: Blueprint for Life":
               - Overview: v001_islam_blueprint_for_life/index.md
@@ -4120,6 +4259,7 @@ nav:
               - "Learning Build and Runtime Diagnostics":
                   - "Read each stage of a build": "lessons/06-umicom/framework-studies/builds-and-diagnostics/build-evidence.md"
                   - "Investigate callbacks and window lifetime": "lessons/06-umicom/framework-studies/builds-and-diagnostics/window-lifetime.md"
+                  - "Check an application module checkout": "simple-steps/trouble/check-an-application-module-checkout.md"
               - "Learning Laravel":
                   - "A route and a response": "lessons/04-web/learning-laravel/01-a-route-and-a-response.md"
                   - "A view with data": "lessons/04-web/learning-laravel/02-a-view-with-data.md"

@@ -5,7 +5,7 @@
   "title": "Learning Zig",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 6,
+  "revision": 9,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "zig",
       "path": "content/start/language-introductions/zig.md",
       "kind": "guide",
-      "sha256": "de111ed11936b9378571741e0decec64763a95f1226acc98c056b6b5117f2135"
+      "sha256": "c77f8c3df620d208672e18cc19ba1d53ad3a80f6b02427e2002c90868bf20ac8"
     },
     {
       "id": "resource-07673d65b541940fd7ee225f",
@@ -33,7 +33,153 @@
       "topic": "learning-zig",
       "path": "content/courses/learning-zig/index.html",
       "kind": "guide",
-      "sha256": "0a6b381acbd7659796ecad296ca753a6111e912a347bd82d46c00763f8423a3e"
+      "sha256": "760452d606b3d8e5cb70f0ebeb2822ca6690f18c50225515492d2eb361fa562a"
+    },
+    {
+      "id": "resource-8941266450980b580311be",
+      "title": "Set up Zig on your computer",
+      "topic": "learning-zig",
+      "path": "content/courses/learning-zig/lessons/foundations/01-set-up-zig.html",
+      "kind": "lesson",
+      "sha256": "7adbee39b86d2b9de512d43cf6db923027a5a11aefd396b6c717852e0b132d24"
+    },
+    {
+      "id": "resource-827708086dad1cf18b648d",
+      "title": "Set up Zig on your computer — written edition",
+      "topic": "learning-zig",
+      "path": "content/lessons/03-native-code/learning-zig/foundations/01-set-up-zig.md",
+      "kind": "lesson",
+      "sha256": "b6f5cc0add7c49b30d13c0bcea4dcb5ca136b52ac667063dc36bf53438be7586"
+    },
+    {
+      "id": "resource-99fb6572df0969cbb9cba8",
+      "title": "Read types and functions",
+      "topic": "learning-zig",
+      "path": "content/courses/learning-zig/lessons/foundations/02-read-types-and-functions.html",
+      "kind": "lesson",
+      "sha256": "755062fe89565fe27a4e6f8a3e40ec58f1e502950086e9ff25488333e5c20f5f"
+    },
+    {
+      "id": "resource-de4de5f91818b22c78d3b8",
+      "title": "Read types and functions — written edition",
+      "topic": "learning-zig",
+      "path": "content/lessons/03-native-code/learning-zig/foundations/02-read-types-and-functions.md",
+      "kind": "lesson",
+      "sha256": "6ed5d5f94f2c1fc534a794ebcc1d7b841042e964e34da4027d81fb33e5eeb4d4"
+    },
+    {
+      "id": "resource-c8736e6b4291a23c5980d0",
+      "title": "Plan valid and refused input",
+      "topic": "learning-zig",
+      "path": "content/courses/learning-zig/lessons/foundations/03-plan-valid-and-refused-input.html",
+      "kind": "lesson",
+      "sha256": "aface7c02ff94df8f05fef5b6088e8bb40ac2874c62460a6125aad8efec665d1"
+    },
+    {
+      "id": "resource-4afb42df7000fdbf15890f",
+      "title": "Plan valid and refused input — written edition",
+      "topic": "learning-zig",
+      "path": "content/lessons/03-native-code/learning-zig/foundations/03-plan-valid-and-refused-input.md",
+      "kind": "lesson",
+      "sha256": "ca93695c074129d11a5566afe560d5ab8229cc987617fd69f31321a369a8230b"
+    },
+    {
+      "id": "resource-85b65640d38e134d109210",
+      "title": "Run the first check",
+      "topic": "learning-zig",
+      "path": "content/courses/learning-zig/lessons/foundations/04-run-the-first-check.html",
+      "kind": "lesson",
+      "sha256": "2a08941bd1693032cc109de63de5510ad1dbe93e0a028c9b7012b0562d44a6d6"
+    },
+    {
+      "id": "resource-92ed905ef30ff429456893",
+      "title": "Run the first check — written edition",
+      "topic": "learning-zig",
+      "path": "content/lessons/03-native-code/learning-zig/foundations/04-run-the-first-check.md",
+      "kind": "lesson",
+      "sha256": "090a572bfbdb4a3338c498f3d9512c871c7aba8136fad0cdbe917476d4ac307c"
+    },
+    {
+      "id": "resource-25170e6460e22824a83400",
+      "title": "Report progress or an error",
+      "topic": "learning-zig",
+      "path": "content/courses/learning-zig/lessons/foundations/05-report-progress-or-an-error.html",
+      "kind": "lesson",
+      "sha256": "0bb223027f9f33ec43488d6ddfdf10848e2ad19c26ef505d03bd7e70635e4153"
+    },
+    {
+      "id": "resource-40b45ea93ef072429fb920",
+      "title": "Report progress or an error — written edition",
+      "topic": "learning-zig",
+      "path": "content/lessons/03-native-code/learning-zig/foundations/05-report-progress-or-an-error.md",
+      "kind": "lesson",
+      "sha256": "cb510bd3d57cfa650dc900383fdc65a7616521776bd5292268e6e3827838826d"
+    },
+    {
+      "id": "resource-f3d8f8a4c79ef2214886b4",
+      "title": "Sum batches with a slice",
+      "topic": "learning-zig",
+      "path": "content/courses/learning-zig/lessons/foundations/06-sum-batches-with-a-slice.html",
+      "kind": "lesson",
+      "sha256": "bfb47ffe15bfad8cb95f7b94e4de113dbe6be9a4222beb6532c5a97e78b7f6da"
+    },
+    {
+      "id": "resource-c455835df5e5100a43dc5f",
+      "title": "Sum batches with a slice — written edition",
+      "topic": "learning-zig",
+      "path": "content/lessons/03-native-code/learning-zig/foundations/06-sum-batches-with-a-slice.md",
+      "kind": "lesson",
+      "sha256": "ce1d35b5b359a6ac72bc56c28d7c363d4a2ec822b6754272c1429d0554dbd9d0"
+    },
+    {
+      "id": "resource-15f6026cae7098801a6bf7",
+      "title": "Copy and release a label",
+      "topic": "learning-zig",
+      "path": "content/courses/learning-zig/lessons/foundations/07-copy-and-release-a-label.html",
+      "kind": "lesson",
+      "sha256": "a1a5c687c99a20564282b57cc7122bd049c58619a6845e555d2370d7b746b572"
+    },
+    {
+      "id": "resource-9e81932446623f6aec51b9",
+      "title": "Copy and release a label — written edition",
+      "topic": "learning-zig",
+      "path": "content/lessons/03-native-code/learning-zig/foundations/07-copy-and-release-a-label.md",
+      "kind": "lesson",
+      "sha256": "d3ffd2a0cb8236d98f1c578bc1684d01719d976bfc5b866955d6dd1fcccec0bc"
+    },
+    {
+      "id": "resource-7d3e9263c803f7dc58379d",
+      "title": "Build the import review command",
+      "topic": "learning-zig",
+      "path": "content/courses/learning-zig/lessons/foundations/08-build-the-import-review-command.html",
+      "kind": "lesson",
+      "sha256": "f28677f64a5467a1f2b5bcdaf682d6ced958dbff463bb170c69d4c8ca066b833",
+      "example": "zig-import-review-project"
+    },
+    {
+      "id": "resource-d6e71c6f0f36e1b78ece76",
+      "title": "Build the import review command — written edition",
+      "topic": "learning-zig",
+      "path": "content/lessons/03-native-code/learning-zig/foundations/08-build-the-import-review-command.md",
+      "kind": "lesson",
+      "sha256": "2d59edbe0b778bb5a5275cd0930d95fc6cff7787030005906e87333569a2bb6d",
+      "example": "zig-import-review-project"
+    },
+    {
+      "id": "resource-b3353d78bd7f6bfa9a7b40",
+      "title": "Check what crosses the boundary",
+      "topic": "learning-zig",
+      "path": "content/courses/learning-zig/lessons/foundations/09-check-what-crosses-the-boundary.html",
+      "kind": "lesson",
+      "sha256": "481a047bb3eecab814bc91d148e3e106b298bc05797c9ec278bc564ffa38a676"
+    },
+    {
+      "id": "resource-ae871c0a949c46107f8b6b",
+      "title": "Check what crosses the boundary — written edition",
+      "topic": "learning-zig",
+      "path": "content/lessons/03-native-code/learning-zig/foundations/09-check-what-crosses-the-boundary.md",
+      "kind": "lesson",
+      "sha256": "2eed7e01d712992191384e0b6bc91984bd5c1015678d318231c4bbbbfaf93e7e"
     },
     {
       "id": "resource-126435ea0dbb6d7a921e2451",
@@ -41,7 +187,7 @@
       "topic": "learning-zig",
       "path": "content/courses/learning-zig/lessons/01-types-and-a-small-check.html",
       "kind": "lesson",
-      "sha256": "76fd85e3494d70bcf18658cb50a0b138d2fdb9642f4a9d8f12f835bf84c7dcf8"
+      "sha256": "d8e2e3849f0b8cf304f1912672e02eb664ea2c066aee84457ec0127a8e55a282"
     },
     {
       "id": "resource-ba8460fd14b2d05806383842",
@@ -49,7 +195,7 @@
       "topic": "learning-zig",
       "path": "content/lessons/03-native-code/learning-zig/01-types-and-a-small-check.md",
       "kind": "lesson",
-      "sha256": "9d49f426f02895519e308b19fc24d3b22e785666fe2c209cb825ca59f42220fd"
+      "sha256": "7d1b0bb84804dbbd4af891c8316af665ba3d5f2e849b502bb5b94ef432d31d62"
     },
     {
       "id": "resource-e94f9e3ae76672a8bc6f4b59",
@@ -121,7 +267,7 @@
       "topic": "learning-zig",
       "path": "content/courses/learning-zig/lessons/06-check-the-interface-contract.html",
       "kind": "lesson",
-      "sha256": "9483a90e473f09c8effdf57334732641bfde9cab801c2297a1dbc1d4cdf290bc"
+      "sha256": "8d28f5db585c3e911736254e9fc504de8d68ec01c248b3bd6659035a1d20bd56"
     },
     {
       "id": "resource-34e1960b5264fa5458732279",
@@ -129,7 +275,7 @@
       "topic": "learning-zig",
       "path": "content/lessons/03-native-code/learning-zig/06-check-the-interface-contract.md",
       "kind": "lesson",
-      "sha256": "fb9c0a99261db7212a54d14b6171940e00bba6fdaf9a2f9c6bb8d83de09030a6"
+      "sha256": "ee21ddd788f4c32fceb53f1b2d3f4eb8fe4b138f86848488632cb77fc6740dde"
     },
     {
       "id": "resource-7955d00a138e3349f90a301c",
@@ -138,6 +284,110 @@
       "path": "content/simple-steps/practice/learning-zig.md",
       "kind": "guide",
       "sha256": "c0ccc96161cabb8d7d7790601ab0dc37f72d9a7ae9d4a911c211f86fe28fd14a"
+    },
+    {
+      "id": "resource-db155ed12c83495c673356",
+      "title": "Zig keywords for values and results",
+      "topic": "learning-zig",
+      "path": "content/courses/learning-zig/lessons/foundations/10-keywords-for-values-and-results.html",
+      "kind": "lesson",
+      "sha256": "a48168793ddd5647a6d0be0d3fe9dfd6d85b6f553fd0316a899cbe27ba63b868"
+    },
+    {
+      "id": "resource-80e94997bb33646867be80",
+      "title": "Zig keywords for values and results — written edition",
+      "topic": "learning-zig",
+      "path": "content/lessons/03-native-code/learning-zig/foundations/10-keywords-for-values-and-results.md",
+      "kind": "lesson",
+      "sha256": "d4673095a18cf6fa5124f5715b9e8046f70d06cf5a6bb2c90331095201ded66a"
+    },
+    {
+      "id": "resource-2882f52d728a411ccb020d",
+      "title": "Zig keywords for native interfaces",
+      "topic": "learning-zig",
+      "path": "content/courses/learning-zig/lessons/foundations/11-keywords-for-native-interfaces.html",
+      "kind": "lesson",
+      "sha256": "826f852006f90722fa8bbebe41529c05070d73a99f59102b66675bd31dc8e56d"
+    },
+    {
+      "id": "resource-e1579bc61737c689addac7",
+      "title": "Zig keywords for native interfaces — written edition",
+      "topic": "learning-zig",
+      "path": "content/lessons/03-native-code/learning-zig/foundations/11-keywords-for-native-interfaces.md",
+      "kind": "lesson",
+      "sha256": "0ade0af1e657a08b1119b3d05f19b56508f2aa8c92e73591e8a139864214b74c"
+    },
+    {
+      "id": "resource-43282ce9c986c6212dd9a8",
+      "title": "Run a first Zig check against a known statement-import count.",
+      "topic": "learning-zig",
+      "path": "content/labs/languages/zig-import-review/first_check.zig",
+      "kind": "example",
+      "sha256": "e8878c779998ffaff500797a551aa8a097e476e63308af6d4a4ff05373ebf74e"
+    },
+    {
+      "id": "resource-fc621407c7cfd947bcd444",
+      "title": "Reject an impossible row count before constructing a progress result.",
+      "topic": "learning-zig",
+      "path": "content/labs/languages/zig-import-review/import_progress.zig",
+      "kind": "example",
+      "sha256": "4d47dc84cfd87a8f2f7dfa8f2a8cf38095da2aa1668f598d1663ca5a6fc0b363"
+    },
+    {
+      "id": "resource-3017d179c975c24fb7f060",
+      "title": "Sum several statement batches without wrapping a count.",
+      "topic": "learning-zig",
+      "path": "content/labs/languages/zig-import-review/batch_totals.zig",
+      "kind": "example",
+      "sha256": "98816e050710acb9df939679e88de6ea371e7ff99e0905f577f8f446c8189f36"
+    },
+    {
+      "id": "resource-f25bca4aa08d5b99819699",
+      "title": "Own two source-label copies and release a partial result on failure.",
+      "topic": "learning-zig",
+      "path": "content/labs/languages/zig-import-review/source_label.zig",
+      "kind": "example",
+      "sha256": "7178af5bac206a84d11d6700a5c4ddb8911140443a4526022e84b94405c14889"
+    },
+    {
+      "id": "resource-b7ef1e93daa7576b609657",
+      "title": "Read two decimal arguments and report a validated statement-import result.",
+      "topic": "learning-zig",
+      "path": "content/labs/languages/zig-import-review/import_review.zig",
+      "kind": "example",
+      "sha256": "16e7685fa9edafce11da3c3683561d7587055c4c88a5e1a0696f650b13d0925b"
+    },
+    {
+      "id": "resource-3909e8bf08689dbd45c753",
+      "title": "Show where a statement review validates input and reports a result.",
+      "topic": "learning-zig",
+      "path": "content/labs/languages/zig-import-review/review-flow.svg",
+      "kind": "image",
+      "sha256": "33a07c7195ee241c34392453dc128d1d8d6e7822bf0a2c00035607c0ae6208ac"
+    },
+    {
+      "id": "resource-4f12003f3cefbf4b77f545",
+      "title": "Show a successful import review and the message for a count above the target.",
+      "topic": "learning-zig",
+      "path": "content/labs/languages/zig-import-review/review-terminal.svg",
+      "kind": "image",
+      "sha256": "5eb64bdcd06d228896b6483cac04ff4ee7ef67fb518fa7e5028915a201098b64"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058cc",
+      "title": "Find PowerShell in Windows Start",
+      "topic": "learning-zig",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "zig-import-review-project",
+      "title": "Statement import review practice project",
+      "topic": "learning-zig",
+      "path": "content/labs/languages/zig-import-review/import-review.umicom-practice.json",
+      "kind": "example",
+      "sha256": "818185453e591f66f41fc5b16021682623d80600319fcafd996b882b1f2b9bd7"
     }
   ]
 }

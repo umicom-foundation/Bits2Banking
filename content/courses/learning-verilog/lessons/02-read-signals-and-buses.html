@@ -1,0 +1,53 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-verilog/lessons/02-read-signals-and-buses.html
+
+PURPOSE:
+Explain binary and four-state simulation values before introducing Verilog syntax.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read signals and buses | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read signals and buses</h1>
+<p>A bit has two known values, 0 and 1. A circuit uses signals to carry those values between its parts. A <strong>bus</strong> groups several bits. Two address bits give four possible addresses, from 00 to 11. Eight data bits carry a byte.</p>
+<p><img alt="Two address bits enter the decoder while eight data bits leave it" src="../../../labs/hardware/verilog-device/address-and-data.svg"></p>
+<h2 id="read-the-signal-names">Read the signal names</h2>
+<table><thead><tr><th scope="col">Signal</th><th scope="col">Width</th><th scope="col">What it carries</th></tr></thead><tbody>
+<tr><th scope="row">address</th><td>2 bits</td><td>Which device value the caller wants</td></tr>
+<tr><th scope="row">status</th><td>8 bits</td><td>The current device status</td></tr>
+<tr><th scope="row">read_data</th><td>8 bits</td><td>The byte selected by the decoder</td></tr>
+<tr><th scope="row">mapped</th><td>1 bit</td><td>Whether the address selects a known entry</td></tr>
+</tbody></table>
+<p>The diagram has separate arrows for address and data. An address chooses a location. The byte read from that location can be a different number.</p>
+<h2 id="read-all-four-simulation-values">Read all four simulation values</h2>
+<ul>
+<li>
+<p><strong>0</strong> and <strong>1</strong> are known logic values.</p>
+</li>
+<li>
+<p><strong>X</strong> means the simulator cannot determine a known value. An uninitialised storage element can start at X.</p>
+</li>
+<li>
+<p><strong>Z</strong> means high impedance. An output set to Z does not actively drive the wire. Another output might still drive the shared wire.</p>
+</li>
+</ul>
+<p>These are simulator states. X does not tell you which voltage a real pin would have.</p>
+<h2 id="try-it-on-paper">Try it on paper</h2>
+<p>Address 00 selects the status byte. Address 01 selects the device ID. If the status byte is binary 0011 1100, the data at address 00 is hexadecimal 3C. Write the outputs for address 01 if the device ID is A5. The result is data A5 with mapped equal to 1.</p>
+<p>A bus has a width and a purpose. Keep both in view when reading a circuit diagram.</p>
+<nav aria-label="Lesson navigation"><a href="../index.html">Course guide</a> · <a rel="prev" href="01-set-up-verilog.html">Previous lesson</a> · <a rel="next" href="03-read-a-module-before-writing-one.html">Next lesson</a> · <a href="01-set-up-verilog.html">Tool setup</a></nav>
+</article></main></body></html>

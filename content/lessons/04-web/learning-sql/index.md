@@ -6,6 +6,31 @@ SQL is a language for working with relational databases. A **database engine** r
 
 [Read the introduction to SQL](../../../start/language-introductions/sql.md)
 
+## Work with a local outbox
+
+Install SQLite and practise reading and changing a small in-memory database.
+
+1. [Set up SQLite on your computer](foundations/01-set-up-sqlite.md)
+2. [How a database answers a query](foundations/02-how-a-database-answers-a-query.md)
+3. [Plan a small outbox table](foundations/03-plan-an-outbox-table.md)
+4. [Create the practice outbox](foundations/04-create-the-practice-outbox.md)
+5. [Find the queued items](foundations/05-find-the-queued-items.md)
+6. [Edit one item inside a transaction](foundations/06-edit-one-item-inside-a-transaction.md)
+7. [Read a group summary](foundations/07-read-a-group-summary.md)
+
+## SQLite keyword reference
+
+Look up the terms used by SQLite’s grammar.
+
+1. [SQLite keywords from ABORT to CURRENT_TIMESTAMP](foundations/08-keywords-abort-to-current-timestamp.md)
+2. [SQLite keywords from DATABASE to IN](foundations/09-keywords-database-to-in.md)
+3. [SQLite keywords from INDEX to OFFSET](foundations/10-keywords-index-to-offset.md)
+4. [SQLite keywords from ON to REINDEX](foundations/11-keywords-on-to-reindex.md)
+5. [SQLite keywords from RELEASE to TABLE](foundations/12-keywords-release-to-table.md)
+6. [SQLite keywords from TEMP to WITHOUT](foundations/13-keywords-temp-to-without.md)
+
+## Continue with the earlier SQL lessons
+
 
 Start with the first module and follow its lessons in order. Later project modules build on the earlier ideas. Each exercise identifies the source files, setup, expected result and recovery steps; keep your practice work in a separate folder.
 
@@ -43,6 +68,15 @@ Follow a saved report across a separate SQLite write, then test visibility after
 1. [Refresh a consistent outbox report](13-refresh-a-consistent-outbox-report.md)
 1. [Apply an edit to the version you observed](14-apply-an-observed-version-edit.md)
 
+## Upgrade an outbox schema
+
+Copy a practice database, apply a versioned change and check the result after both a commit and a failure.
+
+1. [Plan a schema migration](15-plan-a-schema-migration.md)
+2. [Prepare and copy a version-one outbox](16-prepare-and-copy-a-version-one-outbox.md)
+3. [Apply and verify the outbox upgrade](17-apply-and-verify-the-outbox-upgrade.md)
+4. [Rehearse an upgrade failure](18-rehearse-an-upgrade-failure.md)
+
 <!-- The module guide above owns the reading order. Earlier explanations and reference links remain available for readers following existing material. -->
 
 <details markdown="1">
@@ -66,7 +100,11 @@ Understand files and a table of rows and columns. No programming language is req
 
 ## Course outline: later topics
 
+<!-- The earlier outline is retained. The course now teaches these topics in its reading modules.
 Keys and relationships; joins; parameter binding; transactions and migrations.
+-->
+
+Next, compare the recovery rules and migration tools of another database engine.
 
 Read one topic at a time. The list above links to available lessons; the outline describes further study. Each practical lesson gives its own tool requirements.
 

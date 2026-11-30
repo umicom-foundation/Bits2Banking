@@ -24,4 +24,6 @@ MIT
 
 **Check your result.** The first run prints `42 GBP`. The second reports `Trade not found`.
 
+After the SDK chapters, [map a settlement readback](../../lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/12-map-a-settlement-readback.md). The local C23 exercise compares the two legs of a fictional FX forward.
+
 [Continue in the full course](../../courses/introduction-to-calypso-api-development/index.html) · [All course guides](index.md)

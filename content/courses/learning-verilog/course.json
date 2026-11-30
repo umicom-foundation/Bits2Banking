@@ -1,0 +1,122 @@
+{
+  "schema": "umicom.learning.course",
+  "version": 1,
+  "title": "Learning Verilog",
+  "status": "practical-lessons-authored",
+  "requiresAccount": false,
+  "requiresInstallation": false,
+  "practicalRequirements": "Reading and paper exercises need no installation. The local labs use Icarus Verilog with Verilog-2005 support.",
+  "lessons": [
+    {
+      "path": "lessons/01-set-up-verilog.html",
+      "title": "Set up Verilog on your computer",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/01-set-up-verilog.md"
+    },
+    {
+      "path": "lessons/02-read-signals-and-buses.html",
+      "title": "Read signals and buses",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/02-read-signals-and-buses.md"
+    },
+    {
+      "path": "lessons/03-read-a-module-before-writing-one.html",
+      "title": "Read a module before writing one",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/03-read-a-module-before-writing-one.md"
+    },
+    {
+      "path": "lessons/04-run-the-request-gate.html",
+      "title": "Run the request gate",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/04-run-the-request-gate.md",
+      "source": "content/labs/hardware/verilog-device/request_gate.v",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/05-decode-a-device-address.html",
+      "title": "Decode a device address",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/05-decode-a-device-address.md",
+      "source": "content/labs/hardware/verilog-device/device_read.v",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/06-store-a-value-at-a-clock-edge.html",
+      "title": "Store a value at a clock edge",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/06-store-a-value-at-a-clock-edge.md",
+      "source": "content/labs/hardware/verilog-device/device_register.v",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/07-hold-a-device-response.html",
+      "title": "Hold a device response",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/07-hold-a-device-response.md",
+      "source": "content/labs/hardware/verilog-device/device_response.v",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/08-read-a-waveform-and-find-a-fault.html",
+      "title": "Read a waveform and find a fault",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/08-read-a-waveform-and-find-a-fault.md",
+      "source": "content/labs/hardware/verilog-device/device_response_tb.v",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/09-review-the-design-before-a-board.html",
+      "title": "Review the design before a board",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/09-review-the-design-before-a-board.md",
+      "source": "content/labs/hardware/verilog-device/device_response.v",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/10-keywords-for-modules-and-values.html",
+      "title": "Verilog keywords for modules and values",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/10-keywords-for-modules-and-values.md"
+    },
+    {
+      "path": "lessons/11-keywords-for-blocks-and-tests.html",
+      "title": "Verilog keywords for blocks and tests",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/11-keywords-for-blocks-and-tests.md"
+    },
+    {
+      "path": "lessons/12-keywords-for-gates-and-timing.html",
+      "title": "Verilog keywords for gates and timing",
+      "manuscript": "../../lessons/03-native-code/learning-verilog/12-keywords-for-gates-and-timing.md"
+    }
+  ],
+  "modules": [
+    {
+      "id": "fundamentals",
+      "title": "Setup and foundations",
+      "lessons": [
+        "lessons/01-set-up-verilog.html",
+        "lessons/02-read-signals-and-buses.html",
+        "lessons/03-read-a-module-before-writing-one.html"
+      ]
+    },
+    {
+      "id": "labs",
+      "title": "A device on a small bus",
+      "lessons": [
+        "lessons/04-run-the-request-gate.html",
+        "lessons/05-decode-a-device-address.html",
+        "lessons/06-store-a-value-at-a-clock-edge.html",
+        "lessons/07-hold-a-device-response.html",
+        "lessons/08-read-a-waveform-and-find-a-fault.html",
+        "lessons/09-review-the-design-before-a-board.html"
+      ]
+    },
+    {
+      "id": "reference",
+      "title": "Verilog-2005 keyword reference",
+      "lessons": [
+        "lessons/10-keywords-for-modules-and-values.html",
+        "lessons/11-keywords-for-blocks-and-tests.html",
+        "lessons/12-keywords-for-gates-and-timing.html"
+      ]
+    }
+  ],
+  "claims": {
+    "fullCourseComplete": false,
+    "hardwareQualified": false
+  },
+  "courseSeriesTitle": "Learning Verilog",
+  "seriesPrerequisites": "Know how to open a folder. Lessons 1 to 3 teach setup, signals and module structure.",
+  "nextTopics": "Connect a peripheral to a processor model and qualify synthesis and clock timing for a target board."
+}

@@ -1,5 +1,6 @@
 # Values and a first program
 
+If you are opening Learning Rust for the first time, begin with [Set up Rust on your computer](foundations/01-set-up-rust.md).
 [Course contents](index.md) · [Next: Borrow a title](02-borrow-a-title.md)
 
 ## Begin with a small calculation

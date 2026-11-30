@@ -1,0 +1,54 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-verilog/lessons/04-run-the-request-gate.html
+
+PURPOSE:
+Compile a device-select gate and check it against the four binary input pairs.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run the request gate | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Run the request gate</h1>
+<p>Devices can share a bus. A request should reach this device only when the address decoder selects it and the caller asks to read. The gate combines those conditions.</p>
+<table><thead><tr><th scope="col">Selected</th><th scope="col">Read request</th><th scope="col">Accepted</th></tr></thead><tbody>
+<tr><th scope="row">0</th><td>0</td><td>0</td></tr>
+<tr><th scope="row">0</th><td>1</td><td>0</td></tr>
+<tr><th scope="row">1</th><td>0</td><td>0</td></tr>
+<tr><th scope="row">1</th><td>1</td><td>1</td></tr>
+</tbody></table>
+<h2 id="open-the-source-files">Open the source files</h2>
+<p>Save <a href="../../../labs/hardware/verilog-device/request_gate.v">request_gate.v</a> and <a href="../../../labs/hardware/verilog-device/request_gate_tb.v">request_gate_tb.v</a> in your practice folder. Open both files in your editor. The first describes the circuit. The second contains the inputs and expected results.</p>
+<pre><code class="language-verilog">module request_gate (
+    input wire selected,
+    input wire read_request,
+    output wire accepted
+);
+    // Two independent conditions must hold at the same time.
+    assign accepted = selected &amp; read_request;
+endmodule</code></pre>
+<p>The continuous assignment <code>assign accepted = selected &amp; read_request;</code> describes a signal that follows its inputs. It has no clock. In the testbench, a <code>for</code> loop visits the four known pairs. The test uses <code>!==</code> so an unexpected X cannot slip past the comparison.</p>
+<h2 id="compile-and-run">Compile and run</h2>
+<p>From your practice folder in PowerShell or Bash, check that <code>iverilog -V</code> and <code>vvp -V</code> work. Then enter the first command. Run the second only after compilation succeeds.</p>
+<pre><code class="language-text">iverilog -g2005 -Wall -s request_gate_tb -o request_gate.vvp request_gate.v request_gate_tb.v
+vvp request_gate.vvp</code></pre>
+<p><img alt="Terminal mock-up showing the two commands and the PASS request gate result" src="../../../labs/hardware/verilog-device/first-simulation.svg"></p>
+<p>The <code>-g2005</code> option selects Verilog-2005. The <code>-s</code> option names the testbench as the top module. The file after <code>-o</code> is the simulation output. On success the simulator prints <code>PASS request gate</code>.</p>
+<p>If you see a missing file error, list the practice folder and check for <code>.v.txt</code>. If the module name is missing, compare the name after <code>-s</code> with the testbench’s declaration. A failing check prints the row and returns a nonzero status.</p>
+<h2 id="make-one-deliberate-mistake">Make one deliberate mistake</h2>
+<p>In a practice copy, change the gate’s <code>&amp;</code> to <code>|</code>. Compile again and run the new output. Row 1, with request 1 and selected 0, should fail. Restore the original operator and rerun both commands. The truth table gives you a way to tell whether the implementation matches the rule.</p>
+<nav aria-label="Lesson navigation"><a href="../index.html">Course guide</a> · <a rel="prev" href="03-read-a-module-before-writing-one.html">Previous lesson</a> · <a rel="next" href="05-decode-a-device-address.html">Next lesson</a> · <a href="01-set-up-verilog.html">Tool setup</a></nav>
+</article></main></body></html>

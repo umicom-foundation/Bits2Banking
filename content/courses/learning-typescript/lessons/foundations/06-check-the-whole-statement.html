@@ -1,0 +1,75 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-typescript/lessons/foundations/06-check-the-whole-statement.html
+
+PURPOSE:
+Decode JSON, reject repeated IDs and publish only a fully checked list.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check the whole statement | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check the whole statement</h1>
+<p>An exported statement arrives as text. JSON gives that text a structure, but a valid JSON document can still contain the wrong values. Check the text and the contents before reporting any record.</p>
+<p>Create <code>src/statement.ts</code>.</p>
+<pre><code class="language-typescript">import { isEntry, type Entry } from &quot;./entry&quot;;
+
+export type StatementResult =
+  | { ok: true; entries: Entry[] }
+  | { ok: false; reason: string };
+
+export function parseStatement(text: string): StatementResult {
+  let input: unknown;
+  try {
+    input = JSON.parse(text);
+  } catch {
+    return { ok: false, reason: &quot;The file is not valid JSON.&quot; };
+  }
+
+  if (!Array.isArray(input)) {
+    return { ok: false, reason: &quot;Expected a list of statement entries.&quot; };
+  }
+
+  const values: readonly unknown[] = input;
+  const seen = new Set&lt;number&gt;();
+  const entries: Entry[] = [];
+
+  for (const [index, value] of values.entries()) {
+    if (!isEntry(value)) {
+      return { ok: false, reason: &quot;Entry &quot; + (index + 1) + &quot; has invalid fields.&quot; };
+    }
+
+    if (seen.has(value.id)) {
+      return { ok: false, reason: &quot;Entry &quot; + (index + 1) + &quot; repeats ID &quot; + value.id + &quot;.&quot; };
+    }
+
+    seen.add(value.id);
+    entries.push(value);
+  }
+
+  return { ok: true, entries };
+}</code></pre>
+<p><code>try</code> and <code>catch</code> handle text that the JSON parser cannot read. A <code>Set</code> remembers each ID the loop has already accepted. The position in the list starts at zero, so add one when reporting where a problem occurred.</p>
+<p>The two results share an <code>ok</code> field. Check it before looking for entries or a reason. A successful empty list produces no entries. An error returns a reason before the function can produce a list. The caller can then keep old results on screen until it receives a complete new review.</p>
+<h2 id="predict-a-repeated-entry">Predict a repeated entry</h2>
+<p>What if the first two rows have ID 4, then ID 8, and the third has ID 4 again?</p>
+<details>
+<summary>Check your answer</summary>
+<p>The third entry repeats ID 4. The function returns the message for entry 3 and gives the caller no accepted list.</p>
+</details>
+<p><a href="05-check-a-field-at-runtime.html">Previous · Check a field at runtime</a> · <a href="07-read-an-export-from-disk.html">Next · Read an export from disk</a></p>
+</article></main></body></html>

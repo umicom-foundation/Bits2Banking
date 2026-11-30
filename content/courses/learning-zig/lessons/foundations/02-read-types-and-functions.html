@@ -1,0 +1,41 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-zig/lessons/foundations/02-read-types-and-functions.html
+
+PURPOSE:
+Explain Zig’s compilation model and basic building blocks before writing a program.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read types and functions | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Read types and functions</h1>
+<p>A program starts out as source text. A compiler checks that text and can produce machine code for a <strong>target</strong>, such as Windows on x64 or Linux on Arm. An interpreted workflow runs source or an intermediate form through another program. Zig is normally compiled ahead of time. Its test command compiles test code and then runs the tests.</p>
+<h2 id="read-a-zig-program-in-pieces">Read a Zig program in pieces</h2>
+<p>A <strong>value</strong> is a piece of data. A <strong>type</strong> describes the values a name can hold and what operations make sense on them. A 32-bit unsigned integer holds whole numbers from zero through 4,294,967,295. It is a useful type for a small statement import’s row count, as long as the program checks that the count fits.</p>
+<p>A <strong>constant binding</strong> names a value that is not reassigned. A <strong>variable binding</strong> can change as the program runs. For an import, the planned row count can stay fixed while the running count changes.</p>
+<p>A <strong>function</strong> collects a task behind a name. Its parameters say what it receives. Its return type says what it gives back. A <strong>structure</strong> puts related values together, such as the completed count, remaining count and status.</p>
+<h2 id="compare-the-ways-code-is-organised">Compare the ways code is organised</h2>
+<p>A procedural program uses functions and ordered steps. An object-oriented language may organise behaviour around objects and classes. Functional code often expresses a result as a transformation of input values. Zig uses functions and typed data, supports methods on structures and has no class inheritance. A Zig function can calculate a result from inputs without changing outside state.</p>
+<h2 id="read-the-import-example-on-paper">Read the import example on paper</h2>
+<p>Suppose the import should process 10 rows and has processed 7. Pick a type for each of these details.</p>
+<table><thead><tr><th scope="col">Detail</th><th scope="col">Kind of value</th></tr></thead><tbody>
+<tr><th scope="row">Planned and processed rows</th><td>Unsigned whole-number counts</td></tr>
+<tr><th scope="row">Name of the import source</th><td>Text as a sequence of bytes</td></tr>
+<tr><th scope="row">Has the import reached its target?</th><td>A true or false condition</td></tr>
+</tbody></table>
+<p>A target compiled for a different operating system or CPU may need a different host or emulator to run it. In this course you start by compiling and running on the same computer.</p>
+<nav aria-label="Lesson navigation"><a href="../../index.html">Course contents</a> · <a rel="prev" href="01-set-up-zig.html">Previous lesson</a> · <a rel="next" href="03-plan-valid-and-refused-input.html">Next lesson</a> · <a href="01-set-up-zig.html">Tool setup</a></nav>
+</article></main></body></html>

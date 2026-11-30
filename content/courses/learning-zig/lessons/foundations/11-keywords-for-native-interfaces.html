@@ -1,0 +1,79 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-zig/lessons/foundations/11-keywords-for-native-interfaces.html
+
+PURPOSE:
+Reference native layout, C interfaces, and reserved historical coroutine words.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zig keywords for native interfaces | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Zig keywords for native interfaces</h1>
+<p>Use these fragments to recognise the keyword in context. The course exercises contain the complete files you can run.</p>
+<h2 id="extern-export-callconv"><code>extern</code>, <code>export</code>, <code>callconv</code></h2>
+<p>Declare a symbol supplied by another object or make a definition available outside Zig. Use the declared calling convention on both sides.</p>
+<pre><code class="language-zig">extern fn adapter_open() callconv(.c) c_int;
+export fn review_version() callconv(.c) c_uint {
+    return 1;
+}</code></pre>
+<h2 id="opaque"><code>opaque</code></h2>
+<p>Name a type whose layout is hidden. Pass a pointer rather than reading its fields in Zig.</p>
+<pre><code class="language-zig">const Device = opaque {};
+extern fn device_status(device: *Device) c_int;</code></pre>
+<h2 id="packed"><code>packed</code></h2>
+<p>Specify exact packed field positions in the backing integer. This example uses all eight bits.</p>
+<pre><code class="language-zig">const ImportFlags = packed struct(u8) {
+    complete: bool,
+    reserved: u7,
+};</code></pre>
+<h2 id="align"><code>align</code></h2>
+<p>Request an alignment for a declaration or describe a pointer alignment. The compiler can check alignment assumptions.</p>
+<pre><code class="language-zig">var scratch: [32]u8 align(16) = undefined;</code></pre>
+<h2 id="allowzero"><code>allowzero</code></h2>
+<p>Permit a pointer value whose numeric address is zero. It does not make dereferencing that address valid.</p>
+<pre><code class="language-zig">const DevicePointer = *allowzero u8;</code></pre>
+<h2 id="addrspace"><code>addrspace</code></h2>
+<p>Annotate a pointer’s target-specific address space. The generic space is the normal one on common hosts.</p>
+<pre><code class="language-zig">const NativePointer = *addrspace(.generic) const u8;</code></pre>
+<h2 id="noalias"><code>noalias</code></h2>
+<p>Declare a non-aliasing contract for a pointer parameter. The caller must obey the contract when supplying pointers.</p>
+<pre><code class="language-zig">fn copyByte(noalias destination: *u8, noalias source: *const u8) void {
+    destination.* = source.*;
+}</code></pre>
+<h2 id="volatile"><code>volatile</code></h2>
+<p>Require the load to be observable through this pointer. Use ordinary synchronization for cross-thread coordination.</p>
+<pre><code class="language-zig">fn readStatus(register: *volatile const u32) u32 {
+    return register.*;
+}</code></pre>
+<h2 id="asm"><code>asm</code></h2>
+<p>Embed target assembly. This no-op example is for an x86 or x86-64 target.</p>
+<pre><code class="language-zig">fn stepInstruction() void {
+    asm volatile (&quot;nop&quot;);
+}</code></pre>
+<h2 id="linksection"><code>linksection</code></h2>
+<p>Place a declaration in a named object-file section. Verify section names and placement for your object format and linker.</p>
+<pre><code class="language-zig">export var review_marker: u32 linksection(&quot;.review&quot;) = 1;</code></pre>
+<h2 id="threadlocal"><code>threadlocal</code></h2>
+<p>Give each thread its own instance of a container-level variable.</p>
+<pre><code class="language-zig">threadlocal var examined_rows: u32 = 0;</code></pre>
+<h2 id="anyframe-suspend-resume-nosuspend"><code>anyframe</code>, <code>suspend</code>, <code>resume</code>, <code>nosuspend</code></h2>
+<p>These spellings remain reserved. Earlier coroutine examples used them to represent a frame, suspend, resume, and promise a block would not suspend. The fragment below is historical and is not a runnable Zig 0.15.2 exercise.</p>
+<pre><code class="language-zig">const old_frame_type = anyframe;
+suspend {}
+resume old_frame;
+nosuspend finishWork();</code></pre>
+<nav aria-label="Lesson navigation"><a href="../../index.html">Course contents</a> · <a rel="prev" href="10-keywords-for-values-and-results.html">Previous lesson</a></nav>
+</article></main></body></html>

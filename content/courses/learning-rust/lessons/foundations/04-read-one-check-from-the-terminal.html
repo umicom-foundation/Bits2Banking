@@ -1,0 +1,63 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-rust/lessons/foundations/04-read-one-check-from-the-terminal.html
+
+PURPOSE:
+Read a line into an owned string and explain each input outcome.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read one check from the terminal | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read one check from the terminal</h1>
+<p>Open Bash in the practice folder from <a href="01-set-up-rust.html">Set up Rust</a>. Run <code>nano read_check.rs</code> and enter this program.</p>
+<pre><code class="language-rust">use std::io;
+
+fn main() {
+    let mut line = String::new();
+    println!(&quot;Enter one check, such as build=pass.&quot;);
+
+    match io::stdin().read_line(&amp;mut line) {
+        Ok(0) =&gt; eprintln!(&quot;No input was received.&quot;),
+        Ok(_) =&gt; println!(&quot;You entered: {}&quot;, line.trim()),
+        Err(error) =&gt; eprintln!(&quot;Could not read the check: {error}&quot;),
+    }
+}</code></pre>
+<p>In Nano, press <strong>Ctrl+O</strong>, then <strong>Enter</strong>, then <strong>Ctrl+X</strong>. Back at the Bash prompt, compile and run it.</p>
+<pre><code class="language-bash">rustc-1.85 --edition=2024 read_check.rs -o read-check
+./read-check</code></pre>
+<p>Enter <code>build=pass</code> and press <strong>Enter</strong>. Expect <code>You entered: build=pass</code>. The current program repeats what you typed. It will also repeat a line such as <code>package=unknown</code>.</p>
+<h2 id="follow-the-value">Follow the value</h2>
+<ol>
+<li>
+<p><code>String::new()</code> creates an empty string. The variable <code>line</code> owns it. The word <code>mut</code> allows the program to change it.</p>
+</li>
+<li>
+<p><code>&amp;mut line</code> lets the input operation borrow that string while it writes the characters into it.</p>
+</li>
+<li>
+<p><code>read_line</code> returns a <code>Result</code>. The <code>Ok</code> part carries the number of bytes read. The <code>Err</code> part carries an input error.</p>
+</li>
+<li>
+<p><code>match</code> selects a branch. The first branch catches zero bytes. The next catches every other successful count. The final branch reports input errors. <code>trim()</code> gives the display text without the ending newline.</p>
+</li>
+</ol>
+<h2 id="try-an-empty-input">Try an empty input</h2>
+<p>Run <code>./read-check</code> again. Press <strong>Ctrl+D</strong> at the empty Bash terminal input to signal end of input. Expect <code>No input was received.</code> Then run it again and press only <strong>Enter</strong>. The program prints the label with no text after it because it did receive a newline. The next version will reject a blank or unknown check.</p>
+<p>If Bash says the executable is missing, inspect the compiler’s response. If the compiler cannot find the source, confirm the folder with <code>pwd</code> and the filename with <code>ls</code>.</p>
+<p><a href="03-review-the-rust-basics.html">Previous · Review the Rust basics</a> · <a href="05-check-the-two-fields.html">Next · Check the two fields</a></p>
+</article></main></body></html>

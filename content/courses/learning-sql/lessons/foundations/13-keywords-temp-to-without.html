@@ -1,0 +1,95 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/foundations/13-keywords-temp-to-without.html
+
+PURPOSE:
+Explain the use of SQLite grammar words in this alphabetical range.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SQLite keywords from TEMP to WITHOUT | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>SQLite keywords from TEMP to WITHOUT</h1>
+<p>Look up the word you saw in a query, error or source file. The examples are fragments from different situations. Some use tables that the practice outbox does not create. SQLite recognises the words according to the features in the installed build. Other SQL engines may use a different list.</p>
+<h2 id="look-up-a-word">Look up a word</h2>
+<ul>
+<li>
+<p><code>TEMP</code> appears in <code>CREATE TEMP TABLE notes (message TEXT);</code>. Creates the table in the connection’s temporary schema.</p>
+</li>
+<li>
+<p><code>TEMPORARY</code> appears in <code>CREATE TEMPORARY TABLE notes (message TEXT);</code>. Spells out the same temporary table option.</p>
+</li>
+<li>
+<p><code>THEN</code> appears in <code>CASE WHEN state = 'sent' THEN 'done' ELSE 'open' END</code>. Introduces the result for a true condition.</p>
+</li>
+<li>
+<p><code>TIES</code> appears in <code>GROUPS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW EXCLUDE TIES</code>. Keeps the current row while excluding other rows that tie with it in the ordering.</p>
+</li>
+<li>
+<p><code>TO</code> appears in <code>ROLLBACK TO SAVEPOINT trial;</code>. Names the point to return to while retaining the surrounding transaction.</p>
+</li>
+<li>
+<p><code>TRANSACTION</code> appears in <code>BEGIN TRANSACTION;</code>. Spells out that the operation starts a transaction.</p>
+</li>
+<li>
+<p><code>TRIGGER</code> appears in <code>CREATE TRIGGER outbox_seen AFTER INSERT ON outbox BEGIN INSERT INTO audit (id) VALUES (NEW.id); END;</code>. Registers work that happens when the named event occurs. The example assumes the audit table exists.</p>
+</li>
+<li>
+<p><code>UNBOUNDED</code> appears in <code>ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW</code>. Starts the frame at the first row in the partition.</p>
+</li>
+<li>
+<p><code>UNION</code> appears in <code>SELECT id FROM planned UNION SELECT id FROM actual;</code>. Combines both results and removes repeated rows.</p>
+</li>
+<li>
+<p><code>UNIQUE</code> appears in <code>code TEXT UNIQUE</code>. Requires each non-null code to be distinct.</p>
+</li>
+<li>
+<p><code>UPDATE</code> appears in <code>UPDATE outbox SET state = 'sent' WHERE id = 104;</code>. Changes selected rows without replacing the table.</p>
+</li>
+<li>
+<p><code>USING</code> appears in <code>FROM planned JOIN actual USING (id)</code>. Joins the same-named ID columns directly.</p>
+</li>
+<li>
+<p><code>VACUUM</code> appears in <code>VACUUM;</code>. Rebuilds the database file to reclaim unused space. Use a dedicated practice file for maintenance exercises.</p>
+</li>
+<li>
+<p><code>VALUES</code> appears in <code>INSERT INTO route (id) VALUES (104);</code>. Introduces the row that the statement should insert.</p>
+</li>
+<li>
+<p><code>VIEW</code> appears in <code>CREATE VIEW queued_items AS SELECT id FROM outbox WHERE state = 'queued';</code>. Stores a named query.</p>
+</li>
+<li>
+<p><code>VIRTUAL</code> appears in <code>total INTEGER GENERATED ALWAYS AS (units * price) VIRTUAL</code>. Computes this generated column when it is read.</p>
+</li>
+<li>
+<p><code>WHEN</code> appears in <code>CASE WHEN attempts &gt; 0 THEN 'tried' ELSE 'new' END</code>. Introduces a condition to check.</p>
+</li>
+<li>
+<p><code>WHERE</code> appears in <code>WHERE state = 'queued'</code>. Limits the input to matching rows.</p>
+</li>
+<li>
+<p><code>WINDOW</code> appears in <code>WINDOW by_state AS (PARTITION BY state ORDER BY id)</code>. Defines a named window that a calculation can use.</p>
+</li>
+<li>
+<p><code>WITH</code> appears in <code>WITH sample AS (SELECT 104 AS id) SELECT id FROM sample;</code>. Introduces a named result for this statement.</p>
+</li>
+<li>
+<p><code>WITHOUT</code> appears in <code>CREATE TABLE route (code TEXT PRIMARY KEY) WITHOUT ROWID;</code>. Uses the declared key without SQLite’s separate internal row ID.</p>
+</li>
+</ul>
+<p><a rel="prev" href="12-keywords-release-to-table.html">SQLite keywords from RELEASE to TABLE</a> · <a href="../../index.html">Course contents</a> · <a href="../01-tables-rows-and-questions.html">Continue to Tables, rows and questions</a></p>
+</article></main></body></html>

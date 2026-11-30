@@ -1,0 +1,59 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-zig/lessons/foundations/06-sum-batches-with-a-slice.html
+
+PURPOSE:
+Teach read-only slices, mutable totals, and overflow checks.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sum batches with a slice | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Sum batches with a slice</h1>
+<p>An import can arrive in several batches. A slice describes a bounded part of a collection by referring to its items and their length. <code>[]const u32</code> lets the calculation read a sequence of counts without editing them.</p>
+<p>Save <a href="../../../../labs/languages/zig-import-review/batch_totals.zig">batch_totals.zig</a>. The total changes, so it uses <code>var</code>. The slice length tells the <code>for</code> loop how many counts to visit.</p>
+<pre><code class="language-zig">const std = @import(&quot;std&quot;);
+
+pub fn sumRows(counts: []const u32) error{CountOverflow}!u32 {
+    var total: u32 = 0;
+    for (counts) |count| {
+        const adding = @addWithOverflow(total, count);
+        if (adding[1] != 0) return error.CountOverflow;
+        total = adding[0];
+    }
+    return total;
+}
+
+test &quot;sum row counts and accept an empty list&quot; {
+    const batches = [_]u32{ 4, 0, 3 };
+    try std.testing.expectEqual(@as(u32, 7), try sumRows(batches[0..]));
+    try std.testing.expectEqual(@as(u32, 0), try sumRows(batches[0..0]));
+}
+
+test &quot;sum allows the largest count but rejects an overflowing result&quot; {
+    const maximum = std.math.maxInt(u32);
+    const withinLimit = [_]u32{ maximum - 1, 1 };
+    const overLimit = [_]u32{ maximum, 1 };
+    try std.testing.expectEqual(maximum, try sumRows(withinLimit[0..]));
+    try std.testing.expectError(error.CountOverflow, sumRows(overLimit[0..]));
+}</code></pre>
+<h2 id="follow-the-overflow-check">Follow the overflow check</h2>
+<p><code>@addWithOverflow</code> returns two pieces of information. Index 0 contains the low bits of the sum. Index 1 indicates whether the full result fit. The function checks that flag before saving the new total. A wrapped number would misstate the import progress.</p>
+<h2 id="run-the-tests">Run the tests</h2>
+<pre><code class="language-text">zig test batch_totals.zig</code></pre>
+<p>Read the tests for an empty list, an ordinary list, the exact maximum and a sum above that maximum. If you are unsure which exact boundary matters, write the two largest examples out as integer equations. The maximum followed by one must fail.</p>
+<p>An array owns its items. A slice borrows a view into them. When you pass a slice, keep the array alive until the function has finished using it.</p>
+<nav aria-label="Lesson navigation"><a href="../../index.html">Course contents</a> · <a rel="prev" href="05-report-progress-or-an-error.html">Previous lesson</a> · <a rel="next" href="07-copy-and-release-a-label.html">Next lesson</a> · <a href="01-set-up-zig.html">Tool setup</a></nav>
+</article></main></body></html>

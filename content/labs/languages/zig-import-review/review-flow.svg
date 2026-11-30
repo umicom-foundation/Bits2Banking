@@ -1,0 +1,29 @@
+<!--
+Umicom Bits2Banking
+File: content/labs/languages/zig-import-review/review-flow.svg
+
+PURPOSE:
+Show where a statement review validates input and reports a result.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 196" role="img" aria-labelledby="title desc">
+  <title id="title">Check the counts before writing a report</title>
+  <desc id="desc">The target and processed counts reach a check. A valid pair produces remaining rows and state. An invalid pair produces an error.</desc>
+  <rect width="740" height="196" rx="12" fill="#f3f7fa"/>
+  <rect x="20" y="29" width="202" height="62" rx="8" fill="#203247"/>
+  <rect x="265" y="29" width="199" height="62" rx="8" fill="#203247"/>
+  <rect x="510" y="29" width="211" height="62" rx="8" fill="#166579"/>
+  <rect x="265" y="129" width="199" height="43" rx="8" fill="#693238"/>
+  <g font-family="system-ui, sans-serif" font-size="17" text-anchor="middle" fill="#fff">
+    <text x="121" y="66">Target and processed</text><text x="365" y="66">Validate both counts</text>
+    <text x="615" y="66">Remaining and state</text><text x="365" y="156">Explain the refusal</text>
+  </g>
+  <path d="M223 60H263m-10-5 10 5-10 5m211-5H508m-10-5 10 5-10 5M365 92V128m-5-10 5 10 5-10"
+        fill="none" stroke="#203247" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

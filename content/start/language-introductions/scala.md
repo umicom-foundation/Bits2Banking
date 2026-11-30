@@ -27,6 +27,10 @@ An object can group related data and operations. Functions can describe how to t
 
 ## Continue learning
 
+[Follow the Scala course](../../lessons/02-programming/learning-scala/index.md) to set up the tools and work through an import review.
+
+[Browser course](../../courses/learning-scala/index.html)
+
 [Open the Scala lessons](../../library/language-courses/study-scala.html)
 
 [How programming languages work](index.md)

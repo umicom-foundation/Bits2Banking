@@ -1,0 +1,63 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-typescript/lessons/foundations/05-check-a-field-at-runtime.html
+
+PURPOSE:
+Describe how unknown data earns a checked entry type.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a field at runtime | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check a field at runtime</h1>
+<p>A type annotation checks your source. It cannot make a value read from a file obey the rule. Treat the next value as <code>unknown</code>, then make the program check it before reading its fields.</p>
+<p>Create <code>src/entry.ts</code> in the course project.</p>
+<pre><code class="language-typescript">export type Status = &quot;posted&quot; | &quot;pending&quot;;
+
+export type Entry = {
+  id: number;
+  status: Status;
+  cents: number;
+};
+
+export function isEntry(value: unknown): value is Entry {
+  if (typeof value !== &quot;object&quot; || value === null || Array.isArray(value)) {
+    return false;
+  }
+
+  if (!(&quot;id&quot; in value &amp;&amp; &quot;status&quot; in value &amp;&amp; &quot;cents&quot; in value)) {
+    return false;
+  }
+
+  const { id, status, cents } = value;
+  return (
+    typeof id === &quot;number&quot; &amp;&amp; Number.isSafeInteger(id) &amp;&amp; id &gt; 0 &amp;&amp;
+    (status === &quot;posted&quot; || status === &quot;pending&quot;) &amp;&amp;
+    typeof cents === &quot;number&quot; &amp;&amp; Number.isSafeInteger(cents)
+  );
+}</code></pre>
+<p>The function first checks that it can look for fields. It refuses a null value, a list or something other than an object. Then it looks for all three field names and verifies their values. Each test answers one question about the data.</p>
+<p>The return type <code>value is Entry</code> tells TypeScript which type applies after the check returns true. This kind of function is called a <strong>type guard</strong>. Its result depends on the checks you implement. A missing check would give the caller less protection than the type suggests.</p>
+<h2 id="trace-three-values">Trace three values</h2>
+<table><thead><tr><th scope="col">Value</th><th scope="col">Result</th></tr></thead><tbody>
+<tr><th scope="row">An object with ID 4, status posted and 125 cents</th><td>True</td></tr>
+<tr><th scope="row">The same object with cents supplied as the text &quot;125&quot;</th><td>False</td></tr>
+<tr><th scope="row">A list containing a valid entry</th><td>False for the list itself</td></tr>
+</tbody></table>
+<p>The next lesson checks a list by calling the function for each entry. Save this file and compile using the previous lesson’s command. It defines a function for later use, so compiling it alone prints no statement review.</p>
+<p><a href="04-check-one-known-record.html">Previous · Check one known record</a> · <a href="06-check-the-whole-statement.html">Next · Check the whole statement</a></p>
+</article></main></body></html>

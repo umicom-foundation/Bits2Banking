@@ -190,7 +190,7 @@ endforeach()
 # Reading order is owned by course.json, including lessons placed out of
 # numeric order to teach prerequisites first. Check every active relationship:
 # the presence of one correct link must not conceal an older contradictory link.
-function(CheckReadingRelations page previous next)
+function(CheckReadingRelations page previous next lesson)
     set(_active "${page}")
     # Historical markup is retained in comments for review and must not be
     # interpreted as an active browser navigation relationship.
@@ -202,7 +202,7 @@ function(CheckReadingRelations page previous next)
         string(SUBSTRING "${_active}" ${_start} -1 _tail)
         string(FIND "${_tail}" "-->" _end)
         if(_end LESS 0)
-            message(FATAL_ERROR "Unclosed HTML comment in course lesson")
+            message(FATAL_ERROR "${lesson}: unclosed HTML comment")
         endif()
         math(EXPR _after "${_start} + ${_end} + 3")
         string(SUBSTRING "${_active}" 0 ${_start} _before)
@@ -219,11 +219,11 @@ function(CheckReadingRelations page previous next)
                 set(_expected "${next}")
             endif()
             if(NOT _tag MATCHES "href=[\"']([^\"']*)[\"']")
-                message(FATAL_ERROR "Reading relation has no destination: ${_tag}")
+                message(FATAL_ERROR "${lesson}: reading relation has no destination: ${_tag}")
             endif()
             set(_actual "${CMAKE_MATCH_1}")
             if(NOT "${_actual}" STREQUAL "${_expected}" OR _expected STREQUAL "")
-                message(FATAL_ERROR "Reading relation contradicts course order: ${_tag}; expected ${_expected}")
+                message(FATAL_ERROR "${lesson}: reading relation contradicts course order: ${_tag}; expected ${_expected}")
             endif()
         endif()
     endforeach()
@@ -259,6 +259,7 @@ foreach(_course IN ITEMS learning-hdl-vhdl
         learning-python
         umicom-os-from-scratch
         building-blockchain-from-scratch)
+    set(_course_directory "${REPOSITORY_ROOT}/content/courses/${_course}")
     ReadContent("content/courses/${_course}/course.json" _metadata)
     string(JSON _count LENGTH "${_metadata}" lessons)
     if(_count LESS 1)
@@ -267,20 +268,33 @@ foreach(_course IN ITEMS learning-hdl-vhdl
     math(EXPR _last "${_count} - 1")
     foreach(_i RANGE 0 ${_last})
         string(JSON _path GET "${_metadata}" lessons ${_i} path)
-        ReadContent("content/courses/${_course}/${_path}" _page)
+        set(_lesson "content/courses/${_course}/${_path}")
+        ReadContent("${_lesson}" _page)
+        # Browsers resolve a relative link from the current lesson's directory.
+        # Use that base so chapters in nested folders can link in both directions.
+        cmake_path(ABSOLUTE_PATH _path BASE_DIRECTORY "${_course_directory}"
+            NORMALIZE OUTPUT_VARIABLE _lesson_path)
+        cmake_path(GET _lesson_path PARENT_PATH _lesson_directory)
         set(_previous "")
         set(_next "")
         if(_i GREATER 0)
             math(EXPR _j "${_i} - 1")
             string(JSON _route GET "${_metadata}" lessons ${_j} path)
-            get_filename_component(_previous "${_route}" NAME)
+            # The filename-only check worked for lessons in the same folder.
+            # Retain it here to show why the relative directory now matters.
+            # get_filename_component(_previous "${_route}" NAME)
+            cmake_path(ABSOLUTE_PATH _route BASE_DIRECTORY "${_course_directory}" NORMALIZE)
+            cmake_path(RELATIVE_PATH _route BASE_DIRECTORY "${_lesson_directory}" OUTPUT_VARIABLE _previous)
         endif()
         if(_i LESS _last)
             math(EXPR _j "${_i} + 1")
             string(JSON _route GET "${_metadata}" lessons ${_j} path)
-            get_filename_component(_next "${_route}" NAME)
+            # Preserve the earlier check for review. Use the same base for the next lesson.
+            # get_filename_component(_next "${_route}" NAME)
+            cmake_path(ABSOLUTE_PATH _route BASE_DIRECTORY "${_course_directory}" NORMALIZE)
+            cmake_path(RELATIVE_PATH _route BASE_DIRECTORY "${_lesson_directory}" OUTPUT_VARIABLE _next)
         endif()
-        CheckReadingRelations("${_page}" "${_previous}" "${_next}")
+        CheckReadingRelations("${_page}" "${_previous}" "${_next}" "${_lesson}")
     endforeach()
 endforeach()
 

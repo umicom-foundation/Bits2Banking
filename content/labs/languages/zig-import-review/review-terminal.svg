@@ -1,0 +1,29 @@
+<!--
+Umicom Bits2Banking
+File: content/labs/languages/zig-import-review/review-terminal.svg
+
+PURPOSE:
+Show a successful import review and the message for a count above the target.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 230" role="img" aria-labelledby="title desc">
+  <title id="title">Two runs of import-review</title>
+  <desc id="desc">The command with counts 10 and 7 prints three rows remaining and exits zero. The command with counts 10 and 11 prints a refusal and exits two.</desc>
+  <rect width="690" height="230" rx="12" fill="#172637"/>
+  <rect width="690" height="44" rx="12" fill="#203247"/>
+  <text x="22" y="28" font-family="system-ui, sans-serif" font-size="17" fill="#fff">Terminal mock-up</text>
+  <g font-family="monospace" font-size="17" fill="#edf5fa">
+    <text x="22" y="76">$ ./import-review 10 7</text>
+    <text x="22" y="104" fill="#a7e0c7">processed=7 remaining=3 state=pending</text>
+    <text x="510" y="104">Exit status 0</text>
+    <text x="22" y="153">$ ./import-review 10 11</text>
+    <text x="22" y="181" fill="#ffd1cb">PROCESSED exceeds TARGET.</text>
+    <text x="510" y="181">Exit status 2</text>
+  </g>
+</svg>

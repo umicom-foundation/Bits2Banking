@@ -1,0 +1,113 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/foundations/10-keywords-index-to-offset.html
+
+PURPOSE:
+Explain the use of SQLite grammar words in this alphabetical range.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SQLite keywords from INDEX to OFFSET | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>SQLite keywords from INDEX to OFFSET</h1>
+<p>Look up the word you saw in a query, error or source file. The examples are fragments from different situations. Some use tables that the practice outbox does not create. SQLite recognises the words according to the features in the installed build. Other SQL engines may use a different list.</p>
+<h2 id="look-up-a-word">Look up a word</h2>
+<ul>
+<li>
+<p><code>INDEX</code> appears in <code>CREATE INDEX outbox_state_index ON outbox(state);</code>. Creates a structure SQLite can use to look up rows by state.</p>
+</li>
+<li>
+<p><code>INDEXED</code> appears in <code>FROM outbox INDEXED BY outbox_state_index</code>. Requires the named index for this table access.</p>
+</li>
+<li>
+<p><code>INITIALLY</code> appears in <code>DEFERRABLE INITIALLY DEFERRED</code>. Sets the default timing of this deferrable constraint.</p>
+</li>
+<li>
+<p><code>INNER</code> appears in <code>FROM outbox INNER JOIN route ON outbox.id = route.id</code>. Keeps rows for which both sides match.</p>
+</li>
+<li>
+<p><code>INSERT</code> appears in <code>INSERT INTO outbox (id, destination, state, attempts) VALUES (108, 'review', 'queued', 0);</code>. Adds the listed row to the table.</p>
+</li>
+<li>
+<p><code>INSTEAD</code> appears in <code>INSTEAD OF INSERT ON queued_items</code>. Uses a trigger to handle an attempted insert into a view.</p>
+</li>
+<li>
+<p><code>INTERSECT</code> appears in <code>SELECT id FROM planned INTERSECT SELECT id FROM actual;</code>. Returns distinct IDs appearing in both results.</p>
+</li>
+<li>
+<p><code>INTO</code> appears in <code>INSERT INTO route (id) VALUES (104);</code>. Introduces the target table.</p>
+</li>
+<li>
+<p><code>IS</code> appears in <code>WHERE sent_at IS NULL</code>. Tests explicitly for an absent timestamp.</p>
+</li>
+<li>
+<p><code>ISNULL</code> appears in <code>WHERE sent_at ISNULL</code>. Uses SQLite’s alternate spelling for a null test.</p>
+</li>
+<li>
+<p><code>JOIN</code> appears in <code>FROM outbox JOIN route ON outbox.id = route.id</code>. Combines matching rows from related inputs.</p>
+</li>
+<li>
+<p><code>KEY</code> appears in <code>PRIMARY KEY (id)</code>. Marks the column used to identify rows.</p>
+</li>
+<li>
+<p><code>LAST</code> appears in <code>ORDER BY sent_at NULLS LAST</code>. Places absent timestamps after non-missing timestamps.</p>
+</li>
+<li>
+<p><code>LEFT</code> appears in <code>FROM outbox LEFT JOIN route ON outbox.id = route.id</code>. Keeps every outbox row even when the matching route is absent.</p>
+</li>
+<li>
+<p><code>LIKE</code> appears in <code>WHERE destination LIKE 'rev%'</code>. Matches destination names beginning with the stated pattern.</p>
+</li>
+<li>
+<p><code>LIMIT</code> appears in <code>ORDER BY id LIMIT 5</code>. Keeps at most the first five ordered results.</p>
+</li>
+<li>
+<p><code>MATCH</code> appears in <code>WHERE notes MATCH 'retry'</code>. Runs a text search when the chosen virtual-table module supplies the MATCH operator.</p>
+</li>
+<li>
+<p><code>MATERIALIZED</code> appears in <code>WITH waiting AS MATERIALIZED (SELECT id FROM outbox WHERE state = 'queued')</code>. Asks SQLite to evaluate the named result into a temporary structure.</p>
+</li>
+<li>
+<p><code>NATURAL</code> appears in <code>FROM outbox NATURAL JOIN route</code>. Uses all same-named columns as join keys. Spell the keys out when the schema can change.</p>
+</li>
+<li>
+<p><code>NO</code> appears in <code>ON DELETE NO ACTION</code>. Selects the foreign-key action that leaves the usual constraint check in place.</p>
+</li>
+<li>
+<p><code>NOT</code> appears in <code>WHERE NOT (state = 'sent')</code>. Negates the condition.</p>
+</li>
+<li>
+<p><code>NOTHING</code> appears in <code>ON CONFLICT (id) DO NOTHING</code>. Leaves the conflicting row alone.</p>
+</li>
+<li>
+<p><code>NOTNULL</code> appears in <code>WHERE sent_at NOTNULL</code>. Uses an alternate spelling of the non-null test.</p>
+</li>
+<li>
+<p><code>NULL</code> appears in <code>INSERT INTO audit (result) VALUES (NULL);</code>. Uses the marker for an absent value.</p>
+</li>
+<li>
+<p><code>NULLS</code> appears in <code>ORDER BY sent_at NULLS FIRST</code>. Introduces the requested order for absent values.</p>
+</li>
+<li>
+<p><code>OF</code> appears in <code>AFTER UPDATE OF state ON outbox</code>. Makes this trigger listen for updates naming the state column.</p>
+</li>
+<li>
+<p><code>OFFSET</code> appears in <code>ORDER BY id LIMIT 5 OFFSET 5</code>. Skips the first five ordered results before returning up to five more.</p>
+</li>
+</ul>
+<p><a rel="prev" href="09-keywords-database-to-in.html">SQLite keywords from DATABASE to IN</a> · <a rel="next" href="11-keywords-on-to-reindex.html">SQLite keywords from ON to REINDEX</a></p>
+</article></main></body></html>

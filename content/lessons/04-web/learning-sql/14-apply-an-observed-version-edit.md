@@ -17,7 +17,7 @@ MIT
 
 # Apply an edit to the version you observed
 
-[Course contents](index.md) · [Previous lesson](13-refresh-a-consistent-outbox-report.md)
+[Course contents](index.md) · [Previous lesson](13-refresh-a-consistent-outbox-report.md) · [Next · Plan a schema migration](15-plan-a-schema-migration.md)
 
 Two learners open the same note. Each sees the word `Ready` and revision 1. One saves a new title. When the second learner sends an edit based on revision 1, the note has already changed. A **revision** labels the version read by each learner. An **optimistic edit** lets both learners prepare a draft, then checks the old revision at the moment of writing.
 
@@ -69,4 +69,4 @@ If two editors disagree, show the latest saved version and keep the rejected dra
 
 The Framework uses an authorized, serialized web handler for a configured string. Its host decides edit permission, and its handler validates the submitted UTF-8 line before publishing. The lab illustrates the write-boundary principle with SQLite, using fixed local data. If the test cannot find SQLite, return to the compiler and library setup in lesson 12. If the displayed code-point or byte counts differ, inspect the C fixture's hex bytes before changing the expected values. [Lab source](https://github.com/umicom-foundation/Bits2Banking/blob/main/content/labs/native/sqlite-outbox-snapshot/main.c) · [Framework reactive value admission](https://github.com/umicom-foundation/umicom-framework/blob/main/docs/development/reactive-value-admission.md)
 
-[Course contents](index.md) · [Previous lesson](13-refresh-a-consistent-outbox-report.md)
+[Course contents](index.md) · [Previous lesson](13-refresh-a-consistent-outbox-report.md) · [Next · Plan a schema migration](15-plan-a-schema-migration.md)

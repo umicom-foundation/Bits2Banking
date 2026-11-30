@@ -1,0 +1,47 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-verilog/lessons/09-review-the-design-before-a-board.html
+
+PURPOSE:
+Separate simulation evidence from what a physical implementation still needs.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review the design before a board | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Review the design before a board</h1>
+<p>You have checked a decoder, a register and a device that holds a response. In a real computer, similar blocks sit between a processor and a device. This model uses two-bit local addresses and a single clock so you can study the transfer without a full system bus.</p>
+<h2 id="draw-a-boundary-around-the-design">Draw a boundary around the design</h2>
+<ol>
+<li>
+<p>List the four interfaces. The decoder receives address and status. The register receives clock, reset and write signals. The response module accepts requests and returns data. The testbench drives and checks those inputs.</p>
+</li>
+<li>
+<p>Mark the stored values. The response slot stores data, a mapped bit and a valid bit. The decoder has no storage. Draw a vertical line at each rising edge in your timing sketch.</p>
+</li>
+<li>
+<p>Mark simulation-only behavior. The testbench delays, prints and dumps signals. A synthesis project would use the circuit modules as inputs and omit the testbenches.</p>
+</li>
+<li>
+<p>List what a board project would still need. A board needs real clock and pin constraints, a reset plan and timing checks from the chosen tools. A signal crossing between unrelated clocks needs its own design and tests.</p>
+</li>
+</ol>
+<h2 id="apply-the-same-method-to-a-change">Apply the same method to a change</h2>
+<p>Add a read-only capability byte at address 10 in a copy of the decoder. Write its expected byte in a table before touching the code. Extend the testbench with that row, keep address 11 unmapped and test an unknown address. The response module should still hold any returned byte until ready.</p>
+<h2 id="what-you-can-now-read">What you can now read</h2>
+<p>You can tell the difference between a net and a stored value, identify clocked and combinational blocks, check an address map and diagnose a lost response. Use the keyword reference when you meet a new construct. The old short Verilog example is still available from the course guide. The VHDL course shows how a similar timing discipline applies to another hardware description language.</p>
+<nav aria-label="Lesson navigation"><a href="../index.html">Course guide</a> · <a rel="prev" href="08-read-a-waveform-and-find-a-fault.html">Previous lesson</a> · <a rel="next" href="10-keywords-for-modules-and-values.html">Next lesson</a> · <a href="01-set-up-verilog.html">Tool setup</a></nav>
+</article></main></body></html>

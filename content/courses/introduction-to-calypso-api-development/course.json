@@ -63,6 +63,24 @@
       "path": "lessons/11-review-and-qualify-a-custom-extension.html",
       "title": "Review and qualify a custom extension",
       "manuscript": "../../lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/11-review-and-qualify-a-custom-extension.md"
+    },
+    {
+      "path": "lessons/12-map-a-settlement-readback.html",
+      "title": "Map a settlement readback",
+      "source": "content/labs/finance/fx-settlement-readback/matched.txt",
+      "manuscript": "../../lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/12-map-a-settlement-readback.md"
+    },
+    {
+      "path": "lessons/13-run-a-native-settlement-review.html",
+      "title": "Run a native settlement review",
+      "source": "content/labs/finance/fx-settlement-readback/main.c",
+      "manuscript": "../../lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/13-run-a-native-settlement-review.md"
+    },
+    {
+      "path": "lessons/14-investigate-a-settlement-break.html",
+      "title": "Investigate a settlement break",
+      "source": "content/labs/finance/fx-settlement-readback/main.c",
+      "manuscript": "../../lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/14-investigate-a-settlement-break.md"
     }
   ],
   "claims": {
@@ -75,7 +93,7 @@
     "introduction-to-treasury-management-systems",
     "learning-java"
   ],
-  "readingNote": "Read in order. Concepts can be studied without installation; optional programming exercises require the named language tools. Available lessons form an opening module, not a completed course.",
+  "readingNote": "Read the opening lessons first. The local settlement project has its own compiler and SDK setup. The licensed adapter still requires the matching sandbox.",
   "writtenIndex": "../../lessons/09-treasury-tms-calypso/introduction-to-calypso-api-development/index.md",
   "modules": [
     {
@@ -91,10 +109,20 @@
         "lessons/10-kotlin-and-native-integration-boundaries.html",
         "lessons/11-review-and-qualify-a-custom-extension.html"
       ]
+    },
+    {
+      "id": "settlement-readback",
+      "title": "Map and review a settlement readback",
+      "lessons": [
+        "lessons/12-map-a-settlement-readback.html",
+        "lessons/13-run-a-native-settlement-review.html",
+        "lessons/14-investigate-a-settlement-break.html"
+      ]
     }
   ],
   "retainedLearningOutline": {
     "text": "Next modules: licensed environment inventory; SDK-version mapping; read-only trade queries; pagination; workflow actions; permissions; static data; market data; events and engines; message mapping; reconciliation; deployment and rollback; C integration behind a stable service contract.",
-    "reason": "Retained as the earlier outline; the classic SDK practice module now develops part of this scope."
+    "reason": "Retained as the earlier outline; the classic SDK practice module now develops part of this scope.",
+    "previousReadingNote": "Read in order. Concepts can be studied without installation; optional programming exercises require the named language tools. Available lessons form an opening module, not a completed course."
   }
 }

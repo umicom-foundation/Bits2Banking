@@ -1,0 +1,82 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-typescript/lessons/foundations/07-read-an-export-from-disk.html
+
+PURPOSE:
+Read a local JSON file and print a summary only after it passes the checks.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read an export from disk | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read an export from disk</h1>
+<p>Save the <a href="../../../../labs/languages/typescript-statement/statement.json">sample statement</a> as <code>statement.json</code> in the project folder. It represents fictional exports in the format used in this course. Create <code>src/read-statement.ts</code>.</p>
+<pre><code class="language-typescript">import { readFileSync } from &quot;node:fs&quot;;
+import { parseStatement } from &quot;./statement&quot;;
+
+function main(): void {
+  const args = process.argv.slice(2);
+  if (args.length !== 1) {
+    console.error(&quot;Usage: node build/read-statement.js &lt;statement.json&gt;&quot;);
+    process.exitCode = 2;
+    return;
+  }
+
+  let text: string;
+  try {
+    text = readFileSync(args[0], &quot;utf8&quot;);
+  } catch (error) {
+    console.error(&quot;Could not read the statement: &quot; + String(error));
+    process.exitCode = 2;
+    return;
+  }
+
+  const result = parseStatement(text);
+  if (!result.ok) {
+    console.error(result.reason);
+    process.exitCode = 2;
+    return;
+  }
+
+  let posted = 0;
+  let pending = 0;
+  for (const entry of result.entries) {
+    if (entry.status === &quot;posted&quot;) {
+      posted += 1;
+    } else {
+      pending += 1;
+    }
+  }
+
+  console.log(&quot;Posted: &quot; + posted);
+  console.log(&quot;Pending: &quot; + pending);
+}
+
+main();</code></pre>
+<p>The first argument is the path after the program’s name. Node.js reads the file into a string. The TypeScript compiler uses the Node declarations from the setup lesson to understand these APIs. The program reads a small practice file into memory and leaves it on disk.</p>
+<h2 id="run-the-review">Run the review</h2>
+<p>In your project folder, compile using the command for your terminal. Stop here if compilation reports an error.</p>
+<pre><code class="language-powershell">.\node_modules\.bin\tsc.cmd --project tsconfig.json</code></pre>
+<pre><code class="language-bash">./node_modules/.bin/tsc --project tsconfig.json</code></pre>
+<p>Run this in PowerShell or Bash.</p>
+<pre><code class="language-text">node build/read-statement.js statement.json</code></pre>
+<pre><code class="language-text">Posted: 2
+Pending: 1</code></pre>
+<p>Try a filename that is absent in your practice folder. Expect a read error and no counts. Use <code>$LASTEXITCODE</code> in PowerShell or <code>$?</code> in Bash immediately after the failed command. Expect 2.</p>
+<p>This reader checks the numeric values produced by JavaScript’s JSON decoder. A data contract that needs exact decimal text or larger amounts needs a representation that preserves those values before checking them. This exercise counts records by status. It does not add the amounts or post a transaction.</p>
+<p><a href="06-check-the-whole-statement.html">Previous · Check the whole statement</a> · <a href="08-try-statement-boundary-cases.html">Next · Try the statement boundary cases</a></p>
+</article></main></body></html>

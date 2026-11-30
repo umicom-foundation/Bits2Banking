@@ -1,0 +1,96 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-rust/lessons/foundations/05-check-the-two-fields.html
+
+PURPOSE:
+Use enums and Result to validate one named build check.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check the two fields | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check the two fields</h1>
+<p>Keep <code>read_check.rs</code> from the previous lesson. You will put the checks in a separate source file so that the terminal program and the tests can use the same rules.</p>
+<h2 id="name-the-allowed-values">Name the allowed values</h2>
+<p>Create <code>review.rs</code> in the same folder with Nano.</p>
+<pre><code class="language-rust">#[derive(Debug, PartialEq, Eq)]
+pub enum Stage {
+    Build,
+    Tests,
+    Package,
+}
+
+#[derive(Debug, PartialEq, Eq)]
+pub enum Status {
+    Pass,
+    Fail,
+    Pending,
+}
+
+#[derive(Debug, PartialEq, Eq)]
+pub struct Check {
+    pub stage: Stage,
+    pub status: Status,
+}
+
+pub fn parse_check(line: &amp;str) -&gt; Result&lt;Check, &amp;'static str&gt; {
+    let (stage, status) = line.trim().split_once('=').ok_or(&quot;Expected stage=status.&quot;)?;
+
+    let stage = match stage.trim() {
+        &quot;build&quot; =&gt; Stage::Build,
+        &quot;tests&quot; =&gt; Stage::Tests,
+        &quot;package&quot; =&gt; Stage::Package,
+        _ =&gt; return Err(&quot;Unknown check.&quot;),
+    };
+
+    let status = match status.trim() {
+        &quot;pass&quot; =&gt; Status::Pass,
+        &quot;fail&quot; =&gt; Status::Fail,
+        &quot;pending&quot; =&gt; Status::Pending,
+        _ =&gt; return Err(&quot;Unknown status.&quot;),
+    };
+
+    Ok(Check { stage, status })
+}</code></pre>
+<p>A <code>Check</code> holds a stage and a status. Each field has a type with named alternatives. The compiler can now prevent code from assigning an unrelated value to either field. The <code>derive</code> lines ask Rust to provide debug formatting and equality checks.</p>
+<p><code>split_once</code> gives either two pieces of text or no pair. <code>ok_or</code> turns that into a <code>Result</code>. The question mark returns the error early when the separator is absent. The two <code>match</code> blocks then check which words are present. <code>&amp;str</code> is borrowed text. The fixed error messages are text literals that remain available for the whole program, which is what <code>'static</code> means here.</p>
+<h2 id="connect-the-terminal-program-to-the-parser">Connect the terminal program to the parser</h2>
+<ol>
+<li>
+<p>Run <code>cp -i read_check.rs inspect_check.rs</code> from Bash. Use a fresh practice copy if <code>inspect_check.rs</code> already exists.</p>
+</li>
+<li>
+<p>Open <code>inspect_check.rs</code> in Nano. Add <code>mod review;</code> on its first line, before <code>use std::io;</code>. This tells the compiler to read the module from <code>review.rs</code>.</p>
+</li>
+<li>
+<p>Replace the single <code>Ok(_)</code> branch with the following branch. Keep the remaining branches.</p>
+<pre><code class="language-rust">Ok(_) =&gt; match review::parse_check(&amp;line) {
+    Ok(check) =&gt; println!(&quot;{:?}: {:?}&quot;, check.stage, check.status),
+    Err(reason) =&gt; eprintln!(&quot;{reason}&quot;),
+},</code></pre>
+</li>
+<li>
+<p>Save and run the new version from Bash.</p>
+<pre><code class="language-bash">rustc-1.85 --edition=2024 inspect_check.rs -o inspect-check
+./inspect-check</code></pre>
+<p>Enter <code>tests = pending</code>. Expect <code>Tests: Pending</code>. Run it again with <code>tests=unknown</code> and expect <code>Unknown status.</code> Run it with <code>tests:pass</code> and expect <code>Expected stage=status.</code></p>
+</li>
+</ol>
+<p>The text on each side is trimmed. Case remains meaningful. <code>Tests=pass</code> is rejected. A second equals sign remains in the status text and causes an unknown-status error.</p>
+<p>If the compiler cannot find the module, check that <code>review.rs</code> and <code>inspect_check.rs</code> sit in the same folder. If it points to the branches, check both closing braces and keep the comma after the inner match.</p>
+<p><a href="04-read-one-check-from-the-terminal.html">Previous · Read one check from the terminal</a> · <a href="06-review-several-checks.html">Next · Review several checks</a></p>
+</article></main></body></html>

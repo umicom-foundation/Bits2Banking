@@ -1,0 +1,52 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-zig/lessons/foundations/04-run-the-first-check.html
+
+PURPOSE:
+Introduce Zig syntax and built-in tests using an import row count.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run the first check | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Run the first check</h1>
+<p>Save <a href="../../../../labs/languages/zig-import-review/first_check.zig">first_check.zig</a> in the practice folder. Open it in your editor.</p>
+<pre><code class="language-zig">const std = @import(&quot;std&quot;);
+
+test &quot;seven imported rows leave three&quot; {
+    const target: u32 = 10;
+    const processed: u32 = 7;
+    const remaining = target - processed;
+    try std.testing.expectEqual(@as(u32, 3), remaining);
+}</code></pre>
+<ul>
+<li>
+<p><code>@import(&quot;std&quot;)</code> makes the standard library available. Zig language built-ins begin with <code>@</code>.</p>
+</li>
+<li>
+<p><code>const</code> introduces a binding. <code>u32</code> makes the count an unsigned 32-bit number.</p>
+</li>
+<li>
+<p><code>test</code> names a check. <code>try</code> forwards a failed expectation to the test runner.</p>
+</li>
+</ul>
+<h2 id="compile-and-run-the-test">Compile and run the test</h2>
+<p>In your practice folder, check that <code>zig version</code> prints <code>0.15.2</code>. Run the same command from PowerShell or Bash.</p>
+<pre><code class="language-text">zig test first_check.zig</code></pre>
+<p>Look for the named test and a successful total. If Zig cannot open the file, list the current folder and look for the file name, including its extension.</p>
+<h2 id="make-a-test-fail">Make a test fail</h2>
+<p>Change only the expected <code>3</code> to <code>4</code> and rerun the command. The reported actual result should still be 3. Restore the expectation to 3. A useful test distinguishes the expected result from a wrong one.</p>
+<nav aria-label="Lesson navigation"><a href="../../index.html">Course contents</a> · <a rel="prev" href="03-plan-valid-and-refused-input.html">Previous lesson</a> · <a rel="next" href="05-report-progress-or-an-error.html">Next lesson</a> · <a href="01-set-up-zig.html">Tool setup</a></nav>
+</article></main></body></html>

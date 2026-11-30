@@ -1,0 +1,85 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-verilog/lessons/12-keywords-for-gates-and-timing.html
+
+PURPOSE:
+Index the Verilog-2005 gate, net, switch, strength and timing keywords.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verilog keywords for gates and timing | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Verilog keywords for gates and timing</h1>
+<p>Use this reference after the device labs. The examples are fragments for the declared language context. Configuration, strengths, and timing constructs may require tools beyond the RTL simulation used in the labs.</p>
+<h2 id="and-nand-or-nor"><code>and</code>, <code>nand</code>, <code>or</code>, <code>nor</code></h2>
+<p>Instantiate gates for AND, inverted AND, OR and inverted OR. The first terminal is the output.</p>
+<pre><code class="language-verilog">and a0(y0,a,b); nand a1(y1,a,b); or a2(y2,a,b); nor a3(y3,a,b);</code></pre>
+<h2 id="xor-xnor-not-buf"><code>xor</code>, <code>xnor</code>, <code>not</code>, <code>buf</code></h2>
+<p>Instantiate exclusive OR, its inverse, an inverter, or a buffer.</p>
+<pre><code class="language-verilog">xor g0(y0,a,b); xnor g1(y1,a,b); not g2(y2,a); buf g3(y3,a);</code></pre>
+<h2 id="bufif0-bufif1-notif0-notif1"><code>bufif0</code>, <code>bufif1</code>, <code>notif0</code>, <code>notif1</code></h2>
+<p>Drive or invert a value only when a control is low or high. The disabled output is Z.</p>
+<pre><code class="language-verilog">bufif0 g0(y0,a,en); bufif1 g1(y1,a,en); notif0 g2(y2,a,en); notif1 g3(y3,a,en);</code></pre>
+<h2 id="nmos-pmos-rnmos-rpmos"><code>nmos</code>, <code>pmos</code>, <code>rnmos</code>, <code>rpmos</code></h2>
+<p>Model MOS switches enabled by high or low control. The resistive forms reduce signal strength.</p>
+<pre><code class="language-verilog">nmos s0(y0,a,en); pmos s1(y1,a,en); rnmos s2(y2,a,en); rpmos s3(y3,a,en);</code></pre>
+<h2 id="cmos-rcmos"><code>cmos</code>, <code>rcmos</code></h2>
+<p>Model a complementary switch with separate positive and negative controls. The resistive form reduces strength.</p>
+<pre><code class="language-verilog">cmos s0(y0,a,en,en_bar); rcmos s1(y1,a,en,en_bar);</code></pre>
+<h2 id="tran-rtran"><code>tran</code>, <code>rtran</code></h2>
+<p>Join two nets bidirectionally, with strength reduction for the resistive switch.</p>
+<pre><code class="language-verilog">tran t0(bus_a,bus_b); rtran t1(bus_c,bus_d);</code></pre>
+<h2 id="tranif0-tranif1-rtranif0-rtranif1"><code>tranif0</code>, <code>tranif1</code>, <code>rtranif0</code>, <code>rtranif1</code></h2>
+<p>Join two nets only when the control is low or high. The resistive forms reduce strength.</p>
+<pre><code class="language-verilog">tranif0 t0(a,b,en); tranif1 t1(c,d,en); rtranif0 t2(e,f,en); rtranif1 t3(g,h,en);</code></pre>
+<h2 id="supply0-supply1"><code>supply0</code>, <code>supply1</code></h2>
+<p>Model constant supply-strength logic zero and one.</p>
+<pre><code class="language-verilog">supply0 gnd; supply1 vdd;</code></pre>
+<h2 id="pulldown-pullup-pull0-pull1"><code>pulldown</code>, <code>pullup</code>, <code>pull0</code>, <code>pull1</code></h2>
+<p>Give an undriven connection a default pull value. The strength keywords can also appear as a driver pair.</p>
+<pre><code class="language-verilog">pulldown low(idle_low); pullup high(idle_high); assign (pull1, pull0) biased = a;</code></pre>
+<h2 id="strong0-strong1-weak0-weak1"><code>strong0</code>, <code>strong1</code>, <code>weak0</code>, <code>weak1</code></h2>
+<p>Give zero and one different driver strengths for simulation resolution.</p>
+<pre><code class="language-verilog">assign (strong0, strong1) selected_line = sel; assign (weak0, weak1) spare_line = idle;</code></pre>
+<h2 id="highz0-highz1"><code>highz0</code>, <code>highz1</code></h2>
+<p>Model a driver that goes to high impedance when its expression yields the corresponding value. Use a non-high-impedance partner strength.</p>
+<pre><code class="language-verilog">assign (strong1, highz0) shared_hi = enabled; assign (highz1, strong0) shared_lo = idle;</code></pre>
+<h2 id="tri0-tri1"><code>tri0</code>, <code>tri1</code></h2>
+<p>Declare nets that default to a pulled zero or a pulled one if nothing else drives them.</p>
+<pre><code class="language-verilog">tri0 idle_low; tri1 idle_high;</code></pre>
+<h2 id="wand-wor-triand-trior"><code>wand</code>, <code>wor</code>, <code>triand</code>, <code>trior</code></h2>
+<p>Resolve multiple drivers with wired AND or wired OR rules.</p>
+<pre><code class="language-verilog">wand alarms_ok; wor alarms_active; triand shared_ok; trior shared_active;</code></pre>
+<h2 id="trireg-small-medium-large"><code>trireg</code>, <code>small</code>, <code>medium</code>, <code>large</code></h2>
+<p>Model storage of a driven charge at one of three sizes. These declarations are for switch-level simulation and may be unsupported by your simulator.</p>
+<pre><code class="language-verilog">trireg (small) charge_a; trireg (medium) charge_b; trireg (large) charge_c;</code></pre>
+<h2 id="specify-specparam-endspecify"><code>specify</code>, <code>specparam</code>, <code>endspecify</code></h2>
+<p>Declare path delays or timing checks. A specparam belongs to timing specification rather than normal RTL parameters.</p>
+<pre><code class="language-verilog">specify specparam PROP = 2; (a =&gt; y) = PROP; endspecify</code></pre>
+<h2 id="ifnone"><code>ifnone</code></h2>
+<p>Provide a default path delay when no conditional path matches.</p>
+<pre><code class="language-verilog">specify if (en) (a =&gt; y) = 2; ifnone (a =&gt; y) = 4; endspecify</code></pre>
+<h2 id="edge"><code>edge</code></h2>
+<p>Choose which transitions trigger a timing check.</p>
+<pre><code class="language-verilog">specify $setup(data, edge [01,10] clk, 2); endspecify</code></pre>
+<h2 id="pulsestyle_onevent-pulsestyle_ondetect"><code>pulsestyle_onevent</code>, <code>pulsestyle_ondetect</code></h2>
+<p>Select how a short pulse becomes X at the scheduled event or at the moment of detection. These fragments use separate outputs.</p>
+<pre><code class="language-verilog">specify pulsestyle_onevent y0; pulsestyle_ondetect y1; (a =&gt; y0) = 2; (a =&gt; y1) = 2; endspecify</code></pre>
+<h2 id="showcancelled-noshowcancelled"><code>showcancelled</code>, <code>noshowcancelled</code></h2>
+<p>Control visibility of negative pulses in path-delay simulation. These fragments use separate outputs.</p>
+<pre><code class="language-verilog">specify showcancelled y0; noshowcancelled y1; (a =&gt; y0) = 2; (a =&gt; y1) = 2; endspecify</code></pre>
+<nav aria-label="Lesson navigation"><a href="../index.html">Course guide</a> · <a rel="prev" href="11-keywords-for-blocks-and-tests.html">Previous lesson</a></nav>
+</article></main></body></html>

@@ -1,0 +1,63 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/147-read-the-live-uefi-services.html
+
+PURPOSE:
+Teach how the x64 preflight finds firmware functions and when those functions expire.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read the live UEFI services | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read the live UEFI services</h1>
+<p>In <a href="145-trace-efi-through-a-diagnostic-iso.html">Trace an EFI file through a diagnostic ISO</a>, you followed the files that firmware finds on a disc image. Here you follow what happens after firmware starts the preflight on an x64 machine.</p>
+<h2>Follow the tables</h2>
+<p>Firmware gives the application a System Table. A table is a block of fields in a documented order. One field points to the Boot Services Table. That table contains the functions the application can ask firmware to run.</p>
+<pre><code class="language-text">Firmware starts BOOTX64.EFI
+    |
+    v
+System Table        Check length and checksum first
+    |
+    | Boot Services pointer
+    v
+Boot Services       Check the linked table
+    |
+    v
+Allocate pages -&gt; read memory map -&gt; release pages -&gt; return</code></pre>
+<p>The checksum helps detect a damaged table. A saved report can show the numeric address of a function. Only the table provided by the running firmware supplies that callable function.</p>
+<h2>Check the flow on your computer</h2>
+<p>Use the Windows C23 toolchain from <a href="../../../simple-steps/toolchain.md">Set up your C development tools</a>. Open PowerShell in your Umicom Kernel checkout. Run these commands separately and stop on errors.</p>
+<pre><code class="language-powershell">$env:Path = "C:\msys64\ucrt64\bin;$env:Path"
+cmake -S tests/x86_uefi_table_view -B build/x64-uefi-services -G Ninja
+cmake --build build/x64-uefi-services
+ctest --test-dir build/x64-uefi-services --output-on-failure --no-tests=error -R '^kernel[.]x86_uefi_live_services[.]'</code></pre>
+<p>Expect seven cases. They use test functions in place of firmware. Find <code>header-before-link</code> in the results. That case damages the System Table and checks that the binder stops before using its pointer. The <code>missing-method</code> case finds a permission interface with a missing operation and checks that the binder leaves the result untouched. If CMake selects a different compiler, open the UCRT64 toolchain first and use a fresh build directory.</p>
+<h2>Check the image and the handoff page</h2>
+<p>The Kernel needs its image in memory and one separate page for the boot record. The record tells the Kernel which memory was set aside. The preflight asks for the image at its linked address and lets firmware choose the page for the record. Both must appear in the same memory map.</p>
+<pre><code>Request image -&gt; request record page -&gt; check one map
+                                      -&gt; release record page -&gt; release image</code></pre>
+<p>In your Kernel checkout, open <code>docs/X86_64_UEFI_HANDOFF_PREFLIGHT.md</code>. Use the hosted commands with the linked x64 ELF. Start with the <code>split</code> case. It checks that several map entries can describe one image. Then read <code>release-refused</code>. The case checks that a failed release of the record page still gives the image its own release attempt. A map match alone cannot tell you whether either release succeeded.</p>
+<h2>Check the bytes in the image allocation</h2>
+<p>Open <code>docs/X86_64_UEFI_IMAGE_STAGE.md</code> in your Kernel checkout. Follow its hosted commands with the same linked ELF. The <code>verified</code> case fills a test buffer with known bytes and follows these steps.</p>
+<pre><code>Check the memory map -&gt; confirm writable and non-executable pages
+ -&gt; copy the image -&gt; compare its bytes -&gt; clear it -&gt; release both pages</code></pre>
+<p>Look at <code>readonly</code> next. The check stops before borrowing a memory view when firmware says the pages are read-only. The <code>release-refused</code> case shows why a successful copy and a successful release need separate checks. The guide also shows how to use the named image-stage EFI file with virtual firmware. That probe returns after clearing and releasing its allocations.</p>
+<h2>When do the functions expire?</h2>
+<p>During boot, the firmware controls allocation and can offer a protocol that reads or changes page permissions. A full loader completes that preparation before taking its final memory map. After a successful <code>ExitBootServices</code>, the operating system takes over and those boot services expire. The diagnostic preflight releases its pages and returns while the services are still active.</p>
+<p><strong>Quick check.</strong> A report from yesterday shows the address of <code>GetMemoryMap</code>. Can today's loader call that address? No. The address is a record of yesterday's run. Today's loader obtains its functions from the current firmware table.</p>
+<nav aria-label="Lesson links"><a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/147-read-the-live-uefi-services.md">Markdown edition</a></nav>
+<p><a href="148-check-text-through-a-guest-callback.html">Next · Check text through a guest callback</a></p>
+</article></main></body></html>

@@ -455,3 +455,12 @@ Track the exact diagnostic EFI from its linked ELF to the staged file, FAT image
 1. [Read an exact EFI and ELF pair](143-read-an-exact-efi-elf-pair.md)
 1. [Admit a verified optical input](144-admit-a-verified-optical-input.md)
 1. [Trace an EFI file through a diagnostic ISO](145-trace-efi-through-a-diagnostic-iso.md)
+1. [Follow a native function call in the guest](../running-a-cvm-program.md)
+
+## Read the x64 firmware tables
+
+1. [Read the live UEFI services](147-read-the-live-uefi-services.md)
+
+## Check a native text callback
+
+1. [Check text through a guest callback](148-check-text-through-a-guest-callback.md)

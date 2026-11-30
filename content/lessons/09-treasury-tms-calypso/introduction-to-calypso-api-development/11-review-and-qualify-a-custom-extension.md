@@ -1,6 +1,6 @@
 # Review and qualify a custom extension
 
-[Previous lesson](10-kotlin-and-native-integration-boundaries.md)
+[Previous lesson](10-kotlin-and-native-integration-boundaries.md) · [Next lesson](12-map-a-settlement-readback.md)
 
 ## Assemble an evidence package
 

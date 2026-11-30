@@ -1,0 +1,50 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/foundations/05-find-the-queued-items.html
+
+PURPOSE:
+Select and order results, then keep a filter value separate from the SQL.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find the queued items | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Find the queued items</h1>
+<p>Keep the practice outbox from the previous lesson open. First find the queued records using a fixed value.</p>
+<pre><code class="language-sql">SELECT id, destination
+FROM outbox
+WHERE state = 'queued'
+ORDER BY id;</code></pre>
+<p>The first line names the columns to show. <code>FROM</code> chooses the table. <code>WHERE</code> keeps rows that match the condition. <code>ORDER BY</code> sorts the result. With the original rows, expect this output.</p>
+<pre><code class="language-text">id   destination
+---  -----------
+104  review
+107  archive</code></pre>
+<p>To check the failed rows instead, first predict their IDs on paper. Then use a <strong>parameter</strong> for the filter. A parameter is a placeholder for a value supplied separately from the statement.</p>
+<h2 id="set-the-filter-value-in-the-sqlite-shell">Set the filter value in the SQLite shell</h2>
+<p>Enter these two dot commands at the SQLite prompt. The inner single quotes make the value SQL text. The outer double quotes keep those single quotes when the shell reads the argument.</p>
+<pre><code class="language-text">.parameter init
+.parameter set :wanted &quot;'failed'&quot;</code></pre>
+<p>Run the same query with the placeholder.</p>
+<pre><code class="language-sql">SELECT id, destination
+FROM outbox
+WHERE state = :wanted
+ORDER BY id;</code></pre>
+<p>Expect ID 106 with destination review. Use <code>.parameter list</code> to check the setting if the result is empty. Clear it with <code>.parameter clear</code> after the exercise. Parameters set this way belong to the current shell connection.</p>
+<p>An application uses the SQLite library to bind values to prepared statements. The terminal’s dot commands are only a way to practise the idea. A placeholder stands for a value such as a state or ID. Choose table and column names when you write the query.</p>
+<p><a rel="prev" href="04-create-the-practice-outbox.html">Previous · Create the practice outbox</a> · <a rel="next" href="06-edit-one-item-inside-a-transaction.html">Next · Edit one item inside a transaction</a></p>
+</article></main></body></html>

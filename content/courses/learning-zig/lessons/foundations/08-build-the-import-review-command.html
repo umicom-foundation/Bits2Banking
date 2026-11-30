@@ -1,0 +1,60 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-zig/lessons/foundations/08-build-the-import-review-command.html
+
+PURPOSE:
+Read terminal arguments and write a checked import result with a clear exit status.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build the import review command | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Build the import review command</h1>
+<p>Keep <code>import_progress.zig</code> in the practice folder. Save <a href="../../../../labs/languages/zig-import-review/import_review.zig">import_review.zig</a> beside it. The executable reads the target and processed counts from its command arguments. It rejects letters, signs, spaces, separators and values larger than a 32-bit count.</p>
+<h2 id="copy-both-files-together">Copy both files together</h2>
+<h3 id="in-umicom-studio">In Umicom Studio</h3><ol>
+<li>Open this lesson in the Zig learning pack. Enter the absolute path of a new folder under a parent folder you control.</li>
+<li>Choose <strong>Preview example details</strong>. Check that <strong>Practice details</strong> lists Zig 0.15.2, your destination and both source files.</li>
+<li>Choose <strong>Copy practice</strong>. When the result says <strong>Published: yes</strong>, open the folder separately and review its files before granting workspace trust in Studio.</li>
+</ol><h3 id="at-the-terminal">At the terminal</h3>
+
+<p>If your Umicom CLI has the <code>practice-project</code> command, you can prepare the two files together. Open your terminal in the root of your local Bits2Banking copy. The new folder will be inside your home directory.</p>
+<p><strong>PowerShell</strong></p>
+<pre><code class="language-powershell">$BitsRoot = (Get-Location).Path
+umicom learning-pack practice-project "$BitsRoot" learning-packs/learning-zig.json 0.9.0 "$HOME" zig-import-review-copy resource-b7ef1e93daa7576b609657 import_review.zig resource-fc621407c7cfd947bcd444 import_progress.zig</code></pre>
+<p><strong>Bash</strong></p>
+<pre><code class="language-bash">umicom learning-pack practice-project "$PWD" learning-packs/learning-zig.json 0.9.0 "$HOME" zig-import-review-copy resource-b7ef1e93daa7576b609657 import_review.zig resource-fc621407c7cfd947bcd444 import_progress.zig</code></pre>
+<p>Check that the preview lists both files and the destination. To make the copy, repeat the same command with <code>--copy</code> at the end. Enter the new <code>zig-import-review-copy</code> folder before building. If that name already exists, choose a different name so your work stays intact.</p>
+<h2 id="read-the-program-boundary">Read the program boundary</h2>
+<p>The program keeps the argument list until <code>argsFree</code> releases it using the same allocator. The program first checks the number of arguments, then the spelling of each count. It calls <code>review</code> only when both values have the right type. A successful result goes to standard output. Explanations for a refusal go to standard error.</p>
+<h2 id="build-and-run-on-powershell">Build and run on PowerShell</h2>
+<pre><code class="language-powershell">zig test import_review.zig
+zig build-exe import_review.zig -femit-bin=import-review.exe
+.import-review.exe 10 7
+$LASTEXITCODE
+.import-review.exe 10 11
+$LASTEXITCODE</code></pre>
+<h2 id="build-and-run-on-bash">Build and run on Bash</h2>
+<pre><code class="language-bash">zig test import_review.zig
+zig build-exe import_review.zig -femit-bin=import-review
+./import-review 10 7
+echo $?
+./import-review 10 11
+echo $?</code></pre>
+<p><img alt="Terminal mock-up with the successful import review and the refused count" src="../../../../labs/languages/zig-import-review/review-terminal.svg"></p>
+<p>For 10 and 7, look for <code>processed=7 remaining=3 state=pending</code> and status 0. For 10 and 11, look for <code>PROCESSED exceeds TARGET.</code> and status 2. A refusal has no report on standard output. Status 1 means the command had an operating error such as a failed output write.</p>
+<p>Test with <code>10 10</code>, <code>0 0</code> and <code>10 +7</code>. Work out which errors should happen before the review function receives any values. If the executable cannot be found, start by checking that the build command finished successfully and that the file is in the current folder.</p>
+<nav aria-label="Lesson navigation"><a href="../../index.html">Course contents</a> · <a rel="prev" href="07-copy-and-release-a-label.html">Previous lesson</a> · <a rel="next" href="09-check-what-crosses-the-boundary.html">Next lesson</a> · <a href="01-set-up-zig.html">Tool setup</a></nav>
+</article></main></body></html>

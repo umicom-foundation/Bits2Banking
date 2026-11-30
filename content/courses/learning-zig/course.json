@@ -5,8 +5,65 @@
   "status": "introductory-lessons-available",
   "requiresAccount": false,
   "requiresInstallation": false,
-  "practicalRequirements": "Reading and paper exercises need no installation. Each lesson states the tools or platform account required for optional practical work.",
+  "practicalRequirements": "Reading needs no installation. Local checks, the native command, and the shared C labs use Zig 0.15.2. The first lesson explains setup.",
   "lessons": [
+    {
+      "path": "lessons/foundations/01-set-up-zig.html",
+      "title": "Set up Zig on your computer",
+      "manuscript": "../../lessons/03-native-code/learning-zig/foundations/01-set-up-zig.md"
+    },
+    {
+      "path": "lessons/foundations/02-read-types-and-functions.html",
+      "title": "Read types and functions",
+      "manuscript": "../../lessons/03-native-code/learning-zig/foundations/02-read-types-and-functions.md"
+    },
+    {
+      "path": "lessons/foundations/03-plan-valid-and-refused-input.html",
+      "title": "Plan valid and refused input",
+      "manuscript": "../../lessons/03-native-code/learning-zig/foundations/03-plan-valid-and-refused-input.md"
+    },
+    {
+      "path": "lessons/foundations/04-run-the-first-check.html",
+      "title": "Run the first check",
+      "manuscript": "../../lessons/03-native-code/learning-zig/foundations/04-run-the-first-check.md",
+      "source": "content/labs/languages/zig-import-review/first_check.zig",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/foundations/05-report-progress-or-an-error.html",
+      "title": "Report progress or an error",
+      "manuscript": "../../lessons/03-native-code/learning-zig/foundations/05-report-progress-or-an-error.md",
+      "source": "content/labs/languages/zig-import-review/import_progress.zig",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/foundations/06-sum-batches-with-a-slice.html",
+      "title": "Sum batches with a slice",
+      "manuscript": "../../lessons/03-native-code/learning-zig/foundations/06-sum-batches-with-a-slice.md",
+      "source": "content/labs/languages/zig-import-review/batch_totals.zig",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/foundations/07-copy-and-release-a-label.html",
+      "title": "Copy and release a label",
+      "manuscript": "../../lessons/03-native-code/learning-zig/foundations/07-copy-and-release-a-label.md",
+      "source": "content/labs/languages/zig-import-review/source_label.zig",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/foundations/08-build-the-import-review-command.html",
+      "title": "Build the import review command",
+      "manuscript": "../../lessons/03-native-code/learning-zig/foundations/08-build-the-import-review-command.md",
+      "source": "content/labs/languages/zig-import-review/import_review.zig",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/foundations/09-check-what-crosses-the-boundary.html",
+      "title": "Check what crosses the boundary",
+      "manuscript": "../../lessons/03-native-code/learning-zig/foundations/09-check-what-crosses-the-boundary.md",
+      "source": "content/labs/languages/zig-import-review/import_review.zig",
+      "kind": "practical-lab"
+    },
     {
       "path": "lessons/01-types-and-a-small-check.html",
       "title": "Types and a small check",
@@ -46,6 +103,16 @@
       "source": "labs/languages/zig-activity/activity.zig",
       "manuscript": "../../lessons/03-native-code/learning-zig/06-check-the-interface-contract.md",
       "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/foundations/10-keywords-for-values-and-results.html",
+      "title": "Zig keywords for values and results",
+      "manuscript": "../../lessons/03-native-code/learning-zig/foundations/10-keywords-for-values-and-results.md"
+    },
+    {
+      "path": "lessons/foundations/11-keywords-for-native-interfaces.html",
+      "title": "Zig keywords for native interfaces",
+      "manuscript": "../../lessons/03-native-code/learning-zig/foundations/11-keywords-for-native-interfaces.md"
     }
   ],
   "claims": {
@@ -53,6 +120,43 @@
     "hardwareQualified": false
   },
   "courseSeriesTitle": "Learning Zig",
-  "nextTopics": "Slices, allocators, resource cleanup and C interoperability.",
-  "seriesPrerequisites": "Understand variables, functions and return values. Use documentation matching the installed Zig release."
+  "nextTopics": "Read the shared C interface after the local labs. The keyword index covers the language version used here.",
+  "seriesPrerequisites": "Know how to open a folder. The opening chapters cover the compiler, types, functions and checks.",
+  "modules": [
+    {
+      "id": "first-review",
+      "title": "Build a statement import review",
+      "lessons": [
+        "lessons/foundations/01-set-up-zig.html",
+        "lessons/foundations/02-read-types-and-functions.html",
+        "lessons/foundations/03-plan-valid-and-refused-input.html",
+        "lessons/foundations/04-run-the-first-check.html",
+        "lessons/foundations/05-report-progress-or-an-error.html",
+        "lessons/foundations/06-sum-batches-with-a-slice.html",
+        "lessons/foundations/07-copy-and-release-a-label.html",
+        "lessons/foundations/08-build-the-import-review-command.html",
+        "lessons/foundations/09-check-what-crosses-the-boundary.html"
+      ]
+    },
+    {
+      "id": "shared-c-model",
+      "title": "Call a shared C model",
+      "lessons": [
+        "lessons/01-types-and-a-small-check.html",
+        "lessons/02-return-an-explicit-error.html",
+        "lessons/03-call-the-shared-c-model.html",
+        "lessons/04-handle-an-error-and-continue.html",
+        "lessons/05-build-a-mixed-language-program.html",
+        "lessons/06-check-the-interface-contract.html"
+      ]
+    },
+    {
+      "id": "keyword-reference",
+      "title": "Zig 0.15.2 keyword reference",
+      "lessons": [
+        "lessons/foundations/10-keywords-for-values-and-results.html",
+        "lessons/foundations/11-keywords-for-native-interfaces.html"
+      ]
+    }
+  ]
 }

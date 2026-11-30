@@ -27,7 +27,7 @@ MIT
 <header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="159" height="40" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
 <main id="main" class="simple-page">
 <article class="article-content">
-<nav aria-label="Lesson sequence"> <a href="../index.html">Course contents</a> · <a rel="prev" href="13-refresh-a-consistent-outbox-report.html">Previous lesson</a></nav>
+<nav aria-label="Lesson sequence"> <a href="../index.html">Course contents</a> · <a rel="prev" href="13-refresh-a-consistent-outbox-report.html">Previous lesson</a> · <a rel="next" href="15-plan-a-schema-migration.html">Next: Plan a schema migration</a></nav>
 <h1>Apply an edit to the version you observed</h1>
 <p>Two learners open the same note. Each sees the word <code>Ready</code> and revision 1. One saves a new title. When the second learner sends an edit based on revision 1, the note has already changed. A <strong>revision</strong> labels the version read by each learner. An <strong>optimistic edit</strong> lets both learners prepare a draft, then checks the old revision at the moment of writing.</p>
 <h2>Build and run the native exercise</h2>
@@ -56,7 +56,7 @@ Current 8-byte edit: 0 rows changed; revision 2 kept.</code></pre>
 <p>The second editor sends the valid short word <code>Draft</code> with revision 1. The lab checks the accepted title and revision again. It then sends the 8-byte title with revision 2 to test the byte limit on its own. Both rejected attempts leave the accepted text exactly as the first editor saved it.</p>
 <p>If two editors disagree, show the latest saved version and keep the rejected draft available for review. The editor can decide whether to resubmit after reading the newer revision. In a separate exercise copy, remove the revision predicate and predict which check fails. Restore the predicate, then explain what a stale editor can safely do next.</p>
 <p>The Framework uses an authorized, serialized web handler for a configured string. Its host decides edit permission, and its handler validates the submitted UTF-8 line before publishing. The lab illustrates the write-boundary principle with SQLite, using fixed local data. If the test cannot find SQLite, return to the compiler and library setup in lesson 12. If the displayed code-point or byte counts differ, inspect the C fixture's hex bytes before changing the expected values. <a href="https://github.com/umicom-foundation/Bits2Banking/blob/main/content/labs/native/sqlite-outbox-snapshot/main.c">Lab source</a> · <a href="https://github.com/umicom-foundation/umicom-framework/blob/main/docs/development/reactive-value-admission.md">Framework reactive value admission</a></p>
-<nav aria-label="Continue learning"> <a href="../index.html">Course contents</a> · <a rel="prev" href="13-refresh-a-consistent-outbox-report.html">Previous lesson</a></nav>
+<nav aria-label="Continue learning"> <a href="../index.html">Course contents</a> · <a rel="prev" href="13-refresh-a-consistent-outbox-report.html">Previous lesson</a> · <a rel="next" href="15-plan-a-schema-migration.html">Next: Plan a schema migration</a></nav>
 <p><a href="https://github.com/umicom-foundation/Bits2Banking/blob/main/content/lessons/04-web/learning-sql/14-apply-an-observed-version-edit.md">Markdown edition</a></p>
 </article>
 </main>

@@ -1,0 +1,54 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-zig/lessons/foundations/03-plan-valid-and-refused-input.html
+
+PURPOSE:
+State the import-count rules and expected outcomes before writing code.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plan valid and refused input | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Plan valid and refused input</h1>
+<p>A statement import can count rows as it reads them. A review tool compares the count with the planned total. Work out the rules first.</p>
+<p><img alt="Planned and processed counts pass through validation before a review can be printed" src="../../../../labs/languages/zig-import-review/review-flow.svg"></p>
+<h2 id="write-the-rule">Write the rule</h2>
+<ol>
+<li>
+<p>Check whether the caller supplied two unsigned counts.</p>
+</li>
+<li>
+<p>Refuse the input if the processed count exceeds the target.</p>
+</li>
+<li>
+<p>Subtract the processed count from the target.</p>
+</li>
+<li>
+<p>Report the processed count, remaining count and status.</p>
+</li>
+</ol>
+<table><thead><tr><th scope="col">Target</th><th scope="col">Processed</th><th scope="col">Expected outcome</th></tr></thead><tbody>
+<tr><th scope="row">10</th><td>7</td><td>3 remaining, pending</td></tr>
+<tr><th scope="row">10</th><td>10</td><td>0 remaining, complete</td></tr>
+<tr><th scope="row">0</th><td>0</td><td>0 remaining, complete</td></tr>
+<tr><th scope="row">10</th><td>11</td><td>Refused</td></tr>
+<tr><th scope="row">10</th><td>7.5</td><td>Refused before the calculation</td></tr>
+</tbody></table>
+<p>The third row gives a useful boundary case. Nothing was requested and nothing is left. A program that marks every zero input as an error would get this row wrong.</p>
+<h2 id="name-the-building-blocks">Name the building blocks</h2>
+<p>A <strong>condition</strong> selects what to do. A <strong>loop</strong> repeats a step, such as checking every text character or summing batch counts. A <strong>test</strong> compares a result with a known expectation. An <strong>error result</strong> says why an operation could not produce its usual value.</p>
+<p>The first test uses the first row from the table. The next lessons add a function, deliberate failure cases, a loop over a batch list and a terminal command. Keep the table beside you so the rules stay visible while the code changes.</p>
+<nav aria-label="Lesson navigation"><a href="../../index.html">Course contents</a> · <a rel="prev" href="02-read-types-and-functions.html">Previous lesson</a> · <a rel="next" href="04-run-the-first-check.html">Next lesson</a> · <a href="01-set-up-zig.html">Tool setup</a></nav>
+</article></main></body></html>

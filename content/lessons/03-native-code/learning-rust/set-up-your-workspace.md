@@ -15,6 +15,7 @@ MIT
 
 # Set up your workspace in Rust
 
+If you are opening Learning Rust for the first time, begin with [Set up Rust on your computer](foundations/01-set-up-rust.md).
 Step 1 of 3. Prepare the tools and a place to keep your work.
 
 ## Open the editor

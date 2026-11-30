@@ -1,0 +1,46 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/18-rehearse-an-upgrade-failure.html
+
+PURPOSE:
+Cause a controlled failure after schema changes and verify what SQLite rolls back.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rehearse an upgrade failure | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html">
+<img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Rehearse an upgrade failure</h1>
+<p>Use the untouched <code>outbox-rehearsal.db</code> backup. The original script succeeds for this database. Make a copy of <code>upgrade-to-version-two.sql</code> called <code>rehearse-failure.sql</code>. Leave the original script available for the retry.</p>
+<h2 id="make-one-step-fail">Make one step fail</h2>
+<p>In the rehearsal script, insert the line below after <code>CREATE INDEX</code> and before <code>PRAGMA main.user_version = 2;</code>.</p>
+<pre><code class="language-sql">UPDATE main.outbox SET last_error = 'test note' WHERE id = 104;</code></pre>
+<p>The original row 104 is queued. The new schema allows a non-null note only on a failed row. Predict which parts of the migration could still exist if the script ran each change in a separate transaction.</p>
+<p>Run the altered script in a separate SQLite process.</p>
+<pre><code class="language-text">sqlite3 -batch -bail &quot;file:outbox-rehearsal.db?mode=rw&quot; &quot;.read rehearse-failure.sql&quot;</code></pre>
+<p>Expect a check-constraint error and a nonzero exit status. The shell stops before the version write and commit. Closing this practice connection rolls back the still-open transaction, including its schema changes.</p>
+<h2 id="compare-the-file-after-the-error">Compare the file after the error</h2>
+<pre><code class="language-text">sqlite3 -batch -bail -readonly outbox-rehearsal.db &quot;.read inspect-outbox.sql&quot;</code></pre>
+<p>Expect version 1, four columns, no new index, the original four rows and <code>ok</code>. Inspect the schema as well as the version. If you only check version 1, you could miss a column or index that was committed too early.</p>
+<p>Now run the original migration on that same rehearsal copy and inspect it again.</p>
+<pre><code class="language-text">sqlite3 -batch -bail &quot;file:outbox-rehearsal.db?mode=rw&quot; &quot;.read upgrade-to-version-two.sql&quot;
+sqlite3 -batch -bail -readonly outbox-rehearsal.db &quot;.read inspect-outbox.sql&quot;</code></pre>
+<p>Expect version 2 and the new column and index. The separate <code>outbox-original.db</code> still gives you the baseline. Keep the rehearsal script if you want to repeat the failure on a fresh copy.</p>
+<h2 id="follow-the-same-order-in-framework">Follow the same order in Framework</h2>
+<p>In a local Umicom Framework checkout, read <code>include/umicom/data/migration.h</code> and <code>src/data/migration.c</code>. The plan describes the version observed at the time of planning. When applying a change, the Framework starts the Data Server transaction, reads the current version through that transaction, and applies each eligible step. It records its schema version in the Framework store. The standalone practice files use SQLite’s <code>user_version</code> for their own marker.</p>
+<p>Find where the Framework calls commit before publishing the number of applied steps. In <code>tests/test_migrations.c</code>, follow the SQLite case where the second step attempts to create the first step’s table again. The case checks that a failed run leaves the original version and can be retried with a corrected migration.</p>
+<p><a href="../index.html">Course contents</a> · <a rel="prev" href="17-apply-and-verify-the-outbox-upgrade.html">Previous · Apply and verify the outbox upgrade</a></p>
+</article></main></body></html>

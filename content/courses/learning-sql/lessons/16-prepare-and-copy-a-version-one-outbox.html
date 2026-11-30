@@ -1,0 +1,58 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/16-prepare-and-copy-a-version-one-outbox.html
+
+PURPOSE:
+Create a versioned practice file and save two independent SQLite backups.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prepare and copy a version-one outbox | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html">
+<img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Prepare and copy a version-one outbox</h1>
+<p>Follow <a href="foundations/01-set-up-sqlite.html">Set up SQLite on your computer</a> before starting. Use a new local folder for this exercise. Save these four files into it, using the names shown.</p>
+<ul>
+<li>
+<p><a href="../../../labs/database/sqlite-outbox-schema/create-version-one.sql">create-version-one.sql</a></p>
+</li>
+<li>
+<p><a href="../../../labs/database/sqlite-outbox-schema/inspect-outbox.sql">inspect-outbox.sql</a></p>
+</li>
+<li>
+<p><a href="../../../labs/database/sqlite-outbox-schema/upgrade-to-version-two.sql">upgrade-to-version-two.sql</a></p>
+</li>
+<li>
+<p><a href="../../../labs/database/sqlite-outbox-schema/report-version-two.sql">report-version-two.sql</a></p>
+</li>
+</ul>
+<p>Open PowerShell or Bash in that folder. Run <code>Get-Location</code> in PowerShell or <code>pwd</code> in Bash to check where you are. Confirm that there are no database files in this folder before you start.</p>
+<h2 id="create-and-inspect-the-original">Create and inspect the original</h2>
+<p>These commands work in both terminals. Run one command at a time. Stop if it reports an error.</p>
+<pre><code class="language-text">sqlite3 -batch -bail outbox-original.db &quot;.read create-version-one.sql&quot;
+sqlite3 -batch -bail -readonly outbox-original.db &quot;.read inspect-outbox.sql&quot;</code></pre>
+<p>A filename lets SQLite keep the data when the connection closes. The first file checks that the database is empty before creating the outbox. The second command opens it for reading. <code>.read</code> runs the named file through the SQLite shell. The <code>-bail</code> option stops the batch when a statement fails.</p>
+<p>Look for <code>version|1</code>, four column lines from <code>id</code> to <code>attempts</code>, four rows with IDs 104 through 107, and <code>ok</code> from SQLite’s quick check. The inspection shows no <code>index|outbox_by_state</code> line yet.</p>
+<h2 id="save-two-working-copies">Save two working copies</h2>
+<p>Run these in the same new folder. Use a fresh folder if either destination already exists. SQLite’s backup operation can replace a destination, so keep these names separate from anything you want to preserve.</p>
+<pre><code class="language-text">sqlite3 -batch -bail -readonly outbox-original.db &quot;.backup outbox-upgrade.db&quot;
+sqlite3 -batch -bail -readonly outbox-original.db &quot;.backup outbox-rehearsal.db&quot;
+sqlite3 -batch -bail -readonly outbox-upgrade.db &quot;.read inspect-outbox.sql&quot;
+sqlite3 -batch -bail -readonly outbox-rehearsal.db &quot;.read inspect-outbox.sql&quot;</code></pre>
+<p>Both copies should show version 1 and the same rows as the original. The backup command asks SQLite to copy a consistent database. The next lesson uses <code>outbox-upgrade.db</code>. Keep <code>outbox-original.db</code> and <code>outbox-rehearsal.db</code> for comparison.</p>
+<p>If one of the expected SQL files is missing, check its spelling and extension in the terminal. If the baseline creation refuses the database, inspect that file and choose a fresh practice folder.</p>
+<p><a href="../index.html">Course contents</a> · <a rel="prev" href="15-plan-a-schema-migration.html">Previous · Plan a schema migration</a> · <a rel="next" href="17-apply-and-verify-the-outbox-upgrade.html">Next · Apply and verify the upgrade</a></p>
+</article></main></body></html>

@@ -25,4 +25,6 @@ A paper workflow registers an input callback, closes the window and then deliver
 
 **Check your result.** The first diagram shows an event targeting a freed context. The revised diagram ends the registration before the context is destroyed.
 
+If configure stops before the application builds, try [Check an application module checkout](check-an-application-module-checkout.md).
+
 [Step-by-step course guide](../course-guides/framework-and-finance--builds-and-diagnostics.md) · [Full course](../../courses/framework-and-finance/builds-and-diagnostics/index.html) · [Troubleshoot by course](index.md) · [First practice case](../practice/framework-and-finance--builds-and-diagnostics.md)

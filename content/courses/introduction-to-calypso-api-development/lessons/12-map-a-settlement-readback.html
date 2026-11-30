@@ -1,0 +1,44 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/introduction-to-calypso-api-development/lessons/12-map-a-settlement-readback.html
+
+PURPOSE:
+Teach how to map a settlement readback.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Map a settlement readback | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Map a settlement readback</h1>
+<p>A readback is a report from the receiving system about what it recorded. Compare that report with the terms your system expected to send. A match tells you the fields agree. Proof that money moved comes from separate settlement evidence.</p>
+<p>The example continues the fictional forward from <a href="../../introduction-to-treasury-management-systems/index.html">Follow a trade from booking to settlement</a>. The company expects to receive USD 125,000 and pay GBP 100,000 on 15 December 2026. Both legs belong to trade FX-TRAINING-2041, version 7.</p>
+<h2>Decide what each field means</h2>
+<pre><code class="language-text">Confirmed trade, version 7
+    |
+    +-- RECEIVE USD 125,000.00 on 2026-12-15
+    +-- PAY     GBP 100,000.00 on 2026-12-15</code></pre>
+<table><thead><tr><th scope="col">Field</th><th scope="col">What it identifies</th></tr></thead><tbody><tr><td>Trade and version</td><td>The exact approved terms that the receiving system should have used.</td></tr>
+<tr><td>Value date</td><td>The agreed date for this leg. The example uses a calendar date without a time or time zone.</td></tr>
+<tr><td>Direction</td><td>PAY leaves the company. RECEIVE comes in.</td></tr>
+<tr><td>Currency and amount</td><td>One positive amount for the named leg. GBP and USD each use two decimal places here.</td></tr></tbody></table>
+<p>Open <a href="../../../labs/finance/fx-settlement-readback/matched.txt">matched.txt</a> in your editor. The first line names the format and its version. The next two lines have the same six fields. The vertical bar separates fields. The amount uses a point and has no grouping commas.</p>
+<pre><code class="language-text">UMICOM_FX_SETTLEMENT_READBACK 1
+FX-TRAINING-2041|7|2026-12-15|RECEIVE|USD|125000.00
+FX-TRAINING-2041|7|2026-12-15|PAY|GBP|100000.00</code></pre>
+<p>The file is an original exercise. A Calypso adapter for an approved sandbox would map its release-specific fields into a separately reviewed interface. The sample file needs no Calypso account, server or SDK.</p>
+<h2>Check your understanding</h2>
+<p>Suppose two lines carry the correct amounts but both say PAY. The receive leg is missing. The reader must refuse the file even when the two numbers look familiar. Each row needs the correct direction before its amount can be compared.</p>
+<nav aria-label="Lesson links"><a href="../index.html">Course contents</a> · <a rel="prev" href="11-review-and-qualify-a-custom-extension.html">Previous lesson</a> · <a rel="next" href="13-run-a-native-settlement-review.html">Next lesson</a></nav>
+</article></main></body></html>

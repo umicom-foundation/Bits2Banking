@@ -5,7 +5,7 @@
   "title": "Learning SQL",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 9,
+  "revision": 11,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "sql",
       "path": "content/start/language-introductions/sql.md",
       "kind": "guide",
-      "sha256": "c43162e9540caea6ac86f866b7b7008116189a704d9d670a3d9dde5fcde95043"
+      "sha256": "15371749358f5f715f943af09edbee26fe860be8bec05c4972e37f4656a93318"
     },
     {
       "id": "resource-f62f64020bf7cf485702c35d",
@@ -33,7 +33,215 @@
       "topic": "learning-sql",
       "path": "content/courses/learning-sql/index.html",
       "kind": "guide",
-      "sha256": "16e90348910b9250804b19fa188e178f768722f8449352b485f667a68cf5c1e6"
+      "sha256": "53160f9d7ff8e117f9648d6db2a6e156275f588f73bad814ca952f5572f67852"
+    },
+    {
+      "id": "resource-2ce4902dc08dee5f16c83e",
+      "title": "Set up SQLite on your computer",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/01-set-up-sqlite.html",
+      "kind": "lesson",
+      "sha256": "80aa1f58634b2164688826cf91d077237d47e277af5fe023fae3978200025689"
+    },
+    {
+      "id": "resource-48192e57bfa432f425aaa3",
+      "title": "Set up SQLite on your computer — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/01-set-up-sqlite.md",
+      "kind": "lesson",
+      "sha256": "653cf57d333a6d05ae6c4e587d02848ea12fed34fef11b0fe9b3af1b4ca47864"
+    },
+    {
+      "id": "resource-1e8ebf13e4ccc78a8d8ee4",
+      "title": "How a database answers a query",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/02-how-a-database-answers-a-query.html",
+      "kind": "lesson",
+      "sha256": "394be3f2e601b0eca1bcae156a6a42a365b6f682abbf285061ea4727a8b4d171"
+    },
+    {
+      "id": "resource-17a6df453be9004df6a2a7",
+      "title": "How a database answers a query — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/02-how-a-database-answers-a-query.md",
+      "kind": "lesson",
+      "sha256": "bfc6029679c59e629c0d393f8d7370d6a05cb484fe444e8d74d1b09e5f1d2af9"
+    },
+    {
+      "id": "resource-5ad451c5fcc415b3ef7a72",
+      "title": "Plan a small outbox table",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/03-plan-an-outbox-table.html",
+      "kind": "lesson",
+      "sha256": "375e14874cdf695a3dcaec7682b4e0dd33dc10daac8312f659629a19e52f91b4"
+    },
+    {
+      "id": "resource-8745cbf99d3a83444a7153",
+      "title": "Plan a small outbox table — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/03-plan-an-outbox-table.md",
+      "kind": "lesson",
+      "sha256": "9a582931f783ce28bf8d1f3b05152216bb855b02a92e6ec859d5a407e0442a70"
+    },
+    {
+      "id": "resource-f4e60361c119f108136689",
+      "title": "Create the practice outbox",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/04-create-the-practice-outbox.html",
+      "kind": "lesson",
+      "sha256": "3984616173c1a22bbd4dd66bfc28c3fa77b10376fa292e5df6c085b20aaab68c"
+    },
+    {
+      "id": "resource-d3a8c88e2d937f30edb1bf",
+      "title": "Create the practice outbox — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/04-create-the-practice-outbox.md",
+      "kind": "lesson",
+      "sha256": "04904445ef54ffd3269000c22d04be137854273d7aea0dc0643a16527d783929"
+    },
+    {
+      "id": "resource-80cc94e7bb6559427debe3",
+      "title": "Find the queued items",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/05-find-the-queued-items.html",
+      "kind": "lesson",
+      "sha256": "e0b1c910e1ee0daa1f1933aeb766522a24616bae847e76c80cd467473671bd4e"
+    },
+    {
+      "id": "resource-6a60f36e148e0449259f1d",
+      "title": "Find the queued items — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/05-find-the-queued-items.md",
+      "kind": "lesson",
+      "sha256": "a40da256d85f38f65c393cab329859a93a0d005666516c1c2593b18be3e96118"
+    },
+    {
+      "id": "resource-5b4ad1389eea3303281f01",
+      "title": "Edit one item inside a transaction",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/06-edit-one-item-inside-a-transaction.html",
+      "kind": "lesson",
+      "sha256": "6a151a63156149125b98a1ca1bca57294318b2b2a662b5014aa9a4f5aead87a2"
+    },
+    {
+      "id": "resource-7aeda1500074d719a74f60",
+      "title": "Edit one item inside a transaction — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/06-edit-one-item-inside-a-transaction.md",
+      "kind": "lesson",
+      "sha256": "e982e19313c12efeb3dc3217e4495da716a5737fd0c814be8002c8e1207b1bf9"
+    },
+    {
+      "id": "resource-c6afcb858c627b1d574d45",
+      "title": "Read a group summary",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/07-read-a-group-summary.html",
+      "kind": "lesson",
+      "sha256": "d045c4b9eaa5021defad2a952d450abeeb30b87e95460396ccf839294f9d28af"
+    },
+    {
+      "id": "resource-57f2c530cfe927c7339d8e",
+      "title": "Read a group summary — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/07-read-a-group-summary.md",
+      "kind": "lesson",
+      "sha256": "9fae461720429c13a7bf5e4de59061433ff382a3e54d1f06eb3baf1fee2acfbd"
+    },
+    {
+      "id": "resource-1e5ec030af698c35a6e028",
+      "title": "SQLite keywords from ABORT to CURRENT_TIMESTAMP",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/08-keywords-abort-to-current-timestamp.html",
+      "kind": "lesson",
+      "sha256": "a90c26300ee8aaa109ff112ede53413296a7a374d8ef58f7ce628e259588e2f8"
+    },
+    {
+      "id": "resource-ce21e0ee9b2ba17e1fa69b",
+      "title": "SQLite keywords from ABORT to CURRENT_TIMESTAMP — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/08-keywords-abort-to-current-timestamp.md",
+      "kind": "lesson",
+      "sha256": "3caf1873e6381e2f7e18de7e21477682d6132f3b4d02b3492b8de3a774e73c8f"
+    },
+    {
+      "id": "resource-6008dbc3a8a147f8e76fff",
+      "title": "SQLite keywords from DATABASE to IN",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/09-keywords-database-to-in.html",
+      "kind": "lesson",
+      "sha256": "adbd48d7a0118faeb10e62f8c40862cadd0c11067764d601bf9a11cdc65ea321"
+    },
+    {
+      "id": "resource-2433921dbe57acf9280353",
+      "title": "SQLite keywords from DATABASE to IN — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/09-keywords-database-to-in.md",
+      "kind": "lesson",
+      "sha256": "f188ccb375d5a8258d2e2eb7c35244a5c248302da5b6b64c26ecfa11c6ee9d8e"
+    },
+    {
+      "id": "resource-7529ebadf61548825203d5",
+      "title": "SQLite keywords from INDEX to OFFSET",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/10-keywords-index-to-offset.html",
+      "kind": "lesson",
+      "sha256": "441cfedff2898f24784338f2151e21b05557006008ad876bd3003a0882d75c4e"
+    },
+    {
+      "id": "resource-7eb27a301053659b4023b9",
+      "title": "SQLite keywords from INDEX to OFFSET — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/10-keywords-index-to-offset.md",
+      "kind": "lesson",
+      "sha256": "efa9d923f0d750f87dab19ce6bb89f6e55fdfd37c1ab0508f38dc9733c99386a"
+    },
+    {
+      "id": "resource-9813607e31128fdb97b2f5",
+      "title": "SQLite keywords from ON to REINDEX",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/11-keywords-on-to-reindex.html",
+      "kind": "lesson",
+      "sha256": "e52d043f83223c83504534480c6aad4c4fee37fe312b019709dacc844efd3ad4"
+    },
+    {
+      "id": "resource-5f33ff27731a6be71ed540",
+      "title": "SQLite keywords from ON to REINDEX — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/11-keywords-on-to-reindex.md",
+      "kind": "lesson",
+      "sha256": "f1f6c45d569966d3d45e4fed14ab574b6c3d35fad1a858507360d6cf02d0e9d0"
+    },
+    {
+      "id": "resource-37a11af6c2dbf5c88f5332",
+      "title": "SQLite keywords from RELEASE to TABLE",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/12-keywords-release-to-table.html",
+      "kind": "lesson",
+      "sha256": "588f15754a970e2ccf174a292386f559256024d3890c2febe8c25c70210fafb3"
+    },
+    {
+      "id": "resource-a283262dbfe886e2e8146b",
+      "title": "SQLite keywords from RELEASE to TABLE — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/12-keywords-release-to-table.md",
+      "kind": "lesson",
+      "sha256": "f6c253b484c03cecbd22810c88b753115de241e138d8ab408bf551461adbfe3c"
+    },
+    {
+      "id": "resource-9e654015d23c9c4db752f1",
+      "title": "SQLite keywords from TEMP to WITHOUT",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/foundations/13-keywords-temp-to-without.html",
+      "kind": "lesson",
+      "sha256": "dfbbb47bf268cb7325a9050d62fd15e186e6a2dd805b950079431f6928f0fe1c"
+    },
+    {
+      "id": "resource-cf5919fc67533e82cd8b83",
+      "title": "SQLite keywords from TEMP to WITHOUT — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/foundations/13-keywords-temp-to-without.md",
+      "kind": "lesson",
+      "sha256": "f4cf25435f07eea78879563d1482806af740432193fefd06563b23b5676ad104"
     },
     {
       "id": "resource-0860495cfe2d4d3299a195f8",
@@ -41,7 +249,7 @@
       "topic": "learning-sql",
       "path": "content/courses/learning-sql/lessons/01-tables-rows-and-questions.html",
       "kind": "lesson",
-      "sha256": "f70650ecead38cf07095b99693e686817580af6a1b48509ecf24a85ccee8414e"
+      "sha256": "27c1c54de8a564845a4982d92c5287f2c4b23463080b647372bfb636865d06e6"
     },
     {
       "id": "resource-b88ce3cef2fe53cc0197090a",
@@ -49,7 +257,7 @@
       "topic": "learning-sql",
       "path": "content/lessons/04-web/learning-sql/01-tables-rows-and-questions.md",
       "kind": "lesson",
-      "sha256": "fec95dad541d8106c990a58aa9a97295dc2881daddb9c3e309dfa3149569af90"
+      "sha256": "2d66d05e12db0f48bd1323e2f5ae4c1bb08ab9a3f39dd9ecbf509542467eebd3"
     },
     {
       "id": "resource-425002e13468f709adc69687",
@@ -217,7 +425,7 @@
       "topic": "learning-sql",
       "path": "content/lessons/04-web/learning-sql/index.md",
       "kind": "guide",
-      "sha256": "043414e5eadb7979f36de429b970c1fe99174d7ef798c5a69d11d6f0e48438f0"
+      "sha256": "c4c83664663b5d4b68501ce5f01f34d63644917c975c350c08b5553011a25a2b"
     },
     {
       "id": "resource-3d0da9ec0828a4cb321ee219",
@@ -273,7 +481,7 @@
       "topic": "learning-sql",
       "path": "content/courses/learning-sql/lessons/14-apply-an-observed-version-edit.html",
       "kind": "lesson",
-      "sha256": "d4acccfb0f7381ab1e72d9c01f7b72dba4e13503088c57411ec604e03a9093d8"
+      "sha256": "386cd0224c214abe707b43e224c2b1dd6eda4dde99ced9465eccd6f450c36aec"
     },
     {
       "id": "resource-9a9957528df01fa0313489f9",
@@ -281,7 +489,7 @@
       "topic": "learning-sql",
       "path": "content/lessons/04-web/learning-sql/14-apply-an-observed-version-edit.md",
       "kind": "lesson",
-      "sha256": "896c23ca229b2e12aefddfafb1b70aff30ddfcb29385be3ec27d8c94c15d6772"
+      "sha256": "7e190db4a4cecf4b9b48bb6de44abd7fe14b34d1730fd1d33e7a84f7e07ca6c8"
     },
     {
       "id": "resource-51b670b6591536103eaa742a",
@@ -290,6 +498,118 @@
       "path": "content/simple-steps/practice/learning-sql.md",
       "kind": "guide",
       "sha256": "137acb793c8bdacbf348b1b0f430593d710a9a46e2c3c324bad89a4009e1e5c2"
+    },
+    {
+      "id": "resource-efc07dcca1f9fe5277d013",
+      "title": "Install PowerShell 7",
+      "topic": "learning-sql",
+      "path": "content/simple-steps/powershell-setup.md",
+      "kind": "guide",
+      "sha256": "fea2e2a2633b940654dc739bf44e419db1941f296fb05247ed60ec8db135ebc2"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058cc",
+      "title": "Windows Start search showing the PowerShell choices",
+      "topic": "learning-sql",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "resource-ce7efb94b863cd4878dce1",
+      "title": "Plan a schema migration",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/15-plan-a-schema-migration.html",
+      "kind": "lesson",
+      "sha256": "2ad74ff52f353751ef9d7c69ca68b1cd54a8388f738cbe2aa9234f32fa773821"
+    },
+    {
+      "id": "resource-f33d8d519d1b9337a6a697",
+      "title": "Plan a schema migration — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/15-plan-a-schema-migration.md",
+      "kind": "lesson",
+      "sha256": "070c6e7c5a0ec2175f13fab9fc78946d50d4bd8fa299456a269895196fe30b94"
+    },
+    {
+      "id": "resource-491409d0fce945d5d10932",
+      "title": "Prepare and copy a version-one outbox",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/16-prepare-and-copy-a-version-one-outbox.html",
+      "kind": "lesson",
+      "sha256": "e44bac4e1f7c5f54714fad0974d7fb679d04f3c345ecb61bb3162dc6ad59f0dc"
+    },
+    {
+      "id": "resource-a311e476fcd79b14227c2b",
+      "title": "Prepare and copy a version-one outbox — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/16-prepare-and-copy-a-version-one-outbox.md",
+      "kind": "lesson",
+      "sha256": "3167a8f65e21b951c68bf30ccab628bf60820a7a03fa9729b2c4cd67a82a84b8"
+    },
+    {
+      "id": "resource-36ad1e1da2ffce52911af6",
+      "title": "Apply and verify the outbox upgrade",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/17-apply-and-verify-the-outbox-upgrade.html",
+      "kind": "lesson",
+      "sha256": "c8934b242eef211af0956c6fa4db2284be7eb2e02390bc847aa08951f327d31b"
+    },
+    {
+      "id": "resource-1cab0ae29eb8c1b3222543",
+      "title": "Apply and verify the outbox upgrade — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/17-apply-and-verify-the-outbox-upgrade.md",
+      "kind": "lesson",
+      "sha256": "3522950d7f1286e37761bf1dc59a39ced8fe11fe04af215c66e5bc9b822faee3"
+    },
+    {
+      "id": "resource-05e98baa96c092474c70e2",
+      "title": "Rehearse an upgrade failure",
+      "topic": "learning-sql",
+      "path": "content/courses/learning-sql/lessons/18-rehearse-an-upgrade-failure.html",
+      "kind": "lesson",
+      "sha256": "dbff42baaf27dcbbf6b8b397e4266287ba809aedf4982ef2eb7381dd215a2945"
+    },
+    {
+      "id": "resource-8de42220416bcdfa1ce3f4",
+      "title": "Rehearse an upgrade failure — Markdown manuscript",
+      "topic": "learning-sql",
+      "path": "content/lessons/04-web/learning-sql/18-rehearse-an-upgrade-failure.md",
+      "kind": "lesson",
+      "sha256": "845364361db7c5dd866fd0556cf839914788b38aef5de8d7859de0422300841f"
+    },
+    {
+      "id": "resource-7c73c3623796a6c56f20de",
+      "title": "create-version-one.sql",
+      "topic": "learning-sql",
+      "path": "content/labs/database/sqlite-outbox-schema/create-version-one.sql",
+      "kind": "example",
+      "sha256": "e416d02693909869c5cb2419272620bd2b69fb813e1f94faa742c8cf00f9621d"
+    },
+    {
+      "id": "resource-ce0af3c4de4a8436146c6a",
+      "title": "upgrade-to-version-two.sql",
+      "topic": "learning-sql",
+      "path": "content/labs/database/sqlite-outbox-schema/upgrade-to-version-two.sql",
+      "kind": "example",
+      "sha256": "bf438c73b8ef1022a9163237d8a188a12a2688d0cb236d5ed47619f5d5d3fed7"
+    },
+    {
+      "id": "resource-e30d03d574935cc362b906",
+      "title": "inspect-outbox.sql",
+      "topic": "learning-sql",
+      "path": "content/labs/database/sqlite-outbox-schema/inspect-outbox.sql",
+      "kind": "example",
+      "sha256": "b1b67e52543b34c85caf7ae20a816d62fb1b08a9937942df9e0719cebc77cdcc"
+    },
+    {
+      "id": "resource-1fc7505039a0ecc215d91f",
+      "title": "report-version-two.sql",
+      "topic": "learning-sql",
+      "path": "content/labs/database/sqlite-outbox-schema/report-version-two.sql",
+      "kind": "example",
+      "sha256": "a2a4101fb92664a1ae023013185839d3e8ded6249c407a58b23724f3e2b50a44"
     }
   ]
 }

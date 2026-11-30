@@ -46,6 +46,12 @@ Run the lab in handover mode. It first supplies zero after one phase has finishe
 
 Framework cannot prove that a caller really saved a copied result. A truthful count is part of the host contract. Never use a lifetime total from several operations or a count of log lines. For Build and Run, the old operation may contain several completed phases, all of which need their ordinary handover.
 
+## When the build folder is busy
+
+In Studio, a project can name its build folder directly in Project Build Settings. **Build and Run** holds a lock on that folder from configuration through the end of the program. Umicom commands that use the same lock take turns using the folder. A CMake preset can choose its own folder and follows the preset workflow.
+
+If another Umicom workflow takes the folder after the old program stops, Studio reports that the build directory is busy. Check the build folder in **Project Build Settings** and the message in **Output**. Let the other workflow finish, then choose **Build and Run**. You can still find the previous program's output in its completed operation.
+
 ## Review and recover
 
 A missing header or linker symbol requires a matching Framework SDK. For a failed runtime assertion, preserve the command, output and source revision. The four lab cases do not verify native process termination or GUI lifetime; execute Framework and Studio checks separately before making those claims.

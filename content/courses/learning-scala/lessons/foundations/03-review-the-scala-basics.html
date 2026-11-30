@@ -1,0 +1,48 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-scala/lessons/foundations/03-review-the-scala-basics.html
+
+PURPOSE:
+Plan the values and decisions needed before opening the first source file.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review the Scala basics | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Review the Scala basics</h1>
+<p>Imagine reviewing the output from a treasury data import. The import service has already done its work. Your practice program will read a short handoff and report what it finds. It uses invented run identifiers and counts.</p>
+<h2 id="plan-a-row-before-writing-code">Plan a row before writing code</h2>
+<p>A line such as <code>RUN-41,accepted,12</code> has three fields. The first identifies the run. The second records its status. The third gives the number of rows the import reported. A status can be <code>accepted</code> or <code>review</code>. A count can be zero or a positive whole number.</p>
+<table><thead><tr><th scope="col">Building block</th><th scope="col">Role in the review</th></tr></thead><tbody>
+<tr><th scope="row">String</th><td>Text, such as the identifier RUN-41.</td></tr>
+<tr><th scope="row">Int</th><td>A whole number in a fixed range. Use it for the row count.</td></tr>
+<tr><th scope="row">Boolean</th><td>True or false. Use it to answer a question such as whether a field is empty.</td></tr>
+<tr><th scope="row">Binding</th><td>A name for a value. Scala uses val when the name should keep the same value and var when it can be reassigned.</td></tr>
+<tr><th scope="row">Condition</th><td>A test that decides which expression to evaluate.</td></tr>
+<tr><th scope="row">Collection</th><td>A group of values. A Vector can keep the accepted records in input order.</td></tr>
+<tr><th scope="row">Function</th><td>A named operation that can accept a line and return either a record or a reason for rejecting it.</td></tr>
+<tr><th scope="row">Input and output</th><td>Read from the terminal or an input file. Show a review or save it into a separate file.</td></tr>
+</tbody></table>
+<h2 id="trace-three-inputs">Trace three inputs</h2>
+<table><thead><tr><th scope="col">Input</th><th scope="col">Expected result</th></tr></thead><tbody>
+<tr><th scope="row"><code>RUN-41,accepted,12</code></th><td>Keep the record.</td></tr>
+<tr><th scope="row"><code>RUN-42,review,0</code></th><td>Keep the record and retain its review status.</td></tr>
+<tr><th scope="row"><code>RUN-43,accepted,-1</code></th><td>Reject the row. The count is below zero.</td></tr>
+</tbody></table>
+<p>If the same identifier appears twice, the reviewer needs to correct the file. The finished program will report the duplicate before saving a report. Start by reading one line from the terminal. Later you will check its fields and use the same checks for a whole file.</p>
+<p><a href="02-how-scala-runs-a-program.html">Previous · How Scala runs a program</a> · <a href="04-read-one-import-result.html">Next · Read one import result</a></p>
+</article></main></body></html>

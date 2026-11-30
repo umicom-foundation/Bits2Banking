@@ -1,0 +1,101 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-typescript/lessons/foundations/10-keywords-for-types-and-checks.html
+
+PURPOSE:
+Give reading examples for the TypeScript 5.9.3 grammar spellings in this group.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keywords for types and checks | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Keywords for types and checks</h1>
+<p>This index follows the spellings recognised by the TypeScript 5.9.3 scanner. Some are reserved words, some describe types, and some have special meaning only in certain positions. Read the short fragments with their explanations. A few show a deliberate compiler error or use a different module setting from the practice project.</p>
+<h2 id="find-a-word">Find a word</h2>
+<ul>
+<li>
+<p><code>any</code> appears in <code>let legacy: any;</code>. Allows broad unchecked use. Choose unknown when the value needs validation.</p>
+</li>
+<li>
+<p><code>as</code> appears in <code>const pending = &quot;pending&quot; as const;</code>. Uses a const assertion here to retain the literal type. An assertion does not validate input.</p>
+</li>
+<li>
+<p><code>asserts</code> appears in <code>function requireId(id: unknown): asserts id is number { if (typeof id !== &quot;number&quot;) throw new Error(); }</code>. Tells the checker which condition holds when the function returns normally.</p>
+</li>
+<li>
+<p><code>bigint</code> appears in <code>const sequence: bigint = 9007199254740993n;</code>. Uses a whole-number type distinct from number.</p>
+</li>
+<li>
+<p><code>boolean</code> appears in <code>const accepted: boolean = true;</code>. Describes a true-or-false value.</p>
+</li>
+<li>
+<p><code>enum</code> appears in <code>enum StatusCode { Posted, Pending }</code>. Declares a named set of choices and supplies a runtime value for this ordinary enum.</p>
+</li>
+<li>
+<p><code>extends</code> appears in <code>type HasId&lt;T extends { id: number }&gt; = T;</code>. Constrains the type argument in this example.</p>
+</li>
+<li>
+<p><code>implements</code> appears in <code>class StoredEntry implements Entry { id = 4; status = &quot;posted&quot; as const; cents = 125; }</code>. Checks that the class instances fit the stated type.</p>
+</li>
+<li>
+<p><code>infer</code> appears in <code>type Item&lt;T&gt; = T extends Array&lt;infer V&gt; ? V : never;</code>. Names a type found while matching the conditional type’s array pattern.</p>
+</li>
+<li>
+<p><code>interface</code> appears in <code>interface EntryHeader { id: number; }</code>. Describes the required members of a shape.</p>
+</li>
+<li>
+<p><code>intrinsic</code> appears in <code>type Uppercase&lt;S extends string&gt; = intrinsic;</code>. Shows the special marker from TypeScript’s built-in declarations. An ordinary project cannot define a new intrinsic operation this way.</p>
+</li>
+<li>
+<p><code>is</code> appears in <code>function isAmount(value: unknown): value is number { return typeof value === &quot;number&quot;; }</code>. Introduces the type predicate supplied by this check.</p>
+</li>
+<li>
+<p><code>keyof</code> appears in <code>type EntryKey = keyof Entry;</code>. Forms a type from the permitted property names of Entry.</p>
+</li>
+<li>
+<p><code>never</code> appears in <code>function refuse(): never { throw new Error(&quot;Refused&quot;); }</code>. Describes a function that does not return a value normally.</p>
+</li>
+<li>
+<p><code>number</code> appears in <code>const cents: number = 125;</code>. Describes a JavaScript number. It does not require a whole number by itself.</p>
+</li>
+<li>
+<p><code>object</code> appears in <code>const header: object = { id: 4 };</code>. Describes a non-primitive value. The object type alone does not tell you which fields exist.</p>
+</li>
+<li>
+<p><code>readonly</code> appears in <code>type EntryView = { readonly id: number };</code>. Stops assignments through this property type. It does not freeze the JavaScript object.</p>
+</li>
+<li>
+<p><code>satisfies</code> appears in <code>const demo = { id: 4, status: &quot;posted&quot;, cents: 125 } satisfies Entry;</code>. Checks compatibility with Entry while retaining the inferred type of the expression.</p>
+</li>
+<li>
+<p><code>string</code> appears in <code>const statusLabel: string = &quot;posted&quot;;</code>. Describes text.</p>
+</li>
+<li>
+<p><code>symbol</code> appears in <code>const marker: symbol = Symbol(&quot;entry&quot;);</code>. Uses a distinct symbol value as an identity.</p>
+</li>
+<li>
+<p><code>type</code> appears in <code>type EntryId = number;</code>. Defines a name for a type.</p>
+</li>
+<li>
+<p><code>unique</code> appears in <code>const tag: unique symbol = Symbol();</code>. Describes the type of this particular symbol.</p>
+</li>
+<li>
+<p><code>unknown</code> appears in <code>const imported: unknown = readValue();</code>. Requires a check before the value can be treated as a more precise type.</p>
+</li>
+</ul>
+<p><a href="09-keywords-for-runtime-instructions.html">Keywords for runtime instructions</a> · <a href="11-keywords-for-modules-and-classes.html">Keywords for modules and classes</a></p>
+</article></main></body></html>

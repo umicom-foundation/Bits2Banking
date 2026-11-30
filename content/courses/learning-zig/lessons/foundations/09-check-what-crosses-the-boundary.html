@@ -1,0 +1,39 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-zig/lessons/foundations/09-check-what-crosses-the-boundary.html
+
+PURPOSE:
+Recap the local workflow and prepare learners to read a shared C interface.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check what crosses the boundary | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Check what crosses the boundary</h1>
+<p>You have checked a count, reported an error, borrowed a list, owned allocated memory and run a native command. Look at where each decision belongs.</p>
+<table><thead><tr><th scope="col">Part</th><th scope="col">Responsibility</th></tr></thead><tbody>
+<tr><th scope="row">Command</th><td>Read arguments, report a refusal, print the result</td></tr>
+<tr><th scope="row">Review function</th><td>Decide whether the two counts agree and calculate progress</td></tr>
+<tr><th scope="row">Batch sum</th><td>Count batches without overflowing the total</td></tr>
+<tr><th scope="row">Label</th><td>Keep the copied text alive until its owner is finished</td></tr>
+</tbody></table>
+<h2 id="check-a-refusal-from-the-terminal">Check a refusal from the terminal</h2>
+<p>Run the command with <code>0 1</code>. The input contains two valid decimal numbers, but 1 exceeds the target. Compare that result with <code>0 abc</code>. The first pair reaches the review function and returns its error. The second pair fails before that function runs.</p>
+<p>An error message goes to standard error so another tool can read standard output as data. A test can compare both the status and the available output. For a successful run, the displayed count and status must agree.</p>
+<h2 id="continue-to-the-existing-shared-model">Continue to the existing shared model</h2>
+<p>The next lessons use a different, existing activity example. Its calculation lives in C. When Zig calls C, both sides need the same parameter types, calling convention and ownership rules. Compare the declaration in Zig with the C header before changing either side.</p>
+<p>You can now read a Zig signature, identify an unsafe count, work with a slice and find who frees an allocation. Use the keyword index when you encounter an unfamiliar word in the next lessons.</p>
+<nav aria-label="Lesson navigation"><a href="../../index.html">Course contents</a> · <a rel="prev" href="08-build-the-import-review-command.html">Previous lesson</a> · <a rel="next" href="../01-types-and-a-small-check.html">Next lesson</a> · <a href="01-set-up-zig.html">Tool setup</a></nav>
+</article></main></body></html>

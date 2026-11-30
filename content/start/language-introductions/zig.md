@@ -27,6 +27,6 @@ The opening lessons use functions and types, then show how a program describes e
 
 ## Continue learning
 
-[Open the Zig lessons](../../courses/learning-zig/index.html)
+[Set up Zig](../../lessons/03-native-code/learning-zig/foundations/01-set-up-zig.md) · [Open the Zig lessons](../../courses/learning-zig/index.html)
 
 [How programming languages work](index.md)

@@ -1,0 +1,111 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-scala/lessons/foundations/11-symbols-and-contextual-keywords.html
+
+PURPOSE:
+Give reading examples for Scala punctuation and words used specially in context.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Symbols and contextual keywords | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Symbols and contextual keywords</h1>
+<p>Some punctuation is reserved by Scala’s grammar. Other words and symbols gain a special meaning only in certain positions. Read the examples as fragments. Some belong inside a type definition or a method.</p>
+<h2 id="symbols-used-by-the-grammar">Symbols used by the grammar</h2>
+<ul>
+<li>
+<p><code>:</code> appears in <code>val count: Int = 12</code>. Introduces an explicit type annotation here.</p>
+</li>
+<li>
+<p><code>=</code> appears in <code>val count = 12</code>. Connects a definition to its value here.</p>
+</li>
+<li>
+<p><code>&lt;-</code> appears in <code>for row &lt;- rows yield row.id</code>. Connects a for generator to its input.</p>
+</li>
+<li>
+<p><code>=&gt;</code> appears in <code>val next: Int =&gt; Int = n =&gt; n + 1</code>. Separates a function’s input and result types, or a parameter and its expression.</p>
+</li>
+<li>
+<p><code>&lt;:</code> appears in <code>def read[A &lt;: ImportReader](reader: A): String = reader.read()</code>. Requires a type argument to be a subtype of ImportReader.</p>
+</li>
+<li>
+<p><code>&gt;:</code> appears in <code>def keep[A &gt;: String](value: A): A = value</code>. Constrains A to be String or a supertype of String.</p>
+</li>
+<li>
+<p><code>#</code> appears in <code>type Result = ImportSchema#Result</code>. Selects a type member from a concrete type that defines it.</p>
+</li>
+<li>
+<p><code>@</code> appears in <code>@main def show(): Unit = println(&quot;Review&quot;)</code>. Introduces an annotation. It can also bind a whole value in a pattern.</p>
+</li>
+<li>
+<p><code>=&gt;&gt;</code> appears in <code>type Box = [A] =&gt;&gt; Option[A]</code>. Defines a type-level function that maps a type A to Option[A].</p>
+</li>
+<li>
+<p><code>?=&gt;</code> appears in <code>type ContextReader = String ?=&gt; Int</code>. Describes a function that receives a String from the context.</p>
+</li>
+<li>
+<p><code>_</code> appears in <code>case _ =&gt; &quot;Unknown&quot;</code>. Matches anything remaining without keeping a name for it.</p>
+</li>
+</ul>
+<h2 id="words-and-symbols-with-a-special-context">Words and symbols with a special context</h2>
+<ul>
+<li>
+<p><code>as</code> appears in <code>import java.nio.file.{Path as FilePath}</code>. Renames an imported item.</p>
+</li>
+<li>
+<p><code>derives</code> appears in <code>enum Status derives CanEqual { case Ready, Pending }</code>. Requests the compiler-generated instance named after derives.</p>
+</li>
+<li>
+<p><code>end</code> appears in <code>end ImportRow</code>. Marks the end of an indented definition named ImportRow.</p>
+</li>
+<li>
+<p><code>extension</code> appears in <code>extension (id: String) { def isRunId = id.startsWith(&quot;RUN-&quot;) }</code>. Adds a method people can call on String values in scope.</p>
+</li>
+<li>
+<p><code>infix</code> appears in <code>infix def follows(other: ImportRow): Boolean = count &gt; other.count</code>. Allows a method to appear between the receiver and its argument.</p>
+</li>
+<li>
+<p><code>inline</code> appears in <code>inline def doubled(n: Int): Int = n * 2</code>. Allows the compiler to expand the method at the call site.</p>
+</li>
+<li>
+<p><code>opaque</code> appears in <code>opaque type RunId = String</code>. Hides the representation from code outside the defining scope.</p>
+</li>
+<li>
+<p><code>open</code> appears in <code>open class ImportSource</code>. Declares that the class is intended to be extended from other files.</p>
+</li>
+<li>
+<p><code>transparent</code> appears in <code>transparent inline def label: &quot;Review&quot; = &quot;Review&quot;</code>. Lets the expanded body participate in the type seen at the call site.</p>
+</li>
+<li>
+<p><code>using</code> appears in <code>def sortedRows(rows: List[String])(using Ordering[String]) = rows.sorted</code>. Requests an ordering from the call context.</p>
+</li>
+<li>
+<p><code>|</code> appears in <code>case &quot;ready&quot; | &quot;review&quot; =&gt; true</code>. Combines patterns as alternatives. It also appears in union types.</p>
+</li>
+<li>
+<p><code>*</code> appears in <code>import java.nio.file.*</code>. Imports the named members using wildcard syntax.</p>
+</li>
+<li>
+<p><code>+</code> appears in <code>trait ReadSource[+A]</code>. Declares covariance. A ReadSource of a subtype can be used in place of a ReadSource of its supertype.</p>
+</li>
+<li>
+<p><code>-</code> appears in <code>trait ReportSink[-A]</code>. Declares contravariance. A sink that accepts a broader type can stand in for one that accepts a narrower type.</p>
+</li>
+</ul>
+<p><code>throws</code> also has a special use in Scala’s experimental checked-exception syntax. For example, <code>def read(): String throws java.io.IOException</code> is the signature of an operation that may need permission to throw that exception. This course uses ordinary <code>try</code> and <code>catch</code>.</p>
+<p><a href="10-keywords-for-decisions-and-errors.html">Previous · Keywords for decisions and errors</a> · <a href="../../index.html">Course contents</a></p>
+</article></main></body></html>

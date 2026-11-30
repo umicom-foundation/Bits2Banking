@@ -978,6 +978,18 @@
       "title": "Follow a native function call in the guest",
       "manuscript": "../../lessons/06-umicom/running-a-cvm-program.md",
       "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/147-read-the-live-uefi-services.html",
+      "title": "Read the live UEFI services",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/147-read-the-live-uefi-services.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/148-check-text-through-a-guest-callback.html",
+      "title": "Check text through a guest callback",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/148-check-text-through-a-guest-callback.md",
+      "kind": "guided-lesson"
     }
   ],
   "claims": {
@@ -1397,6 +1409,22 @@
       "description": "Follow a number into a compiled RISC-V function and read the status and result separately.",
       "lessons": [
         "lessons/146-follow-a-native-call-in-the-guest.html"
+      ]
+    },
+    {
+      "id": "read-the-x64-firmware-tables",
+      "title": "Read the x64 firmware tables",
+      "description": "Follow the functions that firmware supplies to an EFI application.",
+      "lessons": [
+        "lessons/147-read-the-live-uefi-services.html"
+      ]
+    },
+    {
+      "id": "check-a-native-text-callback",
+      "title": "Check a native text callback",
+      "description": "Follow counted text from a compiled RISC-V object into a C writer in the guest.",
+      "lessons": [
+        "lessons/148-check-text-through-a-guest-callback.html"
       ]
     }
   ]

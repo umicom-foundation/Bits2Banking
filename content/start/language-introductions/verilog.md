@@ -27,6 +27,9 @@ A **module** describes a part of the circuit with inputs and outputs. Circuit pa
 
 ## Continue learning
 
+<!-- The course now starts with local setup and keeps the short exercises as supplementary reading.
 [Open the Verilog lessons](../../library/language-courses/study-verilog.html)
+-->
+[Start Learning Verilog](../../lessons/03-native-code/learning-verilog/index.md) · [Short Verilog examples](../../library/language-courses/study-verilog.html#first)
 
 [How programming languages work](index.md)

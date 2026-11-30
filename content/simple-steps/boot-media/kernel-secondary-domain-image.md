@@ -37,6 +37,25 @@ Hart 0       verify the return → release the domain and the stack
 The mailbox is a shared page for observations. In this fixture it holds the
 seed value, the program's live page-table setting, stack address and result.
 
+## Check the space after the program
+
+The page table maps a whole page, even when the program needs only part of it.
+The ELF gives the Kernel two lengths. The **file size** tells it how much to
+copy. The **memory size** tells it where the segment ends. The Kernel also
+clears the padding between that point and the end of the page.
+
+~~~text
+start of page                                           end of page
+| bytes copied from ELF | zero fill inside segment | cleared padding |
+                       file size                  memory size
+~~~
+
+Take a 4,096-byte page. If the segment has a file size of 136 bytes and a
+memory size of 184 bytes, the loader copies 136 bytes and fills 48 with zero.
+The separate padding check covers the remaining 3,912 bytes. In the fixture,
+the Kernel writes nonzero markers at the ends of the padding before clearing
+it. It reads back every padding byte before handing the page to hart 1.
+
 ## Predict a result
 
 1. Use a paper token of `1`. Write it in an eight-bit row as `00000001`.
@@ -61,7 +80,8 @@ ctest --test-dir build/riscv64-secondary-domain --verbose --no-tests=error -R '^
 
 1. Find `hardware.secondary-domain=loaded target=1 elf=verified`. That line
    reports that hart 0 compared the loaded program with the file before the
-   offer.
+   offer. Just before it, look for `hardware.secondary-domain-padding=zero`.
+   That line confirms the separate padding readback.
 2. Find the acknowledged stack receipt and then
    `hardware.secondary-domain=retired target=1 trap=supervisor-ecall machine=restored`.
    The Kernel reached the program's planned exit, checked the result, restored

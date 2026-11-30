@@ -1,0 +1,60 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-typescript/lessons/foundations/08-try-statement-boundary-cases.html
+
+PURPOSE:
+Check accepted, malformed and repeated entries using local Node assertions.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Try the statement boundary cases | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Try the statement boundary cases</h1>
+<p>You can test the parser without opening a file. Give it a short string and compare what it returns with the result you expect. Create <code>src/check-statement.ts</code>.</p>
+<pre><code class="language-typescript">import { deepStrictEqual, strictEqual } from &quot;node:assert/strict&quot;;
+import { parseStatement } from &quot;./statement&quot;;
+
+const entry = { id: 4, status: &quot;posted&quot;, cents: 125 };
+
+deepStrictEqual(parseStatement(JSON.stringify([entry])), {
+  ok: true,
+  entries: [entry],
+});
+deepStrictEqual(parseStatement(&quot;[]&quot;), { ok: true, entries: [] });
+deepStrictEqual(parseStatement(&quot;{&quot;), {
+  ok: false,
+  reason: &quot;The file is not valid JSON.&quot;,
+});
+deepStrictEqual(parseStatement(&quot;{}&quot;), {
+  ok: false,
+  reason: &quot;Expected a list of statement entries.&quot;,
+});
+deepStrictEqual(parseStatement(JSON.stringify([entry, entry])), {
+  ok: false,
+  reason: &quot;Entry 2 repeats ID 4.&quot;,
+});
+strictEqual(parseStatement('[{&quot;id&quot;:4,&quot;status&quot;:&quot;waiting&quot;,&quot;cents&quot;:125}]').ok, false);
+strictEqual(parseStatement('[{&quot;id&quot;:4,&quot;status&quot;:&quot;posted&quot;,&quot;cents&quot;:9007199254740992}]').ok, false);
+strictEqual(parseStatement('[{&quot;id&quot;:4,&quot;status&quot;:&quot;pending&quot;,&quot;cents&quot;:-50}]').ok, true);
+console.log(&quot;Statement checks passed.&quot;);</code></pre>
+<p>Use the compiler again. If it succeeds, run <code>node build/check-statement.js</code>. You should see <code>Statement checks passed.</code>. A failing assertion stops the program before that message and shows the line to inspect.</p>
+<p>An assertion checks a result directly. These checks cover one record, an empty list, invalid JSON, the wrong container, a repeated ID and invalid field values. They also confirm that a safe negative amount is accepted.</p>
+<h2 id="check-the-commands-behaviour-too">Check the command’s behaviour too</h2>
+<p>Make a separate copy of the sample statement called <code>repeated.json</code>. Give the second entry the same ID as the first. Run <code>node build/read-statement.js repeated.json</code>. Expect the line for entry 2 and no counts. Check its exit status immediately.</p>
+<p>The parser checks and this command-line case answer different questions. The first show what data the parser accepts. The command-line case shows how the caller handles a failure. The <a href="../../../practical-web-and-data-foundations/lessons/03-check-a-record-with-typescript.html">existing web and data exercise</a> gives another way to compare a known record with its declared type.</p>
+<p><a href="07-read-an-export-from-disk.html">Previous · Read an export from disk</a> · <a href="09-keywords-for-runtime-instructions.html">Next · Keywords for runtime instructions</a></p>
+</article></main></body></html>

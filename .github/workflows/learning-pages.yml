@@ -10,6 +10,7 @@ on:
       - "labs/**"
       - "learning-packs/**"
       - "knowledge/registries/maths-written-order.tsv"
+      - "knowledge/relationships/lesson-source-coverage.tsv"
       - "dropzone/**"
       - "scripts/**"
       - "tools/**"
@@ -28,6 +29,7 @@ on:
       - "labs/**"
       - "learning-packs/**"
       - "knowledge/registries/maths-written-order.tsv"
+      - "knowledge/relationships/lesson-source-coverage.tsv"
       - "dropzone/**"
       - "scripts/**"
       - "tools/**"
@@ -70,6 +72,16 @@ jobs:
           cmake -S tools/written-course-catalogue -B "$RUNNER_TEMP/btb-written-catalogue" -DBUILD_TESTING=ON
           cmake --build "$RUNNER_TEMP/btb-written-catalogue" --target btb-written-catalogue --parallel 2
           ctest --test-dir "$RUNNER_TEMP/btb-written-catalogue" --output-on-failure --no-tests=error -R '^btb[.]education[.]written_catalogue'
+
+      - name: Check LLM course navigation
+        # Build the checker before CTest reads the live links and source coverage.
+        shell: bash
+        run: |
+          cmake -S tests/content_integrity -B "$RUNNER_TEMP/btb-llm-navigation" -DBUILD_TESTING=ON
+          cmake --build "$RUNNER_TEMP/btb-llm-navigation" --target btb-lesson-navigation --parallel 2
+          ctest --test-dir "$RUNNER_TEMP/btb-llm-navigation" --output-on-failure --no-tests=error -R '^btb[.]education[.]navigation[.]selftest$'
+          ctest --test-dir "$RUNNER_TEMP/btb-llm-navigation" --output-on-failure --no-tests=error -R '^btb[.]education[.]navigation$'
+          ctest --test-dir "$RUNNER_TEMP/btb-llm-navigation" --output-on-failure --no-tests=error -R '^btb[.]education[.]navigation[.]full-series$'
 
       # The runner could not read the separate Framework repository.
       # Site preparation uses the reviewed artwork from this checkout.

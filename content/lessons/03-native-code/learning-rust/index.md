@@ -6,6 +6,18 @@ Rust is a systems programming language used for tools, services and software tha
 
 [Read the introduction to Rust](../../../start/language-introductions/rust.md)
 
+## Rust foundations
+
+1. [Set up Rust on your computer](foundations/01-set-up-rust.md)
+2. [How a Rust program runs](foundations/02-how-a-rust-program-runs.md)
+3. [Review the Rust basics](foundations/03-review-the-rust-basics.md)
+4. [Read one check from the terminal](foundations/04-read-one-check-from-the-terminal.md)
+5. [Check the two fields](foundations/05-check-the-two-fields.md)
+6. [Review several checks](foundations/06-review-several-checks.md)
+7. [Read a handoff file](foundations/07-read-a-handoff-file.md)
+8. [Test the handoff rules](foundations/08-test-the-handoff-rules.md)
+
+
 
 ## Begin with one small project
 

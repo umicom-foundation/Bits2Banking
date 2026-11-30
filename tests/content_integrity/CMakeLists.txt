@@ -62,6 +62,11 @@ if(BUILD_TESTING)
     # Run full navigation validation AFTER staged full HTML files are merged.
     add_test(NAME btb.education.navigation
         COMMAND btb-lesson-navigation --verify "${_btb_repo_root}")
+    # Check the full course separately from the historical staging scope.
+    add_test(NAME btb.education.navigation.full-series
+        COMMAND btb-lesson-navigation --verify-series "${_btb_repo_root}")
+    set_tests_properties(btb.education.navigation.full-series PROPERTIES
+        TIMEOUT 20 LABELS "education;navigation;llm")
 endif()
 
 # Source relationships are checked without building or executing the website.

@@ -1,0 +1,72 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-rust/lessons/foundations/06-review-several-checks.html
+
+PURPOSE:
+Build a vector of distinct checks and calculate the handoff status.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review several checks | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Review several checks</h1>
+<p>A reviewer needs to see what the whole handoff says. Accept at most one row for each stage. A failed check makes the handoff fail. A handoff is ready when all three stages have passed.</p>
+<h2 id="collect-the-input-in-a-vector">Collect the input in a vector</h2>
+<p>Open <code>review.rs</code> from <a href="05-check-the-two-fields.html">Check the two fields</a>. Add the following functions after <code>parse_check</code>. The file-reading program in the next lesson will call them.</p>
+<pre><code class="language-rust">pub fn read_checks(text: &amp;str) -&gt; Result&lt;Vec&lt;Check&gt;, String&gt; {
+    let mut checks: Vec&lt;Check&gt; = Vec::new();
+
+    for (index, line) in text.lines().enumerate() {
+        if line.trim().is_empty() {
+            continue;
+        }
+
+        let check = parse_check(line)
+            .map_err(|reason| format!(&quot;Line {}: {reason}&quot;, index + 1))?;
+
+        if checks.iter().any(|prior| prior.stage == check.stage) {
+            return Err(format!(&quot;Line {}: repeated check.&quot;, index + 1));
+        }
+        checks.push(check);
+    }
+
+    if checks.is_empty() {
+        return Err(String::from(&quot;The handoff contains no checks.&quot;));
+    }
+    Ok(checks)
+}
+
+pub fn handoff_status(checks: &amp;[Check]) -&gt; Status {
+    if checks.iter().any(|check| check.status == Status::Fail) {
+        return Status::Fail;
+    }
+    if checks.len() == 3 &amp;&amp; checks.iter().all(|check| check.status == Status::Pass) {
+        return Status::Pass;
+    }
+    Status::Pending
+}</code></pre>
+<p>A vector holds a sequence that can grow. Each successful pass through the loop adds a value using <code>push</code>. Blank lines are skipped. <code>enumerate</code> starts at zero, so add one when reporting the original file’s line number. An error stops the function before it can return the vector.</p>
+<p>The summary borrows a <strong>slice</strong>, which is a view of the checks. It uses the values that <code>read_checks</code> accepted. Since the parser accepts only three stage names and rejects repeats, three passing entries mean that all stages passed.</p>
+<h2 id="trace-two-files-on-paper">Trace two files on paper</h2>
+<table><thead><tr><th scope="col">Lines in the file</th><th scope="col">What the functions return</th></tr></thead><tbody>
+<tr><th scope="row"><code>build=pass</code>, <code>tests=pass</code></th><td>Two distinct checks. Status is pending because packaging is absent.</td></tr>
+<tr><th scope="row"><code>build=pass</code>, <code>tests=fail</code>, <code>package=pending</code></th><td>Three distinct checks. Status is fail.</td></tr>
+<tr><th scope="row"><code>build=pass</code>, <code>build=fail</code></th><td>An error on line 2. No collection is returned.</td></tr>
+</tbody></table>
+<p>Why does the last case report a repeated check? If the program picked one of the two values, the result would depend on which row appeared first or last. The duplicate gives the reviewer something concrete to fix.</p>
+<p><a href="05-check-the-two-fields.html">Previous · Check the two fields</a> · <a href="07-read-a-handoff-file.html">Next · Read a handoff file</a></p>
+</article></main></body></html>

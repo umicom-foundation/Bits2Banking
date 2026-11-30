@@ -1,0 +1,85 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-verilog/lessons/11-keywords-for-blocks-and-tests.html
+
+PURPOSE:
+Index the Verilog-2005 keywords used to describe logic and test activity.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verilog keywords for blocks and tests | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Verilog keywords for blocks and tests</h1>
+<p>Use this reference after the device labs. The examples are fragments for the declared language context. Configuration, strengths, and timing constructs may require tools beyond the RTL simulation used in the labs.</p>
+<h2 id="always-initial"><code>always</code>, <code>initial</code></h2>
+<p>Start a recurring procedural block or a block that starts once at time zero.</p>
+<pre><code class="language-verilog">always @(posedge clk) stored &lt;= data; initial $display(&quot;simulation starts&quot;);</code></pre>
+<h2 id="begin-end"><code>begin</code>, <code>end</code></h2>
+<p>Group several statements into one sequential block.</p>
+<pre><code class="language-verilog">begin data = 8'hA5; request = 1'b1; end</code></pre>
+<h2 id="if-else"><code>if</code>, <code>else</code></h2>
+<p>Choose an action according to a condition.</p>
+<pre><code class="language-verilog">if (reset) stored &lt;= 8'h00; else if (write_enable) stored &lt;= data;</code></pre>
+<h2 id="case-default-endcase"><code>case</code>, <code>default</code>, <code>endcase</code></h2>
+<p>Match a value and use default when no item matches.</p>
+<pre><code class="language-verilog">case (address) 2'b00: data = status; default: data = 8'h00; endcase</code></pre>
+<h2 id="casez"><code>casez</code></h2>
+<p>Use Z or question mark bits as wildcards. Check unknowns separately if they should fail the test.</p>
+<pre><code class="language-verilog">casez (address) 4'b10??: mapped = 1'b1; default: mapped = 1'b0; endcase</code></pre>
+<h2 id="casex"><code>casex</code></h2>
+<p>Use X and Z as wildcards. This can hide unknown values in the address under test.</p>
+<pre><code class="language-verilog">casex (address) 4'b1xxx: mapped = 1'b1; default: mapped = 1'b0; endcase</code></pre>
+<h2 id="for-while"><code>for</code>, <code>while</code></h2>
+<p>Repeat procedural work with a counter or until a condition changes. The while body below waits for the next edge.</p>
+<pre><code class="language-verilog">for (row = 0; row &lt; 4; row = row + 1) check_row(row); while (!done) @(posedge clk);</code></pre>
+<h2 id="repeat-forever"><code>repeat</code>, <code>forever</code></h2>
+<p>Repeat a fixed number of times or keep repeating. A testbench clock must advance simulation time.</p>
+<pre><code class="language-verilog">repeat (4) @(posedge clk); forever #5 clk = ~clk;</code></pre>
+<h2 id="wait"><code>wait</code></h2>
+<p>Resume when an expression is true.</p>
+<pre><code class="language-verilog">wait (rsp_valid === 1'b1);</code></pre>
+<h2 id="posedge-negedge"><code>posedge</code>, <code>negedge</code></h2>
+<p>Trigger a block at a rising or falling transition. For 0/1 signals these are the 0-to-1 and 1-to-0 changes.</p>
+<pre><code class="language-verilog">always @(posedge clk) stored &lt;= input_byte; always @(negedge clk) $display(&quot;stored=%h&quot;, stored);</code></pre>
+<h2 id="or"><code>or</code></h2>
+<p>In an event control, respond to either event. It is also the name of a primitive gate.</p>
+<pre><code class="language-verilog">always @(posedge clk or posedge reset) if (reset) stored &lt;= 8'h00; else stored &lt;= data;</code></pre>
+<h2 id="event"><code>event</code></h2>
+<p>Name a simulation event that another process can trigger or wait for.</p>
+<pre><code class="language-verilog">event request_sent; initial begin #1 -&gt; request_sent; end initial @(request_sent) $display(&quot;request issued&quot;);</code></pre>
+<h2 id="fork-join"><code>fork</code>, <code>join</code></h2>
+<p>Run branches concurrently and continue after all of them finish.</p>
+<pre><code class="language-verilog">fork #1 req_valid = 1'b1; #2 rsp_ready = 1'b1; join</code></pre>
+<h2 id="disable"><code>disable</code></h2>
+<p>End a named block early. A simulation monitor can use it to stop listening.</p>
+<pre><code class="language-verilog">begin : monitor @(posedge clk); if (reset) disable monitor; $display(&quot;active&quot;); end</code></pre>
+<h2 id="function-endfunction"><code>function</code>, <code>endfunction</code></h2>
+<p>Define a calculation that returns a value. A Verilog-2005 function cannot wait for simulation time.</p>
+<pre><code class="language-verilog">function [7:0] identity; input [7:0] sample; begin identity = sample; end endfunction</code></pre>
+<h2 id="task-endtask-automatic"><code>task</code>, <code>endtask</code>, <code>automatic</code></h2>
+<p>Define a reusable procedure. Automatic storage gives each invocation its own local variables.</p>
+<pre><code class="language-verilog">task automatic check_byte; input [7:0] expected; begin if (data !== expected) $display(&quot;mismatch&quot;); end endtask</code></pre>
+<h2 id="force-release"><code>force</code>, <code>release</code></h2>
+<p>Temporarily override a signal in simulation and remove the override later.</p>
+<pre><code class="language-verilog">force dut.rsp_valid = 1'b1; #10; release dut.rsp_valid;</code></pre>
+<h2 id="deassign"><code>deassign</code></h2>
+<p>End the legacy procedural continuous assignment created by assign inside a procedural block. Ordinary RTL uses plain procedural or continuous assignments instead.</p>
+<pre><code class="language-verilog">initial begin assign test_reg = observed; #5; deassign test_reg; end</code></pre>
+<h2 id="primitive-table-endtable-endprimitive"><code>primitive</code>, <code>table</code>, <code>endtable</code>, <code>endprimitive</code></h2>
+<p>Define a user primitive with a truth table. The following primitive copies its one input.</p>
+<pre><code class="language-verilog">primitive copy_bit(y, a); output y; input a; table 0 : 0; 1 : 1; x : x; endtable endprimitive</code></pre>
+<nav aria-label="Lesson navigation"><a href="../index.html">Course guide</a> · <a rel="prev" href="10-keywords-for-modules-and-values.html">Previous lesson</a> · <a rel="next" href="12-keywords-for-gates-and-timing.html">Next lesson</a></nav>
+</article></main></body></html>

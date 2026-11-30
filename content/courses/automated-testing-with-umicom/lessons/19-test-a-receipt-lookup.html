@@ -1,0 +1,87 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/automated-testing-with-umicom/lessons/19-test-a-receipt-lookup.html
+
+PURPOSE:
+Teach the same tested receipt lookup in the standalone course edition.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test the same receipt lookup in five languages | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Test the same receipt lookup in five languages</h1>
+<p><a href="../index.html">Course contents</a> · <a href="01-write-the-expected-result.html">Write the expected result</a></p>
+<p>Imagine a receipt viewer that keeps a sorted index of recorded receipt numbers. Its lookup answers one question. Where is this receipt in the list? A wrong answer could open the wrong record, so agree on the answer before running the program.</p>
+<h2>Before you start</h2>
+<ol><li>Open PowerShell on Windows or Bash on Linux. Use an editor to save plain text files.</li>
+<li>Use a local C23 compiler, CMake and Ninja. Check <code>cmake --version</code> and <code>ninja --version</code>. Check <code>gcc --version</code> in a GNU-based Windows terminal or <code>cc --version</code> in Bash. If a command is missing, install the tool for your operating system, open a new terminal and check again.</li>
+<li>Save the <a href="../../../labs/native/receipt-lookup-tests/receipt_lookup.c">C source</a> and <a href="../../../labs/native/receipt-lookup-tests/CMakeLists.txt">CMakeLists.txt</a> in one practice folder. Open that folder in the terminal. You only need the other tools if you choose to run the comparisons.</li></ol>
+<h2>Decide what the lookup should do</h2>
+<table><thead><tr><th scope="col">Position</th><th scope="col">0</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th></tr></thead>
+<tbody><tr><th scope="row">Receipt number</th><td>17</td><td>43</td><td>68</td><td>92</td></tr></tbody></table>
+<p>Positions start at zero. Return the position when the receipt is present. Return <code>-1</code> when it is missing. Never use <code>-1</code> as a position in the list.</p>
+<p>For 60, the comparison with 68 tells you to look only at 17 and 43. Neither matches. For 92, look only at 68 and 92. The match is at position 3. This is a fixed, four-item example of dividing the search in half. <a href="../../learning-algorithms/lessons/03-binary-search-and-preconditions.html">See how the general binary-search loop works</a>.</p>
+<figure><pre>                  Receipt number
+                        │
+                 Is it below 68?
+                  ╱             ╲
+               Yes               No
+         Check 17 and 43    Check 68 and 92
+                  ╲             ╱
+             Use the position or −1</pre><figcaption>One comparison chooses which two receipt numbers to check.</figcaption></figure>
+<pre><code>IF receipt is below 68
+    IF receipt equals 17, give back 0
+    IF receipt equals 43, give back 1
+ELSE
+    IF receipt equals 68, give back 2
+    IF receipt equals 92, give back 3
+GIVE BACK -1</code></pre>
+<h2>Run the unit tests</h2>
+<p>A unit test checks one small part of a program. Each case sends one receipt number to the lookup and compares the answer with an expected value. The split case checks exactly 68.</p>
+<ol><li>Use PowerShell or Bash from the practice folder. Run each line separately and stop on errors.</li></ol>
+<pre><code>cmake -S . -B build -G Ninja
+cmake --build build
+ctest --test-dir build --output-on-failure --no-tests=error</code></pre>
+<ol start="2"><li>Look for seven passing cases. An empty test run fails because of <code>--no-tests=error</code>.</li></ol>
+<figure><pre>Test #1: receipt.lookup.first  … Passed
+Test #3: receipt.lookup.split  … Passed
+Test #5: receipt.lookup.gap    … Passed
+100% tests passed, 0 tests failed out of 7</pre><figcaption>Terminal mock-up showing three of the seven rows and the summary.</figcaption></figure>
+<ol start="3"><li>In a practice copy, change only <code>if (target &lt; 68)</code> to <code>if (target &lt;= 68)</code>. Build again and run the command below. Find <code>split: 68 -&gt; -1 (expected 2)</code>. Restore the original comparison, rebuild and run all seven cases.</li></ol>
+<pre><code>ctest --test-dir build -R '^receipt[.]lookup[.]split$' --output-on-failure --no-tests=error</code></pre>
+<h2>Compare the same decision in each language</h2>
+<table><thead><tr><th scope="col">Language</th><th scope="col">The comparison that selects the lower half</th></tr></thead>
+<tbody><tr><th scope="row">C</th><td><code>if (target &lt; 68) {</code></td></tr>
+<tr><th scope="row">Java</th><td><code>if (target &lt; 68) {</code></td></tr>
+<tr><th scope="row">Umicom C</th><td><code>if (input &lt; 68) {</code></td></tr>
+<tr><th scope="row">Python</th><td><code>if target &lt; 68:</code></td></tr>
+<tr><th scope="row">RV64 Assembly</th><td><code>li t0, 68</code> followed by <code>blt a0, t0, .Llower</code></td></tr></tbody></table>
+<ul><li><a href="../../../labs/native/receipt-lookup-tests/receipt_lookup.c">C</a> compares and returns integers through the lookup function. Use CTest above.</li>
+<li><a href="../../../labs/native/receipt-lookup-tests/ReceiptLookup.java">Java</a> puts the lookup in a static method. With JDK 11 or newer, run <code>java ReceiptLookup.java</code>.</li>
+<li><a href="../../../labs/native/receipt-lookup-tests/receipt_lookup.uc">Umicom C</a> updates <code>index</code> and returns once at the end. With the signed-input profile, run the two Umicom C commands below.</li>
+<li><a href="../../../labs/native/receipt-lookup-tests/receipt_lookup.py">Python</a> uses indentation to mark the branches. Run <code>python receipt_lookup.py</code> in PowerShell or <code>python3 receipt_lookup.py</code> in Bash.</li>
+<li><a href="../../../labs/native/receipt-lookup-tests/receipt_lookup_rv64.S">RV64 Assembly</a> uses <code>blt</code> and <code>beq</code> for decisions. Register <code>a0</code> carries the input and answer. Build it on RV64 Linux with the C driver.</li></ul>
+<pre><code>umicom-c compile-input receipt_lookup.uc build/receipt-lookup.umcb
+umicom-c exec-input build/receipt-lookup.umcb 68</code></pre>
+<p>In PowerShell or Bash, expect <code>Result: 2</code> for 68 and <code>Result: -1</code> if you run the second command with 60.</p>
+<pre><code class="language-bash">gcc -std=c2x -DBTB_USE_RV64_LOOKUP receipt_lookup.c receipt_lookup_rv64.S -o build/receipt-lookup-rv64
+./build/receipt-lookup-rv64 split</code></pre>
+<p>The Bash commands require RV64 Linux and the GCC C23 mode selected by <code>c2x</code>. Expect <code>split: 68 -&gt; 2 (expected 2)</code>. On other machines, trace the Assembly branches while reading the C version.</p>
+<h2>Use the same check in continuous integration</h2>
+<p>Continuous integration, or CI, runs checks on a shared runner after a change. After checkout, set the job's working directory to <code>content/labs/native/receipt-lookup-tests</code>. Use the same configure, build and CTest commands. Each stage can report its own error. A failed unit check gives CTest a failing exit code.</p>
+<p><strong>Recap.</strong> Decide what each result means, including missing data. Check a boundary and a gap as well as an ordinary match. Run the same named cases locally and in CI.</p>
+<p><a href="08-read-a-workflow-summary.html">Continue with the workflow summary lesson</a> · <a href="../index.html">Return to the course</a></p>
+</article></main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

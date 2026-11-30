@@ -1,0 +1,77 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-rust/lessons/foundations/08-test-the-handoff-rules.html
+
+PURPOSE:
+Add Rust unit tests for accepted, refused and incomplete input.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test the handoff rules | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Test the handoff rules</h1>
+<p>Run your checks every time you change the parser. A <strong>unit test</strong> calls one part of a program with a known input and checks the result. These tests call the functions in <code>review.rs</code> directly.</p>
+<h2 id="add-tests-beside-the-functions">Add tests beside the functions</h2>
+<p>Append this module to <code>review.rs</code> after the other functions.</p>
+<pre><code class="language-rust">#[cfg(test)]
+mod tests {
+    use super::{handoff_status, parse_check, read_checks, Stage, Status};
+
+    #[test]
+    fn parses_names_and_whitespace() {
+        let check = parse_check(&quot; tests = pending &quot;).expect(&quot;valid check&quot;);
+        assert_eq!(check.stage, Stage::Tests);
+        assert_eq!(check.status, Status::Pending);
+    }
+
+    #[test]
+    fn rejects_duplicates_at_the_original_line() {
+        let error = read_checks(&quot;build=pass\n\nbuild=fail\n&quot;)
+            .expect_err(&quot;duplicate must fail&quot;);
+        assert_eq!(error, &quot;Line 3: repeated check.&quot;);
+    }
+
+    #[test]
+    fn rejects_empty_and_unknown_values() {
+        assert!(read_checks(&quot;\n \n&quot;).is_err());
+        assert!(parse_check(&quot;other=pass&quot;).is_err());
+        assert!(parse_check(&quot;tests=unknown&quot;).is_err());
+        assert!(parse_check(&quot;tests:pass&quot;).is_err());
+    }
+
+    #[test]
+    fn distinguishes_incomplete_failed_and_ready() {
+        let pending = read_checks(&quot;build=pass\ntests=pass\n&quot;).expect(&quot;valid checks&quot;);
+        assert_eq!(handoff_status(&amp;pending), Status::Pending);
+
+        let failed = read_checks(&quot;tests=fail\n&quot;).expect(&quot;valid check&quot;);
+        assert_eq!(handoff_status(&amp;failed), Status::Fail);
+
+        let ready = read_checks(&quot;package=pass\nbuild=pass\ntests=pass\n&quot;)
+            .expect(&quot;valid checks&quot;);
+        assert_eq!(handoff_status(&amp;ready), Status::Pass);
+    }
+}</code></pre>
+<p><code>#[cfg(test)]</code> includes the module when building the tests. The <code>#[test]</code> attribute marks each function the test runner should call. <code>assert_eq!</code> compares two values and reports the difference if they disagree.</p>
+<h2 id="build-the-test-executable">Build the test executable</h2>
+<pre><code class="language-bash">rustc-1.85 --edition=2024 --test review.rs -o review-tests
+./review-tests</code></pre>
+<p>Expect four passing tests. If a test fails, read its name and the message beneath it. Keep the same input while you work out which rule is wrong. Add a case for a mixed-order handoff with an explicit <code>pending</code> stage. Predict the outcome before running the test.</p>
+<h2 id="find-a-keyword-or-continue-into-c">Find a keyword or continue into C</h2>
+<p>The <a href="../../../rust-keyword-reference/index.html">Rust 2024 keyword reference</a> covers strict, reserved and contextual keywords. For the next step in this course, <a href="../03-represent-success-and-refusal.html">read how a Rust caller handles success and refusal from C</a>.</p>
+<p><a href="07-read-a-handoff-file.html">Previous · Read a handoff file</a> · <a href="../../index.html">Course contents</a></p>
+</article></main></body></html>

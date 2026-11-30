@@ -43,7 +43,11 @@ MIT for original learning material. Linked references retain their own terms.
     <article>
       <h1>Check a record with TypeScript</h1>
 
+<!-- The earlier instructions used a browser editor. The active steps use the local TypeScript project and retain the original exercise.
 <p>Opening TypeScript for the first time? <a href="../../../library/language-courses/study-typescript.html">Set up the browser editor and run a three-line program</a>, then return here.</p>
+-->
+
+<p><a href="../../../courses/learning-typescript/lessons/foundations/01-set-up-typescript.html">Set up TypeScript on your computer</a> before compiling this exercise.</p>
 
 
 <p><a href="../../../library/language-courses/typescript-course.html">TypeScript course and syntax table</a></p>
@@ -72,10 +76,22 @@ const entry: Entry = {id: 3, status: &quot;pending&quot;, cents: 500};
 console.log(entry.status + &quot; &quot; + entry.cents);</code></pre>
       <p>Read <code>const entry: Entry</code> aloud as “give the name entry a value of type Entry”. <code>number</code> covers more than whole cents. A later check still has to enforce that real input is a safe whole number.</p>
       <h2 id="try-the-checker">Try the checker</h2>
-      <p>Predict the output for the valid example. If you already have the TypeScript compiler and Node.js on your computer, save the code as <code>entry.ts</code> and run these commands from the directory that contains it. You can still do the prediction and check on paper.</p>
+      <!-- The earlier instructions used a browser editor. The active steps use the local TypeScript project and retain the original exercise.
+<p>Predict the output for the valid example. If you already have the TypeScript compiler and Node.js on your computer, save the code as <code>entry.ts</code> and run these commands from the directory that contains it. You can still do the prediction and check on paper.</p>
       <pre><code class="language-text">tsc --strict --noEmitOnError entry.ts
 node entry.js</code></pre>
-      <p>The valid output is <code>pending 500</code>. Now change the word <code>pending</code> in the value assigned to <code>entry</code> to <code>waiting</code>. Leave the type definition as it is. The checker should say that <code>waiting</code> is not one of the allowed values. With <code>--noEmitOnError</code>, a failing compilation writes no new JavaScript file. If <code>entry.js</code> exists from an earlier successful run, it still contains that earlier result.</p>
+-->
+
+<p>Predict the output. Save the example as <code>src/alternate-entry.ts</code> in the TypeScript practice folder, then compile it.</p>
+<pre><code class="language-powershell">.\node_modules\.bin\tsc.cmd --project tsconfig.json</code></pre>
+<pre><code class="language-bash">./node_modules/.bin/tsc --project tsconfig.json</code></pre>
+<p>After a successful compile, run <code>node build/alternate-entry.js</code>.</p>
+
+<!-- The output path belongs to the local course project. The earlier compiler example is retained for review.
+<p>The valid output is <code>pending 500</code>. Now change the word <code>pending</code> in the value assigned to <code>entry</code> to <code>waiting</code>. Leave the type definition as it is. The checker should say that <code>waiting</code> is not one of the allowed values. With <code>--noEmitOnError</code>, a failing compilation writes no new JavaScript file. If <code>entry.js</code> exists from an earlier successful run, it still contains that earlier result.</p>
+-->
+
+<p>The valid output is <code>pending 500</code>. Now change the word <code>pending</code> in the value assigned to <code>entry</code> to <code>waiting</code>. Leave the type definition as it is. The checker should say that <code>waiting</code> is not one of the allowed values. With <code>--noEmitOnError</code>, a failing compilation writes no new JavaScript file. If <code>build/alternate-entry.js</code> exists from an earlier successful run, it still contains that earlier result.</p>
       <h2 id="connect-to-umicom">Connect to Umicom</h2>
       <p>In a Studio project, try writing a test expectation beside a declaration. The type checker can catch the wrong source text, while an input check can catch an unexpected value in a saved file at run time. Both checks protect an import exercise.</p>
       <ul>

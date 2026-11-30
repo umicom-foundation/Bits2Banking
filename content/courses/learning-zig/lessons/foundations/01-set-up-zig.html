@@ -1,0 +1,58 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-zig/lessons/foundations/01-set-up-zig.html
+
+PURPOSE:
+Install the same compiler version used by the Zig and shared C lessons.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up Zig on your computer | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Set up Zig on your computer</h1>
+<p>Zig translates source into machine code for a chosen platform. This course uses Zig <strong>0.15.2</strong>, the version used by the later shared C lab. Check the version before starting an exercise.</p>
+<h2 id="windows-with-powershell">Windows with PowerShell</h2>
+<p>Open Windows PowerShell or PowerShell 7 from Start. If you want to install PowerShell 7 and WinGet is available, use <code>winget install --id Microsoft.PowerShell --exact --source winget</code> and reopen Start.</p>
+<p><img alt="Windows Start search showing the PowerShell choices" src="../../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg"></p>
+<p>Run these commands separately in PowerShell. The first installs the pinned release. If the second cannot find the command, open a new PowerShell window and try again.</p>
+<pre><code class="language-powershell">winget install --id zig.zig --exact --version 0.15.2 --source winget
+Get-Command zig
+zig version</code></pre>
+<p>The last command should print <code>0.15.2</code>. If it prints another release, <code>Get-Command zig -All</code> shows which compiler PowerShell finds first. If the pinned package is unavailable or a newer version is already installed, use the archive steps below to select the teaching version for this session.</p>
+<h2 id="windows-with-a-separate-archive">Windows with a separate archive</h2>
+<p>In Settings, open <strong>System</strong>, then <strong>About</strong> and read <strong>System type</strong>. The commands below are for x64. If it says ARM64, replace <code>x86_64</code> in the release name with <code>aarch64</code>.</p>
+<pre><code class="language-powershell">Set-Location $HOME
+$ZigRelease = 'zig-x86_64-windows-0.15.2'
+Invoke-WebRequest &quot;https://ziglang.org/download/0.15.2/$ZigRelease.zip&quot; -OutFile &quot;$ZigRelease.zip&quot;
+(Get-FileHash -Algorithm SHA256 &quot;$ZigRelease.zip&quot;).Hash</code></pre>
+<p>For x64 the expected hash is <code>3a0ed1e8799a2f8ce2a6e6290a9ff22e6906f8227865911fb7ddec3cc14cb0c</code>. For ARM64 it is <code>b926465f8872bf983422257cd9ec248bb2b270996fbe8d57872cca13b56fc370</code>. Letters may appear in upper or lower case. If the hash differs, stop before unpacking.</p>
+<pre><code class="language-powershell">Expand-Archive &quot;$ZigRelease.zip&quot; -DestinationPath &quot;$HOME\zig-course-tools&quot;
+$env:Path = &quot;$HOME\zig-course-tools\$ZigRelease;$env:Path&quot;
+zig version</code></pre>
+<p>The PATH change lasts for this PowerShell window. In a new window, use the installed WinGet compiler or set the same archive path again.</p>
+<h2 id="linux-with-bash">Linux with Bash</h2>
+<p>Open a terminal and run <code>uname -m</code>. Use the x86_64 commands below for x86_64. For aarch64, replace <code>x86_64</code> with <code>aarch64</code> in the archive and PATH commands and use the matching hash.</p>
+<pre><code class="language-bash">cd &quot;$HOME&quot;
+ZIG_RELEASE=zig-x86_64-linux-0.15.2
+curl --fail --show-error --location --output &quot;$ZIG_RELEASE.tar.xz&quot; &quot;https://ziglang.org/download/0.15.2/$ZIG_RELEASE.tar.xz&quot;
+sha256sum &quot;$ZIG_RELEASE.tar.xz&quot;</code></pre>
+<p>The x86_64 hash is <code>02aa270f183da276e5b5920b1dac44a63f1a49e55050ebde3aecc9eb82f93239</code>. The aarch64 hash is <code>958ed7d1e00d0ea76590d27666efbf7a932281b3d7ba0c6b01b0ff26498f667f</code>. Continue only when the hash matches your architecture. On Ubuntu, if the terminal cannot find curl or the XZ support, install the <code>curl</code> and <code>xz-utils</code> packages with <code>sudo apt update</code> and <code>sudo apt install curl xz-utils</code>, then repeat the download or extraction step.</p>
+<pre><code class="language-bash">mkdir -p &quot;$HOME/zig-course-tools&quot;
+tar -xJf &quot;$ZIG_RELEASE.tar.xz&quot; -C &quot;$HOME/zig-course-tools&quot;
+export PATH=&quot;$HOME/zig-course-tools/$ZIG_RELEASE:$PATH&quot;
+zig version</code></pre>
+<p>Save the course files in a separate practice folder. In PowerShell, run <code>New-Item -ItemType Directory -Path &quot;$HOME\zig-import-review&quot; -Force</code>, then <code>Set-Location &quot;$HOME\zig-import-review&quot;</code>. In Bash, run <code>mkdir -p &quot;$HOME/zig-import-review&quot;</code>, then <code>cd &quot;$HOME/zig-import-review&quot;</code>. Open that folder in your editor and keep the same terminal for the exercises.</p>
+<nav aria-label="Lesson navigation"><a href="../../index.html">Course contents</a> · <a rel="next" href="02-read-types-and-functions.html">Next lesson</a></nav>
+</article></main></body></html>

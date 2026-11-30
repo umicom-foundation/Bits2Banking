@@ -1,0 +1,63 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-scala/lessons/foundations/06-check-a-complete-handoff.html
+
+PURPOSE:
+Collect checked rows in order and report the first invalid or repeated record.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a complete import handoff | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check a complete import handoff</h1>
+<p>A handoff usually contains more than one result. Read each line in order and collect valid rows. If a line is wrong, report where to look and stop. Use the same parser you wrote for a single row.</p>
+<h2 id="prepare-the-input">Prepare the input</h2>
+<p>Create <code>import-runs.txt</code> in the practice folder with these lines.</p>
+<pre><code class="language-text">RUN-41,accepted,12
+RUN-42,review,3
+RUN-43,accepted,0</code></pre>
+<p>Then save the following as <code>ImportBatch.scala</code>.</p>
+<pre><code class="language-scala">object ImportBatch:
+  def parse(text: String): Either[String, Vector[ImportRow]] =
+    val result = text.linesIterator.zipWithIndex.foldLeft[
+      Either[String, Vector[ImportRow]]
+    ](Right(Vector.empty)) { case (soFar, (line, index)) =&gt;
+      soFar.flatMap { rows =&gt;
+        if line.trim.isEmpty then
+          Right(rows)
+        else
+          ImportRow.parse(line).left.map(reason =&gt; s&quot;Line ${index + 1}: $reason&quot;)
+            .flatMap { row =&gt;
+              if rows.exists(_.id == row.id) then
+                Left(s&quot;Line ${index + 1}: repeated ID ${row.id}.&quot;)
+              else
+                Right(rows :+ row)
+            }
+      }
+    }
+
+    result.flatMap(rows =&gt; Either.cond(rows.nonEmpty, rows, &quot;No import rows found.&quot;))</code></pre>
+<p>A <code>Vector</code> is an ordered collection. <code>foldLeft</code> processes each line in order. The accumulated value is either the rows accepted so far or the first error. The outer <code>flatMap</code> only calls the next check if the earlier lines produced a <code>Right</code>. Blank lines do not add a record, but they still count toward line numbers.</p>
+<p><code>exists</code> checks for an earlier row with the same ID. The expression <code>rows :+ row</code> returns a vector with the new row at its end. This is enough for a short practice file. Large imports would use a different strategy to track identifiers efficiently.</p>
+<h2 id="exercise">Exercise</h2>
+<p>On paper, trace the three records in the sample. Then replace the third ID with <code>RUN-41</code>. Which line would the parser report? Would any rows reach the report writer?</p>
+<details>
+<summary>Check your answer</summary>
+<p>Line 3 has the repeated identifier. The function returns that error in a Left. The next lesson will only write a report after receiving a Right.</p>
+</details>
+<p><a href="05-check-the-import-fields.html">Previous · Check the import fields</a> · <a href="07-save-a-review-report.html">Next · Save a separate review report</a></p>
+</article></main></body></html>

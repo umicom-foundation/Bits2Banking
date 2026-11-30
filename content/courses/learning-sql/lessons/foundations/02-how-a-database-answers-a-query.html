@@ -1,0 +1,49 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/foundations/02-how-a-database-answers-a-query.html
+
+PURPOSE:
+Explain relational tables, SQLite’s role, and the difference between reading and writing.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How a database answers a query | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>How a database answers a query</h1>
+<p>A database organises records so a program can store them and find them again. In a relational database, a <strong>table</strong> holds one kind of record. A <strong>row</strong> describes one record. A <strong>column</strong> holds the same kind of information about each row.</p>
+<p>An application might keep an <strong>outbox</strong> with a row for each item waiting to be delivered. One column holds the item’s ID. Others hold its destination and current state. The practice course uses made-up items. It does not deliver them.</p>
+<h2 id="from-a-question-to-rows">From a question to rows</h2>
+<pre><code class="language-text">Terminal input     Database engine                       Terminal output
+SQL statement  -&gt;  read the statement and carry it out -&gt; matching rows or an error</code></pre>
+<p>SQL describes the data you want and the conditions it should meet. The engine decides how to find the matching rows. This style is called <strong>declarative</strong>. An application can still use step-by-step code around a query, for example to ask SQLite for rows and then display them.</p>
+<p>SQLite can work inside an application as a library. Its command-line tool is a separate way to talk to the same kind of database engine. From the terminal you enter a statement just as an application would pass a statement to the library.</p>
+<h2 id="what-a-statement-can-do">What a statement can do</h2>
+<table><thead><tr><th scope="col">Task</th><th scope="col">What the engine does</th></tr></thead><tbody>
+<tr><th scope="row">Read queued items</th><td>Finds rows and returns chosen columns.</td></tr>
+<tr><th scope="row">Add an outbox item</th><td>Creates a new row if it follows the table’s rules.</td></tr>
+<tr><th scope="row">Update one state</th><td>Changes the value in matching rows.</td></tr>
+<tr><th scope="row">Group related changes</th><td>Lets the caller keep them together or undo the group.</td></tr>
+</tbody></table>
+<p>A change to data needs a row selection as well as a new value. If you only intend to edit one row, identify it before writing. A <strong>transaction</strong> groups work so a later decision can keep or undo the changes.</p>
+<h2 id="quick-check">Quick check</h2>
+<p>A person asks for the IDs of items still queued. Should this statement modify a row? What happens to the exercise database if you close the terminal’s in-memory SQLite session?</p>
+<details>
+<summary>Check your answers</summary>
+<p>The question only reads the rows. Closing the connection discards the in-memory database.</p>
+</details>
+<p><a rel="prev" href="01-set-up-sqlite.html">Previous · Set up SQLite</a> · <a rel="next" href="03-plan-an-outbox-table.html">Next · Plan a small outbox table</a></p>
+</article></main></body></html>

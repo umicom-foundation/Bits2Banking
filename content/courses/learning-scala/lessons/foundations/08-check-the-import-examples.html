@@ -1,0 +1,54 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-scala/lessons/foundations/08-check-the-import-examples.html
+
+PURPOSE:
+Run small checks of the parsing rules without reading or writing a file.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check the import examples | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check the import examples</h1>
+<p>A test gives a function an input you can control and checks what comes back. Start with the row and batch parsers. Neither one needs a file, a treasury system or an account.</p>
+<p>Save the following as <code>CheckImportExamples.scala</code>.</p>
+<pre><code class="language-scala">@main def checkImportExamples(): Unit =
+  val accepted = ImportRow(&quot;RUN-41&quot;, RunStatus.Accepted, 12)
+  assert(ImportRow.parse(&quot;RUN-41, accepted, 12&quot;) == Right(accepted))
+  assert(ImportRow.parse(&quot;RUN-41,accepted,-1&quot;).isLeft)
+  assert(ImportRow.parse(&quot;RUN-41,accepted,2147483648&quot;).isLeft)
+  assert(ImportRow.parse(&quot;RUN-41,unknown,1&quot;).isLeft)
+
+  val valid = &quot;RUN-41,accepted,12\n\nRUN-42,review,3\n&quot;
+  assert(ImportBatch.parse(valid).map(_.map(_.id)) == Right(Vector(&quot;RUN-41&quot;, &quot;RUN-42&quot;)))
+
+  val repeated = &quot;RUN-41,accepted,12\n\nRUN-41,review,3\n&quot;
+  assert(ImportBatch.parse(repeated) == Left(&quot;Line 3: repeated ID RUN-41.&quot;))
+  assert(ImportBatch.parse(&quot;\n \n&quot;) == Left(&quot;No import rows found.&quot;))
+  println(&quot;Import checks passed.&quot;)</code></pre>
+<p>Run this command in PowerShell or Bash.</p>
+<pre><code class="language-text">scala-cli run ImportRow.scala ImportBatch.scala CheckImportExamples.scala --scala 3.9.0 --jvm 17 --server=false</code></pre>
+<p>Expect <code>Import checks passed.</code> after any tool messages. An assertion stops the program if its condition is false. Read the reported line and compare the actual parser result with the expected one before changing either.</p>
+<h2 id="add-one-check">Add one check</h2>
+<p>Which side of <code>Either</code> should contain the result of a row with four fields? Add a check for <code>RUN-41,accepted,12,extra</code>, then run the same command. Your change should not open or modify <code>review.txt</code>.</p>
+<details>
+<summary>Check your answer</summary>
+<p>The row should produce a Left because the parser accepts exactly three fields. Check that isLeft is true.</p>
+</details>
+<p>A parser test cannot confirm that an existing report is safe on disk. Use the previous lesson’s second-save exercise for that. The following reference helps you look up language words you have met and recognise those you will see later.</p>
+<p><a href="07-save-a-review-report.html">Previous · Save a separate review report</a> · <a href="09-keywords-for-names-and-definitions.html">Next · Keywords for names and definitions</a></p>
+</article></main></body></html>

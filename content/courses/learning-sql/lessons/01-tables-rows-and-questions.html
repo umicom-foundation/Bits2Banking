@@ -23,10 +23,15 @@ MIT for original learning material; linked references retain their own terms.
 <main id="main" class="simple-page"><article><h1>Tables, rows and questions</h1>
 
 <h2>Open a SQL prompt and ask one question</h2>
+<p><a href="foundations/01-set-up-sqlite.html">Set up SQLite on your computer</a>, then run <code>sqlite3 :memory:</code> in PowerShell or Bash. At the SQLite prompt, enter the following exercise.</p>
+
+<!-- The earlier exercise opened an external download page and referred to a browser editor. The local setup lesson now serves Windows and Ubuntu. Keep the earlier steps for source review.
+<h2>Open a SQL prompt and ask one question</h2>
 
 <p><a href="https://www.sqlite.org/download.html">SQLite downloads</a></p>
 
 <ol><li>On a Windows x64 computer, open the link above and find Precompiled Binaries for Windows. Download the sqlite-tools-win-x64 ZIP. In File Explorer, right-click the download and choose Extract All.</li><li>Open the extracted folder that contains sqlite3.exe. Click its address bar, type powershell and press Enter. A PowerShell window opens in that folder. Enter .\sqlite3.exe :memory: and press Enter. Wait for the sqlite&gt; prompt. This opens a temporary practice database.</li><li>At the sqlite&gt; prompt, type the line below and press Enter. Leave the prompt itself out of the command. On another platform you can use the SQLite browser editor described later on this page.</li></ol>
+-->
 
 <p>Plan in plain words: add 12 minutes on the bus to 8 minutes on foot, then show the total.</p>
 
@@ -45,7 +50,12 @@ MIT for original learning material; linked references retain their own terms.
 <h2>What you will learn</h2>
 <p>A database stores organised information. A table contains rows about one kind of thing; each column describes one property. SQL is a language for asking a database to store, change or retrieve information. Start with a learning catalogue rather than a real bank database.</p>
 <h2>Open a disposable workspace</h2>
+<p>Run <code>sqlite3 :memory:</code> in your terminal. This creates a database that lasts until you close that connection.</p>
+
+<!-- The earlier route mentioned a browser editor. Use the local SQLite shell from the setup lesson for this exercise.
 <p>Use the SQLite browser fiddle linked in the reference, or install the SQLite command-line tool from its official site. In a terminal run <code>sqlite3 :memory:</code>. The special name creates a temporary database that disappears when that connection closes. A terminal accepts commands typed by you; SQLite then displays its own prompt for SQL. Do not type prompt symbols as part of the commands.</p>
+-->
+
 <pre><code class="language-sql">CREATE TABLE lesson (
   id INTEGER PRIMARY KEY,
   title TEXT NOT NULL,
@@ -68,7 +78,10 @@ Result:    row 1 only</code></pre>
 <p><a href="../../learning-computer-architecture/index.html">Review the prerequisite course</a>.</p>
 <h2>Source and further reading</h2>
 <p><a href="../../framework-and-finance/framework-boundaries/lessons/shared-services.html">Read the related Umicom example</a>. Path: <code>content/courses/framework-and-finance/framework-boundaries/lessons/shared-services.html</code>. This reference connects the topic to the codebase; it does not imply a language runtime or adapter is implemented in Umicom.</p>
+<!-- The course now provides local setup and a reference in its own reading order.
 <p><a href="https://www.sqlite.org/quickstart.html">Technical reference</a>. Check the version requirements in the lesson before practical work.</p>
+-->
+<p><a href="foundations/08-keywords-abort-to-current-timestamp.html">Find a SQLite keyword</a>.</p>
 <p><a href="../../../lessons/04-web/learning-sql/01-tables-rows-and-questions.md">Read this lesson as Markdown</a>.</p>
 <p><a href="../index.html">Course contents</a> · <a href="02-changes-and-transactions.html">Next: Changes and transactions</a></p></article></main>
 <footer><div class="container">Sammy Hegab · Umicom Foundation · Original learning material.</div></footer></body></html>

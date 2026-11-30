@@ -1,0 +1,83 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-scala/lessons/foundations/10-keywords-for-decisions-and-errors.html
+
+PURPOSE:
+Explain how Scala uses regular words for branches, loops and recovery.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keywords for decisions and errors | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Keywords for decisions and errors</h1>
+<p>Use these words to follow what happens after the program reads a value. A condition chooses a branch. A match considers the shape or content of a value. A loop repeats work.</p>
+<h2 id="find-a-keyword">Find a keyword</h2>
+<ul>
+<li>
+<p><code>case</code> appears in <code>case Right(row) =&gt; row.id</code>. Selects the branch containing a successful result.</p>
+</li>
+<li>
+<p><code>catch</code> appears in <code>catch { case _: java.io.IOException =&gt; &quot;Read failed&quot; }</code>. Handles an exception from the corresponding try block.</p>
+</li>
+<li>
+<p><code>do</code> appears in <code>while pending &gt; 0 do pending -= 1</code>. Introduces the body of this loop.</p>
+</li>
+<li>
+<p><code>else</code> appears in <code>if accepted then &quot;Ready&quot; else &quot;Review&quot;</code>. Introduces the alternative expression.</p>
+</li>
+<li>
+<p><code>false</code> appears in <code>val accepted = false</code>. Uses the Boolean value for a false answer.</p>
+</li>
+<li>
+<p><code>finally</code> appears in <code>try readReport() finally closeInput()</code>. Runs the closing action when control leaves the try block.</p>
+</li>
+<li>
+<p><code>for</code> appears in <code>for row &lt;- rows yield row.id</code>. Builds a collection of identifiers from the collection of rows.</p>
+</li>
+<li>
+<p><code>if</code> appears in <code>if count &gt;= 0 then &quot;Valid&quot; else &quot;Invalid&quot;</code>. Chooses one result after checking a condition.</p>
+</li>
+<li>
+<p><code>match</code> appears in <code>status match { case &quot;review&quot; =&gt; true; case _ =&gt; false }</code>. Compares the status with patterns in order.</p>
+</li>
+<li>
+<p><code>null</code> appears in <code>val line: String = null</code>. Represents a missing reference under the default null rules. The lessons use Option for a missing input line.</p>
+</li>
+<li>
+<p><code>return</code> appears in <code>return false</code>. Leaves the enclosing named method with this result. An expression at the end of a method can also supply the result.</p>
+</li>
+<li>
+<p><code>then</code> appears in <code>if accepted then &quot;Ready&quot; else &quot;Review&quot;</code>. Separates the condition from the expression used when it is true.</p>
+</li>
+<li>
+<p><code>throw</code> appears in <code>throw new IllegalArgumentException(&quot;Expected a run ID&quot;)</code>. Raises an exception.</p>
+</li>
+<li>
+<p><code>true</code> appears in <code>val present = true</code>. Uses the Boolean value for a true answer.</p>
+</li>
+<li>
+<p><code>try</code> appears in <code>try readReport() catch { case _: java.io.IOException =&gt; &quot;Read failed&quot; }</code>. Runs an operation whose exception can be handled by the associated catch.</p>
+</li>
+<li>
+<p><code>while</code> appears in <code>while pending &gt; 0 do pending -= 1</code>. Repeats while the condition is true.</p>
+</li>
+<li>
+<p><code>yield</code> appears in <code>for row &lt;- rows yield row.id</code>. Says which value to produce for each item in this for expression.</p>
+</li>
+</ul>
+<p><a href="09-keywords-for-names-and-definitions.html">Previous · Keywords for names and definitions</a> · <a href="11-symbols-and-contextual-keywords.html">Next · Symbols and contextual keywords</a></p>
+</article></main></body></html>

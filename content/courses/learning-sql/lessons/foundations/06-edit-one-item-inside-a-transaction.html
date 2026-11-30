@@ -1,0 +1,58 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/foundations/06-edit-one-item-inside-a-transaction.html
+
+PURPOSE:
+Preview a precise row edit, roll it back, and repeat it with a commit.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edit one item inside a transaction | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Edit one item inside a transaction</h1>
+<p>You are going to mark item 104 as sent and increase its attempt count. First inspect that item. The selection lists the same ID and starting state the update will require.</p>
+<pre><code class="language-sql">SELECT id, state, attempts FROM outbox
+WHERE id = 104 AND state = 'queued';</code></pre>
+<p>Expect one row with state queued and zero attempts. If it is absent, check whether you are using the original practice data.</p>
+<h2 id="rehearse-the-change">Rehearse the change</h2>
+<p>Enter the statements one at a time. If SQLite reports an error after <code>BEGIN</code>, stop and use <code>ROLLBACK;</code> to leave the rehearsal.</p>
+<pre><code class="language-sql">BEGIN;
+UPDATE outbox
+SET state = 'sent', attempts = attempts + 1
+WHERE id = 104 AND state = 'queued';
+SELECT changes() AS rows_changed;
+SELECT id, state, attempts FROM outbox WHERE id IN (104, 107) ORDER BY id;</code></pre>
+<p><code>BEGIN</code> starts a transaction. The condition on ID singles out the entry. The state condition also requires the item to be queued when the update runs. <code>changes()</code> reports the count from the latest data change on this connection.</p>
+<p>Expect one change. Item 104 should be sent with one attempt. Item 107 should still be queued with zero attempts.</p>
+<pre><code class="language-sql">ROLLBACK;
+SELECT id, state, attempts FROM outbox WHERE id = 104;</code></pre>
+<p>Expect item 104 to be queued again with zero attempts. The rollback undid the rehearsal.</p>
+<h2 id="keep-the-change">Keep the change</h2>
+<ol>
+<li>
+<p>Repeat the <code>BEGIN</code>, <code>UPDATE</code> and both checks from the rehearsal.</p>
+</li>
+<li>
+<p>If the outcome matches, type <code>COMMIT;</code>. If it differs, type <code>ROLLBACK;</code> and check the data.</p>
+</li>
+<li>
+<p>Run the two-item query again. The change to item 104 is now committed to this practice database.</p>
+</li>
+</ol>
+<p>A commit does not make an in-memory database permanent. Keep the connection open for the summary lesson. The example changes a practice label. No work is sent to another system.</p>
+<p><a rel="prev" href="05-find-the-queued-items.html">Previous · Find the queued items</a> · <a rel="next" href="07-read-a-group-summary.html">Next · Read a group summary</a></p>
+</article></main></body></html>

@@ -2,11 +2,17 @@
 
 ## Open a SQL prompt and ask one question
 
+[Set up SQLite on your computer](foundations/01-set-up-sqlite.md), then run `sqlite3 :memory:` in PowerShell or Bash. At the SQLite prompt, enter the following exercise.
+
+<!-- The earlier exercise opened an external download page and referred to a browser editor. The local setup lesson now serves Windows and Ubuntu. Keep the earlier steps for source review.
+## Open a SQL prompt and ask one question
+
 [SQLite downloads](https://www.sqlite.org/download.html)
 
 1. On a Windows x64 computer, open the link above and find Precompiled Binaries for Windows. Download the sqlite-tools-win-x64 ZIP. In File Explorer, right-click the download and choose Extract All.
 2. Open the extracted folder that contains sqlite3.exe. Click its address bar, type powershell and press Enter. A PowerShell window opens in that folder. Enter .\sqlite3.exe :memory: and press Enter. Wait for the sqlite> prompt. This opens a temporary practice database.
 3. At the sqlite> prompt, type the line below and press Enter. Leave the prompt itself out of the command. On another platform you can use the SQLite browser editor described later on this page.
+-->
 
 Plan in plain words: add 12 minutes on the bus to 8 minutes on foot, then show the total.
 
@@ -32,7 +38,11 @@ A database stores organised information. A table contains rows about one kind of
 
 ## Open a disposable workspace
 
+Run `sqlite3 :memory:` in your terminal. This creates a database that lasts until you close that connection.
+
+<!-- The earlier route mentioned a browser editor. Use the local SQLite shell from the setup lesson for this exercise.
 Use the SQLite browser fiddle linked in the reference, or install the SQLite command-line tool from its official site. In a terminal run `sqlite3 :memory:`. The special name creates a temporary database that disappears when that connection closes. A terminal accepts commands typed by you; SQLite then displays its own prompt for SQL. Do not type prompt symbols as part of the commands.
+-->
 
 ```sql
 CREATE TABLE lesson (
@@ -73,7 +83,11 @@ The linked Framework architecture lesson distinguishes shared data services from
 
 [Read the related Umicom example](../../../courses/framework-and-finance/framework-boundaries/lessons/shared-services.html). Path: `content/courses/framework-and-finance/framework-boundaries/lessons/shared-services.html`. This reference connects the topic to the codebase; it does not imply a language runtime or adapter is implemented in Umicom.
 
+<!-- The course now provides local setup and a reference in its own reading order.
 [Technical reference](https://www.sqlite.org/quickstart.html). Check the version requirements in the lesson before practical work.
+-->
+
+[Find a SQLite keyword](foundations/08-keywords-abort-to-current-timestamp.md).
 
 [Read this lesson as HTML](../../../courses/learning-sql/lessons/01-tables-rows-and-questions.html).
 

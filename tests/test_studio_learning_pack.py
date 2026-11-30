@@ -387,6 +387,8 @@ def _course_lesson_count(manifest_name):
         "freebasic-language-foundations.json": "03-native-code/learning-freebasic/foundations",
         "go-language-foundations.json": "02-programming/learning-go/foundations",
         "haskell-language-foundations.json": "02-programming/learning-haskell/foundations",
+        "powershell-language-foundations.json": "02-programming/learning-powershell/foundations",
+        "r-language-foundations.json": "02-programming/learning-r/foundations",
         "d-language-foundations.json": "03-native-code/learning-d/foundations",
         "umicom-c-language-foundations.json": "03-native-code/umicom-c-keyword-reference/foundations",
         "daily-cash-practice.json": "07-practical-domains/daily-cash-practice",
@@ -521,6 +523,30 @@ def test_course_starts_open_in_order_in_both_offline_editions(course_name):
             lesson = (course / step[field]).resolve()
             assert lesson.is_file() and lesson.relative_to(ROOT).as_posix() in resources
 
+
+def test_rust_foundations_precede_the_original_rust_lessons():
+    course = ROOT / "content/courses/learning-rust"
+    registry = json.loads((course / "course.json").read_text(encoding="utf-8"))
+    manifest = json.loads((ROOT / "learning-packs/learning-rust.json").read_text(encoding="utf-8"))
+    starts = registry["gettingStarted"]
+    assert [Path(step["path"]).stem for step in starts] == [
+        "01-set-up-rust",
+        "02-how-a-rust-program-runs",
+        "03-review-the-rust-basics",
+        "04-read-one-check-from-the-terminal",
+        "05-check-the-two-fields",
+        "06-review-several-checks",
+        "07-read-a-handoff-file",
+        "08-test-the-handoff-rules",
+        "set-up-your-workspace",
+        "add-two-journey-times",
+        "choose-a-journey-limit",
+    ]
+    expected = [(course / step[field]).resolve().relative_to(ROOT).as_posix()
+                for step in starts + registry["lessons"]
+                for field in ("path", "manuscript")]
+    resources = [row["path"] for row in manifest["resources"] if row["kind"] == "lesson"]
+    assert resources == expected
 
 def test_kotlin_foundations_precede_existing_lessons_in_both_editions():
     course = ROOT / "content/courses/learning-kotlin"

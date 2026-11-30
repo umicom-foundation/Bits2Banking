@@ -1,0 +1,42 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/introduction-to-calypso-api-development/lessons/14-investigate-a-settlement-break.html
+
+PURPOSE:
+Teach how to investigate a settlement break.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Investigate a settlement break | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Investigate a settlement break</h1>
+<p>A break is a difference that needs review. Use the same executable and compare the original sample with these copies. Keep the trade ID, version and value date with your result.</p>
+<table><thead><tr><th scope="col">File</th><th scope="col">Expected result</th><th scope="col">First thing to check</th></tr></thead><tbody><tr><td><a href="../../../labs/finance/fx-settlement-readback/amount-break.txt">amount-break.txt</a></td><td>PAY: amount</td><td>The reported GBP payment is one penny higher. Check the exact amount and currency scale.</td></tr>
+<tr><td><a href="../../../labs/finance/fx-settlement-readback/stale-version.txt">stale-version.txt</a></td><td>PAY: trade-version</td><td>The reported payment uses version 6. Find the approval evidence for version 7 before comparing amounts.</td></tr>
+<tr><td><a href="../../../labs/finance/fx-settlement-readback/date-break.txt">date-break.txt</a></td><td>RECEIVE: value-date</td><td>The USD receipt is reported for a day later. Recheck the agreed value date.</td></tr>
+<tr><td><a href="../../../labs/finance/fx-settlement-readback/repeated-direction.txt">repeated-direction.txt</a></td><td>Refused</td><td>Both rows say PAY. The file cannot describe both legs.</td></tr>
+<tr><td><a href="../../../labs/finance/fx-settlement-readback/wrong-scale.txt">wrong-scale.txt</a></td><td>Refused</td><td>The reported GBP amount has three decimal places. Return to the source mapping and preserve the exact input.</td></tr></tbody></table>
+<h2>Check each behaviour</h2>
+<p>Repeat the command from the previous lesson with one of those filenames. Exit 0 means both rows match. Exit 3 means the input was valid and one or both legs need review. Exit 2 means the file was refused before a review was printed.</p>
+<pre><code class="language-text">Trade: FX-TRAINING-2041 version 7
+PAY: amount
+RECEIVE: match
+Result: review</code></pre>
+<p>To recheck all six supplied cases, run <code>ctest --test-dir build/fx-settlement-readback --output-on-failure --no-tests=error</code>. Each case checks the program’s exit status and output.</p>
+<h2>Keep the evidence together</h2>
+<p>For a change to an approved sandbox adapter, save the input, format version, program build identity and result together. Run the same accepted and refused examples before and after the change. If the change must be reversed, restore the previous reviewed package and configuration, then repeat those comparisons before resuming work.</p>
+<p>Two amounts can agree while the trade version differs. The review should lead with the version, since that tells you which agreement supplied the amount. Continue with <a href="../../introduction-to-treasury-management-systems/index.html">treasury management systems</a> to see how later cash and accounting checks use their own records.</p>
+<nav aria-label="Lesson links"><a href="../index.html">Course contents</a> · <a rel="prev" href="13-run-a-native-settlement-review.html">Previous lesson</a></nav>
+</article></main></body></html>

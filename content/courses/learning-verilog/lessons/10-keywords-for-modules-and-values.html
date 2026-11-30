@@ -1,0 +1,76 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-verilog/lessons/10-keywords-for-modules-and-values.html
+
+PURPOSE:
+Index the Verilog-2005 keywords used in declarations and connections.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verilog keywords for modules and values | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Verilog keywords for modules and values</h1>
+<p>Use this reference after the device labs. The examples are fragments for the declared language context. Configuration, strengths, and timing constructs may require tools beyond the RTL simulation used in the labs.</p>
+<h2 id="module-endmodule"><code>module</code>, <code>endmodule</code></h2>
+<p>Begin and close a module.</p>
+<pre><code class="language-verilog">module decoder(input wire a, output wire y); assign y = a; endmodule</code></pre>
+<h2 id="macromodule"><code>macromodule</code></h2>
+<p>Legacy alternative spelling for a module declaration.</p>
+<pre><code class="language-verilog">macromodule legacy_port(input wire a); endmodule</code></pre>
+<h2 id="input-output-inout"><code>input</code>, <code>output</code>, <code>inout</code></h2>
+<p>Declare a port that reads, drives, or shares a connection.</p>
+<pre><code class="language-verilog">module ports(input wire rx, output wire tx, inout wire pad); assign tx = rx; endmodule</code></pre>
+<h2 id="wire-tri-uwire"><code>wire</code>, <code>tri</code>, <code>uwire</code></h2>
+<p>Declare a plain net, a net often used for tri-state drivers, or a net restricted to one driver.</p>
+<pre><code class="language-verilog">wire sample; tri shared_pin; uwire unique_source;</code></pre>
+<h2 id="reg-integer-time"><code>reg</code>, <code>integer</code>, <code>time</code></h2>
+<p>Declare a procedural value, a signed integer, or an unsigned time value.</p>
+<pre><code class="language-verilog">reg [7:0] stored; integer row; time sample_time;</code></pre>
+<h2 id="real-realtime"><code>real</code>, <code>realtime</code></h2>
+<p>Store a real number or a real-valued simulation time.</p>
+<pre><code class="language-verilog">real threshold; realtime arrival; initial arrival = $realtime;</code></pre>
+<h2 id="signed"><code>signed</code></h2>
+<p>Treat a packed vector as signed in expressions where signed arithmetic applies.</p>
+<pre><code class="language-verilog">reg signed [7:0] temperature;</code></pre>
+<h2 id="unsigned"><code>unsigned</code></h2>
+<p>Reserved for possible future use by Verilog-2005. Omit signed for a normal unsigned packed vector. The second declaration below is intentionally invalid in this dialect.</p>
+<pre><code class="language-verilog">wire [7:0] byte_value; wire unsigned;</code></pre>
+<h2 id="parameter-localparam"><code>parameter</code>, <code>localparam</code></h2>
+<p>Name a value callers may override, or a local constant callers cannot override.</p>
+<pre><code class="language-verilog">parameter WIDTH = 8; localparam [1:0] ID_ADDRESS = 2'b01;</code></pre>
+<h2 id="defparam"><code>defparam</code></h2>
+<p>Override a parameter in an existing instance by its hierarchical name. An instance parameter override normally keeps the connection easier to read.</p>
+<pre><code class="language-verilog">register_bank bank(); defparam bank.WIDTH = 8;</code></pre>
+<h2 id="assign"><code>assign</code></h2>
+<p>Give a net a continuous driver that updates with changes to its input expression.</p>
+<pre><code class="language-verilog">assign accept = select &amp; read_request;</code></pre>
+<h2 id="scalared-vectored"><code>scalared</code>, <code>vectored</code></h2>
+<p>Describe how a tool may expand a net vector. Many tools treat these annotations as optional hints.</p>
+<pre><code class="language-verilog">wire scalared [3:0] lanes; wire vectored [3:0] word_bus;</code></pre>
+<h2 id="generate-endgenerate-genvar"><code>generate</code>, <code>endgenerate</code>, <code>genvar</code></h2>
+<p>Create repeated hardware during elaboration. One copy of the assignment is created for each lane.</p>
+<pre><code class="language-verilog">genvar lane; generate for (lane = 0; lane &lt; 4; lane = lane + 1) begin : lane_copy assign out_bus[lane] = in_bus[lane]; end endgenerate</code></pre>
+<h2 id="config-endconfig-design"><code>config</code>, <code>endconfig</code>, <code>design</code></h2>
+<p>Name a configuration and select its top-level design. Configuration support varies by tool.</p>
+<pre><code class="language-verilog">config demo_cfg; design work.top; endconfig</code></pre>
+<h2 id="cell-instance-liblist-use"><code>cell</code>, <code>instance</code>, <code>liblist</code>, <code>use</code></h2>
+<p>Choose a library search list for a cell type or select the implementation for a named instance within a configuration.</p>
+<pre><code class="language-verilog">cell decoder liblist devices; instance top.decode use devices.decoder_impl;</code></pre>
+<h2 id="library-incdir-include"><code>library</code>, <code>incdir</code>, <code>include</code></h2>
+<p>Declare a source library or include another library map. Unprefixed include in a map is separate from the backtick include directive inside Verilog source.</p>
+<pre><code class="language-verilog">library devices ./rtl/*.v -incdir ./rtl/include; include ./extra.map;</code></pre>
+<nav aria-label="Lesson navigation"><a href="../index.html">Course guide</a> · <a rel="prev" href="09-review-the-design-before-a-board.html">Previous lesson</a> · <a rel="next" href="11-keywords-for-blocks-and-tests.html">Next lesson</a></nav>
+</article></main></body></html>

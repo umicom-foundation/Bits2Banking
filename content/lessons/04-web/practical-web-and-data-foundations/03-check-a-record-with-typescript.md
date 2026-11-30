@@ -27,7 +27,11 @@ TypeScript builds on JavaScript by letting programmers describe the types of val
 [Read the introduction to TypeScript](../../../start/language-introductions/typescript.md)
 
 
+<!-- The earlier instructions used a browser editor. The active steps use the local TypeScript project and retain the original exercise.
 Opening TypeScript for the first time? [Set up the browser editor and run a three-line program](../../../library/languages/typescript.md), then return here.
+-->
+
+[Set up TypeScript on your computer](../../../lessons/04-web/learning-typescript/foundations/01-set-up-typescript.md) before compiling this exercise.
 
 
 
@@ -64,14 +68,32 @@ Read `const entry: Entry` aloud as â€œgive the name entry a value of type Entryâ
 
 ## Try the checker
 
+<!-- The earlier instructions used a browser editor. The active steps use the local TypeScript project and retain the original exercise.
 Predict the output for the valid example. If you already have the TypeScript compiler and Node.js on your computer, save the code as `entry.ts` and run these commands from the directory that contains it. You can still do the prediction and check on paper.
 
 ```text
 tsc --strict --noEmitOnError entry.ts
 node entry.js
 ```
+-->
 
+Predict the output. Save the example as `src/alternate-entry.ts` in the TypeScript practice folder, then compile it.
+
+~~~powershell
+.\node_modules\.bin\tsc.cmd --project tsconfig.json
+~~~
+
+~~~bash
+./node_modules/.bin/tsc --project tsconfig.json
+~~~
+
+After a successful compile, run `node build/alternate-entry.js`.
+
+<!-- The output path belongs to the local course project. The earlier compiler example is retained for review.
 The valid output is `pending 500`. Now change the word `pending` in the value assigned to `entry` to `waiting`. Leave the type definition as it is. The checker should say that `waiting` is not one of the allowed values. With `--noEmitOnError`, a failing compilation writes no new JavaScript file. If `entry.js` exists from an earlier successful run, it still contains that earlier result.
+-->
+
+The valid output is `pending 500`. Now change the word `pending` in the value assigned to `entry` to `waiting`. Leave the type definition as it is. The checker should say that `waiting` is not one of the allowed values. With `--noEmitOnError`, a failing compilation writes no new JavaScript file. If `build/alternate-entry.js` exists from an earlier successful run, it still contains that earlier result.
 
 ## Connect to Umicom
 

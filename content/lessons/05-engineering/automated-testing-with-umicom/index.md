@@ -39,6 +39,17 @@ Define a passing result, preview a small native test plan and keep evidence for 
 - [Check a shorter Windows build path](16-check-a-shorter-windows-build-path.md)
 - [Check available build and temporary space](17-check-available-build-and-temporary-space.md)
 - [Separate a skip from a test that could not start](18-separate-a-skip-from-a-test-that-could-not-start.md)
+- [Test the same receipt lookup in five languages](19-test-a-receipt-lookup.md)
+
+## Follow a route through the course
+
+```text
+Write an expected result → Test one lookup → Read a CI workflow summary
+           │
+           └────────────→ Choose target operations → Check cleanup
+```
+
+Take the lookup route to practise unit testing. Follow the target operations route when you need to review what a test is allowed to do before it starts.
 
 ## Try the optional native lab
 

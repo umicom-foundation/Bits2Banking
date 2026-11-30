@@ -1,5 +1,7 @@
 # 5. PowerShell: your first commands and scripts
 
+If you are new to the shell, start with [Set up PowerShell on your computer](learning-powershell/foundations/01-set-up-powershell-on-your-computer.md). Then [review the PowerShell basics](learning-powershell/foundations/03-review-the-powershell-basics.md) before trying the commands on this page.
+
 PowerShell is a command shell and scripting language widely used to manage Windows computers. Unlike many text-only shells, PowerShell can pass **objects** between commands. An object carries named properties: for example, a file has a name, size and modification time.
 
 You can use PowerShell to explore a computer, organise project files, run compilers, inspect Git repositories and automate repeatable tasks.

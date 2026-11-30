@@ -27,6 +27,8 @@ Queries are usually **declarative**. You describe the information you need and t
 
 ## Continue learning
 
+[Read Learning SQL in order](../../lessons/04-web/learning-sql/index.md). Start with local setup, then create and query a temporary outbox.
+
 [Open the SQL lessons](../../courses/learning-sql/index.html)
 
 [How programming languages work](index.md)

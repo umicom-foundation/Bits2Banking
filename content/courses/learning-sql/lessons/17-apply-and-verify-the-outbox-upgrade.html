@@ -1,0 +1,58 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-sql/lessons/17-apply-and-verify-the-outbox-upgrade.html
+
+PURPOSE:
+Run the guarded upgrade and verify the committed result from a new connection.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apply and verify the outbox upgrade | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html">
+<img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Apply and verify the outbox upgrade</h1>
+<p>Use the copies from <a href="16-prepare-and-copy-a-version-one-outbox.html">Prepare and copy a version-one outbox</a>. Open <code>upgrade-to-version-two.sql</code> in a text editor. Follow the three parts before running it.</p>
+<ol>
+<li>
+<p><code>BEGIN IMMEDIATE</code> starts the write transaction. The guard then reads the version and checks the four expected column definitions. A failed check stops the batch before changing the main schema.</p>
+</li>
+<li>
+<p><code>ALTER TABLE</code> adds the optional note. The check permits a note only on a failed row. <code>CREATE INDEX</code> adds a way for SQLite to find rows by state and ID.</p>
+</li>
+<li>
+<p>The script writes version 2 and commits. The version and schema are in the same transaction.</p>
+</li>
+</ol>
+<p>The column check describes this practice database. It is one part of a migration contract. A deployed application may also need to verify other structures, permissions and history before a change.</p>
+<h2 id="run-the-upgrade-on-the-working-copy">Run the upgrade on the working copy</h2>
+<p>Use PowerShell or Bash in the practice folder.</p>
+<pre><code class="language-text">sqlite3 -batch -bail &quot;file:outbox-upgrade.db?mode=rw&quot; &quot;.read upgrade-to-version-two.sql&quot;</code></pre>
+<p>The quoted SQLite filename requests an existing file that can be read and written. It does not create a file if the name is wrong. The migration can succeed without printing a result. Immediately check the command’s exit status with <code>$LASTEXITCODE</code> in PowerShell or <code>$?</code> in Bash. Expect zero.</p>
+<p>If SQLite reports that the database is locked, stop. Close other practice connections, inspect the file and retry only if it is still at version 1. Do not change the version number by hand.</p>
+<h2 id="inspect-what-committed">Inspect what committed</h2>
+<pre><code class="language-text">sqlite3 -batch -bail -readonly outbox-upgrade.db &quot;.read inspect-outbox.sql&quot;
+sqlite3 -batch -bail -readonly outbox-upgrade.db &quot;.read report-version-two.sql&quot;
+sqlite3 -batch -bail -readonly outbox-original.db &quot;.read inspect-outbox.sql&quot;</code></pre>
+<table><thead><tr><th scope="col">Check</th><th scope="col">Upgraded copy</th><th scope="col">Original file</th></tr></thead><tbody>
+<tr><th scope="row">Version</th><td>2</td><td>1</td></tr>
+<tr><th scope="row">Columns</th><td>The original four plus last_error</td><td>The original four</td></tr>
+<tr><th scope="row">State index</th><td>outbox_by_state</td><td>Absent</td></tr>
+<tr><th scope="row">Original ID and value fields</th><td>The same four rows</td><td>The same four rows</td></tr>
+</tbody></table>
+<p>In the new report, each old row shows <code>(not recorded)</code> as the failure note. This is display text for a missing value. SQLite did not fill the stored note with that phrase.</p>
+<p>Try the upgrade command on <code>outbox-upgrade.db</code> a second time. Expect a nonzero exit status and a version guard error. Reopen the file for inspection. It should still be version 2 and contain the same four rows.</p>
+<p><a href="../index.html">Course contents</a> · <a rel="prev" href="16-prepare-and-copy-a-version-one-outbox.html">Previous · Prepare and copy a version-one outbox</a> · <a rel="next" href="18-rehearse-an-upgrade-failure.html">Next · Rehearse an upgrade failure</a></p>
+</article></main></body></html>

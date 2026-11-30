@@ -1,0 +1,36 @@
+<!--
+Umicom Bits2Banking
+File: content/labs/hardware/verilog-device/request-and-response.svg
+
+PURPOSE:
+Show request acceptance, holding and completion across clock edges.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 285" role="img" aria-labelledby="title description">
+  <title id="title">A response waits for the caller</title>
+  <desc id="description">Edge one captures a status byte. Edge two holds it while ready is low. Edge three releases it with ready high. Edge four accepts the next address.</desc>
+  <rect width="760" height="285" rx="12" fill="#f2f6fa"/>
+  <g fill="none" stroke="#becdd8" stroke-width="2">
+    <path d="M190 39V244M328 39V244M466 39V244M604 39V244"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" fill="#203247">
+    <text x="190" y="29" text-anchor="middle">Edge 1</text><text x="328" y="29" text-anchor="middle">Edge 2</text>
+    <text x="466" y="29" text-anchor="middle">Edge 3</text><text x="604" y="29" text-anchor="middle">Edge 4</text>
+    <text x="22" y="101">Clock</text><text x="22" y="161">Response valid</text><text x="22" y="220">Response ready</text>
+  </g>
+  <g fill="none" stroke="#166579" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M165 109H190V82H222V109H328V82H360V109H466V82H498V109H604V82H636V109H728"/>
+    <path d="M165 169H190V144H466V169H604V144H728"/>
+    <path d="M165 228H411V203H520V228H728"/>
+  </g>
+  <g fill="#203247" font-family="system-ui, sans-serif" font-size="16">
+    <text x="190" y="267" text-anchor="middle">Capture</text><text x="328" y="267" text-anchor="middle">Hold</text>
+    <text x="466" y="267" text-anchor="middle">Release</text><text x="604" y="267" text-anchor="middle">Capture next</text>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-rust/lessons/foundations/07-read-a-handoff-file.html
+
+PURPOSE:
+Read the whole file, validate it, and return a status to the terminal.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read a handoff file | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read a handoff file</h1>
+<p>The program can now read a saved handoff. It will report one outcome after checking the whole file. Keep <code>review.rs</code> from the previous lesson in the practice folder.</p>
+<h2 id="create-a-sample-handoff">Create a sample handoff</h2>
+<p>Run <code>nano handoff.txt</code> and enter these three lines.</p>
+<pre><code class="language-text">build=pass
+tests=pass
+package=pass</code></pre>
+<p>Save as <code>handoff.txt</code>. The program opens that file in its current working directory.</p>
+<h2 id="add-the-program-that-reads-the-file">Add the program that reads the file</h2>
+<p>Create <code>review_handoff.rs</code> beside <code>review.rs</code>.</p>
+<pre><code class="language-rust">mod review;
+
+use review::Status;
+use std::{fs, process::ExitCode};
+
+fn main() -&gt; ExitCode {
+    let text = match fs::read_to_string(&quot;handoff.txt&quot;) {
+        Ok(text) =&gt; text,
+        Err(error) =&gt; {
+            eprintln!(&quot;Could not read handoff.txt: {error}&quot;);
+            return ExitCode::from(3);
+        }
+    };
+
+    let checks = match review::read_checks(&amp;text) {
+        Ok(checks) =&gt; checks,
+        Err(reason) =&gt; {
+            eprintln!(&quot;{reason}&quot;);
+            return ExitCode::from(3);
+        }
+    };
+
+    let (message, status): (&amp;str, u8) = match review::handoff_status(&amp;checks) {
+        Status::Pass =&gt; (&quot;ready&quot;, 0),
+        Status::Fail =&gt; (&quot;failed&quot;, 1),
+        Status::Pending =&gt; (&quot;pending&quot;, 2),
+    };
+
+    println!(&quot;Handoff: {message}&quot;);
+    ExitCode::from(status)
+}</code></pre>
+<p><code>read_to_string</code> reads the file as UTF-8. The program checks for a file or decoding error before trying to interpret the lines. The vector is only used when the whole file was accepted. <code>eprintln!</code> sends diagnostics to standard error. <code>ExitCode</code> tells the shell what happened as a number.</p>
+<h2 id="compile-and-try-four-outcomes">Compile and try four outcomes</h2>
+<pre><code class="language-bash">rustc-1.85 --edition=2024 review_handoff.rs -o review-handoff
+./review-handoff
+printf '%s\n' &quot;$?&quot;</code></pre>
+<p>Check the exit status immediately after each run. In Bash, another command would replace the value of <code>$?</code>. Use Nano to edit the sample between runs.</p>
+<table><thead><tr><th scope="col">Input</th><th scope="col">Expected result</th><th scope="col">Exit status</th></tr></thead><tbody>
+<tr><th scope="row">Three passing checks</th><td><code>Handoff: ready</code></td><td>0</td></tr>
+<tr><th scope="row">Change <code>tests=pass</code> to <code>tests=fail</code></th><td><code>Handoff: failed</code></td><td>1</td></tr>
+<tr><th scope="row">Restore the tests and change packaging to <code>package=pending</code></th><td><code>Handoff: pending</code></td><td>2</td></tr>
+<tr><th scope="row">Add a second <code>build</code> line after the three existing lines</th><td><code>Line 4: repeated check.</code> on standard error</td><td>3</td></tr>
+</tbody></table>
+<p>The program does not start a build or change the handoff. It reads three short practice checks. A real tool receiving untrusted or large files would need to set and enforce a size limit before reading the whole file into memory.</p>
+<p>If the file cannot be found, run <code>pwd</code> and <code>ls</code>. If you see an error with a line number, correct that line and run the executable again. Changes to the handoff do not require recompiling the program.</p>
+<p><a href="06-review-several-checks.html">Previous · Review several checks</a> · <a href="08-test-the-handoff-rules.html">Next · Test the handoff rules</a></p>
+</article></main></body></html>
