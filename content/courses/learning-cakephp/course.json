@@ -1,0 +1,30 @@
+{
+  "schema": "umicom.learning.course",
+  "version": 1,
+  "title": "Learning CakePHP",
+  "status": "introductory-lessons-available",
+  "requiresAccount": false,
+  "requiresInstallation": false,
+  "practicalRequirements": "Reading needs no installation. The hands-on lessons use PHP, Composer and a local CakePHP project.",
+  "lessons": [
+    {
+      "path": "lessons/01-set-up-cakephp.html",
+      "title": "Set up CakePHP and open the starter page",
+      "source": "content/lessons/04-web/learning-php/foundations/01-set-up-php.md",
+      "manuscript": "../../lessons/04-web/learning-cakephp/01-set-up-cakephp.md"
+    },
+    {
+      "path": "lessons/02-look-up-a-receipt.html",
+      "title": "Look up a receipt with a controller and view",
+      "source": "content/labs/php-receipt-index/ReceiptIndex.php",
+      "manuscript": "../../lessons/04-web/learning-cakephp/02-look-up-a-receipt.md"
+    }
+  ],
+  "claims": {
+    "fullCourseComplete": false,
+    "hardwareQualified": false
+  },
+  "courseSeriesTitle": "Learning CakePHP",
+  "nextTopics": "Request validation, forms, database-backed models and automated tests.",
+  "seriesPrerequisites": "Complete Learning PHP first. Use PHP 8.3 and Composer 2 on Ubuntu 24.04 or WSL."
+}

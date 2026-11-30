@@ -206,6 +206,9 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning Bootstrap | `learning-packs/learning-bootstrap.json` | 2 |
 | Learning C | `learning-packs/learning-c.json` | 36 |
 | Learning CMake | `learning-packs/learning-cmake.json` | 12 |
+| Learning CakePHP | `learning-packs/learning-cakephp.json` | 2 |
+| Build an Umicom-style framework from scratch in Java | `learning-packs/building-umicom-framework-in-java.json` | 2 |
+| Build an Umicom-style framework from scratch in PHP | `learning-packs/building-umicom-framework-in-php.json` | 2 |
 | Learning CodeIgniter | `learning-packs/learning-codeigniter.json` | 2 |
 | Introduction to Computers | `learning-packs/learning-computer-architecture.json` | 8 |
 | Learning C++ | `learning-packs/learning-cpp.json` | 9 |
@@ -222,7 +225,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Web development and web servers | `learning-packs/learning-web-servers.json` | 22 |
 | Learning JavaScript | `learning-packs/learning-javascript.json` | 13 |
 | Learning Kotlin | `learning-packs/learning-kotlin.json` | 20 |
-| Learning Laravel | `learning-packs/learning-laravel.json` | 2 |
+| Learning Laravel | `learning-packs/learning-laravel.json` | 3 |
 | Learning Linux Development | `learning-packs/learning-linux-development.json` | 3 |
 | Learning NoSQL and MongoDB | `learning-packs/learning-nosql.json` | 8 |
 | Learning Pascal | `learning-packs/learning-pascal.json` | 24 |
@@ -237,7 +240,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning Rust | `learning-packs/learning-rust.json` | 17 |
 | Learning Scala | `learning-packs/learning-scala.json` | 11 |
 | Learning TypeScript | `learning-packs/learning-typescript.json` | 11 |
-| Learning Spring Framework | `learning-packs/learning-spring-framework.json` | 2 |
+| Learning Spring Framework | `learning-packs/learning-spring-framework.json` | 3 |
 | Learning SQL | `learning-packs/learning-sql.json` | 31 |
 | Learning Wt | `learning-packs/learning-wt.json` | 16 |
 | Learning x86 Assembly | `learning-packs/learning-x86-assembly.json` | 9 |
@@ -250,7 +253,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning Umicom Framework | `learning-packs/umicom-development.json` | 208 |
 | Learning Umicom Framework — Markdown manuscripts | `learning-packs/umicom-development-manuscripts.json` | 208 |
 | Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 148 |
-| Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 74 |
+| Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 76 |
 | Learning Build Systems | `learning-packs/learning-build-systems.json` | 32 |
 | Multikernel systems and workload isolation | `learning-packs/multikernel-systems.json` | 11 |
 | MINIX OS Foundations | `learning-packs/minix-os-foundations.json` | 12 |
@@ -288,7 +291,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Oracle Database Ledger Practice in C23 | `learning-packs/oracle-database-c23-ledger.json` | 3 |
 | Practical Web and Data Foundations | `learning-packs/practical-web-and-data-foundations.json` | 6 |
 | Pricing Financial Instruments from Cash Flows | `learning-packs/pricing-from-cashflows.json` | 5 |
-| Automated Testing with Umicom Framework | `learning-packs/automated-testing-with-umicom.json` | 18 |
+| Automated Testing with Umicom Framework | `learning-packs/automated-testing-with-umicom.json` | 19 |
 | Programming across languages | `learning-packs/programming-across-languages.json` | 9 |
 | Python 3.14 keyword reference | `learning-packs/python-keyword-reference.json` | 8 |
 | RabbitMQ Outbox Practice in C23 | `learning-packs/rabbitmq-c23-outbox.json` | 3 |
@@ -742,4 +745,18 @@ The Practice by course collection reports the number of exercises. Open its guid
 
 <!-- The previous Zig count is retained after extending the course.
 | Learning Zig | `learning-packs/learning-zig.json` | 6 |
+-->
+
+<!-- The previous counts are retained after adding the receipt exercises. Keep them outside the live Markdown table.
+| Learning Laravel | `learning-packs/learning-laravel.json` | 2 |
+| Learning Spring Framework | `learning-packs/learning-spring-framework.json` | 2 |
+| Automated Testing with Umicom Framework | `learning-packs/automated-testing-with-umicom.json` | 18 |
+-->
+
+<!-- Earlier count retained outside the active table after adding the edition matrix lesson.
+| Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 74 |
+-->
+
+<!-- Earlier count retained after adding the guest guide lesson.
+| Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 75 |
 -->

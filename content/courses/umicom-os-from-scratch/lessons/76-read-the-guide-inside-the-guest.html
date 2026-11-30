@@ -1,0 +1,62 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-os-from-scratch/lessons/76-read-the-guide-inside-the-guest.html
+
+PURPOSE:
+Use the installed Foundation guide in the standalone learning edition.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Read the guide inside the guest | Bits2Banking</title>
+  <link rel="stylesheet" href="../../assets/umicom-learning.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+  <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom"><span>Bits2Banking</span></a>
+<nav aria-label="Course navigation"><a href="../index.html">Course contents</a> · <a rel="prev" href="75-compare-edition-plans.html">Previous</a></nav></div></header>
+<main id="main" class="container page-pad"><article>
+<h1>Read the guide inside the guest</h1>
+<p>The <strong>host</strong> is the computer running your virtual machine. The <strong>guest</strong> is the system inside that virtual machine. When a Foundation image reaches the <code>umicom&gt;</code> prompt, the commands you enter there go to the guest.</p>
+<pre><code>Your host terminal → Guest console → The guide files inside the image</code></pre>
+
+<h2>Open the guide</h2>
+<p>Use a Foundation image built with the installed guide. Start a normal, interactive boot in your existing virtual machine. Keep automatic shutdown off. If you used a boot recipe for an automated test, use your interactive recipe for this exercise.</p>
+<ol>
+  <li>Wait for <code>umicom&gt;</code>. Type <code>guide</code> and press Enter. The prompt is already on the screen.</li>
+  <li>Look for <code>Umicom OS Foundation guide</code>. Open the first topic by typing <code>guide first-boot</code>.</li>
+  <li>Try <code>guide evidence</code>. Pick one command from the topic and read its output before continuing.</li>
+</ol>
+<p>The start of the guide index should look like this.</p>
+<pre><code>umicom&gt; guide
+Umicom OS Foundation guide
+
+Type one of these commands at the umicom&gt; prompt.</code></pre>
+<p>If <code>guide</code> is unknown, type <code>help</code>. An older guest may provide the console commands without the guide. Use an image built from a Foundation package that includes it.</p>
+
+<h2>Compare normal and recovery boots</h2>
+<ol>
+  <li>At the prompt, type <code>status</code>. Save the guest's boot report in your host terminal or in a text file on the host. Name the copy <code>normal.txt</code>.</li>
+  <li>Type <code>poweroff</code>. Start the same image again with your forced recovery settings. The single <code>umicom.recovery=1</code> option selects recovery when it appears as its own boot argument.</li>
+  <li>At the new prompt, type <code>guide recovery</code> and then <code>status</code>. Save the second boot report as <code>recovery.txt</code>.</li>
+  <li>Compare the mode and reason fields. If <code>services</code> lists a plan, check the report before drawing conclusions about which services ran.</li>
+</ol>
+<p>Try <code>guide unknown</code> at either prompt. The console should respond with this line and return to its prompt.</p>
+<pre><code>Unknown guide topic. Type guide to see the available topics.</code></pre>
+<p><strong>Check your understanding.</strong> The recovery guide opened, but the normal service log is absent. What should you check first? Look at the boot mode and reason. A forced recovery can skip the service, so it may have no log.</p>
+<p>Use <a href="06-read-qualification-evidence.html">the evidence lesson</a> to record which image and boot mode produced each transcript.</p>
+</article></main>
+<footer><div class="container">Sammy Hegab · Umicom Foundation · MIT</div></footer>
+</body>
+</html>

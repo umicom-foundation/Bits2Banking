@@ -19,6 +19,12 @@ MIT
 
 Define a passing result, preview a small native test plan and keep evidence for each target.
 
+## Start here
+
+1. [Choose a unit test](20-choose-a-unit-test.md). Decide on the expected result before opening a terminal.
+2. [Run a unit test on your computer](21-run-a-unit-test-on-your-computer.md). Run seven checks and see how one detects a deliberate mistake.
+3. [Follow a test through CI](22-follow-a-test-through-ci.md). Read a workflow that runs those checks when someone proposes a change.
+
 ## Lessons
 
 - [Write the expected result](01-write-the-expected-result.md)

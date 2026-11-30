@@ -990,6 +990,12 @@
       "title": "Check text through a guest callback",
       "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/148-check-text-through-a-guest-callback.md",
       "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/149-follow-an-arm64-kernel-start.html",
+      "title": "Follow an Arm64 Kernel start",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/149-follow-an-arm64-kernel-start.md",
+      "kind": "guided-lesson"
     }
   ],
   "claims": {
@@ -1425,6 +1431,14 @@
       "description": "Follow counted text from a compiled RISC-V object into a C writer in the guest.",
       "lessons": [
         "lessons/148-check-text-through-a-guest-callback.html"
+      ]
+    },
+    {
+      "id": "read-the-arm64-startup",
+      "title": "Read the Arm64 startup",
+      "description": "Follow the device-tree address from QEMU to the Kernel's first serial line.",
+      "lessons": [
+        "lessons/149-follow-an-arm64-kernel-start.html"
       ]
     }
   ]

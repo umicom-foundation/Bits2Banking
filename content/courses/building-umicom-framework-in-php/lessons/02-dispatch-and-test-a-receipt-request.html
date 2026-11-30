@@ -1,0 +1,61 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/building-umicom-framework-in-php/lessons/02-dispatch-and-test-a-receipt-request.html
+
+PURPOSE:
+Track route selection and teach repeatable PHP checks with the shared receipt data.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dispatch and test a receipt request | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-logo-on-dark.svg" alt="Umicom"><span>Bits2Banking</span></a>
+<nav aria-label="Learning navigation"><a href="../index.html">Build an Umicom-style framework from scratch in PHP</a></nav></div></header>
+<main id="main" class="simple-page"><article>
+<h1>Dispatch and test a receipt request</h1>
+<p><a href="../index.html">Course contents</a> · <a href="01-set-up-php-and-register-a-route.html">Previous: Set up PHP and register a route</a></p>
+<p>The terminal program passes a method and a path to <code>Router::dispatch()</code>. <strong>Dispatch</strong> means choosing and calling the matching handler. The router uses an <strong>associative array</strong>, where each key points to a value. A path is the first key. Each path has another array whose keys are its allowed methods.</p>
+<pre><code class="language-text">/learning/receipts/68
+    |
+    +--&gt; GET --&gt; receipt 68 handler --&gt; 200
+    |
+    +--&gt; POST has no handler ---------&gt; 405 with Allow: GET</code></pre>
+<p>A missing path produces <code>404</code>. A known path with a disallowed method produces <code>405</code>. The result also lists the allowed methods. An HTTP server would include that value in the <code>Allow</code> header. The terminal program prints it so you can see it directly.</p>
+<h2>1. Follow the selection in PHP</h2>
+<p>In <code>Router.php</code>, read the first part of <code>dispatch()</code>.</p>
+<pre><code class="language-php">$methods = $this-&gt;routes[$path] ?? null;
+if ($methods === null) {
+    return new RouteResponse(404, 'Path not found');
+}</code></pre>
+<p>The <code>??</code> operator supplies the value on its right when the key is missing or has a null value. Once the router has found the method list, it looks up the method and calls its closure with <code>$handler()</code>. The response object keeps the number, text and allowed-method list together.</p>
+<h2>2. Compare a missing path and a disallowed method</h2>
+<p>From the same Bash folder, enter both commands.</p>
+<pre><code class="language-bash">php ReceiptCli.php GET /learning/receipts/60
+php ReceiptCli.php POST /learning/receipts/68</code></pre>
+<pre><code class="language-text">Expected terminal output
+404 Path not found
+405 Method not allowed
+Allow: GET</code></pre>
+<p>Use the exact path and uppercase method shown. The exercise passes just the path from the terminal. A host name or query string would change the lookup key.</p>
+<h2>3. Check the responses automatically</h2>
+<p>Save <a href="../../../labs/php-framework-routing/RouterChecks.php">RouterChecks.php</a> beside the other files. Run it in Bash.</p>
+<pre><code class="language-bash">php RouterChecks.php</code></pre>
+<pre><code class="language-text">Expected terminal output
+All nine route cases passed.</code></pre>
+<p>Each check compares the three fields in the response with its expected values. The duplicate check attempts to register the same method and path again. It expects an exception, then calls the earlier route to check that it still replies with receipt 68. Another check registers two allowed methods and makes sure the response lists them in a stable order.</p>
+<p>For practice, change the expected position for receipt 68 in one check to <code>3</code>. Run it again and read the message. Restore the expected position to <code>2</code> and check all nine cases again.</p>
+<h2>Compare the same receipt</h2>
+<p><a href="../../building-umicom-framework-in-java/lessons/02-dispatch-and-test-a-request.html">Dispatch the receipt in Java</a> to compare PHP closures and associative arrays with a Java handler and maps. The <a href="../../automated-testing-with-umicom/lessons/19-test-a-receipt-lookup.html">cross-language lookup lab</a> shows the receipt calculation in pseudocode, C, Java, Umicom C, Python and RV64 Assembly. For the browser version, follow the <a href="../../learning-laravel/lessons/03-follow-a-receipt-through-mvc.html">Laravel receipt lesson</a> or the <a href="../../learning-cakephp/lessons/02-look-up-a-receipt.html">CakePHP receipt lesson</a>.</p>
+<p><a href="../index.html">Course contents</a></p>
+</article></main><footer><div class="container">Sammy Hegab · Umicom Foundation · Original learning material.</div></footer></body></html>

@@ -494,6 +494,7 @@ nav:
                       - "Compare the native text output bytes": lessons/03-native-code/umicom-c-keyword-reference/foundations/06-compare-native-text-output.md
                       - "Link a Windows starter object": lessons/03-native-code/umicom-c-keyword-reference/foundations/07-link-a-windows-starter-object.md
                       - "Link a RISC-V starter object": lessons/03-native-code/umicom-c-keyword-reference/foundations/08-link-a-risc-v-starter-object.md
+                      - "Link an AArch64 starter object": lessons/03-native-code/umicom-c-keyword-reference/foundations/09-link-an-aarch64-starter-object.md
                   - "Enter the program and return a whole number": lessons/03-native-code/umicom-c-keyword-reference/01-enter-return-and-name-integers.md
                   - "Choose with if, else, true, and false": lessons/03-native-code/umicom-c-keyword-reference/02-choose-with-if-and-literals.md
                   - "Repeat, skip and stop a counted loop": lessons/03-native-code/umicom-c-keyword-reference/03-repeat-skip-and-stop.md
@@ -3240,6 +3241,10 @@ nav:
       - Software engineering:
           - "Automated Testing with Umicom Framework":
               - Overview: lessons/05-engineering/automated-testing-with-umicom/index.md
+              - Start here:
+                  - "Choose a unit test": lessons/05-engineering/automated-testing-with-umicom/20-choose-a-unit-test.md
+                  - "Run a unit test on your computer": lessons/05-engineering/automated-testing-with-umicom/21-run-a-unit-test-on-your-computer.md
+                  - "Follow a test through CI": lessons/05-engineering/automated-testing-with-umicom/22-follow-a-test-through-ci.md
               - "Write the expected result": lessons/05-engineering/automated-testing-with-umicom/01-write-the-expected-result.md
               - "Choose target operations before dispatch": lessons/05-engineering/automated-testing-with-umicom/02-choose-target-operations.md
               - "Check a workflow and its cleanup": lessons/05-engineering/automated-testing-with-umicom/03-check-a-workflow-and-cleanup.md
@@ -3802,6 +3807,8 @@ nav:
               - "Keep a complete report through replacement": lessons/06-umicom/umicom-os-from-scratch/72-keep-a-complete-report-through-replacement.md
               - "Review an executable before OS packaging": lessons/06-umicom/umicom-os-from-scratch/73-review-an-executable-before-os-packaging.md
               - "Read the target and host package lists": lessons/06-umicom/umicom-os-from-scratch/74-read-the-target-and-host-package-lists.md
+              - "Compare edition plans from one configuration": lessons/06-umicom/umicom-os-from-scratch/75-compare-edition-plans.md
+              - "Read the guide inside the guest": lessons/06-umicom/umicom-os-from-scratch/76-read-the-guide-inside-the-guest.md
 
           - "Multikernel systems and workload isolation":
               - "Course guide": lessons/06-umicom/multikernel-systems/index.md
@@ -3925,6 +3932,7 @@ nav:
               - "Follow a native function call in the guest": lessons/06-umicom/running-a-cvm-program.md
               - "Read the live UEFI services": lessons/06-umicom/umicom-kernel-from-scratch/147-read-the-live-uefi-services.md
               - "Check text through a guest callback": lessons/06-umicom/umicom-kernel-from-scratch/148-check-text-through-a-guest-callback.md
+              - "Follow an Arm64 Kernel start": lessons/06-umicom/umicom-kernel-from-scratch/149-follow-an-arm64-kernel-start.md
       - Faith and service:
           - "Volume 1 — Islam: Blueprint for Life":
               - Overview: v001_islam_blueprint_for_life/index.md
@@ -4036,6 +4044,10 @@ nav:
                   - "Preserve failed copy outcomes": "lessons/06-umicom/minix-os-foundations/10-preserve-failed-copy-outcomes.md"
                   - "Read in chunks and retry explicitly": "lessons/06-umicom/minix-os-foundations/11-read-in-chunks-and-retry-explicitly.md"
                   - "Build a driver evidence record": "lessons/06-umicom/minix-os-foundations/12-build-a-driver-evidence-record.md"
+              - "Learning CakePHP":
+                  - "Course contents": "lessons/04-web/learning-cakephp/index.md"
+                  - "Set up CakePHP and open the starter page": "lessons/04-web/learning-cakephp/01-set-up-cakephp.md"
+                  - "Look up a receipt with a controller and view": "lessons/04-web/learning-cakephp/02-look-up-a-receipt.md"
               - "Learning CodeIgniter":
                   - "An explicit route": "lessons/04-web/learning-codeigniter/01-an-explicit-route.md"
                   - "A controller and an escaped view": "lessons/04-web/learning-codeigniter/02-a-controller-and-an-escaped-view.md"
@@ -4263,6 +4275,7 @@ nav:
               - "Learning Laravel":
                   - "A route and a response": "lessons/04-web/learning-laravel/01-a-route-and-a-response.md"
                   - "A view with data": "lessons/04-web/learning-laravel/02-a-view-with-data.md"
+                  - "Follow a receipt through MVC": "lessons/04-web/learning-laravel/03-follow-a-receipt-through-mvc.md"
               - "Learning Motorola 68000 Assembly":
                   - "Registers and a first calculation": "lessons/03-native-code/learning-68000-assembly/01-registers-and-a-calculation.md"
                   - "Addresses and bytes in memory": "lessons/03-native-code/learning-68000-assembly/02-addresses-and-memory.md"
@@ -4403,9 +4416,18 @@ nav:
                       - "Verify an unused authenticator step": "lessons/05-engineering/learning-cyber-security/22-verify-an-unused-authenticator-step.md"
                       - "Preserve replay state after provider failure": "lessons/05-engineering/learning-cyber-security/23-preserve-replay-state-after-provider-failure.md"
                       - "Inspect an enrollment URI without disclosing it": "lessons/05-engineering/learning-cyber-security/24-inspect-an-enrollment-uri-without-disclosing-it.md"
+              - "Build an Umicom-style framework from scratch in Java":
+                  - "Course contents": "lessons/04-web/building-umicom-framework-in-java/index.md"
+                  - "Set up the router project": "lessons/04-web/building-umicom-framework-in-java/01-set-up-the-router-project.md"
+                  - "Dispatch a request and test the result": "lessons/04-web/building-umicom-framework-in-java/02-dispatch-and-test-a-request.md"
+              - "Build an Umicom-style framework from scratch in PHP":
+                  - "Course contents": "lessons/04-web/building-umicom-framework-in-php/index.md"
+                  - "Set up PHP and register a route": "lessons/04-web/building-umicom-framework-in-php/01-set-up-php-and-register-a-route.md"
+                  - "Dispatch and test a receipt request": "lessons/04-web/building-umicom-framework-in-php/02-dispatch-and-test-a-receipt-request.md"
               - "Learning Spring Framework":
                   - "A Java web request": "lessons/04-web/learning-spring-framework/01-a-java-web-request.md"
                   - "Supply a service through a constructor": "lessons/04-web/learning-spring-framework/02-supply-a-service-through-a-constructor.md"
+                  - "Test a receipt endpoint": "lessons/04-web/learning-spring-framework/03-test-a-receipt-endpoint.md"
               - "Learning React":
                   - "Components and their inputs": "lessons/04-web/learning-react/01-components-and-inputs.md"
                   - "Clicks and visible state": "lessons/04-web/learning-react/02-clicks-and-visible-state.md"

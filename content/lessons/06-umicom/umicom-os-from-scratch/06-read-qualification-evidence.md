@@ -12,6 +12,12 @@ Different checks answer different questions. A parser test checks accepted value
 
 The OS CI has separate user-space and independent foundation jobs. Download artifacts from failed runs too. The identity-transition test requires a private chroot and runs separately from unprivileged parser tests.
 
+## Compare normal and recovery boot evidence
+
+The x86-64 direct-boot workflow saves a checksum list once it finishes verifying the bundle. It saves another list before and after each boot. Open `stages.txt` in the evidence artifact and find `bundle-pair`. The matching log explains whether the four observations agreed with the original list.
+
+Suppose the normal boot succeeds. Then the kernel file changes, and recovery also succeeds. Both exit codes can be zero while the runs use different kernel bytes. The pair check catches that disagreement. Keep both transcripts so you can see which result belongs to which file.
+
 ## Inspect a captured report
 
 The OS application accepts `--boot-report ABSOLUTE_FILE` and an optional `--source SHA256`. It uses Framework to read at most 512 bytes and parse the existing boot-report protocol. Supply the report record, not an entire serial transcript. A source mismatch or malformed file is rejected without presenting an accepted report.

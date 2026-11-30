@@ -1,0 +1,137 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-spring-framework/lessons/03-test-a-receipt-endpoint.html
+
+PURPOSE:
+Teach how to separate a Java lookup rule from its Spring HTTP endpoint and test both locally.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test a receipt endpoint | Learning Spring Framework | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar">
+<a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-logo-on-dark.svg" alt="Umicom"><span>Bits2Banking</span></a>
+<nav aria-label="Learning navigation"><a href="../index.html">Learning Spring Framework</a></nav>
+</div></header>
+<main id="main" class="simple-page"><article>
+<h1>Test a receipt endpoint</h1>
+<p><a href="../index.html">Course contents</a> · <a href="02-supply-a-service-through-a-constructor.html">Previous: Supply a service through a constructor</a></p>
+<p>Keep the Spring project from the previous lesson open. You will add a receipt lookup, test the lookup on its own, then check the response in a browser. The example uses four practice receipt numbers in ascending order: <code>17</code>, <code>43</code>, <code>68</code> and <code>92</code>. In Java the first position in an array is <code>0</code>, so receipt <code>68</code> is at position <code>2</code>.</p>
+<pre><code class="language-text">Unit test ------------------&gt; ReceiptIndex
+Browser --&gt; Spring controller --&gt; ReceiptIndex</code></pre>
+<p>A <strong>unit test</strong> calls the receipt rule directly. The browser check also goes through Spring, which has to recognise the URL, supply the service and send an HTTP response. If the first check works and the second fails, look at the controller and application setup first.</p>
+<h2>1. Check the project tools</h2>
+<p>Open a terminal in the project folder containing <code>pom.xml</code>. Run the commands for your terminal. The Maven Wrapper uses the version configured by this project.</p>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">java -version
+.\mvnw.cmd -v</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">java -version
+./mvnw -v</code></pre>
+<p>Both commands should display version information. If <code>java</code> is missing, return to <a href="../../learning-java/index.html">the Java course</a> for setup. If you see a missing-wrapper message, check the current folder and the files from <a href="01-a-java-web-request.html">the first Spring lesson</a>.</p>
+<h2>2. Write the lookup</h2>
+<p>Create <code>src/main/java/org/umicom/learning/ReceiptIndex.java</code> alongside the files from the previous lesson.</p>
+<pre><code class="language-java">package org.umicom.learning;
+
+import java.util.Arrays;
+import org.springframework.stereotype.Service;
+
+@Service
+public class ReceiptIndex {
+    private static final int[] NUMBERS = {17, 43, 68, 92};
+
+    public int position(int number) {
+        int result = Arrays.binarySearch(NUMBERS, number);
+        return result &gt;= 0 ? result : -1;
+    }
+}</code></pre>
+<p><code>Arrays.binarySearch</code> finds a value in a sorted array. For a missing value, it returns a negative number that encodes where the value could be inserted. The receipt rule gives callers a simpler result: <code>-1</code> always means missing. Spring uses <code>@Service</code> to find and supply the class. A unit test can still call its method directly.</p>
+<h2>3. Check the rule first</h2>
+<p>Open <code>pom.xml</code> and look for <code>spring-boot-starter-test</code> in <code>&lt;dependencies&gt;</code>. If it is missing, add this entry inside the existing <code>&lt;dependencies&gt;</code> element. The Spring Boot project from the first lesson manages its version.</p>
+<pre><code class="language-xml">&lt;dependency&gt;
+    &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;
+    &lt;artifactId&gt;spring-boot-starter-test&lt;/artifactId&gt;
+    &lt;scope&gt;test&lt;/scope&gt;
+&lt;/dependency&gt;</code></pre>
+<p>Create <code>src/test/java/org/umicom/learning/ReceiptIndexTest.java</code>. <code>assertEquals</code> takes the expected value first, then the result to check.</p>
+<pre><code class="language-java">package org.umicom.learning;
+
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+class ReceiptIndexTest {
+    private final ReceiptIndex receipts = new ReceiptIndex();
+
+    @Test
+    void findsReceipt68AtPosition2() {
+        assertEquals(2, receipts.position(68));
+    }
+
+    @Test
+    void reportsMissingReceipt() {
+        assertEquals(-1, receipts.position(50));
+    }
+}</code></pre>
+<p>Run the two checks in PowerShell or Bash. The <code>-Dtest</code> option selects this test class from the project.</p>
+<pre><code class="language-powershell">.\mvnw.cmd '-Dtest=ReceiptIndexTest' test</code></pre>
+<pre><code class="language-bash">./mvnw -Dtest=ReceiptIndexTest test</code></pre>
+<p>Look for <code>Tests run: 2, Failures: 0, Errors: 0</code> beside <code>ReceiptIndexTest</code>. If Maven reports zero tests, check the file path, class name and <code>org.junit.jupiter.api.Test</code> import.</p>
+<h2>4. Connect the local endpoint</h2>
+<p>Create <code>src/main/java/org/umicom/learning/ReceiptController.java</code>. The URL contains a receipt number, which Spring converts into the <code>int</code> parameter. The controller takes the result of the lookup and decides what to send back.</p>
+<pre><code class="language-java">package org.umicom.learning;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.server.ResponseStatusException;
+
+@RestController
+public class ReceiptController {
+    private final ReceiptIndex receipts;
+
+    public ReceiptController(ReceiptIndex receipts) {
+        this.receipts = receipts;
+    }
+
+    @GetMapping("/learning/receipts/{number}")
+    public String show(@PathVariable("number") int number) {
+        int position = receipts.position(number);
+        if (position &lt; 0) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND);
+        }
+        return "Receipt " + number + " is at position " + position + ".";
+    }
+}</code></pre>
+<p>Start the practice server on your own computer. Keep the terminal open while you check the result, then press Ctrl+C to stop it.</p>
+<pre><code class="language-powershell">.\mvnw.cmd spring-boot:run '-Dspring-boot.run.arguments=--server.address=127.0.0.1 --server.port=8080'</code></pre>
+<pre><code class="language-bash">./mvnw spring-boot:run '-Dspring-boot.run.arguments=--server.address=127.0.0.1 --server.port=8080'</code></pre>
+<p>Type <code>http://127.0.0.1:8080/learning/receipts/68</code> into your browser's address bar. The expected screen is shown below.</p>
+<pre><code class="language-text">Browser mock-up
++----------------------------------------------------------+
+| http://127.0.0.1:8080/learning/receipts/68                 |
++----------------------------------------------------------+
+| Receipt 68 is at position 2.                             |
++----------------------------------------------------------+</code></pre>
+<p>Change <code>68</code> to <code>50</code> and expect HTTP <code>404</code> because the receipt is missing. Change it to <code>abc</code> and expect HTTP <code>400</code> because Spring cannot convert the text to an integer. The layout of the error page can vary. If the successful URL also gives <code>404</code>, check that the controller is saved inside <code>org.umicom.learning</code> and that you restarted the project. If the terminal says port <code>8080</code> is in use, stop the old practice server or choose another port and use that same number in the browser.</p>
+<h2>Compare and practise</h2>
+<p>Add a unit test for receipt <code>92</code> at position <code>3</code>. Then open the corresponding local URL and compare what the unit test proves with what the browser shows. In the <a href="../../automated-testing-with-umicom/lessons/19-test-a-receipt-lookup.html">receipt lookup lab</a>, compare the same four values and missing result in pseudocode, C, Java, Umicom C, Python and RV64 Assembly. <a href="../../learning-laravel/lessons/03-follow-a-receipt-through-mvc.html">Follow the receipt through Laravel MVC</a> to see how a PHP controller sends its result to a template.</p>
+<p><a href="../index.html">Course contents</a> · <a href="../../../lessons/04-web/learning-spring-framework/03-test-a-receipt-endpoint.md">Read this lesson as Markdown</a></p>
+</article></main>
+<footer><div class="container">Sammy Hegab · Umicom Foundation · Original learning material.</div></footer>
+</body></html>

@@ -1,0 +1,80 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/automated-testing-with-umicom/lessons/22-follow-a-test-through-ci.html
+
+PURPOSE:
+Show the same continuous integration exercise in the standalone course.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Follow a test through CI | Bits2Banking</title>
+  <link rel="stylesheet" href="../../assets/umicom-learning.css">
+  <link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+  <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Follow a test through CI</h1>
+<p><strong>Continuous integration</strong>, or CI, runs a project's checks when a change is proposed or added. One purpose is to catch a broken change before other people build on it. A <strong>workflow</strong> says when to run and which commands to use. The machine that runs those commands is called a <strong>runner</strong>.</p>
+
+<h2>Follow the same three commands</h2>
+<p>The <a href="21-run-a-unit-test-on-your-computer.html">previous lesson</a> built and tested the receipt exercise locally. Read this example beside those commands. Everything you need to follow it is on this page.</p>
+<pre>Propose a change → Prepare a runner → Configure → Build → Run CTest → Read the result</pre>
+<p>The example is for a GitHub practice repository with the four lab files at its root. If you already have such a repository and want to try the hosted check, save the example as <code>.github/workflows/receipt-check.yml</code> there. The workflow reads the source and runs the practice tests on a Linux runner. It uses no credentials you need to enter.</p>
+<pre><code class="language-yaml">name: Receipt format checks
+on: [pull_request]
+permissions:
+  contents: read
+jobs:
+  receipt:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          persist-credentials: false
+      - name: Configure
+        run: cmake -S . -B build -G Ninja
+      - name: Build
+        run: cmake --build build
+      - name: Check receipts
+        run: ctest --test-dir build --output-on-failure --no-tests=error</code></pre>
+<ol>
+  <li><code>pull_request</code> tells GitHub when to start the workflow.</li>
+  <li>The checkout step puts a preview of the proposed change merged into the target branch in the runner's working folder. The long value after <code>@</code> identifies a specific revision of that action.</li>
+  <li>Configure prepares the build folder. Build compiles the test program. Check receipts runs the same seven cases as your local command.</li>
+</ol>
+
+<h2>Read a report</h2>
+<p>This is a mock report for the deliberate failure from the previous lesson.</p>
+<pre><code>Configure       Passed
+Build           Passed
+Check receipts  Failed
+  receipt_id.valid
+  valid: expected accept, got refuse</code></pre>
+<table>
+  <thead><tr><th scope="col">What you see</th><th scope="col">What to check first</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Configure failed</th><td>Look for the first CMake error, such as a missing compiler or source file.</td></tr>
+    <tr><th scope="row">Build failed</th><td>Read the compiler message and check whether it names a file and line.</td></tr>
+    <tr><th scope="row">One test failed</th><td>Read its expectation and reproduce that case locally.</td></tr>
+    <tr><th scope="row">No tests were found</th><td>Check the CTest build folder and the registered test names. This workflow treats that outcome as an error.</td></tr>
+  </tbody>
+</table>
+<p><strong>Check your understanding.</strong> If the build failed before CTest ran, what do you know about the receipt rule? The run gives you no result for that rule. Fix the build, then run the check and read the new report.</p>
+<nav aria-label="Continue learning"><a rel="prev" href="21-run-a-unit-test-on-your-computer.html">Previous lesson · Run a unit test on your computer</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="01-write-the-expected-result.html">Continue · Write the expected result</a></nav>
+</article></main>
+</body>
+</html>

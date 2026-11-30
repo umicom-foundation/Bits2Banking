@@ -23,6 +23,30 @@ Read `include/umicom/os_image/profile.h` and `src/os_image/profile.c` in Framewo
 
 The first explicit-firmware contract is for RISC-V QEMU `virt` direct-kernel runs. It does not certify x86 BIOS/UEFI, physical hardware or an installer. Obtain a reviewed compatible firmware artifact before attempting a real boot; this lesson does not supply an approved production image.
 
+## Check where an x64 EFI loader starts
+
+On an x64 UEFI disk, the fallback name is `/EFI/BOOT/BOOTX64.EFI`. A disk review can check the exact file and where its header says execution should begin. That entry address is measured from the image's load address.
+
+Suppose an executable section starts at address 4,096. The header declares 384 bytes in memory and the file stores 512 bytes, including alignment padding. An entry at 4,288 is 192 bytes into the section, so it fits both limits. An entry at 4,480 is 384 bytes into the section. It lands just outside the declared memory range and the reviewer refuses it.
+
+The OS disk reviewer performs this file check with `--check-efi-loader` when the installed Framework SDK supports it. Keep the file review and the guest boot result together so you can see what each one checked.
+
+## Compare the saved loader receipt
+
+Keep the values you reviewed in a record of your own. Include the disk checksum, root PARTUUID, loader checksum, loader byte count and entry RVA. When someone gives you a saved receipt, compare its values with that separate record.
+
+~~~text
+Reviewed disk, boot plan and loader
+        |
+        v
+Independent values --> Saved receipt checker <-- Receipt text
+                               |
+                               v
+                         Match or refusal
+~~~
+
+Suppose two loader files have the same byte count and entry address. A different checksum still means the checker refuses the receipt. Use `--efi-loader-receipt` to compare the saved text. The output says whether the fields agree and records that no image or EFI inspection ran during this comparison.
+
 ## Need an earlier explanation?
 
 [Review the foundation concepts](../../00-getting-started/07-applications-os-and-kernel.md), then use the [connected learning map](../../../courses/learning-paths.html#os) for the longer written chapters. For C syntax or compiler commands, use the map's first-programming route before running this lab.

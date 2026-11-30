@@ -69,4 +69,6 @@ Compare with the Umicom activity example: its window depends on a shared rule. T
 
 [Course contents](index.md) · [Previous: A Java web request](01-a-java-web-request.md)
 
+[Next: Test a receipt endpoint](03-test-a-receipt-endpoint.md)
+
 Sammy Hegab · Umicom Foundation · Original learning material.

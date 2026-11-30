@@ -1,0 +1,30 @@
+{
+  "schema": "umicom.learning.course",
+  "version": 1,
+  "title": "Build an Umicom-style framework from scratch in PHP",
+  "status": "introductory-lessons-available",
+  "requiresAccount": false,
+  "requiresInstallation": false,
+  "practicalRequirements": "Reading needs no installation. The examples use PHP 8.3 in a local Bash terminal. Windows learners use WSL.",
+  "lessons": [
+    {
+      "path": "lessons/01-set-up-php-and-register-a-route.html",
+      "title": "Set up PHP and register a route",
+      "source": "content/labs/php-framework-routing/ReceiptPortal.php",
+      "manuscript": "../../lessons/04-web/building-umicom-framework-in-php/01-set-up-php-and-register-a-route.md"
+    },
+    {
+      "path": "lessons/02-dispatch-and-test-a-receipt-request.html",
+      "title": "Dispatch and test a receipt request",
+      "source": "content/labs/php-framework-routing/RouterChecks.php",
+      "manuscript": "../../lessons/04-web/building-umicom-framework-in-php/02-dispatch-and-test-a-receipt-request.md"
+    }
+  ],
+  "claims": {
+    "fullCourseComplete": false,
+    "hardwareQualified": false
+  },
+  "courseSeriesTitle": "Build an Umicom-style framework from scratch in PHP",
+  "nextTopics": "Request input, reusable middleware and templates.",
+  "seriesPrerequisites": "Complete Learning PHP, then use PHP 8.3 on Ubuntu 24.04 or WSL."
+}

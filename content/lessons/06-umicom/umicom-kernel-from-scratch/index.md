@@ -464,3 +464,7 @@ Track the exact diagnostic EFI from its linked ELF to the staged file, FAT image
 ## Check a native text callback
 
 1. [Check text through a guest callback](148-check-text-through-a-guest-callback.md)
+
+## Read the Arm64 startup
+
+1. [Follow an Arm64 Kernel start](149-follow-an-arm64-kernel-start.md)

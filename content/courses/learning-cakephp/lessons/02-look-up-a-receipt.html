@@ -1,0 +1,123 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-cakephp/lessons/02-look-up-a-receipt.html
+
+PURPOSE:
+Teach CakePHP routing, controller actions and rendering with a receipt lookup.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Look up a receipt with a controller and view | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-logo-on-dark.svg" alt="Umicom"><span>Bits2Banking</span></a>
+<nav aria-label="Learning navigation"><a href="../index.html">Learning CakePHP</a></nav></div></header>
+<main id="main" class="simple-page"><article>
+<h1>Look up a receipt with a controller and view</h1>
+<p><a href="../index.html">Course contents</a> · <a href="01-set-up-cakephp.html">Previous: Set up CakePHP</a></p>
+<p>Open the project from the setup lesson. This page shows where a receipt appears in a list. Use the sorted practice numbers <code>17</code>, <code>43</code>, <code>68</code> and <code>92</code>. Their positions are <code>0</code>, <code>1</code>, <code>2</code> and <code>3</code>. A missing number has the result <code>-1</code>.</p>
+<pre><code class="language-text">GET /learning/receipts/68
+    |
+    v
+ReceiptsController::view("68") --&gt; ReceiptIndex::position(68)
+    |                                        |
+    |&lt;--------------- position 2 -----------+
+    v
+templates/Receipts/view.php --&gt; Receipt 68, position 2</code></pre>
+<h2>1. Find a position</h2>
+<p>Create the folder <code>src/Service</code> in your editor. Create <code>ReceiptIndex.php</code> in that folder, or copy <a href="../../../labs/php-receipt-index/ReceiptIndex.php">the complete PHP file</a> there. The service keeps the lookup separate so another page or a test can call it without going through the browser.</p>
+<pre><code class="language-php">&lt;?php
+declare(strict_types=1);
+
+namespace App\Service;
+
+final class ReceiptIndex
+{
+    public function position(int $number): int
+    {
+        $numbers = [17, 43, 68, 92];
+        $first = 0;
+        $last = count($numbers) - 1;
+
+        while ($first &lt;= $last) {
+            $middle = $first + intdiv($last - $first, 2);
+            if ($numbers[$middle] === $number) {
+                return $middle;
+            }
+
+            if ($numbers[$middle] &lt; $number) {
+                $first = $middle + 1;
+            } else {
+                $last = $middle - 1;
+            }
+        }
+
+        return -1;
+    }
+}</code></pre>
+<p>The search checks the middle number first. Since the array is sorted, a larger target can only be to its right. After each comparison the range gets smaller. When the first position passes the last, the target is missing. Walk through receipt <code>68</code> on paper and check that the method reaches position <code>2</code>.</p>
+<h2>2. Add the controller and template</h2>
+<p>Create <code>src/Controller/ReceiptsController.php</code>. The controller receives the URL segment as text. It accepts one to three digits before converting the text to an integer. It sends missing receipts back with HTTP status <code>404</code>.</p>
+<pre><code class="language-php">&lt;?php
+declare(strict_types=1);
+
+namespace App\Controller;
+
+use App\Service\ReceiptIndex;
+use Cake\Http\Exception\NotFoundException;
+
+final class ReceiptsController extends AppController
+{
+    public function view(string $number): void
+    {
+        if (preg_match('/\A[0-9]{1,3}\z/', $number) !== 1) {
+            throw new NotFoundException('Receipt not found.');
+        }
+
+        $receiptNumber = (int) $number;
+        $position = (new ReceiptIndex())-&gt;position($receiptNumber);
+        if ($position &lt; 0) {
+            throw new NotFoundException('Receipt not found.');
+        }
+
+        $this-&gt;set('receiptNumber', $receiptNumber);
+        $this-&gt;set('position', $position);
+    }
+}</code></pre>
+<p>Create <code>templates/Receipts/view.php</code>. CakePHP chooses this path from the controller name and method name. It makes the two values passed to <code>set()</code> available in the template. The helper <code>h()</code> escapes values for HTML output.</p>
+<pre><code class="language-php">&lt;h1&gt;Receipt &lt;?= h((string) $receiptNumber) ?&gt;&lt;/h1&gt;
+&lt;p&gt;Position &lt;?= h((string) $position) ?&gt;&lt;/p&gt;</code></pre>
+<h2>3. Add the route</h2>
+<p>Open <code>config/routes.php</code>. Find the root scope that starts with <code>$routes-&gt;scope('/', function (RouteBuilder $builder): void {</code>. Add these lines inside it, immediately above <code>$builder-&gt;fallbacks();</code>. Leave the existing routes in place.</p>
+<pre><code class="language-php">$builder-&gt;connect(
+    '/learning/receipts/{number}',
+    ['controller' =&gt; 'Receipts', 'action' =&gt; 'view'],
+)-&gt;setMethods(['GET'])-&gt;setPass(['number']);</code></pre>
+<p><code>{number}</code> is the part that changes in the URL. <code>setPass(['number'])</code> passes that text to <code>view()</code>. Putting the specific route first lets CakePHP find it before checking the general patterns.</p>
+<h2>4. Check the page</h2>
+<p>Save the files. Start the server from the project folder in Bash. On Windows, open the same Bash environment from PowerShell with <code>wsl --distribution Ubuntu-24.04 --cd ~</code> and return to the project folder first.</p>
+<pre><code class="language-bash">cd ~/bits2banking-cakephp/receipt-portal
+php bin/cake.php server -H 127.0.0.1 -p 8765</code></pre>
+<p>Type <code>http://127.0.0.1:8765/learning/receipts/68</code> into the browser. The receipt and position should appear on the page.</p>
+<pre><code class="language-text">Browser mock-up
++---------------------------------------------------------+
+| http://127.0.0.1:8765/learning/receipts/68                |
++---------------------------------------------------------+
+| Receipt 68                                              |
+| Position 2                                              |
++---------------------------------------------------------+</code></pre>
+<p>Replace <code>68</code> with <code>50</code> to check a missing receipt, then with <code>abc</code> to check invalid input. Both should show a not-found page. If even the first address gives a 404, check the exact URL and the position of the new route. If CakePHP reports a missing template, check the capital <code>R</code> in <code>templates/Receipts</code> and the name <code>view.php</code>. Stop the server with Ctrl+C when you finish.</p>
+<h2>Compare the same lookup</h2>
+<p>Try <code>17</code> and <code>92</code>. Check that the results are <code>0</code> and <code>3</code>. Compare the search with the <a href="../../automated-testing-with-umicom/lessons/19-test-a-receipt-lookup.html">pseudocode, C, Java, Umicom C, Python and RV64 Assembly versions</a>. Then follow <a href="../../learning-laravel/lessons/03-follow-a-receipt-through-mvc.html">the Laravel route for the same receipts</a> and see where each framework passes data to the template.</p>
+<p><a href="../index.html">Course contents</a></p>
+</article></main><footer><div class="container">Sammy Hegab · Umicom Foundation · Original learning material.</div></footer></body></html>

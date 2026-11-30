@@ -1,0 +1,66 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/building-umicom-framework-in-java/lessons/01-set-up-the-router-project.html
+
+PURPOSE:
+Prepare a local JDK 21 project and explain how an application supplies a route handler.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up the router project | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-logo-on-dark.svg" alt="Umicom"><span>Bits2Banking</span></a>
+<nav aria-label="Learning navigation"><a href="../index.html">Build an Umicom-style framework from scratch in Java</a></nav></div></header>
+<main id="main" class="simple-page"><article>
+<h1>Set up the router project</h1>
+<p><a href="../index.html">Course contents</a></p>
+<p>A route connects a <strong>method</strong> and a <strong>path</strong> to a <strong>handler</strong>. The method describes what a client is asking to do. Here, <code>GET</code> means read. The path names what the client wants. A handler is the code that produces the reply. In this example, the handler for <code>GET /learning/receipts/68</code> returns the receipt number and its position in a practice list.</p>
+<p>A web server would read the method and path from a network request. You will pass them from a terminal so you can follow what the router does without a server.</p>
+<h2>1. Check Java and open a practice folder</h2>
+<p>If the tools are missing, follow <a href="../../../lessons/03-native-code/learning-java/foundations/01-set-up-java.md">Set up Java on your computer</a>. Open PowerShell or Bash and work through the commands for your terminal.</p>
+<p>PowerShell</p>
+<pre><code class="language-powershell">java -version
+javac -version
+$practice = Join-Path $HOME 'bits2banking-java-router'
+New-Item -ItemType Directory -Path $practice -Force | Out-Null
+Set-Location -LiteralPath $practice
+Get-Location</code></pre>
+<p>Bash</p>
+<pre><code class="language-bash">java -version
+javac -version
+mkdir -p "$HOME/bits2banking-java-router"
+cd "$HOME/bits2banking-java-router"
+pwd</code></pre>
+<p>The Java tools should report version 21 and the last command should show your practice folder. <code>javac</code> compiles Java source into class files. <code>java</code> runs those files.</p>
+<h2>2. Save the two source files</h2>
+<p>Open <a href="../../../labs/java-framework-routing/Router.java">Router.java</a> and <a href="../../../labs/java-framework-routing/ReceiptPortal.java">ReceiptPortal.java</a>. Save or copy both files into the practice folder with those exact names. If your editor normally adds <code>.txt</code>, check the actual names before compiling.</p>
+<p>Open <code>ReceiptPortal.java</code>. The practice receipt numbers are <code>17</code>, <code>43</code>, <code>68</code> and <code>92</code>. Each number gets a path ending in that receipt number. Java counts array positions from zero. That puts <code>68</code> at position <code>2</code>.</p>
+<pre><code class="language-java">router.register("GET", PREFIX + receipt,
+    () -&gt; new Router.Response(200, "Receipt " + receipt + " at position " + position, ""));</code></pre>
+<p>The text before the arrow is the handler's input list. It is empty here because the handler already has the receipt number and position from the enclosing loop. The part after the arrow produces the response when the router calls the handler. Its three fields are the status, the response text and the allowed methods. Status <code>200</code> means the lookup succeeded. The empty last field means there is no list of allowed methods to print for this response.</p>
+<h2>3. Compile and try the route</h2>
+<p>PowerShell</p>
+<pre><code class="language-powershell">New-Item -ItemType Directory -Path out -Force | Out-Null
+javac --release 21 -d out Router.java ReceiptPortal.java
+java -cp out ReceiptPortal GET /learning/receipts/68</code></pre>
+<p>Bash</p>
+<pre><code class="language-bash">mkdir -p out
+javac --release 21 -d out Router.java ReceiptPortal.java
+java -cp out ReceiptPortal GET /learning/receipts/68</code></pre>
+<p>The option <code>-d out</code> writes class files into the <code>out</code> folder. The option <code>-cp out</code> tells Java where to find them. Stop and read the first diagnostic if compilation fails. A missing <code>ReceiptPortal</code> class usually means the compile step failed or the terminal is in a different folder.</p>
+<pre><code class="language-text">Expected terminal output
+200 Receipt 68 at position 2</code></pre>
+<p>Try the command again with <code>92</code>. You should see position <code>3</code>. The application supplied both pieces of data. The reusable router chose which handler to call. Keep the files for the next lesson.</p>
+<p><a href="02-dispatch-and-test-a-request.html">Next: Dispatch a request and test the result</a></p>
+</article></main><footer><div class="container">Sammy Hegab · Umicom Foundation · Original learning material.</div></footer></body></html>

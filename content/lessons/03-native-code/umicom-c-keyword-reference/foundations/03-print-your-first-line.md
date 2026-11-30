@@ -15,7 +15,10 @@ MIT
 
 # Print your first line in Umicom C
 
+<!-- The earlier save instruction is retained for review. The starter reader now accepts files with or without the optional UTF-8 marker.
 Use the practice folder and terminal from [Set up the Umicom C tools](01-set-up-the-umicom-c-tools.md). Make a plain-text file called `studio_build_review.uc`. Save it as UTF-8 without a byte-order mark. Put this on the first line.
+-->
+Use the practice folder and terminal from [Set up the Umicom C tools](01-set-up-the-umicom-c-tools.md). Make a plain-text file called `studio_build_review.uc`. Save it as UTF-8. If your editor offers both **UTF-8** and **UTF-8 with BOM**, either works. BOM is the name for a short marker some editors add at the start of a file. Put this on the first line.
 
 ```text
 print("Studio build review")
@@ -37,7 +40,7 @@ Bash
 "$uc" run-starter studio_build_review.uc
 ```
 
-The expected terminal output is one line.
+The expected terminal output is one line. The interpreter skips the optional file marker before it reads `print`.
 
 ```text
 Studio build review

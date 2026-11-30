@@ -34,6 +34,7 @@ Umicom C is a language developed in the Umicom project. The course uses the Umic
 6. [Compare the native text output bytes](foundations/06-compare-native-text-output.md)
 7. [Link a Windows starter object](foundations/07-link-a-windows-starter-object.md)
 8. [Link a RISC-V starter object](foundations/08-link-a-risc-v-starter-object.md)
+9. [Link an AArch64 starter object](foundations/09-link-an-aarch64-starter-object.md)
 
 
 ## Begin with one small project

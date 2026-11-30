@@ -188,3 +188,8 @@ Compare a standalone executable with reviewed bytes and record packaging and boo
 
 - [Review an executable before OS packaging](73-review-an-executable-before-os-packaging.md)
 - [Read the target and host package lists](74-read-the-target-and-host-package-lists.md)
+
+## Review Foundation editions
+
+- [Compare edition plans from one configuration](75-compare-edition-plans.md)
+- [Read the guide inside the guest](76-read-the-guide-inside-the-guest.md)

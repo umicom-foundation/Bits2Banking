@@ -1,0 +1,68 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-cakephp/lessons/01-set-up-cakephp.html
+
+PURPOSE:
+Prepare the tools for a local CakePHP project before writing application code.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up CakePHP and open the starter page | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-logo-on-dark.svg" alt="Umicom"><span>Bits2Banking</span></a>
+<nav aria-label="Learning navigation"><a href="../index.html">Learning CakePHP</a></nav></div></header>
+<main id="main" class="simple-page"><article>
+<h1>Set up CakePHP and open the starter page</h1>
+<p><a href="../index.html">Course contents</a></p>
+<p>CakePHP is a web framework written in PHP. A <strong>framework</strong> supplies parts that many applications need. In this course, CakePHP reads browser requests, finds the right part of your program and renders an HTML page.</p>
+<p>A <strong>route</strong> describes which URL calls which <strong>controller</strong> method. The method works out what the page needs. A <strong>template</strong> describes how to display that data. In the next lesson those parts will show a receipt number and its position in a list.</p>
+<pre><code class="language-text">Browser request --&gt; Route --&gt; Controller --&gt; Template --&gt; HTML page</code></pre>
+<h2>1. Open your terminal</h2>
+<p>Follow <a href="../../../lessons/04-web/learning-php/foundations/01-set-up-php.md">Set up PHP on your computer</a> before continuing. On Windows with Ubuntu already installed, open PowerShell and enter this command to start Bash.</p>
+<pre><code class="language-powershell">wsl --distribution Ubuntu-24.04 --cd ~</code></pre>
+<p>On Ubuntu, open Terminal. Run these commands in Bash. Composer downloads PHP packages and keeps track of their versions. The PHP extension packages provide text, language and XML support. The SQLite extension is useful for the starter project's development tools.</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install composer php8.3-intl php8.3-mbstring php8.3-xml php8.3-sqlite3
+php --version
+composer --version</code></pre>
+<p>Check for PHP 8.3 and Composer 2 in the version output. If either command is missing, resolve the package install error before continuing.</p>
+<h2>2. Create a practice project</h2>
+<p>Enter the following commands in Bash. Use a new folder name if you already have a <code>receipt-portal</code> directory. Composer needs an internet connection to fetch packages. Keep the generated <code>composer.json</code> and <code>composer.lock</code> files.</p>
+<pre><code class="language-bash">mkdir -p ~/bits2banking-cakephp
+cd ~/bits2banking-cakephp
+composer create-project --prefer-dist 'cakephp/app:5.4.*' receipt-portal
+cd receipt-portal
+composer show cakephp/cakephp</code></pre>
+<p>Look for version 5.4 in the Composer output. Open the project folder in the editor you used for the PHP course and find these paths.</p>
+<pre><code class="language-text">receipt-portal/
+  config/routes.php   Maps browser addresses to actions
+  src/Controller/     Contains controllers
+  templates/          Contains page templates
+  webroot/            Contains files the browser can request</code></pre>
+<p>If Composer reports a missing extension, run <code>php -m</code> to list the modules available to the terminal. Check that <code>intl</code>, <code>mbstring</code>, <code>PDO</code> and <code>SimpleXML</code> are present. Fix the named requirement and retry the installation. If Composer created the folder and wrote <code>composer.json</code> before it stopped, open that folder and run <code>composer install</code> to finish.</p>
+<h2>3. Open the starter page</h2>
+<p>From the <code>receipt-portal</code> folder, start the development server. Keep the terminal open. The address <code>127.0.0.1</code> means the server listens on your own computer.</p>
+<pre><code class="language-bash">php bin/cake.php server -H 127.0.0.1 -p 8765</code></pre>
+<p>Type <code>http://127.0.0.1:8765/</code> into the browser address bar. You should see the CakePHP starter page. A database connection message can appear on that page. The receipt exercise uses four values in memory, so you can continue once the page itself loads.</p>
+<pre><code class="language-text">Browser mock-up
++--------------------------------+
+| http://127.0.0.1:8765/         |
++--------------------------------+
+| CakePHP starter page           |
+| Setup checks                    |
++--------------------------------+</code></pre>
+<p>If the browser cannot connect, look for the line giving the listening address in the terminal. If port <code>8765</code> is in use, try <code>-p 8766</code> and open the matching address. Press Ctrl+C to stop the server.</p>
+<p>You now have the starter project and know where to put the route, controller and template. Keep the project for the next lesson.</p>
+<p><a href="02-look-up-a-receipt.html">Next: Look up a receipt with a controller and view</a></p>
+</article></main><footer><div class="container">Sammy Hegab · Umicom Foundation · Original learning material.</div></footer></body></html>

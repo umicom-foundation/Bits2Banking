@@ -48,4 +48,4 @@ If CTest finds no matching test, check QEMU discovery and the build folder. If t
 
 **Quick check.** Where do you choose between displaying the text and storing it in a memory buffer? The C caller chooses the writer. The starter program supplies the same bytes either way.
 
-[Previous · Read the live UEFI services](147-read-the-live-uefi-services.md) · [Course contents](index.md) · [HTML edition](../../../courses/umicom-kernel-from-scratch/lessons/148-check-text-through-a-guest-callback.html)
+[Previous · Read the live UEFI services](147-read-the-live-uefi-services.md) · [Course contents](index.md) · [Next · Follow an Arm64 Kernel start](149-follow-an-arm64-kernel-start.md) · [HTML edition](../../../courses/umicom-kernel-from-scratch/lessons/148-check-text-through-a-guest-callback.html)

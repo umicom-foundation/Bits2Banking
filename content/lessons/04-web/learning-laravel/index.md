@@ -10,6 +10,7 @@ Complete Learning PHP and HTML, then learn how Composer installs a project. The 
 
 1. [A route and a response](01-a-route-and-a-response.md)
 2. [A view with data](02-a-view-with-data.md)
+3. [Follow a receipt through MVC](03-follow-a-receipt-through-mvc.md)
 
 ## Course outline: later topics
 

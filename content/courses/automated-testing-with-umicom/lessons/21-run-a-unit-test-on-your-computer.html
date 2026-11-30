@@ -1,0 +1,76 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/automated-testing-with-umicom/lessons/21-run-a-unit-test-on-your-computer.html
+
+PURPOSE:
+Show the same local CTest practice in the standalone course.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Run a unit test on your computer | Bits2Banking</title>
+  <link rel="stylesheet" href="../../assets/umicom-learning.css">
+  <link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+  <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Run a unit test on your computer</h1>
+<p>In the <a href="20-choose-a-unit-test.html">previous lesson</a>, you decided which receipt identifiers should pass. Here a C program checks your answers. CMake prepares the build, the compiler creates the program, and CTest runs it and records each result.</p>
+
+<h2>Get the tools ready</h2>
+<h3>Windows x64</h3>
+<p>Open PowerShell 7. If you do not have PowerShell 7 or MSYS2 yet, use their setup instructions under <strong>Step-by-step guides</strong> in Bits2Banking. If you already have MSYS2, open <strong>MSYS2 UCRT64</strong> from Start. In that window, install the three packages together. Accept the package list when prompted.</p>
+<pre><code class="language-bash">pacman -S --needed mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-cmake mingw-w64-ucrt-x86_64-ninja</code></pre>
+<p>Then add the tool directory in PowerShell 7. If MSYS2 is installed elsewhere, change <code>C:\msys64</code> to its actual folder. Keep the same PowerShell window for the exercise.</p>
+<pre><code class="language-powershell">$ucrt = 'C:\msys64\ucrt64\bin'
+$env:Path = "$ucrt;$env:Path"</code></pre>
+<h3>Ubuntu 24.04</h3>
+<p>Open a Bash terminal. Install the tools from Ubuntu's package repository if you need them.</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install build-essential cmake ninja-build</code></pre>
+<h3>Check either setup</h3>
+<p>Run these lines in PowerShell or Bash. Each should print a version. This example needs CMake 3.24 or later and a compiler that accepts the C23 language setting.</p>
+<pre><code>gcc --version
+cmake --version
+ninja --version</code></pre>
+
+<h2>Make a practice folder</h2>
+<ol>
+  <li>Save <a href="../../../labs/native/receipt-id-tests/receipt_id.h">receipt_id.h</a>, <a href="../../../labs/native/receipt-id-tests/receipt_id.c">receipt_id.c</a>, <a href="../../../labs/native/receipt-id-tests/test_receipt_id.c">test_receipt_id.c</a> and <a href="../../../labs/native/receipt-id-tests/CMakeLists.txt">CMakeLists.txt</a> in the same new folder. In the file browser, check the exact names, especially the <code>.h</code> and <code>.txt</code> endings.</li>
+  <li>Open a terminal in that folder. Use <code>Get-Location</code> in PowerShell or <code>pwd</code> in Bash to check that you are in the right place.</li>
+  <li>Run the next three commands, one line at a time. If a command reports an error, fix it before going to the next line. The same commands work in both terminals.</li>
+</ol>
+<pre><code>cmake -S . -B build -G Ninja
+cmake --build build
+ctest --test-dir build --output-on-failure --no-tests=error</code></pre>
+<p>Look for seven passed tests with names beginning with <code>receipt_id.</code>. The configuration command reads the source in your current folder and writes build files under <code>build</code>. The second command compiles the test. The last command runs all seven cases.</p>
+
+<h2>See a test fail and recover</h2>
+<ol>
+  <li>In your practice copy of <code>receipt_id.c</code>, change the expected first character in the first <code>if</code> from <code>'R'</code> to <code>'X'</code>. Save the file.</li>
+  <li>Rebuild and run just the case named <code>receipt_id.valid</code>.</li>
+</ol>
+<pre><code>cmake --build build
+ctest --test-dir build -R '^receipt_id[.]valid$' --output-on-failure --no-tests=error</code></pre>
+<p>The test program should print this line during the failed case.</p>
+<pre><code>valid: expected accept, got refuse</code></pre>
+<ol start="3"><li>Restore <code>'R'</code>, save the file and rebuild. Run <code>ctest --test-dir build --output-on-failure --no-tests=error</code> again to check all seven cases.</li></ol>
+<p><strong>Check your understanding.</strong> Why do you rebuild after changing the file? CTest calls the test executable. The compiler must first put the edited rule into that executable.</p>
+<p>If CMake cannot find the source folder, check that <code>CMakeLists.txt</code> is in your current folder. If the compiler cannot be found, repeat the version checks in the terminal you are using. If no tests match the filter, run the full command and check the registered names.</p>
+<nav aria-label="Continue learning"><a rel="prev" href="20-choose-a-unit-test.html">Previous lesson · Choose a unit test</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="22-follow-a-test-through-ci.html">Next lesson · Follow a test through CI</a></nav>
+</article></main>
+</body>
+</html>

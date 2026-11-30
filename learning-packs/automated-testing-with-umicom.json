@@ -5,7 +5,7 @@
   "title": "Automated Testing with Umicom Framework",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 13,
+  "revision": 15,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "title": "Automated Testing with Umicom Framework — course guide",
       "kind": "guide",
       "topic": "automated-testing-with-umicom",
-      "sha256": "0ab057f58b826b6421835052c719a3033e49cb6c0b4ad3dbda6d6a05572c1489"
+      "sha256": "56f97dc071c4662235ae0b825e7d71b70032089a25f374fa7cb2f70157413671"
     },
     {
       "id": "resource-4cfeef1a472353ec03260fc3",
@@ -33,7 +33,7 @@
       "title": "Automated Testing with Umicom Framework — Markdown overview",
       "kind": "guide",
       "topic": "automated-testing-with-umicom",
-      "sha256": "7761e993607f23eff20cbb87438c6e5e3e78132e9e7fb17b2bc08db1846598d3"
+      "sha256": "2f335119ff6fa8ecc3a3d21f31f516547bad89c784a8b5c668db0160993a3b48"
     },
     {
       "id": "resource-8d71086fa1556bc8e94f0877",
@@ -394,6 +394,150 @@
       "path": "content/simple-steps/practice/automated-testing-with-umicom.md",
       "kind": "guide",
       "sha256": "568441e47df04dae24b5f75e308a278a24ac0ff2c25d1379e0b3b0ed8d76a18c"
+    },
+    {
+      "id": "resource-5ca706b8c8ef9773261e1657",
+      "title": "Test the same receipt lookup in five languages",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/courses/automated-testing-with-umicom/lessons/19-test-a-receipt-lookup.html",
+      "kind": "lesson",
+      "sha256": "0cab73725f8cc45a8e902be4ef3d3c4d7825aabf519de2c96e8b52cd3d113a41"
+    },
+    {
+      "id": "resource-46d9d896894b5a30c06d29a8",
+      "title": "Test the same receipt lookup in five languages — Markdown manuscript",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/lessons/05-engineering/automated-testing-with-umicom/19-test-a-receipt-lookup.md",
+      "kind": "lesson",
+      "sha256": "1b9109c6c8b2a3cf8c73fc122a43dc6a69d930e05e0fe1b9aebc728c3a048218"
+    },
+    {
+      "id": "resource-031c044c88f6030476f39b44",
+      "title": "Receipt lookup — CTest registration",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/labs/native/receipt-lookup-tests/CMakeLists.txt",
+      "kind": "example",
+      "sha256": "11cc77e55a5577a68ecdd9a743ec37c46378234e365a9a0603f6569a89ff6db5"
+    },
+    {
+      "id": "resource-557824b461b06fa3afce52f5",
+      "title": "Receipt lookup — C",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/labs/native/receipt-lookup-tests/receipt_lookup.c",
+      "kind": "example",
+      "sha256": "79de366658b00d9a585e5bf45350573b2938ff6f6c34452926c9edc882f838dd"
+    },
+    {
+      "id": "resource-6f7e6177a8907c1befd2e9cd",
+      "title": "Receipt lookup — Java",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/labs/native/receipt-lookup-tests/ReceiptLookup.java",
+      "kind": "example",
+      "sha256": "2a8dd59602bc57ac075a21c0cbf514755b20a172f1ddf70e406b266978f82241"
+    },
+    {
+      "id": "resource-79fc75d5b5303f7e9f8e29e3",
+      "title": "Receipt lookup — Python",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/labs/native/receipt-lookup-tests/receipt_lookup.py",
+      "kind": "example",
+      "sha256": "90ec100ddca7d7f146bdfd2e71ecc94986ecc0d1ff172349d928fc7e131e659e"
+    },
+    {
+      "id": "resource-8622b63fac8a3a420ed6f8fe",
+      "title": "Receipt lookup — Umicom C",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/labs/native/receipt-lookup-tests/receipt_lookup.uc",
+      "kind": "example",
+      "sha256": "95abeed28d3c392c8d0194342b2809cba082829fd5dc6397205233b3883e3102"
+    },
+    {
+      "id": "resource-e5b82566c785270e753a6f8b",
+      "title": "Receipt lookup — RV64 Assembly",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/labs/native/receipt-lookup-tests/receipt_lookup_rv64.S",
+      "kind": "example",
+      "sha256": "40958d2478dadc1c109e0046cc75304bcb6a7b56daa67c56841da9af1f4a6362"
+    },
+    {
+      "id": "resource-1348ed1b6b2e919c83d6a68a",
+      "title": "Choose a unit test",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/courses/automated-testing-with-umicom/lessons/20-choose-a-unit-test.html",
+      "kind": "lesson",
+      "sha256": "5c6835d18ff71ba10da9663bb1d06561112388c19fc8f0ea0ab04a746eec8ff8"
+    },
+    {
+      "id": "resource-847d9a4d637937a2bcc2a786",
+      "title": "Choose a unit test — Markdown manuscript",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/lessons/05-engineering/automated-testing-with-umicom/20-choose-a-unit-test.md",
+      "kind": "lesson",
+      "sha256": "ad40902b505496e51575b6282c05157b151612609b145d569ad0dc1a25e11a1e"
+    },
+    {
+      "id": "resource-083a33b1691f99b2bcb0af76",
+      "title": "Run a unit test on your computer",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/courses/automated-testing-with-umicom/lessons/21-run-a-unit-test-on-your-computer.html",
+      "kind": "lesson",
+      "sha256": "b402c009295b468f3609455b8fbc65e4e2af586052980a5baf56cda5de65a898"
+    },
+    {
+      "id": "resource-79ecdb6a0b7f9dcfb4e1ef70",
+      "title": "Run a unit test on your computer — Markdown manuscript",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/lessons/05-engineering/automated-testing-with-umicom/21-run-a-unit-test-on-your-computer.md",
+      "kind": "lesson",
+      "sha256": "751f2a71b12da220922688a91cc391bfdd336cf5792e5709562d468590d374e1"
+    },
+    {
+      "id": "resource-63fa6ce04415ab9c6f5682cb",
+      "title": "Follow a test through CI",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/courses/automated-testing-with-umicom/lessons/22-follow-a-test-through-ci.html",
+      "kind": "lesson",
+      "sha256": "73a86cc637e15b21f860837afe16a586099c36e3389fc5ba4856524b6010c3d9"
+    },
+    {
+      "id": "resource-1360d16993b43109344de2c7",
+      "title": "Follow a test through CI — Markdown manuscript",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/lessons/05-engineering/automated-testing-with-umicom/22-follow-a-test-through-ci.md",
+      "kind": "lesson",
+      "sha256": "1a2211545de8851687f96d18b6eff00f9a97b17dd2430c2d6d93e365fbf8f63d"
+    },
+    {
+      "id": "resource-e3dad30d39d5bc74e0198c39",
+      "title": "Receipt identifier checks — CMake project",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/labs/native/receipt-id-tests/CMakeLists.txt",
+      "kind": "example",
+      "sha256": "89e7b72ab9f09d3dd86275514701fb6d789dc92872486a4e63b0ee06542e4d56"
+    },
+    {
+      "id": "resource-9fa45e1f650022fb9bc4d896",
+      "title": "Receipt identifier checks — function contract",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/labs/native/receipt-id-tests/receipt_id.h",
+      "kind": "example",
+      "sha256": "0cb8f81418ef68f7ba60012b8aea86d7ed09cafad4183300e3872a27254ee5b5"
+    },
+    {
+      "id": "resource-68f9e7e3e10395724a96086e",
+      "title": "Receipt identifier checks — C source",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/labs/native/receipt-id-tests/receipt_id.c",
+      "kind": "example",
+      "sha256": "6171115a4e9901404a873c184915d59d7dafd51050a4ff365915e87dcef95984"
+    },
+    {
+      "id": "resource-fb2c4d967fd6b9fbcd626e2f",
+      "title": "Receipt identifier checks — native test program",
+      "topic": "automated-testing-with-umicom",
+      "path": "content/labs/native/receipt-id-tests/test_receipt_id.c",
+      "kind": "example",
+      "sha256": "be1b3152fdc473aaecfa23a14ccb44cb22ca0e1b944f1307c1decc0f5879eefb"
     }
   ]
 }

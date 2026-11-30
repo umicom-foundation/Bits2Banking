@@ -81,6 +81,21 @@ For this plan, look for `Required: 1; ready: 1`. If the test is disabled, check 
 3. Copy the printed line to the end of `coverage.csv`. The last field is a SHA-256 digest of the XML bytes. Keep this line with the original report. If the pair already has a host row, keep it in the earlier plan and use a new evidence copy for the new run.
 4. Run `umicom test-report --coverage source-from-run coverage.csv --outstanding-only` to read the results. A skipped QEMU check stays outstanding even though its report was saved successfully.
 
+### Review one host while the others finish
+
+Run this command from your evidence folder. It works in PowerShell and Bash.
+
+```text
+umicom test-report --coverage-host source-from-run coverage.csv windows Debug-qemu
+```
+
+Look for `Selected host: windows / Debug-qemu`. If the selected test passed,
+the command exits with status 0. A skipped test or a pair with no planned
+tests gives status 1. Check the case of the host and configuration names if
+the selection is empty. If you see status 2, check the plan and the selected
+XML file against the recorded digest. When all reports are ready, run
+`umicom test-report --coverage source-from-run coverage.csv` for the full plan.
+
 ## Read a real Umicom source contract
 
 In a local checkout, open `C:\umicom\Umicom-Applications\framework\cmake\UmicomAutomaticTestsRun.cmake`. A **contract** states what an operation accepts, returns and promises. Read its comments before its implementation.

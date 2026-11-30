@@ -79,4 +79,4 @@ ctest --preset native-debug --no-tests=error -R '^umicom[.]c[.]starter[.]rv64-el
 
 The QEMU case should report one passing test. The C writer checks every byte and the status returned to its caller. If CTest finds no test, check that configuration succeeded and that you used the same preset for the build and the test.
 
-[Previous · Link a Windows starter object](07-link-a-windows-starter-object.md) · [Course contents](../index.md)
+[Previous · Link a Windows starter object](07-link-a-windows-starter-object.md) · [Course contents](../index.md) · [Next · Link an AArch64 starter object](09-link-an-aarch64-starter-object.md)

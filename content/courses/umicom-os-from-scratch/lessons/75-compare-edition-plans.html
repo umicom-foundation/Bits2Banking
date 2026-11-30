@@ -1,0 +1,58 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-os-from-scratch/lessons/75-compare-edition-plans.html
+
+PURPOSE:
+Explain how the OS edition matrix compares one saved configuration with five plans.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare edition plans from one configuration | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-logo-on-dark.svg" alt="Umicom"><span>Bits2Banking</span></a>
+<nav aria-label="Course navigation"><a href="../index.html">Course contents</a> · <a href="74-read-the-target-and-host-package-lists.html">Previous</a></nav></div></header>
+<main id="main" class="container page-pad"><article><h1>Compare edition plans from one configuration</h1>
+<p>The same saved Foundation configuration can fit more than one edition. An <strong>edition plan</strong> lists the packages and startup mode an edition needs. The matrix reads one saved configuration, then checks it against minimal, recovery, developer, server and desktop.</p>
+<h2>What to have ready</h2>
+<p>Use a prepared Foundation workspace with a verified <code>configured.umi</code> record. Keep the path to the release-boundary tool, the workspace path, the source SHA-256 from preparation and the recorded Framework revision together. The <a href="74-read-the-target-and-host-package-lists.html">package lists lesson</a> explains the other reports in the same workspace.</p>
+<pre><code class="language-text">Saved Foundation configuration
+              |
+              v
+     Verified file identity
+              |
+              v
+ minimal  recovery  developer  server  desktop</code></pre>
+<h2>Run the comparison</h2>
+<p>Use <code>x86_64</code> for the example. If your saved workspace targets RV64 or AArch64, use <code>riscv64</code> or <code>aarch64</code> instead. Enter the independently recorded values when prompted.</p>
+<h3>PowerShell</h3>
+<pre><code class="language-powershell">$tool = Read-Host 'Absolute path to umicom-os-release-boundary.exe'
+$prepared = Read-Host 'Absolute path to the prepared workspace'
+$source = Read-Host 'Prepared source SHA-256'
+$revision = Read-Host 'Recorded Framework revision'
+&amp; $tool --edition-matrix x86_64 $prepared $source $revision</code></pre>
+<h3>Bash</h3>
+<pre><code class="language-bash">read -r -p 'Absolute path to umicom-os-release-boundary: ' tool
+read -r -p 'Absolute path to the prepared workspace: ' prepared
+read -r -p 'Prepared source SHA-256: ' source
+read -r -p 'Recorded Framework revision: ' revision
+"$tool" --edition-matrix x86_64 "$prepared" "$source" "$revision"</code></pre>
+<h2>Read a stock x86-64 result</h2>
+<p>The report starts with <code>UMICOM_OS_EDITION_MATRIX 1</code>. A stock x86-64 configuration produces five rows. These are the decisions to look for.</p>
+<table><thead><tr><th scope="col">Edition</th><th scope="col">Decision</th><th scope="col">Reason</th></tr></thead><tbody><tr><td>Minimal</td><td>Compatible</td><td>The stock base includes OS init and the Framework probe.</td></tr><tr><td>Recovery</td><td>Compatible</td><td>The same configuration can use forced recovery.</td></tr><tr><td>Developer</td><td>Withheld</td><td>The developer plan requires the CVM configuration.</td></tr><tr><td>Server</td><td>Withheld</td><td>Networking, persistent accounts and service management still need review.</td></tr><tr><td>Desktop</td><td>Withheld</td><td>A graphics stack, desktop session and package set still need review.</td></tr></tbody></table>
+<p>Use <code>compatible-count</code> to check the total. The <code>row-fields</code> line tells you the order of the tab-separated values in each <code>edition-row</code>. Record the configuration SHA-256 with the matrix. Use it to confirm which configuration a later report describes.</p>
+<h2>Try a deliberate mismatch</h2>
+<p>With the same x86-64 workspace, rerun the command using <code>riscv64</code>. Each row should say <code>withheld</code> with <code>architecture-mismatch</code>, and the compatible count should be zero. Exit code 0 means the comparison finished. If the command reports stale inputs, check the workspace and the SHA-256 from preparation before trying again.</p>
+<p>The matrix describes the saved configuration. For later evidence, follow <a href="06-read-qualification-evidence.html">the qualification lesson</a> and record the actual build and guest result beside the matching configuration digest.</p>
+<p><a href="../../../lessons/06-umicom/umicom-os-from-scratch/75-compare-edition-plans.md">Read this lesson in Markdown</a> · <a href="../index.html">Course outline</a> · <a rel="next" href="76-read-the-guide-inside-the-guest.html">Next · Read the guide inside the guest</a></p>
+</article></main><footer><div class="container">Sammy Hegab · Umicom Foundation · MIT</div></footer></body></html>

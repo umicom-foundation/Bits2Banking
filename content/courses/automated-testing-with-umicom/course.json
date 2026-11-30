@@ -126,9 +126,36 @@
       "title": "Test the same receipt lookup in five languages",
       "manuscript": "../../lessons/05-engineering/automated-testing-with-umicom/19-test-a-receipt-lookup.md",
       "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/20-choose-a-unit-test.html",
+      "title": "Choose a unit test",
+      "manuscript": "../../lessons/05-engineering/automated-testing-with-umicom/20-choose-a-unit-test.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/21-run-a-unit-test-on-your-computer.html",
+      "title": "Run a unit test on your computer",
+      "manuscript": "../../lessons/05-engineering/automated-testing-with-umicom/21-run-a-unit-test-on-your-computer.md",
+      "kind": "practical-lab"
+    },
+    {
+      "path": "lessons/22-follow-a-test-through-ci.html",
+      "title": "Follow a test through CI",
+      "manuscript": "../../lessons/05-engineering/automated-testing-with-umicom/22-follow-a-test-through-ci.md",
+      "kind": "guided-lesson"
     }
   ],
   "modules": [
+    {
+      "id": "first-unit-test-and-ci",
+      "title": "Your first unit test and CI check",
+      "lessons": [
+        "lessons/20-choose-a-unit-test.html",
+        "lessons/21-run-a-unit-test-on-your-computer.html",
+        "lessons/22-follow-a-test-through-ci.html"
+      ]
+    },
     {
       "id": "expected-results",
       "title": "Expected results and fixture admission",
@@ -162,7 +189,9 @@
     {
       "id": "unit-checks-in-ci",
       "title": "Unit tests and continuous integration",
-      "lessons": ["lessons/19-test-a-receipt-lookup.html"]
+      "lessons": [
+        "lessons/19-test-a-receipt-lookup.html"
+      ]
     }
   ],
   "claims": {

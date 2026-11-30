@@ -1,0 +1,55 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/building-umicom-framework-in-php/lessons/01-set-up-php-and-register-a-route.html
+
+PURPOSE:
+Prepare the PHP terminal and demonstrate how a closure becomes a route handler.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up PHP and register a route | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-logo-on-dark.svg" alt="Umicom"><span>Bits2Banking</span></a>
+<nav aria-label="Learning navigation"><a href="../index.html">Build an Umicom-style framework from scratch in PHP</a></nav></div></header>
+<main id="main" class="simple-page"><article>
+<h1>Set up PHP and register a route</h1>
+<p><a href="../index.html">Course contents</a></p>
+<p>A <strong>route</strong> links a method and a path to a <strong>handler</strong>. A method such as <code>GET</code> asks for a resource. The path identifies the resource. The handler is the function that produces the reply. Here, <code>GET /learning/receipts/68</code> asks for receipt 68.</p>
+<h2>1. Open the practice folder</h2>
+<p>If PHP is missing, follow <a href="../../../lessons/04-web/learning-php/foundations/01-set-up-php.md">Set up PHP on your computer</a>. On Windows, start Ubuntu from PowerShell.</p>
+<pre><code class="language-powershell">wsl --distribution Ubuntu-24.04 --cd ~</code></pre>
+<p>On Ubuntu, open Terminal. Use Bash for the remaining commands.</p>
+<pre><code class="language-bash">php --version
+mkdir -p "$HOME/bits2banking-php-router"
+cd "$HOME/bits2banking-php-router"
+pwd</code></pre>
+<p>The first line of the output should report PHP 8.3, and the last line should show your new folder. If you use WSL, you can open this folder in Windows File Explorer with <code>explorer.exe .</code> from the same Bash prompt.</p>
+<h2>2. Save the source files</h2>
+<p>Save <a href="../../../labs/php-framework-routing/Router.php">Router.php</a>, <a href="../../../labs/php-framework-routing/ReceiptPortal.php">ReceiptPortal.php</a> and <a href="../../../labs/php-framework-routing/ReceiptCli.php">ReceiptCli.php</a> in the folder. The router stores the routes, the portal supplies the handlers, and the terminal program reads the method and path from the command line. Keep the file names as written, including their capital letters.</p>
+<p>Open <code>ReceiptPortal.php</code> and find the call that adds a route for each receipt.</p>
+<pre><code class="language-php">$router-&gt;register(
+    'GET',
+    self::PREFIX . $receipt,
+    static fn (): RouteResponse =&gt; new RouteResponse(200, "Receipt $receipt at position $position"),
+);</code></pre>
+<p>The dot joins the path prefix and the receipt number. The short function after <code>fn</code> is a <strong>closure</strong>. It holds the receipt number and position from that step of the loop. When the router calls it later, it returns a reply for that receipt. Status <code>200</code> means the requested action succeeded.</p>
+<h2>3. Try the route</h2>
+<p>In Bash, enter the following command.</p>
+<pre><code class="language-bash">php ReceiptCli.php GET /learning/receipts/68</code></pre>
+<pre><code class="language-text">Expected terminal output
+200 Receipt 68 at position 2</code></pre>
+<p>The receipt numbers are <code>17</code>, <code>43</code>, <code>68</code> and <code>92</code>. Their positions start at zero. Change the receipt number to <code>92</code> and check that the position is <code>3</code>.</p>
+<p>If PHP reports that it could not open a file, run <code>pwd</code> and <code>ls</code> to check the current folder and file names. If PHP reports a syntax error, check the file and line named in the message.</p>
+<p><a href="02-dispatch-and-test-a-receipt-request.html">Next: Dispatch and test a receipt request</a></p>
+</article></main><footer><div class="container">Sammy Hegab · Umicom Foundation · Original learning material.</div></footer></body></html>

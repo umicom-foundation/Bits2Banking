@@ -1,0 +1,30 @@
+{
+  "schema": "umicom.learning.course",
+  "version": 1,
+  "title": "Build an Umicom-style framework from scratch in Java",
+  "status": "introductory-lessons-available",
+  "requiresAccount": false,
+  "requiresInstallation": false,
+  "practicalRequirements": "Reading needs no installation. The examples compile with JDK 21 and run in a local terminal.",
+  "lessons": [
+    {
+      "path": "lessons/01-set-up-the-router-project.html",
+      "title": "Set up the router project",
+      "source": "content/labs/java-framework-routing/ReceiptPortal.java",
+      "manuscript": "../../lessons/04-web/building-umicom-framework-in-java/01-set-up-the-router-project.md"
+    },
+    {
+      "path": "lessons/02-dispatch-and-test-a-request.html",
+      "title": "Dispatch a request and test the result",
+      "source": "content/labs/java-framework-routing/RouterChecks.java",
+      "manuscript": "../../lessons/04-web/building-umicom-framework-in-java/02-dispatch-and-test-a-request.md"
+    }
+  ],
+  "claims": {
+    "fullCourseComplete": false,
+    "hardwareQualified": false
+  },
+  "courseSeriesTitle": "Build an Umicom-style framework from scratch in Java",
+  "nextTopics": "Request data, reusable middleware and an HTTP adapter.",
+  "seriesPrerequisites": "Complete Learning Java, then use JDK 21 and a text editor."
+}

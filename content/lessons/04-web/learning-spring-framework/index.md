@@ -10,6 +10,7 @@ Complete Java classes and methods first. Use a JDK supported by the chosen stabl
 
 1. [A Java web request](01-a-java-web-request.md)
 2. [Supply a service through a constructor](02-supply-a-service-through-a-constructor.md)
+3. [Test a receipt endpoint](03-test-a-receipt-endpoint.md)
 
 ## Course outline: later topics
 
