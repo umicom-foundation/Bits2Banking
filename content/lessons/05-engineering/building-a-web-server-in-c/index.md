@@ -189,3 +189,9 @@ Track the reported representation length and check the exact response bytes.
 
 1. [Keep HEAD metadata separate from content](58-keep-head-metadata-separate-from-content.md).
 1. [Check HEAD responses byte by byte](59-check-head-responses-byte-by-byte.md).
+
+## Read server diagnostics
+
+Follow the result of a quiet wait, a request or a failed listener.
+
+1. [Read a native listener diagnostic](60-read-a-native-listener-diagnostic.md).

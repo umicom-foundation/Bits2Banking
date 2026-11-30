@@ -395,6 +395,12 @@
       "title": "Check HEAD responses byte by byte",
       "manuscript": "../../lessons/05-engineering/building-a-web-server-in-c/59-check-head-responses-byte-by-byte.md",
       "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/60-read-a-native-listener-diagnostic.html",
+      "title": "Read a native listener diagnostic",
+      "manuscript": "../../lessons/05-engineering/building-a-web-server-in-c/60-read-a-native-listener-diagnostic.md",
+      "kind": "guided-lesson"
     }
   ],
   "claims": {
@@ -557,6 +563,14 @@
       "lessons": [
         "lessons/58-keep-head-metadata-separate-from-content.html",
         "lessons/59-check-head-responses-byte-by-byte.html"
+      ]
+    },
+    {
+      "id": "review-listener-outcomes",
+      "title": "Read server diagnostics",
+      "description": "Follow the result of a quiet wait, a request or a failed listener.",
+      "lessons": [
+        "lessons/60-read-a-native-listener-diagnostic.html"
       ]
     }
   ]

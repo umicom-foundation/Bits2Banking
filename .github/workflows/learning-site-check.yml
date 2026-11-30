@@ -108,7 +108,10 @@ jobs:
       - name: Validate MkDocs YAML and complete navigation before rendering
         run: |
           python tools/check_mkdocs_config.py
-          python -m pytest -q -p no:cacheprovider tests/test_mkdocs_config07.py
+          # Keep the earlier test path beside the canonical name so preview
+          # and the Pages build verify the same published navigation suite.
+          # python -m pytest -q -p no:cacheprovider tests/test_mkdocs_config07.py
+          python -m pytest -q -p no:cacheprovider tests/test_mkdocs_config.py
       - name: Check course and repository links
         run: python tools/validate_learning.py
       - name: Validate learning tests

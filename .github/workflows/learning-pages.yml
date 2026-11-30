@@ -125,7 +125,10 @@ jobs:
       - name: Check MkDocs configuration and chapter links
         run: |
           python tools/check_mkdocs_config.py
-          python -m pytest -q -p no:cacheprovider tests/test_mkdocs_config07.py
+          # Keep the previous test path for review. The navigation suite now
+          # lives at tests/test_mkdocs_config.py in the published source tree.
+          # python -m pytest -q -p no:cacheprovider tests/test_mkdocs_config07.py
+          python -m pytest -q -p no:cacheprovider tests/test_mkdocs_config.py
 
       - name: Validate educational files
         run: |

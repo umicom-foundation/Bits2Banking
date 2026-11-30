@@ -23,13 +23,33 @@ Some punctuation is reserved by Scala’s grammar. Other words and symbols gain 
 - `=` appears in `val count = 12`. Connects a definition to its value here.
 - `<-` appears in `for row <- rows yield row.id`. Connects a for generator to its input.
 - `=>` appears in `val next: Int => Int = n => n + 1`. Separates a function’s input and result types, or a parameter and its expression.
-- `<:` appears in `def read[A <: ImportReader](reader: A): String = reader.read()`. Requires a type argument to be a subtype of ImportReader.
-- `>:` appears in `def keep[A >: String](value: A): A = value`. Constrains A to be String or a supertype of String.
+  <!-- The original two type-bound entries are retained below this list with their block examples. -->
 - `#` appears in `type Result = ImportSchema#Result`. Selects a type member from a concrete type that defines it.
 - `@` appears in `@main def show(): Unit = println("Review")`. Introduces an annotation. It can also bind a whole value in a pattern.
 - `=>>` appears in `type Box = [A] =>> Option[A]`. Defines a type-level function that maps a type A to Option[A].
 - `?=>` appears in `type ContextReader = String ?=> Int`. Describes a function that receives a String from the context.
 - `_` appears in `case _ => "Unknown"`. Matches anything remaining without keeping a name for it.
+
+<!-- The original inline examples are retained inside this comment and fence.
+     Displaying them as Scala blocks keeps the type parameters readable and
+     prevents the chapter link checker from treating a signature as a link.
+~~~text
+- `<:` appears in `def read[A <: ImportReader](reader: A): String = reader.read()`. Requires a type argument to be a subtype of ImportReader.
+- `>:` appears in `def keep[A >: String](value: A): A = value`. Constrains A to be String or a supertype of String.
+~~~
+-->
+
+The upper bound `<:` requires the type argument to be `ImportReader` or one of its subtypes.
+
+```scala
+def read[A <: ImportReader](reader: A): String = reader.read()
+```
+
+The lower bound `>:` requires `A` to be `String` or one of its supertypes.
+
+```scala
+def keep[A >: String](value: A): A = value
+```
 
 ## Words and symbols with a special context
 

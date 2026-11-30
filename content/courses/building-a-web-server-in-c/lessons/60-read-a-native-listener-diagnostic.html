@@ -1,0 +1,65 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/building-a-web-server-in-c/lessons/60-read-a-native-listener-diagnostic.html
+
+PURPOSE:
+Use the Framework's local web service to distinguish a failed listener from an ordinary wait.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Read a native listener diagnostic | Bits2Banking</title>
+  <link rel="stylesheet" href="../../assets/umicom-learning.css">
+  <link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+  <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site"><div class="topbar">
+    <a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a>
+  </div></header>
+  <main id="main" class="simple-page"><article class="article-content">
+    <h1>Read a native listener diagnostic</h1>
+    <p>The listener is the part of a server that waits for new connections. It can be working normally even when no one connects. It can also fail before the server has a request to handle. In this exercise you will tell those outcomes apart by reading the local service's results.</p>
+    <h2>Before you start</h2>
+    <p>Read <a href="03-own-the-server-lifetime.html">Start and stop a local service safely</a>. Open <code>examples/web/local_service.c</code> from your Umicom Framework checkout in a text editor. Search for <code>UmiWebServerServeNext</code> to find the loop that waits for connections.</p>
+    <h2>Follow the result</h2>
+    <p>Start with one trip through the loop.</p>
+    <ol>
+      <li>The server waits for a connection. A quiet timeout produces no diagnostic and the loop waits again.</li>
+      <li>Some exchanges fail after they start. When the service logs one of those failures, the line begins with <code>Request ended:</code>. It can include an HTTP status if the server selected one.</li>
+      <li>If the listener itself fails before a request starts, look for <code>Local listener stopped:</code>. The loop leaves, releases the server and exits with a failure code.</li>
+      <li>When you stop the service with Ctrl+C, the loop releases the server and exits normally.</li>
+    </ol>
+    <p>An exit code describes how the program ended. An HTTP status describes the server's answer to a request. In step 3 there may be no HTTP answer to inspect.</p>
+    <h2>Run the two checks</h2>
+    <p>Use a Framework source checkout that contains <code>tests/web/check_local_listener_end.cmake</code>. The tests substitute controlled listener results, so you do not need to start a server, open a browser or disconnect anything. Run the three commands in order from the Framework folder. On Windows the preset uses MSYS2 UCRT64 GCC. The Bash preset uses Clang. Both require CMake and Ninja.</p>
+    <pre><code class="language-powershell">cmake --preset windows-ucrt64-debug
+cmake --build --preset windows-ucrt64-debug --target umicom-web-local-service-entry-test
+ctest --preset windows-ucrt64-debug -R '^framework[.]web[.]local_listener_end[.]' --no-tests=error</code></pre>
+    <pre><code class="language-bash">cmake --preset portable-debug
+cmake --build --preset portable-debug --target umicom-web-local-service-entry-test
+ctest --preset portable-debug -R '^framework[.]web[.]local_listener_end[.]' --no-tests=error</code></pre>
+    <p>CTest should find two cases. Each checks for exit code 1 and a single diagnostic line. Add <code>-V</code> to your CTest command to see the commands CTest runs. The expected diagnostics below are printed by the program under test and checked by the harness.</p>
+    <pre><code>Local listener stopped: Input/output error.
+Local listener stopped: Not implemented.</code></pre>
+    <p>The first case supplies a listener I/O error before the server reads or dispatches a request. The second supplies an unavailable implementation with no completed response. If CTest finds no cases, confirm that the checkout contains the test file and that you configured and built the same preset.</p>
+    <h2>Check your understanding</h2>
+    <p>A wait expires without a connection. A later request receives HTTP 200. Which result shows that a request reached the server? The 200 is the response to the later request. The earlier timeout records a wait that expired.</p>
+    <nav aria-label="Lesson navigation">
+      <a href="../index.html">Course contents</a> · <a rel="prev" href="59-check-head-responses-byte-by-byte.html">Previous lesson</a> · <a href="45-read-response-status-and-body.html">Read HTTP status and body</a> · <a href="../../../lessons/05-engineering/building-a-web-server-in-c/60-read-a-native-listener-diagnostic.md">Markdown edition</a>
+    </nav>
+  </article></main>
+  <footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer>
+</body>
+</html>

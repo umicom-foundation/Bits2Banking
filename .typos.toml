@@ -17,6 +17,13 @@ extend-ignore-re = [
   # Match only generated values in the JSON id field. Titles and prose
   # keep their normal spelling checks.
   '"id"[ \t]*:[ \t]*"(?:resource-[0-9a-f]{22,24}|native-[0-9a-f]{20})"',
+  # A practice project refers to the same generated IDs in its resource field
+  # and shell examples. Match the complete hexadecimal token in each place.
+  '\bresource-[0-9a-f]{22,24}\b',
+  # GCC and Clang accept the include flag joined to the directory name.
+  '(?:^|[ \t])-Iinclude\b',
+  # Keep the exact FreeBASIC names when shown as code in keyword lists.
+  '\x60(?:IIF|DEFINT)\x60',
   # The syntax highlighter uses nd for a decorator token, such as a Java annotation.
   'class="nd"'
 ]

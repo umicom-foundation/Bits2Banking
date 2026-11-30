@@ -114,8 +114,18 @@ php artisan serve --host=127.0.0.1 --port=8000
 
 Open `http://127.0.0.1:8000/practice/receipts/68`. The first request should show the result below. Now try the same address with `60` at the end. It has digits but no matching receipt. Try `unknown` at the end too. That URL fails the route's digits rule. Both should return 404. Stop the local server with Ctrl+C.
 
+<!-- The original HTML figure is retained here. The fenced Markdown example
+     below shows the same expected browser output in the written edition.
 <figure><pre>Receipt 68
 Position 2</pre><figcaption>Browser mock-up of the successful request.</figcaption></figure>
+-->
+
+The page should show these two lines.
+
+```text
+Receipt 68
+Position 2
+```
 
 **Recap.** The route matches the URL, the controller decides how to respond, the model supplies the lookup and the view displays the answer. The model can be tested before starting the local server.
 

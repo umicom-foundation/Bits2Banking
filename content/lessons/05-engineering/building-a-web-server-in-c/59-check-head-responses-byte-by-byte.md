@@ -42,3 +42,5 @@ If CMake cannot detect a C23 compiler, check which C compiler your configured to
 The full Framework service checks worker reply framing and handles transport separately. In your own project, use the Framework FastCGI bridge and inspect the HTTP response through the existing native connector fixture. The exercise above isolates the difference between representation length and transmitted bytes.
 
 [Course contents](index.md) · [Previous lesson · Keep HEAD metadata separate from content](58-keep-head-metadata-separate-from-content.md) · [HTML edition](../../../courses/building-a-web-server-in-c/lessons/59-check-head-responses-byte-by-byte.html)
+
+[Next lesson · Read a native listener diagnostic](60-read-a-native-listener-diagnostic.md)

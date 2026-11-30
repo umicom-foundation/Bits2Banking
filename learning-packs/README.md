@@ -162,7 +162,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning R foundations | `learning-packs/r-language-foundations.json` | 8 |
 | Learning PowerShell foundations | `learning-packs/powershell-language-foundations.json` | 8 |
 | Learning D foundations | `learning-packs/d-language-foundations.json` | 3 |
-| Umicom C foundations | `learning-packs/umicom-c-language-foundations.json` | 7 |
+| Umicom C foundations | `learning-packs/umicom-c-language-foundations.json` | 9 |
 | Assembly tools and first instructions | `learning-packs/assembly-foundations.json` | 3 |
 | Follow a cash forecast in C | `learning-packs/tms-cash-forecast-c.json` | 2 |
 | Programming languages and the alphabetical course finder | `learning-packs/language-course-finder.json` | 155 |
@@ -171,7 +171,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Building a Compiler in C | `learning-packs/building-a-compiler-in-c.json` | 128 |
 | Building a Compiler in C — continuation | `learning-packs/building-a-compiler-in-c-continuation.json` | 6 |
 | Building a Text Editor in C | `learning-packs/building-a-text-editor.json` | 14 |
-| Building a Web Server in C | `learning-packs/building-a-web-server-in-c.json` | 59 |
+| Building a Web Server in C | `learning-packs/building-a-web-server-in-c.json` | 60 |
 | Building Bitcoin from Scratch Using Assembly and C | `learning-packs/building-bitcoin-in-c.json` | 3 |
 | Building Blockchain from Scratch | `learning-packs/building-blockchain-from-scratch.json` | 13 |
 | Building Linux from Scratch Using C Code | `learning-packs/building-linux-from-scratch.json` | 3 |
@@ -252,7 +252,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Safer C Programming | `learning-packs/safer-c-programming.json` | 43 |
 | Learning Umicom Framework | `learning-packs/umicom-development.json` | 208 |
 | Learning Umicom Framework — Markdown manuscripts | `learning-packs/umicom-development-manuscripts.json` | 208 |
-| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 148 |
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 150 |
 | Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 76 |
 | Learning Build Systems | `learning-packs/learning-build-systems.json` | 32 |
 | Multikernel systems and workload isolation | `learning-packs/multikernel-systems.json` | 11 |
@@ -265,7 +265,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning FreeBASIC | `learning-packs/learning-freebasic.json` | 48 |
 | Native languages through C and assembly | `learning-packs/native-language-interoperability.json` | 12 |
 | Preparing Data for LLM Training | `learning-packs/preparing-llm-training-data.json` | 34 |
-| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 148 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 150 |
 | Accessible Statement Review | `learning-packs/accessible-statement-review.json` | 2 |
 | AngularJS and Legacy Statement Screens | `learning-packs/angularjs-legacy-statements.json` | 3 |
 | Banking Technology Foundations | `learning-packs/banking-technology-foundations.json` | 4 |
@@ -291,7 +291,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Oracle Database Ledger Practice in C23 | `learning-packs/oracle-database-c23-ledger.json` | 3 |
 | Practical Web and Data Foundations | `learning-packs/practical-web-and-data-foundations.json` | 6 |
 | Pricing Financial Instruments from Cash Flows | `learning-packs/pricing-from-cashflows.json` | 5 |
-| Automated Testing with Umicom Framework | `learning-packs/automated-testing-with-umicom.json` | 19 |
+| Automated Testing with Umicom Framework | `learning-packs/automated-testing-with-umicom.json` | 22 |
 | Programming across languages | `learning-packs/programming-across-languages.json` | 9 |
 | Python 3.14 keyword reference | `learning-packs/python-keyword-reference.json` | 8 |
 | RabbitMQ Outbox Practice in C23 | `learning-packs/rabbitmq-c23-outbox.json` | 3 |
@@ -308,6 +308,14 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Study Bits2Banking on any device (guide collection) | `learning-packs/study-on-any-device.json` | 8 |
 | Web graphics you can explain | `learning-packs/web-graphics.json` | 3 |
 | Learning AArch64 Assembly | `learning-packs/learning-aarch64-assembly.json` | 13 |
+
+<!-- Earlier catalogue counts retained here. The active table uses the current lesson lists.
+| Umicom C foundations | `learning-packs/umicom-c-language-foundations.json` | 7 |
+| Building a Web Server in C | `learning-packs/building-a-web-server-in-c.json` | 59 |
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 148 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 148 |
+| Automated Testing with Umicom Framework | `learning-packs/automated-testing-with-umicom.json` | 19 |
+-->
 
 ## Keep native packs stable during website publication
 
