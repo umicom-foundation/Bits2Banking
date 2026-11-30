@@ -62,3 +62,43 @@ html, body, button, input, select, textarea {
 .md-typeset img.umicom-wordmark-dark { display: none; }
 [data-md-color-scheme="slate"] .md-typeset img.umicom-wordmark-light { display: none; }
 [data-md-color-scheme="slate"] .md-typeset img.umicom-wordmark-dark { display: block; }
+
+/* Keep this layout local to the home language cards. A single course link
+   covers the icon, name and description so each card has one tab stop. */
+.md-typeset .home-language-cards {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr));
+}
+.md-typeset .home-language-cards > ul > li {
+  padding: 0;
+}
+.md-typeset .home-language-cards > ul > li > p {
+  margin: 0;
+}
+.md-typeset a.home-language-link {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: .35rem;
+  height: 100%;
+  min-height: 7rem;
+  padding: .85rem .6rem;
+  color: var(--md-default-fg-color);
+  text-align: center;
+  font-size: .72rem;
+}
+.md-typeset a.home-language-link strong {
+  color: var(--md-typeset-a-color);
+  font-size: .82rem;
+}
+.md-typeset a.home-language-link img {
+  height: 2rem;
+  width: 2rem;
+  object-fit: contain;
+}
+.md-typeset a.home-language-link:hover strong {
+  text-decoration: underline;
+}
+.md-typeset a.home-language-link:focus-visible {
+  outline: .125rem solid var(--md-accent-fg-color);
+  outline-offset: -.125rem;
+}

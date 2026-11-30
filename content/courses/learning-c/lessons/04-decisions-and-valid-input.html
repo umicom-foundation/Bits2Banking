@@ -55,7 +55,25 @@ valid?       no  yes yes yes yes yes yes  no</pre><p><strong>Validation</strong>
 <table><tr><th>Total</th><th>Completed</th><th>Action</th></tr><tr><td>5</td><td>2</td><td>Display Remaining: 3</td></tr><tr><td>5</td><td>5</td><td>Display Remaining: 0</td></tr><tr><td>5</td><td>7</td><td>Display Counts do not fit the rule.</td></tr><tr><td>5</td><td>-1</td><td>Display Counts do not fit the rule.</td></tr><tr><td>1001</td><td>0</td><td>Display Counts do not fit the rule.</td></tr></table><h2>Try it</h2><p>Predict the result for total 0 and completed 0. Then predict total -2 and completed 0.</p><h3>Answer</h3><!-- The walkthrough now uses the complete lab’s count limit and rejection message.
 <p>Zero and zero is valid and gives zero remaining. A negative total fails the first comparison, so the program asks you to check the counts.</p>
 -->
-<p>A total of 0 and a completed count of 0 prints “Remaining: 0”. A total of −2 prints “Counts do not fit the rule.”</p><h2>Where Umicom uses this idea</h2><p>The Bits2Banking file <code>labs/native/first-c-programs/decisions.c</code> introduces checks before calculation. Framework applies the same principle when checking a requested file position or the size of an input. You do not need those larger implementations yet: being able to trace this decision is the objective of this lesson.</p><section><h2>Complete laboratory source</h2><p>The short example introduces the instructions. Expand this file to compare the complete source, including its purpose and licence comment, with your local laboratory.</p><details><summary>labs/native/first-c-programs/decisions.c</summary><pre><code>/*-----------------------------------------------------------------------------
+<p>A total of 0 and a completed count of 0 prints “Remaining: 0”. A total of −2 prints “Counts do not fit the rule.”</p><h2>Where Umicom uses this idea</h2><p>The Bits2Banking file <code>labs/native/first-c-programs/decisions.c</code> introduces checks before calculation. Framework applies the same principle when checking a requested file position or the size of an input. You do not need those larger implementations yet: being able to trace this decision is the objective of this lesson.</p><section><h2>Read and store a reply</h2>
+<p>The earlier example used values already in the program. This time, ask the person at the keyboard whether to show a forecast.</p>
+<p>In your first C program, replace the original <code>puts</code> call with this block. Leave <code>#include &lt;stdio.h&gt;</code>, <code>main</code> and its final <code>return</code> in place. Build the program again before running it.</p>
+<pre><code>puts("Show the forecast? Type y or n, then press Enter.");
+int reply = getchar();
+if (reply == 'y') {
+    puts("Forecast selected.");
+} else if (reply == 'n') {
+    puts("Forecast skipped.");
+} else if (reply == EOF) {
+    puts("No reply was read.");
+} else {
+    puts("Please type y or n.");
+}
+</code></pre>
+<p><code>getchar()</code> reads the next character from standard input. The declaration creates <code>reply</code> and stores the result there. Its type is <code>int</code>, which can hold either a character value or the special result <code>EOF</code>. <code>EOF</code> means no character was read. The comparisons use single quotes to identify one character.</p>
+<p>Try <code>y</code>, <code>n</code> and <code>x</code> in separate runs. You should see <code>Forecast selected.</code>, <code>Forecast skipped.</code> and <code>Please type y or n.</code> The program reads just the first character, so start a new run for each answer.</p>
+</section>
+<section><h2>Complete laboratory source</h2><p>The short example introduces the instructions. Expand this file to compare the complete source, including its purpose and licence comment, with your local laboratory.</p><details><summary>labs/native/first-c-programs/decisions.c</summary><pre><code>/*-----------------------------------------------------------------------------
  * Bits2Banking
  * File: labs/native/first-c-programs/decisions.c
  *
