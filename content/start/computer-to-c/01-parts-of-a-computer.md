@@ -40,13 +40,6 @@ This is a simplified diagram. The operating system and device controllers help m
 | NPU | A neural processing unit. Some computers include one to speed up operations used by neural networks. |
 | Storage | Keeps files after power is removed. An SSD is one example. |
 
-## Follow a note
-
-1. Type a letter. The keyboard supplies input and the program displays it.
-2. Imagine the unsaved note in RAM. RAM holds working data while the program is open.
-3. Save the file. The program asks the operating system to write it to storage.
-
-Which part helps add two numbers? Which part normally keeps a saved note when the computer is off? The ALU helps with the addition. Storage keeps the saved file.
 
 [Next: Ports, USB and networks](02-ports-and-networks.md) · [Course contents](index.md)
 
