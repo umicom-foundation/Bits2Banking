@@ -124,6 +124,24 @@ If the value never changes, a true condition may stay true forever. If it grows 
 
 You can trace the value for every iteration, including the check that ends the loop. An **iteration** is one pass through the loop body.
 
+## Write the same loop with while
+
+A `while` loop checks a condition before every pass, just as the `for` loop did. Put the starting value before the loop and the update inside it.
+
+Replace the `for` loop in your practice copy with this block. Build and run it. Both versions should print `Step 1`, `Step 2` and `Step 3`, one per line.
+
+```c
+int step = 1;
+while (step <= 3) {
+    printf("Step %d\n", step);
+    step = step + 1;
+}
+```
+
+Now start at 4. The condition is false at the first check, so the program prints no step lines. Put the start back at 1 and trace what would happen without the update. The value would stay at 1 and the loop would never reach its stopping point.
+
+Use `for` when the start, test and update belong together. Use `while` when a condition controls whether there is more work, such as whether another input item is available.
+
 ---
 
 [Read this lesson in HTML](../../courses/learning-c/lessons/05-repeat-with-a-boundary.html) · [Learning sequence](../../start/learning-sequence.md)

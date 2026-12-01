@@ -6,6 +6,9 @@ C is a general-purpose programming language used in operating systems, embedded 
 
 [Read the introduction to C](../../start/language-introductions/c.md)
 
+1. [Set up your C tools](../learning-c/foundations/01-set-up-the-c-tools.md).
+2. [Learn how a C program fits together](../learning-c/foundations/02-understand-c-building-blocks.md).
+
 
 Read small programs, predict results and learn one concept at a time. No previous programming experience is assumed. If files or commands are unfamiliar, start with [Introduction to Computers](../00-getting-started/index.md). Reading and paper tracing need no installation.
 

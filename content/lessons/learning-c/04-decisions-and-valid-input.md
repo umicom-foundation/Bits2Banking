@@ -114,6 +114,30 @@ A total of 0 and a completed count of 0 prints “Remaining: 0”. A total of �
 
 The Bits2Banking file `labs/native/first-c-programs/decisions.c` introduces checks before calculation. Framework applies the same principle when checking a requested file position or the size of an input. You do not need those larger implementations yet: being able to trace this decision is the objective of this lesson.
 
+## Read and store a reply
+
+The earlier example used values already in the program. This time, ask the person at the keyboard whether to show a forecast.
+
+In your first C program, replace the original `puts` call with this block. Leave `#include <stdio.h>`, `main` and its final `return` in place. Build the program again before running it.
+
+```c
+puts("Show the forecast? Type y or n, then press Enter.");
+int reply = getchar();
+if (reply == 'y') {
+    puts("Forecast selected.");
+} else if (reply == 'n') {
+    puts("Forecast skipped.");
+} else if (reply == EOF) {
+    puts("No reply was read.");
+} else {
+    puts("Please type y or n.");
+}
+```
+
+`getchar()` reads the next character from standard input. The declaration creates `reply` and stores the result there. Its type is `int`, which can hold either a character value or the special result `EOF`. `EOF` means no character was read. The comparisons use single quotes to identify one character.
+
+Try `y`, `n` and `x` in separate runs. You should see `Forecast selected.`, `Forecast skipped.` and `Please type y or n.` The program reads just the first character, so start a new run for each answer.
+
 ---
 
 [Read this lesson in HTML](../../courses/learning-c/lessons/04-decisions-and-valid-input.html) · [Learning sequence](../../start/learning-sequence.md)

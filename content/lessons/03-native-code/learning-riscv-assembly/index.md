@@ -2,18 +2,31 @@
 
 # Learning RISC-V Assembly
 
+<!-- The earlier entry led directly to terminal exercises. The numbered route puts the Assembly introduction, local setup and register tracing first.
 [Start with the RV64 Linux terminal lessons](../../../start/computer-to-c/riscv64/index.md) to practise output, input, arithmetic and branches before working with Umicom system calls.
+-->
 
 ## Before the first exercise
 
 Assembly gives names to instructions a processor can carry out. An **assembler** turns Assembly instructions into machine code.
 
+<!-- The mixed beginner and later source links are retained for review. The two routes below now follow their prerequisites.
 [Read the introduction to Assembly](../../../start/language-introductions/assembly.md)
 
 [Set up the tools and read registers, memory and branches](../../../start/computer-to-c/assembly-foundations/index.md) before the first exercise. After the introductory examples, [check an Umicom C bytecode signature](../../../start/computer-to-c/assembly-foundations/03-check-an-umicom-c-bytecode-signature.md).
+-->
+
+1. [What RISC-V Assembly is](../../../start/language-introductions/assembly.md#riscv). Learn how an assembler turns instructions into machine code.
+2. [Set up the Assembly tools](../../../start/computer-to-c/assembly-foundations/01-set-up-the-assembly-tools.md). Choose Ubuntu or Windows Subsystem for Linux.
+3. [Read registers, memory and branches](../../../start/computer-to-c/assembly-foundations/02-read-registers-memory-and-branches.md). Trace a few instructions on paper.
+4. [Work through the RV64 Linux terminal lessons](../../../start/computer-to-c/riscv64/index.md). Print a line, read keyboard input, then practise arithmetic and branches.
 
 
+<!-- The paper project is optional after the introductory sequence.
 ## Begin with one small project
+-->
+
+## Extra practice on paper
 
 <!-- The earlier setup description referred to a browser simulator. The current lessons use a text editor and a register table.
 Prepare the tools for RISC-V Assembly, then use the same journey to learn two things in order. A desktop or laptop with a modern browser is the setup used here.
@@ -28,11 +41,19 @@ Use a local text editor and a register table to follow a journey through additio
 
 Relate RISC-V instructions and register conventions to real Kernel and Framework sources.
 
+<!-- The reading order below gives the Kernel lessons their own prerequisites.
 After the introductory journey, read Learning RISC-V and the first three Kernel source studies below. Then trace a function and its calling convention.
+-->
 
 [Browser course](../../../courses/learning-riscv-assembly/index.html) · [Choose a subject](../../../start/course-series.md)
 
+<!-- The earlier heading covered only the Kernel lessons. The heading below names those lessons explicitly.
 ## Reading order
+-->
+
+## Kernel source studies
+
+Start these lessons after the terminal exercises and the first C lessons. The [bytecode signature exercise](../../../start/computer-to-c/assembly-foundations/03-check-an-umicom-c-bytecode-signature.md) is useful after you have called an Assembly function from C.
 
 1. [Follow a system call from C into Assembly](01-follow-a-system-call.md)
 2. [Understand entry, return and program exit](02-entry-return-and-exit.md)

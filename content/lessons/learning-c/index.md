@@ -10,6 +10,7 @@ C is a general-purpose programming language used in operating systems, embedded 
 2. [Learn how a C program fits together](foundations/02-understand-c-building-blocks.md) before writing code.
 
 
+<!-- The project now follows the lessons that teach its prerequisites. The earlier placement is preserved for review.
 ## Begin with one small project
 
 Prepare the tools for C, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.
@@ -20,12 +21,17 @@ Prepare the tools for C, then use the same journey to learn two things in order.
 
 
 After the introductory journey, start with First programs. Leave the systems-programming studies until you understand arrays, pointers and separate source files.
+-->
 
 [Beginner sequence](../../start/learning-sequence.md) · [Browser course](../../courses/learning-c/index.html)
 
 ## First programs
 
+<!-- The earlier summary is retained. The route below names the skills learners will practise.
 Read, build, calculate, choose, repeat and call functions.
+-->
+
+Start here to practise printing, variables, keyboard input, decisions, `for` and `while` loops, and functions. Use the [C23 keyword index](../03-native-code/c23-keyword-reference/index.md) as you meet new words.
 
 1. [Your first C program](01-read-your-first-program.md)
 2. [Build and run your first C program](02-build-and-run-one-step.md)
@@ -34,6 +40,17 @@ Read, build, calculate, choose, repeat and call functions.
 5. [Repeating work with a loop](05-repeat-with-a-boundary.md)
 6. [Writing and calling a function](06-functions-with-a-contract.md)
 7. [Test what you promised and understand failures](07-check-results-and-errors.md)
+
+## Begin with one small project
+
+Prepare the tools for C, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.
+
+1. [Set up your workspace](set-up-your-workspace.md)
+2. [Add two journey times](add-two-journey-times.md)
+3. [Choose a journey limit](choose-a-journey-limit.md)
+
+
+Use this project to practise what you learned in First programs.
 
 ## Working with more information
 
