@@ -57,3 +57,8 @@ Open the [step-by-step course guides](course-guides/index.md). Choose a subject 
 - [Record money in and out](three-coins.md) for a first bookkeeping exercise.
 
 [Course library](../courses/index.html) · [Find other learning routes](../start/course-series.md)
+
+## Working with native tools
+
+- [Read an application command before running it](../lessons/05-engineering/learning-build-systems/33-find-the-installed-console.md)
+- [Choose a header in Umicom C](../lessons/03-native-code/umicom-c-keyword-reference/08-run-a-program-with-an-optional-header.md)

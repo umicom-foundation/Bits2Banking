@@ -32,9 +32,15 @@ Second run -&gt; same local message -&gt; return the saved receipt</code></pre>
 <p>If the first run shows <code>1</code>, the database already contains the example message. If a receipt was committed but the report could not be printed, run the same command against the same file to recover the receipt. A successful print and a committed receipt are two observations.</p>
 <h2>2. Read the outgoing report</h2>
 <p>Use the other program from the same build. It creates its own synthetic record in memory.</p>
+<!-- The earlier label also named an inbox command. Identify the outgoing example in the heading.
 <h3>PowerShell</h3>
+-->
+<h3>Read the outbox in PowerShell</h3>
 <pre><code>&amp; './build/messaging-practice/financial-outbox-example.exe'</code></pre>
+<!-- The earlier label also named an inbox command. Identify the outgoing example in the heading.
 <h3>Bash</h3>
+-->
+<h3>Read the outbox in Bash</h3>
 <pre><code>./build/messaging-practice/financial-outbox-example</code></pre>
 <p>Look for these lines in its report.</p>
 <pre><code>Ambiguous outcome: manual-review

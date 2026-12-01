@@ -13,10 +13,14 @@ LICENCE:
 MIT for original learning material.
 -->
 
+<!-- The two Markdown images below use the site theme classes to show the approved wordmark. The previous picture is retained for review.
 <picture>
   <source srcset="../../../assets/branding/umicom-wordmark-on-dark.svg" media="(prefers-color-scheme: dark)">
   <img src="../../../assets/branding/umicom-wordmark.svg" width="220" alt="Umicom">
 </picture>
+-->
+![Umicom](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
+![Umicom](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
 
 # Read a saved reconciliation and its revisions
 

@@ -221,6 +221,26 @@ def test_course_links_resolve_to_declared_resources():
                     finder = json.loads((ROOT / "learning-packs/language-course-finder.json").read_text(encoding="utf-8"))
                     assert reference in {item["path"] for item in finder["resources"]}
                     local_guides.add(reference)
+                # A messaging chapter may link to its own paired manuscript. Establish that
+                # identity from the native course registry and its exact companion resource.
+                if current.startswith("data-and-messaging/lessons/"):
+                    module = root / "data-and-messaging"
+                    registry = json.loads((module / "course.json").read_text(encoding="utf-8"))
+                    pair = next(row for row in registry["lessons"]
+                                if "data-and-messaging/" + row["path"] == current)
+                    paired_source = (module / pair["manuscript"]).resolve().relative_to(ROOT).as_posix()
+                    if reference == paired_source:
+                        companion = json.loads((ROOT / "learning-packs/framework-and-finance-data-and-messaging.json").read_text(encoding="utf-8"))
+                        assert {"path": reference, "kind": "lesson"} in [
+                            {"path": item["path"], "kind": item["kind"]} for item in companion["resources"]]
+                        local_guides.add(reference)
+                # The SDK exercise refers to a lesson in a different pack. Verify the actual
+                # declared HTML lesson in that pack before allowing this cross-course route.
+                if (current == "data-and-messaging/lessons/find-the-installed-messaging-example.html" and
+                        reference == "content/courses/umicom-development/lessons/06-use-an-installed-sdk.html"):
+                    sdk_pack = json.loads((ROOT / "learning-packs/umicom-development.json").read_text(encoding="utf-8"))
+                    assert any(item["path"] == reference and item["kind"] == "lesson" for item in sdk_pack["resources"])
+                    local_guides.add(reference)
                 assert reference in local_guides or reference == local_manuscript, (current, href, reference)
                 source_file = pack.plain_path(ROOT, reference)
                 if link.fragment:

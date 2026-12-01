@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-c-keyword-reference/lessons/08-run-a-program-with-an-optional-header.html
+
+PURPOSE:
+Run a program with an optional header in a guided native tools course.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run a program with an optional header | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Run a program with an optional header</h1>
+<p>Choose a header in Umicom C · Step 1 of 2</p>
+<p><a href="set-up-your-workspace.html">Open the compiler and editor setup</a></p>
+<p>A header is a source file that a program can include. Here it holds one setting for the number of items in a queue. Prepare an editor, an empty folder and the Umicom C compiler before typing the program.</p>
+<h2>1. Prepare the workspace</h2>
+<p>Open the editor and terminal described in this course’s Set up your workspace lesson. Create an empty folder called queue-practice, open it in the editor, then open its terminal. In PowerShell use the full compiler path saved in $uc during setup. In Bash the examples assume umicom-c is on PATH. Type the version command first.</p>
+<pre><code class="language-powershell">&amp; $uc --version</code></pre>
+<pre><code class="language-bash">umicom-c --version</code></pre>
+<p>Look for the compiler version. If PowerShell says the command is invalid, set $uc to the full path of your umicom-c.exe in this terminal. If Bash cannot find the compiler, use its full path in place of umicom-c.</p>
+<h2>2. Write the fallback</h2>
+<p>Create queue.c in the empty folder and save the complete program below. The question after #if asks if the logical name normal.h was supplied to the compiler.</p>
+<pre><code class="language-c">#if __has_include(&quot;normal.h&quot;)
+#include &quot;normal.h&quot;
+#else
+#define LIMIT 4
+#endif
+
+int main(void)
+{
+    return LIMIT;
+}</code></pre>
+<pre><code class="language-text">If the caller supplied normal.h, use its setting.
+Otherwise use 4.
+Return the setting.</code></pre>
+<h2>3. Observe both results</h2>
+<pre><code class="language-powershell">&amp; $uc run queue.c</code></pre>
+<pre><code class="language-bash">umicom-c run queue.c</code></pre>
+<p>Expect Result: 4. Now create normal.h beside queue.c and save the one line below.</p>
+<pre><code class="language-c">#define LIMIT 8</code></pre>
+<pre><code class="language-powershell">&amp; $uc run queue.c --header normal.h normal.h</code></pre>
+<pre><code class="language-bash">umicom-c run queue.c --header normal.h normal.h</code></pre>
+<p>Expect Result: 8. The first normal.h on the command line names the entry inside the compiler. The second names the file that supplies its bytes. Leaving the file on disk and omitting --header selects 4 again.</p>
+<nav aria-label="Lesson navigation"><a href="07-compare-negative-division.html">Previous · Compare negative division and remainder</a> · <a href="../index.html">Course contents</a> · <a href="09-choose-a-header-by-its-root-name.html">Next · Choose a header by its root name</a> · <a href="../../../lessons/03-native-code/umicom-c-keyword-reference/08-run-a-program-with-an-optional-header.md">Markdown edition</a></nav></article></main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

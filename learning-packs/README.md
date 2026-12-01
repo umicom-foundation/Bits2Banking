@@ -183,7 +183,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Introduction to Banking and Payments | `learning-packs/framework-and-finance-banking-and-payments.json` | 25 |
 | Learning Build and Runtime Diagnostics | `learning-packs/framework-and-finance-builds-and-diagnostics.json` | 2 |
 | Introduction to Commodity and Digital-Asset Systems | `learning-packs/framework-and-finance-commodities-and-digital-assets.json` | 2 |
-| Learning Data and Messaging Services | `learning-packs/framework-and-finance-data-and-messaging.json` | 2 |
+| Learning Data and Messaging Services | `learning-packs/framework-and-finance-data-and-messaging.json` | 4 |
 | Learning Financial-System Integration | `learning-packs/framework-and-finance-financial-integration.json` | 2 |
 | Introduction to Umicom Framework Architecture | `learning-packs/framework-and-finance-framework-boundaries.json` | 2 |
 | Introduction to Native AI and Retrieval | `learning-packs/framework-and-finance-native-ai-and-learning.json` | 2 |
@@ -252,9 +252,9 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Safer C Programming | `learning-packs/safer-c-programming.json` | 43 |
 | Learning Umicom Framework | `learning-packs/umicom-development.json` | 208 |
 | Learning Umicom Framework — Markdown manuscripts | `learning-packs/umicom-development-manuscripts.json` | 208 |
-| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 150 |
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 158 |
 | Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 76 |
-| Learning Build Systems | `learning-packs/learning-build-systems.json` | 32 |
+| Learning Build Systems | `learning-packs/learning-build-systems.json` | 35 |
 | Multikernel systems and workload isolation | `learning-packs/multikernel-systems.json` | 11 |
 | MINIX OS Foundations | `learning-packs/minix-os-foundations.json` | 12 |
 | Learning Maven | `learning-packs/learning-maven.json` | 4 |
@@ -265,10 +265,10 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning FreeBASIC | `learning-packs/learning-freebasic.json` | 48 |
 | Native languages through C and assembly | `learning-packs/native-language-interoperability.json` | 12 |
 | Preparing Data for LLM Training | `learning-packs/preparing-llm-training-data.json` | 34 |
-| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 150 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 158 |
 | Accessible Statement Review | `learning-packs/accessible-statement-review.json` | 2 |
 | AngularJS and Legacy Statement Screens | `learning-packs/angularjs-legacy-statements.json` | 3 |
-| Banking Technology Foundations | `learning-packs/banking-technology-foundations.json` | 4 |
+| Banking Technology Foundations | `learning-packs/banking-technology-foundations.json` | 5 |
 | Bookkeeping from Your First Entry | `learning-packs/bookkeeping-from-first-entry.json` | 4 |
 | Bootstrap and Native Statement Reports | `learning-packs/bootstrap-native-statements.json` | 3 |
 | Build a Banking Application in C | `learning-packs/build-a-bank-application-in-c.json` | 5 |
@@ -301,7 +301,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Spring Framework with a Native C23 Receipt Rule | `learning-packs/spring-framework-with-c23.json` | 3 |
 | SQL Statement Reconciliation | `learning-packs/sql-statement-reconciliation.json` | 2 |
 | Swift Payment Messages and ISO 20022 | `learning-packs/swift-payment-messages.json` | 3 |
-| Umicom C checked integer keywords and syntax | `learning-packs/umicom-c-keyword-reference.json` | 10 |
+| Umicom C checked integer keywords and syntax | `learning-packs/umicom-c-keyword-reference.json` | 12 |
 | Practice by course (exercise collection) | `learning-packs/course-practice-catalogue.json` | 134 |
 | Follow daily cash movements with data tools | `learning-packs/daily-cash-practice.json` | 4 |
 | Shell practice with Bash and PowerShell | `learning-packs/shell-practice.json` | 3 |
@@ -315,6 +315,18 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 148 |
 | Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 148 |
 | Automated Testing with Umicom Framework | `learning-packs/automated-testing-with-umicom.json` | 19 |
+-->
+
+<!-- The original totals are retained below. The current figures include all registered lessons.
+| Learning Data and Messaging Services | `learning-packs/framework-and-finance-data-and-messaging.json` | 2 |
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 150 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 150 |
+| Banking Technology Foundations | `learning-packs/banking-technology-foundations.json` | 4 |
+-->
+
+<!-- The earlier totals precede the new native tools lessons.
+| Umicom C checked integer keywords and syntax | `learning-packs/umicom-c-keyword-reference.json` | 10 |
+| Learning Build Systems | `learning-packs/learning-build-systems.json` | 32 |
 -->
 
 ## Keep native packs stable during website publication

@@ -71,3 +71,8 @@ Start with paper. For the optional practical run, use an Umicom C build that imp
 - [Published Umicom C language guide](https://github.com/umicom-foundation/umicom-c/blob/main/docs/language.md)
 
 [Learning pathways](../../../start/connected-learning.md)
+
+## Choose a header in Umicom C
+
+1. [Run a program with an optional header](08-run-a-program-with-an-optional-header.md)
+2. [Choose a header by its root name](09-choose-a-header-by-its-root-name.md)

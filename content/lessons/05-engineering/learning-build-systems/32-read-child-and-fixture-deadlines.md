@@ -87,3 +87,5 @@ $LASTEXITCODE
 Exit code 0 means the selected check passed. Record any timeout or error shown in the output. Include the first result with the retry so a colleague can see both observations.
 
 [Course contents](index.md) · [Previous lesson · Measure the process temporary volume](31-measure-the-process-temporary-volume.md) · [Related lesson · Read a Ninja progress record](28-read-a-ninja-progress-record.md) · [Related lesson · Separate instruction fuel from wall-clock time](../building-a-compiler-in-c/59-separate-instruction-fuel-from-wall-clock-time.md) · [Related lesson · Read the instruction budget at a pause](../building-a-compiler-in-c/116-read-the-instruction-budget-at-a-pause.md) · [HTML edition](../../../courses/learning-build-systems/lessons/32-read-child-and-fixture-deadlines.html)
+
+[Next · Find the installed console](33-find-the-installed-console.md)

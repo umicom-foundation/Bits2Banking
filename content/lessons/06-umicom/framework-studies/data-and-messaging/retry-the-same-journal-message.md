@@ -65,13 +65,19 @@ receipt. A successful print and a committed receipt are two observations.
 Use the other program from the same build. It creates its own
 synthetic record in memory.
 
+<!-- The earlier label also named an inbox command. Identify the outgoing example in the heading.
 ### PowerShell
+-->
+### Read the outbox in PowerShell
 
 ~~~powershell
 & './build/messaging-practice/financial-outbox-example.exe'
 ~~~
 
+<!-- The earlier label also named an inbox command. Identify the outgoing example in the heading.
 ### Bash
+-->
+### Read the outbox in Bash
 
 ~~~bash
 ./build/messaging-practice/financial-outbox-example

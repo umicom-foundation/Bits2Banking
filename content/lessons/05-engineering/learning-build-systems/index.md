@@ -66,3 +66,9 @@ Keep a short record of the command, source revision, output directory and observ
 1. [Match a dry plan to its recipe digest](30-match-a-dry-plan-to-its-recipe-digest.md)
 1. [Measure the process temporary volume](31-measure-the-process-temporary-volume.md)
 1. [Read child and fixture deadlines](32-read-child-and-fixture-deadlines.md)
+
+## Read an application command before running it
+
+1. [Find the installed console](33-find-the-installed-console.md)
+2. [Read the product command list](34-read-the-product-command-list.md)
+3. [Read a command exit status](35-read-a-command-exit-status.md)

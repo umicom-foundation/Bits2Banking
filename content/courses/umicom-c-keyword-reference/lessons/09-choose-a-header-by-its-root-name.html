@@ -1,0 +1,51 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-c-keyword-reference/lessons/09-choose-a-header-by-its-root-name.html
+
+PURPOSE:
+Choose a header by its root name in a guided native tools course.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choose a header by its root name | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Choose a header by its root name</h1>
+<p>Choose a header in Umicom C · Step 2 of 2</p>
+<p>Keep queue.c, normal.h and the terminal from the previous lesson. This exercise uses a compiler that supports angle brackets in its supplied-header profile. A quoted name may find a nearby setting. A bracketed name selects a name from the root of the supplied table.</p>
+<h2>1. Give the queue two settings</h2>
+<p>Keep the line #define LIMIT 8 in normal.h. Create nearby.h with the line below.</p>
+<pre><code class="language-c">#define LIMIT 19</code></pre>
+<p>Create entry.h with the include below. Replace the contents of your practice queue.c with the small program that follows.</p>
+<pre><code class="language-c">#include &quot;normal.h&quot;</code></pre>
+<pre><code class="language-c">#include &quot;cfg/entry.h&quot;
+
+int main(void)
+{
+    return LIMIT;
+}</code></pre>
+<h2>2. Ask for the nearby setting</h2>
+<pre><code class="language-powershell">&amp; $uc run queue.c --header cfg/entry.h entry.h --header cfg/normal.h nearby.h --header normal.h normal.h</code></pre>
+<pre><code class="language-bash">umicom-c run queue.c --header cfg/entry.h entry.h --header cfg/normal.h nearby.h --header normal.h normal.h</code></pre>
+<p>Expect Result: 19. Although entry.h is on disk beside queue.c, its logical name is cfg/entry.h. The quoted lookup tries cfg/normal.h first and reads the setting from nearby.h.</p>
+<h2>3. Ask for the shared setting</h2>
+<p>Change only entry.h to the line below. Save it and repeat the same command.</p>
+<pre><code class="language-c">#include &lt;normal.h&gt;</code></pre>
+<p>Expect Result: 8. The supplied root contains normal.h. If the root entry is absent, a bracketed lookup cannot use cfg/normal.h instead. It also does not look in a system include directory.</p>
+<pre><code class="language-text">Quoted name inside cfg/entry.h → try cfg/normal.h, then normal.h.
+Bracketed name                → try normal.h.</code></pre>
+<h2>Read the same choice in another language</h2>
+<p>Selecting an include file happens before the program runs. Many languages choose a value inside a running program instead. The linked journey lessons compare that ordinary decision with identical inputs and show their expected results.</p>
+<details><summary>Compare the decision in ten languages</summary><p><a href="../../learning-c/lessons/choose-a-journey-limit.html">C</a> · <a href="../../learning-cpp/lessons/choose-a-journey-limit.html">C++</a> · <a href="../../learning-java/lessons/choose-a-journey-limit.html">Java</a> · <a href="../../learning-d/lessons/choose-a-journey-limit.html">D</a> · <a href="../../learning-python/lessons/choose-a-journey-limit.html">Python</a> · <a href="../../learning-rust/lessons/foundations/03-review-the-rust-basics.html">Rust</a> · <a href="../../learning-pascal/lessons/foundations/03-review-the-pascal-basics.html">Pascal</a> · <a href="../../learning-javascript/lessons/choose-a-journey-limit.html">JavaScript</a> · <a href="../../learning-freebasic/lessons/choose-a-journey-limit.html">FreeBASIC</a> · <a href="../../learning-riscv-assembly/lessons/choose-a-journey-limit.html">RISC-V Assembly</a></p></details>
+<nav aria-label="Lesson navigation"><a href="08-run-a-program-with-an-optional-header.html">Previous · Run a program with an optional header</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/03-native-code/umicom-c-keyword-reference/09-choose-a-header-by-its-root-name.md">Markdown edition</a></nav></article></main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

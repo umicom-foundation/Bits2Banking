@@ -1,0 +1,36 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-build-systems/lessons/34-read-the-product-command-list.html
+
+PURPOSE:
+Read the product command list in a guided native tools course.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read the product command list | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Read the product command list</h1>
+<p>Read an application command before running it · Step 2 of 3</p>
+<p>Use the same folder as the previous lesson. With a build that includes the Framework console-help service, a help request displays the command list before the application opens a workspace or a database.</p>
+<h2>1. Ask Studio for its commands</h2>
+<pre><code class="language-powershell">.\umicom-studio-console.exe --help</code></pre>
+<pre><code class="language-bash">./umicom-studio-console --help</code></pre>
+<p>Find the line containing --language-cohort. Text inside square brackets describes an optional part. ABSOLUTE_DIRECTORY stands for a full folder path. You have only read the instructions so far.</p>
+<h2>2. Compare another application</h2>
+<p>Choose a console that exists in your bin folder. Substitute its filename in the same command and keep --help. The table shows one entry to look for. Optional operations depend on the Framework SDK and features included in your build.</p>
+<table><thead><tr><th scope="col">Console filename before the Windows .exe suffix</th><th scope="col">Look for</th></tr></thead><tbody><tr><td>umicom-bank-console</td><td>--inspect-reconciliation</td></tr><tr><td>umicom-trader-console</td><td>--calendar-inspect</td></tr><tr><td>umicom-tms-console</td><td>--fx-cashflows</td></tr><tr><td>umicom-media-studio-console</td><td>captions timings</td></tr><tr><td>umicom-healthcare-console</td><td>fictional onboarding demonstration</td></tr></tbody></table>
+<h2>3. Recognise an older build</h2>
+<p>If the command prints a product report or an unknown-command message, check the full filename and ask which Framework SDK was used to build it. Keep the report from the older binary separate from the command list in this lesson.</p>
+<nav aria-label="Lesson navigation"><a href="33-find-the-installed-console.html">Previous · Find the installed console</a> · <a href="../index.html">Course contents</a> · <a href="35-read-a-command-exit-status.html">Next · Read a command exit status</a> · <a href="../../../lessons/05-engineering/learning-build-systems/34-read-the-product-command-list.md">Markdown edition</a></nav></article></main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

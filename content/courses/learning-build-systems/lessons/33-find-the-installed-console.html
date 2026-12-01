@@ -1,0 +1,38 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-build-systems/lessons/33-find-the-installed-console.html
+
+PURPOSE:
+Find the installed console in a guided native tools course.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find the installed console | Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content"><h1>Find the installed console</h1>
+<p>Read an application command before running it · Step 1 of 3</p>
+<p><a href="24-installed-toolchain-lab-qualification.html">Read how an installed toolchain is located</a></p>
+<p>A console application is a program you start by typing its name. Before asking it to do any work, find out which copy you are about to run. This exercise uses an installed Umicom Applications build. You can read the expected results even if a copy is not installed.</p>
+<h2>1. Find the folder</h2>
+<p>On Windows, open File Explorer and find the bin folder inside the Umicom Applications installation you want to study. Look for umicom-studio-console.exe. On Linux, look for umicom-studio-console inside the bin folder of your chosen installation. The graphical Studio program has a different name.</p>
+<h2>2. Open a terminal there</h2>
+<p>On Windows click the address bar of that folder, type powershell and press Enter. On Linux open the bin folder in your file manager and choose Open in Terminal. The following commands display the current folder and the matching file. They do not start Studio.</p>
+<pre><code class="language-powershell">Get-Location
+Get-Item -LiteralPath .\umicom-studio-console.exe</code></pre>
+<pre><code class="language-bash">pwd
+ls -l ./umicom-studio-console</code></pre>
+<h2>3. Check what you found</h2>
+<p>Expect the folder you selected and one filename. If the file is missing, check that you opened the installed application bin folder. A Framework SDK contains libraries and headers and may have no Studio console. Obtain the application binaries from your project installation, then repeat the file check. Keep this same terminal open.</p>
+<nav aria-label="Lesson navigation"><a href="32-read-child-and-fixture-deadlines.html">Previous · Read child and fixture deadlines</a> · <a href="../index.html">Course contents</a> · <a href="34-read-the-product-command-list.html">Next · Read the product command list</a> · <a href="../../../lessons/05-engineering/learning-build-systems/33-find-the-installed-console.md">Markdown edition</a></nav></article></main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>
