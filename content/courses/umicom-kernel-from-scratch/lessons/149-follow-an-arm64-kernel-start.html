@@ -71,6 +71,7 @@ qemu-system-aarch64 -machine virt-8.2,secure=off,virtualization=off,gic-version=
 <pre><code>Umicom Kernel AArch64 virt: EL1 stack FDT PL011 ready</code></pre>
 <p>The guest then stops at an idle loop. Press Ctrl+A, then X to exit QEMU. If the terminal stays blank, first check the Image name, board flags and whether the last command used <code>board.dtb</code>. The startup only writes after its checks pass. A built file and a serial line are two separate observations. Save both when you check the boot.</p>
 <p><strong>Quick check.</strong> If an address is aligned but leaves only 32 bytes before the image, can the Kernel read a 40-byte device-tree header there? It must stop before that read.</p>
+<p><a href="150-follow-an-arm64-user-call.html">Next · Follow an Arm64 user call</a></p>
 <nav aria-label="Lesson links"><a href="148-check-text-through-a-guest-callback.html">Previous · Check text through a guest callback</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/149-follow-an-arm64-kernel-start.md">Markdown edition</a></nav>
 </article></main>
 </body>

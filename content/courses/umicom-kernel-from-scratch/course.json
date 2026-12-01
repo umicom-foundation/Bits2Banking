@@ -996,6 +996,54 @@
       "title": "Follow an Arm64 Kernel start",
       "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/149-follow-an-arm64-kernel-start.md",
       "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/150-follow-an-arm64-user-call.html",
+      "title": "Follow an Arm64 user call",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/150-follow-an-arm64-user-call.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/151-read-an-arm64-elf-load-plan.html",
+      "title": "Read an Arm64 ELF load plan",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/151-read-an-arm64-elf-load-plan.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/152-run-a-linked-arm64-elf.html",
+      "title": "Run a linked Arm64 ELF",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/152-run-a-linked-arm64-elf.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/153-find-the-boot-stack-in-an-x64-elf.html",
+      "title": "Find the boot stack in an x64 ELF",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/153-find-the-boot-stack-in-an-x64-elf.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/154-check-the-proposed-x64-page-table.html",
+      "title": "Check the x64 Kernel's proposed page table",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/154-check-the-proposed-x64-page-table.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/155-trace-an-x64-interrupt-route.html",
+      "title": "Trace an x64 interrupt route",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/155-trace-an-x64-interrupt-route.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/156-check-the-x64-acpi-tables-before-boot.html",
+      "title": "Check the x64 ACPI tables before boot",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/156-check-the-x64-acpi-tables-before-boot.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/157-keep-acpi-tables-through-a-page-switch.html",
+      "title": "Keep ACPI tables through a page switch",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/157-keep-acpi-tables-through-a-page-switch.md",
+      "kind": "guided-lesson"
     }
   ],
   "claims": {
@@ -1439,6 +1487,49 @@
       "description": "Follow the device-tree address from QEMU to the Kernel's first serial line.",
       "lessons": [
         "lessons/149-follow-an-arm64-kernel-start.html"
+      ]
+    },
+    {
+      "id": "follow-an-arm64-user-call",
+      "title": "Follow an Arm64 user call",
+      "description": "Trace a supervisor call from a user program and check the reply.",
+      "lessons": [
+        "lessons/150-follow-an-arm64-user-call.html"
+      ]
+    },
+    {
+      "id": "read-arm64-executable-loads",
+      "title": "Read Arm64 executable loads",
+      "description": "Find where instructions and data will go before the Kernel runs a program.",
+      "lessons": [
+        "lessons/151-read-an-arm64-elf-load-plan.html"
+      ]
+    },
+    {
+      "id": "run-a-linked-arm64-elf",
+      "title": "Run a linked Arm64 ELF",
+      "description": "Follow the entry address, the user stack and the call that returns to the Kernel.",
+      "lessons": [
+        "lessons/152-run-a-linked-arm64-elf.html"
+      ]
+    },
+    {
+      "id": "prepare-x64-mappings",
+      "title": "Prepare x64 mappings",
+      "description": "Find the x64 boot stack, then check its place in the proposed page table.",
+      "lessons": [
+        "lessons/153-find-the-boot-stack-in-an-x64-elf.html",
+        "lessons/154-check-the-proposed-x64-page-table.html"
+      ]
+    },
+    {
+      "id": "read-x64-interrupt-routes",
+      "title": "Read x64 interrupt routes",
+      "description": "Use the firmware table and controller capacity to find an interrupt pin.",
+      "lessons": [
+        "lessons/155-trace-an-x64-interrupt-route.html",
+        "lessons/156-check-the-x64-acpi-tables-before-boot.html",
+        "lessons/157-keep-acpi-tables-through-a-page-switch.html"
       ]
     }
   ]

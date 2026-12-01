@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/157-keep-acpi-tables-through-a-page-switch.html
+
+PURPOSE:
+Follow checked ACPI copies across the x64 page-table switch.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keep ACPI tables through a page switch | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Keep ACPI tables through a page switch</h1>
+<p>In the previous lesson you found the ACPI root and interrupt-controller tables in firmware memory. Now follow what happens to those tables when the x64 Kernel installs its own page tables.</p>
+<h2>1. Find the end of each record</h2>
+<p>A page table tells the processor which addresses it can use and what it can do with each page. A page in this exercise holds 4,096 bytes. The Kernel maps the small ACPI root pointer, called the RSDP, and keeps the rest of the tables in a copy made by the loader.</p>
+<pre><code>Byte offset  0                  192              336                         4096
+             | Boot handoff     | ACPI copies    | Unused space                  |
+             | 192 bytes        | 144 bytes      | 3,760 bytes                   |</code></pre>
+<p>In this example, the original boot handoff ends at byte 192. The second record carries copies of the root table and MADT, the table that describes the interrupt controllers. Its 144 bytes bring the total to 336. The first record still says 192 because that is its own length.</p>
+<p>After the switch, the Kernel checks the RSDP at its reserved location. It compares that result with the copied tables and checks their checksums. The original table addresses are recorded as numbers. The Kernel reads the copies from the wire page.</p>
+<h2>2. Try the four cases on your computer</h2>
+<p>Finish the firmware discovery exercise first. In PowerShell or Bash, open the Umicom Kernel checkout. Use the same C compiler, CMake and Ninja as in that exercise. Run the following lines one at a time.</p>
+<pre><code>cmake -S tests/acpi_rsdp -B build/host-acpi-root -G Ninja
+cmake --build build/host-acpi-root --target umicom-x86-acpi-boot-wire-tests
+ctest --test-dir build/host-acpi-root --output-on-failure --no-tests=error -R "^kernel[.]x86_acpi_boot_wire[.](round-trip|exact-page|write-page-overflow|read-wrong-rsdp)$"</code></pre>
+<p>The four checks use sample records stored in ordinary memory. One fits exactly on a page. Another is one byte too long and passes when the writer refuses it. The last case checks that a different RSDP cannot admit the copied tables.</p>
+<pre><code>100% tests passed, 0 tests failed out of 4</code></pre>
+<p>If CTest finds no tests, check that the configure and build commands succeeded and that you used the same build directory in all three.</p>
+<h2>3. Read the optional guest result</h2>
+<p>For an optional guest exercise, open <code>docs/X86_64_UEFI_BOOT_TRANSFER.md</code> in your Kernel checkout and follow the section Carry the interrupt tables. Look for <code>ACPI root pointer checked</code> followed by <code>ACPI interrupt inventory checked</code> in the serial output. This checks the description of the controllers. Delivering a device interrupt is a separate exercise.</p>
+<p><strong>Recap.</strong> Check each record using its own length. Check the RSDP independently before using the copied inventory.</p>
+<nav aria-label="Lesson links"><a href="156-check-the-x64-acpi-tables-before-boot.html">Previous · Check the x64 ACPI tables before boot</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/157-keep-acpi-tables-through-a-page-switch.md">Markdown edition</a></nav>
+</article></main>
+</body>
+</html>

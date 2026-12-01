@@ -1,0 +1,57 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/152-run-a-linked-arm64-elf.html
+
+PURPOSE:
+Follow a linked Arm64 executable from page mapping to its exit call.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run a linked Arm64 ELF | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Run a linked Arm64 ELF</h1>
+<p>In <a href="151-read-an-arm64-elf-load-plan.html">the load-plan lesson</a>, you found the bytes the Kernel prepares for a program. Now you'll ask the Kernel to start a version of that program in user mode. It runs four instructions, then hands control back.</p>
+<h2>1. Follow the entry address</h2>
+<p>The ELF entry address is where the first instruction runs. The page table connects that address to the bytes the Kernel prepared in RAM. Before starting the program, the Kernel checks that user code will be able to read its instruction page and write to its stack page. The two pages have separate permissions.</p>
+<pre><code>Kernel (EL1)                       Program (EL0)
+Install and check the page table
+Enter at the ELF address --------> Store and load the value
+Accept the exit call &lt;------------ Request exit with svc
+Continue on the Kernel stack</code></pre>
+<h2>2. Build and start the entry Image</h2>
+<p>Use the tools and compact device tree from <a href="149-follow-an-arm64-kernel-start.html">Follow an Arm64 Kernel start</a>. Open PowerShell or Bash in the Kernel checkout. It should contain <code>arch/aarch64/virt_elf_entry.S</code>. Run one command at a time.</p>
+<pre><code>cmake -S targets/aarch64_virt_direct -B build/aarch64-virt-elf-entry -G Ninja -DCMAKE_C_COMPILER=clang -DCMAKE_ASM_COMPILER=clang -DUMICOM_AARCH64_VIRT_ELF_TRANSLATION_PROBE=ON -DUMICOM_AARCH64_VIRT_ELF_ENTRY_PROBE=ON
+cmake --build build/aarch64-virt-elf-entry
+qemu-system-aarch64 -machine virt-8.2,secure=off,virtualization=off,gic-version=2,dtb-randomness=off -cpu cortex-a57 -smp 1 -m 128M -nographic -kernel build/aarch64-virt-elf-entry/umicom-kernel-aarch64-virt-elf-entry.Image -dtb build/aarch64-virt-direct/board.dtb</code></pre>
+<p>If a command fails, stop at that line. If QEMU cannot open <code>board.dtb</code>, return to the startup lesson and make the compact copy before retrying.</p>
+<h2>3. Check which part finished</h2>
+<p>Look for these lines in the QEMU terminal.</p>
+<pre><code>Umicom Kernel AArch64 virt: ELF translations checked
+Umicom Kernel AArch64 virt: ELF exited to EL1</code></pre>
+<p>The first line means the Kernel installed and checked the page table. The second means the program made its exit call and the Kernel continued on its own stack. If only the first line appears, check that the file you launched ends in <code>-elf-entry.Image</code>. Record both the Image name and the last line you saw. Press Ctrl+A, then X to leave QEMU.</p>
+<p><strong>Try it on paper.</strong> The user stack starts at <code>0x40200000</code>. The program moves the stack pointer down 16 bytes to store the value. Where does it store the value, and where will the stack pointer be after loading it back and undoing that move?</p>
+<p>The store goes to <code>0x401ffff0</code>. The stack pointer returns to <code>0x40200000</code> before the supervisor call.</p>
+<p><strong>Recap.</strong> The ELF supplies an entry address. The page table connects it to RAM. The exit call gives the Kernel a checked way to resume.</p>
+<p><a href="153-find-the-boot-stack-in-an-x64-elf.html">Next · Find the boot stack in an x64 ELF</a></p>
+<nav aria-label="Lesson links"><a href="151-read-an-arm64-elf-load-plan.html">Previous · Read an Arm64 ELF load plan</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/152-run-a-linked-arm64-elf.md">Markdown edition</a></nav>
+</article></main>
+</body>
+</html>

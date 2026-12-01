@@ -1,0 +1,81 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/banking-technology-foundations/lessons/05-read-a-saved-reconciliation.html
+
+PURPOSE:
+Read the original comparison, investigation and saved ledger history as separate facts.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original learning material.
+-->
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read the original comparison, investigation and saved ledger history as separate facts.">
+  <title>Read a saved reconciliation and its revisions | Bits2Banking</title>
+  <link rel="stylesheet" href="../../assets/umicom-learning.css">
+  <link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+  <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="topbar">
+      <a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="176" alt="Umicom"> <span>Bits2Banking</span></a>
+      <nav aria-label="Learning navigation"><a href="../../index.html">Courses</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Read a saved reconciliation and its revisions</h1>
+    <nav aria-label="Lesson navigation"><a href="../index.html">Course contents</a> · <a href="04-explain-retries-at-machine-level.html">Previous lesson</a> · <a href="../../../lessons/07-practical-domains/banking-technology-foundations/05-read-a-saved-reconciliation.md">Markdown edition</a></nav>
+
+    <p>Imagine you are picking up a colleague's investigation. The booked balance was zero, but the statement they checked showed GBP 1.00. You want to know what they recorded and whether the case still needs attention. You can work through the example on this page. The terminal exercise is optional.</p>
+
+    <h2>Follow the saved events</h2>
+    <p>A <strong>reconciliation</strong> compares two records. In this example the bank's booked balance is one record and the statement balance is the other. A difference is called a <strong>break</strong>. A <strong>revision</strong> is the position of a saved event in this practice ledger's history.</p>
+    <pre><code>4  comparison-01 records the original difference
+5  comparison-02 records a later comparison that matches
+6  the operator resolves the break using comparison-02
+7  new information leads the operator to reopen the break
+8  another event is saved in the same ledger</code></pre>
+    <p>The later review leaves the original comparison available. When the operator reopens the break, the saved case still names the evidence used when it was resolved.</p>
+
+    <h2>Read an example report</h2>
+    <p>Here is example output for that timeline.</p>
+    <pre><code>Reconciliation comparison-01
+Account practice-account
+Source revision 8
+Comparison revision 4
+Original match no
+Investigation Reopened break
+External 100 GBP (scale 2)
+Booked 0 GBP (scale 2)
+Review revision 7
+Evidence comparison-02
+Reviewer practice-operator</code></pre>
+    <p>At scale 2, 100 minor units means GBP 1.00. <strong>Comparison revision</strong> points to the original difference. <strong>Review revision</strong> points to the reopening. <strong>Source revision</strong> tells you how far the console read in this saved ledger.</p>
+    <p>If you run the same command again and only the source revision increases, what can you conclude? The loaded history has advanced. The reported comparison and review still point to the same events.</p>
+
+    <h2>Try it on a local practice profile</h2>
+    <p>Use a current Umicom Bank installation with the <code>umicom-bank-console</code> command and a local SQLite practice profile. If you have not recorded a comparison yet, use the Bank practice workspace to review and save one. Note its ID and the full path to the saved profile. Use fictional amounts and a practice file.</p>
+    <p>In PowerShell, check that the command is available. In the second line, substitute your own practice path and comparison ID.</p>
+    <pre><code>Get-Command umicom-bank-console
+umicom-bank-console --inspect-reconciliation 'C:/Practice/bank.sqlite' comparison-01</code></pre>
+    <p>In Bash, use the path to your practice file on that computer.</p>
+    <pre><code>command -v umicom-bank-console
+umicom-bank-console --inspect-reconciliation '/home/lee/practice/bank.sqlite' comparison-01</code></pre>
+    <p>Compare the account, amounts and investigation with the saved comparison in Bank. The command reads from the existing profile. If the ID is missing, check the exact spelling and confirm that you chose the same profile. If the console says the feature is unavailable, use the example report on this page until your installation includes it.</p>
+
+    <h2>Continue learning</h2>
+    <p>Follow <a href="03-reconcile-with-stable-identities.html">Reconcile amounts by reference and currency</a> to see how an exact account or payment identity helps you choose the records to compare.</p>
+    <nav aria-label="Continue learning"><a href="../index.html">Course contents</a> · <a href="04-explain-retries-at-machine-level.html">Previous lesson</a></nav>
+  </main>
+</body>
+</html>

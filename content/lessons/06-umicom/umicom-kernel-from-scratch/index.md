@@ -468,3 +468,26 @@ Track the exact diagnostic EFI from its linked ELF to the staged file, FAT image
 ## Read the Arm64 startup
 
 1. [Follow an Arm64 Kernel start](149-follow-an-arm64-kernel-start.md)
+
+## Follow an Arm64 user call
+
+1. [Follow an Arm64 user call](150-follow-an-arm64-user-call.md)
+
+## Read Arm64 executable loads
+
+1. [Read an Arm64 ELF load plan](151-read-an-arm64-elf-load-plan.md)
+
+## Run a linked Arm64 ELF
+
+1. [Run a linked Arm64 ELF](152-run-a-linked-arm64-elf.md)
+
+## Prepare x64 mappings
+
+1. [Find the boot stack in an x64 ELF](153-find-the-boot-stack-in-an-x64-elf.md)
+1. [Check the x64 Kernel's proposed page table](154-check-the-proposed-x64-page-table.md)
+
+## Read x64 interrupt routes
+
+1. [Trace an x64 interrupt route](155-trace-an-x64-interrupt-route.md)
+1. [Check the x64 ACPI tables before boot](156-check-the-x64-acpi-tables-before-boot.md)
+1. [Keep ACPI tables through a page switch](157-keep-acpi-tables-through-a-page-switch.md)

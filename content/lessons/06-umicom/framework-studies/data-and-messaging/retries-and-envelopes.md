@@ -73,3 +73,6 @@ Write one observation, one unanswered question and the result of the exercise. I
 ---
 
 [Read this lesson in HTML](../../../../courses/framework-and-finance/data-and-messaging/lessons/retries-and-envelopes.html) · [Learning sequence](../../../../start/learning-sequence.md)
+
+Continue with [Find the installed messaging example](find-the-installed-messaging-example.md)
+when you want to try the local journal.

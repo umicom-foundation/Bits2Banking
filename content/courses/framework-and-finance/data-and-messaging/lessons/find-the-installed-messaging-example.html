@@ -1,0 +1,45 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/framework-and-finance/data-and-messaging/lessons/find-the-installed-messaging-example.html
+PURPOSE:
+Locate and build the local Financial Messaging example from an installed Framework SDK.
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+LICENCE:
+MIT
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Find the installed messaging example — Bits2Banking</title><link rel="stylesheet" href="../../course.css"><link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg"><link rel="icon" type="image/x-icon" href="../../../../assets/branding/umicom.ico"><link rel="stylesheet" href="../../../../assets/branding/umicom-brand.css"></head>
+<body><a class="skip" href="#lesson">Skip to lesson</a><header><picture class="umicom-brand-mark"><source media="(prefers-color-scheme: dark)" srcset="../../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../../assets/branding/umicom-wordmark.svg" width="180" alt="Umicom"></picture><strong>Bits2Banking</strong><nav aria-label="Learning library"><a href="../../index.html">Courses</a> <a href="../../start.html">Start here</a> <a href="../../glossary.html">Glossary</a></nav></header>
+<main id="lesson">
+<h1>Find the installed messaging example</h1>
+<p>An SDK gives a program the headers and libraries it needs to use Umicom Framework. The installed package also tells CMake where to find the example source. Read <a href="../../../umicom-development/lessons/06-use-an-installed-sdk.html">Use an installed Framework SDK</a> if those files are new to you. The next lesson uses the example to check what happens when a message arrives twice.</p>
+<h2>1. Identify the SDK and its data directory</h2>
+<p>Find the folder where you installed the SDK. This is its <strong>prefix</strong>. Inside it, find <code>UmicomFrameworkConfig.cmake</code>. That file describes the installed package. The examples may live in a different folder from the libraries. For a default installation, their path starts at <code>share/umicom-framework/examples</code> under the prefix.</p>
+<pre><code>Chosen SDK prefix
+  |-- lib/cmake/UmicomFramework/UmicomFrameworkConfig.cmake
+  |-- share/umicom-framework/examples/financial_messaging/</code></pre>
+<p>If the producer used a custom data folder, use the value of <code>UMICOM_FRAMEWORK_EXAMPLES_ROOT</code> from the loaded package. This short CMake project prints it after the package is found.</p>
+<pre><code>cmake_minimum_required(VERSION 3.24)
+project(ShowFrameworkExamples LANGUAGES C)
+find_package(UmicomFramework CONFIG REQUIRED)
+message(STATUS "Framework examples: ${UMICOM_FRAMEWORK_EXAMPLES_ROOT}")</code></pre>
+<p>Save that example as <code>CMakeLists.txt</code> in an empty folder. Open a terminal there and run the following line with your package folder.</p>
+<pre><code>cmake -S . -B build/find-sdk "-DUmicomFramework_DIR=C:/SDKs/Umicom/lib/cmake/UmicomFramework"</code></pre>
+<p>A relative data folder moves with the SDK. An absolute data folder still points to its original location when you move the SDK.</p>
+<h2>2. Build the example locally</h2>
+<p>Open a terminal in a folder you use for practice. Check that <code>cmake --version</code> and <code>ninja --version</code> each print a version. Use the same C toolchain you used for the installed SDK exercise. Set the SDK path for your computer.</p>
+<h3>PowerShell</h3>
+<pre><code>$Sdk = 'C:/SDKs/Umicom'
+$Example = "$Sdk/share/umicom-framework/examples/financial_messaging"</code></pre>
+<h3>Bash</h3>
+<pre><code>Sdk="$HOME/sdk/umicom"
+Example="$Sdk/share/umicom-framework/examples/financial_messaging"</code></pre>
+<p>If the SDK uses a custom data folder, set <code>Example</code> to the <code>financial_messaging</code> folder under the examples root you found. Check for <code>inbox.c</code>, <code>outbox.c</code> and <code>CMakeLists.txt</code> in that folder. Run these two lines in either shell. Stop if either line fails.</p>
+<pre><code>cmake -S "$Example" -B build/messaging-practice -G Ninja "-DCMAKE_PREFIX_PATH=$Sdk" "-DUMICOM_EXPECTED_SDK_PREFIX=$Sdk" -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
+cmake --build build/messaging-practice</code></pre>
+<p>The first command checks which SDK CMake found. The second builds two programs in your practice folder. If CMake reports a different SDK or a missing component, check the selected package and use a fresh build folder. Keep the build folder for the next lesson.</p>
+<p><strong>Recap.</strong> The prefix tells CMake where to look for the package. The package tells you where the installed example files belong.</p>
+<nav aria-label="Lesson navigation"><a href="retries-and-envelopes.html">Previous · Recognise the same message twice</a> · <a href="../index.html">Course contents</a> · <a href="retry-the-same-journal-message.html">Next · Retry a local message and compare the receipts</a> · <a href="../../../../lessons/06-umicom/framework-studies/data-and-messaging/find-the-installed-messaging-example.md">Markdown edition</a></nav>
+</main></body></html>

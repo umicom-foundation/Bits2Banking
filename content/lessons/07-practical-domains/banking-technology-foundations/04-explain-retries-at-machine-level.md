@@ -22,6 +22,8 @@ MIT for original learning material. Linked references retain their own terms.
 
 [Course contents](index.md) · [Previous · Reconcile amounts by reference and currency](03-reconcile-with-stable-identities.md) · [Browser edition](../../../courses/banking-technology-foundations/lessons/04-explain-retries-at-machine-level.html)
 
+[Next lesson · Read a saved reconciliation and its revisions](05-read-a-saved-reconciliation.md)
+
 Read how C and an x86-64 register comparison can express the same small decision.
 
 ## Use one identity throughout a retry

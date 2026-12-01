@@ -3160,6 +3160,7 @@ nav:
                   - "Follow an instruction from entry to settlement": lessons/07-practical-domains/banking-technology-foundations/02-follow-a-payment-through-systems.md
                   - "Reconcile amounts by reference and currency": lessons/07-practical-domains/banking-technology-foundations/03-reconcile-with-stable-identities.md
                   - "Keep a payment retry from changing the balance twice": lessons/07-practical-domains/banking-technology-foundations/04-explain-retries-at-machine-level.md
+                  - "Read a saved reconciliation and its revisions": lessons/07-practical-domains/banking-technology-foundations/05-read-a-saved-reconciliation.md
               - "Build a Banking Application in C":
                   - Overview: lessons/07-practical-domains/build-a-bank-application-in-c/index.md
                   - "Write the smallest ledger contract": lessons/07-practical-domains/build-a-bank-application-in-c/01-write-the-smallest-ledger-contract.md
@@ -3934,6 +3935,14 @@ nav:
               - "Read the live UEFI services": lessons/06-umicom/umicom-kernel-from-scratch/147-read-the-live-uefi-services.md
               - "Check text through a guest callback": lessons/06-umicom/umicom-kernel-from-scratch/148-check-text-through-a-guest-callback.md
               - "Follow an Arm64 Kernel start": lessons/06-umicom/umicom-kernel-from-scratch/149-follow-an-arm64-kernel-start.md
+              - "Follow an Arm64 user call": lessons/06-umicom/umicom-kernel-from-scratch/150-follow-an-arm64-user-call.md
+              - "Read an Arm64 ELF load plan": lessons/06-umicom/umicom-kernel-from-scratch/151-read-an-arm64-elf-load-plan.md
+              - "Run a linked Arm64 ELF": lessons/06-umicom/umicom-kernel-from-scratch/152-run-a-linked-arm64-elf.md
+              - "Find the boot stack in an x64 ELF": lessons/06-umicom/umicom-kernel-from-scratch/153-find-the-boot-stack-in-an-x64-elf.md
+              - "Check the x64 Kernel's proposed page table": lessons/06-umicom/umicom-kernel-from-scratch/154-check-the-proposed-x64-page-table.md
+              - Trace an x64 interrupt route: lessons/06-umicom/umicom-kernel-from-scratch/155-trace-an-x64-interrupt-route.md
+              - Check the x64 ACPI tables before boot: lessons/06-umicom/umicom-kernel-from-scratch/156-check-the-x64-acpi-tables-before-boot.md
+              - Keep ACPI tables through a page switch: lessons/06-umicom/umicom-kernel-from-scratch/157-keep-acpi-tables-through-a-page-switch.md
       - Faith and service:
           - "Volume 1 — Islam: Blueprint for Life":
               - Overview: v001_islam_blueprint_for_life/index.md
@@ -4269,6 +4278,8 @@ nav:
               - "Learning Data and Messaging Services":
                   - "Keep related changes together": "lessons/06-umicom/framework-studies/data-and-messaging/transactions.md"
                   - "Recognise the same message twice": "lessons/06-umicom/framework-studies/data-and-messaging/retries-and-envelopes.md"
+                  - "Find the installed messaging example": "lessons/06-umicom/framework-studies/data-and-messaging/find-the-installed-messaging-example.md"
+                  - "Retry a local message and compare the receipts": "lessons/06-umicom/framework-studies/data-and-messaging/retry-the-same-journal-message.md"
               - "Learning Build and Runtime Diagnostics":
                   - "Read each stage of a build": "lessons/06-umicom/framework-studies/builds-and-diagnostics/build-evidence.md"
                   - "Investigate callbacks and window lifetime": "lessons/06-umicom/framework-studies/builds-and-diagnostics/window-lifetime.md"

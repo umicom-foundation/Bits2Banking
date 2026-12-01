@@ -113,4 +113,6 @@ observations. Save both when you check the boot.
 the image, can the Kernel read a 40-byte device-tree header there? It
 must stop before that read.
 
+[Next · Follow an Arm64 user call](150-follow-an-arm64-user-call.md)
+
 [Previous · Check text through a guest callback](148-check-text-through-a-guest-callback.md) · [Course contents](index.md) · [HTML edition](../../../courses/umicom-kernel-from-scratch/lessons/149-follow-an-arm64-kernel-start.html)

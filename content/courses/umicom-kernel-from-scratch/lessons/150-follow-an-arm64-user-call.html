@@ -1,0 +1,71 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/150-follow-an-arm64-user-call.html
+
+PURPOSE:
+Trace a supervisor call and its return in the Umicom Kernel Arm64 diagnostic.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Follow an Arm64 user call | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Follow an Arm64 user call</h1>
+<p>In <a href="149-follow-an-arm64-kernel-start.html">Follow an Arm64 Kernel start</a>, the Kernel ran at EL1. That's an Arm privilege level with permission to set up memory and handle exceptions. Ordinary programs run at EL0, where they have fewer permissions. A program uses a <strong>supervisor call</strong> to ask the Kernel for a service.</p>
+<p>You'll trace a small program that sends one number to Umicom Kernel, checks the reply, and signals that it finished. You can read the instructions first and then check the same steps in your local QEMU guest.</p>
+<h2>1. Follow the request</h2>
+<p>Open <code>arch/aarch64/virt_user_probe.S</code> in the Kernel checkout. Find <code>UmicomKernelAarch64VirtUserTemplate</code>. The program makes room on its stack, stores <code>0x6d</code> and loads it into register <code>x0</code>. The stack is one writable page. The instructions run from a separate, read-only page.</p>
+<p>The register and call both matter. <code>x0</code> holds the number. The immediate operand on <code>svc</code> tells this particular lab which request to handle. Here, <code>0x37</code> asks for a reply, and <code>0x38</code> tells the Kernel to finish.</p>
+<pre><code>sub sp, sp, #16
+mov x0, #0x6d
+str x0, [sp]
+ldr x0, [sp]
+svc #0x37</code></pre>
+<p>The processor saves the address of the next user instruction and enters the handler at EL1. The handler checks where the call came from and returns <code>0x6e</code> in <code>x0</code>. Its <code>eret</code> instruction resumes the saved user instruction. The program checks the reply before making its second call.</p>
+<pre><code>EL0 program: store and reload 0x6d
+                     |
+                 svc #0x37
+                     v
+EL1 handler: check the call and put 0x6e in x0
+                     |
+                    eret
+                     v
+EL0 program: check x0, then call svc #0x38
+                     |
+                     v
+EL1 Kernel: finish on the original Kernel stack</code></pre>
+<h2>2. Start the local diagnostic</h2>
+<p>Finish the tool setup and device-tree steps in the <a href="149-follow-an-arm64-kernel-start.html">previous lesson</a>. From your Kernel checkout, check that <code>build/aarch64-virt-direct/board.dtb</code> exists. Use a checkout that contains <code>arch/aarch64/virt_user_probe.S</code>.</p>
+<p>Run these lines one at a time in PowerShell or Bash. Stop if a command reports an error.</p>
+<pre><code>cmake -S targets/aarch64_virt_direct -B build/aarch64-virt-el0 -G Ninja -DCMAKE_C_COMPILER=clang -DCMAKE_ASM_COMPILER=clang -DUMICOM_AARCH64_VIRT_USER_PROBE=ON
+cmake --build build/aarch64-virt-el0
+qemu-system-aarch64 -machine virt-8.2,secure=off,virtualization=off,gic-version=2,dtb-randomness=off -cpu cortex-a57 -smp 1 -m 128M -nographic -kernel build/aarch64-virt-el0/umicom-kernel-aarch64-virt-el0-svc.Image -dtb build/aarch64-virt-direct/board.dtb</code></pre>
+<h2>3. Read the two messages</h2>
+<p>These are the expected lines in the terminal.</p>
+<pre><code>Umicom Kernel AArch64 virt: EL0 SVC ready
+Umicom Kernel AArch64 virt: EL0 SVC returned to EL1</code></pre>
+<p>The first line means the Kernel set up its diagnostic mappings and console. The second means the user program checked the reply and the Kernel resumed on its original stack. Press Ctrl+A, then X to leave QEMU.</p>
+<p>If QEMU cannot open the device tree, go back to the previous lesson and create the compact copy. If QEMU starts but shows the earlier startup message, check the Image name for the <code>-el0-svc</code> suffix. Record a missing second line separately from a successful build.</p>
+<p><strong>Recap.</strong> The call number lives in the <code>svc</code> instruction. The argument and reply use <code>x0</code>. The processor records where to resume, and the Kernel's handler checks the call before returning.</p>
+<p><a href="151-read-an-arm64-elf-load-plan.html">Next · Read an Arm64 ELF load plan</a></p>
+<nav aria-label="Lesson links"><a href="149-follow-an-arm64-kernel-start.html">Previous · Follow an Arm64 Kernel start</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/150-follow-an-arm64-user-call.md">Markdown edition</a></nav>
+</article></main>
+</body>
+</html>

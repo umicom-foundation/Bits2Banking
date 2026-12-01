@@ -1,0 +1,57 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/151-read-an-arm64-elf-load-plan.html
+
+PURPOSE:
+Read the file and memory sizes in the Arm64 Kernel staging exercise.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read an Arm64 ELF load plan | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read an Arm64 ELF load plan</h1>
+<p>An executable file holds instructions and the starting values for some of its data. A program can also ask for memory that starts at zero. The file can describe that space using a size, which saves storing thousands of zero bytes. You'll see both kinds of data in a small Arm64 executable from Umicom Kernel.</p>
+<h2>1. Read one load entry</h2>
+<p>ELF stands for Executable and Linkable Format. A program header marked <code>PT_LOAD</code> tells the loader where to place a range of bytes. <code>VirtualAddress</code> gives the address the program will use. <code>FileSize</code> counts bytes from the file. <code>MemSize</code> counts bytes in the program's memory. Any difference is filled with zeros.</p>
+<p>The exercise has eight initialized data bytes and asks for 4,104 bytes of memory. The copied data starts at <code>0x401f2000</code>. After eight bytes, the zeros start at <code>0x401f2008</code>.</p>
+<pre><code>0x401f2000          0x401f2008                     0x401f3008
+|                   |                              |
+[ 8 bytes from ELF  )[ 4,096 bytes set to zero      )</code></pre>
+<p>The right edge is the first address after the requested range. The last byte described by this load is at <code>0x401f3007</code>.</p>
+<h2>2. Inspect the executable on your computer</h2>
+<p>Use the tools from <a href="149-follow-an-arm64-kernel-start.html">Follow an Arm64 Kernel start</a>. Open PowerShell or Bash in your Kernel checkout. It should contain <code>arch/aarch64/virt_stage_program.S</code>. Run the lines in order and stop if one reports an error.</p>
+<pre><code>cmake -S targets/aarch64_virt_direct -B build/aarch64-virt-elf-staging -G Ninja -DCMAKE_C_COMPILER=clang -DCMAKE_ASM_COMPILER=clang -DUMICOM_AARCH64_VIRT_ELF_STAGING_PROBE=ON
+cmake --build build/aarch64-virt-elf-staging
+llvm-readobj --file-headers --program-headers build/aarch64-virt-elf-staging/umicom-aarch64-staging-program.elf</code></pre>
+<p>Find the two <code>PT_LOAD</code> entries. The first starts at <code>0x401f0000</code> and contains eight bytes of instructions. It has read and execute permissions. The second starts at <code>0x401f2000</code> and has read and write permissions. Look for these values in that second entry.</p>
+<pre><code>VirtualAddress: 0x401F2000
+FileSize: 8
+MemSize: 4104</code></pre>
+<p>If <code>llvm-readobj</code> is missing, check the LLVM tools from the startup lesson. If it cannot open the ELF, check that the build completed and that you are using the same build directory in both commands.</p>
+<h2>3. Work out which pages the Kernel prepares</h2>
+<p>Each page in this exercise is 4,096 bytes. The writable load begins at a page boundary and asks for 4,104 bytes, so it uses two pages. The Kernel clears both pages and copies the eight bytes to the start of the first page. Work out which data ends up at <code>0x401f3000</code>, the start of the second page.</p>
+<p>That address holds zero. The file contributes only the first eight bytes at <code>0x401f2000</code>. The second page starts 4,096 bytes later. The gap at <code>0x401f1000</code> has no load entry, so the staging routine leaves its backing bytes untouched.</p>
+<p><strong>Recap.</strong> Read the start address, file size and memory size together. Subtract the file size from the memory size to find how much of the load starts at zero. The Kernel prepares the bytes in its own RAM before it needs to set up page mappings or start a program.</p>
+<p><a href="152-run-a-linked-arm64-elf.html">Next · Run a linked Arm64 ELF</a></p>
+<nav aria-label="Lesson links"><a href="150-follow-an-arm64-user-call.html">Previous · Follow an Arm64 user call</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/151-read-an-arm64-elf-load-plan.md">Markdown edition</a></nav>
+</article></main>
+</body>
+</html>

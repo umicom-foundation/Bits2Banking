@@ -5,7 +5,7 @@
   "title": "Umicom Kernel from Scratch — Markdown manuscripts",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 22,
+  "revision": 29,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "umicom-kernel-from-scratch",
       "path": "learning-packs/umicom-kernel-from-scratch-manuscripts.html",
       "kind": "guide",
-      "sha256": "7023c8730397ae74386b57e09da86cdef5ac5cf03cf70df1e1ef7facbe9df44d"
+      "sha256": "7917f74dacb0b28b22c3ba316634304574f0fe77e79e1c5e99744d6144cc9c7f"
     },
     {
       "id": "resource-f4d0a65b1fc9ce0f759b859d",
@@ -1249,7 +1249,71 @@
       "topic": "umicom-kernel-from-scratch",
       "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/149-follow-an-arm64-kernel-start.md",
       "kind": "lesson",
-      "sha256": "ed6d83e5a7f4f97b0f42c7e70bdd6e0252ffa3d64aaa28b665db1e0d2e49d96d"
+      "sha256": "37987d399cf4baf5762e90f94f59459236f6542f79636886bbe060bcca4ae2a5"
+    },
+    {
+      "id": "resource-cd5a7908eea3a71c3acd3684",
+      "title": "Follow an Arm64 user call",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/150-follow-an-arm64-user-call.md",
+      "kind": "lesson",
+      "sha256": "2c8131e5e31486725643a25092e3aed876960e9142d3829715e8ed44ca22a417"
+    },
+    {
+      "id": "resource-1438ec6bc697209270f28483",
+      "title": "Read an Arm64 ELF load plan",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/151-read-an-arm64-elf-load-plan.md",
+      "kind": "lesson",
+      "sha256": "7289478a3b3c4f936ffc3bdb25a6c201e258d0d4b25f327986f02d5555ec0aab"
+    },
+    {
+      "id": "resource-73fe80b82416717c725392ff",
+      "title": "Run a linked Arm64 ELF",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/152-run-a-linked-arm64-elf.md",
+      "kind": "lesson",
+      "sha256": "8ca13c1638cdc3a94d73e3a0f41f2c3569743fa19c1c6428e706932de56b600c"
+    },
+    {
+      "id": "resource-481f98047a0ad466b4d53d5c",
+      "title": "Find the boot stack in an x64 ELF",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/153-find-the-boot-stack-in-an-x64-elf.md",
+      "kind": "lesson",
+      "sha256": "42dcc689a3c1a8602f0749dbe497e7c7970ff9eb2ad0366db735c03941ff93a1"
+    },
+    {
+      "id": "resource-411d7686e2b9fe1c74c8b1fe",
+      "title": "Check the x64 Kernel's proposed page table",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/154-check-the-proposed-x64-page-table.md",
+      "kind": "lesson",
+      "sha256": "fc0fa8aa7ad1399bcd13a01203f011d6cb29838692badd01d8297ed813627b8e"
+    },
+    {
+      "id": "resource-e371f69d940889686f6a1181",
+      "title": "Trace an x64 interrupt route",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/155-trace-an-x64-interrupt-route.md",
+      "kind": "lesson",
+      "sha256": "3878ae5133cc2693ef702c57a2406033879dd024892483f80ff6cd885e893982"
+    },
+    {
+      "id": "resource-a3149d2a9c633a77a37fff30",
+      "title": "Check the x64 ACPI tables before boot",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/156-check-the-x64-acpi-tables-before-boot.md",
+      "kind": "lesson",
+      "sha256": "29aafd308b564715e2b8281921b20c7ea1036bcb57461c22916786741af4c208"
+    },
+    {
+      "id": "resource-5f3e120d17a63c0f0c3483f3",
+      "title": "Keep ACPI tables through a page switch",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/157-keep-acpi-tables-through-a-page-switch.md",
+      "kind": "lesson",
+      "sha256": "3153e9579164b005b70bd5fe8aec72b91d2249b530b5ce5bfd9a3fda630db5f2"
     }
   ]
 }

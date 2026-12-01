@@ -32,6 +32,7 @@ Start with pencil and paper or a notes app. Whole-number addition and subtractio
 - [Follow an instruction from entry to settlement](02-follow-a-payment-through-systems.md)
 - [Reconcile amounts by reference and currency](03-reconcile-with-stable-identities.md)
 - [Keep a payment retry from changing the balance twice](04-explain-retries-at-machine-level.md)
+- [Read a saved reconciliation and its revisions](05-read-a-saved-reconciliation.md)
 
 ## Continue in another course
 

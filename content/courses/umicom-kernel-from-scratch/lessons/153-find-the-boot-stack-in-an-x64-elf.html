@@ -1,0 +1,51 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/153-find-the-boot-stack-in-an-x64-elf.html
+
+PURPOSE:
+Find the boot stack at the end of the x64 Kernel's writable ELF load.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find the boot stack in an x64 ELF | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Find the boot stack in an x64 ELF</h1>
+<p>Before the x64 Kernel can call a C function, it needs a stack. A stack holds information such as the address to return to after a function call. The Kernel linker reserves four pages for the boot stack. In this exercise you'll find those pages in the ELF that the firmware loader receives.</p>
+<h2>1. Read the writable load</h2>
+<p>The <a href="151-read-an-arm64-elf-load-plan.html">Arm64 load-plan lesson</a> shows how to read the file and memory sizes in a load entry. The same fields appear in an x64 ELF. The Kernel's third <code>LOAD</code> entry has read and write permissions. File bytes, when present, go at the beginning. The boot stack takes the last 16 KiB of the memory range.</p>
+<pre><code>Writable LOAD starts   Stack starts            LOAD ends
+0x202000               0x203000                0x207000
+| data, 4 KiB          | boot stack, 16 KiB    |</code></pre>
+<p>These addresses are from a small test fixture. Its writable load starts at <code>0x202000</code> and has a memory size of <code>0x5000</code> bytes. Add those values to get the end address. Subtract <code>0x4000</code> to find the first stack byte. The end address is one byte past the end of the stack.</p>
+<h2>2. Inspect the linked Kernel on your computer</h2>
+<p>Use Clang, LLD, Ninja, CMake and <code>llvm-readelf</code> on your own computer. Open PowerShell or Bash in a Kernel checkout that contains <code>arch/x86_64/boot_page_table_probe.c</code>. Run the commands in order and stop if a line reports an error.</p>
+<pre><code>cmake -S targets/x86_64_boot -B build/x86-page-candidate -G Ninja -DCMAKE_C_COMPILER=clang -DCMAKE_ASM_COMPILER=clang -DUMICOM_X86_EARLY_PAGING_STATE_PROBE=ON -DUMICOM_X86_EARLY_PAGE_CANDIDATE=ON
+cmake --build build/x86-page-candidate --target umicom-kernel-x64-entry
+llvm-readelf --program-headers --symbols build/x86-page-candidate/umicom-kernel-x64-page-candidate.elf</code></pre>
+<p>Find the third <code>LOAD</code> and write down its virtual address, file size and memory size. Repeat the calculation with its actual values. Your answers should match the symbols <code>__umicom_x86_stack_bottom</code> and <code>__umicom_x86_stack_top</code>.</p>
+<p>If <code>llvm-readelf</code> cannot open the file, check that the build finished and that the file name ends in <code>-page-candidate.elf</code>. If the tool is missing, check your local LLVM installation before retrying.</p>
+<h2>3. Check where the file bytes stop</h2>
+<p>Add the file size to the start of the writable load. The result must be at or before the stack's bottom address. The loader copies the file bytes and clears the remaining bytes in memory. All four stack pages must begin at zero.</p>
+<p><strong>Recap.</strong> Use the memory size to find the load's end. Subtract 16 KiB to find the boot stack. Check the file size separately to confirm that the stack lies in the zero-filled part.</p>
+<nav aria-label="Lesson links"><a href="152-run-a-linked-arm64-elf.html">Previous · Run a linked Arm64 ELF</a> · <a href="154-check-the-proposed-x64-page-table.html">Next · Check the x64 Kernel's proposed page table</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/153-find-the-boot-stack-in-an-x64-elf.md">Markdown edition</a></nav>
+</article></main>
+</body>
+</html>

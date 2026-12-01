@@ -1,0 +1,52 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/154-check-the-proposed-x64-page-table.html
+
+PURPOSE:
+Check an inactive x64 page table and distinguish it from the live firmware root.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check the x64 Kernel's proposed page table | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check the x64 Kernel's proposed page table</h1>
+<p>In <a href="153-find-the-boot-stack-in-an-x64-elf.html">the boot stack lesson</a>, you found the four pages the Kernel uses for its stack. Before the Kernel can switch to its own page table, that table must keep the stack reachable. You can check a proposed table using a small test program on your computer.</p>
+<h2>1. Mark which pages should be mapped</h2>
+<p>A page table tells the processor where a memory address goes and what access it allows. An identity mapping uses the same number for the program address and the physical address. The x64 Kernel uses identity mappings for its early code, data and stack.</p>
+<p>The Kernel reserves eight pages to store the table itself. It writes those bytes while the firmware table is active. In the proposed table, the eight storage pages have no identity mapping. The processor can still read table entries by physical address. The boot stack remains readable and writable.</p>
+<pre><code>Writable load    Data pages     Table storage     Boot stack
+Proposed access  Read/write     No mapping        Read/write</code></pre>
+<h2>2. Check three cases on your computer</h2>
+<p>Open PowerShell or Bash in the Kernel checkout. Use the same compiler, CMake and Ninja as in the previous lesson. Run each line in order and stop if it reports an error.</p>
+<pre><code>cmake -S tests/x86_early_page_tables -B build/host-x86-early-page-tables -G Ninja
+cmake --build build/host-x86-early-page-tables --target umicom-x86-early-page-image-pool-tests
+ctest --test-dir build/host-x86-early-page-tables --output-on-failure --no-tests=error -R "^kernel[.]x86_early_page_image_pool[.](interior|before-stack|intersects-stack)$"</code></pre>
+<p>Expect three passing tests. <code>interior</code> puts the table pages between writable data pages. <code>before-stack</code> ends the table pool at the start of the stack. <code>intersects-stack</code> checks that the builder refuses a pool that would take a stack page. That test passes when the pool is refused and the previous table bytes are preserved.</p>
+<p>If CTest reports no matching tests, check that the CMake command used <code>tests/x86_early_page_tables</code> as its source directory. Check that all three lines use the same build directory.</p>
+<h2>3. Read the boot diagnostic if you have UEFI set up</h2>
+<p>Use the exact ELF you inspected in the previous lesson. The Kernel checkout's <code>docs/X86_64_UEFI_BOOT_TRANSFER.md</code> explains how to use it with the matching EFI loader. The line to look for is <code>Umicom Kernel x64 candidate tables checked</code>.</p>
+<p>That line means the Kernel built and checked the proposed table. The processor's CR3 register still points to the original root. Keeping the two observations separate helps you see what succeeded when a boot experiment stops early.</p>
+<p><strong>Recap.</strong> Check that the stack stays mapped and the eight table pages stay absent. Read the table result separately from any later change to the active root.</p>
+<nav aria-label="Lesson links"><a href="153-find-the-boot-stack-in-an-x64-elf.html">Previous · Find the boot stack in an x64 ELF</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/154-check-the-proposed-x64-page-table.md">Markdown edition</a></nav>
+<p><a href="155-trace-an-x64-interrupt-route.html">Next · Trace an x64 interrupt route</a></p>
+</article></main>
+</body>
+</html>

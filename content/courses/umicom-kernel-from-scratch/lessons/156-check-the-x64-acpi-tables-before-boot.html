@@ -1,0 +1,57 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/156-check-the-x64-acpi-tables-before-boot.html
+
+PURPOSE:
+Read the firmware evidence behind the x64 interrupt route.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check the x64 ACPI tables before boot | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check the x64 ACPI tables before boot</h1>
+<p>In the previous exercise, you followed a device interrupt to one controller pin. Before the Kernel can make that calculation on a real machine, it needs the interrupt-controller table from firmware. Firmware is the software that prepares the computer before the operating system starts.</p>
+<h2>1. Follow the table addresses</h2>
+<p>UEFI publishes a directory called the System Table. Its configuration array names the ACPI root pointer, or RSDP. The RSDP tells the Kernel which address list to open. One entry in that list should lead to the interrupt-controller table, called the MADT.</p>
+<pre><code>UEFI System Table
+    -&gt; Configuration array
+    -&gt; ACPI root pointer (RSDP)
+    -&gt; Root table (XSDT or RSDT)
+    -&gt; Interrupt-controller table (MADT)</code></pre>
+<p>The address tells you where to look. Before copying bytes, check that the range belongs to the right part of the firmware memory map and that the pages can be read. Use the checksum to check for an incomplete or changed table. It is a small value calculated from the bytes.</p>
+<h2>2. Try four checks on your computer</h2>
+<p>Open PowerShell or Bash in the Kernel checkout. Use the same C compiler, CMake and Ninja as in the interrupt route lesson. Run each line in order and stop if it reports an error.</p>
+<pre><code>cmake -S tests/acpi_rsdp -B build/host-acpi-root -G Ninja
+cmake --build build/host-acpi-root --target umicom-x86-uefi-acpi-metadata-tests umicom-x86-uefi-acpi-topology-tests
+ctest --test-dir build/host-acpi-root --output-on-failure --no-tests=error -R "^kernel[.](x86_uefi_acpi_metadata[.](legacy|drift)|x86_uefi_acpi_topology[.](xsdt|ambiguous))$"</code></pre>
+<p>The tests use prepared bytes on your computer. <code>legacy</code> checks an older 20-byte RSDP. <code>drift</code> expects the reader to decline a record whose fixed bytes change between copies. <code>xsdt</code> checks a root with one interrupt-controller table. <code>ambiguous</code> passes when the reader declines a root with two.</p>
+<p>Expect four passing results. If CTest finds no matches, check the source directory in the first command and the build directory in all three.</p>
+<h2>3. Read the optional firmware result</h2>
+<p>If you already have an x64 UEFI guest with the Memory Attribute Protocol, open <code>docs/X86_64_UEFI_ACPI_PREFLIGHT.md</code> in the Kernel checkout. It shows how to build the diagnostic and expose it to the guest on a read-only FAT volume. In the guest's UEFI Shell, choose the volume with the file and launch it by name.</p>
+<pre><code>UMICOMX64-ACPI-PREFLIGHT.EFI
+Umicom x64 ACPI preflight: interrupt topology checked.</code></pre>
+<p>The second line is the expected console result. It means the diagnostic read and checked the firmware tables and returned to the shell. If it reports that the attribute protocol is unavailable, use the four local checks while you review the guest firmware version. Actual interrupt delivery needs a separate check.</p>
+<p><strong>Recap.</strong> Follow the addresses in order. Check the source range and read permission before copying. Check the full table before using its interrupt-controller records.</p>
+<nav aria-label="Lesson links"><a href="155-trace-an-x64-interrupt-route.html">Previous · Trace an x64 interrupt route</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/156-check-the-x64-acpi-tables-before-boot.md">Markdown edition</a></nav>
+<p><a href="157-keep-acpi-tables-through-a-page-switch.html">Next · Keep ACPI tables through a page switch</a></p>
+</article></main>
+</body>
+</html>
