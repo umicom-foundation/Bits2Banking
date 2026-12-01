@@ -49,5 +49,5 @@ To turn hexadecimal back into binary, replace each digit with its four-bit group
 
 **Your turn.** Convert 26 from decimal to binary and hexadecimal. The answers are `11010` and `1A`.
 
-[Previous: Network layers](03-network-layers.md) · [Next: Add two binary numbers](05-add-binary.md)
+[Previous: Network layers](03-network-layers.md) · [Next: Add two binary numbers](05-add-binary.md) · [Course contents](index.md)
 

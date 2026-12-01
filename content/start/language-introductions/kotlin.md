@@ -17,6 +17,13 @@ MIT
 
 Kotlin is a general-purpose language used for Android applications and other software. It supports classes and objects as well as a style that combines functions and transforms values.
 
+## Choose a name for a value
+
+`val units = 5` gives a value a name. `val total = units + 2` gives the result 7 its own name. Use `var` for a variable whose value you intend to reassign.
+
+1. [Set up your tools](../../lessons/02-programming/learning-kotlin/foundations/01-set-up-kotlin.md)
+2. [Continue with the language basics](../../lessons/02-programming/learning-kotlin/foundations/02-how-a-kotlin-program-works.md)
+
 ## How it runs
 
 Kotlin has several build targets. A common route compiles it to bytecode for the Java virtual machine. The course tells you which target and tools its exercises use.

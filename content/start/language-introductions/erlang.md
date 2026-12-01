@@ -17,6 +17,13 @@ MIT
 
 Erlang is a functional language designed for systems that need to keep working while many activities are happening at once. Communications software is one place it is used.
 
+## Bind a name to a value
+
+At the Erlang shell, enter `Units = 5.` and then `Units + 2.`. The shell displays `5` and then `7`. An uppercase name is a variable. Within the same binding, `Units` still means 5 after the addition.
+
+1. [Set up your tools](../../lessons/02-programming/learning-erlang/foundations/01-set-up-erlang.md)
+2. [Continue with the language basics](../../lessons/02-programming/learning-erlang/foundations/02-how-erlang-programs-work.md)
+
 ## How it runs
 
 In the usual Erlang toolchain, a compiler produces code for the Erlang virtual machine. The runtime runs lightweight processes and delivers messages between them.

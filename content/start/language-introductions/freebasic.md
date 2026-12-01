@@ -17,6 +17,13 @@ MIT
 
 FreeBASIC is a compiled language in the BASIC family. It can be used to write console programs and other native applications.
 
+## A variable holds a value
+
+`Dim As Integer units = 5` declares a whole-number variable called `units`. The next statement, `Print units + 2`, displays 7. An expression can use the stored value without changing it.
+
+1. [Set up your tools](../../lessons/03-native-code/learning-freebasic/foundations/01-set-up-freebasic.md)
+2. [Continue with the language basics](../../lessons/03-native-code/learning-freebasic/foundations/02-how-freebasic-programs-work.md)
+
 ## How it runs
 
 A FreeBASIC compiler translates a saved source file into code for the target computer. After the build, you run the resulting program from your computer.

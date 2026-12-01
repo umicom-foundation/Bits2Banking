@@ -1,5 +1,9 @@
 # Learning C
 
+## Start learning C
+
+[Begin the five-lesson C basics course](equipment-desk/index.md). Set up your tools, work with whole numbers and build a program that keeps an equipment loan count.
+
 ## Before the first exercise
 
 C is a general-purpose programming language used in operating systems, embedded devices and libraries. A C **compiler** translates source into another form, usually machine code for a particular processor.

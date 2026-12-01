@@ -1,3 +1,37 @@
+
+# Retrieve the finished handover and carry it forward
+
+Introduction to Computers · Lesson 8 of 8
+
+A colleague asks two questions: what came with the laptop, and where was it returned? Answer each from the file that records it.
+
+## Retrieve the finished record
+
+1. Open **Documents → Equipment notes** in your file manager. Open `handover.txt`. Its `Accessory` line identifies what came with the laptop.
+2. Open `return.txt` in the same folder. Its `Returned` and `Location` lines tell you the status and where to collect the equipment.
+3. Close the two documents. Open the folder again and find the return record by name. If you are working at a terminal, repeat the read command from lesson 6 to retrieve the same record.
+
+## What the records tell you
+
+```text
+Accessory: charger
+Returned: complete
+Location: front desk
+```
+
+You can now create a text file, keep an original, and retrieve an update in two different ways. In the next course you can look inside a computer and identify the memory and storage you used here.
+
+**If you get a different result.** If you have only the original note, resume at lesson 4 to create the return copy. There is no need to repeat the first three lessons.
+
+[Previous · See how two applications read one file](07-applications-os-and-kernel.md) · [Course contents](index.md) · [Continue with hardware and processors](../../start/computer-to-c/01-parts-of-a-computer.md) · [Choose a programming language](../../index.md#languages-az)
+
+<!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+<!-- markdownlint-disable-next-line MD033 -->
+<span id="there-is-more-than-one-good-route"></span><span id="from-paper-instructions-to-source-code"></span><span id="choose-a-project-small-enough-to-explain"></span><span id="keep-a-record-that-helps-you-return"></span><span id="review-before-moving-on"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span><span id="continue-into-first-programming"></span>
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/08-choose-your-next-project.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # Choose your next learning route
 
 Choose an achievable next step and recognise which knowledge a practical lab expects.
@@ -60,3 +94,4 @@ Sammy Hegab · Umicom Foundation · MIT. Original learning material.
 ## Continue into first programming
 
 [Learning C: For beginners](../learning-c/index.md) follows this foundation with small worked programs. Every new concept is introduced before the OS and Kernel source exercises use it.
+-->

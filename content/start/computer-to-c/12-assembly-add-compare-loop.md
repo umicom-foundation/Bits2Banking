@@ -91,5 +91,5 @@ The expected result is `Over limit`. Change the limit to 9, then assemble and li
 
 Continue with [x86 Assembly](../../lessons/03-native-code/learning-x86-assembly/index.md) for registers, object files, sections and calls. If you are studying RISC-V, use the [RISC-V branch lesson](../../lessons/03-native-code/learning-riscv-assembly/12-read-branches-without-subtraction.md) and compare how it expresses the decision.
 
-[Previous: Read and echo input](11-assembly-input.md) · [Next: Start learning C](13-start-learning-c.md)
+[Previous: Read and echo input](11-assembly-input.md) · [Next: Start learning C](13-start-learning-c.md) · [Course contents](index.md)
 

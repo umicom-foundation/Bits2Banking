@@ -20,11 +20,15 @@ Start at stage 1 if files, programs or commands are unfamiliar. Read at your own
 
 ## 1. Learn what a computer does { #1-open-save-and-find-your-work }
 
+Start with [Meet your computer and open an application](../lessons/00-getting-started/01-learning-at-your-own-pace.md). Follow the eight lessons in [Introduction to Computers](../lessons/00-getting-started/index.md) until you can reopen both the original handover and the return record.
+
+The first stage now points directly to the actual activity. Previous description retained for comparison.
 Read [Introduction to Computers](../lessons/00-getting-started/index.md). Start by looking at what goes into a computer, what it does and what comes out. Then learn to save and find a file and see how a computer stores information.
+
 
 ![Binary place values. The digits 1, 1, 0 and 1 stand for eight, four, zero and one.](../assets/diagrams/binary-13.svg)
 
-Continue with [computer parts, networks and binary](computer-to-c/index.md#computers-networks-and-binary). Then study [processor families and instruction execution](computer-to-c/index.md#processors-and-instructions). Work through the diagrams on paper.
+Continue with [computer parts, networks and binary](computer-to-c/index.md#computers-networks-and-binary). Then study [processor families and instruction execution](computer-to-c/index.md#processors-and-instructions). Follow the lessons in the order shown.
 
 **Ready to continue when** you can find a saved file, convert a small number between bases and explain how a processor fetches an instruction.
 

@@ -98,6 +98,9 @@ for (const [path, original] of changes) {
         const count = existing.get(identity) ?? 0;
         if (count > 0) {
             existing.set(identity, count - 1);
+            // Show the source location of each carried finding so the next author can fix it.
+            // The comparison still treats only newly introduced diagnostics as failures.
+            console.log("Existing: " + JSON.stringify(path) + ":" + error.lineNumber + " " + error.ruleNames[0] + " " + error.ruleDescription);
             remaining++;
         } else {
             console.error(`${JSON.stringify(path)}:${error.lineNumber} ${error.ruleNames[0]} ${error.ruleDescription}`);

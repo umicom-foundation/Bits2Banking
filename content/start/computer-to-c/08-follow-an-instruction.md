@@ -48,7 +48,8 @@ Use an imaginary processor for the table. Each of its instructions takes four by
 3. **Execute.** It does the work. In the first row, the instruction refers to a separate memory address that holds data.
 4. **Continue.** The next instruction in this example starts four bytes later. A branch can choose a different address.
 
-**Your turn.** Start with 12 at `0x0200`. What ends up at `0x0204`? The stored result is 13. Point to the exact instruction that writes it.
+With 12 at `0x0200`, the load copies 12 into the register. Adding 1 changes the register to 13. The store writes 13 to `0x0204`. The value at the original address stays 12.
 
-[Previous: Processor families](07-processor-families.md) · [Next: Read your first Assembly instructions](09-first-assembly-instructions.md)
+
+[Previous: Processor families](07-processor-families.md) · [Next: Read your first Assembly instructions](09-first-assembly-instructions.md) · [Course contents](index.md)
 

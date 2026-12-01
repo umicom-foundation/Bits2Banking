@@ -15,7 +15,11 @@ MIT
 
 # From computers to C
 
-Start with [Introduction to Computers](../../lessons/00-getting-started/index.md) if files, folders and commands are new to you. Then follow these lessons in order. You can do the first eight with paper and a pencil.
+Start with [Introduction to Computers](../../lessons/00-getting-started/index.md) if files, folders and commands are new to you. The first eight lessons cover hardware, networks, numbers and processors. The Assembly setup comes before the programs you can run.
+
+<!-- Earlier exercise retained. The active explanation teaches the operation directly.
+Then follow these lessons in order. You can do the first eight with paper and a pencil.
+-->
 
 ## Computers, networks and binary
 

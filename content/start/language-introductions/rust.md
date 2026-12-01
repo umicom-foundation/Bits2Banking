@@ -17,6 +17,13 @@ MIT
 
 Rust is a systems programming language used for tools, services and software that needs careful control over resources.
 
+## Choose a binding
+
+Inside a Rust function, `let units: i32 = 5;` names a 32-bit signed whole number. `let total = units + 2;` gives 7 its own name. The type of `total` follows from the calculation.
+
+1. [Set up your tools](../../lessons/03-native-code/learning-rust/foundations/01-set-up-rust.md)
+2. [Continue with the language basics](../../lessons/03-native-code/learning-rust/foundations/02-how-a-rust-program-runs.md)
+
 ## How it runs
 
 A Rust compiler checks the source and produces machine code for the target platform. Its checks include rules about which part of a program may use or change a value.

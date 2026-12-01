@@ -17,6 +17,13 @@ MIT
 
 Haskell is a functional language. Many Haskell programs describe what result to obtain by combining functions that transform values.
 
+## Calculate from a named value
+
+At the GHCi prompt, enter `let units = 5`. Enter `units + 2` on the next line. You see 7. The name `units` continues to mean 5 when you use it in another expression.
+
+1. [Set up your tools](../../lessons/02-programming/learning-haskell/foundations/01-set-up-haskell.md)
+2. [Continue with the language basics](../../lessons/02-programming/learning-haskell/foundations/02-how-haskell-programs-are-put-together.md)
+
 ## How it runs
 
 A Haskell compiler can build a program that runs on your computer. The interactive tool GHCi can also evaluate expressions during a learning session.

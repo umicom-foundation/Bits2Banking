@@ -44,5 +44,5 @@ Check the answer with decimal place values. The result is 8 + 1.
 
 If a result has room for four bits, adding `1111` and `0001` leaves `0000` in those four bits and carries 1 beyond them. The full result is `10000`. Some processor instructions record the carry so another instruction can use it.
 
-[Previous: Number systems](04-number-systems.md) · [Next: Store numbers, text and addresses](06-bits-in-memory.md)
+[Previous: Number systems](04-number-systems.md) · [Next: Store numbers, text and addresses](06-bits-in-memory.md) · [Course contents](index.md)
 

@@ -17,6 +17,13 @@ MIT
 
 R is a language and environment for working with data, statistics and graphics. It is used to explore observations, carry out analyses and communicate what a dataset shows.
 
+## Assign a value with an arrow
+
+At the R console, enter `units <- 5`. The arrow assigns 5 to `units`. Enter `units + 2` and the console shows `[1] 7`. The `[1]` labels the first result.
+
+1. [Set up your tools](../../lessons/02-programming/learning-r/foundations/01-set-up-r.md)
+2. [Continue with the language basics](../../lessons/02-programming/learning-r/foundations/02-how-r-works-with-a-table.md)
+
 ## How it runs
 
 An R session evaluates commands as you enter them. You can keep the same commands in a script and run them together to repeat an analysis.

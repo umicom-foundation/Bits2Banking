@@ -307,3 +307,35 @@ def test_syntax_examples_have_distinct_translations_and_real_keyword_targets():
                 assert "version-umicom-c" in languages, source
             for route in routes:
                 assert route.fragment in translation_anchors(directory / route.path), (source, route)
+
+
+def test_c_home_shows_one_introductory_project_after_first_programs():
+    """A merged copy of an old outline must not give learners two starting points."""
+    class CourseOutline(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.headings = []
+            self.heading = None
+
+        def handle_starttag(self, tag, attrs):
+            if tag == "h2":
+                self.heading = []
+
+        def handle_data(self, data):
+            if self.heading is not None:
+                self.heading.append(data)
+
+        def handle_endtag(self, tag):
+            if tag == "h2" and self.heading is not None:
+                self.headings.append(" ".join("".join(self.heading).split()))
+                self.heading = None
+
+    # The parser exposes comments and inert script bodies without parsing their
+    # embedded markup as headings. Check only the sections visible to learners.
+    outline = CourseOutline()
+    outline.feed((COURSES / "learning-c" / "index.html").read_text(encoding="utf-8"))
+    outline.close()
+    assert len(outline.headings) == len(set(outline.headings)), outline.headings
+    expected = ["Before the first exercise", "How to use this course", "First programs", "Practise with a project"]
+    positions = [outline.headings.index(title) for title in expected]
+    assert positions == sorted(positions), outline.headings

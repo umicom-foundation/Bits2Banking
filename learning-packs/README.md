@@ -204,7 +204,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning Algorithms | `learning-packs/learning-algorithms.json` | 9 |
 | Android Development | `learning-packs/learning-android.json` | 18 |
 | Learning Bootstrap | `learning-packs/learning-bootstrap.json` | 2 |
-| Learning C | `learning-packs/learning-c.json` | 36 |
+| Learning C | `learning-packs/learning-c.json` | 41 |
 | Learning CMake | `learning-packs/learning-cmake.json` | 12 |
 | Learning CakePHP | `learning-packs/learning-cakephp.json` | 2 |
 | Build an Umicom-style framework from scratch in Java | `learning-packs/building-umicom-framework-in-java.json` | 2 |
@@ -252,7 +252,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Safer C Programming | `learning-packs/safer-c-programming.json` | 43 |
 | Learning Umicom Framework | `learning-packs/umicom-development.json` | 208 |
 | Learning Umicom Framework — Markdown manuscripts | `learning-packs/umicom-development-manuscripts.json` | 208 |
-| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 158 |
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 159 |
 | Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 76 |
 | Learning Build Systems | `learning-packs/learning-build-systems.json` | 35 |
 | Multikernel systems and workload isolation | `learning-packs/multikernel-systems.json` | 11 |
@@ -265,7 +265,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning FreeBASIC | `learning-packs/learning-freebasic.json` | 48 |
 | Native languages through C and assembly | `learning-packs/native-language-interoperability.json` | 12 |
 | Preparing Data for LLM Training | `learning-packs/preparing-llm-training-data.json` | 34 |
-| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 158 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 159 |
 | Accessible Statement Review | `learning-packs/accessible-statement-review.json` | 2 |
 | AngularJS and Legacy Statement Screens | `learning-packs/angularjs-legacy-statements.json` | 3 |
 | Banking Technology Foundations | `learning-packs/banking-technology-foundations.json` | 5 |
@@ -779,4 +779,13 @@ The Practice by course collection reports the number of exercises. Open its guid
 
 <!-- Earlier count retained after adding the guest guide lesson.
 | Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 75 |
+-->
+
+<!-- Previous published catalogue rows retained for comparison. The current reading list count comes from the Kernel course descriptor.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 158 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 158 |
+-->
+
+<!-- The earlier C catalogue count predates the five equipment lessons.
+| Learning C | `learning-packs/learning-c.json` | 36 |
 -->

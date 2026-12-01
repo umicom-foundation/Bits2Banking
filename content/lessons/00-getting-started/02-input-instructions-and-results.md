@@ -1,3 +1,41 @@
+---
+hide:
+  - footer
+---
+
+# Edit a line and add the charger
+
+Introduction to Computers · Lesson 2 of 8
+
+The laptop has a charger. Add it to the note, then correct an imprecise description. Use the document you left open in lesson 1.
+
+## Edit the note
+
+1. Click just after `laptop` and press **Enter**. Type `Accessory: cable`. The keys you press are input. The letters the editor draws are output.
+2. With the cursor just after `cable`, press **Backspace** five times (the backward delete key on a Mac). The word disappears one letter at a time. Leave the space after the colon.
+3. Type `charger`. The editor inserts the new letters at the cursor. This changes the document on screen.
+
+## What you should see
+
+```text
+Equipment handover
+Item: laptop
+Accessory: charger
+```
+
+The third line now says exactly which accessory goes with the laptop. You have changed an existing entry without retyping the whole note.
+
+**If you get a different result.** If you remove too much, choose **Edit → Undo** to reverse the last change. Put the cursor where the correction belongs and finish the line.
+
+[Previous · Open a text editor](01-learning-at-your-own-pace.md) · [Course contents](index.md) · [Next · Save and reopen a file](03-files-folders-and-saving.md)
+
+<!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+<!-- markdownlint-disable-next-line MD033 -->
+<span id="information-travels-through-a-task"></span><span id="the-parts-you-can-touch"></span><span id="a-worked-example-a-greeting"></span><span id="useful-limits-of-the-model"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/02-input-instructions-and-results.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # What does a computer do?
 
 Separate information going in, instructions being followed, and a result coming out.
@@ -52,3 +90,4 @@ Continue when you can describe the input, rule and output of one everyday exampl
 **Next:** [Keep something you can find again](03-files-folders-and-saving.md).
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
+-->

@@ -1,0 +1,38 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/equipment-desk/05-repeat.html
+
+PURPOSE:
+Add returns as they arrive in the introductory equipment desk course.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Add returns as they arrive | Bits2Banking</title><link rel="stylesheet" href="../../../../courses/assets/umicom-learning.css"><link rel="icon" href="../../../../assets/branding/umicom-icon.svg" type="image/svg+xml"><link rel="alternate icon" href="../../../../assets/branding/umicom.ico" type="image/x-icon"></head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom"> C basics</a></div></header>
+<main class="simple-page" id="main"><article><h1>Add returns as they arrive</h1>
+<p>C basics · Lesson 5 of 5</p>
+<p>Five laptops went out together. Two came back in the morning and one in the afternoon. Store the two delivery counts and let a loop add them.</p>
+<h2>Record the deliveries</h2>
+<p>In <code>loans.c</code>, keep <code>int loaned = 5;</code>. Replace the single declaration of <code>returned</code> with these lines. Keep the existing subtraction, output and decision underneath them.</p>
+<pre><code>/* Each entry records how many laptops came back in one delivery. */
+int deliveries[] = {2, 1};
+int returned = 0;
+
+/* Add each delivery before calculating how many laptops are still out. */
+for (int i = 0; i &lt; 2; i++) {
+    returned += deliveries[i];
+}</code></pre>
+<p>An <strong>array</strong> stores several values under one name. Its first position is numbered 0. Here, <code>deliveries[0]</code> is 2 and <code>deliveries[1]</code> is 1. The loop starts with <code>i</code> equal to 0. It repeats while <code>i &lt; 2</code>. After each pass, <code>i++</code> advances to the next position. The expression <code>returned += deliveries[i]</code> adds the current delivery to the total.</p>
+<table><thead><tr><th scope="col">Delivery</th><th scope="col">Before adding</th><th scope="col">Added</th><th scope="col">After adding</th></tr></thead><tbody><tr><td>Morning</td><td>0</td><td>2</td><td>2</td></tr><tr><td>Afternoon</td><td>2</td><td>1</td><td>3</td></tr></tbody></table>
+<h2>Get the desk report</h2>
+<p>Save, compile with <code>gcc -Wall -Wextra loans.c -o loans</code>, and run <code>./loans</code>. Five went out and three came back:</p>
+<pre><code>Outstanding: 2
+Items still on loan</code></pre>
+<p>Change the afternoon delivery from 1 to 3. Leave the number of entries at two. Save, compile and run again. This time the report shows <code>Outstanding: 0</code> and <code>Return complete</code>.</p>
+<nav aria-label="Lesson navigation"><p><a rel="prev" href="04-decide.html">Previous · Report whether the return is complete</a> · <a href="index.html">Course contents</a> · <a href="../../index.html">Continue with Learning C</a></p></nav>
+</article></main><footer><div class="container">Sammy Hegab · Umicom Foundation · MIT</div></footer></body></html>

@@ -1,3 +1,58 @@
+---
+hide:
+  - footer
+---
+
+# Read the saved note from a terminal
+
+Introduction to Computers · Lesson 6 of 8
+
+You have been opening the note by double-clicking. Now read the same saved file by typing a command. A terminal is the window where you type. A shell such as PowerShell or Bash reads what you type.
+
+## Read the file from a terminal
+
+1. Open the `Equipment notes` folder in your file manager. On Windows, click the address bar in File Explorer, type `powershell` and press **Enter**. On Ubuntu, right-click inside the folder and choose **Open in Terminal**. On a Mac, select the folder in Finder and choose **Services → New Terminal at Folder** from its context menu if available.
+2. Type the first command for your system below and press **Enter**. It prints the folder in which the shell is working. The final part should be `Equipment notes` (or your own practice folder name).
+3. Type the second command to list the files. When you see `return.txt`, enter the third command. It displays the file’s contents. Type only the commands, without any prompt characters.
+
+### Windows PowerShell
+
+```powershell
+Get-Location
+Get-ChildItem -Name
+Get-Content -LiteralPath 'return.txt'
+```
+
+### Ubuntu or macOS
+
+```sh
+pwd
+ls
+cat 'return.txt'
+```
+
+## What you should see
+
+```text
+Equipment handover
+Item: laptop
+Accessory: charger
+Returned: complete
+```
+
+The last line printed by the third command matches the saved return note. These commands read the current folder and file.
+
+**If you get a different result.** If the shell cannot find return.txt, use the second command to see the names in this folder. Check the spelling and the folder printed by the first command. On a Mac with no folder service, open Terminal, type `cd ` with a trailing space, drag the practice folder into the window, then press Return.
+
+[Previous · Apply a decision](05-instructions-and-checking.md) · [Course contents](index.md) · [Next · See how two applications read one file](07-applications-os-and-kernel.md)
+
+<!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+<!-- markdownlint-disable-next-line MD033 -->
+<span id="another-way-to-give-an-instruction"></span><span id="read-the-parts-separately"></span><span id="an-optional-read-only-practice"></span><span id="commands-have-consequences"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/06-commands-without-mystery.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # Read a command before running it
 
 Recognise a command name, an argument, a prompt and a working folder.
@@ -52,3 +107,4 @@ Continue when you can separate the prompt from the command and explain what a wo
 **Next:** [How applications, an OS and a kernel fit together](07-applications-os-and-kernel.md).
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
+-->

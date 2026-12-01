@@ -1,3 +1,46 @@
+
+# Introduction to Computers and Applications
+
+Introduction to Computers · Lesson 1 of 8
+
+A computer accepts input, follows instructions and produces output. When you press a key, the keyboard supplies input. A program tells the processor how to handle it, and the screen displays the result.
+
+| Part | What it does |
+| --- | --- |
+| Processor (CPU) | Carries out the instructions in a program. |
+| Working memory (RAM) | Holds the program and the text you are editing while they are in use. |
+| Storage | Keeps a saved file so you can open it again later. |
+| Operating system | Software that manages these resources and lets you open applications. Windows, Ubuntu and macOS are examples. |
+
+An application is a program for a particular job. A text editor lets you enter and change words. Open one now and use its blank window to start an equipment handover note.
+
+
+## Open a text editor
+
+1. On Windows, open **Start**, type **Notepad**, then select **Notepad**. On Ubuntu, open **Show Apps** and search for **Text Editor**. On a Mac, open **TextEdit**, choose **File → New**, then choose **Format → Make Plain Text** if that command is available.
+2. Choose **File → New** if a blank document is not already open. Click once inside the writing area. The blinking line is the **cursor**. It marks where the next character will appear.
+3. Type `Equipment handover`. Press **Enter** (called **Return** on a Mac) to start a new line. Type `Item: laptop`. Leave the document open for the next lesson.
+
+## What you should see
+
+```text
+Equipment handover
+Item: laptop
+```
+
+You should see two lines. The editor window holds your draft. You have yet to give the document a filename.
+
+**If you get a different result.** If the words appear in a search box, select the editor from the search results, click its blank writing area and type there.
+
+[Course contents](index.md) · [Next · Edit the note](02-input-instructions-and-results.md)
+
+<!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+<!-- markdownlint-disable-next-line MD033 -->
+<span id="what-this-course-asks-of-you"></span><span id="how-to-use-a-page"></span><span id="a-small-learning-record"></span><span id="choose-a-comfortable-way-to-learn"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/01-learning-at-your-own-pace.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # Start with curiosity, not experience
 
 Find your way through a lesson and explain one thing you have learned.
@@ -46,11 +89,14 @@ If you return to an earlier lesson, have you failed to make progress?
 You are ready to continue when you can find the course contents and name one question you want to investigate.
 
 [Course contents](index.md) · [Words explained](../../courses/learning-computer-architecture/glossary.html) · [Connected learning routes](../../start/systems-learning.md)
-
+-->
 <!-- The linked title already ends with a question mark. The active navigation uses that punctuation.
 **Next:** [What does a computer do?](02-input-instructions-and-results.md).
 -->
+<!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
+
 
 **Next:** [What does a computer do?](02-input-instructions-and-results.md)
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
+-->

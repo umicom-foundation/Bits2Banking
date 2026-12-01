@@ -15,6 +15,8 @@ MIT
 
 # 2. Ports, USB and networks
 
+Lesson 2 of 14
+
 A **physical port** is a socket on a device. A cable has a connector that fits a socket. Look at the outside of a computer or at the picture in its guide. You can do this lesson without opening the computer or unplugging anything.
 
 | What you see | What it can carry |
@@ -37,11 +39,7 @@ A **network** lets devices exchange data. On a local network, a switch can pass 
 
 An **IP address** helps deliver data to a network destination. Some protocols also use a numbered **network port** to identify a service on a device. That number is separate from the USB or Ethernet sockets on the case.
 
-## Draw a path
 
-1. Draw a computer and a home router. Connect them with a line marked Ethernet or Wi-Fi.
-2. Add a second device on the same network. Draw the route a message could take.
-3. Point to the physical connector if you drew a cable. Circle the devices where a message could be sent or received.
 
-[Previous: Computer parts](01-parts-of-a-computer.md) · [Next: Follow data through the network layers](03-network-layers.md)
+[Previous: Computer parts](01-parts-of-a-computer.md) · [Next: Follow data through the network layers](03-network-layers.md) · [Course contents](index.md)
 

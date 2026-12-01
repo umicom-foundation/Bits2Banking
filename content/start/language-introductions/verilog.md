@@ -17,6 +17,13 @@ MIT
 
 Verilog is a hardware description language. It describes circuits and how their signals relate to each other. A **signal** represents information carried through a circuit.
 
+## Describe a signal
+
+Inside a Verilog module, `wire ready;` declares a one-bit connection. `assign ready = enable;` makes `ready` follow the value of another declared signal called `enable`. The relationship stays active as the input changes.
+
+1. [Set up your tools](../../lessons/03-native-code/learning-verilog/01-set-up-verilog.md)
+2. [Continue with the language basics](../../lessons/03-native-code/learning-verilog/02-read-signals-and-buses.md)
+
 ## How it runs
 
 A **simulator** lets you observe the design's behaviour before building hardware. With designs written for **synthesis**, another tool can turn the description into a circuit suitable for a target device.

@@ -1,3 +1,41 @@
+---
+hide:
+  - footer
+---
+
+# Record a return using a decision
+
+Introduction to Computers · Lesson 5 of 8
+
+A laptop and its charger can come back separately. Use one rule for deciding when the return is complete. Work in `return.txt` and keep the original handover as your record of what was supplied.
+
+## Apply a decision
+
+1. Read the two equipment lines in `handover.txt`. They tell you what to look for: one laptop and one charger.
+2. Suppose the laptop has come back but the charger is still out. Apply the rule shown below. In `return.txt`, change `Returned: pending` to `Returned: waiting for charger` and save.
+3. Now suppose the charger arrives. Both items are present. Change that same line to `Returned: complete` and save again.
+
+## The rule in plain language
+
+```text
+Look for the laptop and the charger.
+If both are present, record a complete return.
+Otherwise, record what is missing.
+```
+
+The last line in return.txt now reads “Returned: complete”. You used a condition (both items are present) to choose what to write. Writing the rule in everyday words before writing code is called pseudocode.
+
+**If you get a different result.** If the rule seems to give the same answer both times, check the word “both”. A returned laptop alone leaves one item outstanding.
+
+[Previous · Keep two versions](04-memory-storage-and-information.md) · [Course contents](index.md) · [Next · Read the file from a terminal](06-commands-without-mystery.md)
+
+<!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+<!-- markdownlint-disable-next-line MD033 -->
+<span id="order-changes-the-result"></span><span id="a-choice-is-a-question-with-consequences"></span><span id="repetition-needs-a-stopping-point"></span><span id="a-test-compares-expectation-with-observation"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/05-instructions-and-checking.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # Give instructions and check what happens
 
 Use order, a choice and repetition to describe a task, then test an expectation.
@@ -52,3 +90,4 @@ Continue when you can state an expected result before trying a task and describe
 **Next:** [Read a command before running it](06-commands-without-mystery.md).
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
+-->

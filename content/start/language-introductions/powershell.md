@@ -17,6 +17,13 @@ MIT
 
 PowerShell is a shell and scripting language for automating work on a computer. You can use it to find files, inspect system information and repeat administrative tasks.
 
+## Store a number at the prompt
+
+Enter `$units = 5` in PowerShell. That assignment stores a number. Enter `$units + 2` and the shell displays 7. Enter `$units` on its own and you see the stored value, 5.
+
+1. [Set up your tools](../../lessons/02-programming/learning-powershell/foundations/01-set-up-powershell-on-your-computer.md)
+2. [Continue with the language basics](../../lessons/02-programming/learning-powershell/foundations/02-how-powershell-runs-a-command.md)
+
 ## How it runs
 
 The PowerShell runtime reads commands and scripts. It can call built-in commands or start other programs installed on the computer.

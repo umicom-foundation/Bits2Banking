@@ -17,6 +17,13 @@ MIT
 
 Java is a general-purpose language used in services, desktop applications and other systems. Its programs are commonly organised around classes and objects.
 
+## A type tells Java what a value can hold
+
+Inside a method, `int units = 5;` creates a whole-number variable. The statement `units = units + 2;` uses the old count to calculate 7 and assigns the result to `units`.
+
+1. [Set up your tools](../../lessons/03-native-code/learning-java/foundations/01-set-up-java.md)
+2. [Continue with the language basics](../../lessons/03-native-code/learning-java/foundations/02-how-java-programs-work.md)
+
 ## How it runs
 
 A Java compiler usually produces **bytecode**. The Java virtual machine loads and runs that bytecode. The development tools supply the compiler and the runtime supplies what the program needs to run.

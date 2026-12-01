@@ -17,6 +17,13 @@ MIT
 
 Go is a general-purpose language used in services, command-line tools and network software. Its source is organised into packages that other parts of a program can use.
 
+## A short declaration gives a value a name
+
+Inside a Go function, `units := 5` creates an integer variable. The statement `units += 2` updates it to 7. Once the name exists, `=` assigns a new value to it.
+
+1. [Set up your tools](../../lessons/02-programming/learning-go/foundations/01-set-up-go.md)
+2. [Continue with the language basics](../../lessons/02-programming/learning-go/foundations/02-how-go-commands-work.md)
+
 ## How it runs
 
 The Go toolchain compiles source for the target platform. A Go application may use a runtime to manage memory and schedule work while it runs.

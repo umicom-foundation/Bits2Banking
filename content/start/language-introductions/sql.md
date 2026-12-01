@@ -17,6 +17,13 @@ MIT
 
 SQL is a language for working with relational databases. A database stores information in tables. Each table has rows for records and columns for the information kept about them.
 
+## Ask for one calculated result
+
+`SELECT 5 - 2 AS outstanding;` returns one row with a column called `outstanding` and the value 3. `SELECT` asks for a result. `AS` supplies the column label. This expression works in SQLite without creating a table.
+
+1. [Set up your tools](../../lessons/04-web/learning-sql/foundations/01-set-up-sqlite.md)
+2. [Continue with the language basics](../../lessons/04-web/learning-sql/foundations/02-how-a-database-answers-a-query.md)
+
 ## How it runs
 
 A **database engine** reads a SQL statement and plans how to carry it out. Its result may be a set of rows or a change to the stored data, depending on what the statement asks for.

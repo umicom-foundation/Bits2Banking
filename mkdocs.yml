@@ -134,6 +134,7 @@ nav:
           - "Decimal, binary and hexadecimal": start/computer-to-c/04-number-systems.md
           - "Add two binary numbers": start/computer-to-c/05-add-binary.md
           - "Store numbers, text and addresses": start/computer-to-c/06-bits-in-memory.md
+          - "Practice · Inspect a saved text file": start/computer-to-c/inspect-a-text-file-byte-by-byte.md
           - "Processor families and microcontrollers": start/computer-to-c/07-processor-families.md
           - "Follow one instruction through the processor": start/computer-to-c/08-follow-an-instruction.md
           - "Read your first Assembly instructions": start/computer-to-c/09-first-assembly-instructions.md
@@ -338,14 +339,30 @@ nav:
               - "Choose a journey limit": lessons/03-native-code/learning-riscv-assembly/choose-a-journey-limit.md
       - "Introduction to Computers":
           - Overview: lessons/00-getting-started/index.md
-          - "Start with curiosity, not experience": lessons/00-getting-started/01-learning-at-your-own-pace.md
-          - "What does a computer do?": lessons/00-getting-started/02-input-instructions-and-results.md
-          - "Keep something you can find again": lessons/00-getting-started/03-files-folders-and-saving.md
-          - "What the computer keeps while it works": lessons/00-getting-started/04-memory-storage-and-information.md
-          - "Give instructions and check what happens": lessons/00-getting-started/05-instructions-and-checking.md
-          - "Read a command before running it": lessons/00-getting-started/06-commands-without-mystery.md
-          - "How applications, an OS and a kernel fit together": lessons/00-getting-started/07-applications-os-and-kernel.md
-          - "Choose your next learning route": lessons/00-getting-started/08-choose-your-next-project.md
+          # Former menu label retained so existing course references can be recognised.
+          # - "Start with curiosity, not experience": lessons/00-getting-started/01-learning-at-your-own-pace.md
+          - "Open a text editor and start a handover note": lessons/00-getting-started/01-learning-at-your-own-pace.md
+          # Former menu label retained so existing course references can be recognised.
+          # - "What does a computer do?": lessons/00-getting-started/02-input-instructions-and-results.md
+          - "Edit a line and add the charger": lessons/00-getting-started/02-input-instructions-and-results.md
+          # Former menu label retained so existing course references can be recognised.
+          # - "Keep something you can find again": lessons/00-getting-started/03-files-folders-and-saving.md
+          - "Save the note and find it again": lessons/00-getting-started/03-files-folders-and-saving.md
+          # Former menu label retained so existing course references can be recognised.
+          # - "What the computer keeps while it works": lessons/00-getting-started/04-memory-storage-and-information.md
+          - "Keep an original and edit a copy": lessons/00-getting-started/04-memory-storage-and-information.md
+          # Former menu label retained so existing course references can be recognised.
+          # - "Give instructions and check what happens": lessons/00-getting-started/05-instructions-and-checking.md
+          - "Record a return using a decision": lessons/00-getting-started/05-instructions-and-checking.md
+          # Former menu label retained so existing course references can be recognised.
+          # - "Read a command before running it": lessons/00-getting-started/06-commands-without-mystery.md
+          - "Read the saved note from a terminal": lessons/00-getting-started/06-commands-without-mystery.md
+          # Former menu label retained so existing course references can be recognised.
+          # - "How applications, an OS and a kernel fit together": lessons/00-getting-started/07-applications-os-and-kernel.md
+          - "Follow a file request through the operating system": lessons/00-getting-started/07-applications-os-and-kernel.md
+          # Former menu label retained so existing course references can be recognised.
+          # - "Choose your next learning route": lessons/00-getting-started/08-choose-your-next-project.md
+          - "Retrieve the finished handover and carry it forward": lessons/00-getting-started/08-choose-your-next-project.md
       - "Connected learning paths": start/systems-learning.md
       - Learning roadmap: roadmap.md
   - Step-by-step guides:
@@ -609,6 +626,13 @@ nav:
                   - "Check the posted total": lessons/02-programming/first-csharp-statements/04-check-the-total.md
           - "Learning C":
               - Overview: lessons/learning-c/index.md
+              - "C basics · Equipment loans":
+                  - "Course contents": lessons/learning-c/equipment-desk/index.md
+                  - "Set up an editor and a C compiler": lessons/learning-c/equipment-desk/01-set-up.md
+                  - "Give a quantity a name": lessons/learning-c/equipment-desk/02-values.md
+                  - "Build the equipment count": lessons/learning-c/equipment-desk/03-build.md
+                  - "Report whether the return is complete": lessons/learning-c/equipment-desk/04-decide.md
+                  - "Add returns as they arrive": lessons/learning-c/equipment-desk/05-repeat.md
               - "Before the first program":
                   - "Set up the C tools": lessons/learning-c/foundations/01-set-up-the-c-tools.md
                   - "How a C program fits together": lessons/learning-c/foundations/02-understand-c-building-blocks.md
@@ -3948,6 +3972,7 @@ nav:
               - Trace an x64 interrupt route: lessons/06-umicom/umicom-kernel-from-scratch/155-trace-an-x64-interrupt-route.md
               - Check the x64 ACPI tables before boot: lessons/06-umicom/umicom-kernel-from-scratch/156-check-the-x64-acpi-tables-before-boot.md
               - Keep ACPI tables through a page switch: lessons/06-umicom/umicom-kernel-from-scratch/157-keep-acpi-tables-through-a-page-switch.md
+              - Match an interrupt to its handler: lessons/06-umicom/umicom-kernel-from-scratch/158-match-an-interrupt-to-its-handler.md
       - Faith and service:
           - "Volume 1 — Islam: Blueprint for Life":
               - Overview: v001_islam_blueprint_for_life/index.md

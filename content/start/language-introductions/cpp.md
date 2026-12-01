@@ -17,6 +17,13 @@ MIT
 
 C++ is a general-purpose language used in applications, games, development tools and systems software. It provides facilities for working close to the machine and for organising large programs.
 
+## Name a whole-number value
+
+In `int units{5};`, the type `int` means a whole number. The name `units` identifies it, the braces supply its starting value, and the semicolon ends the declaration. Adding `units += 2;` changes the count to 7.
+
+1. [Set up your tools](../../lessons/03-native-code/learning-cpp/foundations/01-set-up-cpp.md)
+2. [Continue with the language basics](../../lessons/03-native-code/learning-cpp/foundations/02-how-cpp-programs-work.md)
+
 ## How it runs
 
 A compiler translates C++ source. A linker combines the compiled parts and libraries into an executable or library. The program runs on the target platform.

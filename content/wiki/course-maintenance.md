@@ -44,4 +44,23 @@ Use the shortest lesson that lets someone do the work and check the result. An e
 
 Use [Study Bits2Banking on any device](../start/study-on-any-device.md) for the reader’s route and [the native education tools guide](../umicom/native-education-tools.md) to prepare or serve the reviewed site.
 
+## Follow a lesson from the website into an offline pack
+
+Suppose you added a fifth lesson to a course. The lesson opens from a direct link, but a learner browsing by subject still sees four. Start with the course and follow the same path as the learner.
+
+1. Open the course’s `course.json` under `content/courses`. Read the lesson titles in order. Find your new lesson after the one that teaches its prerequisites. Open its HTML page and its linked Markdown edition.
+2. Open the course home, then the subject shelf under `content/courses/subject-lessons`. Follow the fifth link from both places. Each should open the same lesson. Follow **Previous** back to lesson four and **Next** forwards again.
+3. Open the course manifest in `learning-packs`. Find both editions by their `path`. A SHA-256 digest is an identifier calculated from the exact file bytes. If the text changes, the stored digest must change too. In PowerShell, type `Get-FileHash -Algorithm SHA256` followed by the quoted path to your lesson. Compare the digits with its `sha256` entry. Uppercase and lowercase letters represent the same digits.
+4. Open `learning-packs/index.html` and `learning-packs/README.md`. For this example, both catalogues should show five lessons. Two editions of one lesson still count as one lesson.
+5. For the combined Framework and Finance collection, also open `content/courses/framework-and-finance/collection.json`. Each lesson linked inside that collection must either be included there or have a declared companion. Follow the public offline setup guide before moving the pack to a second computer.
+
+## Read a failed GitHub check
+
+1. Open **Actions** in the Bits2Banking repository. Choose the run attached to the commit you are investigating. A commit is a saved revision with its own identifier.
+2. Select the job with a red mark, then expand its first failed step. Read the test name, source path and expected result. The job named **typos** runs both spelling and automated tests. Each step has its own result.
+3. If several jobs report the same missing lesson, fix the shared course files once. A skipped deployment means the publication job did not run. Check its build first.
+4. After publishing the correction, open the run for the new commit. Check the course tests, site build and deployment individually. Finally, open the lesson from the published course home.
+
+[Find the offline setup guide](../start/study-on-any-device.md)
+
 [Student help](../community/student-help/index.md) · [Contributor wiki](index.md)

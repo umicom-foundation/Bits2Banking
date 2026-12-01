@@ -72,5 +72,5 @@ Hello, world!
 
 If NASM or the linker is unavailable, trace the four registers in the table. If the assembler cannot find the file, check the current folder and the name you saved.
 
-[Previous: First Assembly instructions](09-first-assembly-instructions.md) · [Next: Read and echo input](11-assembly-input.md)
+[Previous: First Assembly instructions](09-first-assembly-instructions.md) · [Next: Read and echo input](11-assembly-input.md) · [Course contents](index.md)
 

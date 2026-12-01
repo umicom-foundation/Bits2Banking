@@ -17,6 +17,13 @@ MIT
 
 TypeScript builds on JavaScript by letting programmers describe the types of values a program expects. A type can describe something as a piece of text, a number or a record with named fields.
 
+## Describe the type of a value
+
+`let units: number = 5;` declares a number. `units = units + 2;` changes it to 7. The `number` annotation lets TypeScript check that later assignments supply an appropriate value.
+
+1. [Set up your tools](../../lessons/04-web/learning-typescript/foundations/01-set-up-typescript.md)
+2. [Continue with the language basics](../../lessons/04-web/learning-typescript/foundations/02-how-typescript-runs.md)
+
 ## How it runs
 
 The TypeScript toolchain checks types and can produce JavaScript. A browser or another JavaScript runtime then runs that JavaScript.

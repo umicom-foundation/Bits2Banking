@@ -9,22 +9,11 @@ Learn how computers work and how to write your own programs. The first lessons c
 
 ## Begin learning
 
-1. [Introduction to Computers](lessons/00-getting-started/index.md). Start with files, folders, input and output.
-2. [From computers to C](start/computer-to-c/index.md). Work through computer parts, networking, binary and processors. Then follow the Assembly and C lessons.
-3. [Choose a course or project](start/learning-sequence.md#9-choose-a-specialist-route) when you are ready to go further.
+1. [Introduction to Computers](lessons/00-getting-started/index.md). Learn what a computer does, how its parts work together and how to save and find a file.
+2. [From computers to C](start/computer-to-c/index.md). Continue through hardware, networks, binary and processors, then Assembly and C.
+3. [Choose a language](#languages-az) to begin its lessons, or [browse the courses by subject](courses/subject-directory.html).
+4. [Choose a course or project](start/learning-sequence.md#9-choose-a-specialist-route) when you are ready to go further.
 
-<!-- The earlier list led from computer basics to a choice of language. The main route now gives learners an ordered path through hardware, binary, Assembly and C.
-1. [Introduction to Computers](lessons/00-getting-started/index.md). Learn what a computer does, then save and find a file.
-2. [Choose a language and read the introduction](start/language-introductions/index.md).
-3. [Set up your editor and terminal](start/learning-sequence.md#2-read-and-write-a-small-program). Make a practice folder and check that your tools open.
-4. [Try your first programming exercise](start/learning-sequence.md#try-your-first-programming-exercise). Work out the steps on paper, then choose a setup guide for your first program.
--->
-
-<!-- The earlier sequence is retained for review. The introduction now comes before language setup.
-1. [Introduction to Computers](lessons/00-getting-started/index.md). Learn what a computer does, then save and find a file.
-2. [Set up your editor and terminal](start/learning-sequence.md#2-read-and-write-a-small-program). Make a practice folder and check that your tools open.
-3. [Try your first programming exercise](start/learning-sequence.md#try-your-first-programming-exercise). Work out the steps on paper, then choose a setup guide for your first program.
--->
 
 [Follow the full learning sequence](start/learning-sequence.md) · [Browse courses by subject](courses/subject-directory.html) · [Try a short project](courses/first-projects.html)
 
@@ -60,7 +49,7 @@ Learn how computers work and how to write your own programs. The first lessons c
 <!-- markdownlint-disable-next-line MD033 -->
 <div class="grid cards home-language-cards" markdown>
 
-- [![](assets/course-icons/riscv.svg){ width="32" height="32" } **Assembly** Read the instructions a processor executes.](start/language-introductions/assembly.md){ .home-language-link }
+- [![](assets/course-icons/riscv.svg){ width="32" height="32" } **Assembly** Learn how processors move values and perform calculations.](start/language-introductions/assembly.md){ .home-language-link }
 
 - [![](assets/course-icons/gnubash.svg){ width="32" height="32" } **Bash scripting** Use shell commands to work with files and repeat tasks.](start/language-introductions/bash.md){ .home-language-link }
 
@@ -108,7 +97,7 @@ Learn how computers work and how to write your own programs. The first lessons c
 
 - [![](assets/course-icons/typescript.svg){ width="32" height="32" } **TypeScript** Learn how types help check JavaScript code.](start/language-introductions/typescript.md){ .home-language-link }
 
-- [![](assets/branding/umicom-icon.svg){ width="32" height="32" } **Umicom C** Learn what a .uc file is and how to read one.](start/language-introductions/umicom-c.md){ .home-language-link }
+- [![](assets/branding/umicom-icon.svg){ width="32" height="32" } **Umicom C** Set up the tools and display your first line.](start/language-introductions/umicom-c.md){ .home-language-link }
 
 - [![](assets/course-icons/topic-chip.svg){ width="32" height="32" } **Verilog** Describe the signals and logic in digital hardware.](start/language-introductions/verilog.md){ .home-language-link }
 

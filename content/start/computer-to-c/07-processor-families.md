@@ -26,11 +26,6 @@ An **instruction set architecture** defines the instructions a processor underst
 
 A microcontroller can use an instruction set such as RISC-V. The instruction set describes how software speaks to the processor. The word *microcontroller* describes what is integrated into the chip and the sort of work it normally performs.
 
-## Choose the right example
 
-1. Identify the architecture stated in the lesson. An x86-64 instruction and a RISC-V instruction have different machine encodings.
-2. Check the operating system or practice environment. The program may need services for input and output, and each environment defines how to ask for them.
-3. Follow the track that matches the worked example. You can compare the architectures later by asking which registers, instructions and memory locations the program uses.
-
-[Previous: Bits in memory](06-bits-in-memory.md) · [Next: Follow one instruction](08-follow-an-instruction.md)
+[Previous: Bits in memory](06-bits-in-memory.md) · [Next: Follow one instruction](08-follow-an-instruction.md) · [Course contents](index.md)
 

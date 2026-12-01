@@ -17,6 +17,13 @@ MIT
 
 Assembly gives names to instructions a processor can carry out. It is used in low-level work such as starting a computer, calling hardware services and inspecting what a compiler produced.
 
+## Registers hold working values
+
+On x86-64, `mov eax, 5` puts the number 5 into a processor register named `eax`. A register is a small storage location in the processor. This instruction changes the register without printing anything.
+
+1. [Set up your tools](../computer-to-c/assembly-foundations/01-set-up-the-assembly-tools.md)
+2. [Continue with the language basics](../computer-to-c/assembly-foundations/02-read-registers-memory-and-branches.md)
+
 ## How it runs
 
 An **assembler** turns Assembly instructions into machine code. The processor executes that machine code. Each processor family, or **architecture**, defines its own instructions and the names of its registers.

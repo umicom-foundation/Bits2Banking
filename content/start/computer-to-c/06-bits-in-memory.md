@@ -40,7 +40,12 @@ The `0x` prefix marks a hexadecimal number. `0x1000` is the address in this exam
 
 A **machine word** is a group of bits treated as a unit in a particular architecture or convention. Check what the course means by the word and how wide it is. An x86 manual, for example, uses *word* for 16 bits even when discussing a 64-bit processor.
 
+The letter é occupies two consecutive bytes in UTF-8. Put `C3` at address `0x2000`. Move forward by one byte and put `A9` at `0x2001`. The addresses differ by one even though the editor displays only one letter.
+
+To see a real example, [inspect the bytes of your equipment note](inspect-a-text-file-byte-by-byte.md). That short guide shows the same word in the editor and in a hexadecimal view.
+
+<!-- The earlier prompt is retained for review. The worked explanation shows how to reach the result.
 **Your turn.** Put the UTF-8 bytes `C3 A9` in a diagram that begins at address `0x2000`. The second byte goes at `0x2001`.
 
-[Previous: Binary addition](05-add-binary.md) · [Next: Processor families and microcontrollers](07-processor-families.md)
+[Previous: Binary addition](05-add-binary.md) · [Next: Processor families and microcontrollers](07-processor-families.md) · [Course contents](index.md)
 

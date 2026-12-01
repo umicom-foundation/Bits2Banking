@@ -17,6 +17,13 @@ MIT
 
 PHP is a scripting language often used on web servers. Its programs can receive a request, read information and prepare the response that a browser displays.
 
+## A dollar sign starts a variable name
+
+In PHP, `$units = 5;` stores the number 5. Then `echo $units + 2;` displays 7. The dollar sign is part of the variable name wherever you use it.
+
+1. [Set up your tools](../../lessons/04-web/learning-php/foundations/01-set-up-php.md)
+2. [Continue with the language basics](../../lessons/04-web/learning-php/foundations/02-how-php-programs-work.md)
+
 ## How it runs
 
 A PHP runtime executes scripts. A server can call that runtime when a request arrives. The same language can also be used from a terminal for scripts that work on local information.

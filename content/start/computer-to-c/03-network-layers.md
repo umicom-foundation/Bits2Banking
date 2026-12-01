@@ -35,7 +35,7 @@ The **OSI model** groups these jobs into seven layers. It is a way to talk about
 2. The network software prepares data for the destination. A router can use the destination IP address to decide where to send it next.
 3. A network interface sends bits over the local link. The receiving side reads the signals and passes the information back up towards its application.
 
-**Check your answer.** A cable was disconnected. Which layer would you check first? Start with the physical layer. The cable has to carry signals before the other layers can do their work.
 
-[Previous: Ports, USB and networks](02-ports-and-networks.md) · [Next: Decimal, binary and hexadecimal](04-number-systems.md)
+
+[Previous: Ports, USB and networks](02-ports-and-networks.md) · [Next: Decimal, binary and hexadecimal](04-number-systems.md) · [Course contents](index.md)
 

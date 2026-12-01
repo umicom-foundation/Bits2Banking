@@ -17,6 +17,13 @@ MIT
 
 Pascal is a language for writing structured programs. It has a long history in teaching how to organise steps, give values types and split a task into smaller parts.
 
+## Declaration and assignment do different jobs
+
+In the declaration section, `var units: Integer;` introduces a whole-number variable. In the program body, `units := 5;` gives it a value. The two-character operator `:=` means assignment.
+
+1. [Set up your tools](../../lessons/02-programming/learning-pascal/foundations/01-set-up-free-pascal.md)
+2. [Continue with the language basics](../../lessons/02-programming/learning-pascal/foundations/02-how-pascal-programs-are-organised.md)
+
 ## How it runs
 
 A Pascal compiler translates source to a program that can run on its target. The course uses a Pascal toolchain for its local exercises.

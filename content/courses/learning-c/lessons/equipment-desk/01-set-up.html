@@ -1,0 +1,32 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/equipment-desk/01-set-up.html
+
+PURPOSE:
+Set up an editor and a C compiler in the introductory equipment desk course.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Set up an editor and a C compiler | Bits2Banking</title><link rel="stylesheet" href="../../../../courses/assets/umicom-learning.css"><link rel="icon" href="../../../../assets/branding/umicom-icon.svg" type="image/svg+xml"><link rel="alternate icon" href="../../../../assets/branding/umicom.ico" type="image/x-icon"></head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom"> C basics</a></div></header>
+<main class="simple-page" id="main"><article><h1>Set up an editor and a C compiler</h1>
+<p>C basics · Lesson 1 of 5</p>
+<p>C is a language for giving a computer instructions. You write those instructions as text in an <strong>editor</strong>. A <strong>compiler</strong> translates the text into a program you can run. For this course you need an editor, a compiler and one folder for your work.</p>
+<h2>Windows on an x64 PC</h2>
+<ol><li>Use the <a href="https://www.msys2.org/">MSYS2 installer</a> and follow its installation steps. Open <strong>MSYS2 UCRT64</strong> from Start. This terminal uses Bash. Enter the following commands there, one at a time.</li><li>Type <code>pacman -Syu</code> and press Enter. If the update asks you to close the window, reopen <strong>MSYS2 UCRT64</strong> and repeat the command. Then type <code>pacman -S --needed mingw-w64-ucrt-x86_64-gcc</code> to install the C compiler.</li><li>Type <code>gcc --version</code>. The first line names the compiler and its version. Keep this terminal for the course. You can use <strong>Notepad</strong> to edit your files.</li></ol>
+<h2>Ubuntu</h2>
+<ol><li>Open <strong>Terminal</strong>. Enter <code>sudo apt update</code>, then <code>sudo apt install build-essential</code>. When prompted for your password, type it and press Enter. The terminal normally hides the characters.</li><li>Type <code>gcc --version</code>. You should see a version number. Use Ubuntu’s <strong>Text Editor</strong> for the files in this course.</li></ol>
+<h2>Make your course folder</h2>
+<p>In the terminal you prepared above, enter these commands separately:</p>
+<pre><code>mkdir -p ~/equipment-course
+cd ~/equipment-course
+pwd</code></pre>
+<p>The first command creates a folder in your home directory. The second enters it. The third prints its location. On Windows, type <code>explorer.exe .</code> in UCRT64 to open this folder in File Explorer. On Ubuntu, type <code>xdg-open .</code> to open it in Files. Keep this folder open. You will save one C file here in lesson 3.</p>
+<p>If <code>gcc</code> is missing on Windows, check that the terminal title says <strong>UCRT64</strong>. On Ubuntu, check whether the package installation finished successfully.</p>
+<nav aria-label="Lesson navigation"><p><a href="index.html">Course contents</a> · <a rel="next" href="02-values.html">Next · Give a quantity a name</a></p></nav>
+</article></main><footer><div class="container">Sammy Hegab · Umicom Foundation · MIT</div></footer></body></html>

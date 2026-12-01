@@ -1,0 +1,29 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/equipment-desk/02-values.html
+
+PURPOSE:
+Give a quantity a name in the introductory equipment desk course.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Give a quantity a name | Bits2Banking</title><link rel="stylesheet" href="../../../../courses/assets/umicom-learning.css"><link rel="icon" href="../../../../assets/branding/umicom-icon.svg" type="image/svg+xml"><link rel="alternate icon" href="../../../../assets/branding/umicom.ico" type="image/x-icon"></head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom"> C basics</a></div></header>
+<main class="simple-page" id="main"><article><h1>Give a quantity a name</h1>
+<p>C basics · Lesson 2 of 5</p>
+<p>At a service desk, five laptops went out on loan and two came back. To calculate how many are still out, the computer needs the two quantities and a rule: subtract the returns from the loans.</p>
+<h2>A number, a name and a type</h2>
+<p>C writes the whole number five as <code>5</code>. A <strong>variable</strong> gives a value a name. Its <strong>type</strong> tells C which kind of value it holds. The type <code>int</code> holds whole numbers such as 0, 2 and 5. A count of laptops can use this type.</p>
+<pre><code>int loaned = 5;
+int returned = 2;</code></pre>
+<p>The first line creates a whole-number variable called <code>loaned</code> and gives it the value 5. The second creates <code>returned</code> and gives it the value 2. The semicolon ends each declaration. The names are choices made by the person writing the program.</p>
+<h2>An expression produces a value</h2>
+<pre><code>int outstanding = loaned - returned;</code></pre>
+<p>C looks up the two numbers, subtracts 2 from 5, and stores 3 in <code>outstanding</code>. If three laptops had come back, the same calculation would give 2. These lines describe the calculation. The next lesson puts them into a file that displays its result.</p>
+<nav aria-label="Lesson navigation"><p><a rel="prev" href="01-set-up.html">Previous · Set up an editor and a C compiler</a> · <a href="index.html">Course contents</a> · <a rel="next" href="03-build.html">Next · Build the equipment count</a></p></nav>
+</article></main><footer><div class="container">Sammy Hegab · Umicom Foundation · MIT</div></footer></body></html>

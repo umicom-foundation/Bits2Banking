@@ -15,7 +15,13 @@ MIT
 
 # 1. What is inside a computer?
 
+From Bits, Computers, Programming, to Banking Technology · Lesson 1 of 14
+
+Open a text file in your editor. If you took [Introduction to Computers](../../lessons/00-getting-started/index.md), use your `return.txt`. Otherwise, open a blank note and type one letter. Four parts of the computer are involved: the keyboard sends input, the processor follows the editor’s instructions, memory holds the working text, and the screen shows the letter. Saving the file keeps it on storage.
+
+<!-- The earlier introduction is retained here. This example now carries forward the file learners already made and gives newcomers a starting point.
 Picture yourself typing a note. The keyboard sends input. The processor follows the program that deals with that input. The screen shows the letter you typed. If you save the note, a copy goes to storage.
+-->
 
 ```text
 Keyboard ── input ──► processor and memory ── output ──► screen
@@ -40,13 +46,7 @@ This is a simplified diagram. The operating system and device controllers help m
 | NPU | A neural processing unit. Some computers include one to speed up operations used by neural networks. |
 | Storage | Keeps files after power is removed. An SSD is one example. |
 
-## Follow a note
 
-1. Type a letter. The keyboard supplies input and the program displays it.
-2. Imagine the unsaved note in RAM. RAM holds working data while the program is open.
-3. Save the file. The program asks the operating system to write it to storage.
-
-Which part helps add two numbers? Which part normally keeps a saved note when the computer is off? The ALU helps with the addition. Storage keeps the saved file.
 
 [Next: Ports, USB and networks](02-ports-and-networks.md) · [Course contents](index.md)
 

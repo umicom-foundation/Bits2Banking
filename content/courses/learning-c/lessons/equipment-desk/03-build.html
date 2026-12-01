@@ -1,0 +1,44 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/equipment-desk/03-build.html
+
+PURPOSE:
+Build the equipment count in the introductory equipment desk course.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Build the equipment count | Bits2Banking</title><link rel="stylesheet" href="../../../../courses/assets/umicom-learning.css"><link rel="icon" href="../../../../assets/branding/umicom-icon.svg" type="image/svg+xml"><link rel="alternate icon" href="../../../../assets/branding/umicom.ico" type="image/x-icon"></head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="index.html"><img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom"> C basics</a></div></header>
+<main class="simple-page" id="main"><article><h1>Build the equipment count</h1>
+<p>C basics · Lesson 3 of 5</p>
+<p>Open the folder you made in lesson 1. The numbers and calculation from lesson 2 will go into a file named <code>loans.c</code>.</p>
+<h2>Create the source file</h2>
+<ol><li>Open your plain-text editor and create a new document.</li><li>Type the complete program below. The lines inside the braces run in order. The text between <code>/*</code> and <code>*/</code> is a comment for the reader.</li><li>Save the file in <strong>equipment-course</strong> as <code>loans.c</code>. In Windows Notepad, choose <strong>All files</strong> for the file type so that the editor keeps the <code>.c</code> ending.</li></ol>
+<pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    /* Keep the two desk counts so the balance can be recalculated. */
+    int loaned = 5;
+    int returned = 2;
+    int outstanding = loaned - returned;
+
+    /* Put the balance where the operator can see it. */
+    printf("Outstanding: %d\n", outstanding);
+    return 0;
+}</code></pre>
+<p><code>main</code> is where the program starts. The header <code>stdio.h</code> supplies the declaration of <code>printf</code>, which writes text. The <code>%d</code> marks where the whole number is printed. The <code>\n</code> moves the cursor to a new line. The final <code>return 0;</code> reports successful completion.</p>
+<h2>Compile and run</h2>
+<p>In your <strong>UCRT64</strong> or <strong>Ubuntu</strong> terminal, enter the first command. If it finishes without an error, enter the second:</p>
+<pre><code>gcc -Wall -Wextra loans.c -o loans
+./loans</code></pre>
+<p>You should see:</p>
+<pre><code>Outstanding: 3</code></pre>
+<p>Change <code>returned = 2</code> to <code>returned = 3</code>. Save, compile and run again. The result is now <code>Outstanding: 2</code>. If the compiler cannot find <code>loans.c</code>, type <code>pwd</code> and <code>ls</code> to check the folder and the exact filename.</p>
+<nav aria-label="Lesson navigation"><p><a rel="prev" href="02-values.html">Previous · Give a quantity a name</a> · <a href="index.html">Course contents</a> · <a rel="next" href="04-decide.html">Next · Report whether the return is complete</a></p></nav>
+</article></main><footer><div class="container">Sammy Hegab · Umicom Foundation · MIT</div></footer></body></html>

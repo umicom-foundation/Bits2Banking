@@ -1,3 +1,40 @@
+---
+hide:
+  - footer
+---
+
+# Save the note and find it again
+
+Introduction to Computers · Lesson 3 of 8
+
+Give the note a name and a place you can find tomorrow. A file stores the note. A folder groups files together.
+
+## Save and reopen a file
+
+1. Choose **File → Save As**. If this is the first save, **File → Save** also opens the naming window. In TextEdit, use **File → Save** for a new document.
+2. Select **Documents**. Use **New folder** to create a folder called `Equipment notes`, then open that folder. If it already contains someone else’s work, make a separate practice folder and use it for the rest of the course.
+3. Enter `handover.txt` as the filename. Keep the plain-text format and select **Save**. The ending `.txt` indicates a text file. If prompted to replace an existing file, choose **Cancel** and select a different practice folder.
+4. Close just this document. In File Explorer on Windows, Files on Ubuntu, or Finder on a Mac, open **Documents → Equipment notes** and double-click `handover.txt`.
+
+## What you should see
+
+```text
+Accessory: charger
+```
+
+The note opens and you can read the charger line. You found the file by its location and name, even after closing the document.
+
+**If you get a different result.** If the folder looks empty, return to the editor’s **File → Open Recent** list and open the note. Open **Save As** to inspect the current folder and filename, then cancel the dialog.
+
+[Previous · Edit the note](02-input-instructions-and-results.md) · [Course contents](index.md) · [Next · Keep two versions](04-memory-storage-and-information.md)
+
+<!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+<!-- markdownlint-disable-next-line MD033 -->
+<span id="a-file-holds-information"></span><span id="an-address-for-a-file"></span><span id="editing-saving-and-reopening"></span><span id="an-optional-device-activity"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/03-files-folders-and-saving.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # Keep something you can find again
 
 Explain a file, a folder and a path, and distinguish editing from saving.
@@ -46,13 +83,16 @@ Are two files called greeting.txt necessarily the same file?
 Continue when you can explain how you would find a saved practice note again without guessing.
 
 [Course contents](index.md) · [Words explained](../../courses/learning-computer-architecture/glossary.html) · [Connected learning routes](../../start/systems-learning.md)
-
+-->
 <!-- The linked title already ends with a question mark. The active navigation uses that punctuation.
 **Previous:** [What does a computer do?](02-input-instructions-and-results.md).
 -->
+<!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
+
 
 **Previous:** [What does a computer do?](02-input-instructions-and-results.md)
 
 **Next:** [What the computer keeps while it works](04-memory-storage-and-information.md).
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
+-->

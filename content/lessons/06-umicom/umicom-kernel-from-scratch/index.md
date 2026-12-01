@@ -491,3 +491,4 @@ Track the exact diagnostic EFI from its linked ELF to the staged file, FAT image
 1. [Trace an x64 interrupt route](155-trace-an-x64-interrupt-route.md)
 1. [Check the x64 ACPI tables before boot](156-check-the-x64-acpi-tables-before-boot.md)
 1. [Keep ACPI tables through a page switch](157-keep-acpi-tables-through-a-page-switch.md)
+1. [Match an interrupt to its handler](158-match-an-interrupt-to-its-handler.md)

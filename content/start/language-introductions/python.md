@@ -17,6 +17,13 @@ MIT
 
 Python is a general-purpose language used for automation, data work and applications. Its source uses indentation to show which instructions belong together.
 
+## Give a number a name
+
+At the Python prompt, enter `units = 5`. On the next line, enter `units + 2`. The prompt displays 7. In a saved script, use `print(units + 2)` to display the same result.
+
+1. [Set up your tools](../../lessons/02-programming/learning-python/foundations/01-set-up-python.md)
+2. [Continue with the language basics](../../lessons/02-programming/learning-python/foundations/02-how-python-programs-work.md)
+
 ## How it runs
 
 A Python interpreter runs programs. You can use it to work through one expression at a time or to run a saved script. The runtime provides the services the program uses while it runs.

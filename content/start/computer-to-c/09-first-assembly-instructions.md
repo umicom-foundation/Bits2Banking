@@ -26,19 +26,25 @@ Memory at a named place ─── load ───► register
 Register ────────────────── store ──► memory at a named place
 ```
 
-Put 7 in a box labelled *counter*. Draw a register beside it. Load the value by copying 7 into the register. Add 1 in the register. The original box still holds 7. Store the register back into the box. Now both places hold 8.
+Suppose the value at `counter` is 7. A load copies 7 into a register. An addition changes the register to 8 while memory still holds 7. A store copies the new value back to `counter`. Memory now holds 8.
+
 
 That is the distinction to look for in your first source file. An address names a place. Loading reads its contents and storing changes its contents. Copying from a place leaves it available for later reads.
 
 ## Prepare to try an example
 
-Use the [editor and terminal setup](../learning-sequence.md#2-read-and-write-a-small-program) when you are ready to save and run files. The next three lessons use **NASM on x86-64 Linux**. You can follow the explanations and expected results on paper with any computer.
+Before running the examples, [set up the Assembly tools](assembly-foundations/01-set-up-the-assembly-tools.md). Follow the setup until you can check the assembler version. If opening an editor or terminal is new to you, use the [editor and terminal guide](../learning-sequence.md#2-read-and-write-a-small-program) first.
 
-For **RISC-V Linux**, open the [RV64 terminal lessons](riscv64/index.md). If you prefer to trace registers on paper, use the [RISC-V study workspace](../../lessons/03-native-code/learning-riscv-assembly/set-up-your-workspace.md) and [two RISC-V additions](../../lessons/03-native-code/learning-riscv-assembly/add-two-journey-times.md). The [RISC-V Assembly contents](../../lessons/03-native-code/learning-riscv-assembly/index.md) leads into the longer course.
+
+Use the [editor and terminal setup](../learning-sequence.md#2-read-and-write-a-small-program) when you are ready to save and run files.
+
+ The next three lessons use **NASM on x86-64 Linux**. The commands in those lessons target that system.
+
+For **RISC-V Linux**, open the [RV64 terminal lessons](riscv64/index.md). For register names and worked calculations, use the [RISC-V study workspace](../../lessons/03-native-code/learning-riscv-assembly/set-up-your-workspace.md) and [two RISC-V additions](../../lessons/03-native-code/learning-riscv-assembly/add-two-journey-times.md). The [RISC-V Assembly contents](../../lessons/03-native-code/learning-riscv-assembly/index.md) leads into the longer course.
 
 <!-- The earlier route begins with a paper exercise. The main sequence now also offers a terminal track, and the paper and longer course links remain available.
 For a separate architecture, use the [RISC-V study workspace](../../lessons/03-native-code/learning-riscv-assembly/set-up-your-workspace.md). Start with [two RISC-V additions](../../lessons/03-native-code/learning-riscv-assembly/add-two-journey-times.md), then return to the [RISC-V Assembly contents](../../lessons/03-native-code/learning-riscv-assembly/index.md).
 -->
 
-[Previous: Follow one instruction](08-follow-an-instruction.md) · [Next: Print Hello, world!](10-assembly-hello.md)
+[Previous: Follow one instruction](08-follow-an-instruction.md) · [Next: Print Hello, world!](10-assembly-hello.md) · [Course contents](index.md)
 

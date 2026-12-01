@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/158-match-an-interrupt-to-its-handler.html
+
+PURPOSE:
+Follow one x64 interrupt vector to its handler in a local Kernel exercise.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Match an interrupt to its handler | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Match an interrupt to its handler</h1>
+<p>The ACPI tables describe the interrupt controllers. Now look at how the processor knows which code to run when a controller asks for its attention. The processor uses a number called a <strong>vector</strong> to look up a handler in the Interrupt Descriptor Table, or IDT.</p>
+<h2>1. Follow a route to its table entry</h2>
+<p>In the example, you plan a route from I/O APIC pin 6 to vector <code>0x31</code>. The hexadecimal number <code>0x31</code> is 49 in decimal. Each IDT slot is 16 bytes, so this gate starts at byte 784 of the table.</p>
+<pre><code>I/O APIC pin 6 → vector 0x31 → IDT slot 49 → handler address
+                              49 × 16 = 784 bytes from the table start</code></pre>
+<p>A <strong>gate</strong> is the entry that tells the processor where the handler is and how to enter it. The first 32 slots belong to processor exceptions. The exercise keeps <code>0xff</code> reserved for spurious interrupts, which can occur when there is no interrupt left to service. Choose another vector for the device.</p>
+<h2>2. Check the table on your computer</h2>
+<p>Open your local Umicom Kernel checkout in PowerShell or Bash. Use the C23 compiler, CMake and Ninja from the previous lesson. Run these lines one at a time.</p>
+<pre><code>cmake -S tests/x86_early_idt -B build/x64-idt-host -G Ninja
+cmake --build build/x64-idt-host --target umicom-x86-early-interrupt-idt-tests
+ctest --test-dir build/x64-idt-host --output-on-failure --no-tests=error -R "^kernel[.]x86_early_interrupt_idt[.](exact-table|exception-vector|spurious-vector|reused-handler)$"</code></pre>
+<p>The first case checks the bytes for vector <code>0x31</code> and compares the copied exception gates with the originals. The other cases ask the builder to use an exception vector, use the reserved spurious vector or reuse an exception handler address. Those checks pass when the builder refuses the request and leaves the table unchanged.</p>
+<p>You should see this summary when the four checks pass.</p>
+<pre><code>100% tests passed, 0 tests failed out of 4</code></pre>
+<p>If CTest finds no tests, check that the first two commands succeeded and that all three commands use <code>build/x64-idt-host</code>.</p>
+<h2>3. Read the result before enabling delivery</h2>
+<p>Open <code>tests/x86_early_idt/test_early_interrupt_idt.c</code> in your editor. Find the array named <code>external</code>. Look at its sixth byte, <code>0x8e</code>. That byte makes the gate present and marks it as an interrupt gate for kernel code. Now find the loop at the end of the test. It checks that every other external slot is empty.</p>
+<p>The test prepares an inactive table in ordinary memory. A real route also needs a loaded IDT, a handler that can service the device and a separate check before the controller may deliver the interrupt.</p>
+<p><strong>Recap.</strong> Use the vector to select the gate. Keep the exception entries intact and check that the new gate points to its own handler.</p>
+<nav aria-label="Lesson links"><a href="157-keep-acpi-tables-through-a-page-switch.html">Previous · Keep ACPI tables through a page switch</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/158-match-an-interrupt-to-its-handler.md">Markdown edition</a></nav>
+</article></main>
+</body>
+</html>

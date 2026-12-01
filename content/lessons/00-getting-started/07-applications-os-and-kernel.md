@@ -1,3 +1,40 @@
+---
+hide:
+  - footer
+---
+
+# Follow a file request through the operating system
+
+Introduction to Computers · Lesson 7 of 8
+
+The editor and the shell can read the same file. Use the note to see what they share and what each displays independently.
+
+## See how two applications read one file
+
+1. Keep the terminal open after the command from lesson 6. Open `return.txt` in the editor. Add `Location: front desk` on a new line and save.
+2. Look at the previous terminal output. It still ends with `Returned: complete`. That output was printed when you last ran the command.
+3. Click the terminal, press the **Up Arrow** to recall the last read command, then **Enter** to run it again. This time the final line is `Location: front desk`.
+
+## How the request travels
+
+```text
+Editor saves return.txt → file system records the change
+Shell reads return.txt  → terminal displays the saved lines
+```
+
+Both applications use services provided by the operating system to access the named file. The kernel is the core of the operating system. It manages resources such as memory and enforces access to files. A read can be served from memory, so seeing new text does not tell you when the physical drive was accessed.
+
+**If you get a different result.** If the new line is missing, check that the editor is showing return.txt, save it, and run the read command again in the same folder.
+
+[Previous · Read the file from a terminal](06-commands-without-mystery.md) · [Course contents](index.md) · [Next · Retrieve the finished record](08-choose-your-next-project.md)
+
+<!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+<!-- markdownlint-disable-next-line MD033 -->
+<span id="begin-with-something-familiar"></span><span id="why-a-kernel-has-a-special-role"></span><span id="startup-has-several-steps"></span><span id="the-umicom-projects-have-different-jobs"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/07-applications-os-and-kernel.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # How applications, an OS and a kernel fit together
 
 Explain the role of each layer and distinguish Umicom OS from Umicom Kernel.
@@ -54,3 +91,4 @@ Continue when you can describe an application and a kernel without using them as
 **Next:** [Choose your next learning route](08-choose-your-next-project.md).
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
+-->

@@ -17,6 +17,13 @@ MIT
 
 Fortran is a language widely used for scientific and engineering calculations. Arrays, which hold related values in order, are a central part of many Fortran programs.
 
+## Declare before assigning
+
+In a Fortran program, `integer :: units` declares a whole-number variable. On its next line, `units = 5` assigns a value. The expression `units + 2` gives 7.
+
+1. [Set up your tools](../../lessons/03-native-code/learning-fortran/foundations/01-set-up-fortran.md)
+2. [Continue with the language basics](../../lessons/03-native-code/learning-fortran/foundations/02-how-fortran-programs-work.md)
+
 ## How it runs
 
 A Fortran compiler translates the source for a specific platform. The resulting program can use libraries that perform numerical work.

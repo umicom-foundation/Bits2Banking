@@ -6,6 +6,18 @@ Choose by what you want to understand, not by age or job title. You can return t
 
 ## I am starting with no computing background
 
+Begin with the equipment handover note. After you can save and find it, follow the note through the parts of a computer.
+
+1. [Introduction to Computers](../courses/learning-computer-architecture/index.html) — Create the note, keep a working copy and retrieve it by name.
+2. [From computers to C](computer-to-c/index.md) — Follow the file from keyboard to memory and storage, then work through binary, Assembly and C.
+
+### Further reading about computer parts
+
+- [Inside a computer](../lessons/01-computers/01-inside-a-computer.md) — Meet physical components after practising input, rules and output.
+- [Bits and digital logic](../lessons/01-computers/02-bits-and-logic.md) — Explore how a shared interpretation turns patterns into information.
+- [The processor and memory](../lessons/01-computers/03-cpu-and-memory.md) — Follow a sequence of instructions and distinguish working memory from storage.
+
+The earlier map mixed optional chapters into the course sequence. All three remain available above as further reading.
 Begin with everyday ideas and paper activities. No installation is required. Read at your own pace; a learner can speak, draw or write an answer.
 
 1. [Introduction to Computers](../courses/learning-computer-architecture/index.html) — Eight lessons from following a page to understanding what an operating system does.

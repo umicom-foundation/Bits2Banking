@@ -84,5 +84,5 @@ Ada
 
 The left side of the pipe supplies three letters and one newline. Use this as a check before trying the program by typing a line at the terminal. The program does one read of at most 32 bytes. A larger program can use a loop to handle more input.
 
-[Previous: Print a greeting](10-assembly-hello.md) · [Next: Add, compare and repeat](12-assembly-add-compare-loop.md)
+[Previous: Print a greeting](10-assembly-hello.md) · [Next: Add, compare and repeat](12-assembly-add-compare-loop.md) · [Course contents](index.md)
 

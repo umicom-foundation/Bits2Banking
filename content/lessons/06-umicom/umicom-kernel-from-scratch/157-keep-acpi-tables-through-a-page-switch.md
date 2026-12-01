@@ -56,3 +56,5 @@ For an optional guest exercise, open `docs/X86_64_UEFI_BOOT_TRANSFER.md` in your
 **Recap.** Check each record using its own length. Check the RSDP independently before using the copied inventory.
 
 [Previous · Check the x64 ACPI tables before boot](156-check-the-x64-acpi-tables-before-boot.md) · [Course contents](index.md) · [HTML edition](../../../courses/umicom-kernel-from-scratch/lessons/157-keep-acpi-tables-through-a-page-switch.html)
+
+[Next · Match an interrupt to its handler](158-match-an-interrupt-to-its-handler.md)

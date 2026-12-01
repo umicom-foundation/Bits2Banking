@@ -13,10 +13,14 @@ LICENCE:
 MIT for original learning material. Linked references retain their own terms.
 -->
 
+<!-- Keep the original picture for review. The two approved wordmarks below follow the site theme when the reader switches colours.
 <picture>
   <source srcset="../../../assets/branding/umicom-wordmark-on-dark.svg" media="(prefers-color-scheme: dark)">
   <img src="../../../assets/branding/umicom-wordmark.svg" width="220" alt="Umicom">
 </picture>
+-->
+![Umicom](../../../assets/branding/umicom-wordmark.svg){ .umicom-wordmark .umicom-wordmark-light width="220" }
+![Umicom](../../../assets/branding/umicom-wordmark-on-dark.svg){ .umicom-wordmark .umicom-wordmark-dark width="220" }
 
 # Umicom C checked integer keywords and syntax
 

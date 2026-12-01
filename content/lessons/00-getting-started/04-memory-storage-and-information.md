@@ -1,3 +1,42 @@
+---
+hide:
+  - footer
+---
+
+# Keep an original and edit a copy
+
+Introduction to Computers · Lesson 4 of 8
+
+The first note records what was supplied. Keep it as an original while you prepare a working copy for the return. This also lets you see the difference between what an editor is working on and what was saved.
+
+## Keep two versions
+
+1. In the file manager, select `handover.txt`. Choose **Copy**, then **Paste** in the same folder. On a Mac you can use **File → Duplicate**. Find the newly created copy and rename it `return.txt`. If your file manager hides the `.txt` ending, rename the visible part to `return`.
+2. Open `return.txt`. Go to the end of the charger line, press **Enter** and type `Returned: pending`. The editor uses working memory, or **RAM**, while it displays and changes the text.
+3. Choose **File → Save**. Open `handover.txt` separately. Compare its last line with the last line of `return.txt`.
+
+![Equipment notes contains handover.txt, the original, and return.txt, the copy with a return status.](../../assets/diagrams/return-file-locations.svg)
+
+## Compare the last lines
+
+```text
+handover.txt ends with:  Accessory: charger
+return.txt ends with:    Returned: pending
+```
+
+The two files show different last lines. Saving commits the edit to the selected file on storage. Some editors also save automatically. The two filenames make this comparison work in either case.
+
+**If you get a different result.** If both windows show the same last line, look at the filename in each title bar. Reopen the two distinct files from the folder before editing again.
+
+[Previous · Save and reopen a file](03-files-folders-and-saving.md) · [Course contents](index.md) · [Next · Apply a decision](05-instructions-and-checking.md)
+
+<!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+<!-- markdownlint-disable-next-line MD033 -->
+<span id="working-space-and-a-saved-record"></span><span id="saving-connects-the-two"></span><span id="two-choices-can-represent-information"></span><span id="numbers-need-an-interpretation"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/04-memory-storage-and-information.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # What the computer keeps while it works
 
 Distinguish working memory from storage and explain a bit and a byte.
@@ -54,3 +93,4 @@ Continue when you can distinguish a location from its contents and a working cop
 **Next:** [Give instructions and check what happens](05-instructions-and-checking.md).
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
+-->

@@ -307,3 +307,68 @@ def on_post_build(config):
                 # disk filled. Publish the complete set of revised links together.
                 # destination.write_text(new, encoding='utf-8', newline='\n')
                 replace_rendered_page(destination, new)
+
+def on_nav(nav, config, files):
+    """Keep the theme's previous and next links inside the registered course."""
+    import json
+    import posixpath
+
+    docs = Path(config["docs_dir"])
+    proposals = {}
+
+    def propose(source, previous, following):
+        # A manuscript may appear in several reading lists. Only assign neighbours
+        # when the editions agree. A disputed edge is better left to the outline.
+        if source is not None:
+            proposals.setdefault(source, set()).add((previous, following))
+
+    def published_page(source):
+        if source is None:
+            return None
+        entry = files.get_file_from_path(source)
+        return entry.page if entry is not None else None
+
+    for descriptor in (docs / "courses").rglob("course.json"):
+        course = json.loads(descriptor.read_text(encoding="utf-8-sig"))
+        if course.get("schema") != "umicom.learning.course":
+            continue
+        course_dir = descriptor.parent.relative_to(docs).as_posix()
+
+        def manuscript(lesson):
+            # Older courses borrow another edition's HTML. That edition owns the
+            # lesson's default footer, while the older contents stays available.
+            page = lesson.get("path")
+            source = lesson.get("manuscript")
+            if not page or not source:
+                return None
+            destination = posixpath.normpath(posixpath.join(course_dir, page))
+            uri = posixpath.normpath(posixpath.join(course_dir, source))
+            if not destination.startswith(course_dir + "/") or not uri.endswith(".md"):
+                return None
+            return uri if not uri.startswith(("../", "/")) else None
+
+        # Workshop sequences have their own prerequisites. Follow each declared
+        # list on its own so a project cannot displace the introductory lessons.
+        for group in ("lessons", "gettingStarted"):
+            sequence = [manuscript(lesson) for lesson in course.get(group, ())]
+            if not any(sequence):
+                continue
+            # An outline can teach setup before its first registered example. Leave
+            # its authored links alone instead of inferring an entry from the folder.
+            for i, uri in enumerate(sequence):
+                previous = sequence[i - 1] if i else None
+                following = sequence[i + 1] if i + 1 < len(sequence) else None
+                propose(uri, previous, following)
+
+    for uri, neighbours in proposals.items():
+        page = published_page(uri)
+        if page is None:
+            continue
+        # Keep only independently agreed edges. A missing edition or missing
+        # neighbour must never advance the reader into an unrelated sidebar tab.
+        previous = {pair[0] for pair in neighbours}
+        following = {pair[1] for pair in neighbours}
+        page.previous_page = published_page(previous.pop()) if len(previous) == 1 else None
+        page.next_page = published_page(following.pop()) if len(following) == 1 else None
+    return nav
+

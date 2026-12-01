@@ -15,6 +15,59 @@ MIT
 
 # 13. Start learning C
 
+
+## Prepare the editor and compiler
+
+Follow [Set up the C tools](../../lessons/learning-c/foundations/01-set-up-the-c-tools.md) for Windows or Ubuntu. Stop when the compiler prints its version and you have opened the practice folder. A compiler reads C source and produces a program you can run.
+
+## Print the heading of the handover note
+
+1. Create a plain-text file called `handover.c` in the practice folder. Double-check that its filename ends in `.c`.
+2. Enter the complete program below and save the file.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    puts("Equipment handover");
+    return 0;
+}
+```
+
+The header `stdio.h` declares `puts`. When the program starts, it enters `main`. The `puts` line writes the quoted heading followed by a newline. The last line reports successful completion to the shell.
+
+In the terminal where you set up the tools, use the pair of commands for your system. The first command builds the executable. The second runs it.
+
+Windows PowerShell with the GCC toolchain from the setup guide:
+
+```powershell
+gcc handover.c -o handover.exe
+.\handover.exe
+```
+
+Ubuntu with GCC 14 from the setup guide:
+
+```sh
+gcc-14 handover.c -o handover
+./handover
+```
+
+You should see one line:
+
+```text
+Equipment handover
+```
+
+That heading came from the quoted text in your program. To print `Equipment return` instead, change the quoted text, save, and run both commands again. If the old heading still appears, check which file you saved and whether the compiler reported an error before running the executable.
+
+The next lesson follows the compiler from C to machine code. For more practice with the language, [read your first C program line by line](../../lessons/learning-c/01-read-your-first-program.md).
+
+## Projects to return to after the fundamentals
+
+[Count supplies in C](classroom-stock/index.md) uses values, decisions and loops. [Follow a cash forecast in C](tms-cash-forecast/index.md) adds structures and calculations. The [introduction to C](../language-introductions/c.md) and the [guide to how a C program fits together](../../lessons/learning-c/foundations/02-understand-c-building-blocks.md) explain the terms used in these projects.
+
+
 C describes work in source files. A **type** tells the compiler what kind of value an expression or object can use. A **variable** names a place where a program can keep a value. A **function** names a piece of work that can receive inputs and return a result.
 
 Start with [Introduction to C](../language-introductions/c.md). Then open [Your first C program](../../lessons/learning-c/01-read-your-first-program.md) and follow it one step at a time. Its first task is to recognise the instruction that displays a message.
@@ -22,6 +75,7 @@ Start with [Introduction to C](../language-introductions/c.md). Then open [Your 
 Before writing code, [set up the C tools](../../lessons/learning-c/foundations/01-set-up-the-c-tools.md) for your computer and [read how a C program fits together](../../lessons/learning-c/foundations/02-understand-c-building-blocks.md). When you can read functions, structures and loops, [follow a cash forecast in C](tms-cash-forecast/index.md).
 
 Then work through [Count classroom supplies in C](classroom-stock/index.md) to use values, input, decisions, loops and memory in the same project.
+
 
 ## Read the lessons in this order
 
@@ -36,5 +90,5 @@ Then work through [Count classroom supplies in C](classroom-stock/index.md) to u
 
 The [C23 keyword course](../../courses/c23-keyword-reference/index.html) groups keywords by their jobs. Keep it open while studying the course. Look up a keyword when you meet it, then check what it changes in a small example. The [full Learning C contents](../../lessons/learning-c/index.md) leads into file handling, native linking and larger programs.
 
-[Previous: Add, compare and repeat](12-assembly-add-compare-loop.md) · [Next: Follow C into machine code](14-c-to-machine-code.md)
+[Previous: Add, compare and repeat](12-assembly-add-compare-loop.md) · [Next: Follow C into machine code](14-c-to-machine-code.md) · [Course contents](index.md)
 
