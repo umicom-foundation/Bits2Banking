@@ -57,3 +57,5 @@ The test prepares an inactive table in ordinary memory. A real route also needs 
 **Recap.** Use the vector to select the gate. Keep the exception entries intact and check that the new gate points to its own handler.
 
 [Previous · Keep ACPI tables through a page switch](157-keep-acpi-tables-through-a-page-switch.md) · [Course contents](index.md) · [HTML edition](../../../courses/umicom-kernel-from-scratch/lessons/158-match-an-interrupt-to-its-handler.html)
+
+[Next · Stop a one-shot timer safely](159-stop-a-one-shot-timer-safely.md)

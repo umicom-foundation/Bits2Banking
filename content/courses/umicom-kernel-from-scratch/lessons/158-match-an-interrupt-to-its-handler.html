@@ -49,6 +49,7 @@ ctest --test-dir build/x64-idt-host --output-on-failure --no-tests=error -R "^ke
 <p>The test prepares an inactive table in ordinary memory. A real route also needs a loaded IDT, a handler that can service the device and a separate check before the controller may deliver the interrupt.</p>
 <p><strong>Recap.</strong> Use the vector to select the gate. Keep the exception entries intact and check that the new gate points to its own handler.</p>
 <nav aria-label="Lesson links"><a href="157-keep-acpi-tables-through-a-page-switch.html">Previous · Keep ACPI tables through a page switch</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/158-match-an-interrupt-to-its-handler.md">Markdown edition</a></nav>
+<p><a href="159-stop-a-one-shot-timer-safely.html">Next · Stop a one-shot timer safely</a></p>
 </article></main>
 </body>
 </html>
