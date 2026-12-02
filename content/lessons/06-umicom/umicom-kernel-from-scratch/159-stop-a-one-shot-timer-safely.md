@@ -53,3 +53,5 @@ Open `tests/acpi_rsdp/local_apic_timer_pulse_tests.c` and find `pending-after-st
 **Recap.** The timer must be masked and stopped, and its vector must be clear. Check all three before restoring the earlier interrupt table.
 
 [Previous · Match an interrupt to its handler](158-match-an-interrupt-to-its-handler.md) · [Course contents](index.md) · [HTML edition](../../../courses/umicom-kernel-from-scratch/lessons/159-stop-a-one-shot-timer-safely.html)
+
+[Next · Follow an x64 thread through a yield](160-follow-an-x64-thread-through-a-yield.md)

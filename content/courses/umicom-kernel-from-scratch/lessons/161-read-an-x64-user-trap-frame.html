@@ -1,0 +1,59 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/161-read-an-x64-user-trap-frame.html
+
+PURPOSE:
+Trace the processor-saved frame for a user EXIT and a guard-page fault.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read an x64 user trap frame | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read an x64 user trap frame</h1>
+<p>A user program can ask the Kernel to end its run. It can also try to read a page it can't reach. Both events bring the processor back to the Kernel, but they leave different information on the stack. Compare the two using the Umicom Kernel's first x64 user program.</p>
+<h2>1. Find the stack the Kernel can trust</h2>
+<p>The user program runs with fewer privileges than the Kernel. The Kernel prepares a separate stack for handling events from that program. It records the supervisor stack top in the task-state segment, in a field called <strong>RSP0</strong>. For these two gates, the processor switches to that stack before saving the program's state.</p>
+<p>The saved state is called a <strong>trap frame</strong>. Read these rows from the lowest address, where the handler starts reading, towards the top of the stack.</p>
+<pre><code>Software EXIT            Hardware page fault
+                         Error word
+Instruction address      Instruction address
+Code selector            Code selector
+Flags                    Flags
+User stack pointer       User stack pointer
+Stack selector           Stack selector</code></pre>
+<p>The selectors identify the code and stack entries the user program was using. The software call saves the address after the call. The page fault saves the address of the instruction that caused the fault.</p>
+<h2>2. Work out what caused the trap</h2>
+<p>The EXIT routine calls <code>INT 0x80</code> with the service number in RAX and its result in RDI. The other routine reads the unmapped <strong>guard page</strong>, which separates its stack page from its code page. The processor puts the address it tried to read in register <strong>CR2</strong>. This is the address of the guard. The instruction address in the saved frame points to the load in the code page.</p>
+<p>The expected error word is binary <code>100</code>. Bit 2 is set because the access came from user mode. Bits 1 and 0 are clear because the instruction attempted a read and the page was absent. On paper, change the error word to <code>110</code>. The set bit 1 now describes a write. The Kernel's guard exercise should refuse that frame.</p>
+<h2>3. Check three cases on your computer</h2>
+<p>Open the local Kernel checkout in PowerShell or Bash. Use a C23 compiler, CMake and Ninja. Run one line at a time.</p>
+<pre><code>cmake -S tests/x86_early_stacks -B build/host-x64-stacks -G Ninja
+cmake --build build/host-x64-stacks --target umicom-x86-early-user-fault-tests
+ctest --test-dir build/host-x64-stacks --output-on-failure --no-tests=error -R &quot;^kernel[.]x86_early_user_fault[.](guard-read|write|wrong-address)$&quot;</code></pre>
+<p><code>guard-read</code> supplies the expected frame and address. <code>write</code> and <code>wrong-address</code> pass when the Kernel refuses those inputs. A successful run ends with this line.</p>
+<pre><code>100% tests passed, 0 tests failed out of 3</code></pre>
+<p>If CTest lists no tests, check that the configure and build steps succeeded in the same directory. These tests use ordinary memory to represent the saved state. Open <code>tests/x86_early_stacks/test_early_user_fault.c</code> to see which value each case changes.</p>
+<p><strong>Recap.</strong> The Kernel checks where the processor saved the frame before reading it. For a page fault it needs three separate facts: the instruction that faulted, the address it tried to access and the kind of access described by the error word.</p>
+<nav aria-label="Lesson links"><a href="160-follow-an-x64-thread-through-a-yield.html">Previous · Follow an x64 thread through a yield</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/161-read-an-x64-user-trap-frame.md">Markdown edition</a></nav>
+</article></main>
+</body>
+</html>

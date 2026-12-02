@@ -1,0 +1,55 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/160-follow-an-x64-thread-through-a-yield.html
+
+PURPOSE:
+Explain how the x64 Kernel saves and resumes a cooperative thread.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Follow an x64 thread through a yield | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Follow an x64 thread through a yield</h1>
+<p>Imagine a Kernel service has a queue of work. One worker handles part of a request, then gives another worker a turn. The first worker needs to carry on from the same place when it gets the processor back. Follow that handover in the Umicom Kernel's x64 thread switch.</p>
+<h2>1. Give each worker its own stack</h2>
+<p>A <strong>thread</strong> is a sequence of instructions the scheduler can run. The <strong>stack</strong> holds information about the thread's active function calls. A call can leave local values there as well as the address of the instruction that should run next.</p>
+<p>In this exercise each worker chooses when to give up its turn by calling <strong>yield</strong>. Worker A's call stays on A's stack while worker B uses its own stack.</p>
+<pre><code>Worker A runs and calls yield    A's call waits on stack A
+Worker B runs and calls yield    B's call waits on stack B
+Worker A runs again             A returns from its original call</code></pre>
+<h2>2. Find the saved return address</h2>
+<p>Open <code>arch/x86_64/thread_context.S</code> in your local Umicom Kernel checkout. Find <code>UmicomKernelThreadContextSwitch</code>. On entry, <code>(%rsp)</code> means the memory at the current stack pointer. A call has placed its eight-byte return address there.</p>
+<p>The switch saves the return address and the stack pointer the caller should have after it returns. It also saves the registers the caller can expect to keep across a function call. This x64 calling convention preserves RBX, RBP and R12 through R15. When the scheduler runs a different thread, the switch restores that thread's saved values and jumps to its return address.</p>
+<p>On paper, mark two columns A and B. Write a different return address beside each one. After A yields to B and B yields back, which address does the switch use? Check your answer against the diagram before opening the terminal.</p>
+<h2>3. Check the switch on your computer</h2>
+<p>If you use x64 Linux or an x64 Linux environment in WSL, open the Kernel checkout in that terminal. Use the C23 compiler, CMake and Ninja from the earlier Kernel lessons. Run one line at a time.</p>
+<pre><code>cmake -S tests/threads -B build/host-x64-threads -G Ninja
+cmake --build build/host-x64-threads --target umicom-x64-cooperative-context-tests umicom-x64-cooperative-register-tests
+ctest --test-dir build/host-x64-threads --output-on-failure --no-tests=error -R &quot;^kernel[.]x64_context[.](nested-locals|round-robin|preserved-registers)$&quot;</code></pre>
+<p>The first case checks that local values survive a yield inside nested calls. The second checks the order in which the workers take turns. The third checks the saved registers. A successful run ends with this line.</p>
+<pre><code>100% tests passed, 0 tests failed out of 3</code></pre>
+<p>If CMake reports that a target is missing, check that you're in the x64 Linux shell and that the checkout has both targets in <code>tests/threads/CMakeLists.txt</code>. You can complete the paper trace on any computer.</p>
+<p><strong>Recap.</strong> Yield parks a thread's call. Its stack position, return address and preserved registers let that call continue later. The next lesson follows a different kind of handover, from a user program to the Kernel.</p>
+<nav aria-label="Lesson links"><a href="159-stop-a-one-shot-timer-safely.html">Previous · Stop a one-shot timer safely</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/160-follow-an-x64-thread-through-a-yield.md">Markdown edition</a> · <a href="161-read-an-x64-user-trap-frame.html">Next · Read an x64 user trap frame</a></nav>
+</article></main>
+</body>
+</html>
