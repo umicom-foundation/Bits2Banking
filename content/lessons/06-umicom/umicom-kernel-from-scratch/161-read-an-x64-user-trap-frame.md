@@ -62,3 +62,5 @@ If CTest lists no tests, check that the configure and build steps succeeded in t
 **Recap.** The Kernel checks where the processor saved the frame before reading it. For a page fault it needs three separate facts: the instruction that faulted, the address it tried to access and the kind of access described by the error word.
 
 [Previous · Follow an x64 thread through a yield](160-follow-an-x64-thread-through-a-yield.md) · [Course contents](index.md) · [HTML edition](../../../courses/umicom-kernel-from-scratch/lessons/161-read-an-x64-user-trap-frame.html)
+
+[Next · Read a separate x64 ELF load](162-read-a-separate-x64-elf-load.md)

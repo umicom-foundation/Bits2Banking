@@ -498,3 +498,11 @@ Track the exact diagnostic EFI from its linked ELF to the staged file, FAT image
 
 1. [Follow an x64 thread through a yield](160-follow-an-x64-thread-through-a-yield.md)
 1. [Read an x64 user trap frame](161-read-an-x64-user-trap-frame.md)
+
+## Load a separate x64 program
+
+1. [Read a separate x64 ELF load](162-read-a-separate-x64-elf-load.md)
+
+## Compare native service calls
+
+1. [Compare native service calls](163-compare-native-service-calls.md)

@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/162-read-a-separate-x64-elf-load.html
+
+PURPOSE:
+Follow the file bytes, zero-filled memory and guard pages of a separately linked x64 program.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read a separate x64 ELF load | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read a separate x64 ELF load</h1>
+<p>The previous lesson followed a program back into the Kernel through a trap. First the Kernel needs to put that program in memory. Use an example from the Umicom Kernel to see which bytes come from the executable file and which start at zero.</p>
+<h2>1. Read one program header</h2>
+<p>An <strong>ELF</strong> file can hold a compiled program. Its <strong>program headers</strong> tell the loader what to put in memory. A load header gives a position in the file, a virtual address, a file size and a memory size.</p>
+<p>Suppose a data segment holds eight bytes in the file but asks for sixteen bytes in memory. The Kernel copies the first eight and starts the next eight at zero. This is how the file describes <strong>BSS</strong>, storage that must start at zero, without storing all those zeroes.</p>
+<pre><code>Data in the file       8 bytes to copy
+Data in memory        16 bytes reserved
+First 8 in memory      copied from the file
+Next 8 in memory       filled with zeroes</code></pre>
+<h2>2. Follow a segment across two pages</h2>
+<p>Look at <code>tests/executable/test_executable_staging.c</code> in your local Kernel checkout. Find the eight bytes <code>SPLITRAM</code> in the example. They start four bytes before the end of a page. Write <code>SPLI</code> at the end of the first page and <code>TRAM</code> at the beginning of the next. The next eight bytes on that second page start at zero.</p>
+<p>The loader clears each backing page before copying its slice. The page table determines what the finished program can read, write or execute. The guard below the stack is absent from the user table. If a segment would cross that guard, staging refuses the file before changing any arena bytes.</p>
+<h2>3. Check the example on your computer</h2>
+<p>Open the Kernel checkout in PowerShell or Bash. Use CMake, Ninja and a C23 compiler. Run each line separately.</p>
+<pre><code>cmake -S tests/executable -B build/host-executable -G Ninja
+cmake --build build/host-executable --target umicom-executable-staging-tests
+ctest --test-dir build/host-executable --output-on-failure --no-tests=error -R &quot;^kernel[.]executable[.]inactive_stage[.](x64-independent-slot|later-segment-crosses-guard|truncated-last-slice)$&quot;</code></pre>
+<p>The first case compares the copied bytes, the zeroes and the untouched guard pages. The second case gives the loader a segment that crosses a guard. The last case shortens the file so part of its data is missing. Those two cases pass when the loader refuses the file and preserves the entire staging arena.</p>
+<pre><code>100% tests passed, 0 tests failed out of 3</code></pre>
+<p>If CTest finds no matching cases, check that you're in the Kernel checkout and that your build directory is <code>build/host-executable</code>. This exercise runs as an ordinary program on your computer. It inspects ELF bytes and does not execute the ELF payload.</p>
+<p><strong>Recap.</strong> The header tells the Kernel where to copy and how much to clear. The loader checks the entire plan before writing the arena. Separate page-table checks control how the program can use the result.</p>
+<nav aria-label="Lesson links"><a href="161-read-an-x64-user-trap-frame.html">Previous · Read an x64 user trap frame</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/162-read-a-separate-x64-elf-load.md">Markdown edition</a></nav>
+<p><a href="163-compare-native-service-calls.html">Next · Compare native service calls</a></p>
+</article></main>
+</body>
+</html>

@@ -252,7 +252,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Safer C Programming | `learning-packs/safer-c-programming.json` | 43 |
 | Learning Umicom Framework | `learning-packs/umicom-development.json` | 208 |
 | Learning Umicom Framework — Markdown manuscripts | `learning-packs/umicom-development-manuscripts.json` | 208 |
-| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 159 |
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 164 |
 | Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 76 |
 | Learning Build Systems | `learning-packs/learning-build-systems.json` | 35 |
 | Multikernel systems and workload isolation | `learning-packs/multikernel-systems.json` | 11 |
@@ -265,7 +265,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning FreeBASIC | `learning-packs/learning-freebasic.json` | 48 |
 | Native languages through C and assembly | `learning-packs/native-language-interoperability.json` | 12 |
 | Preparing Data for LLM Training | `learning-packs/preparing-llm-training-data.json` | 34 |
-| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 159 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 164 |
 | Accessible Statement Review | `learning-packs/accessible-statement-review.json` | 2 |
 | AngularJS and Legacy Statement Screens | `learning-packs/angularjs-legacy-statements.json` | 3 |
 | Banking Technology Foundations | `learning-packs/banking-technology-foundations.json` | 5 |
@@ -327,6 +327,16 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 <!-- The earlier totals precede the new native tools lessons.
 | Umicom C checked integer keywords and syntax | `learning-packs/umicom-c-keyword-reference.json` | 10 |
 | Learning Build Systems | `learning-packs/learning-build-systems.json` | 32 |
+-->
+
+<!-- These earlier counts omitted registered Kernel lessons. Both catalogue editions show the full course total.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 159 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 159 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include the new ABI lesson.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 163 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 163 |
 -->
 
 ## Keep native packs stable during website publication
