@@ -1,3 +1,7 @@
+---
+hide:
+  - footer
+---
 
 # Introduction to Computers and Applications
 

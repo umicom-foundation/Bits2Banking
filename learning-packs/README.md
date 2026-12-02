@@ -145,7 +145,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Shell and text-processing foundations | `learning-packs/shell-text-foundations.json` | 12 |
 | Application languages and rules | `learning-packs/application-language-foundations.json` | 16 |
 | Arrays, graphics and parallel computing | `learning-packs/numerical-graphics-foundations.json` | 14 |
-| From computers to C | `learning-packs/computer-to-c.json` | 14 |
+| From Bites, Byes, Computers, Programming to Banking Technology | `learning-packs/computer-to-c.json` | 15 |
 | RISC-V Assembly in a Linux terminal | `learning-packs/computer-to-c-riscv64.json` | 4 |
 | Count classroom supplies in C | `learning-packs/classroom-stock.json` | 5 |
 | Learning C foundations | `learning-packs/c-language-foundations.json` | 5 |
@@ -789,3 +789,5 @@ The Practice by course collection reports the number of exercises. Open its guid
 <!-- The earlier C catalogue count predates the five equipment lessons.
 | Learning C | `learning-packs/learning-c.json` | 36 |
 -->
+
+<!-- The previous offline count excluded the byte inspection lesson. Previous entry: | From computers to C | `learning-packs/computer-to-c.json` | 14 | -->

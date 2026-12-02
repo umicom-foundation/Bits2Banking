@@ -42,7 +42,7 @@ Returned: complete
 
 The last line printed by the third command matches the saved return note. These commands read the current folder and file.
 
-**If you get a different result.** If the shell cannot find return.txt, use the second command to see the names in this folder. Check the spelling and the folder printed by the first command. On a Mac with no folder service, open Terminal, type `cd ` with a trailing space, drag the practice folder into the window, then press Return.
+**If you get a different result.** If the shell cannot find return.txt, use the second command to see the names in this folder. Check the spelling and the folder printed by the first command. On a Mac with no folder service, open Terminal, type `cd`, press Space, drag the practice folder into the window, then press Return.
 
 [Previous · Apply a decision](05-instructions-and-checking.md) · [Course contents](index.md) · [Next · See how two applications read one file](07-applications-os-and-kernel.md)
 

@@ -20,7 +20,7 @@ Start at stage 1 if files, programs or commands are unfamiliar. Read at your own
 
 ## 1. Learn what a computer does { #1-open-save-and-find-your-work }
 
-Start with [Meet your computer and open an application](../lessons/00-getting-started/01-learning-at-your-own-pace.md). Follow the eight lessons in [Introduction to Computers](../lessons/00-getting-started/index.md) until you can reopen both the original handover and the return record.
+Start with [Introduction to Computers and Applications](../lessons/00-getting-started/01-learning-at-your-own-pace.md). Follow the eight lessons in [Introduction to Computers](../lessons/00-getting-started/index.md) until you can reopen both the original handover and the return record.
 
 The first stage now points directly to the actual activity. Previous description retained for comparison.
 Read [Introduction to Computers](../lessons/00-getting-started/index.md). Start by looking at what goes into a computer, what it does and what comes out. Then learn to save and find a file and see how a computer stores information.

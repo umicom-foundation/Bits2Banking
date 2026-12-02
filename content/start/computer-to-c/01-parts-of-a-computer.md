@@ -46,10 +46,7 @@ This is a simplified diagram. The operating system and device controllers help m
 | NPU | A neural processing unit. Some computers include one to speed up operations used by neural networks. |
 | Storage | Keeps files after power is removed. An SSD is one example. |
 
-<<<<<<< HEAD
 
-=======
->>>>>>> 44191108698a33cebf945183084ec8a24513e3e4
 
 [Next: Ports, USB and networks](02-ports-and-networks.md) · [Course contents](index.md)
 

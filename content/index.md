@@ -19,7 +19,9 @@ Learn how computers work and how to write your own programs. The first lessons c
 
 <span id="languages-for-umicom-development"></span>
 
-## Languages A–Z { #languages-az }
+## Languages A–Z
+
+<!-- The plain heading generates languages-az in both Markdownlint and MkDocs. Previous heading syntax: Languages A–Z { #languages-az }. -->
 
 [How programming languages work](start/language-introductions/index.md) · [Browse all course cards](library/course-index/tutorials.html)
 
@@ -49,59 +51,59 @@ Learn how computers work and how to write your own programs. The first lessons c
 <!-- markdownlint-disable-next-line MD033 -->
 <div class="grid cards home-language-cards" markdown>
 
-- [![](assets/course-icons/riscv.svg){ width="32" height="32" } **Assembly** Learn how processors move values and perform calculations.](start/language-introductions/assembly.md){ .home-language-link }
+- [![Assembly icon](assets/course-icons/riscv.svg){ width="32" height="32" } **Assembly** Learn how processors move values and perform calculations.](start/language-introductions/assembly.md){ .home-language-link }
 
-- [![](assets/course-icons/gnubash.svg){ width="32" height="32" } **Bash scripting** Use shell commands to work with files and repeat tasks.](start/language-introductions/bash.md){ .home-language-link }
+- [![Bash scripting icon](assets/course-icons/gnubash.svg){ width="32" height="32" } **Bash scripting** Use shell commands to work with files and repeat tasks.](start/language-introductions/bash.md){ .home-language-link }
 
-- [![](assets/course-icons/topic-chip.svg){ width="32" height="32" } **Binary** See how bits represent numbers and characters.](start/language-introductions/binary.md){ .home-language-link }
+- [![Binary icon](assets/course-icons/topic-chip.svg){ width="32" height="32" } **Binary** See how bits represent numbers and characters.](start/language-introductions/binary.md){ .home-language-link }
 
-- [![](assets/course-icons/c.svg){ width="32" height="32" } **C** Learn how programs use types, functions and memory.](start/language-introductions/c.md){ .home-language-link }
+- [![C icon](assets/course-icons/c.svg){ width="32" height="32" } **C** Learn how programs use types, functions and memory.](start/language-introductions/c.md){ .home-language-link }
 
-- [![](assets/course-icons/cplusplus.svg){ width="32" height="32" } **C++** Learn about classes and how C++ manages resources.](start/language-introductions/cpp.md){ .home-language-link }
+- [![C++ icon](assets/course-icons/cplusplus.svg){ width="32" height="32" } **C++** Learn about classes and how C++ manages resources.](start/language-introductions/cpp.md){ .home-language-link }
 
-- [![](assets/course-icons/topic-bank.svg){ width="32" height="32" } **COBOL** Work with records used in business programs.](start/language-introductions/cobol.md){ .home-language-link }
+- [![COBOL icon](assets/course-icons/topic-bank.svg){ width="32" height="32" } **COBOL** Work with records used in business programs.](start/language-introductions/cobol.md){ .home-language-link }
 
-- [![](assets/course-icons/d.svg){ width="32" height="32" } **D** Explore a compiled language with native types and modules.](start/language-introductions/d.md){ .home-language-link }
+- [![D icon](assets/course-icons/d.svg){ width="32" height="32" } **D** Explore a compiled language with native types and modules.](start/language-introductions/d.md){ .home-language-link }
 
-- [![](assets/course-icons/erlang.svg){ width="32" height="32" } **Erlang** Learn how independent processes exchange messages.](start/language-introductions/erlang.md){ .home-language-link }
+- [![Erlang icon](assets/course-icons/erlang.svg){ width="32" height="32" } **Erlang** Learn how independent processes exchange messages.](start/language-introductions/erlang.md){ .home-language-link }
 
-- [![](assets/course-icons/fortran.svg){ width="32" height="32" } **Fortran** Explore a language used for scientific calculations.](start/language-introductions/fortran.md){ .home-language-link }
+- [![Fortran icon](assets/course-icons/fortran.svg){ width="32" height="32" } **Fortran** Explore a language used for scientific calculations.](start/language-introductions/fortran.md){ .home-language-link }
 
-- [![](assets/course-icons/topic-code.svg){ width="32" height="32" } **FreeBASIC** Learn how a BASIC program stores values and makes decisions.](start/language-introductions/freebasic.md){ .home-language-link }
+- [![FreeBASIC icon](assets/course-icons/topic-code.svg){ width="32" height="32" } **FreeBASIC** Learn how a BASIC program stores values and makes decisions.](start/language-introductions/freebasic.md){ .home-language-link }
 
-- [![](assets/course-icons/go.svg){ width="32" height="32" } **Go** Explore a compiled language used for tools and services.](start/language-introductions/go.md){ .home-language-link }
+- [![Go icon](assets/course-icons/go.svg){ width="32" height="32" } **Go** Explore a compiled language used for tools and services.](start/language-introductions/go.md){ .home-language-link }
 
-- [![](assets/course-icons/haskell.svg){ width="32" height="32" } **Haskell** Learn how to express a calculation with functions.](start/language-introductions/haskell.md){ .home-language-link }
+- [![Haskell icon](assets/course-icons/haskell.svg){ width="32" height="32" } **Haskell** Learn how to express a calculation with functions.](start/language-introductions/haskell.md){ .home-language-link }
 
-- [![](assets/course-icons/openjdk.svg){ width="32" height="32" } **Java** Learn how Java organises code into classes.](start/language-introductions/java.md){ .home-language-link }
+- [![Java icon](assets/course-icons/openjdk.svg){ width="32" height="32" } **Java** Learn how Java organises code into classes.](start/language-introductions/java.md){ .home-language-link }
 
-- [![](assets/course-icons/kotlin.svg){ width="32" height="32" } **Kotlin** Learn how Kotlin handles types and missing values.](start/language-introductions/kotlin.md){ .home-language-link }
+- [![Kotlin icon](assets/course-icons/kotlin.svg){ width="32" height="32" } **Kotlin** Learn how Kotlin handles types and missing values.](start/language-introductions/kotlin.md){ .home-language-link }
 
-- [![](assets/course-icons/topic-code.svg){ width="32" height="32" } **Pascal** Learn how Pascal organises code into procedures and functions.](start/language-introductions/pascal.md){ .home-language-link }
+- [![Pascal icon](assets/course-icons/topic-code.svg){ width="32" height="32" } **Pascal** Learn how Pascal organises code into procedures and functions.](start/language-introductions/pascal.md){ .home-language-link }
 
-- [![](assets/course-icons/php.svg){ width="32" height="32" } **PHP** See how a program handles a web request.](start/language-introductions/php.md){ .home-language-link }
+- [![PHP icon](assets/course-icons/php.svg){ width="32" height="32" } **PHP** See how a program handles a web request.](start/language-introductions/php.md){ .home-language-link }
 
-- [![](assets/course-icons/topic-data.svg){ width="32" height="32" } **Pine Script** Learn how chart indicators use a series of prices.](start/language-introductions/pine-script.md){ .home-language-link }
+- [![Pine Script icon](assets/course-icons/topic-data.svg){ width="32" height="32" } **Pine Script** Learn how chart indicators use a series of prices.](start/language-introductions/pine-script.md){ .home-language-link }
 
-- [![](assets/course-icons/topic-window.svg){ width="32" height="32" } **PowerShell** Work with files and pass objects between commands.](start/language-introductions/powershell.md){ .home-language-link }
+- [![PowerShell icon](assets/course-icons/topic-window.svg){ width="32" height="32" } **PowerShell** Work with files and pass objects between commands.](start/language-introductions/powershell.md){ .home-language-link }
 
-- [![](assets/course-icons/python.svg){ width="32" height="32" } **Python** Learn how Python runs programs and organises code.](start/language-introductions/python.md){ .home-language-link }
+- [![Python icon](assets/course-icons/python.svg){ width="32" height="32" } **Python** Learn how Python runs programs and organises code.](start/language-introductions/python.md){ .home-language-link }
 
-- [![](assets/course-icons/r.svg){ width="32" height="32" } **R** Explore a language for statistics and data analysis.](start/language-introductions/r.md){ .home-language-link }
+- [![R icon](assets/course-icons/r.svg){ width="32" height="32" } **R** Explore a language for statistics and data analysis.](start/language-introductions/r.md){ .home-language-link }
 
-- [![](assets/course-icons/rust.svg){ width="32" height="32" } **Rust** Learn how ownership controls access to memory.](start/language-introductions/rust.md){ .home-language-link }
+- [![Rust icon](assets/course-icons/rust.svg){ width="32" height="32" } **Rust** Learn how ownership controls access to memory.](start/language-introductions/rust.md){ .home-language-link }
 
-- [![](assets/course-icons/scala.svg){ width="32" height="32" } **Scala** See how functions and classes work together.](start/language-introductions/scala.md){ .home-language-link }
+- [![Scala icon](assets/course-icons/scala.svg){ width="32" height="32" } **Scala** See how functions and classes work together.](start/language-introductions/scala.md){ .home-language-link }
 
-- [![](assets/course-icons/sqlite.svg){ width="32" height="32" } **SQL** Read, filter and summarise database records.](start/language-introductions/sql.md){ .home-language-link }
+- [![SQL icon](assets/course-icons/sqlite.svg){ width="32" height="32" } **SQL** Read, filter and summarise database records.](start/language-introductions/sql.md){ .home-language-link }
 
-- [![](assets/course-icons/typescript.svg){ width="32" height="32" } **TypeScript** Learn how types help check JavaScript code.](start/language-introductions/typescript.md){ .home-language-link }
+- [![TypeScript icon](assets/course-icons/typescript.svg){ width="32" height="32" } **TypeScript** Learn how types help check JavaScript code.](start/language-introductions/typescript.md){ .home-language-link }
 
-- [![](assets/branding/umicom-icon.svg){ width="32" height="32" } **Umicom C** Set up the tools and display your first line.](start/language-introductions/umicom-c.md){ .home-language-link }
+- [![Umicom C icon](assets/branding/umicom-icon.svg){ width="32" height="32" } **Umicom C** Set up the tools and display your first line.](start/language-introductions/umicom-c.md){ .home-language-link }
 
-- [![](assets/course-icons/topic-chip.svg){ width="32" height="32" } **Verilog** Describe the signals and logic in digital hardware.](start/language-introductions/verilog.md){ .home-language-link }
+- [![Verilog icon](assets/course-icons/topic-chip.svg){ width="32" height="32" } **Verilog** Describe the signals and logic in digital hardware.](start/language-introductions/verilog.md){ .home-language-link }
 
-- [![](assets/course-icons/zig.svg){ width="32" height="32" } **Zig** Learn how Zig handles memory and errors.](start/language-introductions/zig.md){ .home-language-link }
+- [![Zig icon](assets/course-icons/zig.svg){ width="32" height="32" } **Zig** Learn how Zig handles memory and errors.](start/language-introductions/zig.md){ .home-language-link }
 
 </div>
 

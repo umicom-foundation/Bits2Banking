@@ -1,3 +1,7 @@
+---
+hide:
+  - footer
+---
 
 # Retrieve the finished handover and carry it forward
 

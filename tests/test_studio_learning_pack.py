@@ -534,7 +534,11 @@ def test_course_starts_open_in_order_in_both_offline_editions(course_name):
     # assert [Path(step["path"]).stem for step in starts] == [
     #     "set-up-your-workspace", "add-two-journey-times", "choose-a-journey-limit"
     # ]
-    journey = [step for step in starts if not step["path"].startswith("lessons/foundations/")]
+    # The original Journey lives directly in lessons/. Named subdirectories
+    # are additional workshops and each retains its own order and coverage.
+    # The former exclusion only knew about the first such subdirectory.
+    # journey = [step for step in starts if not step["path"].startswith("lessons/foundations/")]
+    journey = [step for step in starts if Path(step["path"]).parent == Path("lessons")]
     assert [Path(step["path"]).stem for step in journey] == [
         "set-up-your-workspace", "add-two-journey-times", "choose-a-journey-limit"
     ]
@@ -542,6 +546,21 @@ def test_course_starts_open_in_order_in_both_offline_editions(course_name):
         for field in ("path", "manuscript"):
             lesson = (course / step[field]).resolve()
             assert lesson.is_file() and lesson.relative_to(ROOT).as_posix() in resources
+
+
+def test_equipment_desk_workshop_keeps_its_five_lessons_in_both_editions():
+    # The catalogue must teach setup before compilation, selection and repetition.
+    # Check both paths so reordering the manuscript independently is also caught.
+    course = ROOT / "content/courses/learning-c"
+    steps = json.loads((course / "course.json").read_bytes())["gettingStarted"]
+    expected = ["01-set-up", "02-values", "03-build", "04-decide", "05-repeat"]
+    workshop = [step for step in steps if Path(step["path"]).parent == Path("lessons/equipment-desk")]
+    assert [step["path"] for step in workshop] == [
+        f"lessons/equipment-desk/{name}.html" for name in expected
+    ]
+    assert [step["manuscript"] for step in workshop] == [
+        f"../../lessons/learning-c/equipment-desk/{name}.md" for name in expected
+    ]
 
 
 def test_rust_foundations_precede_the_original_rust_lessons():

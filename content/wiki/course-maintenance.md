@@ -61,6 +61,8 @@ Suppose you added a fifth lesson to a course. The lesson opens from a direct lin
 3. If several jobs report the same missing lesson, fix the shared course files once. A skipped deployment means the publication job did not run. Check its build first.
 4. After publishing the correction, open the run for the new commit. Check the course tests, site build and deployment individually. Finally, open the lesson from the published course home.
 
+[Repair an offline course after editing a lesson](repair-an-offline-course-after-editing-a-lesson.md) shows how to register the missing lesson and check its file contents.
+
 [Find the offline setup guide](../start/study-on-any-device.md)
 
 [Student help](../community/student-help/index.md) · [Contributor wiki](index.md)
