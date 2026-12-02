@@ -60,3 +60,5 @@ The x64 command selects three cases and the Arm64 command selects two. If CTest 
 **Recap.** The two processors use different registers and instructions. The service numbers and replies have the same meaning. The Kernel checks the saved state before letting either program continue.
 
 [Previous · Read a separate x64 ELF load](162-read-a-separate-x64-elf-load.md) · [Course contents](index.md) · [HTML edition](../../../courses/umicom-kernel-from-scratch/lessons/163-compare-native-service-calls.html)
+
+[Next · Trace the Pi 4 timer interrupt](164-trace-the-pi-4-timer-interrupt.md)

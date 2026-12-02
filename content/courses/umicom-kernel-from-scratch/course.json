@@ -1080,6 +1080,18 @@
       "title": "Compare native service calls",
       "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/163-compare-native-service-calls.md",
       "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/164-trace-the-pi-4-timer-interrupt.html",
+      "title": "Trace the Pi 4 timer interrupt",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/164-trace-the-pi-4-timer-interrupt.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/165-identify-the-pi-4-interrupt-controller.html",
+      "title": "Identify the Pi 4 interrupt controller",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/165-identify-the-pi-4-interrupt-controller.md",
+      "kind": "guided-lesson"
     }
   ],
   "claims": {
@@ -1593,6 +1605,15 @@
       "description": "Make the same discovery request on x64 and Arm64 and compare the replies.",
       "lessons": [
         "lessons/163-compare-native-service-calls.html"
+      ]
+    },
+    {
+      "id": "pi-4-interrupt-controller",
+      "title": "Find the Pi 4 timer route",
+      "description": "Follow the timer from the firmware tree to the interrupt controller, then read the controller identity.",
+      "lessons": [
+        "lessons/164-trace-the-pi-4-timer-interrupt.html",
+        "lessons/165-identify-the-pi-4-interrupt-controller.html"
       ]
     }
   ]

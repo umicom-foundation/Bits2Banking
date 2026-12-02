@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/165-identify-the-pi-4-interrupt-controller.html
+
+PURPOSE:
+Interpret three read-only GIC registers and check the exact requests on a development computer.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Identify the Pi 4 interrupt controller | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Identify the Pi 4 interrupt controller</h1>
+<p>In the previous lesson you found two addresses in the firmware's device tree. Now use three example register values to identify the controller. The Kernel's hosted test supplies the values from memory, so you can follow the reads without Raspberry Pi hardware.</p>
+<h2>1. Add a register offset</h2>
+<p>A register stores one piece of information about a device. The register's <strong>offset</strong> tells you how many bytes to add to the base address. Add each offset below. The middle read starts at the CPU interface.</p>
+<pre><code>Register     Base        Offset   Requested address
+GICD_IIDR    0xff841000  0x008    0xff841008
+GICC_IIDR    0xff842000  0x0fc    0xff8420fc
+GICD_TYPER   0xff841000  0x004    0xff841004</code></pre>
+<p>The first two registers identify the distributor and CPU interface. The third reports capabilities. The Kernel keeps the raw words so that you can compare them with the decoded result.</p>
+<h2>2. Read the reported number of CPU interfaces</h2>
+<p>Look at bits 7 through 5 in the example capability word <strong>0x66</strong>. Shift the word right by five places, then use <strong>AND 7</strong> to keep the last three bits. The field starts at zero, so add one.</p>
+<pre><code>GICD_TYPER                        0x66
+Shift right by five and AND 7     3
+Add one                           4 CPU interfaces</code></pre>
+<p>The example fixture reports four CPU interfaces. A reported capacity tells you what the controller describes. It does not show which core received an interrupt. Avoid using the acknowledge register as an identity check. Reading that register can change the state of a pending interrupt.</p>
+<h2>3. Check the three reads in the Kernel</h2>
+<p>Open your local Kernel checkout in PowerShell or Bash. Use CMake, Ninja and a C23 compiler. Run these commands one at a time.</p>
+<pre><code>cmake -S tests/aarch64_rpi4_console -B build/host-pi4-gic-id -G Ninja -DBUILD_TESTING=ON
+cmake --build build/host-pi4-gic-id --target umicom-rpi4-gic-identity-tests
+ctest --test-dir build/host-pi4-gic-id --output-on-failure --no-tests=error -R &quot;^kernel[.]aarch64[.]rpi4_gic_identity$&quot;</code></pre>
+<p>The selected test checks the order and address of all three reads. It also simulates a failure at each read. The caller should receive no partial result after a failed read. If the test fails, read CTest's first reported assertion and compare the expected address with the table above. The Kernel's <strong>docs/RASPBERRY_PI_4_GIC_IDENTITY_IMAGE.md</strong> then shows how to inspect real register values with a debugger on a lab board.</p>
+<p><strong>Recap.</strong> Use the base address and offset to locate each register. Decode the reported capacity from the returned word. Keep identification reads separate from interrupt acknowledgement.</p>
+<nav aria-label="Lesson links"><a href="164-trace-the-pi-4-timer-interrupt.html">Previous · Trace the Pi 4 timer interrupt</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/165-identify-the-pi-4-interrupt-controller.md">Markdown edition</a></nav>
+</article></main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/164-trace-the-pi-4-timer-interrupt.html
+
+PURPOSE:
+Trace the Raspberry Pi 4 timer to its interrupt controller and translate a register address.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trace the Pi 4 timer interrupt | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Trace the Pi 4 timer interrupt</h1>
+<p>When a timer reaches a deadline, it can send a signal to an interrupt controller. The controller routes that signal to a processor core. A Raspberry Pi 4 passes the Kernel a <strong>device tree</strong> that describes the route. You can work through this example on paper and check it in the source without booting a board.</p>
+<h2>1. Follow the number that links two nodes</h2>
+<p>Find <strong>/timer</strong> in the example below. Its <strong>interrupt-parent</strong> value is absent, so use the value on the root node. This number is a <strong>phandle</strong>, which identifies another node in the same tree. Follow <strong>1</strong> to the GIC-400, the Pi 4's interrupt controller.</p>
+<pre><code>Root node /
+  interrupt-parent = 1
+          |
+          +-- /timer uses inherited parent 1
+          |
+          +-- /soc/interrupt-controller@40041000 has phandle 1</code></pre>
+<p>The second timer entry in this tree is <strong>1 14 0x0f08</strong>. The first number identifies a private interrupt that each core can receive. Private interrupts start at ID <strong>16</strong>, so add <strong>14</strong> to get the interrupt ID <strong>30</strong>. Keep the final value with the route. It records the core mask and trigger encoding.</p>
+<h2>2. Find the distributor's address</h2>
+<p>The controller has a <strong>distributor</strong> that routes interrupts and a <strong>CPU interface</strong> that reports interrupts to a core. The distributor's address in the tree is relative to the <strong>/soc</strong> bus. Use the bus window to translate it to a physical address.</p>
+<pre><code>Distributor address on the SoC bus   0x40041000
+Start of that bus window           - 0x40000000
+Offset inside the window           = 0x00041000
+Physical start of the window       + 0xff800000
+Distributor physical address       = 0xff841000</code></pre>
+<p>Work out the physical address of the CPU interface in the same way. Its bus address is <strong>0x40042000</strong>. You should get <strong>0xff842000</strong>. The Kernel also checks that each full register range fits within the window.</p>
+<h2>3. Try the route check on your computer</h2>
+<p>Open your local Umicom Kernel checkout in PowerShell or Bash. Use CMake, Ninja and a C23 compiler. Run one command at a time and stop if it fails.</p>
+<pre><code>cmake -S tests/aarch64_rpi4_console -B build/host-pi4-route -G Ninja -DBUILD_TESTING=ON
+cmake --build build/host-pi4-route --target umicom-rpi4-interrupt-description-tests
+ctest --test-dir build/host-pi4-route --output-on-failure --no-tests=error -R &quot;^kernel[.]aarch64[.]rpi4_interrupt_description$&quot;</code></pre>
+<p>The hosted test uses device trees stored in ordinary memory. It checks both addresses, interrupt ID <strong>30</strong>, and what happens when the timer points at the wrong controller. If CTest finds no tests, check that the three commands use the same build directory and that <strong>BUILD_TESTING</strong> is on.</p>
+<p><strong>Recap.</strong> Follow the phandle to the interrupt controller. Decode the timer's interrupt number. Translate the controller's bus address and check the entire register range.</p>
+<nav aria-label="Lesson links"><a href="163-compare-native-service-calls.html">Previous · Compare native service calls</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/164-trace-the-pi-4-timer-interrupt.md">Markdown edition</a> · <a href="165-identify-the-pi-4-interrupt-controller.html">Next · Identify the Pi 4 interrupt controller</a></nav>
+</article></main>
+</body>
+</html>

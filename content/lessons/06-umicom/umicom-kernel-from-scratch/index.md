@@ -506,3 +506,8 @@ Track the exact diagnostic EFI from its linked ELF to the staged file, FAT image
 ## Compare native service calls
 
 1. [Compare native service calls](163-compare-native-service-calls.md)
+
+## Find the Pi 4 timer route
+
+1. [Trace the Pi 4 timer interrupt](164-trace-the-pi-4-timer-interrupt.md)
+1. [Identify the Pi 4 interrupt controller](165-identify-the-pi-4-interrupt-controller.md)
