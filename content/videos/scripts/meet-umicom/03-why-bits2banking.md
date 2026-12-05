@@ -34,7 +34,7 @@ MIT
 
 ![Course diagram showing computer parts, bits and logic, processor instructions, programming and a cash forecast](../../../assets/illustrations/office-video/bits-to-banking-route.png)
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [bits-to-banking-route.png](../../../assets/illustrations/office-video/bits-to-banking-route.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -60,7 +60,7 @@ Load [bits-to-banking-route.png](../../../assets/illustrations/office-video/bits
 
 *Sammy puts a small sample on screen. It shows a cash forecast with three labelled figures: money at the start, expected payments in, expected payments out. Use practice figures only.*
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [cash-forecast-day-one.png](../../../assets/illustrations/office-video/cash-forecast-day-one.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

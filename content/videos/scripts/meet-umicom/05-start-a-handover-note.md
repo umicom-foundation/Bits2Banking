@@ -51,7 +51,7 @@ Equipment handover
 Item: laptop
 ~~~
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [editor-first-note.png](../../../assets/illustrations/office-video/editor-first-note.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

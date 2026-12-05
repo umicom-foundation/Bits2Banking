@@ -134,14 +134,14 @@ Add a fourth string, `"pending"`, at the end of `status`. Build the program agai
 
 These examples just translate a check number into an array position. For check 2 of 3 they return 1. For check 4 of 3 they return −1. The complete C program above checks the text label as well.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 if number is below 1 or above count, return -1
 return number minus 1
 ```
 
-**C**
+**C:**
 
 ```c
 int report_index(int number, int count)
@@ -151,7 +151,7 @@ int report_index(int number, int count)
 }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int reportIndex(int number, int count) {
@@ -160,7 +160,7 @@ static int reportIndex(int number, int count) {
 }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void)
@@ -173,7 +173,7 @@ int main(void)
 }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def report_index(number, count):
@@ -182,7 +182,7 @@ def report_index(number, count):
     return number - 1
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 The arguments arrive in `edi` and `esi`. The result goes in `eax`.
 

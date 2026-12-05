@@ -27,19 +27,19 @@ MIT
 
 ![Plain-text editor mock-up showing the complete first_check.c source](../../../assets/illustrations/learning-c/text-editor-first-check-mockup.png)
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [studio-welcome-screen.png](../../../assets/illustrations/office-video/studio-welcome-screen.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
 *Start with `@image1` on Sammy’s monitor. `@image2` points to Open Project or File in the Start row and then makes room for the editor close-up.*
 
-**Screen shot · Monitor · Studio editor**
+**Screen shot · Monitor · Studio editor:**
 
 Load [studio-first-check-mockup.png](../../../assets/illustrations/learning-c/studio-first-check-mockup.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
 *Replace the Welcome view with `@image1`. `@image2` points first to the File menu, then to the first_check.c tab. Zoom only after the tab is visible.*
 
-**Screen shot · Monitor · Plain-text alternative**
+**Screen shot · Monitor · Plain-text alternative:**
 
 Load [text-editor-first-check-mockup.png](../../../assets/illustrations/learning-c/text-editor-first-check-mockup.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

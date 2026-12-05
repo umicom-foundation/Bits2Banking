@@ -24,7 +24,7 @@ from the Make exercise and keep the generated files in a separate folder.
 In your practice folder, save the following. The C example is the same
 project you used with Make.
 
-**main.c**
+**main.c:**
 
 ```c
 /*-----------------------------------------------------------------------------
@@ -60,7 +60,7 @@ int main(void)
 }
 ```
 
-**report.h**
+**report.h:**
 
 ```c
 /*-----------------------------------------------------------------------------
@@ -87,7 +87,7 @@ int report_remaining(unsigned planned, unsigned complete, unsigned *out);
 #endif
 ```
 
-**report.c**
+**report.c:**
 
 ```c
 /*-----------------------------------------------------------------------------
@@ -120,7 +120,7 @@ int report_remaining(unsigned planned, unsigned complete, unsigned *out)
 }
 ```
 
-**CMakeLists.txt**
+**CMakeLists.txt:**
 
 ```cmake
 # Umicom Bits2Banking
@@ -196,37 +196,37 @@ the source filenames and target are still the same.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 pending = 8 - 5
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned pending = 8U - 5U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int pending = 8 - 5;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 8 - 5; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 pending = 8 - 5
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

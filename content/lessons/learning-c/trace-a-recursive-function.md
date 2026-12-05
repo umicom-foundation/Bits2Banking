@@ -120,37 +120,37 @@ the base case returns zero without reading the array.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 sum the group totals: 4 + 2 + 3
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned total = sum_checks(checks, 3U);
 ```
 
-**Java**
+**Java:**
 
 ```java
 int total = 4 + 2 + 3;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 4 + 2 + 3; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 total = sum([4, 2, 3])
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

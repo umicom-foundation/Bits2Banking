@@ -137,37 +137,37 @@ writing to it.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 with two entries, reserve room for one more: 2 + 1
 ```
 
-**C**
+**C:**
 
 ```c
 size_t needed = 2U + 1U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int needed = 2 + 1;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 2 + 1; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 needed = 2 + 1
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

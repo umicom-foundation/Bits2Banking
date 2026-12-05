@@ -35,7 +35,7 @@ MIT
 
 ## 0:29–1:09 · Give NOT a single input
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [backup-not-needs-copy.png](../../../assets/illustrations/office-video/backup-not-needs-copy.png) as @image1.
 
@@ -51,7 +51,7 @@ Load [backup-not-needs-copy.png](../../../assets/illustrations/office-video/back
 
 ## 1:09–1:54 · Check the two rows
 
-**Screen shot · Full-screen insert**
+**Screen shot · Full-screen insert:**
 
 Load [backup-not-copy-table.png](../../../assets/illustrations/office-video/backup-not-copy-table.png) as @image1.
 

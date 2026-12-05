@@ -44,7 +44,7 @@ MIT
 
 ## 1:21–2:10 · Replace only what needs changing
 
-**Screen shot · Full screen**
+**Screen shot · Full screen:**
 
 Load [editor-correct-charger.png](../../../assets/illustrations/office-video/editor-correct-charger.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

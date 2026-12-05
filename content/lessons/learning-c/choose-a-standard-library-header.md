@@ -139,37 +139,37 @@ it, so the program prints a square root of 6.0.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 measure the length of 'ready'
 ```
 
-**C**
+**C:**
 
 ```c
 size_t length = strlen("ready");
 ```
 
-**Java**
+**Java:**
 
 ```java
 int length = "ready".length();
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 5; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 length = len('ready')
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

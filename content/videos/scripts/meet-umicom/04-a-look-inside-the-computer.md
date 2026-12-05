@@ -24,13 +24,13 @@ MIT
 
 ![Diagram tracing the Enter key through the computer to the result 8 on the monitor](../../../assets/illustrations/office-video/calculator-input-output.png)
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [calculator-answer.png](../../../assets/illustrations/office-video/calculator-answer.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
 *Begin with Adam’s hand pressing Enter. Then push in on `@image1` on the office monitor. `@image2` points to the 8 as he says, “See the eight on the monitor?” Hold long enough to read the calculation and the result.*
 
-**Screen shot · Full screen**
+**Screen shot · Full screen:**
 
 Load [calculator-input-output.png](../../../assets/illustrations/office-video/calculator-input-output.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -50,7 +50,7 @@ Load [calculator-input-output.png](../../../assets/illustrations/office-video/ca
 
 ![Existing computer hardware diagram for the tower walkthrough](../../../assets/diagrams/computer-hardware.svg)
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [tower-components.png](../../../assets/illustrations/office-video/tower-components.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -70,7 +70,7 @@ Load [tower-components.png](../../../assets/illustrations/office-video/tower-com
 
 *Open a note in the editor and type a short line. Show “Working text in RAM”. Only after saving, show the file icon in the folder. Then bring in a separate startup chip label.*
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [working-memory-and-startup.png](../../../assets/illustrations/office-video/working-memory-and-startup.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -88,7 +88,7 @@ Load [working-memory-and-startup.png](../../../assets/illustrations/office-video
 
 *Sara points to the GPU in the diagram. Show a simple side-by-side picture of system RAM and dedicated GPU memory. An arrow shows a move across the connection.*
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [gpu-dedicated-memory.png](../../../assets/illustrations/office-video/gpu-dedicated-memory.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

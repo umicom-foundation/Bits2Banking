@@ -34,7 +34,7 @@ MIT
 
 ![Two collection card values, zero for waiting and one for collected](../../../assets/illustrations/office-video/one-bit-collection.png)
 
-**Screen shot · Full screen**
+**Screen shot · Full screen:**
 
 Load [one-bit-collection.png](../../../assets/illustrations/office-video/one-bit-collection.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

@@ -117,37 +117,37 @@ assigning it if it comes from outside the program.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 the largest value in two bits is 2 times 2 minus 1
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned largest = (1U << 2) - 1U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int largest = (1 << 2) - 1;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return (1 << 2) - 1; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 largest = (1 << 2) - 1
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

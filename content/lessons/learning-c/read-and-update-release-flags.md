@@ -133,13 +133,13 @@ Change `source` from `2u` to `1u`. Build and run again. After review, the progra
 
 Start with the value 3, which has ready and review set. Clear the review bit with a mask of 2. Each example returns 1.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 return flags AND the bitwise complement of 2
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned sample(unsigned flags)
@@ -148,7 +148,7 @@ unsigned sample(unsigned flags)
 }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int sample(int flags) {
@@ -156,7 +156,7 @@ static int sample(int flags) {
 }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void)
@@ -166,14 +166,14 @@ int main(void)
 }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def sample(flags):
     return flags & ~2
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 Pass the flags in `edi`. The result is in `eax`.
 

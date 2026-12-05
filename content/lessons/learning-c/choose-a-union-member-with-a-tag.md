@@ -137,37 +137,37 @@ otherwise look at a member that does not describe the stored value.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 for a count measurement, display its value 3
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned value = checks.value.count;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int countValue = 3;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 3; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 count_value = 3
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

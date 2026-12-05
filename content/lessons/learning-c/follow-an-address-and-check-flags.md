@@ -136,14 +136,14 @@ as reviewed even when it was already reviewed, use `|=` instead of `^=`.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 flags = 2
 set bit 0; clear bit 1; toggle bit 2
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned flags = 2U;
@@ -152,7 +152,7 @@ flags &= ~2U;
 flags ^= 4U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int flags = 2;
@@ -161,13 +161,13 @@ flags &= ~2;
 flags ^= 4;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { int flags = 2; flags |= 1; flags &= ~2; flags ^= 4; return flags; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 flags = 2
@@ -176,7 +176,7 @@ flags &= ~2
 flags ^= 4
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

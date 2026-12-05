@@ -151,37 +151,37 @@ file should contain `ready 5`, and the terminal should report five.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 the second field of the known row is '3'; convert it to 3
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned long count = strtoul("3", NULL, 10);
 ```
 
-**Java**
+**Java:**
 
 ```java
 int count = Integer.parseInt("3");
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 3; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 count = int('3')
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

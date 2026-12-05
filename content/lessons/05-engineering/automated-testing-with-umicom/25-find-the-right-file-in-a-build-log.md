@@ -23,7 +23,7 @@ Save the practice transcript as `practice-build.txt` in a folder you can find ag
 
 - [Saved practice transcript](../../../labs/native/queue-diagnostics/practice-build.txt)
 
-*Example build transcript*
+*Example build transcript:*
 
 ~~~text
 service/queue.uc:7:9: warning: unused retry count

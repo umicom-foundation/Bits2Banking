@@ -152,38 +152,38 @@ meaningful even if this callback is called again.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 if pending is greater than zero, subtract one
 ```
 
-**C**
+**C:**
 
 ```c
 if (pending > 0U) --pending;
 ```
 
-**Java**
+**Java:**
 
 ```java
 if (pending > 0) --pending;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { int pending = 3; if (pending > 0) { pending -= 1; } return pending; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 if pending > 0:
     pending -= 1
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

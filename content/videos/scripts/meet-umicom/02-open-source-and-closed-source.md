@@ -22,7 +22,7 @@ MIT
 
 *Sammy (`@image1`) is coding at his terminal. The script opens on a line that prints a greeting. Islam (`@image2`) walks over holding her laptop.*
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [studio-hello-source.png](../../../assets/illustrations/office-video/studio-hello-source.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -40,7 +40,7 @@ Load [studio-hello-source.png](../../../assets/illustrations/office-video/studio
 
 ![Umicom Studio IDE mock-up with the changed hello.c greeting and the expected terminal output before and after](../../../assets/illustrations/office-video/studio-greeting.png)
 
-**Screen shot · Full screen**
+**Screen shot · Full screen:**
 
 Load [studio-greeting.png](../../../assets/illustrations/office-video/studio-greeting.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -60,7 +60,7 @@ Load [studio-greeting.png](../../../assets/illustrations/office-video/studio-gre
 
 *Scroll to the licence field in the example's opening comment. Put an inset next to the terminal with the words Use, Change, Share.*
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [studio-example-licence.png](../../../assets/illustrations/office-video/studio-example-licence.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -78,7 +78,7 @@ Load [studio-example-licence.png](../../../assets/illustrations/office-video/stu
 
 *Islam turns her laptop towards Sammy. Show a fictional application window and a tile for its terms. Use no real vendor branding.*
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [closed-source-example.png](../../../assets/illustrations/office-video/closed-source-example.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

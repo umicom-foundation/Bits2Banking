@@ -19,44 +19,44 @@ Meet the team in the Umicom office. In four short scenes, follow the questions t
 
 [Watch the 30-second Umicom office clip](watch/index.md) · [Open the filming visuals](production-visuals.md)
 
-1. [Welcome to Bits2Banking](01-welcome-to-bits2banking.md) · 2:50
-2. [What makes software open source?](02-open-source-and-closed-source.md) · 3:09
-3. [Why did we call it Bits2Banking?](03-why-bits2banking.md) · 3:04
-4. [What happens when you press a key?](04-a-look-inside-the-computer.md) · 3:47
+- **Episode 1:** [Welcome to Bits2Banking](01-welcome-to-bits2banking.md) · 2:50
+- **Episode 2:** [What makes software open source?](02-open-source-and-closed-source.md) · 3:09
+- **Episode 3:** [Why did we call it Bits2Banking?](03-why-bits2banking.md) · 3:04
+- **Episode 4:** [What happens when you press a key?](04-a-look-inside-the-computer.md) · 3:47
 
 ## The equipment handover
 
 Adam needs the office laptop for his robot drawing. Follow the note from a blank page to a record the next shift can use.
 
-5. [Can I leave a note on this computer?](05-start-a-handover-note.md) · 2:42
-6. [How do you change one word without retyping the note?](06-edit-one-word.md) · 2:40
-7. [Where did you save it?](07-save-the-note-where-you-can-find-it.md) · 2:54
-8. [Can we record the return and keep the original?](08-keep-the-original-and-work-on-a-copy.md) · 2:46
-9. [Is the laptop return complete?](09-a-rule-for-the-equipment-return.md) · 2:46
-10. [Can you read the note without opening the editor?](10-read-the-note-in-a-terminal.md) · 3:16
-11. [Why is the terminal showing the old note?](11-why-the-terminal-shows-the-old-note.md) · 2:51
-12. [Which note has the answer?](12-find-the-right-answer-in-the-handover.md) · 2:34
+- **Episode 5:** [Can I leave a note on this computer?](05-start-a-handover-note.md) · 2:42
+- **Episode 6:** [How do you change one word without retyping the note?](06-edit-one-word.md) · 2:40
+- **Episode 7:** [Where did you save it?](07-save-the-note-where-you-can-find-it.md) · 2:54
+- **Episode 8:** [Can we record the return and keep the original?](08-keep-the-original-and-work-on-a-copy.md) · 2:46
+- **Episode 9:** [Is the laptop return complete?](09-a-rule-for-the-equipment-return.md) · 2:46
+- **Episode 10:** [Can you read the note without opening the editor?](10-read-the-note-in-a-terminal.md) · 3:16
+- **Episode 11:** [Why is the terminal showing the old note?](11-why-the-terminal-shows-the-old-note.md) · 2:51
+- **Episode 12:** [Which note has the answer?](12-find-the-right-answer-in-the-handover.md) · 2:34
 
 ## Cables, networks and bits
 
 Adam wants to show Sara the drawing from another desk. Follow it from the display to the local network.
 
-13. [If the USB cable fits, will it do the job?](13-usb-cables-that-look-the-same.md) · 2:57
-14. [Can two computers talk without the internet?](14-network-without-the-internet.md) · 3:02
-15. [How does a browser request get onto a cable?](15-follow-the-browsers-request.md) · 3:10
-16. [What can you say with one bit?](16-one-bit-two-answers.md) · 2:49
+- **Episode 13:** [If the USB cable fits, will it do the job?](13-usb-cables-that-look-the-same.md) · 2:57
+- **Episode 14:** [Can two computers talk without the internet?](14-network-without-the-internet.md) · 3:02
+- **Episode 15:** [How does a browser request get onto a cable?](15-follow-the-browsers-request.md) · 3:10
+- **Episode 16:** [What can you say with one bit?](16-one-bit-two-answers.md) · 2:49
 
 ## Binary, bytes and logic gates
 
 Read binary place values, see how bytes store text, then follow a file backup to learn how gates use and add bits. [Work through the logic-gate lesson](../../../start/computer-to-c/logic-gates-and-a-backup.md).
 
-17. [How do you read a binary number?](17-how-to-read-a-binary-number.md) · 2:42
-18. [How much fits in one byte?](18-what-is-in-a-byte.md) · 2:38
-19. [How does a byte become a letter?](19-how-a-byte-becomes-text.md) · 2:53
-20. [Can this file be copied?](20-when-does-and-say-yes.md) · 2:38
-21. [When should a backup report an error?](21-when-does-or-say-yes.md) · 2:37
-22. [Which files still need to be copied?](22-what-does-not-flip.md) · 2:28
-23. [How do gates count two files?](23-how-do-gates-add-two-bits.md) · 2:54
+- **Episode 17:** [How do you read a binary number?](17-how-to-read-a-binary-number.md) · 2:42
+- **Episode 18:** [How much fits in one byte?](18-what-is-in-a-byte.md) · 2:38
+- **Episode 19:** [How does a byte become a letter?](19-how-a-byte-becomes-text.md) · 2:53
+- **Episode 20:** [Can this file be copied?](20-when-does-and-say-yes.md) · 2:38
+- **Episode 21:** [When should a backup report an error?](21-when-does-or-say-yes.md) · 2:37
+- **Episode 22:** [Which files still need to be copied?](22-what-does-not-flip.md) · 2:28
+- **Episode 23:** [How do gates count two files?](23-how-do-gates-add-two-bits.md) · 2:54
 
 <!-- The earlier intro and episode labels are retained below. Episodes 20–23 teach computing basics at the same locations.
 Read binary place values and see how bytes store text. Then follow a practice treasury workflow from payment review to counting statement exceptions.

@@ -176,37 +176,37 @@ text and the count are separate widgets with separate purposes.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 when the user chooses Help, show the report explanation
 ```
 
-**C**
+**C:**
 
 ```c
 g_menu_append(menu, "About this report", "win.about");
 ```
 
-**Java**
+**Java:**
 
 ```java
 String help = "About this report";
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 print("About this report")
 ```
 
-**Python**
+**Python:**
 
 ```python
 help_label = 'About this report'
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

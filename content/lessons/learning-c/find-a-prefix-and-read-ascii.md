@@ -15,7 +15,7 @@ MIT
 
 # Find a report prefix and read its ASCII code
 
-A report can keep several text values in one array. You will look for the rows that start with `hold: ` and display the text after that prefix. The same exercise lets you look up a byte in the ASCII table.
+A report can keep several text values in one array. You will look for the rows that start with `"hold: "` and display the text after that prefix. The same exercise lets you look up a byte in the ASCII table.
 
 ## 1. Picture the text as rows
 
@@ -111,19 +111,19 @@ Base (hex / decimal)   +0   +1   +2   +3   +4   +5   +6   +7
 
 ## Exercise and explanation
 
-Change `hold: import` to `hold: verify` and rebuild. The first byte becomes hexadecimal `76`, the code for `v`. Then change the row to `pass: keep on hold: verify`. The report should show no matching line, because `hold: ` appears after the start of the row. Use [Keep status labels in a table](keep-status-labels-in-a-table.md) to practise filling a row by index.
+Change `hold: import` to `hold: verify` and rebuild. The first byte becomes hexadecimal `76`, the code for `v`. Then change the row to `pass: keep on hold: verify`. The report should show no matching line, because `"hold: "` appears after the start of the row. Use [Keep status labels in a table](keep-status-labels-in-a-table.md) to practise filling a row by index.
 
 <details><summary>Compare the operation in other languages</summary>
 
 Read the number 69 written in hexadecimal. It has the decimal value 105. The number is the same even when a terminal uses a different display encoding.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 return six times sixteen plus nine
 ```
 
-**C**
+**C:**
 
 ```c
 int sample(void)
@@ -132,7 +132,7 @@ int sample(void)
 }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int sample() {
@@ -140,7 +140,7 @@ static int sample() {
 }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void)
@@ -149,14 +149,14 @@ int main(void)
 }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def sample():
     return 0x69
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 This function takes no arguments. The result is in `eax`.
 

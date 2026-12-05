@@ -35,7 +35,7 @@ MIT
 
 ## 0:31–1:14 · Turn either error into an alert
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [backup-or-error-alert.png](../../../assets/illustrations/office-video/backup-or-error-alert.png) as @image1.
 
@@ -53,7 +53,7 @@ Load [backup-or-error-alert.png](../../../assets/illustrations/office-video/back
 
 ## 1:14–2:03 · Count alerts separately from error reasons
 
-**Screen shot · Full-screen insert**
+**Screen shot · Full-screen insert:**
 
 Load [backup-or-error-table.png](../../../assets/illustrations/office-video/backup-or-error-table.png) as @image1.
 

@@ -127,37 +127,37 @@ The other flags keep the starting value supplied by `calloc`.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 mark the second check reviewed; the flag is 1
 ```
 
-**C**
+**C:**
 
 ```c
 reviewed[1] = 1U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 reviewed[1] = 1;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 1; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 reviewed[1] = 1
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

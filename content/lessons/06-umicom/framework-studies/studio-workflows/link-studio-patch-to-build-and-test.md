@@ -28,7 +28,7 @@ Use a trusted, disposable C project with one working test and a Studio build tha
 3. Choose **Test Reviewed Patch**. Wait for completion and read the history again. If configuration or compilation stopped the job, the requested test phase may have no result.
 4. Make a small saved edit to a file in the patch. Read the history again. The earlier result remains available, and the follow-up read should tell you that the current files could not be confirmed.
 
-**Example output from two completed jobs**
+**Example output from two completed jobs:**
 
 ```text
 Build job #7: OK.

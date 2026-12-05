@@ -148,38 +148,38 @@ the whole program easy to see.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 group 1 passes twice; group 2 passes once
 total = passes in group 1 + passes in group 2
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned passed = 2U + 1U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int passed = 2 + 1;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 2 + 1; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 passed = 2 + 1
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

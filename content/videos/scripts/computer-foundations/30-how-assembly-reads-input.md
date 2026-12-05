@@ -39,7 +39,7 @@ MIT
 
 *On screen.* Show the exact NASM and linker commands from the lesson, then the separate test printf 'Ada\n'
 
-**x86-64 Linux**
+**x86-64 Linux:**
 
 ~~~bash
 nasm -f elf64 echo_input.asm -o echo_input.o

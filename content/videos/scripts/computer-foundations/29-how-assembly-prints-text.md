@@ -43,7 +43,7 @@ MIT
 
 *On screen.* Show the step-by-step commands nasm -f elf64 hello.asm -o hello.o, ld -e _start hello.o -o hello, and ./hello. Label the output as expected unless visibly run on set.
 
-**x86-64 Linux**
+**x86-64 Linux:**
 
 ~~~bash
 nasm -f elf64 hello.asm -o hello.o

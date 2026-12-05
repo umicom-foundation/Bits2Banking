@@ -31,7 +31,7 @@ MIT
 
 *On screen.* Show the three declarations from the written lesson. Add 3 to the remaining column when the third line is highlighted.
 
-**The three declarations**
+**The three declarations:**
 
 ~~~c
 int total = 5;
@@ -49,7 +49,7 @@ int remaining = total - completed;
 
 *On screen.* Show completed = 3; followed by remaining = total - completed;. Match each assignment with the one cell it changes.
 
-**Update and recalculate**
+**Update and recalculate:**
 
 ~~~c
 completed = 3;

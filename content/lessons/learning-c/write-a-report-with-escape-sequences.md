@@ -103,13 +103,13 @@ Change `\u00A3` to `\u00A9`, build again and run. The UTF-8 line should become `
 
 Read the number 41 written in hexadecimal. It has the decimal value 65. The number is the same even when a terminal uses a different display encoding.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 return four times sixteen plus one
 ```
 
-**C**
+**C:**
 
 ```c
 int sample(void)
@@ -118,7 +118,7 @@ int sample(void)
 }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int sample() {
@@ -126,7 +126,7 @@ static int sample() {
 }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void)
@@ -135,14 +135,14 @@ int main(void)
 }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def sample():
     return 0x41
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 This function takes no arguments. The result is in `eax`.
 

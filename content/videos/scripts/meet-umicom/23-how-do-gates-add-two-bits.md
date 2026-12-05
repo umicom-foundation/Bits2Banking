@@ -35,7 +35,7 @@ MIT
 
 ## 0:34–1:19 · Find the ones bit with XOR
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [backup-xor-count-bit.png](../../../assets/illustrations/office-video/backup-xor-count-bit.png) as @image1.
 
@@ -51,7 +51,7 @@ Load [backup-xor-count-bit.png](../../../assets/illustrations/office-video/backu
 
 ## 1:19–2:20 · Find the carry with AND
 
-**Screen shot · Full-screen insert**
+**Screen shot · Full-screen insert:**
 
 Load [backup-half-adder-file-count.png](../../../assets/illustrations/office-video/backup-half-adder-file-count.png) as @image1.
 

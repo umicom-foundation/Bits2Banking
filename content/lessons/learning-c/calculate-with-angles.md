@@ -118,37 +118,37 @@ degrees to radians before calling the functions.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 half turn has 180 degrees; quarter turn is half of that
 ```
 
-**C**
+**C:**
 
 ```c
 int quarter_turn = 180 / 2;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int quarterTurn = 180 / 2;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 180 / 2; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 quarter_turn = 180 // 2
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

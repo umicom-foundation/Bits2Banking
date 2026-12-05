@@ -41,7 +41,7 @@ MIT
 
 *On screen.* Show the two outcomes in labelled example terminal windows. Change the limit to 9 on the whiteboard; keep the source selection legible.
 
-**x86-64 Linux**
+**x86-64 Linux:**
 
 ~~~bash
 nasm -f elf64 check_total.asm -o check_total.o

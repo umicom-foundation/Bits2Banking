@@ -54,7 +54,7 @@ MIT
 
 ![Seven OSI layers with Application, Network and Physical highlighted for Sammy's three questions](../../../assets/illustrations/office-video/osi-request-cards.png)
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [osi-request-cards.png](../../../assets/illustrations/office-video/osi-request-cards.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

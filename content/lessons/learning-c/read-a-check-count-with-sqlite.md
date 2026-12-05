@@ -185,37 +185,37 @@ is still the same because it always counts rows where `completed` is zero.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 count each zero in 0, 1, 0, 0
 ```
 
-**C**
+**C:**
 
 ```c
 int pending = 1 + 0 + 1 + 1;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int pending = 1 + 0 + 1 + 1;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 1 + 0 + 1 + 1; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 pending = [0, 1, 0, 0].count(0)
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

@@ -29,7 +29,7 @@ Keep the supplied screen text legible. For a desk monitor or projector shot, sta
 
 ## Episode 1 · [Welcome to Bits2Banking](01-welcome-to-bits2banking.md)
 
-**1:32–2:19 · Projector**
+**1:32–2:19 · Projector:**
 
 [Load bits2banking-start-page.png](../../../assets/illustrations/office-video/bits2banking-start-page.png) as `@image1`.
 
@@ -37,25 +37,25 @@ Frame Sammy beside the office projector with the three course routes already vis
 
 ## Episode 2 · [What makes software open source?](02-open-source-and-closed-source.md)
 
-**0:00–0:40 · Monitor**
+**0:00–0:40 · Monitor:**
 
 [Load studio-hello-source.png](../../../assets/illustrations/office-video/studio-hello-source.png) as `@image1`.
 
 Start over Islam’s shoulder and push in on `@image1` on Sammy’s monitor. `@image2` points inside the quotation marks as he says, “This little program prints one line.” Keep the original greeting visible until the editing shot.
 
-**0:40–1:24 · Full screen**
+**0:40–1:24 · Full screen:**
 
 [Load studio-greeting.png](../../../assets/illustrations/office-video/studio-greeting.png) as `@image1`.
 
 Cut straight to `@image1` when Sammy asks Islam to change the words. Keep Sammy’s spoken line over the screen. Hold on the highlighted source line, then move to the matching After line so the viewer sees what changed.
 
-**1:24–2:20 · Monitor**
+**1:24–2:20 · Monitor:**
 
 [Load studio-example-licence.png](../../../assets/illustrations/office-video/studio-example-licence.png) as `@image1`.
 
 Frame `@image2` alongside `@image1`, with MIT legible in the left panel. When he says, “Check the licence,” move from the MIT label to the three permissions on the right. Keep the whole right panel in frame for his explanation.
 
-**2:20–3:09 · Monitor**
+**2:20–3:09 · Monitor:**
 
 [Load closed-source-example.png](../../../assets/illustrations/office-video/closed-source-example.png) as `@image1`.
 
@@ -63,13 +63,13 @@ Place `@image1` on Islam’s laptop as she turns it towards `@image2`. Move in o
 
 ## Episode 3 · [Why did we call it Bits2Banking?](03-why-bits2banking.md)
 
-**0:43–1:31 · Projector**
+**0:43–1:31 · Projector:**
 
 [Load bits-to-banking-route.png](../../../assets/illustrations/office-video/bits-to-banking-route.png) as `@image1`.
 
 Show `@image2` beside the projected `@image1`. Start close on Computer, then track right past Bits, Processor and Programming as Sammy follows the route. Let the last stop come into view at the end.
 
-**2:17–3:04 · Projector**
+**2:17–3:04 · Projector:**
 
 [Load cash-forecast-day-one.png](../../../assets/illustrations/office-video/cash-forecast-day-one.png) as `@image1`.
 
@@ -77,31 +77,31 @@ Start on `@image2` and the whole projected `@image1`. As Sammy asks whether ther
 
 ## Episode 4 · [What happens when you press a key?](04-a-look-inside-the-computer.md)
 
-**0:00–0:48 · Monitor**
+**0:00–0:48 · Monitor:**
 
 [Load calculator-answer.png](../../../assets/illustrations/office-video/calculator-answer.png) as `@image1`.
 
 Begin with Adam’s hand pressing Enter. Then push in on `@image1` on the office monitor. `@image2` points to the 8 as he says, “See the eight on the monitor?” Hold long enough to read the calculation and the result.
 
-**0:00–0:48 · Full screen**
+**0:00–0:48 · Full screen:**
 
 [Load calculator-input-output.png](../../../assets/illustrations/office-video/calculator-input-output.png) as `@image1`.
 
 After the calculator result, fill the frame with `@image1`. Keep Sammy’s explanation over the image and follow the arrows from keyboard to monitor before returning to the tower.
 
-**0:48–1:39 · Projector**
+**0:48–1:39 · Projector:**
 
 [Load tower-components.png](../../../assets/illustrations/office-video/tower-components.png) as `@image1`.
 
 Put `@image1` on the projector beside `@image2`. Start with CPU and its ALU. Move down to the GPU when Sara asks about it, then to Audio hardware before Islam plays the short sound.
 
-**1:39–2:34 · Projector**
+**1:39–2:34 · Projector:**
 
 [Load working-memory-and-startup.png](../../../assets/illustrations/office-video/working-memory-and-startup.png) as `@image1`.
 
 Frame `@image2` with the projected `@image1`. He points to RAM while the note is open, then to storage when it is saved. Hold on the final row as Islam asks about ROM and Sammy explains startup.
 
-**2:34–3:24 · Projector**
+**2:34–3:24 · Projector:**
 
 [Load gpu-dedicated-memory.png](../../../assets/illustrations/office-video/gpu-dedicated-memory.png) as `@image1`.
 
@@ -109,7 +109,7 @@ Zoom slowly into `@image1` as `@image2` points first to System RAM and then to D
 
 ## Episode 5 · [Can I leave a note on this computer?](05-start-a-handover-note.md)
 
-**1:19–2:10 · Monitor**
+**1:19–2:10 · Monitor:**
 
 [Load editor-first-note.png](../../../assets/illustrations/office-video/editor-first-note.png) as `@image1`.
 
@@ -117,7 +117,7 @@ Look past Adam’s hands at `@image1` in the text editor. `@image2` points to th
 
 ## Episode 6 · [How do you change one word without retyping the note?](06-edit-one-word.md)
 
-**1:21–2:10 · Full screen**
+**1:21–2:10 · Full screen:**
 
 [Load editor-correct-charger.png](../../../assets/illustrations/office-video/editor-correct-charger.png) as `@image1`.
 
@@ -125,7 +125,7 @@ Fill the frame with `@image1` and keep `@image2`’s instruction over it. Show t
 
 ## Episode 7 · [Where did you save it?](07-save-the-note-where-you-can-find-it.md)
 
-**1:22–2:15 · Monitor**
+**1:22–2:15 · Monitor:**
 
 [Load save-handover.png](../../../assets/illustrations/office-video/save-handover.png) as `@image1`.
 
@@ -133,7 +133,7 @@ Open wide on `@image2` and Islam at the desk. Zoom into `@image1` one stop at a 
 
 ## Episode 8 · [Can we record the return and keep the original?](08-keep-the-original-and-work-on-a-copy.md)
 
-**1:23–2:12 · Monitor**
+**1:23–2:12 · Monitor:**
 
 [Load handover-and-return.png](../../../assets/illustrations/office-video/handover-and-return.png) as `@image1`.
 
@@ -141,7 +141,7 @@ Use `@image1` on the monitor next to `@image2`. Keep both file titles visible as
 
 ## Episode 9 · [Is the laptop return complete?](09-a-rule-for-the-equipment-return.md)
 
-**1:19–2:08 · Projector**
+**1:19–2:08 · Projector:**
 
 [Load check-both-items.png](../../../assets/illustrations/office-video/check-both-items.png) as `@image1`.
 
@@ -149,13 +149,13 @@ Set `@image1` on the office projector. Keep `@image2` beside the left panel whil
 
 ## Episode 10 · [Can you read the note without opening the editor?](10-read-the-note-in-a-terminal.md)
 
-**1:30–2:27 · Monitor · PowerShell**
+**1:30–2:27 · Monitor · PowerShell:**
 
 [Load powershell-read-return.png](../../../assets/illustrations/office-video/powershell-read-return.png) as `@image1`.
 
 For the Windows take, show `@image1` on a desk monitor. `@image2` points at Get-Content after the folder and filename checks. Zoom in on that command and keep the prompt distinct from the words to type.
 
-**1:30–2:27 · Monitor · Bash alternative**
+**1:30–2:27 · Monitor · Bash alternative:**
 
 [Load bash-read-return.png](../../../assets/illustrations/office-video/bash-read-return.png) as `@image1`.
 
@@ -163,13 +163,13 @@ For the Bash take, show `@image1` on the desk monitor. `@image2` points at cat a
 
 ## Episode 11 · [Why is the terminal showing the old note?](11-why-the-terminal-shows-the-old-note.md)
 
-**0:00–0:38 · Monitor**
+**0:00–0:38 · Monitor:**
 
 [Load return-note-at-front-desk.png](../../../assets/illustrations/office-video/return-note-at-front-desk.png) as `@image1`.
 
 Show `@image1` in the editor as Sara tells Sammy she has saved the change. `@image2` points at Location: front desk. Hold the completed file for a beat before showing the stale terminal output.
 
-**0:38–1:23 · Full screen**
+**0:38–1:23 · Full screen:**
 
 [Load terminal-reread-return.png](../../../assets/illustrations/office-video/terminal-reread-return.png) as `@image1`.
 
@@ -177,7 +177,7 @@ Use `@image1` as the cutaway when `@image2` asks Sara to run the read again. Sta
 
 ## Episode 12 · [Which note has the answer?](12-find-the-right-answer-in-the-handover.md)
 
-**1:14–1:57 · Monitor**
+**1:14–1:57 · Monitor:**
 
 [Load handover-pickup.png](../../../assets/illustrations/office-video/handover-pickup.png) as `@image1`.
 
@@ -185,13 +185,13 @@ Show `@image1` on the front-desk monitor. `@image2` points to the title of the r
 
 ## Episode 13 · [If the USB cable fits, will it do the job?](13-usb-cables-that-look-the-same.md)
 
-**0:39–1:23 · Projector**
+**0:39–1:23 · Projector:**
 
 [Load usb-c-fit-and-function.png](../../../assets/illustrations/office-video/usb-c-fit-and-function.png) as `@image1`.
 
 Start with the unplugged practice cable in the foreground and `@image1` on the projector. `@image2` points from Connector to Port and cable as he explains what has to be supported. Keep the real connectors in a separate close-up.
 
-**1:23–2:10 · Office display**
+**1:23–2:10 · Office display:**
 
 [Load robot-drawing-practice-page.png](../../../assets/illustrations/office-video/robot-drawing-practice-page.png) as `@image1`.
 
@@ -199,13 +199,13 @@ Reveal `@image1` on the big screen after the input is selected. `@image2` gestur
 
 ## Episode 14 · [Can two computers talk without the internet?](14-network-without-the-internet.md)
 
-**1:27–2:15 · Monitor**
+**1:27–2:15 · Monitor:**
 
 [Load robot-drawing-practice-page.png](../../../assets/illustrations/office-video/robot-drawing-practice-page.png) as `@image1`.
 
 Look over Sara’s shoulder as `@image1` appears on her desk monitor. `@image2` points to the drawing on “Exactly.” Keep the practice-page heading in frame so the viewer sees that the result came from the local example.
 
-**2:15–3:02 · Projector**
+**2:15–3:02 · Projector:**
 
 [Load network-local-path.png](../../../assets/illustrations/office-video/network-local-path.png) as `@image1`.
 
@@ -213,7 +213,7 @@ Put `@image1` on the projector while `@image2` follows Sara’s request from the
 
 ## Episode 15 · [How does a browser request get onto a cable?](15-follow-the-browsers-request.md)
 
-**2:15–3:10 · Projector**
+**2:15–3:10 · Projector:**
 
 [Load osi-request-cards.png](../../../assets/illustrations/office-video/osi-request-cards.png) as `@image1`.
 
@@ -221,7 +221,7 @@ Show `@image2` standing beside the full projected `@image1`. Follow his finger d
 
 ## Episode 16 · [What can you say with one bit?](16-one-bit-two-answers.md)
 
-**0:39–1:23 · Full screen**
+**0:39–1:23 · Full screen:**
 
 [Load one-bit-collection.png](../../../assets/illustrations/office-video/one-bit-collection.png) as `@image1`.
 
@@ -229,13 +229,13 @@ Cut to `@image1` while `@image2` voices the agreed meanings. Hold both sides lon
 
 ## Learning C clip 36 · [How do you know your C tools are ready?](../learning-c/01-check-your-c-tools.md)
 
-**0:34–1:18 · Monitor · PowerShell**
+**0:34–1:18 · Monitor · PowerShell:**
 
 [Load compiler-version-powershell.png](../../../assets/illustrations/office-video/compiler-version-powershell.png) as `@image1`.
 
 For the Windows example, put `@image1` on the terminal monitor while `@image2` points at gcc --version. Zoom in on the command followed by the example version line.
 
-**0:34–1:18 · Monitor · Bash alternative**
+**0:34–1:18 · Monitor · Bash alternative:**
 
 [Load compiler-version-bash.png](../../../assets/illustrations/office-video/compiler-version-bash.png) as `@image1`.
 
@@ -243,19 +243,19 @@ For the Ubuntu example, show `@image1` on the terminal monitor. `@image2` points
 
 ## Learning C clip 46 · [How do you tell whether you saved C source?](../learning-c/11-save-a-source-file.md)
 
-**0:00–0:35 · Monitor**
+**0:00–0:35 · Monitor:**
 
 [Load studio-welcome-screen.png](../../../assets/illustrations/office-video/studio-welcome-screen.png) as `@image1`.
 
 Start with `@image1` on Sammy’s monitor. `@image2` points to Open Project or File in the Start row and then makes room for the editor close-up.
 
-**0:00–0:35 · Monitor · Studio editor**
+**0:00–0:35 · Monitor · Studio editor:**
 
 [Load studio-first-check-mockup.png](../../../assets/illustrations/learning-c/studio-first-check-mockup.png) as `@image1`.
 
 Replace the Welcome view with `@image1`. `@image2` points first to the File menu, then to the first_check.c tab. Zoom only after the tab is visible.
 
-**0:00–0:35 · Monitor · Plain-text alternative**
+**0:00–0:35 · Monitor · Plain-text alternative:**
 
 [Load text-editor-first-check-mockup.png](../../../assets/illustrations/learning-c/text-editor-first-check-mockup.png) as `@image1`.
 
@@ -263,7 +263,7 @@ If you film in a plain-text editor, use `@image1` for the code insert. `@image2`
 
 ## Learning C clip 47 · [What did the first release-check test actually check?](../learning-c/12-read-the-first-test-result.md)
 
-**1:19–2:13 · Full screen**
+**1:19–2:13 · Full screen:**
 
 [Load first-check-terminal-mockup.png](../../../assets/illustrations/learning-c/first-check-terminal-mockup.png) as `@image1`.
 
@@ -273,13 +273,13 @@ Cut to `@image1` while `@image2` explains why changing recorded to three can bui
 
 ## Episode 17 · [How do you read a binary number?](17-how-to-read-a-binary-number.md)
 
-**0:33–1:18 · Monitor**
+**0:33–1:18 · Monitor:**
 
 [Load binary-four-places.png](../../../assets/illustrations/office-video/binary-four-places.png) as @image1.
 
 Over @image4’s shoulder, zoom in to @image1 on the desk monitor. @image2 points from right to left along the place labels. Keep the result cropped out until @image5 has read the digits, then widen the frame to show the sum.
 
-**1:18–2:11 · Projector**
+**1:18–2:11 · Projector:**
 
 [Load binary-build-six.png](../../../assets/illustrations/office-video/binary-build-six.png) as @image1.
 
@@ -287,13 +287,13 @@ Put @image1 on the projector. Start with @image5 pointing to the four blank card
 
 ## Episode 18 · [How much fits in one byte?](18-what-is-in-a-byte.md)
 
-**0:34–1:18 · Projector**
+**0:34–1:18 · Projector:**
 
 [Load byte-eight-positions.png](../../../assets/illustrations/office-video/byte-eight-positions.png) as @image1.
 
 Start on @image3 with the eight physical boxes. Pan to @image1 on the meeting-room screen. @image2 traces the labels from 1 back to 128 while @image4 turns the paper strip over.
 
-**1:18–2:08 · Full-screen insert**
+**1:18–2:08 · Full-screen insert:**
 
 [Load byte-counting-patterns.png](../../../assets/illustrations/office-video/byte-counting-patterns.png) as @image1.
 
@@ -301,13 +301,13 @@ Crop @image1 to the four two-bit patterns first as @image2 names them. Pull back
 
 ## Episode 19 · [How does a byte become a letter?](19-how-a-byte-becomes-text.md)
 
-**0:34–1:19 · Monitor**
+**0:34–1:19 · Monitor:**
 
 [Load utf8-byte-two-readings.png](../../../assets/illustrations/office-video/utf8-byte-two-readings.png) as @image1.
 
 Begin beside @image5 at the monitor, then push in to @image1. @image2 traces the 64 and 1 place values. Hold the same bit pattern in frame while @image3 compares the two readings.
 
-**1:19–2:17 · Full-screen insert**
+**1:19–2:17 · Full-screen insert:**
 
 [Load utf8-a-and-e-acute.png](../../../assets/illustrations/office-video/utf8-a-and-e-acute.png) as @image1.
 
@@ -315,13 +315,13 @@ Cut to @image1 when @image5 finishes typing. Reveal the é row after @image3 ask
 
 ## Episode 20 · [Can this file be copied?](20-when-does-and-say-yes.md)
 
-**0:31–1:13 · Monitor**
+**0:31–1:13 · Monitor:**
 
 [Load backup-and-copy-check.png](../../../assets/illustrations/office-video/backup-and-copy-check.png) as @image1.
 
 Zoom to @image1 over @image3’s shoulder. @image2 traces each input. Reveal the Wait result after @image5 asks what the two bits give.
 
-**1:13–2:02 · Full-screen insert**
+**1:13–2:02 · Full-screen insert:**
 
 [Load backup-and-copy-table.png](../../../assets/illustrations/office-video/backup-and-copy-table.png) as @image1.
 
@@ -329,13 +329,13 @@ Show @image1 with the two input headings visible. Follow the 1,1 row when @image
 
 ## Episode 21 · [When should a backup report an error?](21-when-does-or-say-yes.md)
 
-**0:31–1:14 · Monitor**
+**0:31–1:14 · Monitor:**
 
 [Load backup-or-error-alert.png](../../../assets/illustrations/office-video/backup-or-error-alert.png) as @image1.
 
 Move from @image3 to @image1. @image2 traces Write error to Alert, and the frame widens to show both inputs.
 
-**1:14–2:03 · Full-screen insert**
+**1:14–2:03 · Full-screen insert:**
 
 [Load backup-or-error-table.png](../../../assets/illustrations/office-video/backup-or-error-table.png) as @image1.
 
@@ -343,13 +343,13 @@ Show @image1 after @image3 asks about both errors. Hold the 1,1 row, then go bac
 
 ## Episode 22 · [Which files still need to be copied?](22-what-does-not-flip.md)
 
-**0:29–1:09 · Monitor**
+**0:29–1:09 · Monitor:**
 
 [Load backup-not-needs-copy.png](../../../assets/illustrations/office-video/backup-not-needs-copy.png) as @image1.
 
 Zoom to @image1 as @image5 points to notes.txt. @image2 follows the single input through NOT and stops at To copy.
 
-**1:09–1:54 · Full-screen insert**
+**1:09–1:54 · Full-screen insert:**
 
 [Load backup-not-copy-table.png](../../../assets/illustrations/office-video/backup-not-copy-table.png) as @image1.
 
@@ -357,13 +357,13 @@ Show @image1 as @image2 explains the two rows. Let @image5 point at the second r
 
 ## Episode 23 · [How do gates count two files?](23-how-do-gates-add-two-bits.md)
 
-**0:34–1:19 · Projector**
+**0:34–1:19 · Projector:**
 
 [Load backup-xor-count-bit.png](../../../assets/illustrations/office-video/backup-xor-count-bit.png) as @image1.
 
 Start wide with @image2 next to @image1. Read the two middle rows and push in on the last row when @image2 compares OR with XOR.
 
-**1:19–2:20 · Full-screen insert**
+**1:19–2:20 · Full-screen insert:**
 
 [Load backup-half-adder-file-count.png](../../../assets/illustrations/office-video/backup-half-adder-file-count.png) as @image1.
 

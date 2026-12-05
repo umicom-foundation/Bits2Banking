@@ -35,7 +35,7 @@ MIT
 
 ## 0:34–1:18 · Fill the eight positions
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [byte-eight-positions.png](../../../assets/illustrations/office-video/byte-eight-positions.png) as @image1.
 
@@ -53,7 +53,7 @@ Load [byte-eight-positions.png](../../../assets/illustrations/office-video/byte-
 
 ## 1:18–2:08 · Count the patterns, starting at zero
 
-**Screen shot · Full-screen insert**
+**Screen shot · Full-screen insert:**
 
 Load [byte-counting-patterns.png](../../../assets/illustrations/office-video/byte-counting-patterns.png) as @image1.
 

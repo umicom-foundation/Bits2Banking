@@ -99,14 +99,14 @@ Close the file tab and reopen `first_check.c` from your practice folder. Check t
 
 The comparison returns `1` when both numbers are 4. It returns `0` when the recorded number is 3 and the expected number is 4. These are comparison results. The full program above translates a match into the shell's success status.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 if recorded equals expected, return 1
 return 0
 ```
 
-**C**
+**C:**
 
 ```c
 int counts_match(int recorded, int expected)
@@ -115,7 +115,7 @@ int counts_match(int recorded, int expected)
 }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int countsMatch(int recorded, int expected) {
@@ -123,7 +123,7 @@ static int countsMatch(int recorded, int expected) {
 }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void)
@@ -135,14 +135,14 @@ int main(void)
 }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def counts_match(recorded, expected):
     return int(recorded == expected)
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 The two inputs arrive in `edi` and `esi`. `sete` sets the low byte of the result to one when the comparison finds them equal.
 

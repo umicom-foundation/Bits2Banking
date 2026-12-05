@@ -31,7 +31,7 @@ Use a disposable practice project and a Studio build that offers Check Applied F
 
 ## Read the result
 
-**Example output for a one-file patch**
+**Example output for a one-file patch:**
 
 ```text
 Patch studio.practice

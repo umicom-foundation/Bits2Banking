@@ -91,10 +91,10 @@ The first branch skips the 64-byte header. Its target is byte 64, counting
 from zero. An Arm64 instruction takes four bytes, so that instruction
 needs bytes 64, 65, 66 and 67.
 
-~~~text
+```text
 Byte offsets    0 .............. 63    64 65 66 67
                 |    Image header  |  | first word |
-~~~
+```
 
 Count the bytes in a 67-byte file. Its last byte has offset 66, so the
 branch target is present but the word is incomplete. The Image check

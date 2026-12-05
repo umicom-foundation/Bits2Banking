@@ -46,7 +46,7 @@ MIT
 
 ![Decision diagram showing waiting for charger with one item present and complete with both items present](../../../assets/illustrations/office-video/check-both-items.png)
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [check-both-items.png](../../../assets/illustrations/office-video/check-both-items.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

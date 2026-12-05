@@ -177,37 +177,37 @@ a partly counted report could give the reader the wrong result.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 count how many entries equal pass in pass, skip, fail, pass
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned passed = 1U + 0U + 0U + 1U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int passed = 1 + 0 + 0 + 1;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 1 + 0 + 0 + 1; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 passed = ['pass', 'skip', 'fail', 'pass'].count('pass')
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

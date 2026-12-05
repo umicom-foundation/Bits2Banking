@@ -101,37 +101,37 @@ both spellings name the same type.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 pending = 8 minus 5
 ```
 
-**C**
+**C:**
 
 ```c
 check_count pending = 8UL - 5UL;
 ```
 
-**Java**
+**Java:**
 
 ```java
 long pending = 8L - 5L;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 8 - 5; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 pending = 8 - 5
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

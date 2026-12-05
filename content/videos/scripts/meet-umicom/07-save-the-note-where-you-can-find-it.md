@@ -44,7 +44,7 @@ MIT
 
 ![Folder mock-up pointing from Documents to Equipment notes and the saved handover.txt](../../../assets/illustrations/office-video/save-handover.png)
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [save-handover.png](../../../assets/illustrations/office-video/save-handover.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

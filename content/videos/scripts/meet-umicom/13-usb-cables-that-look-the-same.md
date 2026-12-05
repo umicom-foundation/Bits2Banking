@@ -34,7 +34,7 @@ MIT
 
 ![Three checks for the connector, display-capable port and cable, and selected display input](../../../assets/illustrations/office-video/usb-c-fit-and-function.png)
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [usb-c-fit-and-function.png](../../../assets/illustrations/office-video/usb-c-fit-and-function.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -48,7 +48,7 @@ Load [usb-c-fit-and-function.png](../../../assets/illustrations/office-video/usb
 
 *Use the supported port and cable. Show the display selecting its matching input if needed. Hold on the drawing once displayed. For an illustrative take, label the display as a mock-up.*
 
-**Screen shot · Office display**
+**Screen shot · Office display:**
 
 Load [robot-drawing-practice-page.png](../../../assets/illustrations/office-video/robot-drawing-practice-page.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

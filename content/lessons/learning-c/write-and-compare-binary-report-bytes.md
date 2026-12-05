@@ -130,13 +130,13 @@ Run the executable again with the same filename. It should refuse to create it. 
 
 Read the number 42 written in hexadecimal. It has the decimal value 66. The number is the same even when a terminal uses a different display encoding.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 return four times sixteen plus two
 ```
 
-**C**
+**C:**
 
 ```c
 int sample(void)
@@ -145,7 +145,7 @@ int sample(void)
 }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int sample() {
@@ -153,7 +153,7 @@ static int sample() {
 }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void)
@@ -162,14 +162,14 @@ int main(void)
 }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def sample():
     return 0x42
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 This function takes no arguments. The result is in `eax`.
 

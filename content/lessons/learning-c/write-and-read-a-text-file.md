@@ -151,37 +151,37 @@ To practise again, provide another new filename.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 report the known count for the fixed input: 3
 ```
 
-**C**
+**C:**
 
 ```c
 puts("Checks: 3");
 ```
 
-**Java**
+**Java:**
 
 ```java
 System.out.println("Checks: 3");
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { print(3); return 0; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 print('Checks: 3')
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

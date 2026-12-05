@@ -223,14 +223,18 @@ def test_course_links_resolve_to_declared_resources():
                     local_guides.add(reference)
                 # A messaging chapter may link to its own paired manuscript. Establish that
                 # identity from the native course registry and its exact companion resource.
-                if current.startswith("data-and-messaging/lessons/"):
-                    module = root / "data-and-messaging"
+                # Treasury chapters retain their authored framework-studies paths. Apply the
+                # same exact pairing and companion-pack checks instead of guessing a directory.
+                module_name = current.split("/", 1)[0]
+                if module_name in {"data-and-messaging", "treasury-operations"} and "/lessons/" in current:
+                    module = root / module_name
                     registry = json.loads((module / "course.json").read_text(encoding="utf-8"))
                     pair = next(row for row in registry["lessons"]
-                                if "data-and-messaging/" + row["path"] == current)
+                                if module_name + "/" + row["path"] == current)
                     paired_source = (module / pair["manuscript"]).resolve().relative_to(ROOT).as_posix()
                     if reference == paired_source:
-                        companion = json.loads((ROOT / "learning-packs/framework-and-finance-data-and-messaging.json").read_text(encoding="utf-8"))
+                        companion_path = ROOT / "learning-packs" / f"framework-and-finance-{module_name}.json"
+                        companion = json.loads(companion_path.read_text(encoding="utf-8"))
                         assert {"path": reference, "kind": "lesson"} in [
                             {"path": item["path"], "kind": item["kind"]} for item in companion["resources"]]
                         local_guides.add(reference)
@@ -312,7 +316,9 @@ def _course_lesson_count(manifest_name):
         # These packs have a project introduction and written lessons. They
         # can be read offline without a parallel HTML course descriptor.
         project = manifest_name.removesuffix("-desktop-workflows.json")
-        guide = f"content/library/projects/{project}.md"
+        # Umicom Desk's original project guide keeps its public desktop.md address.
+        guide_name = "desktop" if project == "desk" else project
+        guide = f"content/library/projects/{guide_name}.md"
         directory = ROOT / "content/lessons" / project
         lessons = {file.relative_to(ROOT).as_posix() for file in directory.glob("*.md")}
         manifest = json.loads((ROOT / "learning-packs" / manifest_name).read_text(encoding="utf-8"))
@@ -371,6 +377,12 @@ def _course_lesson_count(manifest_name):
                          "content/library/language-courses/c-and-assembly.md"}
         assert finder_guides <= {r["path"] for r in manifest["resources"] if r["kind"] == "guide"}
         expected.difference_update(finder_guides)
+        # The virtual-machine project guide includes one authored boot-media lesson
+        # outside the library directory. Verify that exact dependency before counting it.
+        virtual_pc_lesson = "content/simple-steps/boot-media/review-a-pc-guest.md"
+        virtual_machine_guide = ROOT / "content/library/projects/virtual-machine.md"
+        assert "../../simple-steps/boot-media/review-a-pc-guest.md" in virtual_machine_guide.read_text(encoding="utf-8")
+        expected.add(virtual_pc_lesson)
         assert [entry["kind"] for entry in manifest["resources"] if entry["path"] == chooser] == ["guide"]
         lessons = [entry["path"] for entry in manifest["resources"] if entry["kind"] == "lesson"]
         assert expected and len(lessons) == len(expected) and set(lessons) == expected

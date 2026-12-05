@@ -23,7 +23,7 @@ MIT
 
 *On screen.* Use a diagram at the office terminal. Show the call RemainingLessons(5, 2) on the left and the function definition on the right.
 
-**The call**
+**The call:**
 
 ~~~c
 int remaining = RemainingLessons(5, 2);

@@ -155,37 +155,37 @@ because those strings are set by different calls.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 display the fixed pending count 3
 ```
 
-**C**
+**C:**
 
 ```c
 gtk_label_set_text(label, "Pending checks: 3");
 ```
 
-**Java**
+**Java:**
 
 ```java
 int pending = 3;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { print(3); return 0; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 print('Pending checks: 3')
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

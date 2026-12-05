@@ -46,7 +46,7 @@ MIT
 
 ![Two file mock-ups showing where the charger, return status and front desk location are recorded](../../../assets/illustrations/office-video/handover-pickup.png)
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [handover-pickup.png](../../../assets/illustrations/office-video/handover-pickup.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

@@ -177,38 +177,38 @@ and neither equals it.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 left = 30; right = 11
 if left > right: first = right
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned first = (30U > 11U) ? 11U : 30U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int first = Math.min(30, 11);
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { if (30 > 11) { return 11; } return 30; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 first = min(30, 11)
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

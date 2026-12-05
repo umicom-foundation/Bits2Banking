@@ -23,7 +23,7 @@ MIT
 
 *On screen.* At the office, Sammy and Islam use a whiteboard with three boxes above the course's for loop: Start, Test, Update.
 
-**The for loop**
+**The for loop:**
 
 ~~~c
 for (int step = 1; step <= 3; step = step + 1) {

@@ -169,13 +169,13 @@ Change `completed` from `3` to `1`, then build and run again. The title should r
 
 Use width 400, completed count 3 and total 4. Each example returns 300. Keep the total positive and the completed count within that total.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 return width times completed, divided by total using integer division
 ```
 
-**C**
+**C:**
 
 ```c
 int filled_width(int width, int completed, int total)
@@ -184,7 +184,7 @@ int filled_width(int width, int completed, int total)
 }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int filledWidth(int width, int completed, int total) {
@@ -192,7 +192,7 @@ static int filledWidth(int width, int completed, int total) {
 }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void)
@@ -204,14 +204,14 @@ int main(void)
 }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def filled_width(width, completed, total):
     return width * completed // total
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 Put the three inputs in `edi`, `esi` and `edx`. The program moves the divisor to `ecx` before preparing the dividend. The result is in `eax`. These examples compare the number itself. A process exit status cannot show the full value 300 on all systems.
 

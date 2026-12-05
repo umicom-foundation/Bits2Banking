@@ -37,7 +37,7 @@ MIT
 
 ## 0:33–1:18 · Give each place a value
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [binary-four-places.png](../../../assets/illustrations/office-video/binary-four-places.png) as @image1.
 
@@ -57,7 +57,7 @@ Load [binary-four-places.png](../../../assets/illustrations/office-video/binary-
 
 ## 1:18–2:11 · Build six from the same places
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [binary-build-six.png](../../../assets/illustrations/office-video/binary-build-six.png) as @image1.
 

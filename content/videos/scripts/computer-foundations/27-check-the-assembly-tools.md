@@ -33,7 +33,7 @@ MIT
 
 *On screen.* Show uname -m, nasm -v and ld --version one line at a time. Label all outputs as examples and highlight x86_64.
 
-**Ubuntu terminal**
+**Ubuntu terminal:**
 
 ~~~bash
 uname -m

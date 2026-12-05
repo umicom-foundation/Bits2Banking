@@ -44,7 +44,7 @@ The header declares the function. The implementation checks the counts
 and writes the result through `out`. The main file calls the function
 and displays the result.
 
-**main.c**
+**main.c:**
 
 ```c
 /*-----------------------------------------------------------------------------
@@ -80,7 +80,7 @@ int main(void)
 }
 ```
 
-**report.h**
+**report.h:**
 
 ```c
 /*-----------------------------------------------------------------------------
@@ -107,7 +107,7 @@ int report_remaining(unsigned planned, unsigned complete, unsigned *out);
 #endif
 ```
 
-**report.c**
+**report.c:**
 
 ```c
 /*-----------------------------------------------------------------------------
@@ -140,8 +140,9 @@ int report_remaining(unsigned planned, unsigned complete, unsigned *out)
 }
 ```
 
-**Makefile**
+**Makefile:**
 
+<!-- markdownlint-disable MD010 -->
 ```makefile
 # Umicom Bits2Banking
 # File: labs/native/first-c-programs/course-outline/report_build/Makefile
@@ -173,6 +174,7 @@ main.o: main.c report.h
 report.o: report.c report.h
 	$(CC) $(CPPFLAGS) $(CFLAGS) -c $< -o $@
 ```
+<!-- markdownlint-enable MD010 -->
 
 Make targets name files or actions. The files after the colon are
 **prerequisites**. A recipe describes how to produce the target.
@@ -213,37 +215,37 @@ separator, check the indentation of the recipe lines and save again.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 pending = eight planned minus five complete
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned pending = 8U - 5U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int pending = 8 - 5;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 8 - 5; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 pending = 8 - 5
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

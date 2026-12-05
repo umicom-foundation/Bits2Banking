@@ -130,37 +130,37 @@ each text row available for the terminating null character.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 choose group 2, check 1; read 22 ms
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned duration = durations[1][0];
 ```
 
-**Java**
+**Java:**
 
 ```java
 int duration = durations[1][0];
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { int first_check_group_two = 22; return first_check_group_two; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 duration = durations[1][0]
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

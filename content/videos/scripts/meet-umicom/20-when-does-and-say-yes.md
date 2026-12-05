@@ -35,7 +35,7 @@ MIT
 
 ## 0:31–1:13 · Put one bit on each input
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [backup-and-copy-check.png](../../../assets/illustrations/office-video/backup-and-copy-check.png) as @image1.
 
@@ -51,7 +51,7 @@ Load [backup-and-copy-check.png](../../../assets/illustrations/office-video/back
 
 ## 1:13–2:02 · Read every possible input pair
 
-**Screen shot · Full-screen insert**
+**Screen shot · Full-screen insert:**
 
 Load [backup-and-copy-table.png](../../../assets/illustrations/office-video/backup-and-copy-table.png) as @image1.
 

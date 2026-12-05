@@ -226,7 +226,7 @@ millisecond for this comparison. That gives 60, 75 and 90. Their sum is 225
 and the mean is 75 tenths, or 7.5 milliseconds. The integer division is exact
 for these inputs. The complete C program above keeps fractional measurements.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 total = 60 + 75 + 90
@@ -234,21 +234,21 @@ mean_in_tenths = total / 3
 report mean_in_tenths
 ```
 
-**C calculation**
+**C calculation:**
 
 ```c
 int mean_in_tenths = (60 + 75 + 90) / 3;
 printf("%d\n", mean_in_tenths);
 ```
 
-**Java calculation**
+**Java calculation:**
 
 ```java
 int meanInTenths = (60 + 75 + 90) / 3;
 System.out.println(meanInTenths);
 ```
 
-**Umicom C calculation**
+**Umicom C calculation:**
 
 ```c
 int main(void)
@@ -259,14 +259,14 @@ int main(void)
 }
 ```
 
-**Python calculation**
+**Python calculation:**
 
 ```python
 mean_in_tenths = (60 + 75 + 90) // 3
 print(mean_in_tenths)
 ```
 
-**x86-64 Assembly, GNU assembler syntax**
+**x86-64 Assembly, GNU assembler syntax:**
 
 ```asm
 .text

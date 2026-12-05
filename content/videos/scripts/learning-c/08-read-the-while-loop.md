@@ -23,7 +23,7 @@ MIT
 
 *On screen.* Stay at the same office board. Put the for loop on the left and the written lesson's while loop on the right.
 
-**The while loop**
+**The while loop:**
 
 ~~~c
 int step = 1;

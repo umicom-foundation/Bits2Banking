@@ -64,13 +64,13 @@ ls
 cat 'return.txt'
 ~~~
 
-**Screen shot · Monitor · PowerShell**
+**Screen shot · Monitor · PowerShell:**
 
 Load [powershell-read-return.png](../../../assets/illustrations/office-video/powershell-read-return.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
 *For the Windows take, show `@image1` on a desk monitor. `@image2` points at Get-Content after the folder and filename checks. Zoom in on that command and keep the prompt distinct from the words to type.*
 
-**Screen shot · Monitor · Bash alternative**
+**Screen shot · Monitor · Bash alternative:**
 
 Load [bash-read-return.png](../../../assets/illustrations/office-video/bash-read-return.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

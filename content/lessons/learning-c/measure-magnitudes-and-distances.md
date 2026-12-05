@@ -114,38 +114,38 @@ of a separate, fixed number.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 distance = square root of (3 squared + 4 squared)
 ```
 
-**C**
+**C:**
 
 ```c
 double distance = hypot(3.0, 4.0);
 ```
 
-**Java**
+**Java:**
 
 ```java
 double distance = Math.hypot(3.0, 4.0);
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 3 * 3 + 4 * 4; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 from math import hypot
 distance = hypot(3, 4)
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

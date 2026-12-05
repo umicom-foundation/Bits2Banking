@@ -33,25 +33,25 @@ MIT
 
 *On screen.* Show separate version-check cards for the guide's Windows and Ubuntu routes. On the Windows route use the terminal where GCC from the guide is visible.
 
-**Windows GCC route**
+**Windows GCC route:**
 
 ~~~powershell
 gcc --version
 ~~~
 
-**Ubuntu 24.04 Bash route**
+**Ubuntu 24.04 Bash route:**
 
 ~~~bash
 gcc-14 --version
 ~~~
 
-**Screen shot · Monitor · PowerShell**
+**Screen shot · Monitor · PowerShell:**
 
 Load [compiler-version-powershell.png](../../../assets/illustrations/office-video/compiler-version-powershell.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
 *For the Windows example, put `@image1` on the terminal monitor while `@image2` points at gcc --version. Zoom in on the command followed by the example version line.*
 
-**Screen shot · Monitor · Bash alternative**
+**Screen shot · Monitor · Bash alternative:**
 
 Load [compiler-version-bash.png](../../../assets/illustrations/office-video/compiler-version-bash.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

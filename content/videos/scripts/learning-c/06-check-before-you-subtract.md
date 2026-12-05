@@ -31,7 +31,7 @@ MIT
 
 *On screen.* Put the four invalid conditions in separate boxes joining at or. Highlight completed > total for this example.
 
-**The check shown in the lesson**
+**The check shown in the lesson:**
 
 ~~~c
 if (total < 0 || total > 1000 || completed < 0 || completed > total) {

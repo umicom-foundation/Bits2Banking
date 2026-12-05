@@ -35,7 +35,7 @@ MIT
 
 *On screen.* Show the exact course source, with main highlighted first and puts highlighted second. Keep the complete source visible.
 
-**Learner's complete source**
+**Learner's complete source:**
 
 ~~~c
 #include <stdio.h>
@@ -55,14 +55,14 @@ int main(void)
 
 *On screen.* Show both distinct command cards. PowerShell: gcc handover.c -o handover.exe, then .\handover.exe. Ubuntu: gcc-14 handover.c -o handover, then ./handover. Show the appropriate output.
 
-**Windows PowerShell**
+**Windows PowerShell:**
 
 ~~~powershell
 gcc handover.c -o handover.exe
 .\handover.exe
 ~~~
 
-**Ubuntu Bash**
+**Ubuntu Bash:**
 
 ~~~bash
 gcc-14 handover.c -o handover

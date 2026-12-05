@@ -122,37 +122,37 @@ output. The keyword did not change the arithmetic.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 next_count = 7 + 1
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned next_count = 7U + 1U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int nextCount = 7 + 1;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 7 + 1; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 next_count = 7 + 1
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

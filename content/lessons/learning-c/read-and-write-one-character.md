@@ -127,37 +127,37 @@ is neither supported letter.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 accepted = first character is 'R' or is 'H'
 ```
 
-**C**
+**C:**
 
 ```c
 int accepted = status == 'R' || status == 'H';
 ```
 
-**Java**
+**Java:**
 
 ```java
 boolean accepted = status == 'R' || status == 'H';
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { int status = 82; return status == 82 || status == 72; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 accepted = status in ('R', 'H')
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

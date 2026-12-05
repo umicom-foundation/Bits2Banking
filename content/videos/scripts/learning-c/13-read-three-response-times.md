@@ -31,7 +31,7 @@ MIT
 
 *On screen.* Enter 6.0 7.5 9.0 as a labelled practice run. Box the three values and show the expected average.
 
-**Expected terminal conversation**
+**Expected terminal conversation:**
 
 ~~~text
 Enter three response times in milliseconds:

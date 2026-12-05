@@ -150,7 +150,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Shell and text-processing foundations | `learning-packs/shell-text-foundations.json` | 12 |
 | Application languages and rules | `learning-packs/application-language-foundations.json` | 16 |
 | Arrays, graphics and parallel computing | `learning-packs/numerical-graphics-foundations.json` | 14 |
-| From Bites, Byes, Computers, Programming to Banking Technology | `learning-packs/computer-to-c.json` | 15 |
+| From Bites, Byes, Computers, Programming to Banking Technology | `learning-packs/computer-to-c.json` | 16 |
 | RISC-V Assembly in a Linux terminal | `learning-packs/computer-to-c-riscv64.json` | 4 |
 | Count classroom supplies in C | `learning-packs/classroom-stock.json` | 5 |
 | Learning C foundations | `learning-packs/c-language-foundations.json` | 5 |
@@ -182,8 +182,8 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Characters and operators in C | `learning-packs/c-characters-and-operators.json` | 4 |
 | Tables, text and file streams in C | `learning-packs/c-report-data.json` | 3 |
 | First projects in computing | `learning-packs/first-projects.json` | 15 |
-| Building a Compiler in C | `learning-packs/building-a-compiler-in-c.json` | 128 |
-| Building a Compiler in C — continuation | `learning-packs/building-a-compiler-in-c-continuation.json` | 6 |
+| Building a Compiler in C | `learning-packs/building-a-compiler-in-c.json` | 129 |
+| Building a Compiler in C — continuation | `learning-packs/building-a-compiler-in-c-continuation.json` | 7 |
 | Building a Text Editor in C | `learning-packs/building-a-text-editor.json` | 14 |
 | Building a Web Server in C | `learning-packs/building-a-web-server-in-c.json` | 60 |
 | Building Bitcoin from Scratch Using Assembly and C | `learning-packs/building-bitcoin-in-c.json` | 3 |
@@ -194,7 +194,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Introduction to Distributed Learning, Blockchain and Verifiable AI | `learning-packs/distributed-learning.json` | 95 |
 | Financial Instruments Pricing Using C, C++ and Java | `learning-packs/financial-instruments-pricing.json` | 4 |
 | Learning Accounting and Financial Controls | `learning-packs/framework-and-finance-accounting-and-control.json` | 2 |
-| Introduction to Banking and Payments | `learning-packs/framework-and-finance-banking-and-payments.json` | 25 |
+| Introduction to Banking and Payments | `learning-packs/framework-and-finance-banking-and-payments.json` | 29 |
 | Learning Build and Runtime Diagnostics | `learning-packs/framework-and-finance-builds-and-diagnostics.json` | 2 |
 | Introduction to Commodity and Digital-Asset Systems | `learning-packs/framework-and-finance-commodities-and-digital-assets.json` | 2 |
 | Learning Data and Messaging Services | `learning-packs/framework-and-finance-data-and-messaging.json` | 4 |
@@ -202,9 +202,9 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Introduction to Umicom Framework Architecture | `learning-packs/framework-and-finance-framework-boundaries.json` | 2 |
 | Introduction to Native AI and Retrieval | `learning-packs/framework-and-finance-native-ai-and-learning.json` | 2 |
 | Introduction to Secure Connected Services | `learning-packs/framework-and-finance-secure-connected-services.json` | 2 |
-| Learning Studio Documents and Visual Design | `learning-packs/framework-and-finance-studio-workflows.json` | 8 |
-| Introduction to Trading and Post-Trade Systems | `learning-packs/framework-and-finance-trading-and-posttrade.json` | 33 |
-| Introduction to Treasury Management Systems | `learning-packs/framework-and-finance-treasury-operations.json` | 2 |
+| Learning Studio Documents and Visual Design | `learning-packs/framework-and-finance-studio-workflows.json` | 11 |
+| Introduction to Trading and Post-Trade Systems | `learning-packs/framework-and-finance-trading-and-posttrade.json` | 34 |
+| Introduction to Treasury Management Systems | `learning-packs/framework-and-finance-treasury-operations.json` | 5 |
 | Introduction to Bitcoin | `learning-packs/introduction-to-bitcoin.json` | 3 |
 | Introduction to Bitcoin Source Code | `learning-packs/introduction-to-bitcoin-source-code.json` | 3 |
 | Introduction to Blockchain | `learning-packs/introduction-to-blockchain.json` | 3 |
@@ -218,32 +218,32 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning Algorithms | `learning-packs/learning-algorithms.json` | 9 |
 | Android Development | `learning-packs/learning-android.json` | 18 |
 | Learning Bootstrap | `learning-packs/learning-bootstrap.json` | 2 |
-| Learning C | `learning-packs/learning-c.json` | 41 |
+| Learning C | `learning-packs/learning-c.json` | 86 |
 | Learning CMake | `learning-packs/learning-cmake.json` | 12 |
 | Learning CakePHP | `learning-packs/learning-cakephp.json` | 2 |
 | Build an Umicom-style framework from scratch in Java | `learning-packs/building-umicom-framework-in-java.json` | 2 |
 | Build an Umicom-style framework from scratch in PHP | `learning-packs/building-umicom-framework-in-php.json` | 2 |
 | Learning CodeIgniter | `learning-packs/learning-codeigniter.json` | 2 |
 | Introduction to Computers | `learning-packs/learning-computer-architecture.json` | 8 |
-| Learning C++ | `learning-packs/learning-cpp.json` | 9 |
+| Learning C++ | `learning-packs/learning-cpp.json` | 10 |
 | Learning CSS | `learning-packs/learning-css.json` | 8 |
 | Learning Cyber Security | `learning-packs/learning-cyber-security.json` | 24 |
-| Learning D Language | `learning-packs/learning-d.json` | 62 |
+| Learning D Language | `learning-packs/learning-d.json` | 63 |
 | Learning Data Structures | `learning-packs/learning-data-structures.json` | 25 |
 | Learning Flutter | `learning-packs/learning-flutter.json` | 20 |
 | Learning GTK4 | `learning-packs/learning-gtk4.json` | 26 |
 | Learning HDL and VHDL | `learning-packs/learning-hdl-vhdl.json` | 50 |
 | Learning HTML | `learning-packs/learning-html.json` | 16 |
 | Learning iPhone Development | `learning-packs/learning-iphone-development.json` | 18 |
-| Learning Java | `learning-packs/learning-java.json` | 55 |
+| Learning Java | `learning-packs/learning-java.json` | 56 |
 | Web development and web servers | `learning-packs/learning-web-servers.json` | 22 |
 | Learning JavaScript | `learning-packs/learning-javascript.json` | 13 |
 | Learning Kotlin | `learning-packs/learning-kotlin.json` | 20 |
-| Learning Laravel | `learning-packs/learning-laravel.json` | 3 |
+| Learning Laravel | `learning-packs/learning-laravel.json` | 7 |
 | Learning Linux Development | `learning-packs/learning-linux-development.json` | 3 |
 | Learning NoSQL and MongoDB | `learning-packs/learning-nosql.json` | 8 |
 | Learning Pascal | `learning-packs/learning-pascal.json` | 24 |
-| Learning PHP | `learning-packs/learning-php.json` | 12 |
+| Learning PHP | `learning-packs/learning-php.json` | 13 |
 | Learning Pine Script | `learning-packs/learning-pinescript.json` | 10 |
 | Learning Python | `learning-packs/learning-python.json` | 14 |
 | Learning Qt | `learning-packs/learning-qt.json` | 24 |
@@ -254,7 +254,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning Rust | `learning-packs/learning-rust.json` | 17 |
 | Learning Scala | `learning-packs/learning-scala.json` | 11 |
 | Learning TypeScript | `learning-packs/learning-typescript.json` | 11 |
-| Learning Spring Framework | `learning-packs/learning-spring-framework.json` | 3 |
+| Learning Spring Framework | `learning-packs/learning-spring-framework.json` | 5 |
 | Learning SQL | `learning-packs/learning-sql.json` | 31 |
 | Learning Wt | `learning-packs/learning-wt.json` | 16 |
 | Learning x86 Assembly | `learning-packs/learning-x86-assembly.json` | 9 |
@@ -267,7 +267,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning Umicom Framework | `learning-packs/umicom-development.json` | 208 |
 | Learning Umicom Framework — Markdown manuscripts | `learning-packs/umicom-development-manuscripts.json` | 208 |
 | Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 250 |
-| Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 76 |
+| Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 78 |
 | Learning Build Systems | `learning-packs/learning-build-systems.json` | 35 |
 | Multikernel systems and workload isolation | `learning-packs/multikernel-systems.json` | 11 |
 | MINIX OS Foundations | `learning-packs/minix-os-foundations.json` | 12 |
@@ -305,7 +305,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Oracle Database Ledger Practice in C23 | `learning-packs/oracle-database-c23-ledger.json` | 3 |
 | Practical Web and Data Foundations | `learning-packs/practical-web-and-data-foundations.json` | 6 |
 | Pricing Financial Instruments from Cash Flows | `learning-packs/pricing-from-cashflows.json` | 5 |
-| Automated Testing with Umicom Framework | `learning-packs/automated-testing-with-umicom.json` | 22 |
+| Automated Testing with Umicom Framework | `learning-packs/automated-testing-with-umicom.json` | 26 |
 | Programming across languages | `learning-packs/programming-across-languages.json` | 9 |
 | Python 3.14 keyword reference | `learning-packs/python-keyword-reference.json` | 8 |
 | RabbitMQ Outbox Practice in C23 | `learning-packs/rabbitmq-c23-outbox.json` | 3 |

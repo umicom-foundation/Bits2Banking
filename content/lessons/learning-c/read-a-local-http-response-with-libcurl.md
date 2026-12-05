@@ -206,13 +206,13 @@ Now return to the first terminal and stop the server with **Ctrl+C**. Run the cl
 
 For one-byte units, the decision is whether the incoming byte count fits in the space left. With 12 bytes and 16 bytes of space the answer is 1. With 20 bytes the answer is 0.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 return 1 if incoming is at most remaining, otherwise return 0
 ```
 
-**C**
+**C:**
 
 ```c
 int fits(unsigned incoming, unsigned remaining)
@@ -221,7 +221,7 @@ int fits(unsigned incoming, unsigned remaining)
 }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int fits(int incoming, int remaining) {
@@ -229,7 +229,7 @@ static int fits(int incoming, int remaining) {
 }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void)
@@ -241,14 +241,14 @@ int main(void)
 }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def fits(incoming, remaining):
     return int(incoming <= remaining)
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 Put `incoming` in `edi` and `remaining` in `esi`. The return value is in `eax`.
 

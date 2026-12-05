@@ -31,7 +31,7 @@ MIT
 
 *On screen.* Follow the written lesson's configure, build, and CTest commands. Label example output “expected” unless captured. Point to release-check.
 
-**Windows PowerShell**
+**Windows PowerShell:**
 
 ~~~powershell
 cmake -S . -B build -G Ninja -DCMAKE_C_COMPILER=gcc
@@ -40,7 +40,7 @@ ctest --test-dir build --output-on-failure --no-tests=error
 .\build\first-check.exe
 ~~~
 
-**Ubuntu Bash**
+**Ubuntu Bash:**
 
 ~~~bash
 cmake -S . -B build -G Ninja -DCMAKE_C_COMPILER=gcc-14
@@ -59,7 +59,7 @@ ctest --test-dir build --output-on-failure --no-tests=error
 
 ![Release-check terminal mock-up comparing a pass with the expected failure after changing recorded to 3](../../../assets/illustrations/learning-c/first-check-terminal-mockup.png)
 
-**Screen shot · Full screen**
+**Screen shot · Full screen:**
 
 Load [first-check-terminal-mockup.png](../../../assets/illustrations/learning-c/first-check-terminal-mockup.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

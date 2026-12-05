@@ -35,7 +35,7 @@ MIT
 
 ## 0:34–1:19 · Read one pattern two ways
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [utf8-byte-two-readings.png](../../../assets/illustrations/office-video/utf8-byte-two-readings.png) as @image1.
 
@@ -53,7 +53,7 @@ Load [utf8-byte-two-readings.png](../../../assets/illustrations/office-video/utf
 
 ## 1:19–2:17 · One letter can take more than one byte
 
-**Screen shot · Full-screen insert**
+**Screen shot · Full-screen insert:**
 
 Load [utf8-a-and-e-acute.png](../../../assets/illustrations/office-video/utf8-a-and-e-acute.png) as @image1.
 

@@ -134,14 +134,14 @@ Run the program again and press `q` without recording any checks. It should prin
 
 The calculation runs once when you press `c`. With a total of 4, a count of 3 becomes 4. A count of 4 stays where it is.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 if completed is below total, return completed plus 1
 return completed
 ```
 
-**C**
+**C:**
 
 ```c
 int complete_one(int completed, int total)
@@ -151,7 +151,7 @@ int complete_one(int completed, int total)
 }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int completeOne(int completed, int total) {
@@ -160,7 +160,7 @@ static int completeOne(int completed, int total) {
 }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void)
@@ -172,7 +172,7 @@ int main(void)
 }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def complete_one(completed, total):
@@ -181,7 +181,7 @@ def complete_one(completed, total):
     return completed
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 Put the inputs in `edi` and `esi`. The new count is returned in `eax`.
 

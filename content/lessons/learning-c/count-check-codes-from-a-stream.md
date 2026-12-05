@@ -121,13 +121,13 @@ Try one `F` and no `P` codes. The program should print `Passed: 0` and `Failed: 
 
 Check whether the already-read ASCII byte is uppercase P. The byte value 80 returns 1. The byte value 88 for uppercase X returns 0. The example compares the byte after input.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 return 1 if byte is 80, otherwise return 0
 ```
 
-**C**
+**C:**
 
 ```c
 int sample(int byte)
@@ -136,7 +136,7 @@ int sample(int byte)
 }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int sample(int byteValue) {
@@ -144,7 +144,7 @@ static int sample(int byteValue) {
 }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void)
@@ -155,14 +155,14 @@ int main(void)
 }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def sample(byte_value):
     return int(byte_value == 80)
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 Pass the byte in `edi`. The result is in `eax`.
 

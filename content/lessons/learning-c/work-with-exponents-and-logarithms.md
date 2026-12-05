@@ -109,37 +109,37 @@ Set `signal` to 100.0 and `sample` to 3.0. The base-ten logarithm becomes
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 calibrated = (2 * 2 + 3) * 2 + 1
 ```
 
-**C**
+**C:**
 
 ```c
 int calibrated = (2 * 2 + 3) * 2 + 1;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int calibrated = (2 * 2 + 3) * 2 + 1;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return (2 * 2 + 3) * 2 + 1; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 calibrated = (2 * 2 + 3) * 2 + 1
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

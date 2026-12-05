@@ -31,7 +31,7 @@ MIT
 
 *On screen.* On an x86-64 Linux command card show the lesson's first gcc -S command. Show a labelled preview of next_count.s and point to the function name.
 
-**Stop at Assembly**
+**Stop at Assembly:**
 
 ~~~bash
 gcc -std=c23 -O1 -S -masm=intel next_count.c -o next_count.s
@@ -47,7 +47,7 @@ gcc -std=c23 -O1 -S -masm=intel next_count.c -o next_count.s
 
 *On screen.* Reveal next_count.o, show the separate caller show_count.o, then join them at the linker card. Show the written lesson's exact link and run commands on an insert.
 
-**Assemble, link and run**
+**Assemble, link and run:**
 
 ~~~bash
 gcc -c next_count.s -o next_count.o

@@ -44,7 +44,7 @@ MIT
 
 ![Diagram showing Sara's browser request travelling through a local Ethernet switch to Adam's computer](../../../assets/illustrations/office-video/network-local-path.png)
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [robot-drawing-practice-page.png](../../../assets/illustrations/office-video/robot-drawing-practice-page.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -60,7 +60,7 @@ Load [robot-drawing-practice-page.png](../../../assets/illustrations/office-vide
 
 *Hold the lab diagram beside the result. Give the viewer a moment to trace the route before adding the arrows.*
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [network-local-path.png](../../../assets/illustrations/office-video/network-local-path.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

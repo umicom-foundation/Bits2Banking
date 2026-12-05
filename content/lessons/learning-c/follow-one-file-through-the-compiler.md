@@ -148,37 +148,37 @@ the object and linked it before running the executable.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 planned = (8 + 4) * 2
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned planned = (8U + 4U) * 2U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int planned = (8 + 4) * 2;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return (8 + 4) * 2; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 planned = (8 + 4) * 2
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

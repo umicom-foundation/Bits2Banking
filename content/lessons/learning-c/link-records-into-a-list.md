@@ -150,37 +150,37 @@ also handles that empty list.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 insert checks in order 1, 2, 3 at the front; first displayed = 3
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned first_displayed = head->id;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int firstDisplayed = 3;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 3; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 first_displayed = [3, 2, 1][0]
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

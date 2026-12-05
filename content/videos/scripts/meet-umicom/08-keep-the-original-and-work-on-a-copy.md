@@ -44,7 +44,7 @@ MIT
 
 ![Two text editor mock-ups, one showing the original and one showing Returned: pending in the copy](../../../assets/illustrations/office-video/handover-and-return.png)
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [handover-and-return.png](../../../assets/illustrations/office-video/handover-and-return.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

@@ -22,7 +22,7 @@ MIT
 
 *Keep the terminal from the previous scene open. Islam (`@image2`) asks Sara (`@image4`) to add the collection location. Sammy (`@image1`) moves the editor next to the terminal so both fit in the shot.*
 
-**Screen shot · Monitor**
+**Screen shot · Monitor:**
 
 Load [return-note-at-front-desk.png](../../../assets/illustrations/office-video/return-note-at-front-desk.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -40,7 +40,7 @@ Load [return-note-at-front-desk.png](../../../assets/illustrations/office-video/
 
 ![Two terminal reads with Location: front desk visible only after the command runs again](../../../assets/illustrations/office-video/terminal-reread-return.png)
 
-**Screen shot · Full screen**
+**Screen shot · Full screen:**
 
 Load [terminal-reread-return.png](../../../assets/illustrations/office-video/terminal-reread-return.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

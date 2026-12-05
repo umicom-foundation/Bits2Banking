@@ -130,38 +130,38 @@ The result is one full batch, one check left over and two batches needed.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 batches = integer quotient of 17 / 5
 if 17 has a remainder after dividing by 5: add one batch
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned batches = 17U / 5U + (17U % 5U != 0U ? 1U : 0U);
 ```
 
-**Java**
+**Java:**
 
 ```java
 int batches = 17 / 5 + (17 % 5 != 0 ? 1 : 0);
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { int extra = 0; if (17 % 5 != 0) { extra = 1; } return 17 / 5 + extra; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 batches = 17 // 5 + (1 if 17 % 5 != 0 else 0)
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

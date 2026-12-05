@@ -113,37 +113,37 @@ You changed only the value passed to the same function.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 the state code 1 stands for passed
 ```
 
-**C**
+**C:**
 
 ```c
 enum RunState current = run_passed;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int passed = 1;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 1; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 passed = 1
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

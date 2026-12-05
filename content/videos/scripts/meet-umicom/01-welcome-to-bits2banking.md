@@ -52,7 +52,7 @@ MIT
 
 *Sammy turns the monitor so everyone can see. Show the Bits2Banking course page beside a project example. Hold long enough to recognise a lesson, an example and its instructions.*
 
-**Screen shot · Projector**
+**Screen shot · Projector:**
 
 Load [bits2banking-start-page.png](../../../assets/illustrations/office-video/bits2banking-start-page.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 

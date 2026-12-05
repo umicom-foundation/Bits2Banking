@@ -13,5 +13,6 @@
   // Keep a few helpful settings
   "MD007": { "indent": 2 },                          // list indent
   "MD024": { "allow_different_nesting": true },      // duplicate headings in different sections
-  "MD033": { "allowed_elements": ["br", "sub", "sup"] } // allow a few inline HTML tags if needed
+  // Course comparisons and accessible media use these reviewed semantic elements.
+  "MD033": { "allowed_elements": ["br", "sub", "sup", "details", "summary", "figure", "video", "source", "track", "a", "figcaption"] } // allow a few inline HTML tags if needed
 }

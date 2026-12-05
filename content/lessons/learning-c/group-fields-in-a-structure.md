@@ -125,37 +125,37 @@ prints three pending because each array element keeps its own fields.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 editor checks pending = 8 - 5
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned pending = reports[0].planned - reports[0].complete;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int pending = 8 - 5;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 8 - 5; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 pending = 8 - 5
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

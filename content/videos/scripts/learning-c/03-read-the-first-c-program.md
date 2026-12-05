@@ -23,7 +23,7 @@ MIT
 
 *On screen.* Show hello.c from the written lesson in the practice editor. Put an empty expected-output panel alongside.
 
-**Source on screen**
+**Source on screen:**
 
 ~~~c
 #include <stdio.h>

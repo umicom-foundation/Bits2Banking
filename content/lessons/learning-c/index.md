@@ -93,9 +93,9 @@ Learn arrays, structures, pointers and separate source files after the first pro
 1. [Keep several values in an array](09-arrays-and-valid-positions.md)
 2. [Keep status labels in a table](keep-status-labels-in-a-table.md)
 3. [Sort and find test durations](sort-and-find-test-durations.md)
-2. [Group related values in a structure](12-structures-and-complete-results.md)
-3. [Let a function read memory you still own](10-pointers-and-borrowing.md)
-4. [Connect declarations, source files and the linker](15-headers-objects-and-linking.md)
+4. [Group related values in a structure](12-structures-and-complete-results.md)
+5. [Let a function read memory you still own](10-pointers-and-borrowing.md)
+6. [Connect declarations, source files and the linker](15-headers-objects-and-linking.md)
 
 ## Where the course goes next
 

@@ -158,37 +158,37 @@ six because two whole three-byte records precede the third.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 offset = records skipped * bytes per record = 1 * 3
 ```
 
-**C**
+**C:**
 
 ```c
 long offset = 1L * 3L;
 ```
 
-**Java**
+**Java:**
 
 ```java
 long offset = 1L * 3L;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 1 * 3; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 offset = 1 * 3
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

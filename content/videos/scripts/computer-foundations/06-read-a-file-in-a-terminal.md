@@ -33,7 +33,7 @@ MIT
 
 *On screen.* Show the exact PowerShell and Bash commands on separate labelled cards. Demonstrate one platform. Hold the file listing long enough to spot return.txt.
 
-**PowerShell**
+**PowerShell:**
 
 ~~~powershell
 Get-Location
@@ -41,7 +41,7 @@ Get-ChildItem
 Get-Content -LiteralPath 'return.txt'
 ~~~
 
-**Bash**
+**Bash:**
 
 ~~~bash
 pwd

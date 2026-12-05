@@ -199,13 +199,13 @@ In the first test case, change the expected remainder to `1`. Run the test file 
 
 With 14 checks and 4 per group, the remainder is 2. All examples assume a nonnegative count and a positive group size.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 return the remainder when checks is divided by group_size
 ```
 
-**C**
+**C:**
 
 ```c
 int sample(int checks, int group_size)
@@ -214,7 +214,7 @@ int sample(int checks, int group_size)
 }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int sample(int checks, int groupSize) {
@@ -222,7 +222,7 @@ static int sample(int checks, int groupSize) {
 }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void)
@@ -233,14 +233,14 @@ int main(void)
 }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def sample(checks, group_size):
     return checks % group_size
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 Pass the two inputs in `edi` and `esi`. The signed division leaves the remainder in `edx`. The result is in `eax`.
 

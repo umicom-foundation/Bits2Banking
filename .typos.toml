@@ -94,3 +94,10 @@ strat = "strat"
 streem = "streem"
 tht = "tht"
 toi = "toi"
+
+# Preserve the GNU assembly mnemonic in the paired bitfield lesson only.
+[type.bitfield-lesson]
+extend-glob = ["read-and-change-bitfields.md", "read-and-change-bitfields.html"]
+
+[type.bitfield-lesson.extend-identifiers]
+shll = "shll"

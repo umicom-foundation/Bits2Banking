@@ -24,7 +24,7 @@ into a library, then build the caller from its own source.
 Save these three files in a practice folder. You can reuse the files from
 the Make and CMake lessons.
 
-**main.c**
+**main.c:**
 
 ```c
 /*-----------------------------------------------------------------------------
@@ -60,7 +60,7 @@ int main(void)
 }
 ```
 
-**report.h**
+**report.h:**
 
 ```c
 /*-----------------------------------------------------------------------------
@@ -87,7 +87,7 @@ int report_remaining(unsigned planned, unsigned complete, unsigned *out);
 #endif
 ```
 
-**report.c**
+**report.c:**
 
 ```c
 /*-----------------------------------------------------------------------------
@@ -171,37 +171,37 @@ the link command.
 
 These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 pending = 8 - 5
 ```
 
-**C**
+**C:**
 
 ```c
 unsigned pending = 8U - 5U;
 ```
 
-**Java**
+**Java:**
 
 ```java
 int pending = 8 - 5;
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 8 - 5; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 pending = 8 - 5
 ```
 
-**x86-64 Assembly (GNU syntax)**
+**x86-64 Assembly (GNU syntax):**
 
 ```asm
 .text

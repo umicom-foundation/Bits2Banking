@@ -21,7 +21,7 @@ A release report may store one row per batch and one column per check category. 
 
 The first row is `2, 4, 1`. The second is `3, 2, 5`. The expression `grid[1][2]` reads the value `5` from the second row and third column. Both positions start at zero. Before calculating, put your finger on row 1 and then move across to column 2 in the diagram.
 
-![Diagram showing rows 0 and 1, columns 0 to 2 and grid[1][2] holding 5](../../assets/illustrations/learning-c/c-release-grid.png)
+![Diagram showing rows 0 and 1, columns 0 to 2 and grid\[1\]\[2\] holding 5](../../assets/illustrations/learning-c/c-release-grid.png)
 
 ## 2. Use a loop inside another loop
 
@@ -105,38 +105,38 @@ In PowerShell, use `gcc -std=c23 -O0 -S total_a_check_grid.c -o grid-O0.s`, then
 
 For the first row, the answer is `7`.
 
-**Pseudocode**
+**Pseudocode:**
 
 ```text
 return 2 plus 4 plus 1
 ```
 
-**C**
+**C:**
 
 ```c
 int row_total(void) { return 2 + 4 + 1; }
 ```
 
-**Java**
+**Java:**
 
 ```java
 static int rowTotal() { return 2 + 4 + 1; }
 ```
 
-**Umicom C**
+**Umicom C:**
 
 ```c
 int main(void) { return 2 + 4 + 1; }
 ```
 
-**Python**
+**Python:**
 
 ```python
 def row_total():
     return 2 + 4 + 1
 ```
 
-**x86-64 Assembly (GNU syntax, System V ABI)**
+**x86-64 Assembly (GNU syntax, System V ABI):**
 
 ```asm
 .text
