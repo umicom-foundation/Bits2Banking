@@ -1,0 +1,203 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-laravel/lessons/07-read-and-test-saved-release-checks.html
+
+PURPOSE:
+Show how to read and test a saved release-check calculation.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read and test saved release checks — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Read and test saved release checks</h1>
+<p>Keep the files and the ID from <a href="06-save-release-checks-in-sqlite.html">Save release checks in SQLite</a>. This time you will fetch the row that was already saved. The read route has one job. It returns the saved inputs and totals for an ID.</p>
+<h2>1. Add the read route</h2>
+<p>Save the first file as <code>app/Http/Controllers/ReleaseCheckRunController.php</code>. The controller asks <code>ReleaseCheckHistory</code> for the row. An empty result gives HTTP <code>404</code>. A row gives HTTP <code>200</code> and its five fields.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/laravel-release-groups/app/Http/Controllers/ReleaseCheckRunController.php
+ *
+ * PURPOSE:
+ * Read one release-check record and return a JSON response.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+namespace App\Http\Controllers;
+
+use App\Support\ReleaseCheckHistory;
+use Illuminate\Http\JsonResponse;
+
+final class ReleaseCheckRunController
+{
+    public function __invoke(string $id, ReleaseCheckHistory $history): JsonResponse
+    {
+        $number = filter_var($id, FILTER_VALIDATE_INT, ['options' =&gt; ['min_range' =&gt; 1]]);
+        $record = $number === false ? null : $history-&gt;find($number);
+
+        if ($record === null) {
+            return response()-&gt;json(['message' =&gt; 'Release check run not found.'], 404);
+        }
+
+        return response()-&gt;json($record);
+    }
+}
+</code></pre>
+<p>Save the next file as <code>routes/release-check-history.php</code>. At the end of your existing <code>routes/web.php</code>, add the <code>require</code> line shown below once. Leave the other routes in place.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/laravel-release-groups/routes/release-check-history.php
+ *
+ * PURPOSE:
+ * Register a local read-only route for saved release checks.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+use App\Http\Controllers\ReleaseCheckRunController;
+use Illuminate\Support\Facades\Route;
+
+Route::get('/practice/release-check-history/{id}', ReleaseCheckRunController::class)
+    -&gt;whereNumber('id');
+</code></pre>
+<pre><code class="language-php">require __DIR__.&#39;/release-check-history.php&#39;;
+</code></pre>
+<h2>2. Look up a saved run</h2>
+<p>Open PowerShell or Bash in the practice project. Run the server on your computer&#39;s loopback address. The <code>file</code> session driver lets this example run even if you applied only the lesson&#39;s migration.</p>
+<pre><code class="language-powershell">$env:SESSION_DRIVER = &#39;file&#39;
+php artisan serve --host=127.0.0.1 --port=8784
+</code></pre>
+<pre><code class="language-bash">SESSION_DRIVER=file php artisan serve --host=127.0.0.1 --port=8784
+</code></pre>
+<p>Open <code>http://127.0.0.1:8784/practice/release-check-history/1</code> in your browser. Use your own ID if the earlier command showed a number other than <code>1</code>. With the first example, the response contains these fields.</p>
+<pre><code class="language-json">{&quot;id&quot;:1,&quot;checks&quot;:17,&quot;groupSize&quot;:5,&quot;fullGroups&quot;:3,&quot;remaining&quot;:2}
+</code></pre>
+<p>Now open the same address with an ID you have never saved. The response should say <code>Release check run not found.</code> with status <code>404</code>. If every request fails, check <code>php artisan route:list --path=practice/release-check-history</code> in a second terminal. Stop the server with Ctrl+C when you have seen both results.</p>
+<p><img src="../../../assets/illustrations/release-check-history/sqlite-release-check-response.png" style="max-width:100%;height:auto" alt="Mock-up showing a saved release-check response and a missing ID"></p>
+<h2>3. Check the write and read together</h2>
+<p>Save the complete test as <code>tests/Feature/ReleaseCheckHistoryTest.php</code>. It creates a fresh SQLite database in memory for each case, then applies just this lesson&#39;s migration. The rows you saved to the practice file are still there after the tests finish. The first test runs the write command, checks the stored row and requests the saved ID. The other tests cover zero checks, rejected input and an absent ID.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/laravel-release-groups/tests/Feature/ReleaseCheckHistoryTest.php
+ *
+ * PURPOSE:
+ * Test file-independent release-check history using SQLite in memory.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+namespace Tests\Feature;
+
+use Illuminate\Support\Facades\DB;
+use Tests\TestCase;
+
+final class ReleaseCheckHistoryTest extends TestCase
+{
+    private const PATH = '/practice/release-check-history/';
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+
+        // Each test starts with an empty database that exists only in this process.
+        config()-&gt;set('database.connections.release_checks_test', [
+            'driver' =&gt; 'sqlite',
+            'database' =&gt; ':memory:',
+            'prefix' =&gt; '',
+        ]);
+        DB::setDefaultConnection('release_checks_test');
+        config()-&gt;set('session.driver', 'array');
+
+        $migration = require database_path(
+            'migrations/2026_01_02_000000_create_release_check_runs_table.php'
+        );
+        $migration-&gt;up();
+    }
+
+    public function test_it_saves_and_returns_one_run(): void
+    {
+        $this-&gt;artisan('release-checks:record', ['checks' =&gt; '17', 'groupSize' =&gt; '5'])
+            -&gt;expectsOutput('Saved release check run 1.')
+            -&gt;assertSuccessful();
+
+        $this-&gt;assertDatabaseHas('release_check_runs', [
+            'id' =&gt; 1, 'checks' =&gt; 17, 'group_size' =&gt; 5, 'full_groups' =&gt; 3, 'remaining' =&gt; 2,
+        ]);
+        $this-&gt;getJson(self::PATH.'1')-&gt;assertOk()-&gt;assertExactJson([
+            'id' =&gt; 1, 'checks' =&gt; 17, 'groupSize' =&gt; 5, 'fullGroups' =&gt; 3, 'remaining' =&gt; 2,
+        ]);
+    }
+
+    public function test_a_zero_count_can_be_saved(): void
+    {
+        $this-&gt;artisan('release-checks:record', ['checks' =&gt; '0', 'groupSize' =&gt; '5'])
+            -&gt;assertSuccessful();
+        $this-&gt;getJson(self::PATH.'1')-&gt;assertOk()-&gt;assertJsonPath('fullGroups', 0)
+            -&gt;assertJsonPath('remaining', 0);
+    }
+
+    public function test_a_zero_group_size_leaves_the_table_empty(): void
+    {
+        $this-&gt;artisan('release-checks:record', ['checks' =&gt; '17', 'groupSize' =&gt; '0'])
+            -&gt;expectsOutput('Group size must be between 1 and 1000.')
+            -&gt;assertExitCode(1);
+        $this-&gt;assertDatabaseCount('release_check_runs', 0);
+    }
+
+    public function test_text_leaves_the_table_empty(): void
+    {
+        $this-&gt;artisan('release-checks:record', ['checks' =&gt; 'many', 'groupSize' =&gt; '5'])
+            -&gt;expectsOutput('Enter whole numbers for checks and group size.')
+            -&gt;assertExitCode(1);
+        $this-&gt;assertDatabaseCount('release_check_runs', 0);
+    }
+
+    public function test_an_absent_run_returns_not_found(): void
+    {
+        $this-&gt;getJson(self::PATH.'1')-&gt;assertNotFound()
+            -&gt;assertExactJson(['message' =&gt; 'Release check run not found.']);
+    }
+}
+</code></pre>
+<pre><code class="language-text">php -l tests/Feature/ReleaseCheckHistoryTest.php
+php artisan test --filter=ReleaseCheckHistoryTest
+</code></pre>
+<p>Look for five passing tests. If the connection reports <code>could not find driver</code>, check <code>php --ri pdo_sqlite</code> in the same terminal. If the command cannot be found, check the class name and the path <code>app/Console/Commands/RecordReleaseChecks.php</code>.</p>
+<h2>Exercise and explanation</h2>
+<p>Run the save command again with 21 checks in groups of 5. Predict what the JSON will contain, then start the server and look up the new ID. It should have four full groups and one check left. Open the earlier ID again. Its values should remain exactly as they were. The IDs tell the two saved runs apart even if the input numbers match.</p>
+<nav aria-label="Course"><a rel="prev" href="06-save-release-checks-in-sqlite.html">Previous · Save release checks in SQLite</a> · <a href="../index.html">Course contents</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

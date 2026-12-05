@@ -17,6 +17,42 @@ MIT
 
 C is a general-purpose programming language used in operating systems, embedded devices and libraries. It gives a program direct ways to work with memory and to call services supplied by the operating system.
 
+## Where C came from
+
+Dennis Ritchie developed C alongside Unix at Bell Labs in the early 1970s.
+It grew out of Ken Thompson's B, which drew on Martin Richards's BCPL.
+Brian Kernighan and Ritchie described the language in *The C Programming
+Language* in 1978. An ANSI committee began standardising it in 1983 and
+published the first ANSI C standard in 1989.
+
+A team can write an operating system or library as separate C source files.
+Each file can describe its own part of the job. The compiler produces code
+for the chosen processor, and the linker joins the parts. This is why a
+team can often use the same well-written source on several systems even
+though each system needs its own executable. Code that calls a particular
+operating system or drives a particular device may need changes.
+
+Assembly lets you write instructions for a particular processor directly.
+C provides functions, types and structured decisions while still allowing
+you to work with addresses, bytes and bits. BASIC is a family of dialects
+with both interpreted and compiled implementations. The language and the
+tool that runs it are separate choices.
+
+## C standards you will see
+
+| Name | What it helps you recognise |
+| --- | --- |
+| C89 and C90 | The first ANSI standard and its ISO edition. You may see either name in older code. |
+| C99 | Added features such as `//` comments, designated initialisers and declarations in a `for` header. |
+| C11 | Added features such as `_Static_assert` and standard support for atomic operations. |
+| C17 | A revision focused on corrections and clarification. Some tools call it C18 after its publication year. |
+| C23 | Published in 2024. It includes spellings such as `static_assert` and the constant `nullptr`. |
+
+When a lesson asks for C23, check the compiler and language mode together.
+An old example may use a form that a current compiler rejects. Start with
+[tool setup](../../lessons/learning-c/foundations/01-set-up-the-c-tools.md),
+then read [how a C program fits together](../../lessons/learning-c/foundations/02-understand-c-building-blocks.md).
+
 ## Whole numbers have a type
 
 In `int loaned = 5;`, `int` means a whole number, `loaned` names the quantity and `5` is its starting value. A service desk can subtract returns from this number to find how many laptops are still out.

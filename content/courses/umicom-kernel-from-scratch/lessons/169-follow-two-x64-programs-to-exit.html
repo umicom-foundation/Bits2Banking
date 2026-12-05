@@ -1,0 +1,63 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/169-follow-two-x64-programs-to-exit.html
+
+PURPOSE:
+Follow two native x64 program exits and compare their separate physical data.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Follow two x64 programs to EXIT | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Follow two x64 programs to EXIT</h1>
+<p>The previous lesson used two page-table roots. Here the Kernel uses those roots to run two copies of the same executable. Each copy writes a value to its own memory and then asks the Kernel to end the program with <strong>EXIT</strong>.</p>
+<h2>1. Find the word each program writes</h2>
+<!-- Preserve the earlier example for review. BSS begins at 0x2008, so the word is at 0x3000.
+<p>The executable reserves part of its writable memory as <strong>BSS</strong>. The loader fills this memory with zeroes before starting the program. In this exercise the program writes its marker at the end of the second writable page.</p>
+<pre><code>Start of the program window     0x0000200000000000
+Offset of the BSS word          0x3ff8
+Virtual address of the word     0x0000200000003ff8</code></pre>
+-->
+<p>The executable reserves part of its writable memory as <strong>BSS</strong>. The loader fills that memory with zeroes before starting the program. Here the program writes to the last eight bytes of BSS, at the start of the second writable page.</p>
+<pre><code>Start of the program window     0x0000200000000000
+Start of BSS within the window  0x2008
+Last word within BSS          + 0x0ff8
+Offset of the BSS word          0x3000
+Virtual address of the word     0x0000200000003000</code></pre>
+<p>Both programs use this virtual address. The Kernel reads the two physical destinations using its own mappings after each exit.</p>
+<h2>2. Compare the three observations</h2>
+<p>Before running either program, check that both words are zero. The first program runs under the first root. When it exits, the Kernel expects the first word to hold the marker and the peer word to stay zero.</p>
+<pre><code>When                         First copy           Peer copy
+Before either run            0                    0
+After the first EXIT         0x1020304050607080   0
+After the second EXIT        0x1020304050607080   0x1020304050607080</code></pre>
+<p>The middle row is the useful one to check. It shows that the first program wrote only to the memory selected by its own root. The Kernel then runs the peer and checks the last row. Before returning to the boot code it restores the first root and the original Kernel descriptor tables.</p>
+<h2>3. Find the result in the boot log</h2>
+<p>In the local Kernel checkout, open <strong>docs/X86_64_EXECUTABLE_ADMISSION.md</strong> and find <strong>Map two instances at the same virtual addresses</strong>. Follow the steps for the paired run and use its ELF with the UEFI loader. The expected final line is shown here.</p>
+<pre><code>Umicom Kernel x64 both user ELF instances exited with separate data</code></pre>
+<p>If the log says the run was refused, inspect <strong>UmicomKernelX86BootElfPairRunReport</strong> with the matching ELF in the debugger. Check the recorded exit count, the two values after the first exit and whether the first root was restored.</p>
+<p><strong>Recap.</strong> Two programs can write to the same virtual address and reach separate physical pages. This exercise runs them in order and checks each write after EXIT.</p>
+<nav aria-label="Lesson links"><a href="168-read-two-x64-page-table-roots.html">Previous · Read two x64 page-table roots</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/169-follow-two-x64-programs-to-exit.md">Markdown edition</a></nav>
+<p><a href="170-read-an-x64-user-trap-frame.html">Next · Read an x64 user trap frame</a></p>
+</article></main>
+</body>
+</html>

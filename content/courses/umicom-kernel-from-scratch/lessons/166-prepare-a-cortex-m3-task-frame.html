@@ -1,0 +1,59 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/166-prepare-a-cortex-m3-task-frame.html
+
+PURPOSE:
+Read the saved words in a Cortex-M3 task frame and check its first stack address.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prepare a Cortex-M3 task frame | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Prepare a Cortex-M3 task frame</h1>
+<p>The Cortex-M3 starts with the <strong>main stack pointer</strong>, or <strong>MSP</strong>. Kernel exception handlers use that stack. An application task can use a different stack through the <strong>process stack pointer</strong>, or <strong>PSP</strong>. When the processor pauses that task for an exception, it leaves part of the task's state on PSP.</p>
+<h2>1. Find the saved registers</h2>
+<p>A <strong>stack frame</strong> is a group of words saved together. On Cortex-M3, hardware saves eight words when an exception arrives. The Kernel's switching code saves eight more. Look for <strong>PC</strong>, the address of the next instruction, near the top of this frame.</p>
+<pre><code>Offset   Contents       Saved by
+ 0–31    R4–R11         Kernel switching code
+32–47    R0–R3          Cortex-M3
+48–55    R12 and LR     Cortex-M3
+56–59    PC             Cortex-M3
+60–63    xPSR           Cortex-M3</code></pre>
+<p>The next exception return reads those words. The Kernel needs to check that all 64 bytes fit inside the task's own stack before trying the return.</p>
+<h2>2. Make a new frame before the task has ever run</h2>
+<p>A new task has no saved registers yet. The Kernel puts its starting address in <strong>PC</strong> and its first argument in <strong>R0</strong>. It sets the Thumb instruction bit in <strong>xPSR</strong>, the saved processor state. The address stored in <strong>PC</strong> is aligned to two bytes.</p>
+<pre><code>Top of the task stack          0x20003400
+Subtract the full frame size           64 bytes
+Start of the full frame        0x200033c0
+Start of the hardware half     0x200033e0</code></pre>
+<p>The Kernel supplies <strong>0x200033e0</strong> as the initial PSP for this example. The exception handler uses the return value <strong>0xfffffffd</strong> to tell the processor to resume Thread mode from PSP.</p>
+<h2>3. Check the first frame on your computer</h2>
+<p>Open your local Umicom Kernel checkout in PowerShell or Bash. Use CMake, Ninja and a C23 compiler. Run one command at a time and stop if it fails.</p>
+<pre><code>cmake -S tests/mps2_an385 -B build/host-an385-frame -G Ninja -DBUILD_TESTING=ON
+cmake --build build/host-an385-frame --target umicom-mps2-thread-frame-tests
+ctest --test-dir build/host-an385-frame --output-on-failure --no-tests=error -R &quot;^kernel[.]mps2_an385[.]thread_frame$&quot;</code></pre>
+<p>The hosted test checks the starting argument and addresses. It also tries an invalid stack and a return through the wrong stack pointer. If no test runs, check the build directory and that <strong>BUILD_TESTING</strong> is on.</p>
+<p><strong>Recap.</strong> Hardware saves the first set of registers when an exception arrives. The Kernel saves the other set and checks the full frame. A new task starts from a frame prepared in advance.</p>
+<nav aria-label="Lesson links"><a href="165-identify-the-pi-4-interrupt-controller.html">Previous · Identify the Pi 4 interrupt controller</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/166-prepare-a-cortex-m3-task-frame.md">Markdown edition</a> · <a href="167-switch-between-cortex-m3-tasks.html">Next · Switch between Cortex-M3 tasks</a></nav>
+</article></main>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/read-a-check-count-with-sqlite.html
+
+PURPOSE:
+Read one aggregate result from a SQL statement in a temporary SQLite database.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Read a check count from SQLite in C — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Read a check count from SQLite in C</h1>
+<p>So far the report has started with a fixed number in C. Suppose the
+checks are kept as rows instead. A small SQLite query can count the
+pending rows and give the number back to C.</p>
+<h2>1. Choose the library for the job</h2>
+<p>A library adds a capability to your C application. The earlier window
+used GTK4 for its controls. This exercise uses SQLite for local rows
+and queries. Other libraries cover different tasks.</p>
+<table>
+<thead>
+<tr>
+<th>What the program needs</th>
+<th>A library to study</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Desktop widgets in C</td>
+<td>GTK4, used in the previous lessons</td>
+</tr>
+<tr>
+<td>Desktop widgets in a C++ project</td>
+<td><a href="../../learning-qt/index.html">Learning Qt</a></td>
+</tr>
+<tr>
+<td>Local tables and queries</td>
+<td>SQLite, used below</td>
+</tr>
+<tr>
+<td>Transfers such as HTTP requests</td>
+<td>libcurl</td>
+</tr>
+<tr>
+<td>Multimedia and input</td>
+<td>SDL</td>
+</tr>
+<tr>
+<td>A text interface in a terminal</td>
+<td>ncurses</td>
+</tr>
+</tbody></table>
+<p>Try these libraries in the next three lessons: <a href="read-a-local-http-response-with-libcurl.html">Read a local HTTP reply with libcurl</a>, <a href="draw-check-progress-with-sdl2.html">Draw a check progress bar with SDL2</a>, <a href="update-a-report-with-ncurses.html">Update a terminal checklist with ncurses</a>.</p>
+<p>Install the SQLite development package in <strong>MSYS2 UCRT64</strong> on Windows,
+or in Bash on Ubuntu.</p>
+<pre><code class="language-bash">pacman -S --needed mingw-w64-ucrt-x86_64-sqlite3 mingw-w64-ucrt-x86_64-pkgconf
+</code></pre>
+<pre><code class="language-bash">sudo apt update
+sudo apt install libsqlite3-dev pkg-config
+</code></pre>
+<p>Type <code>pkg-config --modversion sqlite3</code> in the shell you will use to build.
+On Windows, use PowerShell with the UCRT64 tools on its path for the
+build step.</p>
+<h2>2. Read the rows before writing code</h2>
+<p>The <code>completed</code> field holds <code>1</code> when a check is complete and <code>0</code> when it
+is pending. Read the four rows in the picture and count the zeros.
+You should get three.</p>
+<p><img src="../../../assets/illustrations/learning-c/sqlite-check-count-flow.png" style="max-width:100%;height:auto" alt="Illustration showing completed values 0, 1, 0, 0 and the SQLite query counting the three zeros"></p>
+<h2>3. Save the complete C program</h2>
+<p>Create <code>sqlite_report.c</code> and enter the following program.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/sqlite_report.c
+ *
+ * PURPOSE:
+ *   Read one aggregate result from a SQL statement in a temporary SQLite database.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;sqlite3.h&gt;
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+static int count_pending(sqlite3 *database, int *out)
+{
+    sqlite3_stmt *query = NULL;
+    int status = sqlite3_prepare_v2(database,
+        &quot;SELECT COUNT(*) FROM checks WHERE completed = 0&quot;, -1, &amp;query, NULL);
+    if (status != SQLITE_OK) {
+        return status;
+    }
+
+    int step = sqlite3_step(query);
+    int count = step == SQLITE_ROW ? sqlite3_column_int(query, 0) : 0;
+    int close_query = sqlite3_finalize(query);
+    if (step != SQLITE_ROW) {
+        return step;
+    }
+    if (close_query != SQLITE_OK) {
+        return close_query;
+    }
+
+    *out = count;
+    return SQLITE_OK;
+}
+
+int main(void)
+{
+    sqlite3 *database = NULL;
+    int status = sqlite3_open(&quot;:memory:&quot;, &amp;database);
+    if (status == SQLITE_OK) {
+        status = sqlite3_exec(database,
+            &quot;CREATE TABLE checks (completed INTEGER NOT NULL);&quot;
+            &quot;INSERT INTO checks VALUES (0), (1), (0), (0);&quot;,
+            NULL, NULL, NULL);
+    }
+
+    int pending = 0;
+    if (status == SQLITE_OK) {
+        status = count_pending(database, &amp;pending);
+    }
+    if (status != SQLITE_OK) {
+        fputs(database ? sqlite3_errmsg(database) : &quot;Could not open SQLite.&quot;, stderr);
+        fputc('\n', stderr);
+    }
+    int closed = sqlite3_close(database);
+    if (status != SQLITE_OK || closed != SQLITE_OK) {
+        return EXIT_FAILURE;
+    }
+
+    printf(&quot;Pending checks: %d\n&quot;, pending);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p><code>sqlite3_open(&quot;:memory:&quot;)</code> creates a database for this run. The two SQL
+statements in <code>sqlite3_exec</code> create the table and put the four sample
+rows into it. Nothing needs to be installed in a database server.</p>
+<p><code>sqlite3_prepare_v2</code> prepares the count query. <code>sqlite3_step</code> runs it
+until one result row is available. Read its first column, numbered zero,
+then finalise the statement before closing the database. The count is
+given back to the caller only after the statement has been used and
+released successfully.</p>
+<h2>4. Compile and check the number</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">$libraryFlags = (pkg-config --cflags --libs sqlite3) -split &#39;\s+&#39;
+gcc -std=c23 -Wall -Wextra -Wpedantic sqlite_report.c -o sqlite_report.exe @libraryFlags
+.\sqlite_report.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic sqlite_report.c $(pkg-config --cflags --libs sqlite3) -o sqlite_report
+./sqlite_report
+</code></pre>
+<p>Expected terminal output:</p>
+<pre><code class="language-text">Pending checks: 3
+</code></pre>
+<p>If the SQLite header or library is missing, repeat the package version
+check in the same shell. The command needs the development files as
+well as the runtime library.</p>
+<h2>Exercise and explanation</h2>
+<p>Change the fourth row from <code>(0)</code> to <code>(1)</code> and rebuild. It now represents
+a completed check, so the program prints two pending checks. The query
+is still the same because it always counts rows where <code>completed</code> is zero.</p>
+<p><a href="../../learning-sql/index.html">Study tables and filtering in the SQL course</a>.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">count each zero in 0, 1, 0, 0
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int pending = 1 + 0 + 1 + 1;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int pending = 1 + 0 + 1 + 1;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 1 + 0 + 1 + 1; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">pending = [0, 1, 0, 0].count(0)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $3, %eax
+    ret
+</code></pre>
+<p>Result: 3. The full C program obtains this count from an SQLite query.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="add-a-gtk4-help-menu.html">Previous · Lay out a window and add a Help menu</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <!-- This earlier Next link is retained. The library lessons lead to the same report. <a rel="next" href="build-a-command-line-check-report.html">Next · Build a complete command-line check report</a> -->
+  <a rel="next" href="read-a-local-http-response-with-libcurl.html">Next · Read a local HTTP reply with libcurl</a>
+  <a href="build-a-command-line-check-report.html">Go directly to: Build a complete command-line check report</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

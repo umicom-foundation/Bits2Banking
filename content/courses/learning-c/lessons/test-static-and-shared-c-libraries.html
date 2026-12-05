@@ -1,0 +1,208 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/test-static-and-shared-c-libraries.html
+
+PURPOSE:
+Build and test both link types through the same C library interface.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test static and shared C libraries — Bits2Banking</title>
+<link rel="stylesheet" href="../course.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Test static and shared C libraries</h1>
+<p>A messaging application can check the size of a payload before handing it to the next part of the system. Write that check once, build it into two kinds of library and test both through the same public function. This is a local exercise with a practice limit of 16 bytes.</p>
+<h2>1. Prepare the four files</h2>
+<p>Open a new folder in Umicom Studio or your preferred editor. Save the four files below in that folder. Use the exact filenames so CMake can find them.</p>
+<ul>
+<li><a href="../../../labs/native/message-size-library/message_size.h">message_size.h</a></li>
+<li><a href="../../../labs/native/message-size-library/message_size.c">message_size.c</a></li>
+<li><a href="../../../labs/native/message-size-library/test_message_size.c">test_message_size.c</a></li>
+<li><a href="../../../labs/native/message-size-library/CMakeLists.txt">CMakeLists.txt</a></li>
+</ul>
+<p>The header tells a caller which function it can use. The implementation returns <code>true</code> for a nonempty payload that fits. The test uses values below, at and above the limit. It also checks an empty payload and a limit of zero.</p>
+<h2>2. Read the public header and its implementation</h2>
+<p><code>MESSAGE_SIZE_EXPORT</code> is a macro provided by the header that CMake generates. It marks the function for the shared library when the platform needs it. The static build tells the same header to leave the marker out.</p>
+<h3>message_size.h</h3>
+<pre><code class="language-c">/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/native/message-size-library/message_size.h
+ *
+ * PURPOSE:
+ * Declare the allowed payload size rule for either library build.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#ifndef BITS2BANKING_MESSAGE_SIZE_H
+#define BITS2BANKING_MESSAGE_SIZE_H
+
+#include &lt;stdbool.h&gt;
+#include &lt;stddef.h&gt;
+
+#include &quot;message_size_export.h&quot;
+
+/* For this practice interface, a payload must contain at least one byte. */
+MESSAGE_SIZE_EXPORT bool message_size_allowed(size_t bytes, size_t limit);
+
+#endif</code></pre>
+<h3>message_size.c</h3>
+<pre><code class="language-c">/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/native/message-size-library/message_size.c
+ *
+ * PURPOSE:
+ * Decide whether a payload fits the caller-provided size limit.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &quot;message_size.h&quot;
+
+bool message_size_allowed(size_t bytes, size_t limit)
+{
+    return bytes &gt; 0U &amp;&amp; bytes &lt;= limit;
+}</code></pre>
+<h2>3. Read the caller and build file</h2>
+<p>The caller includes only <code>message_size.h</code>. It asks the library to decide, then compares its decision with the expected answer. One executable links to the archive and the other links to the shared library.</p>
+<h3>test_message_size.c</h3>
+<pre><code class="language-c">/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/native/message-size-library/test_message_size.c
+ *
+ * PURPOSE:
+ * Exercise the same public size rule through a static and a shared library.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+#include &quot;message_size.h&quot;
+
+static const struct SizeCase {
+    const char *name;
+    size_t bytes;
+    size_t limit;
+    bool expected;
+} cases[] = {
+    {&quot;empty payload&quot;, 0U, 16U, false},
+    {&quot;one byte below limit&quot;, 15U, 16U, true},
+    {&quot;exactly at limit&quot;, 16U, 16U, true},
+    {&quot;one byte over limit&quot;, 17U, 16U, false},
+    {&quot;no capacity&quot;, 1U, 0U, false}
+};
+
+int main(void)
+{
+    const size_t count = sizeof cases / sizeof cases[0];
+    for (size_t i = 0U; i &lt; count; ++i) {
+        if (message_size_allowed(cases[i].bytes, cases[i].limit) != cases[i].expected) {
+            fprintf(stderr, &quot;%s: unexpected decision for %zu bytes and a limit of %zu\n&quot;,
+                cases[i].name, cases[i].bytes, cases[i].limit);
+            return EXIT_FAILURE;
+        }
+    }
+    printf(&quot;Checked %zu message sizes.\n&quot;, count);
+    return EXIT_SUCCESS;
+}</code></pre>
+<h3>CMakeLists.txt</h3>
+<pre><code class="language-cmake">#-----------------------------------------------------------------------------
+# Umicom Bits2Banking
+# File: content/labs/native/message-size-library/CMakeLists.txt
+#
+# PURPOSE:
+# Build one API as two libraries and register a test executable for each.
+#
+# AUTHOR AND ORGANISATION:
+# Sammy Hegab
+# Umicom Foundation
+#
+# LICENCE:
+# MIT
+#---------------------------------------------------------------------------
+
+cmake_minimum_required(VERSION 3.26)
+project(message_size_library LANGUAGES C)
+
+set(CMAKE_C_STANDARD 23)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_C_EXTENSIONS OFF)
+include(CTest)
+include(GenerateExportHeader)
+
+add_library(message_size_static STATIC message_size.c)
+add_library(message_size_shared SHARED message_size.c)
+set_target_properties(message_size_shared PROPERTIES C_VISIBILITY_PRESET hidden)
+
+# A single generated header serves both variants. The static target passes
+# its setting to callers so they do not import a function from a DLL.
+generate_export_header(message_size_shared
+    BASE_NAME MESSAGE_SIZE
+    EXPORT_FILE_NAME &quot;${CMAKE_CURRENT_BINARY_DIR}/message_size_export.h&quot;
+    STATIC_DEFINE MESSAGE_SIZE_STATIC_DEFINE
+)
+target_compile_definitions(message_size_static PUBLIC MESSAGE_SIZE_STATIC_DEFINE)
+
+foreach(kind IN ITEMS static shared)
+    set(library &quot;message_size_${kind}&quot;)
+    target_include_directories(&quot;${library}&quot; PUBLIC
+        &quot;${CMAKE_CURRENT_SOURCE_DIR}&quot;
+        &quot;${CMAKE_CURRENT_BINARY_DIR}&quot;
+    )
+    if(BUILD_TESTING)
+        set(check &quot;message_size_${kind}_test&quot;)
+        add_executable(&quot;${check}&quot; test_message_size.c)
+        target_link_libraries(&quot;${check}&quot; PRIVATE &quot;${library}&quot;)
+        add_test(NAME &quot;message_size.${kind}&quot; COMMAND &quot;${check}&quot;)
+    endif()
+endforeach()</code></pre>
+<figure><pre><code>test_message_size.c
+  ├─ message_size_static_test → static archive
+  └─ message_size_shared_test → shared library</code></pre><figcaption>How the same caller reaches each library.</figcaption></figure>
+<h2>4. Configure, build and run the checks</h2>
+<p>Open a terminal in the practice folder. You need CMake 3.26 or later, Ninja and a compiler that accepts C23. On Windows, use a terminal with UCRT64 GCC on its path. When the shell finds your tools, run the three commands below. They work in PowerShell and Bash.</p>
+<pre><code class="language-text">cmake -S . -B build -G Ninja -DBUILD_TESTING=ON
+cmake --build build
+ctest --test-dir build --output-on-failure --no-tests=error</code></pre>
+<figure><pre><code>message_size.static   Passed
+message_size.shared   Passed
+2 tests passed</code></pre><figcaption>Terminal mock-up. Look for these two test names and two passes.</figcaption></figure>
+<p>If <code>message_size_export.h</code> is missing, start with the configure command. CMake puts that header inside <code>build</code>, and the two targets tell the compiler where to look. If the shared test cannot find its library, rerun CTest from this build directory with the executable and library in their original locations.</p>
+<h2>Check your understanding</h2>
+<p>In your practice copy, change the expected answer for <code>one byte over limit</code> to <code>true</code>. Rebuild and run just the shared case. You should see the name of the boundary that failed. Change the answer back to <code>false</code>, rebuild and run both cases again.</p>
+<pre><code class="language-text">cmake --build build
+ctest --test-dir build -R '^message_size[.]shared$' --output-on-failure --no-tests=error</code></pre>
+<nav aria-label="Course">
+  <a rel="prev" href="load-a-shared-c-library.html">Previous · Load a shared C library</a>
+  <a href="../index.html">Course contents</a>
+  <a rel="next" href="give-a-type-a-name-with-typedef.html">Next · Give a type a name with typedef</a>
+</nav></main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

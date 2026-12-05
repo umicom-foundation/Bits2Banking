@@ -13,6 +13,7 @@ LICENCE:
 MIT
 """
 from html.parser import HTMLParser
+from itertools import zip_longest
 import json
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -70,7 +71,23 @@ def test_subject_directory_includes_every_course_and_preserves_lesson_order():
         assert paths[0] == (course / "index.html").resolve()
         if declared.is_file():
             lessons = json.loads(declared.read_bytes())["lessons"]
-            assert paths[1:] == [(course / lesson["path"]).resolve() for lesson in lessons]
+            # Report broken links first. A partial publication can contain a subject
+            # link while both the lesson file and its course entry are still absent.
+            missing = [href for href, target in zip(page.sections[url.fragment][1:], paths[1:])
+                       if not target.is_file()]
+            assert not missing, f"{shelf.name} links to missing {course.name} lessons: {missing}"
+
+            # Retain the original whole-list comparison for reference. Comparing
+            # each position, including either missing tail, enforces the same order
+            # and gives the contributor the first two entries that disagree.
+            # assert paths[1:] == [(course / lesson["path"]).resolve() for lesson in lessons]
+            expected = [(course / lesson["path"]).resolve() for lesson in lessons]
+            for position, (linked, listed) in enumerate(zip_longest(paths[1:], expected), start=1):
+                assert linked == listed, (
+                    f"{course.name} lesson {position}: {shelf.name} lists "
+                    f"{linked if linked is not None else '<end of list>'}, course.json lists "
+                    f"{listed if listed is not None else '<end of list>'}"
+                )
         assert all(target.is_file() for target in paths)
     assert {course for page in lists.values() for course in page.sections} == homes
 

@@ -1,0 +1,193 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/c-characters-and-operators/lessons/write-a-report-with-escape-sequences.html
+
+PURPOSE:
+Show control escapes, numeric escapes and the bytes of a UTF-8 character.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Write a report using escape sequences — Bits2Banking</title>
+  <link rel="stylesheet" href="../../learning-c/course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Characters and operators in C</strong>
+</header>
+<main id="main">
+<h1>Write a report using escape sequences</h1>
+<p>When a report needs a new line or a tab, you can put an <strong>escape sequence</strong> in the string. An escape begins with a backslash. The compiler reads the whole sequence and places the corresponding value in the string. Start with <a href="../../../lessons/learning-c/foundations/02-understand-c-building-blocks.md">how a C program fits together</a> if a string literal is new to you.</p>
+<h2>1. Choose the escape you need</h2>
+<table>
+<thead>
+<tr>
+<th>Escape</th>
+<th>What it means</th>
+<th>Where it helps</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>\n</code></td>
+<td>Newline</td>
+<td>Start another row in a report.</td>
+</tr>
+<tr>
+<td><code>\t</code></td>
+<td>Horizontal tab</td>
+<td>Move to the next tab stop.</td>
+</tr>
+<tr>
+<td><code>\r</code></td>
+<td>Carriage return</td>
+<td>Return to the beginning of a line on many terminals.</td>
+</tr>
+<tr>
+<td><code>\b</code></td>
+<td>Backspace</td>
+<td>Move the cursor back on many terminals. It does not necessarily erase text.</td>
+</tr>
+<tr>
+<td><code>\\</code></td>
+<td>A backslash</td>
+<td>Show a backslash in a displayed path or example.</td>
+</tr>
+<tr>
+<td><code>\&quot;</code></td>
+<td>A double quote</td>
+<td>Put quotation marks inside a string.</td>
+</tr>
+</tbody></table>
+<p>A terminal may interpret control values as actions. A saved file still contains bytes. In this program you will display the numeric values of <code>\r</code> and <code>\b</code> so the terminal does not move the cursor when you inspect them. A Windows text stream can write a newline as CRLF even though the C character <code>\n</code> has a single value.</p>
+<h2>2. Distinguish a byte value from a Unicode character</h2>
+<table>
+<thead>
+<tr>
+<th>Escape</th>
+<th>How to read it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>\101</code></td>
+<td>Up to three octal digits. <code>101</code> in base eight is decimal 65.</td>
+</tr>
+<tr>
+<td><code>\x41</code></td>
+<td>Hexadecimal digits. <code>41</code> in base sixteen is decimal 65. A hex escape consumes consecutive hex digits.</td>
+</tr>
+<tr>
+<td><code>\u00A3</code></td>
+<td>The Unicode character U+00A3, the pound sign. The short form has four hex digits.</td>
+</tr>
+<tr>
+<td><code>\U000000A3</code></td>
+<td>The same Unicode character in the eight-digit form.</td>
+</tr>
+</tbody></table>
+<p>The byte value 65 stands for <code>A</code> in ASCII. A Unicode character can use more than one byte. With the <code>u8</code> prefix, the compiler encodes the pound sign as the UTF-8 bytes <code>C2 A3</code>. The program prints those bytes so the check does not depend on the terminal&#39;s font or encoding.</p>
+<p><img src="../../../assets/illustrations/learning-c/release-report-escape-output.png" style="max-width:100%;height:auto" alt="Terminal mock-up showing tab-separated text, hexadecimal controls and the two UTF-8 bytes"></p>
+<h2>3. Write the program and check its output</h2>
+<p>Use the tools from <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>. Save this program as <code>print_escaped_report.c</code> in a practice folder.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/print_escaped_report.c
+ *
+ * PURPOSE:
+ *   Show control escapes, numeric escapes and the bytes of a UTF-8 character.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    const unsigned char symbol[] = u8&quot;\u00A3&quot;;
+
+    puts(&quot;Field\tValue\nChecks\t14&quot;);
+    printf(&quot;Controls: %02X %02X %02X %02X\n&quot;,
+           (unsigned)'\n', (unsigned)'\t', (unsigned)'\r', (unsigned)'\b');
+    printf(&quot;Octal: %u   Hex: %u\n&quot;, (unsigned)'\101', (unsigned)'\x41');
+    printf(&quot;UTF-8: %02X %02X\n&quot;, (unsigned)symbol[0], (unsigned)symbol[1]);
+    puts(&quot;\x41&quot; &quot;F&quot;);
+    return 0;
+}
+</code></pre>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic print_escaped_report.c -o print_escaped_report.exe
+.\print_escaped_report.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic print_escaped_report.c -o print_escaped_report
+./print_escaped_report
+</code></pre>
+<p>The <code>Field</code> and <code>Value</code> columns are separated by a tab. Look for <code>Controls: 0A 09 0D 08</code>, <code>Octal: 65   Hex: 65</code>, and <code>UTF-8: C2 A3</code> on the course&#39;s Windows and Ubuntu toolchains. <code>%02X</code> prints an unsigned number in hexadecimal with a minimum width of two characters. The last line should be <code>AF</code>. The compiler joins adjacent strings, so the closing quote in <code>&quot;\x41&quot; &quot;F&quot;</code> keeps <code>F</code> out of the hex escape.</p>
+<h2>Exercise and explanation</h2>
+<p>Change <code>\u00A3</code> to <code>\u00A9</code>, build again and run. The UTF-8 line should become <code>C2 A9</code>. You changed the Unicode character from U+00A3 to U+00A9. The two bytes show how UTF-8 encodes the new character.</p>
+<details><summary>Compare the operation in other languages</summary>
+
+<p>Read the number 41 written in hexadecimal. It has the decimal value 65. The number is the same even when a terminal uses a different display encoding.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">return four times sixteen plus one
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int sample(void)
+{
+    return 0x41;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int sample() {
+    return 0x41;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    return 0x41;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def sample():
+    return 0x41
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>This function takes no arguments. The result is in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl sample
+sample:
+    movl $0x41, %eax
+    ret
+</code></pre>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="../../learning-c/lessons/read-and-write-one-character.html">Previous · Read and write one character in C</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../../learning-c/glossary.html">Glossary</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="count-check-codes-from-a-stream.html">Next · Count check codes from a stream</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

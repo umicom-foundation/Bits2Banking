@@ -5,7 +5,7 @@
   "title": "Umicom OS from Scratch",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 36,
+  "revision": 38,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "umicom-os-from-scratch",
       "path": "content/courses/umicom-os-from-scratch/index.html",
       "kind": "guide",
-      "sha256": "1e6f75f2bf2583706c241809878473a00f8dc6c52d2a4bb9f1484f056f452663"
+      "sha256": "3c752260420fb9dd649a8e08d038878d568f4a1d4681caac4a9c50b6b4b0f7dd"
     },
     {
       "id": "resource-12f5a57cce393522e3e5e1a1",
@@ -1441,7 +1441,7 @@
       "topic": "umicom-os-from-scratch",
       "path": "content/courses/umicom-os-from-scratch/lessons/76-read-the-guide-inside-the-guest.html",
       "kind": "lesson",
-      "sha256": "bf82c02b508e4b96355d19dc5fba8dcb15322add7693d640562f7ede452349f8"
+      "sha256": "17dc4b4396d2fece21f2693a9f7f6db770055a8e2a27b1a142e250fc98666cba"
     },
     {
       "id": "resource-f8b865cd44bb91c4226c024e",
@@ -1449,7 +1449,7 @@
       "topic": "umicom-os-from-scratch",
       "path": "content/lessons/06-umicom/umicom-os-from-scratch/76-read-the-guide-inside-the-guest.md",
       "kind": "lesson",
-      "sha256": "406e5619aa3bd8312218424a9ac959fd7fd62307429ddff84c6c721211abaceb"
+      "sha256": "8232f3278dd68b0e5264a2eb1b322d6f03e380c5f86f0d454b4d501739525b35"
     },
     {
       "id": "resource-d99fa3433457dc0877f5fb90",
@@ -1498,6 +1498,102 @@
       "path": "content/courses/assets/umicom-learning.css",
       "kind": "guide",
       "sha256": "0d5c1cafc1cf8d1a08d0f22860b28358fac8951e83ee0d3d1533a14cb4e46324"
+    },
+    {
+      "id": "resource-5e466a43c6b27e3793518398",
+      "path": "content/lessons/06-umicom/umicom-os-from-scratch/77-read-one-x64-kernel-handoff.md",
+      "title": "Read one x86-64 Kernel handoff — written lesson",
+      "kind": "lesson",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "94ba6663f50567eeab60db49b61624cb2c2422dc2a5c8a6d780d5c7ff4ba8719"
+    },
+    {
+      "id": "resource-464527b1bb37d12a10c9003a",
+      "path": "content/courses/umicom-os-from-scratch/lessons/77-read-one-x64-kernel-handoff.html",
+      "title": "Read one x86-64 Kernel handoff",
+      "kind": "lesson",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "26ab290a2a2e0c1d7083123dad0909f3b2c374f1bf136935d70ece0387c1f0c5"
+    },
+    {
+      "id": "resource-e1923d403a62619920899c69",
+      "path": "content/assets/illustrations/x64-kernel-handoff/read-one-com1-capture.png",
+      "title": "Read one x86-64 Kernel handoff — visual",
+      "kind": "image",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "1fd67528fbe7c0a929a89740ee36522b70c944ff3a8d1e96d3e401888f8ea44a"
+    },
+    {
+      "id": "resource-2cc74ad4402ecbf15fc57288",
+      "path": "content/labs/native/x64-kernel-handoff-review/base-ready.txt",
+      "title": "base-ready.txt",
+      "kind": "example",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "7066756b7d3d03b350bc8594f8dd27bc5f63968f102cc51d8cab4932a14038ab"
+    },
+    {
+      "id": "resource-aa0c4b96cf8dd7481446e786",
+      "path": "content/labs/native/x64-kernel-handoff-review/export-ready.txt",
+      "title": "export-ready.txt",
+      "kind": "example",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "b91bb64e9ceced4d44e626d49453719a3eb6fabf2253be63a001f028fb2716fe"
+    },
+    {
+      "id": "resource-9904efd228bd5b0a3fd0ee1b",
+      "path": "content/labs/native/x64-kernel-handoff-review/repeated-entry.txt",
+      "title": "repeated-entry.txt",
+      "kind": "example",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "19f10d444f0234853a1167a1654bb5eefc9833499eedec9cd3ff9194f8c0f293"
+    },
+    {
+      "id": "resource-7292aca39b720f4dc4d248ca",
+      "path": "content/assets/branding/umicom-wordmark.svg",
+      "title": "Umicom artwork",
+      "kind": "image",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "e1983246e1b8beb60577601989838c7024f034f8be21a85e4926167acd96f985"
+    },
+    {
+      "id": "resource-04f4adbda55aaf3a203b39d5",
+      "path": "content/lessons/06-umicom/umicom-os-from-scratch/78-read-a-foundation-inventory-refusal.md",
+      "title": "Read a Foundation inventory refusal — written lesson",
+      "kind": "lesson",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "d1d26781c9dcc77e5293635a36228609d8e8ee27cc8d22a9c186cd512680b699"
+    },
+    {
+      "id": "resource-50bcfed905941f86ed0038c8",
+      "path": "content/courses/umicom-os-from-scratch/lessons/78-read-a-foundation-inventory-refusal.html",
+      "title": "Read a Foundation inventory refusal",
+      "kind": "lesson",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "aada07071251fefd94e7690e8e0290ca405fbda5e3960e73dcb5ceb6b0a4472a"
+    },
+    {
+      "id": "resource-d8f80ab31649815ba6f4cfbd",
+      "path": "content/assets/illustrations/inventory-and-table/read-foundation-inventory-refusal.png",
+      "title": "Read a Foundation inventory refusal — visual",
+      "kind": "image",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "16ddd24b089e85172e4fbee1098408183a49b1216626fc6c89c1de204c4cd048"
+    },
+    {
+      "id": "resource-2cf88612fe1b4e6716f02ae5",
+      "path": "content/labs/native/foundation-inventory-refusal/missing-package.txt",
+      "title": "missing-package.txt",
+      "kind": "example",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "49185074a791c7f39f5e00f8f8b86753fd38edfc7c4a5d17999626f715a10f44"
+    },
+    {
+      "id": "resource-282743202fa73c375cb37e8a",
+      "path": "content/labs/native/foundation-inventory-refusal/unavailable-program.txt",
+      "title": "unavailable-program.txt",
+      "kind": "example",
+      "topic": "umicom-os-from-scratch",
+      "sha256": "a43435816de2addf8807b4b11733a0833458e34cba9231b3c8e05af526b54c04"
     }
   ]
 }

@@ -1,0 +1,65 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/framework-and-finance/banking-and-payments/lessons/27-choose-a-bank-review-view.html
+
+PURPOSE:
+Choose a read-only Bank review.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choose a read-only Bank review | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"> Bits2Banking
+</a></div></header>
+<main id="main" class="simple-page">
+<article>
+<h1>Choose a read-only Bank review</h1>
+<p>A statement archive saves a review. A ledger stores the operations used to reconstruct an account or retrieve a saved comparison. First decide which question you need to answer.</p>
+<h2>Start with three review questions</h2>
+<table>
+<thead><tr><th scope="col">Question</th><th scope="col">File and details</th><th scope="col">Console command</th></tr></thead>
+<tbody>
+<tr><td>Which statement observations did the review save?</td><td>Review archive. The original source file is optional.</td><td><code>--statement-review</code></td></tr>
+<tr><td>What was recorded in a saved ledger comparison?</td><td>Practice SQLite ledger and comparison ID.</td><td><code>--inspect-reconciliation</code></td></tr>
+<tr><td>What was available in one account at an earlier revision?</td><td>Practice SQLite ledger, account ID and decimal revision.</td><td><code>--observe-account</code></td></tr>
+</tbody>
+</table>
+<h2>Work through a practice case</h2>
+<ol>
+<li>Write down three fictional items: an archive called <code>review.json</code>, a ledger called <code>bank.sqlite</code> and a note about account <code>a1</code> at revision <code>7</code>. You can do this on paper.</li>
+<li>A colleague asks what the balance was when a transfer was still reserved. Choose <code>--observe-account</code> and the practice ledger, then supply the account and revision from the note.</li>
+<li>A second colleague asks which observations were saved when the statement was imported. Choose <code>--statement-review</code> and the archive. If asked for a comparison stored in the ledger, you would also need its comparison ID.</li>
+<li>Say which file and identifier you used when you record the answer. If you cannot open the evidence or the identifier is missing, record what you still need to check.</li>
+</ol>
+<h2>Try the account command if you have the practice file</h2>
+<p>Check <code>--help</code> first. Use your own practice filename, account and revision. The commands below assume the console is on PATH and the sample ledger is in your current folder.</p>
+<h3>PowerShell</h3>
+<pre><code>umicom-bank-console --observe-account '.\bank.sqlite' a1 7</code></pre>
+<h3>Bash</h3>
+<pre><code>umicom-bank-console --observe-account './bank.sqlite' a1 7</code></pre>
+<p>If the account exists at that revision, look for the observed revision, booked balance, reserved balance and available balance. Copy the currency and scale alongside the numbers. If the command reports that the account or revision is unavailable, check the note against the practice ledger before trying again.</p>
+<h2>Check your choice</h2>
+<p>You have a statement archive and the account ID, but your question asks for the account’s balance at revision 7. What else do you need? You need the practice SQLite ledger that contains account <code>a1</code> and retains that revision.</p>
+<nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="26-open-the-installed-bank-guide.html">Previous lesson</a> · <a href="28-find-help-and-learn-in-bank.html">Next: Find Help and Learn in Bank</a> · <a href="../../../../lessons/07-practical-domains/framework-and-finance/banking-and-payments/27-choose-a-bank-review-view.md">Markdown manuscript</a></p></nav>
+</article>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

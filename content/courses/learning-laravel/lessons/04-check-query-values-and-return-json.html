@@ -1,0 +1,191 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-laravel/lessons/04-check-query-values-and-return-json.html
+
+PURPOSE:
+Teach check query values and return json through a worked example.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check query values and return JSON — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Check query values and return JSON</h1>
+<p>The <a href="../../learning-php/lessons/13-group-release-checks-in-php.html">PHP exercise</a> calculated release groups in a terminal. In this lesson, the input comes from a URL. You will use a Laravel <strong>form request</strong> to check the query values and a controller to return the two totals as JSON.</p>
+<h2>1. Prepare the practice project</h2>
+<p>Use the Laravel 12 project from <a href="01-a-route-and-a-response.html">A route and a response</a>. Work from the folder that contains <code>artisan</code>. In PowerShell or Bash, run <code>php --version</code>, <code>composer --version</code>, and <code>php artisan --version</code>. The last command should show Laravel 12. If <code>artisan</code> is missing, check the project folder before adding files.</p>
+<p>If your practice app uses database sessions, open its <code>.env</code> file and set <code>SESSION_DRIVER=file</code>. Run <code>php artisan config:clear</code> afterwards. This exercise only needs a local route and the PHP calculation.</p>
+<h2>2. Decide what each file checks</h2>
+<p>The form request looks for two named query values. Each must be a whole number in the allowed range. Laravel handles missing or invalid values before the controller runs. The calculation still checks its own range, so the same class can be called from PHP outside the web request.</p>
+<p><img src="../../../assets/illustrations/release-grouping/laravel-group-request.png" style="max-width:100%;height:auto" alt="Flowchart showing Laravel checking query values before calling the PHP grouping service and returning HTTP 200 or 422"></p>
+<p>Save <code>app/Support/ReleaseGroups.php</code>. This is the same complete PHP class used in the terminal lesson.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/php-release-groups/ReleaseGroups.php
+ *
+ * PURPOSE:
+ * Keep one checked grouping rule available to the PHP and Laravel exercises.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+namespace App\Support;
+
+use InvalidArgumentException;
+
+final class ReleaseGroups
+{
+    /** @return array{fullGroups: int, remaining: int} */
+    public function group(int $checks, int $groupSize): array
+    {
+        if ($checks &lt; 0 || $checks &gt; 1000) {
+            throw new InvalidArgumentException('Checks must be between 0 and 1000.');
+        }
+        if ($groupSize &lt; 1 || $groupSize &gt; 1000) {
+            throw new InvalidArgumentException('Group size must be between 1 and 1000.');
+        }
+
+        return ['fullGroups' =&gt; intdiv($checks, $groupSize), 'remaining' =&gt; $checks % $groupSize];
+    }
+}
+</code></pre>
+<p>Save <code>app/Http/Requests/ReleaseGroupingRequest.php</code>. <code>validationData</code> supplies the URL query values to the validator. <code>authorize</code> permits this read-only practice calculation. <code>required</code>, <code>integer</code> and <code>between</code> describe the checks Laravel runs.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/laravel-release-groups/app/Http/Requests/ReleaseGroupingRequest.php
+ *
+ * PURPOSE:
+ * Validate the query before it can reach the lesson controller.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+namespace App\Http\Requests;
+
+use Illuminate\Foundation\Http\FormRequest;
+
+final class ReleaseGroupingRequest extends FormRequest
+{
+    public function authorize(): bool
+    {
+        return true;
+    }
+
+    public function validationData(): array
+    {
+        return $this-&gt;query();
+    }
+
+    public function rules(): array
+    {
+        return [
+            'checks' =&gt; ['required', 'integer', 'between:0,1000'],
+            'groupSize' =&gt; ['required', 'integer', 'between:1,1000'],
+        ];
+    }
+}
+</code></pre>
+<p>Save <code>app/Http/Controllers/ReleaseGroupingController.php</code>. It converts the two validated inputs to integers before passing them to the calculation. The controller turns the returned array into a JSON response.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/laravel-release-groups/app/Http/Controllers/ReleaseGroupingController.php
+ *
+ * PURPOSE:
+ * Return the shared grouping result as JSON.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+namespace App\Http\Controllers;
+
+use App\Http\Requests\ReleaseGroupingRequest;
+use App\Support\ReleaseGroups;
+use Illuminate\Http\JsonResponse;
+
+final class ReleaseGroupingController
+{
+    public function __invoke(ReleaseGroupingRequest $request, ReleaseGroups $grouping): JsonResponse
+    {
+        $values = $request-&gt;validated();
+        $totals = $grouping-&gt;group((int) $values['checks'], (int) $values['groupSize']);
+        return response()-&gt;json($totals);
+    }
+}
+</code></pre>
+<h2>3. Connect the route and start the local server</h2>
+<p>Save this file as <code>routes/release-groups.php</code>.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/laravel-release-groups/routes/release-groups.php
+ *
+ * PURPOSE:
+ * Add a distinct route without replacing the learner’s earlier routes.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+use App\Http\Controllers\ReleaseGroupingController;
+use Illuminate\Support\Facades\Route;
+
+Route::get('/practice/release-check-groups', ReleaseGroupingController::class);
+</code></pre>
+<p>Open the existing <code>routes/web.php</code> and add this line at the end, inside PHP. Keep the earlier routes and their imports.</p>
+<pre><code class="language-php">require __DIR__ . &#39;/release-groups.php&#39;;
+</code></pre>
+<p>In PowerShell or Bash, run these commands one at a time from the project folder:</p>
+<pre><code class="language-text">php artisan route:list --path=practice/release-check-groups
+php artisan serve --host=127.0.0.1 --port=8784
+</code></pre>
+<p>The first command should show <code>GET|HEAD</code> for the practice path. Leave the second terminal command running. In another terminal, enter the command for your shell.</p>
+<p>PowerShell with Windows PHP:</p>
+<pre><code class="language-powershell">curl.exe -i -H &#39;Accept: application/json&#39; &#39;http://127.0.0.1:8784/practice/release-check-groups?checks=14&amp;groupSize=4&#39;
+</code></pre>
+<p>Bash, including Bash inside WSL:</p>
+<pre><code class="language-bash">curl -i -H &#39;Accept: application/json&#39; &#39;http://127.0.0.1:8784/practice/release-check-groups?checks=14&amp;groupSize=4&#39;
+</code></pre>
+<p>Expect HTTP <code>200</code> and <code>{&quot;fullGroups&quot;:3,&quot;remaining&quot;:2}</code>. The <code>Accept</code> header asks for JSON. Keep it when trying an invalid request so Laravel returns its JSON validation reply. If the route returns <code>404</code>, check the route list and the extra <code>require</code> line first.</p>
+<h2>Exercise and explanation</h2>
+<p>Change <code>groupSize</code> to <code>0</code> and send the request again. Expect HTTP <code>422</code> with an error for <code>groupSize</code>. Leaving that parameter out also gives <code>422</code>. Change <code>checks</code> to <code>0</code> with <code>groupSize=4</code>. Expect HTTP <code>200</code> with two zero totals. Stop the practice server with <strong>Ctrl+C</strong> when you finish.</p>
+<nav aria-label="Course"><a rel="prev" href="03-follow-a-receipt-through-mvc.html">Previous · Follow a receipt through MVC</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="05-test-a-validated-json-route.html">Next · Test a validated JSON route</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

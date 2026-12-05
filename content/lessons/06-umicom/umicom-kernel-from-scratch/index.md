@@ -511,3 +511,216 @@ Track the exact diagnostic EFI from its linked ELF to the staged file, FAT image
 
 1. [Trace the Pi 4 timer interrupt](164-trace-the-pi-4-timer-interrupt.md)
 1. [Identify the Pi 4 interrupt controller](165-identify-the-pi-4-interrupt-controller.md)
+
+## Run tasks on Cortex-M3
+
+1. [Prepare a Cortex-M3 task frame](166-prepare-a-cortex-m3-task-frame.md)
+1. [Switch between Cortex-M3 tasks](167-switch-between-cortex-m3-tasks.md)
+
+## Run separate x64 programs
+
+1. [Read two x64 page-table roots](168-read-two-x64-page-table-roots.md)
+1. [Follow two x64 programs to EXIT](169-follow-two-x64-programs-to-exit.md)
+
+## Pause and resume x64 programs
+
+1. [Read an x64 user trap frame](170-read-an-x64-user-trap-frame.md)
+1. [Resume two x64 programs](171-resume-two-x64-programs.md)
+
+## Run separate programs on Arm64
+
+1. [Check two Arm64 translation roots](172-check-two-arm64-translation-roots.md)
+1. [Restore an Arm64 user context](173-restore-an-arm64-user-context.md)
+
+## Check a FAT16 write after restart
+
+1. [Check what a FAT16 dirty marker tells you](174-check-what-a-fat16-dirty-marker-tells-you.md)
+1. [Read a sector after a partial write](175-read-a-sector-after-a-partial-write.md)
+
+## Cancel a disk read safely
+
+1. [Stop a disk read before it starts](176-stop-a-disk-read-before-it-starts.md)
+1. [Keep DMA pages until reset](177-keep-dma-pages-until-reset.md)
+
+## Inspect a FAT16 recovery record
+
+1. [Check a recovery record before using it](178-check-a-recovery-record-before-using-it.md)
+1. [Recover the right stage of a FAT16 write](179-recover-the-right-stage-of-a-fat16-write.md)
+
+## Receive and keep an Ethernet frame
+
+1. [Follow a frame through a VirtIO receive queue](180-follow-a-frame-through-a-virtio-receive-queue.md)
+1. [Check an Ethernet frame after refill](181-check-an-ethernet-frame-after-refill.md)
+
+## Read the Raspberry Pi 4 boot record
+
+1. [Find the original Pi 4 device tree](182-find-the-original-pi4-device-tree.md)
+1. [Check the Pi 4 boot record and its pages](183-check-the-pi4-boot-record-and-its-pages.md)
+
+## Handle an Arm64 user fault
+
+1. [Read an Arm64 user fault](184-read-an-arm64-user-fault.md)
+1. [Resume the Arm64 program that did not fault](185-resume-the-arm64-program-that-did-not-fault.md)
+
+## Handle an x64 peer page fault
+
+1. [Read the x64 page-fault frame](186-read-the-x64-page-fault-frame.md)
+1. [Return to the surviving x64 program](187-return-to-the-surviving-x64-program.md)
+
+## Switch Cortex-M3 tasks after a timer interrupt
+
+1. [Follow a Cortex-M3 timer request](188-follow-a-cortex-m3-timer-request.md)
+1. [Check the Cortex-M3 register restore](189-check-the-cortex-m3-register-restore.md)
+
+## Rename a file on a mounted FAT16 disk
+
+1. [Read a FAT16 short-name change](190-read-a-fat16-short-name-change.md)
+1. [Rename a report and check it after reboot](191-rename-a-report-and-check-it-after-reboot.md)
+
+## Run the original CVM cases on Arm64
+
+1. [Follow one CVM program across two architectures](192-follow-one-cvm-program-across-two-architectures.md)
+1. [Read the Arm64 CVM completion bitmap](193-read-the-arm64-cvm-completion-bitmap.md)
+
+## Run the original CVM cases on x64
+
+1. [Follow the x64 CVM call and exit](194-follow-the-x64-cvm-call-and-exit.md)
+1. [Check the pinned x64 CVM boot](195-check-the-pinned-x64-cvm-boot.md)
+
+## Send Ethernet frames through VirtIO
+
+1. [Follow a VirtIO transmit buffer](196-follow-a-virtio-transmit-buffer.md)
+1. [Check a VirtIO transmit capture](197-check-a-virtio-transmit-capture.md)
+
+## Keep a FAT16 recovery record through an interruption
+
+1. [Read two FAT16 recovery slots](198-read-two-fat16-recovery-slots.md)
+1. [Check FAT16 publication after an interruption](199-check-fat16-publication-after-an-interruption.md)
+
+## Inspect and use a sealed FAT16 record
+
+1. [Inspect a FAT16 scratch file](200-inspect-a-fat16-scratch-file.md)
+1. [Recover a copy from a sealed FAT16 record](201-recover-a-copy-from-a-sealed-fat16-record.md)
+
+## Read a CVM result from the guest
+
+1. [Compare CVM case results across guests](202-compare-cvm-case-results-across-guests.md)
+1. [Find the first unset CVM case bit](203-find-the-first-unset-cvm-case-bit.md)
+
+## Match the CVM console and boot evidence
+
+1. [Match CVM console cases to a guest](204-match-cvm-console-cases-to-a-guest.md)
+1. [Check which firmware ran the CVM cases](205-check-which-firmware-ran-the-cvm-cases.md)
+
+## Keep processor state through a refused check
+
+1. [Restore an Arm64 page-table root](206-restore-an-arm64-page-table-root.md)
+1. [Check a register that clears when read](207-check-a-register-that-clears-when-read.md)
+
+## Trace CVM expressions from bytecode to exit
+
+1. [Follow two branches of a CVM update](208-follow-two-branches-of-a-cvm-update.md)
+1. [Compare CVM integer expressions across guests](209-compare-cvm-integer-expressions-across-guests.md)
+
+## Inspect an exported boot handoff
+
+1. [Read the exact boot handoff file](210-read-the-exact-boot-handoff-file.md)
+1. [Compare boot record addresses and reservations](211-compare-boot-record-addresses-and-reservations.md)
+
+## Check a FAT16 recovery preview
+
+1. [Verify the two FAT16 recovery inputs](212-verify-the-two-fat16-recovery-inputs.md)
+1. [Read the prospective FAT16 image digest](213-read-the-prospective-fat16-image-digest.md)
+
+## Save and compare live boot records
+
+1. [Save the accepted Arm64 boot record](214-save-the-accepted-arm64-boot-record.md)
+1. [Compare Arm64 and x64 boot records](215-compare-arm64-and-x64-boot-records.md)
+
+## Check allocator and board boot records
+
+1. [Check the RV64 allocator record](216-check-the-rv64-allocator-record.md)
+1. [Save a Pi 4 firmware record](217-save-a-pi4-firmware-record.md)
+
+## Check failed processor transitions
+
+1. [Confirm the x64 page-table root](218-confirm-the-x64-page-table-root.md)
+1. [Return a refused timer to boot](219-return-a-refused-timer-to-boot.md)
+
+## Check device and disk observations
+
+1. [Check the Pi 4 timer arrival](220-check-the-pi4-timer-arrival.md)
+1. [Check a durable rename before publication](221-check-a-durable-rename-before-publication.md)
+
+## Check blocking IPC result storage
+
+1. [Separate IPC owner and result storage](222-separate-ipc-owner-and-result-storage.md)
+1. [Check endpoint publication after refusal](223-check-endpoint-publication-after-refusal.md)
+
+## Inspect IPv6 frame bytes
+
+1. [Read an IPv6 frame length](224-read-an-ipv6-frame-length.md)
+1. [Check zero checksums in IPv6](225-check-zero-checksums-in-ipv6.md)
+
+## Observe a pending block reset
+
+1. [Follow one reset through two closes](226-follow-one-reset-through-two-closes.md)
+1. [Close a block handle before DMA starts](227-close-a-block-handle-before-dma-starts.md)
+
+## Drain accepted IPC messages
+
+1. [Separate queued and waiting messages](228-separate-queued-and-waiting-messages.md)
+1. [Read the queue after cancelling the sender](229-read-an-accepted-queue-after-sender-reap.md)
+
+## Match cached FAT16 entries
+
+1. [Read a FAT16 file length](230-read-a-fat16-file-length.md)
+1. [Compare a cached entry before writing](231-compare-a-cached-entry-before-writing.md)
+
+## Observe a UEFI graphics mode
+
+1. [Calculate a framebuffer row stride](232-calculate-a-framebuffer-row-stride.md)
+1. [Check a firmware graphics mode](233-check-a-firmware-graphics-mode.md)
+
+## Run a scheduled UDP client
+
+1. [Follow a UDP call through the scheduler](234-follow-a-udp-call-through-the-scheduler.md)
+1. [Retry a UDP receive after a buffer refusal](235-retry-a-udp-receive-after-refusal.md)
+
+## Run and install native applications
+
+1. [Run an RV64 Framework application](236-run-an-rv64-framework-application.md)
+1. [Resume a verified package after reboot](237-resume-a-verified-package-after-reboot.md)
+
+## Follow a native TCP and HTTP exchange
+
+1. [Follow a user TCP connection](238-follow-a-user-tcp-connection.md)
+1. [Read an HTTP health reply](239-read-an-http-health-reply.md)
+
+## Close a TCP connection and recognise a reset
+
+1. [Finish one side of a TCP connection](240-finish-one-side-of-a-tcp-connection.md)
+1. [Recognise a TCP peer reset](241-recognise-a-tcp-peer-reset.md)
+
+## Open a TCP connection and recover missing bytes
+
+1. [Read the last TCP handshake ACK](242-read-the-last-tcp-handshake-ack.md)
+1. [Find the first missing TCP byte](243-find-the-first-missing-tcp-byte.md)
+
+## Play audio through VirtIO
+
+1. [Choose a stream for audio playback](244-choose-a-stream-for-audio-playback.md)
+1. [Trace a VirtIO audio underrun](245-trace-a-virtio-audio-underrun.md)
+
+## Present a frame through VirtIO
+
+1. [Choose an output for a VirtIO GPU frame](246-choose-a-virtio-gpu-output.md)
+1. [Refresh a VirtIO display](247-refresh-an-owned-virtio-scanout.md)
+
+## Verify FAT16 recovery
+
+1. [Verify a recovered FAT16 copy](248-verify-a-recovered-fat16-image.md)
+
+## Read a checked CVM shift result
+
+1. [Read a tagged CVM shift report](249-read-a-tagged-cvm-shift-report.md)

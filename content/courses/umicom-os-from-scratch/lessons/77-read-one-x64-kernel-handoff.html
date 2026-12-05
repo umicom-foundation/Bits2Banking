@@ -1,0 +1,74 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-os-from-scratch/lessons/77-read-one-x64-kernel-handoff.html
+
+PURPOSE:
+Explain how to review a single saved x86-64 Kernel handoff.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read one x86-64 Kernel handoff — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Read one x86-64 Kernel handoff</h1>
+<p>When an x86-64 guest starts, the firmware can hand control over to the standalone Umicom Kernel. The Kernel writes a short result to <strong>COM1</strong>, a serial port. Your virtual machine can save the characters from that port as a text file. You can review a finished capture without starting the guest again.</p>
+<p>This exercise uses practice text files. The command reads those files on your computer. It needs an installed <code>umicom-os-release-boundary</code> with the <code>--review-x64-kernel-handoff</code> option. If your version lacks that option, read the examples and predict the results.</p>
+<h2>1. Recognise the three captures</h2>
+<p>Open the course checkout at <code>content/labs/native/x64-kernel-handoff-review</code>, or save each block under the name shown. Keep the line break after the last line.</p>
+<p><code>base-ready.txt</code> contains the baseline handoff result.</p>
+<pre><code>Practice capture from a baseline entry
+Umicom Kernel x64 handoff ready
+</code></pre>
+<p><code>export-ready.txt</code> has an extra result for the optional export probe. This probe belongs to a separately built Kernel variant.</p>
+<pre><code>Practice capture from an export-probe entry
+Umicom Kernel x64 handoff ready
+Umicom Kernel x64 handoff export ready
+</code></pre>
+<p><code>repeated-entry.txt</code> includes the same entry twice. The reviewer cannot use it to identify one handoff.</p>
+<pre><code>Practice capture with repeated markers
+Umicom Kernel x64 handoff ready
+Umicom Kernel x64 handoff ready
+</code></pre>
+<h2>2. Save a checksum for the baseline file</h2>
+<p>A SHA-256 checksum identifies the exact bytes you read, including line endings. Open PowerShell or Bash in the practice folder. These commands calculate the checksum and copy it to the <code>pin</code> variable for this session.</p>
+<pre><code class="language-powershell">$capture = (Resolve-Path &#39;./base-ready.txt&#39;).Path
+$pin = (Get-FileHash -LiteralPath $capture -Algorithm SHA256).Hash.ToLowerInvariant()
+$pin
+</code></pre>
+<pre><code class="language-bash">capture=&quot;$PWD/base-ready.txt&quot;
+result=$(sha256sum &quot;$capture&quot;)
+pin=&quot;${result%% *}&quot;
+printf &#39;%s\n&#39; &quot;$pin&quot;
+</code></pre>
+<p>You should see 64 hexadecimal digits. For a real boot, record the checksum when you save the original capture. Later, use that recorded value when you review the file.</p>
+<h2>3. Read the entry and the probe separately</h2>
+<p>Run the following in the same terminal. The last line reads the command&#39;s exit status. Run it immediately after the review.</p>
+<pre><code class="language-powershell">umicom-os-release-boundary --review-x64-kernel-handoff $capture $pin
+$LASTEXITCODE
+</code></pre>
+<pre><code class="language-bash">umicom-os-release-boundary --review-x64-kernel-handoff &quot;$capture&quot; &quot;$pin&quot;
+printf &#39;Exit status: %s\n&#39; &quot;$?&quot;
+</code></pre>
+<p>For the baseline file, expect status <code>0</code> and these fields after the checksum.</p>
+<pre><code class="language-text">entry=ready
+entry-line=2
+export=unobserved
+export-line=0
+</code></pre>
+<p>Add <code>--require-export</code> to the end of the same command. The entries stay the same, but the status is now <code>3</code>. The handoff was observed and the required export probe was absent. Next, repeat step 2 with <code>export-ready.txt</code>. With the new path and checksum, <code>--require-export</code> should succeed. Its export result is <code>ready</code> at line 3.</p>
+<p><img src="../../../assets/illustrations/x64-kernel-handoff/read-one-com1-capture.png" style="max-width:100%;height:auto" alt="Diagram of one saved COM1 capture, its checksum and the two reported observations"></p>
+<h2>Exercise and explanation</h2>
+<p>Review <code>repeated-entry.txt</code> with its checksum. The command should exit with status <code>1</code> and explain that it could not identify one handoff. The checksum can match a file whose messages are still ambiguous.</p>
+<p>If you keep a record from a real guest, put its serial checksum beside separate checksums for the EFI transfer program and the Kernel ELF. Record the firmware version and guest settings too. A serial report identifies the words in a capture. The binary checksums identify the files you selected for that boot. For a Foundation guest with a normal or recovery console, use <a href="76-read-the-guide-inside-the-guest.html">Read the guide inside the guest</a> to read its own startup report.</p>
+<nav aria-label="Course"><a rel="prev" href="76-read-the-guide-inside-the-guest.html">Previous · Read the guide inside the guest</a> · <a href="../index.html">Course contents</a></nav>
+<p><a href="78-read-a-foundation-inventory-refusal.html">Next · Read a Foundation inventory refusal</a></p>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

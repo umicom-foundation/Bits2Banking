@@ -52,6 +52,8 @@ After running your first class, practise how to [make a choice with if](38-make-
 3. [Total an array with a method](13-total-an-array-with-a-method.md)
 4. [Separate a record and its writer](14-separate-a-record-and-its-writer.md)
 
+After running your first class, try [Group release checks in Java](group-release-checks-in-java.md). The exercise includes its own short test class.
+
 ### Work with data and check results
 
 5. [Group deliveries with collections](15-group-deliveries-with-collections.md)

@@ -5,7 +5,7 @@
   "title": "Learning Spring Framework",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 5,
+  "revision": 6,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "learning-spring-framework",
       "path": "content/courses/learning-spring-framework/index.html",
       "kind": "guide",
-      "sha256": "95438c7815b511a4fd0369a20548f88b96c2cbeee915f1f19fa471ede68bf724"
+      "sha256": "0b451b66b481f9c2f6cce5b34427b67692ce872a48876397baf17a33e611ad27"
     },
     {
       "id": "resource-2cd91995b3a9d090ef99b042",
@@ -73,7 +73,7 @@
       "topic": "learning-spring-framework",
       "path": "content/courses/learning-spring-framework/lessons/03-test-a-receipt-endpoint.html",
       "kind": "lesson",
-      "sha256": "7dd847502fe82da727b519849aa4353f008fd4b496fddbff0148830b337822b3"
+      "sha256": "9b54f02bf88bd8eeb2eb17d157bd08472db7bebff97fb32975c50a54b7a4c9d9"
     },
     {
       "id": "resource-ead9b74164d91d7d02e69a25",
@@ -81,7 +81,143 @@
       "topic": "learning-spring-framework",
       "path": "content/lessons/04-web/learning-spring-framework/03-test-a-receipt-endpoint.md",
       "kind": "lesson",
-      "sha256": "209318c33a0875d0405b7a52982acf18218b025f586d0b8bb07a59111743c236"
+      "sha256": "5048a5437d6b038c887ac73a32bd6c4711ab1ef87681ef23f8be3eb0d2120cf2"
+    },
+    {
+      "id": "resource-05c2f3389582267df67dd767",
+      "title": "Validate a release-check request — written lesson",
+      "topic": "spring",
+      "path": "content/lessons/04-web/learning-spring-framework/04-validate-a-release-check-request.md",
+      "kind": "lesson",
+      "sha256": "95d4fd72c323640cb4cae82090036b9c2dc59ab152e794be689952609f09a97e"
+    },
+    {
+      "id": "resource-bf1f5fb3ac296a6ff715b4ca",
+      "title": "Validate a release-check request",
+      "topic": "spring",
+      "path": "content/courses/learning-spring-framework/lessons/04-validate-a-release-check-request.html",
+      "kind": "lesson",
+      "sha256": "cd1f3d9c268e12f59e755ea7283ec509de96c0333b34a124450ea2ebd81efe7f"
+    },
+    {
+      "id": "resource-d936fdb7c59ed0cfd86cea1b",
+      "title": "Validate a release-check request — visual",
+      "topic": "spring",
+      "path": "content/assets/illustrations/release-checks/spring-group-request.png",
+      "kind": "image",
+      "sha256": "2e2a71c69b8cd1a37486de5bf575f2e0928b3d24e6c97cad64efbe3c81e55f06"
+    },
+    {
+      "id": "resource-c692b5f2d8e5d082553b256a",
+      "title": "pom.xml",
+      "topic": "spring",
+      "path": "labs/languages/spring-release-groups/pom.xml",
+      "kind": "example",
+      "sha256": "6fbc280c331f7e390a379efd5882b8868c3cf703abc980e06eb43d5c53af2d46"
+    },
+    {
+      "id": "resource-885fe45f0974737472424fad",
+      "title": "application.properties",
+      "topic": "spring",
+      "path": "labs/languages/spring-release-groups/src/main/resources/application.properties",
+      "kind": "example",
+      "sha256": "e5df0480c40c8e82196671925bc38ddb7aa2069f86daaa10b4414ff0219afa1a"
+    },
+    {
+      "id": "resource-81bd071d56e5a2c4e388c247",
+      "title": "ReleaseGroupsApplication.java",
+      "topic": "spring",
+      "path": "labs/languages/spring-release-groups/src/main/java/org/umicom/learning/releasegroups/ReleaseGroupsApplication.java",
+      "kind": "example",
+      "sha256": "0e219bca986bf7302ebe373faa231b0230cbd02437a3d3646d52ffed7ecbcb78"
+    },
+    {
+      "id": "resource-0e7fc64746bd331396cd4d2e",
+      "title": "ReleaseGroupingService.java",
+      "topic": "spring",
+      "path": "labs/languages/spring-release-groups/src/main/java/org/umicom/learning/releasegroups/ReleaseGroupingService.java",
+      "kind": "example",
+      "sha256": "c000c03055d67582a4b440769addb874067662204f04f2580743653b70f595e2"
+    },
+    {
+      "id": "resource-e9866fb098120bc3778b60e3",
+      "title": "ReleaseGroupingController.java",
+      "topic": "spring",
+      "path": "labs/languages/spring-release-groups/src/main/java/org/umicom/learning/releasegroups/ReleaseGroupingController.java",
+      "kind": "example",
+      "sha256": "31c81ff634808998d00867b319517407eae374cddf40b876eae218f86ec500f6"
+    },
+    {
+      "id": "resource-5b3e2013f3ab01751a1f3c6b",
+      "title": "Test valid and invalid Spring requests — written lesson",
+      "topic": "spring",
+      "path": "content/lessons/04-web/learning-spring-framework/05-test-valid-and-invalid-spring-requests.md",
+      "kind": "lesson",
+      "sha256": "bcbb890e5a9568e30005c12097ec2a6b831d04aac66a35faabec5c81401fa932"
+    },
+    {
+      "id": "resource-8de33db04218cdb58534740e",
+      "title": "Test valid and invalid Spring requests",
+      "topic": "spring",
+      "path": "content/courses/learning-spring-framework/lessons/05-test-valid-and-invalid-spring-requests.html",
+      "kind": "lesson",
+      "sha256": "fd27c7e442d3e40758f6f968f81ccf21f49b21b89a2805f1214e00a302f4b20e"
+    },
+    {
+      "id": "resource-72edc8228e083161c2e10f87",
+      "title": "Test valid and invalid Spring requests — visual",
+      "topic": "spring",
+      "path": "content/assets/illustrations/release-checks/spring-group-test-results.png",
+      "kind": "image",
+      "sha256": "f99ec93d1f016dd38fbcbd783d8ea4524776def39b3017d3264f87dff9c06784"
+    },
+    {
+      "id": "resource-b65b8179152c61b7a47b747b",
+      "title": "ReleaseGroupingServiceTest.java",
+      "topic": "spring",
+      "path": "labs/languages/spring-release-groups/src/test/java/org/umicom/learning/releasegroups/ReleaseGroupingServiceTest.java",
+      "kind": "example",
+      "sha256": "cd9a4b2390fe965a6608091d93aaaace6dd0cf3c9fc08de6f67196bdcdadd9b1"
+    },
+    {
+      "id": "resource-d28f13840bfbd24c7e374a5f",
+      "title": "ReleaseGroupingWebTest.java",
+      "topic": "spring",
+      "path": "labs/languages/spring-release-groups/src/test/java/org/umicom/learning/releasegroups/ReleaseGroupingWebTest.java",
+      "kind": "example",
+      "sha256": "fba978d6d60e5bb1318099952e404a07b0b13672e3f1f679971a064e31af0c0a"
+    },
+    {
+      "id": "resource-7292aca39b720f4dc4d248ca",
+      "title": "Umicom artwork",
+      "topic": "spring",
+      "path": "content/assets/branding/umicom-wordmark.svg",
+      "kind": "image",
+      "sha256": "e1983246e1b8beb60577601989838c7024f034f8be21a85e4926167acd96f985"
+    },
+    {
+      "id": "resource-0dd761d9758e189991758c9a",
+      "title": "Umicom artwork",
+      "topic": "spring",
+      "path": "content/assets/branding/umicom-wordmark-on-dark.svg",
+      "kind": "image",
+      "sha256": "19d6317def5e6fdd8ba59bdf9e8a17c2e1a155621bc94ae97a98bde9ec2bd68e"
+    },
+    {
+      "id": "resource-2a30798805048c25914cfa00",
+      "title": "Umicom artwork",
+      "topic": "spring",
+      "path": "content/assets/branding/umicom-icon.svg",
+      "kind": "image",
+      "sha256": "a8e7243b48e60e68d397b1ccf55b51e208196f039239f8de774af4dc56aa39c3"
+    },
+    {
+      "id": "resource-305b9293a24b37564076d311",
+      "title": "Shared course stylesheet",
+      "topic": "spring",
+      "path": "content/courses/assets/umicom-learning.css",
+      "kind": "example",
+      "sha256": "0d5c1cafc1cf8d1a08d0f22860b28358fac8951e83ee0d3d1533a14cb4e46324"
     }
   ]
 }

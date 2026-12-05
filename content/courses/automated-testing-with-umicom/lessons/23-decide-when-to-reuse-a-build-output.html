@@ -1,0 +1,198 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/automated-testing-with-umicom/lessons/23-decide-when-to-reuse-a-build-output.html
+
+PURPOSE:
+Explain how to decide whether to reuse a build output.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decide when to reuse a build output — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Decide when to reuse a build output</h1>
+<p>An incremental build tries to keep the work it can use again. Suppose yesterday&#39;s build produced an object file called <code>report.o</code>. If today&#39;s inputs match yesterday&#39;s, the build can consider reusing that object. It still needs to know whether the right object is available. A later step, such as linking, may need to read it.</p>
+<h2>1. Write the decisions first</h2>
+<p>This exercise uses a number to stand for the saved input revision. A real build needs stronger evidence for its inputs and outputs. Here you can focus on how the two pieces of evidence affect the decision.</p>
+<table>
+<thead>
+<tr>
+<th>Requested and saved revisions</th>
+<th>Output observation</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Both 42</td>
+<td>The object matches what was saved.</td>
+<td>Reuse it.</td>
+</tr>
+<tr>
+<td>Both 42</td>
+<td>The object is missing.</td>
+<td>Rebuild it.</td>
+</tr>
+<tr>
+<td>Both 42</td>
+<td>The object has the wrong identity.</td>
+<td>Rebuild it.</td>
+</tr>
+<tr>
+<td>Both 42</td>
+<td>The object could not be inspected.</td>
+<td>Stop and investigate.</td>
+</tr>
+<tr>
+<td>Requested 43 and saved 42</td>
+<td>The old object matches its saved evidence.</td>
+<td>Rebuild for the new inputs.</td>
+</tr>
+</tbody></table>
+<p>A missing file is a result you can act on. An inspection error could mean you lack permission to read the file or that storage is unavailable. Keep that error visible so you can resolve it before trying to reuse the output. When the inputs already changed, this small decision function selects a rebuild without trying to reuse the retained file. The rebuild itself can still fail and report its own error.</p>
+<p><img src="../../../assets/illustrations/retained-build-output/what-to-do-with-build-output.png" style="max-width:100%;height:auto" alt="Flowchart showing when to reuse, rebuild or stop"></p>
+<h2>2. Give the inputs and decisions names</h2>
+<p>Create an empty practice folder, or use the existing <code>content/labs/native/retained-build-output</code> folder in your course checkout. If you open it in a terminal, check the path with <code>Get-Location</code> in PowerShell or <code>pwd</code> in Bash. Save the declarations as <code>build_reuse.h</code>. Each <code>enum</code> gives names to a set of choices. The tests will pass one observation and check the decision the function returns.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/native/retained-build-output/build_reuse.h
+ *
+ * PURPOSE:
+ * Define the observations and decisions in a build-output reuse check.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#ifndef BTB_BUILD_REUSE_H
+#define BTB_BUILD_REUSE_H
+
+enum build_output {
+    BUILD_OUTPUT_MATCHES = 0,
+    BUILD_OUTPUT_MISSING = 1,
+    BUILD_OUTPUT_WRONG = 2,
+    BUILD_OUTPUT_UNREADABLE = 3
+};
+
+enum build_action {
+    BUILD_ACTION_REBUILD = 0,
+    BUILD_ACTION_REUSE = 1,
+    BUILD_ACTION_STOP = 2
+};
+
+enum build_action decide_build_reuse(unsigned requested, unsigned saved,
+                                    enum build_output output);
+
+#endif
+</code></pre>
+<p>In the same folder, save the implementation as <code>build_reuse.c</code>. The first branch handles changed inputs. Only when the revisions match does the <code>switch</code> choose an action using the output observation. The final return also stops on an unrecognised observation.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/native/retained-build-output/build_reuse.c
+ *
+ * PURPOSE:
+ * Decide whether to reuse a retained build artifact after checking its evidence.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &quot;build_reuse.h&quot;
+
+enum build_action decide_build_reuse(unsigned requested, unsigned saved,
+                                    enum build_output output)
+{
+    /* An inspection matters only when the input evidence permits reuse. */
+    if (requested != saved) {
+        return BUILD_ACTION_REBUILD;
+    }
+
+    switch (output) {
+    case BUILD_OUTPUT_MATCHES:
+        return BUILD_ACTION_REUSE;
+    case BUILD_OUTPUT_MISSING:
+    case BUILD_OUTPUT_WRONG:
+        return BUILD_ACTION_REBUILD;
+    case BUILD_OUTPUT_UNREADABLE:
+        return BUILD_ACTION_STOP;
+    }
+
+    return BUILD_ACTION_STOP;
+}
+</code></pre>
+<h2>3. Compare the same rule in other languages</h2>
+<p>All of these versions use observation codes <code>0</code> for matching, <code>1</code> for missing, <code>2</code> for an unexpected file and <code>3</code> for an inspection error. The returned codes are <code>0</code> for rebuild, <code>1</code> for reuse and <code>2</code> for stop. With inputs <code>42, 42, 1</code>, each version should return <code>0</code>.</p>
+<pre><code class="language-text">if the requested revision differs from the saved revision, rebuild
+if the output matches, reuse
+if the output is missing or has the wrong identity, rebuild
+otherwise, stop and investigate
+</code></pre>
+<p>The C implementation above uses named values. This Java method can sit inside a class such as <code>BuildReuse</code>.</p>
+<pre><code class="language-java">static int decide(int requested, int saved, int output) {
+    if (requested != saved) return 0;
+    return switch (output) {
+        case 0 -&gt; 1;
+        case 1, 2 -&gt; 0;
+        default -&gt; 2;
+    };
+}
+</code></pre>
+<p>The Umicom C example uses the C-compatible function form. Its branches return the same three numbers.</p>
+<pre><code class="language-c">int decide(int requested, int saved, int output)
+{
+    if (requested != saved) return 0;
+    if (output == 0) return 1;
+    if (output == 1) return 0;
+    if (output == 2) return 0;
+    return 2;
+}
+</code></pre>
+<pre><code class="language-python">def decide(requested, saved, output):
+    if requested != saved:
+        return 0
+    if output == 0:
+        return 1
+    if output in (1, 2):
+        return 0
+    return 2
+</code></pre>
+<p>In x86-64 System V Assembly below, <code>edi</code>, <code>esi</code> and <code>edx</code> hold the three inputs. The caller reads the returned value from <code>eax</code>.</p>
+<pre><code class="language-asm">.intel_syntax noprefix
+.text
+.globl decide
+decide:
+    cmp edi, esi
+    jne .Lrebuild
+    test edx, edx
+    je .Lreuse
+    cmp edx, 2
+    jbe .Lrebuild
+    mov eax, 2
+    ret
+.Lreuse:
+    mov eax, 1
+    ret
+.Lrebuild:
+    xor eax, eax
+    ret
+</code></pre>
+<h2>Exercise and explanation</h2>
+<p>Trace <code>43, 42, 0</code>. The first comparison is different, so the result is rebuild even though the old object matches its saved evidence. Now trace <code>42, 42, 3</code>. The equal revisions lead to the output observation. You stop there because the inspection failed. In the next lesson you will build and run checks for both decisions.</p>
+<nav aria-label="Course"><a rel="prev" href="22-follow-a-test-through-ci.html">Previous · Follow a test through CI</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="24-test-missing-and-unreadable-build-outputs.html">Next · Test missing and unreadable build outputs</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

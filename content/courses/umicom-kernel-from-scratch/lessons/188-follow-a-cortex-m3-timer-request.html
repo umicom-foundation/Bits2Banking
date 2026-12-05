@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/188-follow-a-cortex-m3-timer-request.html
+
+PURPOSE:
+Trace a Cortex-M3 timer request from SVCall through SysTick to PendSV.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Follow a Cortex-M3 timer request | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Follow a Cortex-M3 timer request</h1>
+<p>In lesson 167, a task gives another task a turn by asking the Kernel to switch. This time a timer interrupts the first task while it waits. The Kernel stops the timer, then lets a separate handler switch the tasks.</p>
+<h2>1. Meet the three exceptions</h2>
+<p>A task runs in Thread mode. An exception pauses it and runs a handler. In this example, an SVCall starts the timer, SysTick signals that time has elapsed, and PendSV carries out the switch. To pend an exception means to mark it as waiting for the processor to handle it.</p>
+<pre><code>First task     SVCall 11    Start the timer
+    ↓
+SysTick 15     Stop the timer and request PendSV
+    ↓
+PendSV 14      Save the first task and restore the second</code></pre>
+<p>SysTick leaves the first task's process stack in place. The process stack pointer, or PSP, still identifies the frame that holds the interrupted task's registers. PendSV uses that frame to continue the switch.</p>
+<h2>2. Read the timer changes</h2>
+<p>Open <code>kernel/mps2_an385_preemption_timer.c</code> in the Kernel checkout and find <code>UmicomKernelMps2PreemptionTimerLatch</code>. Start at the timer-control write and follow the calls in order.</p>
+<pre><code>Disable SysTick → clear any pending tick → check the timer is stopped
+                                       → ask the core to run PendSV</code></pre>
+<p>The timer would keep counting if it stayed enabled. This example switches once, so it stops and checks the clock before it posts the request. PendSV has a lower priority than SysTick and waits for the tick handler to finish.</p>
+<h2>3. Check two refusal cases</h2>
+<p>Open PowerShell or Bash in the Kernel checkout with CMake, Ninja and a C23 compiler installed. Run these lines in order. They use a small register model on your computer, so this step needs no board or emulator.</p>
+<pre><code>cmake -S tests/mps2_an385 -B build/an385-preemption-host -G Ninja
+cmake --build build/an385-preemption-host --target umicom-mps2-preemption-tests umicom-mps2-preemption-timer-tests
+ctest --test-dir build/an385-preemption-host --output-on-failure --no-tests=error -R &quot;^kernel[.]mps2_an385[.](preemption[.]pend-without-tick|preemption_timer[.]unable-to-stop)$&quot;</code></pre>
+<p>In <code>pend-without-tick</code>, the schedule refuses a switch before the timer event. In <code>unable-to-stop</code>, a timer register ignores the stop write. The model should show that PendSV was never requested. If one case fails, open the matching test in <code>tests/mps2_an385</code> and compare the recorded order with the diagram.</p>
+<p><strong>Recap.</strong> SVCall starts the clock. SysTick stops it and asks for a switch. PendSV saves the first task and selects the second task's stack.</p>
+<nav aria-label="Lesson links"><a href="187-return-to-the-surviving-x64-program.html">Previous · Return to the surviving x64 program</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/188-follow-a-cortex-m3-timer-request.md">Markdown edition</a> · <a href="189-check-the-cortex-m3-register-restore.html">Next · Check the Cortex-M3 register restore</a></nav>
+</article></main>
+</body>
+</html>

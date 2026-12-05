@@ -1,0 +1,202 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/read-a-fixed-record-at-an-offset.html
+
+PURPOSE:
+Seek directly to one of three fixed-size binary records and check the complete read.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Read a fixed record at an offset — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Read a fixed record at an offset</h1>
+<p>A short log stores three records of the same size. Read the second one
+without stepping through the first. Accessing a selected position in a
+file is called <strong>random access</strong>. It does not mean the position is chosen
+by chance.</p>
+<h2>1. Count positions in bytes</h2>
+<p>Each record uses three bytes: a code, a digit and a newline.</p>
+<pre><code class="language-text">Byte offset:  0  1  2    3  4  5    6  7  8
+Record data:  R  1  \n   H  2  \n   R  3  \n
+              first      second     third
+</code></pre>
+<p>The second record starts at byte three. Because the file is binary,
+the newline occupies one byte in this format on both course platforms.</p>
+<h2>2. Save the complete program</h2>
+<p>Save as <code>read_record.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/read_record.c
+ *
+ * PURPOSE:
+ *   Seek directly to one of three fixed-size binary records and check the complete read.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(int argc, char *argv[])
+{
+    if (argc != 2 || argv[1][0] == '\0') {
+        fputs(&quot;Provide one new file name, such as check-records.dat.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    const unsigned char records[][3] = {
+        {'R', '1', '\n'}, {'H', '2', '\n'}, {'R', '3', '\n'}
+    };
+    const size_t count = sizeof records / sizeof records[0];
+    const long second_offset = (long)sizeof records[0];
+    FILE *stream = fopen(argv[1], &quot;w+bx&quot;);
+    if (stream == NULL) {
+        perror(&quot;Could not create the record file&quot;);
+        return EXIT_FAILURE;
+    }
+
+    int result = EXIT_FAILURE;
+    unsigned char record[3];
+
+    if (fwrite(records, sizeof records[0], count, stream) != count) {
+        fputs(&quot;Could not write all records.\n&quot;, stderr);
+        goto close_stream;
+    }
+    if (fseek(stream, second_offset, SEEK_SET) != 0) {
+        fputs(&quot;Could not seek to the second record.\n&quot;, stderr);
+        goto close_stream;
+    }
+    if (fread(record, 1U, sizeof record, stream) != sizeof record) {
+        fputs(ferror(stream) ? &quot;Could not read the record.\n&quot;
+                            : &quot;The record ended early.\n&quot;, stderr);
+        goto close_stream;
+    }
+
+    printf(&quot;Record at byte %ld: %c%c\n&quot;, second_offset,
+           (int)record[0], (int)record[1]);
+    result = EXIT_SUCCESS;
+
+close_stream:
+    /* Every path closes the same owned stream exactly once. */
+    if (fclose(stream) != 0) {
+        fputs(&quot;Could not close the record file.\n&quot;, stderr);
+        result = EXIT_FAILURE;
+    }
+    return result;
+}
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Call</th>
+<th>What it checks</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>fwrite</code></td>
+<td>Three complete records were written.</td>
+</tr>
+<tr>
+<td><code>fseek</code></td>
+<td>The stream moved to the offset counted from <code>SEEK_SET</code>, the beginning.</td>
+</tr>
+<tr>
+<td><code>fread</code></td>
+<td>All three requested bytes arrived. With element size one, the return value is a byte count.</td>
+</tr>
+<tr>
+<td><code>ferror</code></td>
+<td>A short read can signal a read error instead of an early end of file.</td>
+</tr>
+<tr>
+<td><code>fclose</code></td>
+<td>No further calls will use the stream after the close. A close can report failure.</td>
+</tr>
+</tbody></table>
+<p>The binary update mode <code>&quot;w+bx&quot;</code> creates a new file for writing and
+reading. Moving the position before reading also provides the
+required transition from writing to reading on this update stream.</p>
+<p>The <code>goto</code> statements jump to one shared cleanup label, so every path
+after a successful open closes the stream once. The file stores bytes
+explicitly, in a known order. There is no dependency on compiler padding
+in a stored structure.</p>
+<h2>3. Build and verify</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic read_record.c -o read_record.exe
+.\read_record.exe check-records.dat
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic read_record.c -o read_record
+./read_record check-records.dat
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Record at byte 3: H2
+</code></pre>
+<p>If the file already exists, choose another new name. To investigate
+a wrong record, draw the byte numbers again. Choosing byte four would
+start at the second character of the second record.</p>
+<h2>Exercise and explanation</h2>
+<p>Change <code>second_offset</code> to <code>2L * (long)sizeof records[0]</code>. With a new
+output name the program reports <code>Record at byte 6: R3</code>. The offset is
+six because two whole three-byte records precede the third.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">offset = records skipped * bytes per record = 1 * 3
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">long offset = 1L * 3L;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">long offset = 1L * 3L;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 1 * 3; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">offset = 1 * 3
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $3, %eax
+    ret
+</code></pre>
+<p>Result: 3 bytes before the second record.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="read-formatted-fields-from-a-file.html">Previous · Read formatted fields from a file</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <!-- The old navigation is retained. The active route now includes the build and data-type lessons. <a rel="next" href="11-bounded-spans-and-rejection.html">Next · Connect borrowed memory to bounded system input</a> -->
+<a rel="next" href="build-a-c-program-with-make.html">Next · Build a C program with Make</a> · <a href="11-bounded-spans-and-rejection.html">Earlier route: Connect borrowed memory to bounded system input</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

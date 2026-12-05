@@ -1,0 +1,152 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/allocate-and-release-a-table.html
+
+PURPOSE:
+Allocate independent measurement and review tables and release both on every path.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Allocate and release a table — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Allocate and release a table</h1>
+<p>A test report keeps three durations and one review flag for each. The
+durations will be filled with measurements. Every review flag should
+start at zero. This makes the difference between <code>malloc</code> and <code>calloc</code>
+visible.</p>
+<h2>1. Work out the amount of memory</h2>
+<p>A pointer can refer to the first element of a block. To hold three
+<code>unsigned</code> values, ask for three times the size of one element.
+<code>sizeof *times</code> describes the element type. <code>sizeof times</code> would instead
+measure the pointer itself.</p>
+<pre><code class="language-text">times:     [ write first ] [ write first ] [ write first ]
+reviewed:  [      0      ] [      0      ] [      0      ]
+</code></pre>
+<h2>2. Save the example</h2>
+<p>Save as <code>allocate_table.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/allocate_table.c
+ *
+ * PURPOSE:
+ *   Allocate independent measurement and review tables and release both on every path.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(void)
+{
+    const size_t count = 3U;
+    unsigned *times = malloc(count * sizeof *times);
+    unsigned *reviewed = calloc(count, sizeof *reviewed);
+    if (times == NULL || reviewed == NULL) {
+        free(times);
+        free(reviewed);
+        fputs(&quot;Could not allocate the report tables.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    times[0] = 12U;
+    times[1] = 18U;
+    times[2] = 15U;
+
+    for (size_t index = 0U; index &lt; count; ++index) {
+        printf(&quot;Check %zu: %u ms, reviewed: %u\n&quot;,
+               index + 1U, times[index], reviewed[index]);
+    }
+
+    free(reviewed);
+    free(times);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p><code>malloc</code> reserves uninitialised storage. Write the three durations
+before reading them. <code>calloc</code> allocates and sets all bytes to zero,
+which gives this unsigned array its starting values. Both functions
+can return <code>NULL</code>. The failure path frees whichever allocation
+succeeded. In C, <code>free(NULL)</code> has no effect.</p>
+<h2>3. Build and run</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic allocate_table.c -o allocate_table.exe
+.\allocate_table.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic allocate_table.c -o allocate_table
+./allocate_table
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Check 1: 12 ms, reviewed: 0
+Check 2: 18 ms, reviewed: 0
+Check 3: 15 ms, reviewed: 0
+</code></pre>
+<p>The function owns both blocks. Once it no longer needs them, it passes
+their pointers to <code>free</code>. Do not read through an old pointer to a
+released block. The counts here are small and fixed. The next lesson
+checks the size calculation for a larger requested capacity.</p>
+<h2>Exercise and explanation</h2>
+<p>Insert <code>reviewed[1] = 1U;</code> after assigning the durations. Only Check 2
+should display <code>reviewed: 1</code> because index one is the second element.
+The other flags keep the starting value supplied by <code>calloc</code>.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">mark the second check reviewed; the flag is 1
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">reviewed[1] = 1U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">reviewed[1] = 1;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 1; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">reviewed[1] = 1
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $1, %eax
+    ret
+</code></pre>
+<p>Result: 1 for the flag. Only the full C example demonstrates ownership of the C allocation.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="trace-a-recursive-function.html">Previous · Trace a recursive function</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="grow-a-table-with-realloc.html">Next · Grow a table with realloc</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

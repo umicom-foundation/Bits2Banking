@@ -1,0 +1,149 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/248-verify-a-recovered-fat16-image.html
+
+PURPOSE:
+   Teach how to check a detached recovery result without changing a disk image.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verify a recovered FAT16 copy | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Verify a recovered FAT16 copy</h1>
+<p>A disk image is a file that holds the bytes of a disk. Recovery may
+replace a few sectors while leaving the rest of the image alone. Before
+you trust a recovered copy, check that the changed sectors have the
+expected bytes and that the other sectors still match the source.</p>
+<h2>1. Keep the three files straight</h2>
+<p>The source image is the saved copy from before this recovery attempt.
+The scratch file holds a sealed record of the affected sectors and their
+before and after bytes. The candidate image is a separate file that
+already contains the proposed recovery.</p>
+<pre><code>Scratch record ──┐
+                 ├── Compute the expected image in memory
+Source image ────┘                    │
+                                      │ Compare every byte
+Candidate image ──────────────────────┘</code></pre>
+<p>A <strong>SHA-256 hash</strong> is a fixed-length value computed from a file's bytes.
+Keep the source and scratch hashes recorded for the recovery decision.
+The planner checks those two inputs first, then compares the candidate
+with the expected result. An extra byte at the end of the candidate
+also counts as a difference.</p>
+<h2>2. Compare two small files in C</h2>
+<p>Save the program below as <code>compare-copy.c</code>. It opens both files in
+binary read mode. With <code>fgetc</code>, each byte comes back as an integer, so
+the end-of-file value can be distinguished from every byte. The output
+reports the zero-based offset of the first difference.</p>
+<pre><code>#include &lt;stddef.h&gt;
+#include &lt;stdio.h&gt;
+
+int main(int argc, char **argv)
+{
+    if (argc != 3) {
+        fputs(&quot;Usage: compare-copy EXPECTED COPY\n&quot;, stderr);
+        return 2;
+    }
+
+    FILE *expected = fopen(argv[1], &quot;rb&quot;);
+    if (!expected) {
+        perror(argv[1]);
+        return 2;
+    }
+    FILE *copy = fopen(argv[2], &quot;rb&quot;);
+    if (!copy) {
+        perror(argv[2]);
+        fclose(expected);
+        return 2;
+    }
+
+    size_t offset = 0;
+    int status = 0;
+    for (;;) {
+        int left = fgetc(expected);
+        int right = fgetc(copy);
+        if (ferror(expected) || ferror(copy)) {
+            status = 2;
+            break;
+        }
+        if (left != right) {
+            status = 1;
+            break;
+        }
+        if (left == EOF)
+            break;
+        ++offset;
+    }
+
+    if (fclose(expected) != 0)
+        status = 2;
+    if (fclose(copy) != 0)
+        status = 2;
+
+    if (status == 0)
+        printf(&quot;Match: %zu bytes\n&quot;, offset);
+    else if (status == 1)
+        printf(&quot;First difference at byte %zu\n&quot;, offset);
+    else
+        fputs(&quot;Could not read and close both files\n&quot;, stderr);
+
+    return status;
+}</code></pre>
+<p>This short program teaches the comparison step. The Umicom Kernel
+recovery tool also checks the sealed record, both input hashes and the
+image length before it accepts a candidate.</p>
+<h2>3. Try it with two small files</h2>
+<p>Open a new, empty practice folder. Save the C source there, then open
+PowerShell in the folder and enter these commands.</p>
+<pre><code>gcc -std=c17 -Wall -Wextra compare-copy.c -o compare-copy.exe
+[IO.File]::WriteAllBytes((Join-Path $PWD 'expected.raw'), [byte[]](65, 66))
+[IO.File]::WriteAllBytes((Join-Path $PWD 'candidate.raw'), [byte[]](65, 66, 88))
+.\compare-copy.exe expected.raw candidate.raw</code></pre>
+<p>Use these commands if your terminal runs Bash.</p>
+<pre><code>gcc -std=c17 -Wall -Wextra compare-copy.c -o compare-copy
+printf 'AB' &gt; expected.raw
+printf 'ABX' &gt; candidate.raw
+./compare-copy expected.raw candidate.raw</code></pre>
+<p>Your terminal should show the first difference. Bytes 0 and 1 are
+equal. Byte 2 exists only in the candidate.</p>
+<pre><code>First difference at byte 2</code></pre>
+<p>Repeat the command with <code>expected.raw</code> as both arguments, using the
+same executable. This time the output should be <code>Match: 2 bytes</code>.</p>
+<h2>4. Follow the Kernel verification steps</h2>
+<p>In the Umicom Kernel checkout, open
+<code>tools/fat16-recovery-audit/RECOVERY_PLAN_RECEIPT.md</code> and find
+<strong>Verify an existing recovered copy</strong>. Start with the hosted fixture
+and keep your saved images separate from your practice files.</p>
+<p>First try a candidate that matches the expected result. Look for
+<code>&quot;verified_result&quot;:true</code> in its receipt. Then compare a candidate
+whose recovered sector is correct but whose other bytes differ.
+The tool should refuse the copy and print a diagnostic. Keep all
+three inputs so you can find the byte that caused the refusal.</p>
+<h2>Review</h2>
+<p>Keep the original image, sealed record and recovered copy separate.
+Use the hashes recorded for the first two files. Read every byte of
+the candidate, check for extra bytes and keep the receipt with the copy
+that passed the comparison.</p>
+<nav aria-label="Lesson links"><a href="247-refresh-an-owned-virtio-scanout.html">Previous · Refresh a VirtIO display</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/248-verify-a-recovered-fat16-image.md">Markdown edition</a></nav>
+<p><a href="249-read-a-tagged-cvm-shift-report.html">Next · Read a tagged CVM shift report</a></p>
+</article></main>
+</body>
+</html>

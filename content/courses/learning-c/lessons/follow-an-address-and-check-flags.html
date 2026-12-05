@@ -1,0 +1,193 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/follow-an-address-and-check-flags.html
+
+PURPOSE:
+Show how an address and a mask change the flags of a local import record.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Follow an address and check flags — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Follow an address and check flags</h1>
+<p>A report about an import may carry three yes-or-no facts. Did it contain a
+header? Did it contain rows? Has someone reviewed the result? We can store
+one fact in each bit of a whole number.</p>
+<p>Read <a href="17-bits-and-hexadecimal.html">the lesson on binary and hexadecimal</a> if
+bit positions are new to you. You only need three bits here.</p>
+<h2>1. Name the bits</h2>
+<table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Bit position</th>
+<th>Mask in binary</th>
+<th>Decimal value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Header</td>
+<td>0</td>
+<td>001</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Rows</td>
+<td>1</td>
+<td>010</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Reviewed</td>
+<td>2</td>
+<td>100</td>
+<td>4</td>
+</tr>
+</tbody></table>
+<p>A <strong>mask</strong> selects the bits you want to test or change. The shift
+<code>1U &lt;&lt; 2</code> starts with one and moves it left two places to get four.
+These are unsigned values, and the three shift counts fit the type.</p>
+<h2>2. Save the program and follow the address</h2>
+<p>Save as <code>import_flags.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/import_flags.c
+ *
+ * PURPOSE:
+ *   Show how an address and a mask change the flags of a local import record.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    const unsigned has_header = 1U &lt;&lt; 0;
+    const unsigned has_rows = 1U &lt;&lt; 1;
+    const unsigned reviewed = 1U &lt;&lt; 2;
+
+    unsigned flags = has_rows;
+    unsigned *selected = &amp;flags;
+    *selected |= has_header;
+    *selected &amp;= ~has_rows;
+    *selected ^= reviewed;
+
+    printf(&quot;Flags: %u\n&quot;, flags);
+    printf(&quot;Header: %s\n&quot;, (flags &amp; has_header) != 0U ? &quot;yes&quot; : &quot;no&quot;);
+    printf(&quot;Rows: %s\n&quot;, (flags &amp; has_rows) != 0U ? &quot;yes&quot; : &quot;no&quot;);
+    printf(&quot;Reviewed: %s\n&quot;, (flags &amp; reviewed) != 0U ? &quot;yes&quot; : &quot;no&quot;);
+    return 0;
+}
+</code></pre>
+<p>In <code>&amp;flags</code>, the single operand means “the address of flags”.
+<code>unsigned *selected</code> declares a pointer that can hold the address of an
+<code>unsigned</code> value. In <code>*selected</code>, the star means “the value at that
+address”. The pointer targets a live variable in the same function.
+Changing <code>*selected</code> therefore changes <code>flags</code>.</p>
+<p>In <code>flags &amp; has_header</code>, the same ampersand has two operands. It means
+bitwise AND. It leaves just the selected bits, which makes the
+comparison with zero a yes-or-no test.</p>
+<h2>3. Trace each change</h2>
+<pre><code class="language-text">Start with rows             010  (2)
+Set header using |          011  (3)
+Clear rows using &amp; and ~     001  (1)
+Toggle reviewed using ^      101  (5)
+</code></pre>
+<p>With <code>|</code>, a bit is set if either input has it set. The <code>~</code> operator flips
+all the bits of its unsigned operand, so <code>&amp; ~has_rows</code> keeps all bits
+except the rows bit. The <code>^</code> operator flips a bit when the mask has a
+one in that position. The compound forms store the new value back.</p>
+<h2>4. Build and run</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic import_flags.c -o import_flags.exe
+.\import_flags.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic import_flags.c -o import_flags
+./import_flags
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Flags: 5
+Header: yes
+Rows: no
+Reviewed: yes
+</code></pre>
+<h2>Exercise and explanation</h2>
+<p>Add another <code>*selected ^= reviewed;</code> immediately after the first one.
+The result is <code>Flags: 1</code> and <code>Reviewed: no</code>, because toggling the same
+bit twice restores its original state. If you wanted to mark a report
+as reviewed even when it was already reviewed, use <code>|=</code> instead of <code>^=</code>.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">flags = 2
+set bit 0; clear bit 1; toggle bit 2
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned flags = 2U;
+flags |= 1U;
+flags &amp;= ~2U;
+flags ^= 4U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int flags = 2;
+flags |= 1;
+flags &amp;= ~2;
+flags ^= 4;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { int flags = 2; flags |= 1; flags &amp;= ~2; flags ^= 4; return flags; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">flags = 2
+flags |= 1
+flags &amp;= ~2
+flags ^= 4
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $2, %eax
+    orl $1, %eax
+    andl $-3, %eax
+    xorl $4, %eax
+    ret
+</code></pre>
+<p>Result: the final flags are 5. Only the complete C program demonstrates the address.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="divide-work-into-batches.html">Previous · Divide work into batches</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="trace-a-wrong-result.html">Next · Trace a wrong result in C</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

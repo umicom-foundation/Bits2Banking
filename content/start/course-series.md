@@ -87,7 +87,8 @@ Read, change and check small C programs before studying larger shared services.
 
 Use C++ deliberately while keeping shared C interfaces clear.
 
-**Available:** 3 lessons in this course.
+<!-- Earlier lesson count retained. The course registry now lists 7 lessons. **Available:** 3 lessons in this course. -->
+**Available:** 7 lessons in this course.
 
 **Start here:** Learn C values, functions and file operations first; then follow the existing introductory C++ lessons.
 
@@ -222,11 +223,15 @@ Understand the Zend Framework heritage and practise focused components through L
 Follow a web request through a route into an escaped lesson view.
 
 <!-- Earlier lesson count kept for review. **Available:** 2 lessons in this course. -->
-**Available:** 3 lessons in this course.
+<!-- Earlier lesson count retained. The course registry now lists 5 lessons. **Available:** 3 lessons in this course. -->
+<!-- Earlier lesson count retained. The SQLite lessons extend the course. **Available:** 5 lessons in this course. -->
+**Available:** 7 lessons in this course.
 
 **Start here:** Complete Learning PHP and HTML, then learn how Composer installs a project. The practical series deliberately uses the documented Laravel 12 baseline.
 
-**Next topics:** Controllers, validation, database migrations, tests and service adapters.
+<!-- Earlier study topics retained. The added lessons cover validation and tests. **Next topics:** Controllers, validation, database migrations, tests and service adapters. -->
+<!-- Earlier study topics retained. The SQLite exercises now cover migrations. **Next topics:** Database migrations and service adapters. -->
+**Next topics:** Service adapters.
 
 ### [Learning CakePHP](../lessons/04-web/learning-cakephp/index.md)
 
@@ -253,11 +258,13 @@ Build a small explicitly routed page and understand controller/view responsibili
 Follow Java web requests and supply shared dependencies explicitly.
 
 <!-- Earlier lesson count kept for review. **Available:** 2 lessons in this course. -->
-**Available:** 3 lessons in this course.
+<!-- Earlier Spring lesson count retained. **Available:** 3 lessons in this course. -->
+**Available:** 5 lessons in this course.
 
 **Start here:** Complete Java classes and methods first. Use a JDK supported by the chosen stable Spring Boot release.
 
-**Next topics:** Validation, service boundaries, tests, persistence and native-service integration.
+<!-- Earlier Spring progression retained. The new lessons cover input checks and tests. **Next topics:** Validation, service boundaries, tests, persistence and native-service integration. -->
+**Next topics:** Persist a report and connect a native service.
 
 ### [Build an Umicom-style framework from scratch in Java](../lessons/04-web/building-umicom-framework-in-java/index.md)
 

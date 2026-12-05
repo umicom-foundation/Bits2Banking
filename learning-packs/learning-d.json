@@ -5,7 +5,7 @@
   "title": "Learning D Language",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 68,
+  "revision": 69,
   "compatibility": {
     "minimum": [
       0,
@@ -33,7 +33,7 @@
       "topic": "learning-d",
       "path": "content/courses/learning-d/index.html",
       "kind": "guide",
-      "sha256": "7d4a735210258287f33e3046e48df50d85dd07c7e81e31287460a255a200ca0b"
+      "sha256": "ee5b4a63b5af9377c05a4fe8dd478aae19d2cda892a5f097a3acf31f43b5716d"
     },
     {
       "id": "resource-af906d2090b76707fcce371c",
@@ -121,7 +121,7 @@
       "topic": "learning-d",
       "path": "content/courses/learning-d/lessons/02-contracts-and-unit-tests.html",
       "kind": "lesson",
-      "sha256": "de735b4427991e5cd7fdc729996499ea841d4f2ccacb503620b66b5741faaf96"
+      "sha256": "966fb01a26af0bb241511755b308a455b1be5e6ae0d63c05118dfa33f2b6acc2"
     },
     {
       "id": "resource-b9bd6e194c2f5e92c0a90be8",
@@ -129,7 +129,7 @@
       "topic": "learning-d",
       "path": "content/lessons/03-native-code/learning-d/02-contracts-and-unit-tests.md",
       "kind": "lesson",
-      "sha256": "33e7f10cfb67e6b95213311d6d8e16f1018194f7bea17d2cf86ebad5c458861c"
+      "sha256": "49ed6dabf3f1dd4f616228b8ac18775aabf812f85602597921b4f3cc1fb526ed"
     },
     {
       "id": "resource-8daa5011cdb5eefecac3080f",
@@ -137,7 +137,7 @@
       "topic": "learning-d",
       "path": "content/courses/learning-d/lessons/03-apply-a-function-to-a-sequence.html",
       "kind": "lesson",
-      "sha256": "45439ecd34f96c3d556521805af53eafe9f4620157d257e75bb8bc8c70715668"
+      "sha256": "a1967b40fd4b5efe0858a925f53d88aeffc2b689be5ac6dbb3bfdd5ab3bc7327"
     },
     {
       "id": "resource-cb61539d0f580e762071ee6e",
@@ -145,7 +145,7 @@
       "topic": "learning-d",
       "path": "content/lessons/03-native-code/learning-d/03-apply-a-function-to-a-sequence.md",
       "kind": "lesson",
-      "sha256": "7e87cb334509e464bd841561d564da914a0572e487377f0c599c4ab481a4b9f5"
+      "sha256": "9675bdfd6abbeba5ea40469fdbe195df853c2b29963e28ae32770ee2e3331e47"
     },
     {
       "id": "resource-c45a0062ce754b8bee69282f",
@@ -297,7 +297,7 @@
       "topic": "learning-d",
       "path": "content/lessons/03-native-code/learning-d/index.md",
       "kind": "guide",
-      "sha256": "a3e86e498b4fc6dd289177ad24307732c8e57a38e348d3b8872325d22d79c683"
+      "sha256": "49da80e6bc2d6791ba9b7e48a39fea560a42cd483a8a685c7cb38863aedf60a5"
     },
     {
       "id": "resource-1841baebdc03a41deb828794",
@@ -1418,6 +1418,70 @@
       "path": "content/simple-steps/practice/learning-d.md",
       "kind": "guide",
       "sha256": "c0422ef2103161df8a7be80974504b85fc60a3f5a627b1a12ea6219ca3bedf70"
+    },
+    {
+      "id": "resource-995f0965227e124dfee77d55",
+      "title": "Group release checks with D — written lesson",
+      "topic": "d",
+      "path": "content/lessons/03-native-code/learning-d/group-release-checks-with-d.md",
+      "kind": "lesson",
+      "sha256": "acdaad8eccafac7cdeca1e220761bd361d1ed74407bd5ed1fc1665b449c7dbea"
+    },
+    {
+      "id": "resource-ea846cdeca82359e827ea02e",
+      "title": "Group release checks with D",
+      "topic": "d",
+      "path": "content/courses/learning-d/lessons/group-release-checks-with-d.html",
+      "kind": "lesson",
+      "sha256": "5d72794edc8cdb4d0cdb7ea08860823637dc3e6bce1ddbe652d08f550675d89e"
+    },
+    {
+      "id": "resource-b825c7631a524d5e44c5674a",
+      "title": "Group release checks with D — visual",
+      "topic": "d",
+      "path": "content/assets/illustrations/release-checks/d-group-totals.png",
+      "kind": "image",
+      "sha256": "7a8145e9035f712259423116d3b9fbec89cff2566bca0af5be8bb63495580408"
+    },
+    {
+      "id": "resource-9204809f6cc376a96dc5da9b",
+      "title": "group_release_checks.d",
+      "topic": "d",
+      "path": "labs/languages/d-first-program/group_release_checks.d",
+      "kind": "example",
+      "sha256": "cc3f8337036a7aea08f98269bd312add39ae935ac326e55367c691c58c404f55"
+    },
+    {
+      "id": "resource-7292aca39b720f4dc4d248ca",
+      "title": "Umicom artwork",
+      "topic": "d",
+      "path": "content/assets/branding/umicom-wordmark.svg",
+      "kind": "image",
+      "sha256": "e1983246e1b8beb60577601989838c7024f034f8be21a85e4926167acd96f985"
+    },
+    {
+      "id": "resource-0dd761d9758e189991758c9a",
+      "title": "Umicom artwork",
+      "topic": "d",
+      "path": "content/assets/branding/umicom-wordmark-on-dark.svg",
+      "kind": "image",
+      "sha256": "19d6317def5e6fdd8ba59bdf9e8a17c2e1a155621bc94ae97a98bde9ec2bd68e"
+    },
+    {
+      "id": "resource-2a30798805048c25914cfa00",
+      "title": "Umicom artwork",
+      "topic": "d",
+      "path": "content/assets/branding/umicom-icon.svg",
+      "kind": "image",
+      "sha256": "a8e7243b48e60e68d397b1ccf55b51e208196f039239f8de774af4dc56aa39c3"
+    },
+    {
+      "id": "resource-305b9293a24b37564076d311",
+      "title": "Shared course stylesheet",
+      "topic": "d",
+      "path": "content/courses/assets/umicom-learning.css",
+      "kind": "example",
+      "sha256": "0d5c1cafc1cf8d1a08d0f22860b28358fac8951e83ee0d3d1533a14cb4e46324"
     }
   ]
 }

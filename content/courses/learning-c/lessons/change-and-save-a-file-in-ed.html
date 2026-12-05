@@ -1,0 +1,85 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/change-and-save-a-file-in-ed.html
+
+PURPOSE:
+Add, insert, replace and remove lines, then verify the saved file.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edit and save the report notes — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Edit and save the report notes</h1>
+<p>Keep <code>report-notes.txt</code> open from <a href="open-and-list-a-file-in-ed.html">the first ed lesson</a>. You will add a line under the heading, change a result and remove an entry. After each change, display the buffer to see how the line numbers move.</p>
+<h2>1. Add an entry after a line</h2>
+<p>Type these three lines in order. After you enter <code>3a</code>, the editor accepts text. The prompt returns after the line containing only a period.</p>
+<pre><code class="language-text">3a
+Export: pending
+.
+</code></pre>
+<p><code>3a</code> means <strong>append after line 3</strong>. <code>Export: pending</code> becomes line 4. The period ends text entry and is kept out of the buffer. Type <code>1,$n</code> to verify all four lines.</p>
+<h2>2. Insert a line before an existing entry</h2>
+<p>This time use <code>i</code> to insert before line 2, immediately below the heading.</p>
+<pre><code class="language-text">2i
+Run: local
+.
+</code></pre>
+<p>Type <code>1,$n</code> again. The new entry is line 2. <code>Window: passed</code> has moved to line 3 and <code>Database: pending</code> to line 4. Always inspect the current line numbers before addressing another edit.</p>
+<h2>3. Change one entry and delete another</h2>
+<p>Use <code>c</code> to replace the database entry. Then use <code>d</code> to remove the export entry. The delete command runs as soon as you enter it and needs no terminating period.</p>
+<pre><code class="language-text">4c
+Database: failed
+.
+5d
+1,$n
+</code></pre>
+<p><img src="../../../assets/illustrations/learning-c/ed-change-report.png" style="max-width:100%;height:auto" alt="Terminal mock-up showing the four report lines in the buffer ready to save"></p>
+<p>If the wrong line disappears, enter <code>u</code> immediately to undo the last edit, then run <code>1,$n</code> to find the correct address. If you see a <code>?</code> after a command, type <code>h</code> for the editor&#39;s explanation.</p>
+<h2>4. Write the edited notes to the file</h2>
+<pre><code class="language-text">w
+q
+</code></pre>
+<p><code>w</code> writes the buffer to the file you opened. The number it displays is the number of bytes written. <code>q</code> then returns you to your shell. Use the shell to check the saved file.</p>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">Get-Content -LiteralPath &#39;.\report-notes.txt&#39;
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">cat report-notes.txt
+</code></pre>
+<p>You should see <code>Umicom check report</code> followed by <code>Run: local</code>, <code>Window: passed</code>, and <code>Database: failed</code>. If the last line still says <code>pending</code>, reopen the file and check that you ran <code>w</code> before quitting.</p>
+<h2>Exercise and explanation</h2>
+<p>Where would <code>2a</code> put a line now? It would go after <code>Run: local</code>, because that is the current second line.</p>
+<nav aria-label="Course">
+  <a rel="prev" href="open-and-list-a-file-in-ed.html">Previous · Open a file and show its lines in ed</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="move-copy-and-find-lines-in-ed.html">Next · Move, copy and find lines in ed</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

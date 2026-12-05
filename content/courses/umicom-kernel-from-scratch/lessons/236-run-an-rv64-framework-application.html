@@ -1,0 +1,64 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/236-run-an-rv64-framework-application.html
+
+PURPOSE:
+Use a small Framework program to follow input and output through the RV64 Kernel.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run an RV64 Framework application | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Run an RV64 Framework application</h1>
+<p>Suppose you need to check a short payment reference before passing it to another program. It helps to know how much space the reference takes up and whether its bytes form valid text. The text inspector uses the Umicom Framework UTF-8 decoder for that check. You will run the inspector from the Umicom Kernel shell and try two short inputs.</p>
+<h2>1. See how a program gets a line of text</h2>
+<p>A stream is a sequence of bytes that a program can read or write. When the shell starts this program, the Kernel grants it three directions. Standard input carries what you type. Standard output carries the result. Standard error carries a message when a line cannot be read or decoded.</p>
+<pre><code>Type a line → shell → standard input → text inspector
+                                          ↓
+                                  Framework UTF-8 decoder
+                                          ↓
+See the result ← shell ← standard output or standard error</code></pre>
+<p>The program uses a system call to ask for bytes. If you have yet to enter a line, the Kernel can pause the program until there is input. The program keeps the bytes it has already read, which matters if one UTF-8 value arrives in pieces. Read <a href="16-discover-the-native-program-contract.html">Discover the contract a native program needs</a> to review how an application checks for the stream service before using it.</p>
+<h2>2. Start the exercise</h2>
+<p>Use the Kernel and primary Framework checkouts with the RV64 Clang, CMake, Ninja and QEMU setup from the earlier boot exercises. In PowerShell or Bash, check that the main tools are available.</p>
+<pre><code>clang --version
+cmake --version
+ninja --version
+qemu-system-riscv64 --version</code></pre>
+<p>Open <code>docs/NATIVE_FRAMEWORK_TEXT_INSPECT.md</code> in your Kernel checkout. Follow its configure and build steps for <code>build/rv64-framework-text</code>. Then run the same launch command in PowerShell or Bash from the Kernel checkout.</p>
+<pre><code>qemu-system-riscv64 -machine virt,aclint=off -bios build/rv64-framework-text/bin/umicom-system.elf -display none -monitor none -serial stdio -m 128M -smp 1 -no-reboot</code></pre>
+<p>When the Umicom prompt appears, enter the following command. Wait for the inspector to ask for a line. Type <code>EUR 42</code> and press Enter.</p>
+<pre><code>run /bin/umicom-text-inspect.elf</code></pre>
+<p>These are the lines to look for. The shell may also print the program's exit status.</p>
+<pre><code>Enter text or byte pairs such as hex:41.
+EUR 42
+Bytes: 6. Unicode scalars: 6.</code></pre>
+<h2>3. Compare bytes with Unicode values</h2>
+<p>Enter the same <code>run</code> command again and type <code>hex:45555220e282ac</code>. The shell can enter these hex digits even when its serial input only accepts printable ASCII. Each pair stands for one byte. The first four pairs stand for <code>EUR</code> and a space. The final three stand for one Unicode value, the euro symbol. A Unicode scalar is a number that identifies one value in the Unicode standard.</p>
+<pre><code>Input    hex:45555220e282ac
+Result   Bytes: 7. Unicode scalars: 5.</code></pre>
+<p>Try <code>hex:41e282</code> next. The <code>41</code> is <code>A</code>. The next byte starts an unfinished sequence, so the inspector should report <code>Invalid UTF-8 at byte 1 (zero-based).</code> Byte 1 is the second byte because the count starts at zero. If the shell cannot find the inspector, check that you booted <code>umicom-system.elf</code> from the configured Framework exercise directory.</p>
+<p>You have followed a line from the console to a user program and back. The Kernel owns the stream. Framework interprets the bytes after the program has read them.</p>
+<nav aria-label="Lesson links"><a href="235-retry-a-udp-receive-after-refusal.html">Previous · Retry a UDP receive after a buffer refusal</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/236-run-an-rv64-framework-application.md">Markdown edition</a> · <a href="237-resume-a-verified-package-after-reboot.html">Next · Resume a verified package after reboot</a></nav>
+</article></main>
+</body>
+</html>

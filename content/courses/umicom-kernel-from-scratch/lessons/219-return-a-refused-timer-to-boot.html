@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/219-return-a-refused-timer-to-boot.html
+
+PURPOSE:
+Follow timer refusal back to the saved Cortex-M3 boot frame.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Return a refused timer to boot | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Return a refused timer to boot</h1>
+<p>The Cortex-M3 AN385 test borrows SysTick to request one deferred switch. A timer register can refuse a write. The boot caller keeps its original stack frame so that it can restore the timer if the switch request fails.</p>
+<h2>1. Follow the two stack owners</h2>
+<p>Open <code>arch/armv7m/mps2_an385_preempt_entry.S</code> in the Kernel checkout. The task runs on the process stack, or PSP. The suspended boot caller's hardware frame stays on the main stack, or MSP.</p>
+<pre><code>SysTick sees a valid timer request   Keep the interrupted task's PSP.
+Timer readback fails after checks    Mask configurable exceptions and return to the saved boot MSP.
+The saved frame cannot be checked    Stop through the fatal path.</code></pre>
+<p>Each exception return needs an admitted frame. The boot-return path is available after the handler has checked the suspended boot caller's frame.</p>
+<h2>2. Check the stop and the request separately</h2>
+<p>Use the hosted timer build from <code>docs/MPS2_AN385_DEFERRED_SWITCH.md</code>. From the Kernel checkout, run these cases in PowerShell or Bash.</p>
+<pre><code>ctest --test-dir build/an385-preemption-host --output-on-failure --no-tests=error -R &quot;^kernel[.]mps2_an385[.]preemption_timer[.](arm-reload-readback|unable-to-pend)$&quot;</code></pre>
+<p>Expect two cases. In <code>arm-reload-readback</code>, the new interval never reads back and the timer remains disabled. In <code>unable-to-pend</code>, the timer stops, but the PendSV request never reads as pending. Both models call the real timer close routine to restore the saved configuration.</p>
+<h2>3. Read the report during a guest run</h2>
+<p>The named QEMU exercise in the deferred-switch guide demonstrates the normal target path. Open the debugger report from that run and find the fields below.</p>
+<pre><code>timerStatus      Did the last timer operation read back?
+tick.count       Did SysTick publish an accepted request?
+timerRestored    Did boot verify restoration of the borrowed timer?</code></pre>
+<p>On the normal path, the tick count is 1 and restoration is 1. On a refused latch, the source path keeps the tick count at zero and returns to boot for the restoration attempt. The hosted cases exercise the timer registers. The debugger run checks the actual exception return.</p>
+<p><strong>Recap.</strong> Publish the tick after its request is confirmed. Let the saved boot caller restore the timer when the operation fails.</p>
+<nav aria-label="Lesson links"><a href="218-confirm-the-x64-page-table-root.html">Previous · Confirm the x64 page-table root</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/219-return-a-refused-timer-to-boot.md">Markdown edition</a></nav>
+<p><a href="220-check-the-pi4-timer-arrival.html">Next · Check the Pi 4 timer arrival</a></p>
+</article></main>
+</body>
+</html>

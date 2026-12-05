@@ -1,0 +1,60 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/210-read-the-exact-boot-handoff-file.html
+
+PURPOSE:
+Read a small version-1 boot record using the Kernel handoff decoder.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read the exact boot handoff file | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read the exact boot handoff file</h1>
+<p>A boot handoff tells the Kernel which memory it can use and where to find optional firmware data. The startup program writes it as a sequence of bytes with a defined layout. We will read one local file with the same decoder the Kernel uses.</p>
+<h2>1. Build the reader and sample writer</h2>
+<p>Open PowerShell or Bash in the Kernel checkout. Have CMake, Ninja and a C23 compiler on PATH. On Windows, use the UCRT64 tools. Build the reader with its local test fixture enabled.</p>
+<pre><code>cmake -S tools/boot-handoff-audit -B build/boot-handoff-audit -G Ninja -DBUILD_TESTING=ON
+cmake --build build/boot-handoff-audit --target umicom-boot-handoff-audit
+cmake -E make_directory build/boot-handoff-audit/lesson-record</code></pre>
+<p>The named build target also builds the sample writer. The writer creates a file in the directory you give it and refuses to overwrite an existing one. Use a different directory for another sample.</p>
+<h2>2. Write and read the sample</h2>
+<p>Use the pair of commands for your shell. Both create a synthetic Arm64 handoff. Neither requires an emulator.</p>
+<pre><code>PowerShell
+cmake -E chdir build/boot-handoff-audit/lesson-record ../umicom-boot-handoff-audit-fixture.exe arm-fdt
+&amp; ./build/boot-handoff-audit/umicom-boot-handoff-audit.exe './build/boot-handoff-audit/lesson-record/boot record.bin'
+
+Bash
+cmake -E chdir build/boot-handoff-audit/lesson-record ../umicom-boot-handoff-audit-fixture arm-fdt
+./build/boot-handoff-audit/umicom-boot-handoff-audit './build/boot-handoff-audit/lesson-record/boot record.bin'</code></pre>
+<h2>3. Read the first fields</h2>
+<p>Your terminal should begin with these lines.</p>
+<pre><code>UMICOM_BOOT_HANDOFF 1
+record.bytes=166
+architecture=aarch64
+bootstrap-cpu=3
+kernel address=0x0000000080001000 bytes=4096</code></pre>
+<p>Here, 166 is the size of the boot record file. The separate size of 4096 bytes describes the Kernel image in the example. The sample reader reports those values without opening memory at the recorded address. If your own exported file is refused with a length error, check the exact byte count recorded by its boot producer. The raw wire record is shorter than a page that also contains unused space.</p>
+<p><strong>Recap.</strong> The exact file length describes the handoff itself. Read the image length from its separate field.</p>
+<nav aria-label="Lesson links"><a href="209-compare-cvm-integer-expressions-across-guests.html">Previous · Compare CVM integer expressions across guests</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/210-read-the-exact-boot-handoff-file.md">Markdown edition</a> · <a href="211-compare-boot-record-addresses-and-reservations.html">Next · Compare boot record addresses and reservations</a></nav>
+</article></main>
+</body>
+</html>

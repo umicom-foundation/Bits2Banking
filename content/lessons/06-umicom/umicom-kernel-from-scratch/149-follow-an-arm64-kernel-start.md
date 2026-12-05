@@ -85,6 +85,27 @@ in your editor. Find the entry address `0x40080000`. The report gives
 two sizes. The file bytes are what QEMU reads from disk. The memory
 footprint also reserves room for the stack and zero-initialised data.
 
+### Check where the first instruction starts
+
+The first branch skips the 64-byte header. Its target is byte 64, counting
+from zero. An Arm64 instruction takes four bytes, so that instruction
+needs bytes 64, 65, 66 and 67.
+
+~~~text
+Byte offsets    0 .............. 63    64 65 66 67
+                |    Image header  |  | first word |
+~~~
+
+Count the bytes in a 67-byte file. Its last byte has offset 66, so the
+branch target is present but the word is incomplete. The Image check
+stops with `The AArch64 file does not contain a complete header and entry.`
+A 68-byte file clears this size check. Header fields, memory footprint
+and ELF entry address still have to pass their own checks.
+
+To try the boundary without booting a guest, use the hosted cases in
+`docs/AARCH64_VIRT_ENTRY.md` in the Kernel checkout. Compare the
+`virt.67` and `virt.68` case outcomes.
+
 ## Start the guest and check the serial line
 
 1. Run the first command to save the board's device tree.

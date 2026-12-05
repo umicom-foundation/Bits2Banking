@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/212-verify-the-two-fat16-recovery-inputs.html
+
+PURPOSE:
+Check the two exact file identities before planning a detached recovery.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verify the two FAT16 recovery inputs | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Verify the two FAT16 recovery inputs</h1>
+<p>A recovery scratch file describes the sectors changed by one operation. The source image contains every sector, including those the operation did not touch. The planner needs both files. We will see why it checks the whole of each file before using either one.</p>
+<h2>1. Identify what belongs in the plan</h2>
+<p>Use the expected file sizes and SHA-256 values from the earlier record of the recovery inputs. A SHA-256 value is a fingerprint of the file bytes. The two files have their own values.</p>
+<pre><code>Scratch file     Two sealed record slots and their exact bytes
+Source image     Every sector in the copy, including sectors outside the record
+Plan             Volume token, generation, operation and recovery direction</code></pre>
+<p>A correct slot checksum helps detect damage in the scratch store. It does not say which source file the operator meant. The plan needs the independently recorded whole-file fingerprints for that.</p>
+<h2>2. Follow a change outside the operation</h2>
+<p>Open <code>tools/fat16-recovery-audit/tests/mutation_plan_fixture.c</code> in the Kernel checkout. The operation changes sector 3. The fixture <code>untouched-sector.raw</code> differs from <code>torn.raw</code> at byte offset 2, which is in sector 0.</p>
+<pre><code>Expected source    [sector 0: saved bytes] ... [sector 3: interrupted update]
+Other source       [sector 0: one different byte] ... [sector 3: same update]</code></pre>
+<p>Both images have the same length. The record could still explain the bytes in sector 3 of the other source, but its complete file digest differs. The planner refuses it before trying to recover the sector.</p>
+<h2>3. Check the refusal locally</h2>
+<p>Open PowerShell or Bash in the Kernel checkout. Have CMake, Ninja and a C23 compiler on PATH. The matching Umicom Applications checkout supplies the shared Framework SHA-256 code.</p>
+<pre><code>cmake -S tools/fat16-recovery-audit -B build/fat16-plan -G Ninja -DUMICOM_FAT16_PLAN_FRAMEWORK_SOURCE=../Umicom-Applications/framework
+cmake --build build/fat16-plan --target umicom-fat16-recovery-plan
+ctest --test-dir build/fat16-plan --output-on-failure --no-tests=error -R &quot;^kernel[.]host[.]fat16_recovery_plan[.]outside-record-change$&quot;</code></pre>
+<p>Expect one test. It checks that the planner reports a source hash difference, leaves both input files unchanged and creates no destination. If CMake cannot find the digest source, check that the Framework path points to the actual checkout.</p>
+<p><strong>Recap.</strong> Check the scratch and whole image separately. A sector record explains changed sectors. A whole-file digest checks the bytes the record leaves alone too.</p>
+<nav aria-label="Lesson links"><a href="211-compare-boot-record-addresses-and-reservations.html">Previous · Compare boot record addresses and reservations</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/212-verify-the-two-fat16-recovery-inputs.md">Markdown edition</a> · <a href="213-read-the-prospective-fat16-image-digest.html">Next · Read the prospective FAT16 image digest</a></nav>
+</article></main>
+</body>
+</html>

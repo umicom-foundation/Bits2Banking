@@ -5,7 +5,7 @@
   "title": "Learning Laravel",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 6,
+  "revision": 8,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "learning-laravel",
       "path": "content/courses/learning-laravel/index.html",
       "kind": "guide",
-      "sha256": "700ba3e46371cc605f2f099e13708a1fd151062a7205faced80d761eb6709d3c"
+      "sha256": "0a35ef05240426850318be9fa37ccc70081a655c430e1636a8886c31cf084a6b"
     },
     {
       "id": "resource-2c079b5d34d9e1e773f70197",
@@ -73,7 +73,7 @@
       "topic": "learning-laravel",
       "path": "content/courses/learning-laravel/lessons/03-follow-a-receipt-through-mvc.html",
       "kind": "lesson",
-      "sha256": "e7c5795048c59d5de9859243ea7a2bd6c58b8748630eab2057d16591b48b4049"
+      "sha256": "f077532806ec970822ff5f48ec53922019b9e574411a67d67a67287cc75d4208"
     },
     {
       "id": "resource-923d7a4aa3c8769b8961975c",
@@ -81,7 +81,223 @@
       "topic": "learning-laravel",
       "path": "content/lessons/04-web/learning-laravel/03-follow-a-receipt-through-mvc.md",
       "kind": "lesson",
-      "sha256": "97dd8a1acf3b297685dd7eea73f9a95b3ed5fa6ab6c9bfd0df6f2069b3eb2c9a"
+      "sha256": "1723e6da84efa46e091f931e1fbc42169b9279ba5e6e932f1b2b453bd64ee995"
+    },
+    {
+      "id": "resource-584d6be09ff708143a3d7cbb",
+      "title": "Check query values and return JSON — written lesson",
+      "topic": "learning-laravel",
+      "path": "content/lessons/04-web/learning-laravel/04-check-query-values-and-return-json.md",
+      "kind": "lesson",
+      "sha256": "5c006483ded715e03ecf9fa13074c963310c64634f6647f1b662b27c8bb03e7f"
+    },
+    {
+      "id": "resource-0978d3d25130057380facd6e",
+      "title": "Check query values and return JSON",
+      "topic": "learning-laravel",
+      "path": "content/courses/learning-laravel/lessons/04-check-query-values-and-return-json.html",
+      "kind": "lesson",
+      "sha256": "2ef524020ea6ecebf3066d47d615f14f787e7a95004cd72c26a216c2dc7966a3"
+    },
+    {
+      "id": "resource-f98a2b765ae4d56a8594847d",
+      "title": "Check query values and return JSON — visual",
+      "topic": "learning-laravel",
+      "path": "content/assets/illustrations/release-grouping/laravel-group-request.png",
+      "kind": "image",
+      "sha256": "df472cb80b6fd8c9e80659788f838108f09b9f27711e4a577f069793d4532143"
+    },
+    {
+      "id": "resource-de78ddca6ed85631b9878335",
+      "title": "ReleaseGroups.php",
+      "topic": "learning-laravel",
+      "path": "content/labs/php-release-groups/ReleaseGroups.php",
+      "kind": "example",
+      "sha256": "8c7c4545f8216cd09244e07c8acebc8633018c6fd208fb241e56aaeea8c5f858"
+    },
+    {
+      "id": "resource-a8575fdf10c204ec200a0660",
+      "title": "ReleaseGroupingRequest.php",
+      "topic": "learning-laravel",
+      "path": "labs/languages/laravel-release-groups/app/Http/Requests/ReleaseGroupingRequest.php",
+      "kind": "example",
+      "sha256": "6a5191494e04b3a2cf801719588107955d51b2ce67d05709e936d2ec3d861fb4"
+    },
+    {
+      "id": "resource-e7776a645e925350f6e0fa7c",
+      "title": "ReleaseGroupingController.php",
+      "topic": "learning-laravel",
+      "path": "labs/languages/laravel-release-groups/app/Http/Controllers/ReleaseGroupingController.php",
+      "kind": "example",
+      "sha256": "e983f6cdc087128e389dfde57c44aea66980d80ab54809a3001fb380ba160049"
+    },
+    {
+      "id": "resource-b60f2749941786b21d40271d",
+      "title": "release-groups.php",
+      "topic": "learning-laravel",
+      "path": "labs/languages/laravel-release-groups/routes/release-groups.php",
+      "kind": "example",
+      "sha256": "02771951cc24f22249d4555ae64b7718c0cf93fc07bbc2992ba08eb67001dc49"
+    },
+    {
+      "id": "resource-2e49d07503d376079cec22e1",
+      "title": "Test a validated JSON route — written lesson",
+      "topic": "learning-laravel",
+      "path": "content/lessons/04-web/learning-laravel/05-test-a-validated-json-route.md",
+      "kind": "lesson",
+      "sha256": "265a116a144da624d229193ce75a7ac0bac0a02fd0a0fd2c57bbdc1a35d5f88e"
+    },
+    {
+      "id": "resource-303bd803427514b8ec5861fe",
+      "title": "Test a validated JSON route",
+      "topic": "learning-laravel",
+      "path": "content/courses/learning-laravel/lessons/05-test-a-validated-json-route.html",
+      "kind": "lesson",
+      "sha256": "7964a4fa51bb7e1a80df065188b9ad4088887b5de97f168df2ef1d281aa75b3f"
+    },
+    {
+      "id": "resource-ff3a7ab99ab95f53f84291b6",
+      "title": "Test a validated JSON route — visual",
+      "topic": "learning-laravel",
+      "path": "content/assets/illustrations/release-grouping/laravel-group-tests.png",
+      "kind": "image",
+      "sha256": "c047e3cdb6f46675863e3ec7b5b910a23681728b68048b999b0b01a123496e15"
+    },
+    {
+      "id": "resource-edea5ae888ca17f633281682",
+      "title": "ReleaseGroupingTest.php",
+      "topic": "learning-laravel",
+      "path": "labs/languages/laravel-release-groups/tests/Feature/ReleaseGroupingTest.php",
+      "kind": "example",
+      "sha256": "c04b383a3722a57c2ed81343468919a6abc5c8a3560a53ae24664e6fb90f05c0"
+    },
+    {
+      "id": "resource-2a30798805048c25914cfa00",
+      "title": "Umicom artwork",
+      "topic": "learning-laravel",
+      "path": "content/assets/branding/umicom-icon.svg",
+      "kind": "image",
+      "sha256": "a8e7243b48e60e68d397b1ccf55b51e208196f039239f8de774af4dc56aa39c3"
+    },
+    {
+      "id": "resource-7292aca39b720f4dc4d248ca",
+      "title": "Umicom artwork",
+      "topic": "learning-laravel",
+      "path": "content/assets/branding/umicom-wordmark.svg",
+      "kind": "image",
+      "sha256": "e1983246e1b8beb60577601989838c7024f034f8be21a85e4926167acd96f985"
+    },
+    {
+      "id": "resource-0dd761d9758e189991758c9a",
+      "title": "Umicom artwork",
+      "topic": "learning-laravel",
+      "path": "content/assets/branding/umicom-wordmark-on-dark.svg",
+      "kind": "image",
+      "sha256": "19d6317def5e6fdd8ba59bdf9e8a17c2e1a155621bc94ae97a98bde9ec2bd68e"
+    },
+    {
+      "id": "resource-305b9293a24b37564076d311",
+      "title": "Course styles",
+      "topic": "learning-laravel",
+      "path": "content/courses/assets/umicom-learning.css",
+      "kind": "example",
+      "sha256": "0d5c1cafc1cf8d1a08d0f22860b28358fac8951e83ee0d3d1533a14cb4e46324"
+    },
+    {
+      "id": "resource-0812c04aeccfb168f2821813",
+      "title": "Save release checks in SQLite — written lesson",
+      "topic": "learning-laravel",
+      "path": "content/lessons/04-web/learning-laravel/06-save-release-checks-in-sqlite.md",
+      "kind": "lesson",
+      "sha256": "24151a1a4bb88ec9387965bd912fdd13ab1ea2e7052958bb0e39efaf93fae985"
+    },
+    {
+      "id": "resource-d28d57de4f643f3d1128e0c8",
+      "title": "Save release checks in SQLite",
+      "topic": "learning-laravel",
+      "path": "content/courses/learning-laravel/lessons/06-save-release-checks-in-sqlite.html",
+      "kind": "lesson",
+      "sha256": "e78a9360d47d9ab58f17c339a114b39635bc1eb3887458aba1855223ce4193e4"
+    },
+    {
+      "id": "resource-2962ca877da2c3d8c3ee96e1",
+      "title": "Save release checks in SQLite — visual",
+      "topic": "learning-laravel",
+      "path": "content/assets/illustrations/release-check-history/sqlite-release-check-record.png",
+      "kind": "image",
+      "sha256": "cbd28cf7639607088f749bd5e3077681d58adf78e27d8841b4da28e72ef686bd"
+    },
+    {
+      "id": "resource-c311d6d8937583ca3a099ac5",
+      "title": "migration",
+      "topic": "learning-laravel",
+      "path": "labs/languages/laravel-release-groups/database/migrations/2026_01_02_000000_create_release_check_runs_table.php",
+      "kind": "example",
+      "sha256": "0a825b5a0b5ad618aea7dbd8cbc807637b0c21f9640174f1c07ee1b3b9c39ab1"
+    },
+    {
+      "id": "resource-04f65b49b7888540dc2586f7",
+      "title": "history",
+      "topic": "learning-laravel",
+      "path": "labs/languages/laravel-release-groups/app/Support/ReleaseCheckHistory.php",
+      "kind": "example",
+      "sha256": "8150e92cac39c212338531280a24c87f45f3f376e689a5d23c36ea62f20f03d2"
+    },
+    {
+      "id": "resource-1979c2e04da1ba8791ee77dd",
+      "title": "command",
+      "topic": "learning-laravel",
+      "path": "labs/languages/laravel-release-groups/app/Console/Commands/RecordReleaseChecks.php",
+      "kind": "example",
+      "sha256": "7746708f4c6dd144560db8f8feb345ab8e9fa95df8b9e074871c5c29416d792e"
+    },
+    {
+      "id": "resource-b08c632808fdf47bfbc701cc",
+      "title": "Read and test saved release checks — written lesson",
+      "topic": "learning-laravel",
+      "path": "content/lessons/04-web/learning-laravel/07-read-and-test-saved-release-checks.md",
+      "kind": "lesson",
+      "sha256": "5058e13e224c863d3f7e55ca2ffa70ee4934188d68ec7ab642b414b872442759"
+    },
+    {
+      "id": "resource-056338b799b50e7e110264f7",
+      "title": "Read and test saved release checks",
+      "topic": "learning-laravel",
+      "path": "content/courses/learning-laravel/lessons/07-read-and-test-saved-release-checks.html",
+      "kind": "lesson",
+      "sha256": "c8ebf07e1c42d15a3f12c11c6aef90c3ff4046f1c2ea77ac5577bbdaf52c327e"
+    },
+    {
+      "id": "resource-fbfd3331a06c1119cf17dd72",
+      "title": "Read and test saved release checks — visual",
+      "topic": "learning-laravel",
+      "path": "content/assets/illustrations/release-check-history/sqlite-release-check-response.png",
+      "kind": "image",
+      "sha256": "3ee3af93eabbb2e265b052d8545fc6a78da7e15ac367d43cd43022b548d25fbb"
+    },
+    {
+      "id": "resource-95ffd76aecb663eeea357195",
+      "title": "controller",
+      "topic": "learning-laravel",
+      "path": "labs/languages/laravel-release-groups/app/Http/Controllers/ReleaseCheckRunController.php",
+      "kind": "example",
+      "sha256": "a7f2b36b86f2b13e2bf99b14f73aad9c242c577fe752b6ede223084d55dcc084"
+    },
+    {
+      "id": "resource-3e915c1beba828617f138975",
+      "title": "route",
+      "topic": "learning-laravel",
+      "path": "labs/languages/laravel-release-groups/routes/release-check-history.php",
+      "kind": "example",
+      "sha256": "a7ae53077e906b1b060d971e733a5df31b559b4968039cb5fa89316af506380f"
+    },
+    {
+      "id": "resource-e3c8779e765c1d18aff6763f",
+      "title": "tests",
+      "topic": "learning-laravel",
+      "path": "labs/languages/laravel-release-groups/tests/Feature/ReleaseCheckHistoryTest.php",
+      "kind": "example",
+      "sha256": "ac0340d6413b10b0064bcb30336670c97b7481751f8606857680f2229d977337"
     }
   ]
 }

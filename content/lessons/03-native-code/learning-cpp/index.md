@@ -58,3 +58,7 @@ A successful save does not tell us whether a file was replaced or extended. The 
 - [Understand append and repeated saves](04-understand-append-and-repeated-save.md)
 - [Call an existing C model from C++](05-call-a-framework-c-boundary.md)
 - [Check a language boundary with explicit cases](06-test-a-language-boundary.md)
+
+## Group release checks
+
+[Return an optional grouping result in C++](07-return-an-optional-grouping-result.md) and run its checks with the examples in the lesson.

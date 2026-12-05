@@ -74,6 +74,8 @@ The Building a Compiler in C course follows tokens, grammar, bytecode and execut
 
 [Course contents](../../courses/learning-c/index.html) · [Previous: Observe which files an incremental build rebuilds](32-observe-incremental-rebuilds.md)
 
+[Optional appendix: Open a file and show its lines in ed](open-and-list-a-file-in-ed.md).
+
 <details><summary>Publication after success</summary>
 
 The wrapper returns before executing when compilation fails. It passes only the successful instruction count to execution and copies result.value only after execution succeeds. For 4 - 9 the expected value is -5. For malformed source, initialize the caller value to a distinctive value and check both a 0 return and preservation of that value. These are wrapper-contract checks, not proof of a complete C language implementation.

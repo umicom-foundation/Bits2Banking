@@ -1,0 +1,174 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/link-records-into-a-list.html
+
+PURPOSE:
+Build and release a short linked list of local check numbers.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Link records into a list — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Link records into a list</h1>
+<p>A small activity view shows the most recently added check first.
+Use a <strong>linked list</strong>: each record, called a node, points to the next
+record. The list can grow one node at a time.</p>
+<p>Read <a href="group-fields-in-a-structure.html">structures</a> and
+<a href="allocate-and-release-a-table.html">allocation</a> first.</p>
+<h2>1. Trace the links</h2>
+<pre><code class="language-text">Initially:  head -&gt; NULL
+Add 1:      head -&gt; [1] -&gt; NULL
+Add 2:      head -&gt; [2] -&gt; [1] -&gt; NULL
+Add 3:      head -&gt; [3] -&gt; [2] -&gt; [1] -&gt; NULL
+</code></pre>
+<p><code>head</code> points to the first node. <code>NULL</code> means there is no node at
+that position. Inserting at the front keeps the former list by storing
+the old head in the new node&#39;s <code>next</code> field.</p>
+<h2>2. Save the complete program</h2>
+<p>Save as <code>check_list.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/check_list.c
+ *
+ * PURPOSE:
+ *   Build and release a short linked list of local check numbers.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+struct CheckNode {
+    unsigned id;
+    struct CheckNode *next;
+};
+
+static int push_check(struct CheckNode **head, unsigned id)
+{
+    struct CheckNode *node = malloc(sizeof *node);
+    if (node == NULL) {
+        return 0;
+    }
+
+    node-&gt;id = id;
+    node-&gt;next = *head;
+    *head = node;
+    return 1;
+}
+
+static void free_checks(struct CheckNode *head)
+{
+    while (head != NULL) {
+        struct CheckNode *next = head-&gt;next;
+        free(head);
+        head = next;
+    }
+}
+
+int main(void)
+{
+    struct CheckNode *head = NULL;
+    for (unsigned id = 1U; id &lt;= 3U; ++id) {
+        if (!push_check(&amp;head, id)) {
+            free_checks(head);
+            fputs(&quot;Could not allocate a check node.\n&quot;, stderr);
+            return EXIT_FAILURE;
+        }
+    }
+
+    for (const struct CheckNode *node = head; node != NULL; node = node-&gt;next) {
+        printf(&quot;Check %u\n&quot;, node-&gt;id);
+    }
+
+    free_checks(head);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p>The function receives <code>&amp;head</code> because it needs to change the caller&#39;s
+head pointer. If <code>malloc</code> fails, the function returns before changing
+the list. The caller then releases the nodes already allocated.</p>
+<p>When freeing a node, save its next pointer first. After <code>free</code>, the
+program may no longer read fields from that node.</p>
+<h2>3. Build and run</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic check_list.c -o check_list.exe
+.\check_list.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic check_list.c -o check_list
+./check_list
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Check 3
+Check 2
+Check 1
+</code></pre>
+<p>The last check added appears first. The loop follows links instead of
+counting array positions.</p>
+<h2>Exercise and explanation</h2>
+<p>Stop the insertion loop at two. It prints Check 2 and then Check 1.
+Start with an empty list and skip all insertions. No output appears
+because the traversal sees <code>NULL</code> immediately. The cleanup function
+also handles that empty list.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">insert checks in order 1, 2, 3 at the front; first displayed = 3
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned first_displayed = head-&gt;id;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int firstDisplayed = 3;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 3; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">first_displayed = [3, 2, 1][0]
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $3, %eax
+    ret
+</code></pre>
+<p>Result: 3 is the first displayed check. The full C program constructs and walks the links.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="read-and-change-bitfields.html">Previous · Read and change bitfields</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <!-- The old navigation is retained. The active route now includes the desktop and reporting lessons. <a rel="next" href="11-bounded-spans-and-rejection.html">Next · Connect borrowed memory to bounded system input</a> -->
+<a rel="next" href="open-a-first-gtk4-window.html">Next · Write your first GTK4 window</a> · <a href="11-bounded-spans-and-rejection.html">Earlier route: Connect borrowed memory to bounded system input</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

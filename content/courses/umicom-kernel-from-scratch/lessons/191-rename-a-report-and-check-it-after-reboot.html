@@ -1,0 +1,60 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/191-rename-a-report-and-check-it-after-reboot.html
+
+PURPOSE:
+Rename a report in the Umicom Kernel console and verify it after a new boot.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rename a report and check it after reboot | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Rename a report and check it after reboot</h1>
+<p>You have saved a reconciliation report and want to give it a clearer name. Rename it in the writable Kernel console, then restart the emulator and read the same disk through the read-only mount. That second check proves the report's name and contents came from the disk on a new boot.</p>
+<h2>1. Prepare the console</h2>
+<p>Open <code>docs/FAT16_MOUNTED_RENAME.md</code> in the Kernel checkout. Follow “Prepare a disposable disk” to build the RISC-V image, copy the fixture and launch QEMU with the copy attached. Use the same copy for both boots.</p>
+<p>At the guest prompt, run <code>disks</code>. Use the slot number it reports in place of <code>7</code> if yours differs. Partition 0 is the first partition of the supplied fixture.</p>
+<pre><code>mountdiskrw 7 0 2044-02-29T23:58:56
+diskmkdir /WORK
+diskcreate /WORK/NOTE.TXT
+diskwrite /WORK/NOTE.TXT 0 &quot;Reconciliation complete&quot;
+diskrename /WORK/NOTE.TXT REPORT.TXT
+diskrwcat /WORK/REPORT.TXT</code></pre>
+<h2>2. Read the result before closing</h2>
+<p>The second operand of <code>diskrename</code> is the new short name. <code>REPORT.TXT</code> stays inside <code>/WORK</code>. The rename is the fourth accepted operation after the directory, the file and its contents are created.</p>
+<pre><code>diskrename=ok committed-operations=4
+Reconciliation complete</code></pre>
+<p>If the new name already belongs to another file, the console reports <code>exists</code>. Choose another name and try again. If it reports a media failure, unmount for cleanup and keep the disk copy for inspection.</p>
+<h2>3. Reopen the copy on a fresh boot</h2>
+<p>Enter <code>unmountdiskrw</code>, then <code>poweroff</code>. Wait for QEMU to exit and follow “Reopen the same disk read-only” in the Kernel guide. In the guest, use the slot you see from <code>disks</code>, then compare the two paths.</p>
+<pre><code>mountdisk 7 0
+diskcat /WORK/REPORT.TXT
+diskcat /WORK/NOTE.TXT
+unmountdisk
+poweroff</code></pre>
+<p>The first path should show the original text. The second should return <code>not-found</code>. If neither path opens, check the slot and confirm QEMU is using the same copy you changed in the first boot.</p>
+<p><strong>Recap.</strong> Check the new name in the writable mount, then reopen the same disk read-only and check both names again.</p>
+<nav aria-label="Lesson links"><a href="190-read-a-fat16-short-name-change.html">Previous · Read a FAT16 short-name change</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/191-rename-a-report-and-check-it-after-reboot.md">Markdown edition</a></nav>
+<p><a href="192-follow-one-cvm-program-across-two-architectures.html">Next · Follow one CVM program across two architectures</a></p>
+</article></main>
+</body>
+</html>

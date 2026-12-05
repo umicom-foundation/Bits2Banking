@@ -1,0 +1,136 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/c-report-data/lessons/find-a-prefix-and-read-ascii.html
+
+PURPOSE:
+Find a prefix in a string array and look up its ASCII byte.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find a report prefix and read its ASCII code — Bits2Banking</title><link rel="stylesheet" href="../../learning-c/course.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to content</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Find a report prefix and read its ASCII code</h1>
+<p>A report can keep several text values in one array. You will look for the rows that start with <code>hold: </code> and display the text after that prefix. The same exercise lets you look up a byte in the ASCII table.</p>
+<h2>1. Picture the text as rows</h2>
+<p><code>rows[][32]</code> gives each report label room for 32 bytes. The sample labels are shorter. Each row ends as a C string at its first zero byte. A <strong>substring</strong> is part of a larger string. A <strong>prefix</strong> is a substring at the start. <code>strstr</code> gives you a pointer to the first match or returns <code>NULL</code> when there is no match. Here a match counts only when it begins at the row&#39;s first byte.</p>
+<p><img src="../../../assets/illustrations/learning-c/c-report-prefix.png" style="max-width:100%;height:auto" alt="Illustration showing the pointer moving past hold followed by a colon and space to reach import"></p>
+<h2>2. Type and run the example</h2>
+<p>Use the compiler from <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>. Save this source as <code>find_a_report_prefix.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/find_a_report_prefix.c
+ *
+ * PURPOSE:
+ *   Find a prefix in a string array and look up its ASCII byte.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    const char rows[][32] = {&quot;pass: compile&quot;, &quot;hold: import&quot;, &quot;pass: build&quot;};
+    const char prefix[] = &quot;hold: &quot;;
+    const size_t row_count = sizeof rows / sizeof rows[0];
+
+    for (size_t index = 0; index &lt; row_count; ++index) {
+        const char *match = strstr(rows[index], prefix);
+        if (match == rows[index]) {
+            const char *detail = match + strlen(prefix);
+            printf(&quot;Needs review: %s\n&quot;, detail);
+            printf(&quot;First byte: %02X\n&quot;, (unsigned)(unsigned char)detail[0]);
+        }
+    }
+    return 0;
+}
+</code></pre>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic find_a_report_prefix.c -o find_a_report_prefix.exe
+.\find_a_report_prefix.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic find_a_report_prefix.c -o find_a_report_prefix
+./find_a_report_prefix
+</code></pre>
+<pre><code class="language-text">Needs review: import
+First byte: 69
+</code></pre>
+<p><code>strlen(prefix)</code> gives the number of bytes to skip, excluding the zero byte. The new pointer starts at <code>i</code> in <code>import</code>. <code>printf</code> displays <code>69</code> in hex, which is decimal 105. This reading assumes the same ASCII-compatible tools used in the other C labs.</p>
+<h2>3. Look up an ASCII byte</h2>
+<p>The left side gives the base byte in hex and decimal. Add the column offset to the base to get the code. For <code>i</code>, start at hex <code>68</code> and move to column <code>+1</code>. Control codes are shown by name. <code>SP</code> is a space and <code>DEL</code> is the delete control. Values above <code>7F</code> are outside ASCII. An encoded Unicode character can use more than one byte, as in <a href="../../c-characters-and-operators/lessons/write-a-report-with-escape-sequences.html">Write a report using escape sequences</a>.</p>
+<pre><code class="language-text">Base (hex / decimal)   +0   +1   +2   +3   +4   +5   +6   +7
+ 00 /   0            NUL  SOH  STX  ETX  EOT  ENQ  ACK  BEL
+ 08 /   8             BS   HT   LF   VT   FF   CR   SO   SI
+ 10 /  16            DLE  DC1  DC2  DC3  DC4  NAK  SYN  ETB
+ 18 /  24            CAN   EM  SUB  ESC   FS   GS   RS   US
+ 20 /  32             SP    !    &quot;    #    $    %    &amp;    &#39;
+ 28 /  40              (    )    *    +    ,    -    .    /
+ 30 /  48              0    1    2    3    4    5    6    7
+ 38 /  56              8    9    :    ;    &lt;    =    &gt;    ?
+ 40 /  64              @    A    B    C    D    E    F    G
+ 48 /  72              H    I    J    K    L    M    N    O
+ 50 /  80              P    Q    R    S    T    U    V    W
+ 58 /  88              X    Y    Z    [    \    ]    ^    _
+ 60 /  96              `    a    b    c    d    e    f    g
+ 68 / 104              h    i    j    k    l    m    n    o
+ 70 / 112              p    q    r    s    t    u    v    w
+ 78 / 120              x    y    z    {    |    }    ~  DEL
+</code></pre>
+<h2>Exercise and explanation</h2>
+<p>Change <code>hold: import</code> to <code>hold: verify</code> and rebuild. The first byte becomes hexadecimal <code>76</code>, the code for <code>v</code>. Then change the row to <code>pass: keep on hold: verify</code>. The report should show no matching line, because <code>hold: </code> appears after the start of the row. Use <a href="../../learning-c/lessons/keep-status-labels-in-a-table.html">Keep status labels in a table</a> to practise filling a row by index.</p>
+<details><summary>Compare the operation in other languages</summary>
+
+<p>Read the number 69 written in hexadecimal. It has the decimal value 105. The number is the same even when a terminal uses a different display encoding.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">return six times sixteen plus nine
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int sample(void)
+{
+    return 0x69;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int sample() {
+    return 0x69;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    return 0x69;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def sample():
+    return 0x69
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>This function takes no arguments. The result is in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl sample
+sample:
+    movl $0x69, %eax
+    ret
+</code></pre>
+</details>
+<nav aria-label="Companion lessons"><a rel="prev" href="total-checks-in-a-grid.html">Previous · Total checks in a two-dimensional grid</a> · <a href="../index.html">Companion contents</a> · <a rel="next" href="write-and-compare-binary-report-bytes.html">Next · Write and compare binary report bytes</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

@@ -20,6 +20,11 @@ MIT for original learning material.
 
 An accountant records what happened to money and checks that two views of the same transaction agree.
 
+## Learn in the Accountant desktop
+
+- [Open Help and Learn in Accountant](../../lessons/accountant/open-help-and-learn-in-accountant.md)
+- [Check a practice journal in Accountant](../../lessons/accountant/check-a-practice-journal-in-accountant.md)
+
 ## Open a practice journal
 
 1. Write a sale of 12 units paid in cash.

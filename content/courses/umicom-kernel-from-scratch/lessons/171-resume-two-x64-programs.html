@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/171-resume-two-x64-programs.html
+
+PURPOSE:
+Follow saved registers as the Kernel pauses and resumes two x64 programs.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume two x64 programs | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Resume two x64 programs</h1>
+<p>The two programs use different page-table roots and separate working memory. A <strong>yield</strong> asks the Kernel to pause one program so the other can run. Each program keeps its own instruction address, stack and registers while paused.</p>
+<h2>1. Follow one round of yields and exits</h2>
+<p>Start with the first program. At each call, write down which root the Kernel will install and where the next program will resume.</p>
+<pre><code>Caller   Request   Who runs next
+First    Yield     Peer at its entry point
+Peer     Yield     First after its yield
+First    EXIT      Peer after its yield
+Peer     EXIT      Kernel boot code with the first root restored</code></pre>
+<p>When the peer yields, the Kernel restores the first program's saved context and returns to the instruction after its yield. The first program continues with the values it had before the pause.</p>
+<h2>2. Compare values from the two contexts</h2>
+<p>The Kernel gives the first program <code>0x41</code> in <code>RDI</code> and the peer <code>0x51</code>. The program adds one to that seed for <code>RBX</code> and six for <code>R8</code>. Complete the table before reading the expected values.</p>
+<pre><code>Program     RDI     RBX     R8
+First       0x41    0x42    0x47
+Peer        0x51    0x52    0x57</code></pre>
+<p>The Kernel checks these and the other saved registers at both calls. After resuming, each program stores the recovered <code>RAX</code> value <code>0x100</code> at the BSS address from the earlier lesson. At the first exit, the peer has yet to make that store, so its word is still zero.</p>
+<h2>3. Read the boot result</h2>
+<p>In the Kernel checkout, open <strong>docs/X86_64_EXECUTABLE_ADMISSION.md</strong> and find <strong>Let two x64 programs take turns</strong>. Follow its configure and UEFI steps. The expected final line is shown here.</p>
+<pre><code>Umicom Kernel x64 both user contexts resumed and exited</code></pre>
+<p>If the run stops before that line, inspect <strong>UmicomKernelX86CooperativeUserReport</strong> using the matching ELF in the debugger. The report identifies which phase was reached. A completed run records four successful context checks as <code>0x0f</code>.</p>
+<p><strong>Recap.</strong> A yield preserves a program's context. The Kernel installs the next program's root and restores its context before returning to user mode.</p>
+<nav aria-label="Lesson links"><a href="170-read-an-x64-user-trap-frame.html">Previous · Read an x64 user trap frame</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/171-resume-two-x64-programs.md">Markdown edition</a></nav>
+<p><a href="172-check-two-arm64-translation-roots.html">Next · Check two Arm64 translation roots</a></p>
+</article></main>
+</body>
+</html>

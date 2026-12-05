@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/186-read-the-x64-page-fault-frame.html
+
+PURPOSE:
+Locate the x64 fault error word and distinguish CR2, CR3 and RIP.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read the x64 page-fault frame | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read the x64 page-fault frame</h1>
+<p>When an x64 user program reads a missing page, the processor stops the instruction and enters the Kernel. It records where the read failed and pushes an error word onto the supervisor stack. The Kernel saves the general registers before checking the fault.</p>
+<h2>1. Identify the three addresses</h2>
+<p>The Kernel needs the address that failed, the instruction that tried to use it, and the page-table root that was active. They come from different places.</p>
+<pre><code>CR2          Virtual address used by the memory instruction
+Saved RIP    Address of the instruction that stopped
+CR3          Address of the active page-table root in this exercise</code></pre>
+<p>Two programs can run with the same virtual instruction and data addresses. The active root identifies which mapping the processor was using.</p>
+<h2>2. Read the error word</h2>
+<p>The paired example accepts an error code of <code>4</code>. In binary that is <code>00000100</code>. Only the user-access bit is set. The low bits explain why the Kernel treats it as a user read to a missing page.</p>
+<pre><code>Bit 0  0  The page was missing.
+Bit 1  0  The access was a read.
+Bit 2  1  The access came from a user program.
+Bit 4  0  The access was a data read, with no instruction fetch.</code></pre>
+<p>Open <code>arch/x86_64/boot_staged_peer_fault_gate.S</code> in the local Kernel checkout. Find the instruction that reads CR2. The gate captures it before it calls the C checker.</p>
+<h2>3. Compare three hosted cases</h2>
+<p>Open PowerShell or Bash in the Kernel checkout with CMake, Ninja and a C23 compiler installed. Run the commands in order.</p>
+<pre><code>cmake -S tests/x86_early_page_tables -B build/host-x64-pair-fault -G Ninja
+cmake --build build/host-x64-pair-fault --target umicom-x86-early-user-pair-fault-tests
+ctest --test-dir build/host-x64-pair-fault --output-on-failure --no-tests=error -R &quot;^kernel[.]x86_early_user_pair_fault[.](peer-guard|wrong-root|present-page)$&quot;</code></pre>
+<p>In <code>wrong-root</code>, the same access belongs to the wrong page tables. In <code>present-page</code>, bit 0 changes the meaning of the error. Both cases leave the result untouched. Find them in <code>tests/x86_early_page_tables/early_user_pair_fault_tests.c</code>.</p>
+<p><strong>Recap.</strong> Read CR2 for the virtual address, saved RIP for the instruction and CR3 for the mapping owner. Check the error word before choosing what should run next.</p>
+<nav aria-label="Lesson links"><a href="185-resume-the-arm64-program-that-did-not-fault.html">Previous · Resume the Arm64 program that did not fault</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/186-read-the-x64-page-fault-frame.md">Markdown edition</a> · <a href="187-return-to-the-surviving-x64-program.html">Next · Return to the surviving x64 program</a></nav>
+</article></main>
+</body>
+</html>

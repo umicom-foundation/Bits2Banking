@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/197-check-a-virtio-transmit-capture.html
+
+PURPOSE:
+Read the RV64 transmit transcript and independently verify the captured Ethernet frames.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a VirtIO transmit capture | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check a VirtIO transmit capture</h1>
+<p>In the RV64 transmit exercise, the Kernel posts eight frames and waits for their buffers to come back. It then sends a ninth frame through a reclaimed slot. The guest records that the buffers came back. A capture on the host lets you check the bytes that reached the emulated network backend.</p>
+<h2>1. Follow the nine frames</h2>
+<p>Open <code>platform/qemu-riscv64/network_transmit_fixture.c</code> in the Kernel checkout. Find the first loop. Each frame has a different number at the start of its Ethernet payload. The number identifies the frame inside the capture.</p>
+<pre><code>Guest sends frames 0–7       All eight slots are occupied
+Guest asks to post again     The driver reports BUSY
+Guest reclaims the heads     All eight slots are available again
+Guest sends frame 8          The driver reuses slot 3</code></pre>
+<p>When you find the <code>BUSY</code> check, look for the call to reclaim the heads. The device may already have finished reading some buffers. The guest can reuse them only after the driver has seen and checked their completions.</p>
+<h2>2. Run the isolated check</h2>
+<p>Follow “Check nine frames in QEMU” in <code>docs/VIRTIO_NETWORK_TRANSMIT.md</code> in the Kernel checkout. Build the host capture reader first. Then configure and build the separate RV64 image. With both files ready, use this command from the Kernel checkout.</p>
+<pre><code>ctest --test-dir build/riscv64-virtio-net-transmit --output-on-failure --no-tests=error -R &quot;^kernel[.]riscv64[.]virtio_net_transmit$&quot;</code></pre>
+<p>CTest reports the folder for this run. Open <code>serial.txt</code> there. These are the guest lines to look for, in order.</p>
+<pre><code>virtio-net.transmit-pressure=eight-owned
+virtio-net.transmit-reclaimed=nine
+UMICOM_KERNEL_VIRTIO_NET_TRANSMIT_READY
+UMICOM_KERNEL_END</code></pre>
+<h2>3. Compare the guest report with the capture</h2>
+<p>Open <code>capture-check.txt</code> in the same folder. <code>UMICOM_VIRTIO_NET_CAPTURE_READY</code> means the host reader found all nine 60-byte frames. It checks every byte, including the zero padding through the end of each short frame. Keep <code>transmit.pcap</code> and <code>sha256.txt</code> with the transcript if you need to compare another run.</p>
+<p>If the expected output is missing, open <code>qemu-stderr.txt</code> first. Then compare the last guest line with the capture reader's message. This helps you tell whether the guest stopped before reclaiming the buffers or the capture contained different bytes.</p>
+<p><strong>Recap.</strong> Use the guest transcript to check what the driver did. Use the capture to check what QEMU received.</p>
+<nav aria-label="Lesson links"><a href="196-follow-a-virtio-transmit-buffer.html">Previous · Follow a VirtIO transmit buffer</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/197-check-a-virtio-transmit-capture.md">Markdown edition</a></nav>
+<p><a href="198-read-two-fat16-recovery-slots.html">Next · Read two FAT16 recovery slots</a></p>
+</article></main>
+</body>
+</html>

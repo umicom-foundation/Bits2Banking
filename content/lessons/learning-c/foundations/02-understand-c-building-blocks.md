@@ -30,6 +30,40 @@ Source file ── compiler ──→ Object file ── linker ──→ Execut
 
 A **library** contains code that another program can call. The C standard library has functions for reading files and displaying text. Umicom Framework has libraries for work such as checking values and representing money.
 
+### Compiler, interpreter and the four build stages
+
+A compiler translates code into another form. An interpreter carries out a
+program through a runtime. Some runtimes compile parts of a program as they
+run. In this course you will usually ask GCC or Clang to produce an executable
+first, then run that file in a separate command.
+
+```text
+C file -> preprocessing -> compilation -> assembling -> linking
+          includes and     assembly        object       executable
+          macros           instructions    file
+```
+
+1. The **preprocessor** handles directives such as `#include` and expands macros.
+2. The **compiler** checks the resulting C and can produce assembly text for the target processor.
+3. The **assembler** encodes instructions, data and information the linker will use into an object file.
+4. The **linker** combines the objects and arranges library references. The system loads the executable and any required shared libraries before startup reaches `main`.
+
+The same source can produce an x86-64 executable on one computer and an
+AArch64 executable on another. The C can still express the same calculation.
+The machine instructions and executable formats can differ.
+
+### Read a declaration before writing one
+
+In `int main(void)`, the first word gives the type of value the function
+returns. `main` is its name and `void` here means it takes no parameters.
+Braces enclose its instructions. A comment starts with `//` for one line or
+uses `/* ... */` to surround text. The compiler ignores the explanation
+inside the comment. Words such as `int`, `void`, `if` and `return` have
+reserved meanings. Names such as `main` and `printf` serve other roles.
+
+Later, use the [build stages lab](../26-read-the-build-map.md) to see the
+files one at a time.
+
 ## How C organises work
 
 C programs often use a **procedural** style. The writer divides a job into steps and gives related steps a name. Those named steps are **functions**. In a cash forecast, one function might check an amount and another might work out the closing balance.

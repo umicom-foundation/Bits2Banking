@@ -100,7 +100,17 @@ You can separate policy limits, storage extent, lifetime and arithmetic bounds b
 
 [Course contents](index.md) · [Words explained](../../courses/learning-c/glossary.html) · [Practical lab guide](../../courses/learning-c/practical-guide.html) · [Connected learning routes](../../start/systems-learning.md)
 
-**Previous:** [Connect declarations, source files and the linker](15-headers-objects-and-linking.md).
+**Previous:** [Check a report number and label before using them](check-the-number-and-label.md).
+
+[Go directly to the command-line report](build-a-command-line-check-report.md).
+
+<!-- The previous backlink remains for review. The bounds lesson is now the preceding chapter. **Previous:** [Build a complete command-line check report](build-a-command-line-check-report.md). -->
+
+[Go directly to the linked-list lesson](link-records-into-a-list.md).
+
+[Go directly to the fixed-record lesson](read-a-fixed-record-at-an-offset.md).
+
+[Go directly to declarations and linking](15-headers-objects-and-linking.md).
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
 

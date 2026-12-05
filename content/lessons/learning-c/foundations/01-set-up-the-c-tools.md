@@ -87,6 +87,40 @@ An editor with a file list can help you see which folder is open. This screensho
 
 3. Use Nano or a plain-text editor you already have. Nano displays its shortcuts along the bottom. `Ctrl+O` saves the file, Enter confirms the filename and `Ctrl+X` closes the editor.
 
+## macOS
+
+1. Open Terminal. If you do not have Xcode or its command-line tools, enter
+   `xcode-select --install` and finish the installation in the system dialog.
+2. Check the compiler with `clang --version`. Run `mkdir -p "$HOME/bits2banking-c"`
+   and `cd "$HOME/bits2banking-c"` to prepare a workspace.
+3. Use `clang` in place of `gcc-14` for the single-file Bash examples if your
+   version accepts the requested language mode. Check before starting a
+   C23-specific exercise. CMake and Ninja are needed when you reach the
+   multi-file build labs.
+
+## Raspberry Pi OS
+
+Use a terminal in Raspberry Pi OS. Run `sudo apt update` and
+`sudo apt install build-essential`, then check `gcc --version`. Create the
+same practice folder as in the Ubuntu section. The GCC version depends on
+your Raspberry Pi OS release. An older compiler can read the first programs
+and can compile the average exercise in C17 mode. Check for C23 support
+before starting a lab that uses C23 features.
+
+## Umicom OS and Umicom Kernel
+
+Start with the tools on your development computer. If your Umicom OS edition
+includes a compiler and C library, check `cc --version` before trying a
+hosted exercise in that environment. A recovery image may have only a small
+shell and a few commands. The [OS course](../../../courses/umicom-os-from-scratch/index.html)
+explains how an image is put together.
+
+For Umicom Kernel, follow the [Kernel course](../../../courses/umicom-kernel-from-scratch/index.html)
+from your development computer. Kernel programs are built for a target
+board or emulator, with the interfaces available on that target. Work
+through the ordinary terminal programs in C before moving on to
+[freestanding code](../14-storage-duration-and-freestanding-code.md).
+
 ## Check your workspace
 
 The compiler should report GCC 14 or later. CMake and Ninja each print a version. The last command prints the full path to your `bits2banking-c` folder. Your username and version numbers will differ from the example below.

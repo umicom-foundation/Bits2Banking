@@ -1,0 +1,55 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/214-save-the-accepted-arm64-boot-record.html
+
+PURPOSE:
+Save the exact wire bytes the Arm64 virt witness admitted.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Save the accepted Arm64 boot record | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Save the accepted Arm64 boot record</h1>
+<p>When the Arm64 virt diagnostic finishes, it parks the processor. You can use GDB to save the exact boot record the kernel checked. Keep the report from that boot so you can match it to the file later.</p>
+<h2>1. Start the handoff image</h2>
+<p>Use the handoff build and compact device tree from <code>docs/AARCH64_VIRT_ENTRY.md</code> in the Kernel checkout. The build needs debug information so GDB can read the names of the report fields. Start the QEMU command from that guide and add <code>-gdb tcp:127.0.0.1:1234</code>. Wait for <code>neutral boot handoff checked</code> in the serial output. Leave QEMU running.</p>
+<p>In a second terminal, start GDB with the ELF from the same build.</p>
+<pre><code>gdb-multiarch build/aarch64-virt-handoff/umicom-kernel-aarch64-virt-boot-handoff.elf</code></pre>
+<h2>2. Read the completion flag</h2>
+<p>At the GDB prompt, connect to the parked guest. Inspect the flag before copying the buffer.</p>
+<pre><code>target remote 127.0.0.1:1234
+print UmicomKernelAarch64VirtBootHandoffExport.completed</code></pre>
+<p>Expect a value of 1. If the value is zero, check which Image QEMU loaded and whether the serial console reported a refusal. If GDB cannot read the fields by name, check that the ELF has debug information and comes from the same build as the Image.</p>
+<h2>3. Save the exact byte range</h2>
+<p>The end address is the first byte after the record. Adding the length to the start gives that address.</p>
+<pre><code>set $record = &amp;UmicomKernelAarch64VirtBootHandoffExport.wire[0]
+set $length = UmicomKernelAarch64VirtBootHandoffExport.wireBytes
+set $end = $record + $length
+print /x $length
+dump binary memory aarch64-boot-record.bin $record $end
+detach</code></pre>
+<p>The printed length should match <code>boot-handoff.wire-bytes</code> on the serial console. If the values disagree, record what you saw and check the ELF and Image names before using the dump. Keep the binary local if it contains private boot arguments.</p>
+<p><strong>Recap.</strong> Wait for completion, compare the length and save just the accepted bytes.</p>
+<nav aria-label="Lesson links"><a href="213-read-the-prospective-fat16-image-digest.html">Previous · Read the prospective FAT16 image digest</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/214-save-the-accepted-arm64-boot-record.md">Markdown edition</a> · <a href="215-compare-arm64-and-x64-boot-records.html">Next · Compare Arm64 and x64 boot records</a></nav>
+</article></main>
+</body>
+</html>

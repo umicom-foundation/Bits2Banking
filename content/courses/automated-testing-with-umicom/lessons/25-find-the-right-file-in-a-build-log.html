@@ -1,0 +1,58 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/automated-testing-with-umicom/lessons/25-find-the-right-file-in-a-build-log.html
+
+PURPOSE:
+Use one saved transcript to distinguish files with the same name.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find the right file in a build log — Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Find the right file in a build log</h1>
+<p>A build prints an error in <code>queue.uc</code>. The service and its tests each have a file with that name. Before changing either one, check which directory the compiler wrote in the log.</p>
+<h2>1. Open a practice transcript</h2>
+<p>Save the practice transcript as <code>practice-build.txt</code> in a folder you can find again. The four lines are a small example of what a build might report. The exercise uses the text file only. You can follow it without a copy of the service or its tests.</p>
+<ul>
+<li><a href="../../../labs/native/queue-diagnostics/practice-build.txt">Saved practice transcript</a></li>
+</ul>
+<figure><pre><code>service/queue.uc:7:9: warning: unused retry count
+tests/queue.uc:11:5: error: expected a closing parenthesis
+service/queue.uc:18:11: warning: return code was ignored
+tests/queue.uc:24:9: warning: unused expected total</code></pre><figcaption>Example build transcript</figcaption></figure>
+<p>Each line begins with a file, a line number and a column. A warning points to something worth reviewing. An error records something the compiler could not accept. Start with the error in <code>tests/queue.uc</code>, line 11, column 5.</p>
+<h2>2. Show the rows from the test file</h2>
+<p>Open PowerShell or Bash in the practice folder. You need the Framework command-line tool. Run <code>umicom build-log --help</code> first and look for <code>--source</code>. If your installed tool has an older help page, you can still read the four lines by hand.</p>
+<pre><code class="language-powershell">$log = (Resolve-Path -LiteralPath './practice-build.txt').Path
+umicom build-log &quot;$log&quot; --source tests/queue.uc --minimum warning</code></pre>
+<pre><code class="language-bash">log=&quot;$PWD/practice-build.txt&quot;
+umicom build-log &quot;$log&quot; --source tests/queue.uc --minimum warning</code></pre>
+<figure><pre><code>Whole transcript    warnings=3    errors=1
+Selected rows       matched=2     shown=2
+
+1    error      tests/queue.uc    line 11
+2    warning    tests/queue.uc    line 24</code></pre><figcaption>What to look for in the report. Only selected fields are shown.</figcaption></figure>
+<p>The whole transcript contains three warnings. Only one of them belongs to <code>tests/queue.uc</code>. The first number in the table is the row within your selection. It is separate from the source line number.</p>
+<h2>3. Try a different selection</h2>
+<p>Change <code>tests/queue.uc</code> to <code>service/queue.uc</code> and rerun the command. Both selected lines are now warnings, and the overall <code>errors=1</code> is still present. Next try <code>--source queue.uc</code>. Neither line begins with that exact path, so <code>matched=0</code>. Copy the path as it appears in the saved transcript, including its directory and letter case.</p>
+<h2>Check your understanding</h2>
+<p>Which file would you open to address the error? The right file is <code>tests/queue.uc</code>. To start at its second matching row, add <code>--first 2</code> while keeping the same source selection. You should see line 24.</p>
+<nav aria-label="Lesson navigation"><ul>
+<li><a href="../index.html">Course contents</a></li>
+<li><a href="../../../lessons/05-engineering/automated-testing-with-umicom/25-find-the-right-file-in-a-build-log.md">Written lesson</a></li>
+<li><a href="26-fix-a-queue-setting-from-its-diagnostic.html">Fix a queue setting from its diagnostic</a></li>
+</ul></nav>
+</main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

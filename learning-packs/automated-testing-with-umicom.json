@@ -5,7 +5,7 @@
   "title": "Automated Testing with Umicom Framework",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 15,
+  "revision": 17,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "title": "Automated Testing with Umicom Framework — course guide",
       "kind": "guide",
       "topic": "automated-testing-with-umicom",
-      "sha256": "56f97dc071c4662235ae0b825e7d71b70032089a25f374fa7cb2f70157413671"
+      "sha256": "344f2a1347be7b70f655bbf6e9056521bdb39fea6c96c3ea6af993a44c395e30"
     },
     {
       "id": "resource-4cfeef1a472353ec03260fc3",
@@ -33,7 +33,7 @@
       "title": "Automated Testing with Umicom Framework — Markdown overview",
       "kind": "guide",
       "topic": "automated-testing-with-umicom",
-      "sha256": "2f335119ff6fa8ecc3a3d21f31f516547bad89c784a8b5c668db0160993a3b48"
+      "sha256": "b36d3e4b5da3efb31d06d1279ee2adb8ae1344a7a7757b6b4a24f4e7eb8de678"
     },
     {
       "id": "resource-8d71086fa1556bc8e94f0877",
@@ -497,7 +497,7 @@
       "topic": "automated-testing-with-umicom",
       "path": "content/courses/automated-testing-with-umicom/lessons/22-follow-a-test-through-ci.html",
       "kind": "lesson",
-      "sha256": "73a86cc637e15b21f860837afe16a586099c36e3389fc5ba4856524b6010c3d9"
+      "sha256": "61a2bdda2e00548415490f8d49967382ab2f131ff06f9586a9824a341f9fd444"
     },
     {
       "id": "resource-1360d16993b43109344de2c7",
@@ -505,7 +505,7 @@
       "topic": "automated-testing-with-umicom",
       "path": "content/lessons/05-engineering/automated-testing-with-umicom/22-follow-a-test-through-ci.md",
       "kind": "lesson",
-      "sha256": "1a2211545de8851687f96d18b6eff00f9a97b17dd2430c2d6d93e365fbf8f63d"
+      "sha256": "b6a4f176c02b88a028a762181c6fa425c176737d9aa2786336d5914958fec04c"
     },
     {
       "id": "resource-e3dad30d39d5bc74e0198c39",
@@ -538,6 +538,142 @@
       "path": "content/labs/native/receipt-id-tests/test_receipt_id.c",
       "kind": "example",
       "sha256": "be1b3152fdc473aaecfa23a14ccb44cb22ca0e1b944f1307c1decc0f5879eefb"
+    },
+    {
+      "id": "resource-3ef08709a1a79d92e6bcc34c",
+      "path": "content/lessons/05-engineering/automated-testing-with-umicom/23-decide-when-to-reuse-a-build-output.md",
+      "title": "Decide when to reuse a build output — written lesson",
+      "kind": "lesson",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "b2fb38dc14086dff0b91acc4d0cc7426cb20311af80dd3694976e3c26b0ac2b0"
+    },
+    {
+      "id": "resource-f91e838baed505d5952475c4",
+      "path": "content/courses/automated-testing-with-umicom/lessons/23-decide-when-to-reuse-a-build-output.html",
+      "title": "Decide when to reuse a build output",
+      "kind": "lesson",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "262d77243732ba0f91577eec24df16b2568934ca0c6b52eb81e8704f8e345d72"
+    },
+    {
+      "id": "resource-a2ba08d5010337a73698f6f0",
+      "path": "content/assets/illustrations/retained-build-output/what-to-do-with-build-output.png",
+      "title": "Decide when to reuse a build output — visual",
+      "kind": "image",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "0bd575bb22b62f1c2606e47c48c682e1ba1f5a38416c50b150969e72c0a47a06"
+    },
+    {
+      "id": "resource-a39f9e596760907cf4e7657d",
+      "path": "content/labs/native/retained-build-output/build_reuse.h",
+      "title": "build_reuse.h",
+      "kind": "example",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "b6b7ac971683d473d3b2e74aaeab3750b0b4ca3be42898533fbf83be868efee4"
+    },
+    {
+      "id": "resource-df5d3c1ffa004b60aa82a089",
+      "path": "content/labs/native/retained-build-output/build_reuse.c",
+      "title": "build_reuse.c",
+      "kind": "example",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "08491923bd4c6c0df6991b3ce2930bedafd8502715fcd9c49913d147d67b0d45"
+    },
+    {
+      "id": "resource-ccec60826d28058c0f35b6d2",
+      "path": "content/lessons/05-engineering/automated-testing-with-umicom/24-test-missing-and-unreadable-build-outputs.md",
+      "title": "Test missing and unreadable build outputs — written lesson",
+      "kind": "lesson",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "6298b5d50f8b39234572e22740b739b1c41e0fde6c36648f6a7530ef8ff76a58"
+    },
+    {
+      "id": "resource-31b7674dd3a165f5c2846cee",
+      "path": "content/courses/automated-testing-with-umicom/lessons/24-test-missing-and-unreadable-build-outputs.html",
+      "title": "Test missing and unreadable build outputs",
+      "kind": "lesson",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "105f71bcd46a59213186a6ec717a81e2bf7f4af51c996e7f31698ebd088051f5"
+    },
+    {
+      "id": "resource-7afc26c99a4224a13ff9268b",
+      "path": "content/assets/illustrations/retained-build-output/retained-output-test-result.png",
+      "title": "Test missing and unreadable build outputs — visual",
+      "kind": "image",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "a6921f2f19e7b5cc1878b9b1c5a7e671817b58221ad9483616ff480c8935c144"
+    },
+    {
+      "id": "resource-c2375c3c8ef2c077db82f724",
+      "path": "content/labs/native/retained-build-output/test_build_reuse.c",
+      "title": "test_build_reuse.c",
+      "kind": "example",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "09ad3ef06b90c0bca813f882b857621a621fdee26e07738ea2926367dbb9a954"
+    },
+    {
+      "id": "resource-2e6e8de180ed3f16696b89f7",
+      "path": "content/labs/native/retained-build-output/CMakeLists.txt",
+      "title": "CMakeLists.txt",
+      "kind": "example",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "8df6f10fb825f183879cc8924b9a60b56c72d392cde8342df9a4ab2b9ac1ba90"
+    },
+    {
+      "id": "resource-1f9269efa7d2d8f06cef3ce6",
+      "path": "content/lessons/05-engineering/automated-testing-with-umicom/25-find-the-right-file-in-a-build-log.md",
+      "title": "Find the right file in a build log — written lesson",
+      "kind": "lesson",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "c07f8ae2369f126e55814e71eeae1c1f2db7f30da691ba76e28c8fca7b754fab"
+    },
+    {
+      "id": "resource-2ab0021bfbc896c1b34a8db2",
+      "path": "content/courses/automated-testing-with-umicom/lessons/25-find-the-right-file-in-a-build-log.html",
+      "title": "Find the right file in a build log",
+      "kind": "lesson",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "bec79fbe61c93bb988cce4303c61c2dd3e44897175c604b7bd039e546552abb7"
+    },
+    {
+      "id": "resource-0708dc670aac3b64a080461b",
+      "path": "content/lessons/05-engineering/automated-testing-with-umicom/26-fix-a-queue-setting-from-its-diagnostic.md",
+      "title": "Fix a queue setting from its diagnostic — written lesson",
+      "kind": "lesson",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "aa637d5a0a45152fc029469402703568298534a626f29d03a0a03d7b0146309a"
+    },
+    {
+      "id": "resource-3a5576e92eb8af60b0713e9b",
+      "path": "content/courses/automated-testing-with-umicom/lessons/26-fix-a-queue-setting-from-its-diagnostic.html",
+      "title": "Fix a queue setting from its diagnostic",
+      "kind": "lesson",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "b621677d6bc5a545754ab3ca5d3214d4e2bac56c113a0d8011be1d9a480465ec"
+    },
+    {
+      "id": "resource-609d096fa14b25c143da07ee",
+      "path": "content/labs/native/queue-diagnostics/practice-build.txt",
+      "title": "Practice build transcript",
+      "kind": "example",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "6d6bae78fc2cf3faf55170cf7dea6259edeb5d199673f160aa333857cf93f5b8"
+    },
+    {
+      "id": "resource-83767bd46f23180b14f7dcad",
+      "path": "content/labs/native/queue-diagnostics/queue_request.uc",
+      "title": "Queue utility",
+      "kind": "example",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "92cdd677e5fe20047ca7e226ee27d12f9f476ff19c4a40e344cadf2e84535d2f"
+    },
+    {
+      "id": "resource-0e0ce31cfdc8603a13b25a1d",
+      "path": "content/labs/native/queue-diagnostics/queue-settings.h",
+      "title": "Queue settings",
+      "kind": "example",
+      "topic": "automated-testing-with-umicom",
+      "sha256": "dfdd360e9f2d7f988caa7aeb6a3e143f0e3d3290b8e4efda930025b72585cd67"
     }
   ]
 }

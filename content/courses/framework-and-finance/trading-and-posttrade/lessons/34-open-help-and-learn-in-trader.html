@@ -1,0 +1,58 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/framework-and-finance/trading-and-posttrade/lessons/34-open-help-and-learn-in-trader.html
+
+PURPOSE:
+Open Trader's offline guides and work through a fictional order record.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Help and Learn in Trader | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"> Bits2Banking
+</a></div></header>
+<main id="main" class="simple-page"><article>
+<h1>Open Help and Learn in Trader</h1>
+<p>Use the complete Trader desktop installation for this lesson. If you are following without the app, use the worked example below. An <strong>order</strong> is a request. A <strong>fill</strong> records an executed quantity. In this exercise both appear only in a local simulation.</p>
+<h2>Find the guide</h2>
+<ol>
+<li>Open Umicom Trader and go to its workspace.</li>
+<li>Open <strong>Help and Learn</strong> in the titlebar and choose <strong>Getting started</strong>. Look for <strong>Getting started in Umicom Trader</strong> in the <strong>Learning catalogue</strong>.</li>
+<li>Return to the Trader window. Press <kbd>F1</kbd> to reopen the first guide, or choose <strong>Read a practice order</strong> from the menu to open the exercise.</li>
+</ol>
+<h2>Calculate the open quantity</h2>
+<p>On paper, write an order for 12 units of one fictional instrument. The simulator records a fill for 5 units of that instrument. Subtract the fill from the request.</p>
+<table>
+<thead><tr><th scope="col">Event</th><th scope="col">Total filled units</th><th scope="col">Open units</th></tr></thead>
+<tbody>
+<tr><td>Request accepted</td><td>0</td><td>12</td></tr>
+<tr><td>Five units filled</td><td>5</td><td>7</td></tr>
+<tr><td>Remaining units canceled</td><td>5</td><td>0</td></tr>
+</tbody>
+</table>
+<p>Canceling the remainder closes seven units that were still open. The earlier five-unit fill remains in the record. A change in the chart price does not establish that an order filled. Look at the order and the execution details for that evidence.</p>
+<h2>Return to the workspace</h2>
+<p>Close the catalogue or switch back to Trader. The guide reads local learning files and does not submit an order. If a local guide cannot open, check that Trader was installed with its learning files. The example above is available without the installed pack.</p>
+<nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> ·
+<a href="33-qualify-identity-lifetime-with-the-installed-sdk.html">Previous lesson</a> ·
+<a href="../../../../lessons/07-practical-domains/framework-and-finance/trading-and-posttrade/34-open-help-and-learn-in-trader.md">Markdown manuscript</a></p></nav>
+</article></main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body></html>

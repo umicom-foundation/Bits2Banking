@@ -1,0 +1,75 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/245-trace-a-virtio-audio-underrun.html
+
+PURPOSE:
+   Match an audio underrun to the selected stream and check reset ownership.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trace a VirtIO audio underrun | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Trace a VirtIO audio underrun</h1>
+<p>An underrun happens when the device is ready to play the next sample and has none waiting. If the selected stream offers underrun notifications, the Umicom Kernel asks the device to report them. The report includes the stream ID.</p>
+<h2>1. Read the event</h2>
+<p>In the previous exercise, the driver chose stream 1. Here is the event the hosted model gives it. Each pair of hex digits represents one byte. The least significant byte comes first in each field.</p>
+<pre><code>01 11 00 00     Event 0x1101 (PCM underrun)
+01 00 00 00     Stream 1</code></pre>
+<p>The Kernel first checks that the event came from the exact buffer it gave the device. It checks the event type, the stream ID and whether underrun reporting was requested. If the model changes the second row to <code>00 00 00 00</code>, the event refers to stream 0.</p>
+<h2>2. Match the ID in a small C program</h2>
+<p>Save this as <code>audio-event.c</code>. It takes the two possible events above and prints the decision for each. In the Kernel, the same comparison happens after the buffer and event length have been checked.</p>
+<pre><code>#include &lt;stdint.h&gt;
+#include &lt;stdio.h&gt;
+
+static void report(uint32_t playing, uint32_t event_stream)
+{
+    puts(playing == event_stream ? &quot;Playback underrun&quot; : &quot;Unexpected playback event&quot;);
+}
+
+int main(void)
+{
+    report(1, 1);
+    report(1, 0);
+    return 0;
+}</code></pre>
+<p>Compile with GCC or Clang. On Windows with GCC in PowerShell, use these commands.</p>
+<pre><code>gcc -std=c17 -Wall -Wextra audio-event.c -o audio-event.exe
+.\audio-event.exe</code></pre>
+<p>In Bash, use these commands with GCC available on your path.</p>
+<pre><code>gcc -std=c17 -Wall -Wextra audio-event.c -o audio-event
+./audio-event</code></pre>
+<p>The terminal should show this output.</p>
+<pre><code>Playback underrun
+Unexpected playback event</code></pre>
+<h2>3. Check the driver, then follow reset</h2>
+<p>From the local Kernel checkout, use the hosted test build from the previous lesson. The command is the same in PowerShell and Bash.</p>
+<pre><code>ctest --test-dir build/host-virtio-sound -R &quot;second-output-(xrun|wrong-event)&quot; --output-on-failure --no-tests=error</code></pre>
+<p>Expect both cases to pass. They check how the driver responds to a matching underrun and an event for the wrong stream. Either event stops this playback attempt. The Kernel waits for the device to acknowledge reset before returning its memory. Until then, the device can still hold an address for that memory, even though the Kernel has stopped posting commands.</p>
+<h2>4. Check whether the queue can start again</h2>
+<p>The device can finish a command and return a refusal. The queue can still be ready to send commands. The playback diagnostic has already used that queue owner, so it waits for a fresh owner after reset.</p>
+<pre><code>ctest --test-dir build/host-virtio-sound --output-on-failure --no-tests=error -R &quot;owner-(event-before-write|retry-rejected-params)$&quot;</code></pre>
+<p>In <code>owner-event-before-write</code>, the driver finds a waiting event before it writes a request. In <code>owner-retry-rejected-params</code>, the first attempt receives a refusal and the second leaves the arena unchanged. Neither case posts a new command after the refusal.</p>
+<nav aria-label="Lesson links"><a href="244-choose-a-stream-for-audio-playback.html">Previous · Choose a stream for audio playback</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/245-trace-a-virtio-audio-underrun.md">Markdown edition</a></nav>
+<p><a href="246-choose-a-virtio-gpu-output.html">Next · Choose an output for a VirtIO GPU frame</a></p>
+</article></main>
+</body>
+</html>

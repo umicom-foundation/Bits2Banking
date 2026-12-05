@@ -73,3 +73,5 @@ Write one observation, one unanswered question and the result of the exercise. I
 ---
 
 [Read this lesson in HTML](../../../../courses/framework-and-finance/treasury-operations/lessons/cash-and-valuations.html) · [Learning sequence](../../../../start/learning-sequence.md)
+
+[Next: Open Help and Learn in TMS](open-help-and-learn-in-tms.md)

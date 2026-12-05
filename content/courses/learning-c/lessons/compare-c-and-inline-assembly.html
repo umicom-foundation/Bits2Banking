@@ -1,0 +1,149 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/compare-c-and-inline-assembly.html
+
+PURPOSE:
+Compare a portable counter increment with an x86-64 GNU assembly increment.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare C and inline assembly — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Compare C and inline assembly</h1>
+<p>A completed-check counter goes from seven to eight. Start with the C
+operation you already know, then look at one instruction that can do the
+same job on x86-64. This is an optional follow-up to the loop lesson.</p>
+<h2>1. Find the compiler&#39;s target</h2>
+<p>In PowerShell, type <code>gcc -dumpmachine</code>. In the Ubuntu Bash setup, type
+<code>gcc-14 -dumpmachine</code>. If the target begins with <code>x86_64</code>, GCC can use the
+assembly branch of the example. Other targets use the C branch.</p>
+<h2>2. Save the example</h2>
+<p>Save as <code>register_step.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/register_step.c
+ *
+ * PURPOSE:
+ *   Compare a portable counter increment with an x86-64 GNU assembly increment.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+static unsigned add_one(unsigned value)
+{
+#if defined(__GNUC__) &amp;&amp; defined(__x86_64__)
+    /* The instruction reads and updates the same register and changes flags. */
+    __asm__(&quot;addl $1, %0&quot; : &quot;+r&quot;(value) : : &quot;cc&quot;);
+    return value;
+#else
+    return value + 1U;
+#endif
+}
+
+int main(void)
+{
+    register unsigned completed = 7U;
+    printf(&quot;Portable C: %u\n&quot;, completed + 1U);
+#if defined(__GNUC__) &amp;&amp; defined(__x86_64__)
+    printf(&quot;Inline assembly: %u\n&quot;, add_one(completed));
+#else
+    printf(&quot;Direct C fallback: %u\n&quot;, add_one(completed));
+#endif
+    return 0;
+}
+</code></pre>
+<p>A <strong>register</strong> is a small storage location inside the processor. The C
+keyword <code>register</code> in <code>main</code> does not force the value to stay in one.
+The compiler decides where to keep it. Use an ordinary local variable
+if you need to take its address.</p>
+<p>The line with <code>__asm__</code> is a GCC-compatible extension. On the specified
+target, <code>addl</code> adds one to a 32-bit value. <code>%0</code> names the first operand.
+<code>&quot;+r&quot;</code> tells the compiler that the instruction both reads and writes the
+operand in a register. <code>&quot;cc&quot;</code> says the instruction changes flags. The
+branch uses an ordinary unsigned addition on other targets.</p>
+<h2>3. Build and compare</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic -O2 register_step.c -o register_step.exe
+.\register_step.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic -O2 register_step.c -o register_step
+./register_step
+</code></pre>
+<p>Expected x86-64 terminal output (mock-up):</p>
+<pre><code class="language-text">Portable C: 8
+Inline assembly: 8
+</code></pre>
+<p>If your compiler took the fallback branch, the second line reads
+<code>Direct C fallback: 8</code>. Both paths make the same calculation. To see
+what your compiler chose, repeat your compile command with <code>-S</code> instead
+of linking and use <code>-o register_step.s</code>. The portable expression can
+be folded into a constant. Inline assembly is useful when you need a
+particular instruction, but it does not guarantee a faster loop.</p>
+<h2>Exercise and explanation</h2>
+<p>Change the starting count to zero. Both lines should now report one.
+You can also replace <code>register unsigned</code> with <code>unsigned</code> and compare the
+output. The keyword did not change the arithmetic.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">next_count = 7 + 1
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned next_count = 7U + 1U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int nextCount = 7 + 1;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 7 + 1; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">next_count = 7 + 1
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $7, %eax
+    addl $1, %eax
+    ret
+</code></pre>
+<p>Result: 8.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="repeat-checks-and-choose-an-action.html">Previous · Repeat checks and choose an action</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="09-arrays-and-valid-positions.html">Next · Keep several values in an array</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

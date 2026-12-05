@@ -1,0 +1,192 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/complete-a-check-with-a-gtk4-button.html
+
+PURPOSE:
+Connect the button signal to a count owned by the report label.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Change a report when a button is clicked — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Change a report when a button is clicked</h1>
+<p>The first window could only show its starting count. In this example you
+will click <strong>Complete one</strong> and see the count go from three to two. This is
+the same kind of action as recording a completed check in a test tool.</p>
+<h2>1. Decide what one click should do</h2>
+<p>Start with three pending checks. One click reduces the number by one,
+then changes the label. After the third click the number is zero and
+the button stops accepting clicks.</p>
+<p><img src="../../../assets/illustrations/learning-c/gtk4-report-button-states.png" style="max-width:100%;height:auto" alt="Window mock-up comparing Pending checks: 3 before clicking and Pending checks: 2 after one click"></p>
+<h2>2. Type the complete program</h2>
+<p>Create <code>report_button.c</code> in your practice folder. Leave the file for the first
+window there so you can compare the two programs.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_button.c
+ *
+ * PURPOSE:
+ *   Connect the button signal to a count owned by the report label.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;gtk/gtk.h&gt;
+
+static void complete_one(GtkButton *button, gpointer data)
+{
+    GtkLabel *label = GTK_LABEL(data);
+    unsigned *pending = g_object_get_data(G_OBJECT(label), &quot;pending-checks&quot;);
+    if (*pending == 0U) {
+        return;
+    }
+
+    --*pending;
+    char message[48];
+    g_snprintf(message, sizeof message, &quot;Pending checks: %u&quot;, *pending);
+    gtk_label_set_text(label, message);
+    gtk_widget_set_sensitive(GTK_WIDGET(button), *pending != 0U);
+}
+
+static void open_report(GtkApplication *application, gpointer data)
+{
+    (void)data;
+
+    GtkWidget *window = gtk_application_window_new(application);
+    gtk_window_set_title(GTK_WINDOW(window), &quot;Check report&quot;);
+    gtk_window_set_default_size(GTK_WINDOW(window), 360, 160);
+
+    GtkWidget *layout = gtk_box_new(GTK_ORIENTATION_VERTICAL, 12);
+    gtk_widget_set_margin_top(layout, 20);
+    gtk_widget_set_margin_bottom(layout, 20);
+    gtk_widget_set_margin_start(layout, 20);
+    gtk_widget_set_margin_end(layout, 20);
+
+    GtkWidget *label = gtk_label_new(&quot;Pending checks: 3&quot;);
+    gtk_label_set_xalign(GTK_LABEL(label), 0.0F);
+    unsigned *pending = g_new(unsigned, 1);
+    *pending = 3U;
+    /* The label owns its count for as long as its click connection can use it. */
+    g_object_set_data_full(G_OBJECT(label), &quot;pending-checks&quot;, pending, g_free);
+
+    GtkWidget *button = gtk_button_new_with_label(&quot;Complete one&quot;);
+    gtk_widget_set_halign(button, GTK_ALIGN_START);
+    g_signal_connect_object(button, &quot;clicked&quot;, G_CALLBACK(complete_one), label, 0);
+
+    gtk_box_append(GTK_BOX(layout), label);
+    gtk_box_append(GTK_BOX(layout), button);
+    gtk_window_set_child(GTK_WINDOW(window), layout);
+    gtk_window_present(GTK_WINDOW(window));
+}
+
+int main(int argc, char *argv[])
+{
+    GtkApplication *application = gtk_application_new(
+        &quot;org.umicom.Bits2Banking.CheckReportButton&quot;, G_APPLICATION_DEFAULT_FLAGS);
+    g_signal_connect(application, &quot;activate&quot;, G_CALLBACK(open_report), NULL);
+
+    int result = g_application_run(G_APPLICATION(application), argc, argv);
+    g_object_unref(application);
+    return result;
+}
+</code></pre>
+<p>In <code>open_report</code>, the vertical box holds the label above the button.
+<code>g_signal_connect_object</code> connects the button&#39;s <code>clicked</code> signal to
+<code>complete_one</code>. It passes the label to the callback and disconnects
+the connection when that label is destroyed.</p>
+<p>The count is an unsigned value attached to the label.
+<code>g_object_set_data_full</code> supplies <code>g_free</code> as its cleanup function.
+The count still exists when you click later, after <code>open_report</code> has returned.</p>
+<h2>3. Build and try one click at a time</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">$libraryFlags = (pkg-config --cflags --libs gtk4) -split &#39;\s+&#39;
+gcc -std=c23 -Wall -Wextra -Wpedantic report_button.c -o report_button.exe @libraryFlags
+.\report_button.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic report_button.c $(pkg-config --cflags --libs gtk4) -o report_button
+./report_button
+</code></pre>
+<ol>
+<li>Open the window and check that you can see three pending checks.</li>
+<li>Click <strong>Complete one</strong>. The label should show two.</li>
+<li>Click twice more. The label should show zero and the button should be insensitive.</li>
+<li>Close the window, launch the program again, and check that it starts at three.</li>
+</ol>
+<p>If the button has no effect, check that the signal is spelled <code>&quot;clicked&quot;</code>
+and that you compiled the saved file.</p>
+<h2>Exercise and explanation</h2>
+<p>Why check for zero before subtracting one? An unsigned value cannot hold
+a negative result. Leaving the count at zero keeps the displayed number
+meaningful even if this callback is called again.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">if pending is greater than zero, subtract one
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">if (pending &gt; 0U) --pending;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">if (pending &gt; 0) --pending;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { int pending = 3; if (pending &gt; 0) { pending -= 1; } return pending; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">if pending &gt; 0:
+    pending -= 1
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $3, %eax
+    testl %eax, %eax
+    jz .Ldone
+    decl %eax
+.Ldone:
+    ret
+</code></pre>
+<p>Result: 2 after the first click.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="open-a-first-gtk4-window.html">Previous · Write your first GTK4 window</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="add-a-gtk4-help-menu.html">Next · Lay out a window and add a Help menu</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

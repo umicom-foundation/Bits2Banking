@@ -1,0 +1,163 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/choose-a-union-member-with-a-tag.html
+
+PURPOSE:
+Hold either a count or a duration and use a tag to select the stored member.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose a union member with a tag — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Choose a union member with a tag</h1>
+<p>A report line can carry a check count or an elapsed time. A <strong>union</strong>
+lets those alternatives use the same storage. Add a <strong>tag</strong>, which is
+an ordinary enum field that says which alternative you stored.</p>
+<h2>1. Match the tag to the member</h2>
+<pre><code class="language-text">kind is measurement_count     -&gt; value.count
+kind is measurement_duration  -&gt; value.milliseconds
+</code></pre>
+<p>A structure stores its fields separately. Inside the union, the two
+member types share storage. The tag is outside the union, so it remains
+available when you choose what to read.</p>
+<h2>2. Save the complete program</h2>
+<p>Save as <code>measurement_value.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/measurement_value.c
+ *
+ * PURPOSE:
+ *   Hold either a count or a duration and use a tag to select the stored member.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+enum MeasurementKind {
+    measurement_count,
+    measurement_duration
+};
+
+struct Measurement {
+    enum MeasurementKind kind;
+    union {
+        unsigned count;
+        double milliseconds;
+    } value;
+};
+
+static void print_measurement(const struct Measurement *measurement)
+{
+    switch (measurement-&gt;kind) {
+    case measurement_count:
+        printf(&quot;Checks: %u\n&quot;, measurement-&gt;value.count);
+        break;
+    case measurement_duration:
+        printf(&quot;Duration: %.1f ms\n&quot;, measurement-&gt;value.milliseconds);
+        break;
+    default:
+        puts(&quot;Unknown measurement kind.&quot;);
+        break;
+    }
+}
+
+int main(void)
+{
+    const struct Measurement checks = {
+        .kind = measurement_count,
+        .value = {.count = 3U}
+    };
+    const struct Measurement elapsed = {
+        .kind = measurement_duration,
+        .value = {.milliseconds = 7.5}
+    };
+
+    print_measurement(&amp;checks);
+    print_measurement(&amp;elapsed);
+    return 0;
+}
+</code></pre>
+<p>A name such as <code>.milliseconds</code> in an initialiser selects the field when
+you create the value. The initialiser for <code>elapsed</code> selects the duration
+tag and writes the matching union member. The switch in the reader
+chooses the same member. Keep both choices together when an existing
+record changes its kind.</p>
+<h2>3. Build and run</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic measurement_value.c -o measurement_value.exe
+.\measurement_value.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic measurement_value.c -o measurement_value
+./measurement_value
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Checks: 3
+Duration: 7.5 ms
+</code></pre>
+<h2>Exercise and explanation</h2>
+<p>Change the first count to six. The count line changes and the duration
+line stays at 7.5 ms. To make the first record a duration instead, change
+both its tag and the named member in its initialiser. The switch would
+otherwise look at a member that does not describe the stored value.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">for a count measurement, display its value 3
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned value = checks.value.count;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int countValue = 3;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 3; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">count_value = 3
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $3, %eax
+    ret
+</code></pre>
+<p>Result: 3 for the fixed count record. The complete example selects it by its tag.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="group-fields-in-a-structure.html">Previous · Group fields in a structure</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="read-and-change-bitfields.html">Next · Read and change bitfields</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

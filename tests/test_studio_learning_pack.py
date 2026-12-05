@@ -308,6 +308,40 @@ def test_checked_in_pack_identities_are_unique():
 
 
 def _course_lesson_count(manifest_name):
+    if manifest_name.endswith("-desktop-workflows.json"):
+        # These packs have a project introduction and written lessons. They
+        # can be read offline without a parallel HTML course descriptor.
+        project = manifest_name.removesuffix("-desktop-workflows.json")
+        guide = f"content/library/projects/{project}.md"
+        directory = ROOT / "content/lessons" / project
+        lessons = {file.relative_to(ROOT).as_posix() for file in directory.glob("*.md")}
+        manifest = json.loads((ROOT / "learning-packs" / manifest_name).read_text(encoding="utf-8"))
+        assert lessons
+        assert [entry["path"] for entry in manifest["resources"] if entry["kind"] == "guide"] == [guide]
+        assert {entry["path"] for entry in manifest["resources"] if entry["kind"] == "lesson"} == lessons
+        return 1 + len(lessons)
+    if manifest_name in {"umicom-kernel-from-scratch-practice.json", "language-syntax-reference.json"}:
+        folder = ROOT / "learning-packs"
+        if manifest_name == "umicom-kernel-from-scratch-practice.json":
+            primary_name = "umicom-kernel-from-scratch.json"
+            directories = [ROOT / "labs/native/boot-handoff", ROOT / "labs/native/physical-frame-runs"]
+            expected = {file.relative_to(ROOT).as_posix() for directory in directories for file in directory.iterdir()
+                        if file.name == "README.md" or file.name == "CMakeLists.txt" or file.suffix == ".c"}
+            count = sum(path.endswith("/README.md") for path in expected)
+        else:
+            primary_name = "library-guides.json"
+            directory = ROOT / "content/library/language-courses"
+            expected = {file.relative_to(ROOT).as_posix() for file in directory.glob("syntax-*.html")}
+            count = len(expected)
+        primary = json.loads((folder / primary_name).read_text(encoding="utf-8"))
+        companion = json.loads((folder / manifest_name).read_text(encoding="utf-8"))
+        opening, *resources = companion["resources"]
+        assert opening["kind"] == "guide"
+        assert opening["path"] == "learning-packs/" + manifest_name.removesuffix(".json") + ".html"
+        assert expected == {entry["path"] for entry in resources}
+        assert expected.isdisjoint(entry["path"] for entry in primary["resources"])
+        assert primary["id"] != companion["id"]
+        return count
     if manifest_name == "language-course-finder.json":
         # Count the independently authored worked courses; alphabet and project-reading volumes have guide entries.
         finder = json.loads((ROOT / "learning-packs" / manifest_name).read_text(encoding="utf-8"))

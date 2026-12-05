@@ -5,7 +5,7 @@
   "title": "Learning C",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 20,
+  "revision": 33,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "c",
       "path": "content/start/language-introductions/c.md",
       "kind": "guide",
-      "sha256": "7153629914c1e28dff80894bbba0833fea4793ff7be07c6baf9f521f8976cfc4"
+      "sha256": "c37398df9882eae2d6cf386745ccda0b75024d76a3e66e0d1e5b424896a7dcf4"
     },
     {
       "id": "resource-32b6b9d87ded203856bfde77",
@@ -129,7 +129,7 @@
       "topic": "learning-c",
       "path": "content/courses/learning-c/index.html",
       "kind": "guide",
-      "sha256": "9c3598296e79d579e8b90c2c7553ea3362438dbca14449446221e69577610a58"
+      "sha256": "699dced07ffa9363c83d8a6e57d0b73c541c393851da01c79d4db6dd455f9d5a"
     },
     {
       "id": "resource-61bcc32aeb8f735c66be375e",
@@ -233,7 +233,7 @@
       "topic": "learning-c",
       "path": "content/courses/learning-c/lessons/03-values-and-calculations.html",
       "kind": "lesson",
-      "sha256": "e9fa901848a253688b586f23a990b2e3b88c0999d37ad4e16b9cc3341b2053b8"
+      "sha256": "beefd4b0a3f9e05a5da25c7999929b5ceca71dfac9e6b75ecadb00c135c05447"
     },
     {
       "id": "resource-6eaf11bec6dcb548d391c83d",
@@ -241,7 +241,7 @@
       "topic": "learning-c",
       "path": "content/lessons/learning-c/03-values-and-calculations.md",
       "kind": "lesson",
-      "sha256": "3394615e2d4bd53b33f095f97e47f938ddf5a4757352555447d3b2454aa4ccd6"
+      "sha256": "f6cfcab69f6b92b1e5b5932a7de674c826f7717b6f8b1c105c3c01aff50343bf"
     },
     {
       "id": "resource-41526b33cc6b604fe324a582",
@@ -297,7 +297,7 @@
       "topic": "learning-c",
       "path": "content/courses/learning-c/lessons/07-check-results-and-errors.html",
       "kind": "lesson",
-      "sha256": "3f69528d325159685870198814ea6f4f1a036f33fcae0e30c60c4a6ade1d4674"
+      "sha256": "6ce6752c864dc2ca9b709def47fd5e68bc999cdbfc93351d3742da95d85722ae"
     },
     {
       "id": "resource-8343edd3ded0d6818016ec1b",
@@ -305,7 +305,215 @@
       "topic": "learning-c",
       "path": "content/lessons/learning-c/07-check-results-and-errors.md",
       "kind": "lesson",
-      "sha256": "17d76aea7dbdf4a10f3f951c990d49f26c9f30d081ef57c8edf583457f22b281"
+      "sha256": "956b6a419fd3c070d6e3e913aa7068efe54a5ddfb65ff39a12963e940e139007"
+    },
+    {
+      "id": "resource-0fc808243269cd52060b179d",
+      "title": "Average three response times in C",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/average-three-response-times.html",
+      "kind": "lesson",
+      "sha256": "e735f8df956b000c2bb69cde5f04c3f3419fa80d451c9aeccf00b75ea3f5d4f2"
+    },
+    {
+      "id": "resource-9e68da92df151a7af8cd0750",
+      "title": "Average three response times in C — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/average-three-response-times.md",
+      "kind": "lesson",
+      "sha256": "83fb513f73886cd90b32fb80c3151d9201be10ff2a63fcc9e9d5a47348fc7a83"
+    },
+    {
+      "id": "resource-efa2b5096c791ef78f03d8aa",
+      "title": "Follow one C file through the compiler",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/follow-one-file-through-the-compiler.html",
+      "kind": "lesson",
+      "sha256": "2ead9a3b1c16db0279593fd3129f13245f50169fc815dbae7616c53db27ac9bb"
+    },
+    {
+      "id": "resource-2e5627d3865baab120b93011",
+      "title": "Follow one C file through the compiler — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/follow-one-file-through-the-compiler.md",
+      "kind": "lesson",
+      "sha256": "cf1461b5ebe157ee2ebedd349c77d5b0f763e116bc00652814c8557167c30036"
+    },
+    {
+      "id": "resource-aaeb1684757b01cb34835ba5",
+      "title": "Follow one C file through the compiler — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/stage_sample.c",
+      "kind": "example",
+      "sha256": "bbdfda2b3858b8db594873cb7bffaf5a853a848c65a6a84199047498405e004c"
+    },
+    {
+      "id": "resource-fe47a33c2c061be0f75cf8ea",
+      "title": "Read and write one character in C",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/read-and-write-one-character.html",
+      "kind": "lesson",
+      "sha256": "5b0b49fa74254fed2fb6c3448e90ecb01b46b8dd627f4bc0072f85a261e0d758"
+    },
+    {
+      "id": "resource-f331ce78f5bf388db9859241",
+      "title": "Read and write one character in C — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/read-and-write-one-character.md",
+      "kind": "lesson",
+      "sha256": "21b4c70bff53bb59043fa1772d62d53f5a85ff7dba8809dff0ec539af310cacd"
+    },
+    {
+      "id": "resource-e95bd0c9df546a78ae18aad6",
+      "title": "Read and write one character in C — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/read_status.c",
+      "kind": "example",
+      "sha256": "0d7fed065d4f435377f2552adad93024c40275bed7e0cb309ef753f069529dcc"
+    },
+    {
+      "id": "resource-91a57bbdb7ec78de2787afd8",
+      "title": "Divide work into batches",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/divide-work-into-batches.html",
+      "kind": "lesson",
+      "sha256": "a38fb965cb1578bceab8ca4710776f4a651fcb75543205821812b908388129b9"
+    },
+    {
+      "id": "resource-a98b8fc16ba818cd5cce88a7",
+      "title": "Divide work into batches — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/divide-work-into-batches.md",
+      "kind": "lesson",
+      "sha256": "d323b6fd57e79d0f28d019d60e2ec6aedb6dfb0e869590cb5f7867a7365db041"
+    },
+    {
+      "id": "resource-e1157b769dbc943020a0cc72",
+      "title": "Divide work into batches — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/batch_count.c",
+      "kind": "example",
+      "sha256": "3c4a0d1214e0390194dc9d9b5ce743082458453db11e6f5bb99f5a74fb0b1269"
+    },
+    {
+      "id": "resource-ba36ab7dd31971be7b8c785c",
+      "title": "Follow an address and check flags",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/follow-an-address-and-check-flags.html",
+      "kind": "lesson",
+      "sha256": "ee6451daae28fba17889e8d4be36e8c80eb68246b0f7669226fcb7785d74a901"
+    },
+    {
+      "id": "resource-760e9b79889ab2cfa1a26127",
+      "title": "Follow an address and check flags — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/follow-an-address-and-check-flags.md",
+      "kind": "lesson",
+      "sha256": "e8adccf2d21032d3c0ff1120ea50c4209a86437a1e21d7028a5abd9330b35817"
+    },
+    {
+      "id": "resource-629e5f74dd7bd0d61c23c2ee",
+      "title": "Follow an address and check flags — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/import_flags.c",
+      "kind": "example",
+      "sha256": "8a25c66ae15f69f1b0cb92db31149db1d1d786a254fe350710aa55b89b660b67"
+    },
+    {
+      "id": "resource-00f98aa05857151a53e915f0",
+      "title": "Trace a wrong result in C",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/trace-a-wrong-result.html",
+      "kind": "lesson",
+      "sha256": "2159cfe6045149fce5b1da458edab0822d16c47b25216c7faa7d44c8bc6e226d"
+    },
+    {
+      "id": "resource-3cee71af76bb148144aa0d67",
+      "title": "Trace a wrong result in C — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/trace-a-wrong-result.md",
+      "kind": "lesson",
+      "sha256": "d1085a46b2894ad8a1b620cc433288fff05891c6107a6517cb5d8e6b57f2efe6"
+    },
+    {
+      "id": "resource-aeb10769d9533ed6dea0bdfc",
+      "title": "Trace a wrong result in C — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/trace_batch.c",
+      "kind": "example",
+      "sha256": "8953d396d88110e501af3611d32ed881744a2a82c05ce680cdd984cfe212862d"
+    },
+    {
+      "id": "resource-28ab54684f78d87f560f1c68",
+      "title": "Repeat checks and choose an action",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/repeat-checks-and-choose-an-action.html",
+      "kind": "lesson",
+      "sha256": "aeb7c3b941a239abb91725df04620d3801dbe978dbcf56f459b16698349d348c"
+    },
+    {
+      "id": "resource-02c089c2380433b1924d11ef",
+      "title": "Repeat checks and choose an action — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/repeat-checks-and-choose-an-action.md",
+      "kind": "lesson",
+      "sha256": "4d44126ed0b8f9a8511d31b55a06cbce224de4c24fc1b3ff8841d41044f2bda4"
+    },
+    {
+      "id": "resource-561f86a3a624671dec1923b6",
+      "title": "Compare C and inline assembly",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/compare-c-and-inline-assembly.html",
+      "kind": "lesson",
+      "sha256": "f7e484329f4d1feb46b01eee888a5674d43ed04c7b2b661e7130ca10edb52c4a"
+    },
+    {
+      "id": "resource-b903d2bbd7d8cac7c5376280",
+      "title": "Compare C and inline assembly — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/compare-c-and-inline-assembly.md",
+      "kind": "lesson",
+      "sha256": "8a83a77d7952d8952dcfd74bb683c8e35056eb2c6ffd222f05c8eca696fbbd3d"
+    },
+    {
+      "id": "resource-2167c7f61de3a7a14726ccb1",
+      "title": "Compare C and inline assembly — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/register_step.c",
+      "kind": "example",
+      "sha256": "b884281cf467ea22cef41f678ce2ec02f914f8b8d307aba4d30f74a2be89af87"
+    },
+    {
+      "id": "resource-3b8b634c49fcfd3e7a77165e",
+      "title": "Repeat checks and choose an action — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/check_runs.c",
+      "kind": "example",
+      "sha256": "f19f8e1ea1f769efe0578b8f3ef3814f2503e312bcac32607673cd52d5390013"
+    },
+    {
+      "id": "resource-62016e1f58c0e4a04252be24",
+      "title": "Open average.c from PowerShell",
+      "topic": "c",
+      "path": "content/assets/screenshots/c-average-open-command.png",
+      "kind": "image",
+      "sha256": "552096a67ffaf24b2441d0fcd29d9376564bdbc829a60948ed5f32ffde8ef7c0"
+    },
+    {
+      "id": "resource-17459558dcfa321dde224365",
+      "title": "Before the first save in the editor",
+      "topic": "c",
+      "path": "content/assets/screenshots/c-average-empty-editor.png",
+      "kind": "image",
+      "sha256": "76a74af533c379de64f29a2236ec524a21f7bd2c37d092e7a0c1f7e5ec5e35e0"
+    },
+    {
+      "id": "resource-cca2f7b804325b6bb288d3d3",
+      "title": "Average response times — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/average.c",
+      "kind": "example",
+      "sha256": "ff4aa78d42442c5fa20f020201ef0f3196ef7f2ac5e7afc3b9a508761a14e167"
     },
     {
       "id": "resource-41d22e2cebf3bf96f8e142fc",
@@ -313,7 +521,7 @@
       "topic": "learning-c",
       "path": "content/courses/learning-c/lessons/09-arrays-and-valid-positions.html",
       "kind": "lesson",
-      "sha256": "31b42556d602ea35a97f0cb6c860ff9ca8158074b68ba99a27ad668a10d21ac4"
+      "sha256": "a90a67248a7954e7f5149da623d5e41dd934bd602963687ee4b5b6c5dea94306"
     },
     {
       "id": "resource-9d76038846ce47d42b4625c2",
@@ -321,7 +529,55 @@
       "topic": "learning-c",
       "path": "content/lessons/learning-c/09-arrays-and-valid-positions.md",
       "kind": "lesson",
-      "sha256": "2be9cda13605e4c56ce00e092c6b70ea43378cf379f934cb0224b76c3368b830"
+      "sha256": "cf5f10c9d3c13748584dbfbd6c077127b014f05c4cc899a70e08d9d130e6b5da"
+    },
+    {
+      "id": "resource-cf05ee6bf19f0324261b51ef",
+      "title": "Keep status labels in a table",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/keep-status-labels-in-a-table.html",
+      "kind": "lesson",
+      "sha256": "cd8b7d06106e4ee1884660b7cb3b53dcca44550e7ab4b375365d86221e308560"
+    },
+    {
+      "id": "resource-6acb3830012deb8b56c88784",
+      "title": "Keep status labels in a table — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/keep-status-labels-in-a-table.md",
+      "kind": "lesson",
+      "sha256": "384c71c139eacf154ef2ae49df9daecc13dfd46b041a15bd78ee32d9f942f623"
+    },
+    {
+      "id": "resource-18fc16bf8293b064a01f0a67",
+      "title": "Keep status labels in a table — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/status_table.c",
+      "kind": "example",
+      "sha256": "d1ed7bd6f2fcdb0f67df895ff5bc9333d05cc5f86984131aa6d6687843b37458"
+    },
+    {
+      "id": "resource-da404784be6e416c5dbde9ca",
+      "title": "Sort and find test durations",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/sort-and-find-test-durations.html",
+      "kind": "lesson",
+      "sha256": "2f3f66e6f6a11f3b27fbf475cb1b873ec643a986b1f8a37ecea39de50187b4f7"
+    },
+    {
+      "id": "resource-7d293b13218d5dad3c515029",
+      "title": "Sort and find test durations — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/sort-and-find-test-durations.md",
+      "kind": "lesson",
+      "sha256": "b158a5b981145803d7b5390c6343fe952c78487a8dfbf995eac408e5560ead4c"
+    },
+    {
+      "id": "resource-a1cb521c0d3546a34924ecaf",
+      "title": "Sort and find test durations — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/sort_durations.c",
+      "kind": "example",
+      "sha256": "88558e33695c28e6a25588365bd6c5a5399e0633ce5a45fc68f2bfc8874d3ba9"
     },
     {
       "id": "resource-e8da581e9d46a397d6df545a",
@@ -329,7 +585,7 @@
       "topic": "learning-c",
       "path": "content/courses/learning-c/lessons/12-structures-and-complete-results.html",
       "kind": "lesson",
-      "sha256": "bab1451104e2e2abbbf165f4a0a0fab5d04175896f6c8034d36bfbdde864ef45"
+      "sha256": "377907034a9412f079f061adfa48c7787b9f7516a10756a94e10df5e06833be3"
     },
     {
       "id": "resource-303a097ea9c4275464e59982",
@@ -337,7 +593,7 @@
       "topic": "learning-c",
       "path": "content/lessons/learning-c/12-structures-and-complete-results.md",
       "kind": "lesson",
-      "sha256": "566c133c63da2dcfce4e475f25a6d3bae5dd93e14d5171be6c476968c686b143"
+      "sha256": "82d59b2635294d9e6a54067915dbfc3adfb2a4d0e216f9ba87c55dc2be098c24"
     },
     {
       "id": "resource-5253e101f7161e78041de38b",
@@ -361,7 +617,7 @@
       "topic": "learning-c",
       "path": "content/courses/learning-c/lessons/15-headers-objects-and-linking.html",
       "kind": "lesson",
-      "sha256": "bfed97738a356d38e5a5063d154d341d69a02ee53874e89e2fc1dc5e4cdcb5dd"
+      "sha256": "5925693951af10fad1ed1bda9f7467194f2ad74e5b81ae60862ca6108efa7070"
     },
     {
       "id": "resource-65a5087a25dfd453b434dfe0",
@@ -369,7 +625,679 @@
       "topic": "learning-c",
       "path": "content/lessons/learning-c/15-headers-objects-and-linking.md",
       "kind": "lesson",
-      "sha256": "eba9514e62db66e60d2eababcf3b0a244b939814658b8e5f1db15b35d74b9812"
+      "sha256": "ac3177e1ffb075acd16e0fb944013fee68ec2e46847246ad2d2998402e03df9b"
+    },
+    {
+      "id": "resource-10ac52e200b4ddeeaa2302c3",
+      "title": "Choose a standard-library header",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/choose-a-standard-library-header.html",
+      "kind": "lesson",
+      "sha256": "72bf5498134eaa8abaebc474f663cc40e92651ddda5b47e3dfc229270536879b"
+    },
+    {
+      "id": "resource-c3504e06162d32974d106777",
+      "title": "Choose a standard-library header — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/choose-a-standard-library-header.md",
+      "kind": "lesson",
+      "sha256": "8700400b76eb904658006e5cf58e30bf9998d6516cafad18830ff5512e9e2dd3"
+    },
+    {
+      "id": "resource-9df9036f77869653e0078d42",
+      "title": "Choose a standard-library header — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/library_headers.c",
+      "kind": "example",
+      "sha256": "e20e712134503fba9b8195e1fcc3ef1684fde79479459e5aa5eb552fb06beda7"
+    },
+    {
+      "id": "resource-7782568eb45aa02e1eaaadb7",
+      "title": "Measure magnitudes and distances",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/measure-magnitudes-and-distances.html",
+      "kind": "lesson",
+      "sha256": "27cb87488a0c5d9cb760502060897ea3178edff071219e6bff06d23c08457a4d"
+    },
+    {
+      "id": "resource-f7a7c42b8e9be2415a104e65",
+      "title": "Measure magnitudes and distances — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/measure-magnitudes-and-distances.md",
+      "kind": "lesson",
+      "sha256": "3270dff547ca1cf5609c966e14d048a3ee2c036c3a23aed6f545066a32d097be"
+    },
+    {
+      "id": "resource-b98611ce073b9b0e62cc3480",
+      "title": "Measure magnitudes and distances — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/measure_distance.c",
+      "kind": "example",
+      "sha256": "b9338ffe7c3297f4dcefd6005ccf58325453e442d5b82ff1c34b3e3834251fa1"
+    },
+    {
+      "id": "resource-f2631c85af440a1d714cde62",
+      "title": "Calculate with angles",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/calculate-with-angles.html",
+      "kind": "lesson",
+      "sha256": "d1f81451d682559440c21de62ed84858ef5e59382e8ba565fd85429b093e4e96"
+    },
+    {
+      "id": "resource-320298fdc2a793445b85cffa",
+      "title": "Calculate with angles — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/calculate-with-angles.md",
+      "kind": "lesson",
+      "sha256": "0935a672ee47b587c0f210ac22639dd3929bbbb8452928b3913413756174bd37"
+    },
+    {
+      "id": "resource-225f59c84267372cefa5a4a6",
+      "title": "Calculate with angles — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/measure_angle.c",
+      "kind": "example",
+      "sha256": "5e147e168434cb72b0d215377a5551a077bc1d2b8c96aecc922658b71c11ec97"
+    },
+    {
+      "id": "resource-de8ee66060b7876aa51313d8",
+      "title": "Work with exponents and logarithms",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/work-with-exponents-and-logarithms.html",
+      "kind": "lesson",
+      "sha256": "e159a14f5a68a3d42dc998cd1dc1685bc62b0df6112eced3a1698afa3bc2ba68"
+    },
+    {
+      "id": "resource-11fba9803dc63e789e880b40",
+      "title": "Work with exponents and logarithms — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/work-with-exponents-and-logarithms.md",
+      "kind": "lesson",
+      "sha256": "cd0efe07e0eb843e8385c6ecc56ad92fbdbf6e77ef0697ce08506dc3c0d805d7"
+    },
+    {
+      "id": "resource-a4ba73dfd5b38d5c4b375e6d",
+      "title": "Work with exponents and logarithms — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/scale_readings.c",
+      "kind": "example",
+      "sha256": "1fd6e4f693f9c10681dbe273c46dfa61cfe3f394b69d7c08f5f1deb4854267fe"
+    },
+    {
+      "id": "resource-d1c6a31051688e711496ce75",
+      "title": "Trace a recursive function",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/trace-a-recursive-function.html",
+      "kind": "lesson",
+      "sha256": "0b30c4a18ffd230d981f75e2e9f61275b1755dd42b313548495d8cb9b13fcb8c"
+    },
+    {
+      "id": "resource-5fda50c5aef77e62b22bab83",
+      "title": "Trace a recursive function — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/trace-a-recursive-function.md",
+      "kind": "lesson",
+      "sha256": "7184bb0c73a1916bef821014a74abe875beb0e7ef12ecc94351ad09da1dcd22f"
+    },
+    {
+      "id": "resource-be8e81c599b8420f1eb7bf41",
+      "title": "Trace a recursive function — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/count_checks_recursively.c",
+      "kind": "example",
+      "sha256": "7c3f6e86b0d874f73642de2a6ef53dfbed90f51d3f1d38b752ba6116b5f6ddc9"
+    },
+    {
+      "id": "resource-4e36bcbbe546980b65ccf4e9",
+      "title": "Allocate and release a table",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/allocate-and-release-a-table.html",
+      "kind": "lesson",
+      "sha256": "9085b1a2f71c7455cb7b767fd5007c3b88f90a4eac08ebff3d541d2240bdcc81"
+    },
+    {
+      "id": "resource-c4c8f6a428520156963dac9a",
+      "title": "Allocate and release a table — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/allocate-and-release-a-table.md",
+      "kind": "lesson",
+      "sha256": "58fa7515a5599bcbd7bec80e5973a281e24062a467af33d597075446259f054a"
+    },
+    {
+      "id": "resource-5a31af1d22c1964275b07aae",
+      "title": "Allocate and release a table — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/allocate_table.c",
+      "kind": "example",
+      "sha256": "1c1ff537384005a554c66f6b439986d4de9f4687c280e160dbeb3808cb6c5ce9"
+    },
+    {
+      "id": "resource-0b4431158f3e5980e10d62ca",
+      "title": "Grow a table with realloc",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/grow-a-table-with-realloc.html",
+      "kind": "lesson",
+      "sha256": "185e751d584c092f296a1de6c1dd491f8b9e32c8f074e58e81edcb2e38b4e66c"
+    },
+    {
+      "id": "resource-2a3bc15e34037b95d2896954",
+      "title": "Grow a table with realloc — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/grow-a-table-with-realloc.md",
+      "kind": "lesson",
+      "sha256": "a3207b38fbc0d0b2752c27fe8b0a362c5ce393407dc64ce36250ec58289d10be"
+    },
+    {
+      "id": "resource-1dc2908f04c3f0b3aa18d24a",
+      "title": "Grow a table with realloc — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/grow_table.c",
+      "kind": "example",
+      "sha256": "9a45821a4922464aaf9fcc3dfe469d3b51fe9e687159f4968045d68c15607f21"
+    },
+    {
+      "id": "resource-35c1f36091e6bfae271d5472",
+      "title": "Write and read a text file",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/write-and-read-a-text-file.html",
+      "kind": "lesson",
+      "sha256": "a5a677d059ca5d7c650bd0a4477c54876a8167849cbc8a62b51d707dc865a4d0"
+    },
+    {
+      "id": "resource-2fbe05e2f9c8ddf729c5503e",
+      "title": "Write and read a text file — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/write-and-read-a-text-file.md",
+      "kind": "lesson",
+      "sha256": "f5316a7c961d165d8a5c9e387bde8e55768690ad468eb771cbc17ef87fbe2624"
+    },
+    {
+      "id": "resource-a49bdc62a61c47749e508a4b",
+      "title": "Write and read a text file — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/write_report.c",
+      "kind": "example",
+      "sha256": "e0363c0d71729a3196d2f23b0d85ace70e35ebbf3d2e049845d242d9ab49593c"
+    },
+    {
+      "id": "resource-5c0de19f9884fc56328f2f95",
+      "title": "Read formatted fields from a file",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/read-formatted-fields-from-a-file.html",
+      "kind": "lesson",
+      "sha256": "4669d6a04f6779b200fe7e6e46c5f3e66150d8154b82cbada9d92845b945cbe5"
+    },
+    {
+      "id": "resource-3907e9e5ae78343c8f9c90fb",
+      "title": "Read formatted fields from a file — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/read-formatted-fields-from-a-file.md",
+      "kind": "lesson",
+      "sha256": "77e9a81ce76f234fae2e52a086de540bbd5ff23cbcb5bf0955d381ff58ef86a3"
+    },
+    {
+      "id": "resource-52cad1ece5371d160661c9ee",
+      "title": "Read formatted fields from a file — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/scan_report.c",
+      "kind": "example",
+      "sha256": "00a208308d42ff74284f752544d4b2ddebf684688e2b8f769c8fad13907809e2"
+    },
+    {
+      "id": "resource-94e68984f17b96da55c80e62",
+      "title": "Read a fixed record at an offset",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/read-a-fixed-record-at-an-offset.html",
+      "kind": "lesson",
+      "sha256": "3e8916d534db683190f8eae67ef2c4babc2b04cb8e017b318b952d78ee6ee313"
+    },
+    {
+      "id": "resource-f23e872e7215e3aea9bebfb4",
+      "title": "Read a fixed record at an offset — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/read-a-fixed-record-at-an-offset.md",
+      "kind": "lesson",
+      "sha256": "c3fd21999e342cecb12233949fa6c553a7498109dd5b4037a6b6b254611f7da3"
+    },
+    {
+      "id": "resource-eceb2c6d4a0d887ea099e107",
+      "title": "Build a C program with Make",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/build-a-c-program-with-make.html",
+      "kind": "lesson",
+      "sha256": "a14092cb262acfd8676d472351f479fc974e5d2dcac38d8ee3f6cdb1481d24fb"
+    },
+    {
+      "id": "resource-48371c7258e2fe5c6b7d0c41",
+      "title": "Build a C program with Make — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/build-a-c-program-with-make.md",
+      "kind": "lesson",
+      "sha256": "c877f1c99e7a2245732ca00c50ba274adfde2843b512b8f6ee318f51f478f876"
+    },
+    {
+      "id": "resource-4f1a372cff8dfac24a6bed82",
+      "title": "Load a shared C library — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/report_build/main.c",
+      "kind": "example",
+      "sha256": "a7388bc66e1036bef51054faae2a0dd154d66b10f215f5683dfaed14c70ec20a"
+    },
+    {
+      "id": "resource-f8cf65122b24b5f861adb876",
+      "title": "Configure a C project with CMake",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/configure-a-c-project-with-cmake.html",
+      "kind": "lesson",
+      "sha256": "8b4bdbc0ae4a082c1f0078f889b7b5d3f748febec2e1f474508b37621a2e5af3"
+    },
+    {
+      "id": "resource-5b880bd2ca95778dc84c62b1",
+      "title": "Configure a C project with CMake — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/configure-a-c-project-with-cmake.md",
+      "kind": "lesson",
+      "sha256": "abea9d1dafb0480aeb7ddce524c128999916184b9082be8f8e97caa17f0c0511"
+    },
+    {
+      "id": "resource-8a5585d00149d818127ae4cb",
+      "title": "Link to a static C library",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/link-to-a-static-c-library.html",
+      "kind": "lesson",
+      "sha256": "720896e6a281949c7822cf9779b5ba9f62c9efa6128f4ccd47e86eab71b0cec3"
+    },
+    {
+      "id": "resource-ad329b87b2c3e94cd85f87de",
+      "title": "Link to a static C library — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/link-to-a-static-c-library.md",
+      "kind": "lesson",
+      "sha256": "80d7f83372b12db32d842314d3da51e85f72177551bd2c612cf671e83fc51d6f"
+    },
+    {
+      "id": "resource-2e89ba6cfa23d1ac12c9b77c",
+      "title": "Load a shared C library",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/load-a-shared-c-library.html",
+      "kind": "lesson",
+      "sha256": "8752ec30e4b5776a35916ef9a2854f8b43e1fad14c4e077bd5ce70c743458c98"
+    },
+    {
+      "id": "resource-94002539ce74ccfd45b5d4fc",
+      "title": "Load a shared C library — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/load-a-shared-c-library.md",
+      "kind": "lesson",
+      "sha256": "d756e461dffed953d62896c29b29d836f4d3f6115341b39fcb555ecdc822fe39"
+    },
+    {
+      "id": "resource-03911ad154c7ab7a2f7cc614",
+      "title": "Give a type a name with typedef",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/give-a-type-a-name-with-typedef.html",
+      "kind": "lesson",
+      "sha256": "ffca6f241288233f2e4c3d318b6d7356db52657e0b849be55f3eb05a0c393e45"
+    },
+    {
+      "id": "resource-d41d9bd0f861a2f9ca11487c",
+      "title": "Give a type a name with typedef — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/give-a-type-a-name-with-typedef.md",
+      "kind": "lesson",
+      "sha256": "e9b8694c4954d9bc7f2ae965a1a61414c60e5e13f6225d26667a339439287973"
+    },
+    {
+      "id": "resource-521e407f1e5bf9fa048a4b2d",
+      "title": "Give a type a name with typedef — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/report_types.c",
+      "kind": "example",
+      "sha256": "4764b09913860bb7af36b3d22ff8b8b62c8577dab0fa54774942c8edc85d6a17"
+    },
+    {
+      "id": "resource-f47da875e8fd3ef356ac2d60",
+      "title": "Name states with an enum",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/name-states-with-an-enum.html",
+      "kind": "lesson",
+      "sha256": "27e34fbf599be2e0ced69ede833312ffcd57f66bae084acf34837d2695d74a8f"
+    },
+    {
+      "id": "resource-8812a69da1e9dc6c9f46ac80",
+      "title": "Name states with an enum — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/name-states-with-an-enum.md",
+      "kind": "lesson",
+      "sha256": "4572c3b19969214d968bf3bffbbdf3e5f5a5bb4d4fd8f2e9cdd62576483af709"
+    },
+    {
+      "id": "resource-a0ccbb7e5e47c1bef24c113f",
+      "title": "Name states with an enum — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/run_state.c",
+      "kind": "example",
+      "sha256": "2743f60013381d33de59ea6560fe71cd285491925a2b112e612d7ac059e128d5"
+    },
+    {
+      "id": "resource-db529c811d19d85c9d19b2af",
+      "title": "Group fields in a structure",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/group-fields-in-a-structure.html",
+      "kind": "lesson",
+      "sha256": "8a2d0cb518a254413b46f451875ce2076e50db30aa11e6620825799cb2fa4399"
+    },
+    {
+      "id": "resource-866ce773f1d3a9af2ac8ff02",
+      "title": "Group fields in a structure — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/group-fields-in-a-structure.md",
+      "kind": "lesson",
+      "sha256": "259f01081bd1449ff215902779f063d7b3397cd4f0c36905dd82323dad9fe1ae"
+    },
+    {
+      "id": "resource-bc59fb5976284aeb642e464f",
+      "title": "Group fields in a structure — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/run_record.c",
+      "kind": "example",
+      "sha256": "07d28e7c451b6bee1cb201600cac3c03110816cec8d155896ad19acedbf69075"
+    },
+    {
+      "id": "resource-26136f89e1d71be01074f54b",
+      "title": "Choose a union member with a tag",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/choose-a-union-member-with-a-tag.html",
+      "kind": "lesson",
+      "sha256": "53d574b6587179587823798008f8ab17b0a71049a0d181bddcfa1cb6c9f0ac25"
+    },
+    {
+      "id": "resource-4879093806b7e8099b8f8875",
+      "title": "Choose a union member with a tag — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/choose-a-union-member-with-a-tag.md",
+      "kind": "lesson",
+      "sha256": "c4e8d85342870e9d0edf483f7840188e7216425b6ca05b736a23cdc7364aa384"
+    },
+    {
+      "id": "resource-89fee6654a014aeea722d397",
+      "title": "Choose a union member with a tag — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/measurement_value.c",
+      "kind": "example",
+      "sha256": "f349d6a32acb03a632f917bbaa80c4eef2adfaee161263efb3c89f07037298bc"
+    },
+    {
+      "id": "resource-b4d9d9ec1a424a070f06f81e",
+      "title": "Read and change bitfields",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/read-and-change-bitfields.html",
+      "kind": "lesson",
+      "sha256": "7b50f7352d6ed8ca1280bca17d0ef32a3966d10584b403f0688030afa61e8946"
+    },
+    {
+      "id": "resource-debdedf7e4bdfbeab210dc1b",
+      "title": "Read and change bitfields — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/read-and-change-bitfields.md",
+      "kind": "lesson",
+      "sha256": "92c6ed8942a36cf72b364e38e30d1872d86f2166b63e7b64ae58e1957428f8d9"
+    },
+    {
+      "id": "resource-d6fd069a4209f8f2c4d2ab8d",
+      "title": "Read and change bitfields — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/run_bitfields.c",
+      "kind": "example",
+      "sha256": "a9d0ba5c2711e374f476529b3fc0febba040830b76e0745500357e81fba37eea"
+    },
+    {
+      "id": "resource-69a9571f3fe2775b56f57c4e",
+      "title": "Link records into a list",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/link-records-into-a-list.html",
+      "kind": "lesson",
+      "sha256": "4115b649f3e2237d601c0ad9a786991cc1c85fa527029df87ba7b309d728f294"
+    },
+    {
+      "id": "resource-0eaabdb9479aec68c8dede49",
+      "title": "Link records into a list — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/link-records-into-a-list.md",
+      "kind": "lesson",
+      "sha256": "9e5bc0c4e65985d8ca747fdf6ca81ae2de53bd450cedc15f5487c9338851c645"
+    },
+    {
+      "id": "resource-0bdba55cc3e8df22314c16a7",
+      "title": "Write your first GTK4 window",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/open-a-first-gtk4-window.html",
+      "kind": "lesson",
+      "sha256": "e4215c9d7ea5ce08c6d558b844a4d5038ec3fd5db98e02e74c3e1be6a2f6651b"
+    },
+    {
+      "id": "resource-07fe52518aa4a706132be830",
+      "title": "Write your first GTK4 window — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/open-a-first-gtk4-window.md",
+      "kind": "lesson",
+      "sha256": "0076f65e5202369256fcbd645f16876f9707f9434608fd3749e1b139c071672d"
+    },
+    {
+      "id": "resource-216e14a2d6b9bc114198bb95",
+      "title": "Write your first GTK4 window — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/first_window.c",
+      "kind": "example",
+      "sha256": "70020a947c4a4618ef921616f6a84ece96db04f8d747a46e2d9d4f942b8988e6"
+    },
+    {
+      "id": "resource-c001524dc590684870cb0660",
+      "title": "Change a report when a button is clicked",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/complete-a-check-with-a-gtk4-button.html",
+      "kind": "lesson",
+      "sha256": "4f71955a5e8c979d6cd4dd3a07c47d0000dff29c35f3909e8f92447825b6e53a"
+    },
+    {
+      "id": "resource-1033a40334c7500b1779ceda",
+      "title": "Change a report when a button is clicked — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/complete-a-check-with-a-gtk4-button.md",
+      "kind": "lesson",
+      "sha256": "d8d900618c1c9c00264f433f7e74eb1f5c1fe52a2384f4b966b218a4f6f9ac91"
+    },
+    {
+      "id": "resource-5117374e2a0c97e996e0f534",
+      "title": "Change a report when a button is clicked — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/report_button.c",
+      "kind": "example",
+      "sha256": "3e8bf33c46ee4491b5c5f41030979601202481004941b946b3e550c58808fa7c"
+    },
+    {
+      "id": "resource-2e6f30c04ec0fc61f0ed847d",
+      "title": "Lay out a window and add a Help menu",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/add-a-gtk4-help-menu.html",
+      "kind": "lesson",
+      "sha256": "b942c793d75e456402011c409db109e24c13b9dcb9478d872200df2d0b62dedc"
+    },
+    {
+      "id": "resource-242254ead9e7c9cff6cc9ac4",
+      "title": "Lay out a window and add a Help menu — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/add-a-gtk4-help-menu.md",
+      "kind": "lesson",
+      "sha256": "ec5638519d577f6637a7fb3721eeb875216cd3795409ba35c05ed607304239ef"
+    },
+    {
+      "id": "resource-c0e21891c533a559ac4fc8b0",
+      "title": "Lay out a window and add a Help menu — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/report_help.c",
+      "kind": "example",
+      "sha256": "8420bbaeb7b29b72ffde44d449ae40d712af7f41403d8d4872d0dd87169431ea"
+    },
+    {
+      "id": "resource-752f95c223c1c188ffb81d20",
+      "title": "Read a check count from SQLite in C",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/read-a-check-count-with-sqlite.html",
+      "kind": "lesson",
+      "sha256": "a3bad2033fb47bacf67f8ae09a04b28594b260d164417013a0e2b9b516cf8a91"
+    },
+    {
+      "id": "resource-817fb89ede2aae22dd3dfa03",
+      "title": "Read a check count from SQLite in C — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/read-a-check-count-with-sqlite.md",
+      "kind": "lesson",
+      "sha256": "acd2aee97b96a26a300efbea554090e57fd49000684ab3a88f5b7761b99f084a"
+    },
+    {
+      "id": "resource-12b0f207800738e673446a97",
+      "title": "Read a check count from SQLite in C — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/sqlite_report.c",
+      "kind": "example",
+      "sha256": "1a42dbabf46fc6eb435319f70b1336ff2f6374431a81f54f0087a7ef8b208fd9"
+    },
+    {
+      "id": "resource-4f2ed8018ba7f48c5da151ed",
+      "title": "Build a complete command-line check report",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/build-a-command-line-check-report.html",
+      "kind": "lesson",
+      "sha256": "fa69e907b4ced7e6e8a39374e376a3e97aa0492560f306d1dd8e478935f03733"
+    },
+    {
+      "id": "resource-cb572a237c9215f9fd18d9d4",
+      "title": "Build a complete command-line check report — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/build-a-command-line-check-report.md",
+      "kind": "lesson",
+      "sha256": "c4e15dd70698f89b59e5f708501b1a781996829dc1dc3d8ac9aca8a89dd77c43"
+    },
+    {
+      "id": "resource-cb153ec8e77fd50bd235d854",
+      "title": "Build a complete command-line check report — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/check_report_cli.c",
+      "kind": "example",
+      "sha256": "6b4ed287ed0920812c3c4ad58dd9d487405c9caa03052791a1aa430be3bbd933"
+    },
+    {
+      "id": "resource-e19eef176e728ddd0e5ed834",
+      "title": "Practice check results",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/check-results.txt",
+      "kind": "example",
+      "sha256": "9aa2873c05a34f2c0243682a99fcb4bc73fd50a46146f415b9fb1dfff152d9fc"
+    },
+    {
+      "id": "resource-649febdfb2444fd11c87ecb6",
+      "title": "Trace the GtkApplication activation and event loop in one illustration.",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/gtk4-application-flow.png",
+      "kind": "image",
+      "sha256": "34cfb2e21d45fc88e7e812bfea5534263d61cbf31c639ffd22afe7cba7c3636d"
+    },
+    {
+      "id": "resource-eedab844d02325f2be5db22d",
+      "title": "Show the expected static report window with accurate sample text.",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/gtk4-first-report-window.png",
+      "kind": "image",
+      "sha256": "6bc4f20b6416f91b1d842047d4b5acac4ed9b68dc50c4863adaf2bccfb09b002"
+    },
+    {
+      "id": "resource-9097a98d3b2e3d7770d3b07c",
+      "title": "Compare the report window before and after a click.",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/gtk4-report-button-states.png",
+      "kind": "image",
+      "sha256": "385f95c2500cf14a9c8a5f6836b5ba6027dfc83a9bc84930071209ba519b58e0"
+    },
+    {
+      "id": "resource-f83b7c892338b4e9624dbb4f",
+      "title": "Show the Help menu and expected modal dialog in two labelled screens.",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/gtk4-report-help-dialog.png",
+      "kind": "image",
+      "sha256": "a3253978f90b1fdb238193c2f68d265cbff699270f16591c671fa5ab685ab5e9"
+    },
+    {
+      "id": "resource-62bc339214d1f20c59f88312",
+      "title": "Show example rows and the count returned to C.",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/sqlite-check-count-flow.png",
+      "kind": "image",
+      "sha256": "0e041d80ed336a3470bf639887e12252d221db3bf51bff0124686a22151062ee"
+    },
+    {
+      "id": "resource-b838d679a03f68d82445ee36",
+      "title": "Show the exact example terminal invocation and the three expected result lines.",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/check-report-cli-result.png",
+      "kind": "image",
+      "sha256": "fd2d2e9fcead225fa647521c6553ba91ce0f5cf7119cd44b3a58c5cd3a1f63cb"
+    },
+    {
+      "id": "resource-0dd761d9758e189991758c9a",
+      "title": "Approved Umicom wordmark",
+      "topic": "c",
+      "path": "content/assets/branding/umicom-wordmark-on-dark.svg",
+      "kind": "image",
+      "sha256": "19d6317def5e6fdd8ba59bdf9e8a17c2e1a155621bc94ae97a98bde9ec2bd68e"
+    },
+    {
+      "id": "resource-dedccc2a3ad2303067bc72bc",
+      "title": "Link records into a list — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/check_list.c",
+      "kind": "example",
+      "sha256": "074f5963282acca6cf585a60597224eaf1294a99d58e0707ce7df6d436bc2fe6"
+    },
+    {
+      "id": "resource-14831e08d68b67974ac1af9c",
+      "title": "Report declaration",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/report_build/report.h",
+      "kind": "example",
+      "sha256": "44f16e466dc36571ff3adccb0ec3c8a5b032273f9ee8cd8d243cdd6acee3e497"
+    },
+    {
+      "id": "resource-65737e1ee4d9c86f81cb1246",
+      "title": "Report implementation",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/report_build/report.c",
+      "kind": "example",
+      "sha256": "d8a7c34b4dcac12b91067834997db7145a1526230d5146315f3d03b76e032638"
+    },
+    {
+      "id": "resource-9a956603a963d89a7be90b14",
+      "title": "Report GNU Makefile",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/report_build/Makefile",
+      "kind": "example",
+      "sha256": "f4cf66e451e7bef2207ce98cb6f5acdfed6cf3e0d6b6ea924aa548f149026b4a"
+    },
+    {
+      "id": "resource-0f170dccd440c5d3f752a62b",
+      "title": "Report CMake project",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/report_build/CMakeLists.txt",
+      "kind": "example",
+      "sha256": "c5ffca840d488cd9149e6d79d0dcbafb925436d2f9f3243e6bbf99aa716f9757"
+    },
+    {
+      "id": "resource-b96de98f860c6b855fc70bc5",
+      "title": "Read a fixed record at an offset — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/read_record.c",
+      "kind": "example",
+      "sha256": "4872a2d80e69a8cf9efd350bae955081015a1ad771d5d4ef87b26d94cfcfff8f"
     },
     {
       "id": "resource-797f90452fa4b7f17ad2203a",
@@ -377,7 +1305,7 @@
       "topic": "learning-c",
       "path": "content/courses/learning-c/lessons/11-bounded-spans-and-rejection.html",
       "kind": "lesson",
-      "sha256": "d7ff2973e37052607f3aa3a4aa3efc030c2f9e6d4b43b501413303549302c3ad"
+      "sha256": "296fb123215ef7cf4e6b81eed62818d97bb1be134a40232c838e788d025b92ca"
     },
     {
       "id": "resource-f24ce36dcbe566e8cf60c7ee",
@@ -385,7 +1313,7 @@
       "topic": "learning-c",
       "path": "content/lessons/learning-c/11-bounded-spans-and-rejection.md",
       "kind": "lesson",
-      "sha256": "4a6cb697324edc29f651c514c175b0c9db8b2b25e53ae692ec677c8832b62b6b"
+      "sha256": "b68e9022c2d87403da1506aca16565a4b9ba0b72019cc52ee6a099884253e8bf"
     },
     {
       "id": "resource-53dedb7f0133a9663785d8a9",
@@ -713,7 +1641,7 @@
       "topic": "learning-c",
       "path": "content/courses/learning-c/lessons/33-review-a-complete-native-consumer.html",
       "kind": "lesson",
-      "sha256": "2b60999b94d98756021203bae166897bdeb69ef0f9ba6542ce199b39db99e54a"
+      "sha256": "29f7e68f68c21b052a01f8d56a5e25e5168214f3c479c9195cde30421c997529"
     },
     {
       "id": "resource-8979fe4c1898176acc979074",
@@ -721,7 +1649,7 @@
       "topic": "learning-c",
       "path": "content/lessons/learning-c/33-review-a-complete-native-consumer.md",
       "kind": "lesson",
-      "sha256": "88a5f52a9876b7af82d1a68e41e260a47e311cd89b97dd7ac4f12f3de1deda92"
+      "sha256": "761855143883ac30b7258f9b11ce91bf843b218f50a91dbc3bd13e12eb98ec19"
     },
     {
       "id": "resource-407c0ca4116ab88e63ec4ab7",
@@ -778,6 +1706,342 @@
       "path": "content/courses/learning-c/course.css",
       "kind": "example",
       "sha256": "4036899fa4840fac224b2aa9b3638f1df3867e3250910091a9a51dadbdfe5b70"
+    },
+    {
+      "id": "resource-649e99ac235b1aad33bb4b94",
+      "title": "Check a report number and label before using them",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/check-the-number-and-label.html",
+      "kind": "lesson",
+      "sha256": "38c16530e3c47d13c7d3b5aeffe966af585a98f3acb81149158a519d434993d6"
+    },
+    {
+      "id": "resource-2895cd2686113dffe50d8d63",
+      "title": "Check a report number and label before using them — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/check-the-number-and-label.md",
+      "kind": "lesson",
+      "sha256": "835fd74b2b2eca012e2e026a0d37e76f567846dad0c3d009e4501b2685adf712"
+    },
+    {
+      "id": "resource-464a03449e5385977baf1726",
+      "title": "Check a report number and label before using them — illustration",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/check-index-and-label.png",
+      "kind": "image",
+      "sha256": "254163e3ff56a2fd233d34a4ca6517d4410fe064e91305b4a7ea7ade25ba97bf"
+    },
+    {
+      "id": "resource-cbdef6d627d05fe95cfe63cb",
+      "title": "Open a file and show its lines in ed",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/open-and-list-a-file-in-ed.html",
+      "kind": "lesson",
+      "sha256": "e56af9a20687fdfb380c3173bae265de85bb65caa2dd9b0dc83f80fc21dd19ad"
+    },
+    {
+      "id": "resource-deba7e2d67b475f6a0ae792b",
+      "title": "Open a file and show its lines in ed — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/open-and-list-a-file-in-ed.md",
+      "kind": "lesson",
+      "sha256": "eb287cbc2c118a9d0411d2071563eb976e3a7b734294f7c6ae0ac74c2dc6ab14"
+    },
+    {
+      "id": "resource-dea078bb16bad44a26ea4b75",
+      "title": "Open a file and show its lines in ed — illustration",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/ed-list-report.png",
+      "kind": "image",
+      "sha256": "9eda59f2d123c1253310dc8c111f4f97db1eed7ba1ed05e0891d9891518b949f"
+    },
+    {
+      "id": "resource-5814ff430bc0a2fc2d0b9ccc",
+      "title": "Edit and save the report notes",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/change-and-save-a-file-in-ed.html",
+      "kind": "lesson",
+      "sha256": "22371a37ff8eb3e11e607be8bbb33b8877f8067d67dce679973b43df130a7e6d"
+    },
+    {
+      "id": "resource-8d06f7bcbcb2e4876dec8340",
+      "title": "Edit and save the report notes — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/change-and-save-a-file-in-ed.md",
+      "kind": "lesson",
+      "sha256": "24279ed52353dab04561c2135073ac24713b7bb3d7c6f013bcff9e7c3f192db1"
+    },
+    {
+      "id": "resource-1bc5d8d72a61cca652626f05",
+      "title": "Edit and save the report notes — illustration",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/ed-change-report.png",
+      "kind": "image",
+      "sha256": "61a77a6f4cf3bff41e53943b4126b84ce873e48a6b982db848e766b11ed9c944"
+    },
+    {
+      "id": "resource-35a4616da56bc3c6ce78f029",
+      "title": "Move, copy and find lines in ed",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/move-copy-and-find-lines-in-ed.html",
+      "kind": "lesson",
+      "sha256": "17c7ac08f5d8eb52ef7a30296d130e045865cbe3fc63cf5e8915bfde916a26fe"
+    },
+    {
+      "id": "resource-6a658004a36812086b83fc7c",
+      "title": "Move, copy and find lines in ed — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/move-copy-and-find-lines-in-ed.md",
+      "kind": "lesson",
+      "sha256": "15a52ddc5e83c5e6fa405bc87fc8a70c536c246fd660e5666abd5d6b98cc3898"
+    },
+    {
+      "id": "resource-b296b0e6bdd8580b50654137",
+      "title": "Move, copy and find lines in ed — illustration",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/ed-search-report.png",
+      "kind": "image",
+      "sha256": "34eca0ad72d17437c14fbc16403f3984f9cfbae10c205c8862ea91a1e87c7d7a"
+    },
+    {
+      "id": "resource-8f6ba1208b36972a4d638bb9",
+      "title": "Check a report number and label before using them — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/read_saved_check.c",
+      "kind": "example",
+      "sha256": "4e9d75190282f84f52e5cfe605626e34c70454ebfff10cdab66413c567834af3"
+    },
+    {
+      "id": "resource-7b502ba0a53743858be16040",
+      "title": "Sample report notes",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/report-notes.txt",
+      "kind": "example",
+      "sha256": "7a5f26a9a0eb851de0a06f611eef30fbb4dcdca27370f6087f975526e868c74d"
+    },
+    {
+      "id": "resource-bfffc4c358764f9204472fdf",
+      "title": "Read a local HTTP reply with libcurl — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/read-a-local-http-response-with-libcurl.md",
+      "kind": "lesson",
+      "sha256": "8b3490eeb59b01fdd19d13e7cd3695060b3e396061dc0955092889b2d152ad18"
+    },
+    {
+      "id": "resource-c4888101101c9d9237691a97",
+      "title": "Read a local HTTP reply with libcurl",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/read-a-local-http-response-with-libcurl.html",
+      "kind": "lesson",
+      "sha256": "6428da720a5caaf3c9d79a5de044418ff131d5612c38b68b5ec77c15139bdd57"
+    },
+    {
+      "id": "resource-acf9681ca3cd70d80bea83d9",
+      "title": "Read a local HTTP reply with libcurl — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/read_local_health.c",
+      "kind": "example",
+      "sha256": "140af183b088429a95048e1137cae5c0a81faeaa21edf893b9b0dde4e9ed67ed"
+    },
+    {
+      "id": "resource-e8154367da42ca2655b88b87",
+      "title": "Read a local HTTP reply with libcurl — illustration",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/libcurl-local-health.png",
+      "kind": "image",
+      "sha256": "aae8ece4ceb70ed6d5409e17078703e04284a7451176e98f8dae09f7febcae51"
+    },
+    {
+      "id": "resource-33bd92e2d9d22c4e5b6593a1",
+      "title": "Draw a check progress bar with SDL2 — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/draw-check-progress-with-sdl2.md",
+      "kind": "lesson",
+      "sha256": "bcb35889d25165b87b75dd908a9ca4a9dae0ed197aa5227c1ad4ac5fbabf760e"
+    },
+    {
+      "id": "resource-1b3b61ccb928ef283f3e6ccd",
+      "title": "Draw a check progress bar with SDL2",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/draw-check-progress-with-sdl2.html",
+      "kind": "lesson",
+      "sha256": "ce87f04c03764f1f37b897f5eb9e32d3f3091d82dc4eaa75701706d2e642cca8"
+    },
+    {
+      "id": "resource-5441582c35ec79d8da86c702",
+      "title": "Draw a check progress bar with SDL2 — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/draw_check_progress.c",
+      "kind": "example",
+      "sha256": "5a155f2b1a1b258adb65b92d089257b8c55a9b63a260493a888f3b98b14d5ce4"
+    },
+    {
+      "id": "resource-1767c41794da300e61bcdfcb",
+      "title": "Draw a check progress bar with SDL2 — illustration",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/sdl-release-progress.png",
+      "kind": "image",
+      "sha256": "486077709b9d880909fb3ba00b00196840ea17bbeb7a1a5c5b083ee8b0d6e324"
+    },
+    {
+      "id": "resource-0c1dd02f98c24d1b4ccce275",
+      "title": "Update a terminal checklist with ncurses — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/update-a-report-with-ncurses.md",
+      "kind": "lesson",
+      "sha256": "65917e1600c3ec3b7e510fc37be237c8f9cb72e58efc92223d9e47636ec82bde"
+    },
+    {
+      "id": "resource-e25496302a66e17e0cbb96df",
+      "title": "Update a terminal checklist with ncurses",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/update-a-report-with-ncurses.html",
+      "kind": "lesson",
+      "sha256": "5fc175995584f3d1e4b2bef27e6261856ed0a5f921e355897090612b27252096"
+    },
+    {
+      "id": "resource-7c78a3edcaa5b6eb4bdcee21",
+      "title": "Update a terminal checklist with ncurses — C source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/course-outline/update_checks_in_terminal.c",
+      "kind": "example",
+      "sha256": "26b35e68e27b306655c20ac74a668cbeb3ed1054178e60a08272a13c68ea50b4"
+    },
+    {
+      "id": "resource-4d34bd232dc3f6f94521e406",
+      "title": "Update a terminal checklist with ncurses — illustration",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/ncurses-release-checks.png",
+      "kind": "image",
+      "sha256": "138094d3376202819852c8b41954873c86a3208f75173aaad7c9a3cb393c15f3"
+    },
+    {
+      "id": "resource-fbe299eeb069908c9b58a178",
+      "title": "Type and save a C file in your editor — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/type-and-save-your-first-check.md",
+      "kind": "lesson",
+      "sha256": "ab237b9b967658a8517c5192a3d818b5b2f4cdfb4fd9d4d21039258de8de2885"
+    },
+    {
+      "id": "resource-0e82550d8d9518d5c38cd7e0",
+      "title": "Type and save a C file in your editor",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/type-and-save-your-first-check.html",
+      "kind": "lesson",
+      "sha256": "b32bf16e8ab9e24d70e087e532354a241e240941b1311bc67c90a093704d2ba8"
+    },
+    {
+      "id": "resource-c1a737273cdecf3b2aa8c4a0",
+      "title": "Type and save a C file in your editor — mock-up",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/text-editor-first-check-mockup.png",
+      "kind": "image",
+      "sha256": "24ea6b419dfc6f51f6a13f30d4cd7f3a8c8aa46cdfbf99eb2c32a1884541c13d"
+    },
+    {
+      "id": "resource-8842c78f00697b3474023257",
+      "title": "Build, run and test your first C check — written lesson",
+      "topic": "c",
+      "path": "content/lessons/learning-c/build-run-and-test-your-first-check.md",
+      "kind": "lesson",
+      "sha256": "732ac54b60d523a435dca0de188bafa96a3a097ad5a0013c1b9aaa511daee661"
+    },
+    {
+      "id": "resource-c0c2c09e69f355892ee9a03e",
+      "title": "Build, run and test your first C check",
+      "topic": "c",
+      "path": "content/courses/learning-c/lessons/build-run-and-test-your-first-check.html",
+      "kind": "lesson",
+      "sha256": "5ba3d4af1b63572d0359e50949335d158d0bf385b0f8d8b64535df4a77fe6fc7"
+    },
+    {
+      "id": "resource-d12fd51f7cd12f3d0bd0a816",
+      "title": "Build, run and test your first C check — mock-up",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/first-check-terminal-mockup.png",
+      "kind": "image",
+      "sha256": "3e37c4e6b91261d012d3b62019e9be529aa4d813d22635743b454298595dfb4e"
+    },
+    {
+      "id": "resource-6cab05e174cf6df270dd3d44",
+      "title": "First C check walkthrough",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/first-check-workflow.png",
+      "kind": "image",
+      "sha256": "fd2dcf9df29afcaca9fec83de0108b369da54f4869337bbdb0ce4d56847b637b"
+    },
+    {
+      "id": "resource-58398b4ff66ade75be7c5a0f",
+      "title": "First C check walkthrough",
+      "topic": "c",
+      "path": "content/assets/illustrations/learning-c/studio-first-check-mockup.png",
+      "kind": "image",
+      "sha256": "ef97a59848b14cece5a0dd6bd57b82739bd1989e85f3efa228ff048414a6294c"
+    },
+    {
+      "id": "resource-a6d3dc4507b0cc155b7884c5",
+      "title": "First check source",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/first-editor-check/first_check.c",
+      "kind": "example",
+      "sha256": "a6f13c02bf50fc1bdf742fd5e3668dd8967c5fe1498e63f2e6f9eda7836f52b9"
+    },
+    {
+      "id": "resource-74e6cae5321edd4e84a73877",
+      "title": "First check CMake file",
+      "topic": "c",
+      "path": "labs/native/first-c-programs/first-editor-check/CMakeLists.txt",
+      "kind": "example",
+      "sha256": "dc5d4aa8c127a3f64a6f6d6ddd6836d583d17c7188e79aeb989d5df873f06cd1"
+    },
+    {
+      "id": "resource-7891e42afde52d92fd2c86d5",
+      "path": "content/lessons/learning-c/test-static-and-shared-c-libraries.md",
+      "title": "Test static and shared C libraries — written lesson",
+      "kind": "lesson",
+      "topic": "learning-c",
+      "sha256": "ba5b1d9990b876b2c8a78505945060cbcf47fe2a998e4ea7770f2bced5a909e0"
+    },
+    {
+      "id": "resource-11f800eb5e844c2a66e90962",
+      "path": "content/courses/learning-c/lessons/test-static-and-shared-c-libraries.html",
+      "title": "Test static and shared C libraries",
+      "kind": "lesson",
+      "topic": "learning-c",
+      "sha256": "41d5ef07bf020ed4d3d26e26a6644f5b83923f4fadfa9a6edc3dd1a26507b14e"
+    },
+    {
+      "id": "resource-89f43e19896b9372bdbf9264",
+      "path": "content/labs/native/message-size-library/message_size.h",
+      "title": "message_size.h",
+      "kind": "example",
+      "topic": "learning-c",
+      "sha256": "d51e8eeee272107fe746488d9e1061f24731667596074ef0f5406ffdfb53ce8f"
+    },
+    {
+      "id": "resource-35efddde9d29a30b1ec4256a",
+      "path": "content/labs/native/message-size-library/message_size.c",
+      "title": "message_size.c",
+      "kind": "example",
+      "topic": "learning-c",
+      "sha256": "8dd0923c45676da43a7aff66a95961ea92edb198693ec7457e230031556a8322"
+    },
+    {
+      "id": "resource-8ec32c442862b8394b11121a",
+      "path": "content/labs/native/message-size-library/test_message_size.c",
+      "title": "test_message_size.c",
+      "kind": "example",
+      "topic": "learning-c",
+      "sha256": "e9c62994d7e8c87638694e639ea8a3d01d3877babe189fed81b78440f6c76120"
+    },
+    {
+      "id": "resource-ca56e64c596ce1ca1a2f0f27",
+      "path": "content/labs/native/message-size-library/CMakeLists.txt",
+      "title": "CMakeLists.txt",
+      "kind": "example",
+      "topic": "learning-c",
+      "sha256": "41150056707dfd79aa6c91191b155c5364f469e0e413f48e51b892e2b5db20ed"
     }
   ]
 }

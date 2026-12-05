@@ -1,0 +1,59 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/167-switch-between-cortex-m3-tasks.html
+
+PURPOSE:
+Follow two independent Cortex-M3 stacks through yields, exits and a return to boot.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Switch between Cortex-M3 tasks | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Switch between Cortex-M3 tasks</h1>
+<p>The previous lesson prepared one task frame. Now follow two tasks with separate process stacks. The tasks share the processor by asking the Kernel for a switch. A <strong>yield</strong> pauses a task so that it can continue later. An <strong>exit</strong> ends its work.</p>
+<h2>1. Follow ownership of the processor</h2>
+<p>Both tasks use a supervisor call to enter the Kernel. The handler checks which stack supplied the frame and which instruction follows the call. Write down the owner after each step.</p>
+<pre><code>Boot starts A
+Call         Task     Request     Next owner
+0x52         A        Yield       B
+0x52         B        Yield       A
+0x53         A        Exit        B
+0x53         B        Exit        Boot</code></pre>
+<p>If B tries to yield before A has run, the Kernel refuses the change. If A tries to exit on its first turn, the sequence also stays at the beginning.</p>
+<h2>2. Check that each task gets its own registers back</h2>
+<p>Task A starts with <strong>0x41</strong> in <strong>R0</strong>. Task B starts with <strong>0x42</strong>. Each task copies that value to <strong>R4</strong> and fills the other saved registers with the next seven values.</p>
+<pre><code>Task      R4      R5      R6      R7
+A         0x41    0x42    0x43    0x44
+B         0x42    0x43    0x44    0x45</code></pre>
+<p>When A comes back, <strong>R4</strong> must still be <strong>0x41</strong>. B must get <strong>0x42</strong> when it comes back. The AN385 guest checks all eight registers before either task sends its final exit. If a task finds the wrong value, it stops before sending that exit.</p>
+<h2>3. Check the order in a terminal</h2>
+<p>Open the local Kernel checkout in PowerShell or Bash with CMake, Ninja and a C23 compiler. Run each command and stop on an error.</p>
+<pre><code>cmake -S tests/mps2_an385 -B build/host-an385-switch -G Ninja -DBUILD_TESTING=ON
+cmake --build build/host-an385-switch --target umicom-mps2-cooperative-tests
+ctest --test-dir build/host-an385-switch --output-on-failure --no-tests=error -R &quot;^kernel[.]mps2_an385[.]cooperative_sequence$&quot;</code></pre>
+<p>The hosted test checks the four valid transitions and the refused calls. To see the register values in the emulator, open <strong>docs/MPS2_AN385_COOPERATIVE_IMAGE.md</strong> in the Kernel checkout. The guide shows how to compare the two stack addresses and the final return to the boot stack.</p>
+<p><strong>Recap.</strong> Each task keeps its own frame. The Kernel checks the caller before switching, and each task checks its saved registers after resuming.</p>
+<nav aria-label="Lesson links"><a href="166-prepare-a-cortex-m3-task-frame.html">Previous · Prepare a Cortex-M3 task frame</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/167-switch-between-cortex-m3-tasks.md">Markdown edition</a></nav>
+<p><a href="168-read-two-x64-page-table-roots.html">Next · Read two x64 page-table roots</a></p>
+</article></main>
+</body>
+</html>

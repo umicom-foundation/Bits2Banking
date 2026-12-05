@@ -1,0 +1,66 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/framework-and-finance/banking-and-payments/lessons/26-open-the-installed-bank-guide.html
+
+PURPOSE:
+Open the installed Bank guide.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open the installed Bank guide | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"> Bits2Banking
+</a></div></header>
+<main id="main" class="simple-page">
+<article>
+<h1>Open the installed Bank guide</h1>
+<p>The Bank console comes with two guides you can read in a terminal. Try the first one before opening a practice database.</p>
+<h2>Find the console</h2>
+<ol>
+<li>Open PowerShell on Windows or a terminal on Linux.</li>
+<li>If <code>umicom-bank-console</code> is on your PATH, your terminal can find it by name. Otherwise open the <code>bin</code> folder inside your Bank installation.</li>
+<li>Enter the commands for your terminal. The first prints the command list. The second opens the first-steps guide.</li>
+</ol>
+<h3>PowerShell from the installation’s bin folder</h3>
+<pre><code>.\umicom-bank-console.exe --help
+.\umicom-bank-console.exe --learn</code></pre>
+<h3>Bash from the installation’s bin folder</h3>
+<pre><code>./umicom-bank-console --help
+./umicom-bank-console --learn</code></pre>
+<h2>Check what you see</h2>
+<figure><pre><samp>Umicom Bank console: first steps
+
+1. Open PowerShell on Windows or a terminal on Linux.</samp></pre>
+<figcaption>Example of the first lines of the guide.</figcaption></figure>
+<p>The console locates the guide beside the installed product and checks that the file has the expected contents before displaying it. You can run the command by its full path from a different folder.</p>
+<h2>If the guide does not open</h2>
+<ul>
+<li>If the terminal cannot find the console, check the installation folder and the executable name. In PowerShell, the <code>.\</code> prefix runs it from the current folder.</li>
+<li>If Bank reports that the guide could not be read, check that the installation includes its learning files. Use the complete installation if you copied only the executable.</li>
+<li>If the console build lacks the guide, you can still work through the next lesson on paper.</li>
+</ul>
+<h2>Try it</h2>
+<p>Change <code>--learn</code> to <code>--learn statement-review</code>. The heading changes to <strong>Umicom Bank console: statement review</strong>. The guide asks you to decide what you need to find out before you select a file.</p>
+<nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="25-observe-an-account-at-a-retained-revision.html">Previous lesson</a> · <a href="27-choose-a-bank-review-view.html">Next: Choose a read-only Bank review</a> · <a href="../../../../lessons/07-practical-domains/framework-and-finance/banking-and-payments/26-open-the-installed-bank-guide.md">Markdown manuscript</a></p></nav>
+</article>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

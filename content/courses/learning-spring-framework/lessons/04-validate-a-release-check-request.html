@@ -1,0 +1,222 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-spring-framework/lessons/04-validate-a-release-check-request.html
+
+PURPOSE:
+Teach validate a release-check request through a worked example.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Validate a release-check request — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Validate a release-check request</h1>
+<p>In <a href="../../learning-java/lessons/group-release-checks-in-java.html">Group release checks in Java</a>, a class calculates how many groups are full and how many checks remain. This lesson makes the same calculation available through a local Spring web request. Keep the calculation in a service. Give the controller the separate job of reading request values and choosing an HTTP response.</p>
+<h2>1. Plan what the request returns</h2>
+<p>Use 14 checks and a group size of 4. The valid response is <code>200</code> and contains two numbers. A group size of 0 is invalid. That response is <code>400</code>, which means the request needs to be corrected. An input of <code>many</code> also gives <code>400</code>, because Spring cannot turn that text into an integer.</p>
+<p><img src="../../../assets/illustrations/release-checks/spring-group-request.png" style="max-width:100%;height:auto" alt="Diagram showing two request values reaching the Spring controller, a validated calculation in the service, and a JSON response"></p>
+<h2>2. Set up a new local project</h2>
+<p>Use JDK 21, as in <a href="../../learning-java/index.html">Learning Java</a>, and Maven 3.6.3 or later. On Ubuntu, you can install Maven with <code>sudo apt install maven</code> if it is missing. In PowerShell, make sure the <code>bin</code> folder of your Apache Maven installation is on <code>Path</code>. Run <code>java -version</code> and <code>mvn -v</code>. Check that Maven reports the same JDK. <a href="../../learning-maven/index.html">Learning Maven</a> explains the project file and build commands.</p>
+<p>Create a separate practice folder named <code>spring-release-groups</code>. In it, save the files below at the paths shown. Maven downloads the project&#39;s libraries when they are first needed. The local web server itself listens only on <code>127.0.0.1</code> at port <code>8783</code>.</p>
+<p>Save <code>pom.xml</code> in the practice folder. The parent sets the Spring Boot version. The web starter includes Spring MVC. The test starter supplies tools used in the next lesson.</p>
+<pre><code>&lt;!--
+Umicom Bits2Banking
+File: labs/languages/spring-release-groups/pom.xml
+
+PURPOSE:
+Declare the Spring Boot application, Java version and test dependencies.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+--&gt;
+&lt;project xmlns=&quot;http://maven.apache.org/POM/4.0.0&quot;
+         xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot;
+         xsi:schemaLocation=&quot;http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd&quot;&gt;
+  &lt;modelVersion&gt;4.0.0&lt;/modelVersion&gt;
+  &lt;parent&gt;
+    &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;
+    &lt;artifactId&gt;spring-boot-starter-parent&lt;/artifactId&gt;
+    &lt;version&gt;4.2.0&lt;/version&gt;
+    &lt;relativePath/&gt;
+  &lt;/parent&gt;
+  &lt;groupId&gt;org.umicom.learning&lt;/groupId&gt;
+  &lt;artifactId&gt;release-groups&lt;/artifactId&gt;
+  &lt;version&gt;0.1.0&lt;/version&gt;
+  &lt;properties&gt;
+    &lt;java.version&gt;21&lt;/java.version&gt;
+  &lt;/properties&gt;
+  &lt;dependencies&gt;
+    &lt;dependency&gt;
+      &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;
+      &lt;artifactId&gt;spring-boot-starter-webmvc&lt;/artifactId&gt;
+    &lt;/dependency&gt;
+    &lt;dependency&gt;
+      &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;
+      &lt;artifactId&gt;spring-boot-starter-webmvc-test&lt;/artifactId&gt;
+      &lt;scope&gt;test&lt;/scope&gt;
+    &lt;/dependency&gt;
+  &lt;/dependencies&gt;
+  &lt;build&gt;
+    &lt;plugins&gt;
+      &lt;plugin&gt;
+        &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;
+        &lt;artifactId&gt;spring-boot-maven-plugin&lt;/artifactId&gt;
+      &lt;/plugin&gt;
+    &lt;/plugins&gt;
+  &lt;/build&gt;
+&lt;/project&gt;
+</code></pre>
+<p>Create <code>src/main/resources/application.properties</code> to set the local address and port.</p>
+<pre><code># Umicom Bits2Banking
+# File: labs/languages/spring-release-groups/src/main/resources/application.properties
+#
+# PURPOSE:
+# Keep the practice web server on the local IPv4 loopback address.
+#
+# AUTHOR AND ORGANISATION:
+# Sammy Hegab
+# Umicom Foundation
+#
+# LICENCE:
+# MIT
+
+server.address=127.0.0.1
+server.port=8783
+</code></pre>
+<h2>3. Write the application, service and controller</h2>
+<p>Create the folder <code>src/main/java/org/umicom/learning/releasegroups</code>. Save the three Java files below inside it. Keeping them in the same Java package lets Spring find the service and controller when this application starts.</p>
+<p><code>ReleaseGroupsApplication.java</code> starts Spring Boot.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/spring-release-groups/src/main/java/org/umicom/learning/releasegroups/ReleaseGroupsApplication.java
+ *
+ * PURPOSE:
+ * Start the local Spring release-grouping application.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+package org.umicom.learning.releasegroups;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ReleaseGroupsApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(ReleaseGroupsApplication.class, args);
+    }
+}
+</code></pre>
+<p><code>ReleaseGroupingService.java</code> checks the allowed ranges, then returns the two numbers in a Java <code>record</code>. A record groups related values. Here Spring can write its named values as JSON fields.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/spring-release-groups/src/main/java/org/umicom/learning/releasegroups/ReleaseGroupingService.java
+ *
+ * PURPOSE:
+ * Check the two input ranges and calculate complete groups and remainder.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+package org.umicom.learning.releasegroups;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public class ReleaseGroupingService {
+    public record GroupTotals(int fullGroups, int remaining) {}
+
+    public GroupTotals group(int checks, int groupSize) {
+        if (checks &lt; 0 || checks &gt; 1000) {
+            throw new IllegalArgumentException(&quot;Checks must be between 0 and 1000.&quot;);
+        }
+        if (groupSize &lt; 1 || groupSize &gt; 1000) {
+            throw new IllegalArgumentException(&quot;Group size must be between 1 and 1000.&quot;);
+        }
+        return new GroupTotals(checks / groupSize, checks % groupSize);
+    }
+}
+</code></pre>
+<p><code>ReleaseGroupingController.java</code> connects the URL to the service. <code>@RequestParam</code> tells Spring which named values to read from the URL. The controller translates an invalid numeric value reported by the service into HTTP <code>400</code>. Spring handles missing or nonnumeric parameters before it calls the method.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/spring-release-groups/src/main/java/org/umicom/learning/releasegroups/ReleaseGroupingController.java
+ *
+ * PURPOSE:
+ * Map the release grouping request to a service result or HTTP 400.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+package org.umicom.learning.releasegroups;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.server.ResponseStatusException;
+
+@RestController
+public class ReleaseGroupingController {
+    private final ReleaseGroupingService grouping;
+
+    public ReleaseGroupingController(ReleaseGroupingService grouping) {
+        this.grouping = grouping;
+    }
+
+    @GetMapping(&quot;/release-check-groups&quot;)
+    public ReleaseGroupingService.GroupTotals group(
+            @RequestParam(&quot;checks&quot;) int checks, @RequestParam(&quot;groupSize&quot;) int groupSize) {
+        try {
+            return grouping.group(checks, groupSize);
+        } catch (IllegalArgumentException problem) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, problem.getMessage(), problem);
+        }
+    }
+}
+</code></pre>
+<h2>4. Build, run and check the request</h2>
+<p>In PowerShell or Bash, run the following from the folder containing <code>pom.xml</code>. The first command builds the application. Stop if it fails. The second starts it. Keep that terminal open and use a second one for requests.</p>
+<pre><code class="language-text">mvn -DskipTests package
+mvn spring-boot:run
+</code></pre>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">curl.exe -i &#39;http://127.0.0.1:8783/release-check-groups?checks=14&amp;groupSize=4&#39;
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">curl -i &#39;http://127.0.0.1:8783/release-check-groups?checks=14&amp;groupSize=4&#39;
+</code></pre>
+<p>Look for HTTP <code>200</code> and the JSON values <code>fullGroups: 3</code> and <code>remaining: 2</code>. Quotes around the whole URL keep <code>&amp;</code> inside the request. If the server cannot bind port <code>8783</code>, stop the other practice server or choose an unused port in <code>application.properties</code> and change the command to match.</p>
+<h2>Exercise and explanation</h2>
+<p>Change the URL&#39;s <code>groupSize</code> to <code>0</code> and send it again. Look for <code>400</code>. The service checked the value before it tried to divide. Try <code>checks=0&amp;groupSize=4</code> and look for <code>200</code> with both JSON numbers equal to zero. Press <strong>Ctrl+C</strong> in the first terminal when you finish.</p>
+<nav aria-label="Course"><a rel="prev" href="03-test-a-receipt-endpoint.html">Previous · Test a receipt endpoint</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="05-test-valid-and-invalid-spring-requests.html">Next · Test valid and invalid Spring requests</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

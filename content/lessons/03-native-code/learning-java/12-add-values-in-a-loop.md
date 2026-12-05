@@ -85,7 +85,11 @@ If the complete message prints three times, check that the `if` is below the loo
 - [Java language basics](https://dev.java/learn/language/constructs/)
 
 <!-- The receipt preview is now the main prerequisite. The earlier one-class exercise is still in the course guide.
-[Previous · Install the JDK and run a class](11-install-the-jdk-and-run-a-class.md)
+[Previous · Group release checks in Java](group-release-checks-in-java.md)
+
+[Go directly to install the jdk and run a class](11-install-the-jdk-and-run-a-class.md).
+
+<!-- Earlier navigation retained. The additional grouping example is now in the sequence. [Previous · Install the JDK and run a class](11-install-the-jdk-and-run-a-class.md) -->
 -->
 [Previous · Preview a receipt label](foundations/04-preview-a-receipt-label.md) · [Next · Total an array with a method](13-total-an-array-with-a-method.md)
 

@@ -1,0 +1,57 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/211-compare-boot-record-addresses-and-reservations.html
+
+PURPOSE:
+Read numeric boot spans and check which pages cover them.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare boot record addresses and reservations | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Compare boot record addresses and reservations</h1>
+<p>The handoff keeps the image's exact length and its reserved pages in separate fields. A reservation tells the Kernel to leave that memory alone while it is still needed. Work with the Arm64 sample from the previous lesson.</p>
+<h2>1. Write down three start addresses</h2>
+<p>Read these lines of the report. The RAM and reserved counts each say one, so the first range has index zero.</p>
+<pre><code>ram[0] address=0x0000000080000000 bytes=1048576
+reserved[0] address=0x0000000080000000 bytes=16384
+kernel address=0x0000000080001000 bytes=4096
+firmware.kind=fdt
+firmware address=0x0000000080002000 bytes=40</code></pre>
+<p>FDT stands for flattened device tree. The address points to the firmware span in the sample description. It does not point into the local file you just read. The checked reader leaves every physical address as a number.</p>
+<h2>2. Compare the exclusive ends</h2>
+<p>The end of a span is its start plus its length. This end is the first address outside the span. In the sample, the 16 KiB reservation starts at <code>0x80000000</code> and ends at <code>0x80004000</code>.</p>
+<pre><code>Span          Start          First address outside
+Reservation   0x80000000     0x80004000
+Kernel        0x80001000     0x80002000
+FDT           0x80002000     0x80002028</code></pre>
+<p>Both the entire Kernel and the FDT fit in this reservation. The image stops exactly where the FDT starts, so the two exact spans do not overlap. The record's firmware reservation rule applies when the firmware bytes lie in RAM.</p>
+<h2>3. Compare the Arm64 and x64 fixture reports</h2>
+<p>Keep the build from the previous lesson. The command below selects the exact Arm64 and x64 report checks. The x64 example uses an ACPI pointer and includes a small framebuffer descriptor.</p>
+<pre><code>ctest --test-dir build/boot-handoff-audit --output-on-failure --no-tests=error -R &quot;^kernel[.]boot_handoff_audit[.](arm-fdt|x64-acpi)$&quot;</code></pre>
+<p>Expect two selected tests. Both compare the full report and check that opening the file leaves its bytes unchanged. If a test differs, read its first unexpected field and compare it with the input fixture in <code>tools/boot-handoff-audit/tests/make_fixture.c</code>. Use the linked Kernel and firmware from the same run if you compare a real boot record later.</p>
+<p><strong>Recap.</strong> Read the exact spans and their containing reservation separately. A physical address in a report is information from the record.</p>
+<nav aria-label="Lesson links"><a href="210-read-the-exact-boot-handoff-file.html">Previous · Read the exact boot handoff file</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/211-compare-boot-record-addresses-and-reservations.md">Markdown edition</a></nav>
+<p><a href="212-verify-the-two-fat16-recovery-inputs.html">Next · Verify the two FAT16 recovery inputs</a></p>
+</article></main>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/open-a-first-gtk4-window.html
+
+PURPOSE:
+Open a GTK4 application window and display a fixed check count.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Write your first GTK4 window — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Write your first GTK4 window</h1>
+<p>The program in this lesson opens a window and displays the words
+<code>Pending checks: 3</code>. You already know how to print those words in a terminal.
+Here the output goes into a <strong>label</strong>, a part of the window that displays text.</p>
+<h2>1. Check the tools</h2>
+<p>Use the same practice folder and C compiler as in
+<a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.
+You also need the GTK4 development files and <code>pkg-config</code>, which tells the
+compiler how to find GTK&#39;s headers and libraries.</p>
+<p>On Windows, install the packages from the <strong>MSYS2 UCRT64</strong> terminal.</p>
+<pre><code class="language-bash">pacman -S --needed mingw-w64-ucrt-x86_64-gtk4 mingw-w64-ucrt-x86_64-pkgconf
+</code></pre>
+<p>Then return to PowerShell with <code>C:\msys64\ucrt64\bin</code> on your path, as
+shown in the setup lesson. On Ubuntu 24.04, install the development files in
+Bash.</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install libgtk-4-dev pkg-config
+</code></pre>
+<p>In either shell, type <code>pkg-config --modversion gtk4</code>. A version beginning
+with <code>4.</code> tells you that this shell can find GTK4. If it cannot, check the
+toolchain and packages before entering the C code.</p>
+<h2>2. Open a new source file</h2>
+<p>If you have Visual Studio Code and its <code>code</code> command, type
+<code>code first_window.c</code>. You can also create the file in any plain-text editor.</p>
+<p><img src="../../../assets/screenshots/c-average-open-command.png" style="max-width:100%;height:auto" alt="PowerShell screenshot from the earlier example showing how the code command opens a file"></p>
+<p>The first screenshot shows the command in the earlier average exercise.
+You will use <code>first_window.c</code> in place of <code>average.c</code>.</p>
+<p><img src="../../../assets/screenshots/c-average-empty-editor.png" style="max-width:100%;height:auto" alt="Visual Studio Code screenshot from the earlier example showing the open average.c tab"></p>
+<p>Check the filename on your editor tab, type the program below, and save it.</p>
+<h2>3. Read the program from startup to the window</h2>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/first_window.c
+ *
+ * PURPOSE:
+ *   Open a GTK4 application window and display a fixed check count.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;gtk/gtk.h&gt;
+
+static void open_report(GtkApplication *application, gpointer data)
+{
+    (void)data;
+
+    GtkWidget *window = gtk_application_window_new(application);
+    gtk_window_set_title(GTK_WINDOW(window), &quot;Check report&quot;);
+    gtk_window_set_default_size(GTK_WINDOW(window), 360, 140);
+
+    GtkWidget *label = gtk_label_new(&quot;Pending checks: 3&quot;);
+    gtk_label_set_xalign(GTK_LABEL(label), 0.0F);
+    gtk_widget_set_margin_start(label, 20);
+    gtk_widget_set_margin_end(label, 20);
+    gtk_window_set_child(GTK_WINDOW(window), label);
+    gtk_window_present(GTK_WINDOW(window));
+}
+
+int main(int argc, char *argv[])
+{
+    GtkApplication *application = gtk_application_new(
+        &quot;org.umicom.Bits2Banking.FirstCheckWindow&quot;, G_APPLICATION_DEFAULT_FLAGS);
+    g_signal_connect(application, &quot;activate&quot;, G_CALLBACK(open_report), NULL);
+
+    int result = g_application_run(G_APPLICATION(application), argc, argv);
+    g_object_unref(application);
+    return result;
+}
+</code></pre>
+<p><code>main</code> creates the application and connects its <code>activate</code> signal to
+<code>open_report</code>. A <strong>signal</strong> announces that something has happened. The
+function connected to it is called a <strong>callback</strong>. In this example, GTK
+calls <code>open_report</code> when the application starts.</p>
+<p>Inside <code>open_report</code>, create the window, set its title, and create the label.
+<code>gtk_window_set_child</code> puts the label inside the window.
+<code>gtk_window_present</code> asks GTK to show the window.</p>
+<p><img src="../../../assets/illustrations/learning-c/gtk4-application-flow.png" style="max-width:100%;height:auto" alt="Illustration showing main creating the application, activate opening the window, and the event loop waiting for input"></p>
+<p>The call to <code>g_application_run</code> stays active while the window can receive
+events. Close the window to return to the terminal.</p>
+<h2>4. Compile and open the window</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">$libraryFlags = (pkg-config --cflags --libs gtk4) -split &#39;\s+&#39;
+gcc -std=c23 -Wall -Wextra -Wpedantic first_window.c -o first_window.exe @libraryFlags
+.\first_window.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic first_window.c $(pkg-config --cflags --libs gtk4) -o first_window
+./first_window
+</code></pre>
+<p><img src="../../../assets/illustrations/learning-c/gtk4-first-report-window.png" style="max-width:100%;height:auto" alt="Window mock-up showing the Check report title and a Pending checks: 3 label"></p>
+<p>Compare the title and label with the mock-up. Your desktop may draw the
+title bar differently. If the compiler cannot find <code>gtk/gtk.h</code>, check the
+GTK version command in the same shell. If the program cannot open a display,
+run it from a terminal inside a desktop session.</p>
+<h2>Exercise and explanation</h2>
+<p>Change only the label text to <code>Pending checks: 5</code>. Save, rebuild, and open the
+window again. The label changes to five while the title stays <code>Check report</code>
+because those strings are set by different calls.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">display the fixed pending count 3
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">gtk_label_set_text(label, &quot;Pending checks: 3&quot;);
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int pending = 3;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { print(3); return 0; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">print(&#39;Pending checks: 3&#39;)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $3, %eax
+    ret
+</code></pre>
+<p>Result: 3 pending checks. The complete C program puts the value in a GTK4 window.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="link-records-into-a-list.html">Previous · Link records into a list</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="complete-a-check-with-a-gtk4-button.html">Next · Change a report when a button is clicked</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

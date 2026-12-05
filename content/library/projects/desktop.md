@@ -20,6 +20,11 @@ MIT for original learning material.
 
 A desktop shell lets a person find a program, open it and return to its windows. A program and a running window have different lifetimes.
 
+## Learn in the Desk desktop
+
+- [Open Help and Learn in Umicom Desk](../../lessons/desk/open-help-and-learn-in-desk.md)
+- [Choose an application in Desk](../../lessons/desk/choose-an-application-in-desk.md)
+
 ## Trace a launch
 
 1. Write down the name of an editor, a document name and a window title.

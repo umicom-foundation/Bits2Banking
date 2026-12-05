@@ -1,0 +1,134 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/give-a-type-a-name-with-typedef.html
+
+PURPOSE:
+Give test-count variables a meaningful type name with typedef.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Give a type a name with typedef — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Give a type a name with typedef</h1>
+<p>The first report has three counts. Give the common type a name that
+makes each declaration easier to read.</p>
+<h2>1. Read the new name</h2>
+<p><code>typedef unsigned long check_count;</code> means that <code>check_count</code> is
+another name for <code>unsigned long</code>. It does not declare a variable.
+Because the underlying type is still <code>unsigned long</code>, use <code>%lu</code>
+to print one and <code>UL</code> for the literals in this example.</p>
+<h2>2. Save and run the program</h2>
+<p>Save as <code>report_types.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_types.c
+ *
+ * PURPOSE:
+ *   Give test-count variables a meaningful type name with typedef.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+typedef unsigned long check_count;
+
+int main(void)
+{
+    check_count planned = 8UL;
+    check_count completed = 5UL;
+    check_count pending = planned - completed;
+
+    printf(&quot;Planned: %lu\n&quot;, planned);
+    printf(&quot;Completed: %lu\n&quot;, completed);
+    printf(&quot;Pending: %lu\n&quot;, pending);
+    return 0;
+}
+</code></pre>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic report_types.c -o report_types.exe
+.\report_types.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic report_types.c -o report_types
+./report_types
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Planned: 8
+Completed: 5
+Pending: 3
+</code></pre>
+<p>The alias helps the reader see the unit. C still treats the value as
+an unsigned long, so the name alone cannot stop you mixing counts
+with an unrelated unsigned long. Here the fixed counts are in order.
+When the counts come from a user or a file, check them before
+subtracting as the earlier report did.</p>
+<h2>Exercise and explanation</h2>
+<p>Change <code>completed</code> to <code>8UL</code>. All checks are complete and pending
+becomes zero. Change the spelling of just one declaration from
+<code>check_count</code> to <code>unsigned long</code>. The program behaves the same because
+both spellings name the same type.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">pending = 8 minus 5
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">check_count pending = 8UL - 5UL;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">long pending = 8L - 5L;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 8 - 5; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">pending = 8 - 5
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $8, %eax
+    subl $5, %eax
+    ret
+</code></pre>
+<p>Result: 3 pending checks.</p>
+</details>
+<nav aria-label="Course">
+<!-- Earlier navigation retained. The library comparison lab now sits between these lessons.
+  <a rel="prev" href="load-a-shared-c-library.html">Previous · Load a shared C library</a>
+-->
+  <a rel="prev" href="test-static-and-shared-c-libraries.html">Previous · Test static and shared C libraries</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="name-states-with-an-enum.html">Next · Name states with an enum</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

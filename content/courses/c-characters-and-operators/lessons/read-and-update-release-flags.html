@@ -1,0 +1,243 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/c-characters-and-operators/lessons/read-and-update-release-flags.html
+
+PURPOSE:
+Use addresses, unsigned bit masks and compound operators to pack and read fields.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pack and read fields in a report byte — Bits2Banking</title>
+  <link rel="stylesheet" href="../../learning-c/course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Characters and operators in C</strong>
+</header>
+<main id="main">
+<h1>Pack and read fields in a report byte</h1>
+<p>The <a href="../../learning-c/lessons/follow-an-address-and-check-flags.html">import flags example</a> gives each yes-or-no setting one bit. A release tool can also keep small numbers in groups of bits called <strong>fields</strong>. Here you will pack a completed count, a review flag and a source number, then read the three fields back. See <a href="../../learning-c/lessons/17-bits-and-hexadecimal.html">binary and hexadecimal in C</a> for help reading the numbers.</p>
+<h2>1. Give each field its own bit positions</h2>
+<p>Use bits 0 to 2 for the completed count, bit 3 for review and bits 4 to 5 for the source number. Bits 6 and 7 are spare. The <strong>mask</strong> <code>7u</code> has its bottom three bits set. <code>completed &amp; 7u</code> keeps only those bits. <code>(source &amp; 3u) &lt;&lt; 4</code> keeps the bottom two bits of the source number and moves them into positions 4 and 5. The exercise uses values within the fields&#39; ranges. Check ranges first if you adapt it to accept outside input.</p>
+<p><code>&amp;status</code> gets the address of <code>status</code>. <code>*stored</code> uses that address to read or update the same value. The symbols mean different things with two operands. <code>left &amp; right</code> compares corresponding bits and <code>left * right</code> multiplies numbers.</p>
+<table>
+<thead>
+<tr>
+<th>Bit operation</th>
+<th>Use it for this report</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>a &amp; b</code></td>
+<td>Keep the ones both values have. Use this to check a bit.</td>
+</tr>
+<tr>
+<td><code>a | b</code></td>
+<td>Set any bit that is one in either value.</td>
+</tr>
+<tr>
+<td><code>a ^ b</code></td>
+<td>Set a bit when exactly one operand has a one at that position. Use it to toggle.</td>
+</tr>
+<tr>
+<td><code>~a</code></td>
+<td>Flip each bit. Use it with <code>&amp;</code> to keep other bits while clearing one.</td>
+</tr>
+<tr>
+<td><code>a &lt;&lt; n</code> and <code>a &gt;&gt; n</code></td>
+<td>Move bits left or right on an unsigned value. Use a shift count smaller than the number of value bits here.</td>
+</tr>
+</tbody></table>
+<p><img src="../../../assets/illustrations/learning-c/release-flag-steps.png" style="max-width:100%;height:auto" alt="Diagram showing source 2, review 1 and completed 3 packed into 0x2B, then review cleared to give 0x23"></p>
+<h2>2. Read a combined assignment</h2>
+<p><code>*stored |= review</code> sets the review bit and stores the result. In <code>*stored &amp;= ~review</code>, the right side flips the review mask first. The AND clears that bit and preserves the others. The expression <code>(status &gt;&gt; 4) &amp; 3u</code> moves the source field back to the bottom two positions and masks off the rest. The same assignment pattern works for numbers. <code>count += 1</code> adds one to the stored value. Other arithmetic forms are <code>-=</code>, <code>*=</code>, <code>/=</code> and <code>%=</code>. Bit operations also have <code>^=</code>, <code>&lt;&lt;=</code> and <code>&gt;&gt;=</code> forms.</p>
+<h2>3. Build and run the complete example</h2>
+<p>Follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a> if needed. Save <code>update_release_flags.c</code> in your practice folder.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/update_release_flags.c
+ *
+ * PURPOSE:
+ *   Use addresses, unsigned bit masks and compound operators to pack and read fields.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    const unsigned completed = 3u;
+    const unsigned source = 2u;
+    const unsigned review = 1u &lt;&lt; 3;
+    unsigned status = 0u;
+    unsigned *stored = &amp;status;
+
+    /* The pointer updates the same status value that the report displays. */
+    *stored |= completed &amp; 7u;
+    *stored |= (source &amp; 3u) &lt;&lt; 4;
+    *stored |= review;
+    printf(&quot;Before review: 0x%02X\n&quot;, status);
+    *stored &amp;= ~review;
+    printf(&quot;After review: 0x%02X\n&quot;, status);
+
+    const unsigned report_source = (status &gt;&gt; 4) &amp; 3u;
+    printf(&quot;Completed: %u   Source: %u\n&quot;, status &amp; 7u, report_source);
+    return 0;
+}
+</code></pre>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic update_release_flags.c -o update_release_flags.exe
+.\update_release_flags.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic update_release_flags.c -o update_release_flags
+./update_release_flags
+</code></pre>
+<pre><code class="language-text">Before review: 0x2B
+After review: 0x23
+Completed: 3   Source: 2
+</code></pre>
+<h2>4. Look up what binds first</h2>
+<p><strong>Precedence</strong> is how C groups an expression with different operators. Read the table from strongest to weakest. The grouping tells you what an expression means. It does not, in general, tell you which operand the machine evaluates first.</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Operators</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Postfix</td>
+<td><code>a[i]</code>, <code>f()</code>, <code>.</code>, <code>-&gt;</code>, postfix <code>++</code> and <code>--</code></td>
+</tr>
+<tr>
+<td>Unary and casts</td>
+<td>prefix <code>++</code> and <code>--</code>, unary <code>+ - ! ~ * &amp;</code>, <code>sizeof</code>, <code>alignof</code>, <code>(type)</code></td>
+</tr>
+<tr>
+<td>Multiply and divide</td>
+<td><code>* / %</code></td>
+</tr>
+<tr>
+<td>Add and subtract</td>
+<td><code>+ -</code></td>
+</tr>
+<tr>
+<td>Shift</td>
+<td><code>&lt;&lt; &gt;&gt;</code></td>
+</tr>
+<tr>
+<td>Compare order</td>
+<td><code>&lt; &lt;= &gt; &gt;=</code></td>
+</tr>
+<tr>
+<td>Compare equality</td>
+<td><code>== !=</code></td>
+</tr>
+<tr>
+<td>Bitwise AND</td>
+<td><code>&amp;</code></td>
+</tr>
+<tr>
+<td>Bitwise XOR</td>
+<td><code>^</code></td>
+</tr>
+<tr>
+<td>Bitwise OR</td>
+<td><code>|</code></td>
+</tr>
+<tr>
+<td>Logical AND</td>
+<td><code>&amp;&amp;</code></td>
+</tr>
+<tr>
+<td>Logical OR</td>
+<td><code>||</code></td>
+</tr>
+<tr>
+<td>Choose one result</td>
+<td><code>?:</code></td>
+</tr>
+<tr>
+<td>Assignment</td>
+<td><code>=</code>, <code>+=</code>, <code>-=</code>, <code>*=</code>, <code>/=</code>, <code>%=</code>, <code>&lt;&lt;=</code>, <code>&gt;&gt;=</code>, <code>&amp;=</code>, <code>^=</code>, <code>|=</code></td>
+</tr>
+<tr>
+<td>Comma operator</td>
+<td><code>,</code></td>
+</tr>
+</tbody></table>
+<p>In <code>status &amp; review != 0u</code>, C would group the equality first. Write <code>(status &amp; review) != 0u</code> so the mask runs before the comparison. That also makes the intention clear to the next person who reads the code.</p>
+<h2>Exercise and explanation</h2>
+<p>Change <code>source</code> from <code>2u</code> to <code>1u</code>. Build and run again. After review, the program should print <code>0x13</code> and still decode the completed count as <code>3</code>. The source occupies different bits, so changing it leaves the count alone.</p>
+<details><summary>Compare the operation in other languages</summary>
+
+<p>Start with the value 3, which has ready and review set. Clear the review bit with a mask of 2. Each example returns 1.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">return flags AND the bitwise complement of 2
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned sample(unsigned flags)
+{
+    return flags &amp; ~2u;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int sample(int flags) {
+    return flags &amp; ~2;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    int flags = 3;
+    return flags &amp; ~2;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def sample(flags):
+    return flags &amp; ~2
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>Pass the flags in <code>edi</code>. The result is in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl sample
+sample:
+    movl %edi, %eax
+    andl $-3, %eax
+    ret
+</code></pre>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="group-checks-and-compare-totals.html">Previous · Group signed adjustments to a release report</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../../learning-c/glossary.html">Glossary</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="../../learning-c/lessons/divide-work-into-batches.html">Next · Divide work into batches</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

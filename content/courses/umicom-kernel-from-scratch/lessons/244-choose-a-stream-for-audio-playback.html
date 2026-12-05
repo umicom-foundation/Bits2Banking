@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/244-choose-a-stream-for-audio-playback.html
+
+PURPOSE:
+   Find a suitable playback stream and follow its ID through the sound driver.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choose a stream for audio playback | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Choose a stream for audio playback</h1>
+<p>When you record a voice and play it back, audio travels in two directions. Capture takes samples from the microphone. Playback sends samples to speakers or headphones. A sample is a number that records the signal at a particular instant. A stream is a route for those numbers.</p>
+<h2>1. Decide what the tone needs</h2>
+<p>The Umicom Kernel sound exercise plays the same tone in the left and right channels. That takes two samples for every instant. The driver calls the pair a frame. It asks the virtual sound device for 48,000 frames per second and signed 16-bit samples. In code, <strong>S16</strong> is the name for that sample format.</p>
+<h2>2. Read the stream list</h2>
+<p>In the hosted sound exercise, the device advertises two streams. Their IDs tell the device which stream a command refers to. Read this diagram from top to bottom.</p>
+<pre><code>ID 0  Capture                       Keep looking.
+ID 1  Playback, 2 channels, S16     Matches the tone at 48,000 frames per second.
+
+Prepare 1 → start 1 → send samples to 1 → stop 1 → release 1</code></pre>
+<p>Open PowerShell in your local Umicom Kernel checkout and find <code>ReadStream</code> and <code>SetParameters</code> in the driver.</p>
+<pre><code>Get-Content .\kernel\virtio_sound_pcm.c</code></pre>
+<p>If you use Bash, open the same file with this command.</p>
+<pre><code>cat kernel/virtio_sound_pcm.c</code></pre>
+<p>Notice where the ID goes. The capability request asks about one ID at a time. After the device accepts the selected stream's settings, the driver keeps that ID for the remaining commands and writes it into the sample request.</p>
+<h2>3. Check the choice without speakers</h2>
+<p>From the same folder, use a C23 compiler, CMake and Ninja to build the hosted model. These commands work in PowerShell and Bash. The model answers the driver's requests in ordinary memory, so it works without QEMU or an audio device.</p>
+<pre><code>cmake -S tests/virtio_sound -B build/host-virtio-sound -G Ninja -DBUILD_TESTING=ON
+cmake --build build/host-virtio-sound --target umicom-virtio-sound-tests
+ctest --test-dir build/host-virtio-sound -R capture-then-output --output-on-failure --no-tests=error</code></pre>
+<p>Look for <code>kernel.virtio_sound.capture-then-output</code> in the result. A pass means the model saw the two queries in order and received the remaining controls and sample bytes for stream 1. If no case runs, check that the build completed and that you opened the Kernel checkout.</p>
+<p>The boot diagnostic checks up to four advertised streams. If two of them support the same playback settings, it chooses the lower ID. Try <code>-R first-of-two</code> in the same CTest command to see that rule checked.</p>
+<nav aria-label="Lesson links"><a href="243-find-the-first-missing-tcp-byte.html">Previous · Find the first missing TCP byte</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/244-choose-a-stream-for-audio-playback.md">Markdown edition</a> · <a href="245-trace-a-virtio-audio-underrun.html">Next · Trace a VirtIO audio underrun</a></nav>
+</article></main>
+</body>
+</html>

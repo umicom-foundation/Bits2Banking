@@ -51,3 +51,5 @@ Framework's `UmiBankOperationsObserveAccountAtRevision` applies the retained led
 Explain why the available balance stays at 85,000 pence from revision 7 to revision 9. Name the revision where the booked balance changes. Predict the result for an account opened at revision 3 when you ask for revision 2.
 
 [Framework banking operations header](https://github.com/umicom-foundation/umicom-framework/blob/main/include/umicom/bank_operations/operations.h) · [Offline lesson](../../../../courses/framework-and-finance/banking-and-payments/lessons/25-observe-an-account-at-a-retained-revision.html) · [Umicom icon](../../../../assets/branding/umicom.ico)
+
+[Next: Open the installed Bank guide](26-open-the-installed-bank-guide.md)

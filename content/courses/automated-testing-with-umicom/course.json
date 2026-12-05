@@ -144,6 +144,33 @@
       "title": "Follow a test through CI",
       "manuscript": "../../lessons/05-engineering/automated-testing-with-umicom/22-follow-a-test-through-ci.md",
       "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/23-decide-when-to-reuse-a-build-output.html",
+      "title": "Decide when to reuse a build output",
+      "manuscript": "../../lessons/05-engineering/automated-testing-with-umicom/23-decide-when-to-reuse-a-build-output.md",
+      "kind": "practical-lab",
+      "source": "content/labs/native/retained-build-output/build_reuse.c"
+    },
+    {
+      "path": "lessons/24-test-missing-and-unreadable-build-outputs.html",
+      "title": "Test missing and unreadable build outputs",
+      "manuscript": "../../lessons/05-engineering/automated-testing-with-umicom/24-test-missing-and-unreadable-build-outputs.md",
+      "kind": "practical-lab",
+      "source": "content/labs/native/retained-build-output/test_build_reuse.c"
+    },
+    {
+      "path": "lessons/25-find-the-right-file-in-a-build-log.html",
+      "title": "Find the right file in a build log",
+      "manuscript": "../../lessons/05-engineering/automated-testing-with-umicom/25-find-the-right-file-in-a-build-log.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/26-fix-a-queue-setting-from-its-diagnostic.html",
+      "title": "Fix a queue setting from its diagnostic",
+      "manuscript": "../../lessons/05-engineering/automated-testing-with-umicom/26-fix-a-queue-setting-from-its-diagnostic.md",
+      "kind": "practical-lab",
+      "source": "content/labs/native/queue-diagnostics/queue_request.uc"
     }
   ],
   "modules": [
@@ -191,6 +218,22 @@
       "title": "Unit tests and continuous integration",
       "lessons": [
         "lessons/19-test-a-receipt-lookup.html"
+      ]
+    },
+    {
+      "id": "check-retained-build-outputs",
+      "title": "Check when a build can reuse its output",
+      "lessons": [
+        "lessons/23-decide-when-to-reuse-a-build-output.html",
+        "lessons/24-test-missing-and-unreadable-build-outputs.html"
+      ]
+    },
+    {
+      "id": "follow-a-compiler-diagnostic",
+      "title": "Follow a compiler diagnostic",
+      "lessons": [
+        "lessons/25-find-the-right-file-in-a-build-log.html",
+        "lessons/26-fix-a-queue-setting-from-its-diagnostic.html"
       ]
     }
   ],

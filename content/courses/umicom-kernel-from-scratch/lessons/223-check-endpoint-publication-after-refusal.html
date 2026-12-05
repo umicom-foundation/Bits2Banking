@@ -1,0 +1,55 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/223-check-endpoint-publication-after-refusal.html
+
+PURPOSE:
+Verify endpoint creation only after both result destinations pass.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check endpoint publication after refusal | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check endpoint publication after refusal</h1>
+<p>A message channel gives each task an endpoint token. The blocking IPC layer must check where both tokens will go before it asks the queue service to create their pair. Otherwise the first successful operation could overwrite a live counter or leave behind a channel that nobody can use.</p>
+<h2>1. Follow the connection request</h2>
+<p>Open <code>UmicomKernelUserIpcConnect</code> in <code>kernel/user_ipc.c</code>. It starts with two scheduler-issued task handles and two caller-owned places for the endpoint tokens.</p>
+<pre><code>Check both places where tokens will be written.
+Find the two tasks and confirm they have never run.
+Ask the channel owner to create the pair.
+Return the two tokens to the caller.</code></pre>
+<p>The task handles identify existing tasks. The returned endpoint tokens refer to the message channel. The service gets the task identity from the scheduler before it creates the endpoints.</p>
+<h2>2. Check what stays unchanged</h2>
+<p>The hosted case in <code>tests/blocking_ipc/blocking_ipc_tests.c</code> saves both complete owners before trying the refused connections. It also sets an output marker so the test can detect a partial publication.</p>
+<pre><code>Refused output points into live storage   No channel or endpoint is added.
+Other output starts at 17                 It is still 17 after refusal.
+Both outputs are independent              The normal pair can be created.</code></pre>
+<p>The final successful pair is closed through normal task cleanup. This also checks for leftover handles, messages and waits at the end of the case.</p>
+<h2>3. Run the single connection case</h2>
+<p>From the Kernel checkout, run the test with the hosted build from the previous lesson.</p>
+<pre><code>ctest --test-dir build/native-blocking-ipc --output-on-failure --no-tests=error -R &quot;^kernel[.]blocking_ipc[.]connect-storage$&quot;</code></pre>
+<p>Expect one selected test. If it fails, check whether the reported condition is about output ownership, partial publication, or the later valid pair. Each condition describes a different step.</p>
+<p><strong>Recap.</strong> Check both output places first. Create the channel only when both can safely receive the tokens.</p>
+<nav aria-label="Lesson links"><a href="222-separate-ipc-owner-and-result-storage.html">Previous · Separate IPC owner and result storage</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/223-check-endpoint-publication-after-refusal.md">Markdown edition</a></nav>
+<p><a href="224-read-an-ipv6-frame-length.html">Next · Read an IPv6 frame length</a></p>
+</article></main>
+</body>
+</html>

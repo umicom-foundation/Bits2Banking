@@ -1,0 +1,102 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/building-a-compiler-in-c/lessons/129-initialize-a-table-one-cell-at-a-time.html
+
+PURPOSE:
+Use a cell designator in a checked rectangular table.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Initialize a table one cell at a time — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Initialize a table one cell at a time</h1>
+<p>A console can keep different output limits for interactive use, quiet operation and a diagnostic trace. The example uses a rectangular table. Each row is a mode, and each column is one of three chunk sizes. A value of zero means that size is unavailable for the selected mode.</p>
+<p>Before you begin, review <a href="128-read-a-signed-cast-in-complete-c.html">Read a signed cast in complete C</a> if you want a refresher on how this course uses the checked source profile. Use an updated <code>umicom-c</code> that accepts cell designators in a rectangular initializer.</p>
+<h2>1. Work out which cell gets each value</h2>
+<p>A <strong>designator</strong> names an array position in an initializer. At the top level, <code>[2][1] = 96</code> names row 2, column 1. The next unlabelled value, <code>128</code>, goes to row 2, column 2. The braced entry <code>[1] = {24}</code> fills row 1, leaving its other cells at zero. The last entry changes only row 2, column 0.</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th align="right">Short</th>
+<th align="right">Standard</th>
+<th align="right">Long</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0 · Interactive</td>
+<td align="right">16</td>
+<td align="right">32</td>
+<td align="right">64</td>
+</tr>
+<tr>
+<td>1 · Quiet</td>
+<td align="right">24</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>2 · Diagnostic</td>
+<td align="right">48</td>
+<td align="right">96</td>
+<td align="right">128</td>
+</tr>
+</tbody></table>
+<p><img src="../../../assets/illustrations/inventory-and-table/initialize-a-table-cell.png" style="max-width:100%;height:auto" alt="Diagram showing how the initializer selects two adjacent cells in the diagnostic row"></p>
+<h2>2. Save and interpret the example</h2>
+<p>Save <code>console_chunk_limit.c</code> in a practice folder, or use the file supplied in <code>content/labs/native/compiler-rectangular-table</code>. The outer bound is inferred from the highest row used. Each row still has exactly three columns.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/native/compiler-rectangular-table/console_chunk_limit.c
+ *
+ * PURPOSE:
+ * Use flat and designated cells to describe console chunk sizes.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+/* Row 0 is for an interactive console. Row 1 limits quiet output.
+ * Row 2 is for a diagnostic trace. Each cell is a maximum byte count. */
+static const unsigned char chunk_limit[][3] = {
+    16, 32, 64,
+    [2][1] = 96, 128,
+    [1] = {24},
+    [2][0] = 48
+};
+
+int umicom_run(int selection)
+{
+    if (selection &lt; 0 || selection &gt;= 9) {
+        return 0;
+    }
+
+    int mode = selection / 3;
+    int size = selection % 3;
+    return chunk_limit[mode][size];
+}
+</code></pre>
+<p>Open PowerShell or Bash in the folder with the source file. Run:</p>
+<pre><code class="language-text">umicom-c profile --require-source rectangular-file-tables
+umicom-c interpret console_chunk_limit.c --input 7
+</code></pre>
+<p>Expect <code>Result: 96</code>. Dividing <code>7</code> by <code>3</code> gives row <code>2</code>, and the remainder <code>1</code> selects the standard-size column. Input <code>8</code> should give <code>128</code>. Input <code>4</code> selects an omitted quiet-mode cell and gives zero.</p>
+<h2>Exercise and explanation</h2>
+<p>Add <code>[1][1] = 28</code> to the end of the initializer in your practice copy. Rerun input <code>4</code>. Look for <code>28</code>. Then run input <code>3</code> and check that it still reads <code>24</code>. The new designator selects one cell in row 1, so the first cell in that row keeps its earlier value.</p>
+<p>Try <code>[1][3] = 28</code> in place of your change. The compiler should refuse it. The valid column indexes are <code>0</code>, <code>1</code> and <code>2</code>. Restore the working designator before moving on.</p>
+<nav aria-label="Course"><a rel="prev" href="128-read-a-signed-cast-in-complete-c.html">Previous · Read a signed cast in complete C</a> · <a href="../index.html">Course contents</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

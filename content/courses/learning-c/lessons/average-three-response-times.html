@@ -1,0 +1,278 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/average-three-response-times.html
+
+PURPOSE:
+Teach the arithmetic mean as a complete C editing, input and output exercise.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Average three response times in C — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="160" style="max-width:100%;height:auto"><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Average three response times in C</h1>
+<p>Run a small check three times and record how long each run takes. With readings
+of 6.0, 7.5 and 9.0 milliseconds, the total is 22.5 milliseconds. Divide by
+three to get 7.5 milliseconds. This is the same calculation you might use when
+reading timing results from an automated test. Here you enter the measurements
+by hand so you can see exactly what the program reads.</p>
+<p>Read <a href="03-values-and-calculations.html">Variables and simple calculations</a> and
+<a href="04-decisions-and-valid-input.html">Making decisions with if</a> first. Keep your
+<a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">compiler and editor</a> open in the practice folder.</p>
+<h2>1. Create the source file</h2>
+<p>Open or create a plain-text file called <code>average.c</code> in your practice folder.
+In PowerShell on Windows, you can open it with <code>notepad average.c</code>. In Bash,
+use <code>nano average.c</code>. If you already have Visual Studio Code and its <code>code</code>
+command, either shell can use <code>code average.c</code>.</p>
+<p><img src="../../../assets/screenshots/c-average-open-command.png" alt="PowerShell command code average.c" style="max-width:100%;height:auto"></p>
+<p>The screenshot shows the command. The directory part of the original prompt
+is outside the crop. Type only <code>code average.c</code>.</p>
+<p><img src="../../../assets/screenshots/c-average-empty-editor.png" alt="Visual Studio Code showing the blank average.c tab before saving" style="max-width:100%;height:auto"></p>
+<p>The second screenshot shows the blank tab. Enter the program below, save it,
+then check that the filename is exactly <code>average.c</code>.</p>
+<h2>2. Follow the numbers</h2>
+<p>Think through the calculation before reading the whole file.</p>
+<pre><code class="language-text">Readings (ms)      6.0   7.5   9.0
+                    \     |    /
+Total                    22.5 ms
+                           |
+                     divide by 3
+                           |
+Mean                      7.5 ms
+</code></pre>
+<p>Each input has a named place to go. The variables <code>first</code>, <code>second</code> and <code>third</code>
+have type <code>double</code>, which can hold fractional values. <code>sum</code> holds their total.
+<code>average</code> holds the result of dividing by <code>3.0</code>.</p>
+<p>The function <code>main</code> is where the program starts. It reads one short line,
+checks that it contains exactly three usable measurements and carries out the
+calculation. <code>read_time</code> is a helper that converts one piece of text to a
+number. Its arguments let it move the reading position and put the number
+into the variable named by the caller. Use the sample inputs first, then
+revisit the helper after the <a href="10-pointers-and-borrowing.html">lesson on pointers</a>.</p>
+<h2>3. Enter the complete program</h2>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/average.c
+ *
+ * PURPOSE:
+ *   Read three response times and report their arithmetic mean in milliseconds.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;ctype.h&gt;
+#include &lt;errno.h&gt;
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;
+
+static int read_time(const char **cursor, double *time)
+{
+    const char *start = *cursor;
+    while (isspace((unsigned char)*start)) {
+        ++start;
+    }
+
+    /* Read one complete numeric token and guard the sample's measurement range
+     * before the caller uses it in a calculation. */
+    errno = 0;
+    char *end;
+    double value = strtod(start, &amp;end);
+    if (end == start || errno == ERANGE ||
+        (*end != '\0' &amp;&amp; !isspace((unsigned char)*end)) ||
+        !(value &gt;= 0.0 &amp;&amp; value &lt;= 1000000.0)) {
+        return 0;
+    }
+
+    *time = value;
+    *cursor = end;
+    return 1;
+}
+
+int main(void)
+{
+    char line[128];
+    puts(&quot;Enter three response times in milliseconds:&quot;);
+    if (fgets(line, sizeof line, stdin) == NULL || strchr(line, '\n') == NULL) {
+        fputs(&quot;Enter all three measurements on one short line.\n&quot;, stderr);
+        return 1;
+    }
+
+    const char *cursor = line;
+    double first;
+    double second;
+    double third;
+    if (!read_time(&amp;cursor, &amp;first) || !read_time(&amp;cursor, &amp;second) ||
+        !read_time(&amp;cursor, &amp;third)) {
+        fputs(&quot;Use three numbers from 0 to 1000000.\n&quot;, stderr);
+        return 1;
+    }
+    while (isspace((unsigned char)*cursor)) {
+        ++cursor;
+    }
+    if (*cursor != '\0') {
+        fputs(&quot;Enter exactly three numbers.\n&quot;, stderr);
+        return 1;
+    }
+
+    double sum = first + second + third;
+    double average = sum / 3.0;
+    printf(&quot;Average response time: %.1f ms\n&quot;, average);
+    return 0;
+}
+</code></pre>
+<p>The line with <code>printf</code> has a format string. <code>%.1f</code> displays a floating-point
+value with one digit after the decimal point. <code>\n</code> starts a new line. The
+program passes <code>average</code> to supply the value for <code>%.1f</code>. The function returns
+<code>0</code> after a successful calculation and <code>1</code> after an input error.</p>
+<h2>4. Compile and run</h2>
+<p>In PowerShell with the C23 tools from the setup lesson, run the two commands
+separately. Run the second one after the first succeeds.</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic average.c -o average.exe
+.\average.exe
+</code></pre>
+<p>In Bash with the GCC 14 setup from the course, run these commands. If your
+host uses a different C23 compiler, use the command you confirmed in setup. If you only have a compiler with C17 support, this particular example also builds with <code>-std=c17</code>. Use C23 for the labs that call for it.</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic average.c -o average
+./average
+</code></pre>
+<p>Type <code>6.0 7.5 9.0</code> and press Enter. Your terminal should show this conversation.</p>
+<pre><code class="language-text">Enter three response times in milliseconds:
+6.0 7.5 9.0
+Average response time: 7.5 ms
+</code></pre>
+<p>Run it again with <code>6.0 six 9.0</code>. It should print <code>Use three numbers from 0 to 1000000.</code> and stop. With <code>6.0 7.5 9.0 12</code>, it should print <code>Enter exactly three numbers.</code>. If the compiler cannot find the file, list the practice folder and
+check the name. If the old result keeps appearing after an edit, save the file
+and rebuild before running it again.</p>
+<h2>5. Read format strings</h2>
+<p><code>scanf</code> reads from standard input and <code>sscanf</code> reads text you already have.
+They return the number of values they assigned. For example, this fragment
+uses known, representable values to practise the format from the original
+average exercise. Read its result as a count before doing any calculation.</p>
+<pre><code class="language-c">float first;
+float second;
+float third;
+int assigned = sscanf(&quot;6.0 7.5 9.0&quot;, &quot;%f %f %f&quot;, &amp;first, &amp;second, &amp;third);
+if (assigned == 3) {
+    printf(&quot;%.1f\n&quot;, (first + second + third) / 3.0);
+}
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Value</th>
+<th>In <code>printf</code></th>
+<th>Destination for <code>scanf</code> or <code>sscanf</code></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Whole number</td>
+<td><code>%d</code> prints an <code>int</code></td>
+<td><code>%d</code> takes the address of an <code>int</code></td>
+</tr>
+<tr>
+<td>Decimal quantity</td>
+<td><code>%f</code> prints a <code>double</code>. A <code>float</code> argument is promoted to <code>double</code>.</td>
+<td><code>%f</code> takes a <code>float *</code>. <code>%lf</code> takes a <code>double *</code>.</td>
+</tr>
+<tr>
+<td>Character</td>
+<td><code>%c</code> prints one character</td>
+<td><code>%c</code> with no width reads one character into a <code>char</code> and can read a separating space or newline.</td>
+</tr>
+</tbody></table>
+<p>The <code>&amp;</code> in <code>&amp;first</code> passes the address of the variable, so the input function
+can fill it. In the complete program, <code>fgets</code> and <code>strtod</code> are used so the
+program can check a whole input line, reject extra values and detect a
+number that cannot be represented. Checking only the assignment count does
+not give those guarantees.</p>
+<p><code>\t</code> inserts a tab. <code>\r</code> is carriage return and <code>\b</code> is backspace. How they
+look depends on the receiving terminal. In the ASCII character set, <code>&#39;\101&#39;</code>
+(octal) and <code>&#39;\x41&#39;</code> (hexadecimal) both denote <code>A</code>. A universal character name
+such as <code>\u00A3</code> identifies a Unicode character. How its bytes are stored and
+shown depends on the chosen literal encoding and terminal.</p>
+<h2>Compare the calculation</h2>
+<p>These versions use the same three measurements. Represent each in tenths of a
+millisecond for this comparison. That gives 60, 75 and 90. Their sum is 225
+and the mean is 75 tenths, or 7.5 milliseconds. The integer division is exact
+for these inputs. The complete C program above keeps fractional measurements.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">total = 60 + 75 + 90
+mean_in_tenths = total / 3
+report mean_in_tenths
+</code></pre>
+<p><strong>C calculation</strong></p>
+<pre><code class="language-c">int mean_in_tenths = (60 + 75 + 90) / 3;
+printf(&quot;%d\n&quot;, mean_in_tenths);
+</code></pre>
+<p><strong>Java calculation</strong></p>
+<pre><code class="language-java">int meanInTenths = (60 + 75 + 90) / 3;
+System.out.println(meanInTenths);
+</code></pre>
+<p><strong>Umicom C calculation</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    int mean_in_tenths = (60 + 75 + 90) / 3;
+    print(mean_in_tenths);
+    return 0;
+}
+</code></pre>
+<p><strong>Python calculation</strong></p>
+<pre><code class="language-python">mean_in_tenths = (60 + 75 + 90) // 3
+print(mean_in_tenths)
+</code></pre>
+<p><strong>x86-64 Assembly, GNU assembler syntax</strong></p>
+<pre><code class="language-asm">.text
+.globl mean_in_tenths
+mean_in_tenths:
+    movl $60, %eax
+    addl $75, %eax
+    addl $90, %eax
+    xorl %edx, %edx
+    movl $3, %ecx
+    divl %ecx
+    ret
+</code></pre>
+<p>The Assembly function returns 75 in <code>eax</code> under the x86-64 System V calling
+convention. It leaves printing to its caller. <code>divl</code> divides the unsigned
+value in <code>edx:eax</code> by <code>ecx</code>. Clearing <code>edx</code> makes the dividend 225.</p>
+<h2>Exercise and explanation</h2>
+<p>Run the program with 7.5 7.5 7.5. It should print 7.5 ms. When every measurement is the same, that measurement is also the average. A different result would point to the sum or the division.</p>
+<h2>Recap</h2>
+<p>Name the measurements, check what came in, calculate the mean and decide how
+to display it. Try <code>3.0 6.0 9.0</code> next. The answer should be <code>6.0 ms</code>.</p>
+<p><a href="../index.html">Course contents</a> · <a href="05-repeat-with-a-boundary.html">Repeat work with a loop</a> · <a href="18-check-a-function-at-its-boundaries.html">Test a boundary</a></p>
+<nav aria-label="Course sequence">
+  <!-- Earlier predecessor retained for review. The new build and test lesson now comes before this project. <a rel="prev" href="07-check-results-and-errors.html">Test what you promised and understand failures</a> -->
+  <a rel="prev" href="build-run-and-test-your-first-check.html">Previous · Build, run and test your first C check</a>
+  <a href="07-check-results-and-errors.html">Go directly to: Test what you promised and understand failures</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="follow-one-file-through-the-compiler.html">Follow one C file through the compiler</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

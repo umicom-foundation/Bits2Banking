@@ -1,0 +1,164 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-cpp/lessons/07-return-an-optional-grouping-result.html
+
+PURPOSE:
+Teach return an optional grouping result in c++ through a worked example.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Return an optional grouping result in C++ — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Return an optional grouping result in C++</h1>
+<p>A release-check report can contain both zero full groups and zero remaining checks. Those are valid totals for an empty report. An invalid group size gives no result at all. In this exercise, <code>std::optional</code> lets your C++ program tell those two outcomes apart before it tries to read the totals.</p>
+<h2>1. Check the tools and decide what to return</h2>
+<p>Use <a href="../../../lessons/03-native-code/learning-cpp/foundations/01-set-up-cpp.md">Set up the C++ tools</a> if needed. Check <code>g++ --version</code> in PowerShell with the UCRT64 tools on your path, or <code>g++-14 --version</code> in Ubuntu Bash. Create a separate practice folder and open it in your editor and terminal.</p>
+<p><code>GroupTotals</code> holds two numbers. An <code>std::optional&lt;GroupTotals&gt;</code> can contain both numbers, or it can be empty. The function returns <code>std::nullopt</code> for invalid input. When the optional contains a result, use <code>-&gt;</code> to read a field. Check that it contains a result first.</p>
+<p><img src="../../../assets/illustrations/release-grouping/cpp-optional-groups.png" style="max-width:100%;height:auto" alt="Diagram comparing two zero totals for an empty report with no result for invalid input"></p>
+<h2>2. Type the complete example</h2>
+<p>Save <code>group_release_checks.cpp</code>. The ordinary run displays the totals for 14 checks, four at a time. Passing <code>--test</code> calls the small test function instead. The test covers an ordinary report, an empty report and two invalid inputs.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/cpp-release-groups/group_release_checks.cpp
+ *
+ * PURPOSE:
+ * Teach how to tell a valid zero result from a missing result with optional.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;cstdio&gt;
+#include &lt;cstdlib&gt;
+#include &lt;optional&gt;
+#include &lt;string_view&gt;
+
+struct GroupTotals {
+    int full_groups;
+    int remaining;
+};
+
+static std::optional&lt;GroupTotals&gt; group_checks(int checks, int group_size)
+{
+    if (checks &lt; 0 || checks &gt; 1000 || group_size &lt; 1 || group_size &gt; 1000) {
+        return std::nullopt;
+    }
+    return GroupTotals{checks / group_size, checks % group_size};
+}
+
+static int test_groups()
+{
+    const auto normal = group_checks(14, 4);
+    if (!normal || normal-&gt;full_groups != 3 || normal-&gt;remaining != 2) {
+        std::fputs(&quot;The 14-by-4 case failed.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    const auto empty = group_checks(0, 4);
+    if (!empty || empty-&gt;full_groups != 0 || empty-&gt;remaining != 0) {
+        std::fputs(&quot;An empty report must give two zero totals.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    if (group_checks(14, 0) || group_checks(1001, 4)) {
+        std::fputs(&quot;An invalid request returned totals.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    std::puts(&quot;PASS: 4 grouping cases&quot;);
+    return EXIT_SUCCESS;
+}
+
+int main(int argc, char *argv[])
+{
+    if (argc == 2 &amp;&amp; std::string_view(argv[1]) == &quot;--test&quot;) {
+        return test_groups();
+    }
+    if (argc != 1) {
+        std::fputs(&quot;Usage: group-release-checks [--test]\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    const auto totals = group_checks(14, 4);
+    if (!totals) {
+        std::fputs(&quot;No grouping result.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+    std::printf(&quot;Full groups: %d\nRemaining: %d\n&quot;, totals-&gt;full_groups, totals-&gt;remaining);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<h2>3. Compile, display the report, then run the checks</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">g++ -std=c++20 -Wall -Wextra -Wpedantic group_release_checks.cpp -o group-release-checks.exe
+.\group-release-checks.exe
+.\group-release-checks.exe --test
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">g++-14 -std=c++20 -Wall -Wextra -Wpedantic group_release_checks.cpp -o group-release-checks
+./group-release-checks
+./group-release-checks --test
+</code></pre>
+<pre><code class="language-text">Full groups: 3
+Remaining: 2
+PASS: 4 grouping cases
+</code></pre>
+<p>The first two lines are from the ordinary run. The final line is from the test run. If the compiler cannot find <code>&lt;optional&gt;</code>, check that you used the C++ compiler and the standard option above.</p>
+<h2>Exercise and explanation</h2>
+<p>Change the first expected <code>remaining</code> value in <code>test_groups</code> from <code>2</code> to <code>1</code>. Rebuild and run with <code>--test</code>. The check should fail while the ordinary report still prints <code>Remaining: 2</code>. Restore <code>2</code> and compare the outcomes again. In the empty-report test, an optional is present even though both of its fields are zero.</p>
+<details><summary>Compare the operation in other languages</summary>
+
+<p>With 14 checks and 4 per group, the remainder is 2. All examples assume a nonnegative count and a positive group size.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">return the remainder when checks is divided by group_size
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int sample(int checks, int group_size)
+{
+    return checks % group_size;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int sample(int checks, int groupSize) {
+    return checks % groupSize;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    int checks = 14;
+    int group_size = 4;
+    return checks % group_size;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def sample(checks, group_size):
+    return checks % group_size
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>Pass the two inputs in <code>edi</code> and <code>esi</code>. The signed division leaves the remainder in <code>edx</code>. The result is in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl sample
+sample:
+    movl %edi, %eax
+    cltd
+    idivl %esi
+    movl %edx, %eax
+    ret
+</code></pre>
+</details><nav aria-label="Course"><a rel="prev" href="06-test-a-language-boundary.html">Previous · Check a language boundary with explicit cases</a> · <a href="../index.html">Course contents</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

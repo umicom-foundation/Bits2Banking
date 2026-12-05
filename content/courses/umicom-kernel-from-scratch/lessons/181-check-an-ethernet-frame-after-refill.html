@@ -1,0 +1,61 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/181-check-an-ethernet-frame-after-refill.html
+
+PURPOSE:
+Check an Ethernet frame and its independent copy through the local RV64 QEMU fixture.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check an Ethernet frame after refill | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check an Ethernet frame after refill</h1>
+<p>A network card can reuse a receive buffer after the driver posts it again. An application that still needs the old frame must read from an independent copy. In this lesson the Kernel receives one frame, returns the buffer and checks that its copy still matches.</p>
+<h2>1. Read the fixture</h2>
+<p>In the local Kernel checkout, open <code>tests/virtio_net_fixture/ethernet_fixture.h</code>. The example starts with a broadcast destination, then a local source address and a type reserved for experiments.</p>
+<pre><code>First 6 bytes         Next 6 bytes          Type    Payload
+ff ff ff ff ff ff     02 00 00 00 00 7a     88 b5   00 01 02 … 2d</code></pre>
+<p>The Ethernet header is 14 bytes. The payload is 46 bytes. The C feeder adds a four-byte length before sending the frame to QEMU. QEMU reads that length to separate frames in the stream. Those four bytes are outside the Ethernet frame.</p>
+<h2>2. Compare before and after refill</h2>
+<p>Open <code>platform/qemu-riscv64/network_fixture.c</code>. Find the first call to <code>FixtureMatches</code>. It compares every frame byte and checks where the payload begins. The following poll reposts the descriptor. Find the second call to <code>FixtureMatches</code> and check that it reads the same output.</p>
+<pre><code>Receive into the posted buffer
+         ↓
+Copy the frame and compare 60 bytes
+         ↓
+Clear and repost the original buffer
+         ↓
+Compare the independent copy again
+         ↓
+Wait for device reset before releasing memory</code></pre>
+<h2>3. Follow the two-window check</h2>
+<p>Open <code>docs/VIRTIO_NETWORK_RECEIVE.md</code> in your Kernel checkout and follow “Receive one frame on the same computer”. It gives the build commands and the two launch commands for PowerShell and Bash. The local address is <code>127.0.0.1</code>. Keep it as shown so the example stays on your computer.</p>
+<pre><code>Guest:   UMICOM_KERNEL_VIRTIO_NET_FRAME_WAITING
+Feeder:  Sent 60 Ethernet bytes.
+Guest:   UMICOM_KERNEL_VIRTIO_NET_FRAME_READY
+Guest:   UMICOM_KERNEL_END</code></pre>
+<p>Run the feeder after the waiting line appears. Its message only confirms that it wrote the test bytes. The guest's ready line confirms receipt, an unchanged copy and a completed reset. If the window closes before you send the frame, start QEMU again with both windows ready.</p>
+<p><strong>Recap.</strong> Copy bytes that must outlive a receive buffer. Check the independent copy after refill. Release the shared memory only after the card acknowledges reset.</p>
+<nav aria-label="Lesson links"><a href="180-follow-a-frame-through-a-virtio-receive-queue.html">Previous · Follow a frame through a VirtIO receive queue</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/181-check-an-ethernet-frame-after-refill.md">Markdown edition</a></nav>
+<p><a href="182-find-the-original-pi4-device-tree.html">Next · Find the original Pi 4 device tree</a></p>
+</article></main>
+</body>
+</html>

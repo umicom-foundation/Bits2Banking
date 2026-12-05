@@ -40,3 +40,7 @@ Compare the PHP Manual keyword categories with original PHP, pseudocode and nati
 [Open the illustrated course](../../../courses/learning-php/index.html).
 
 [Design registration and sign-in forms](../../05-engineering/learning-cyber-security/16-design-registration-and-web-login.md) after working through form input and validation.
+
+## Group release checks
+
+[Group release checks in PHP](13-group-release-checks-in-php.md) and run its checks with the examples in the lesson.

@@ -27,7 +27,7 @@
 </ul>
 </section>
 <p>The native reader presents verified text and declared resources. It is not a full web browser and does not run page scripts. Open the course index in a browser when you want the web presentation. A link to material outside the selected pack can be refused by the reader; use the corresponding course pack or browser for that reference. The shelf holds at most 32 packs at once. Remove an unused shelf entry before adding another; this does not delete course files.</p>
-<section id="manuscript-companions"><h2>Larger courses and manuscript companions</h2><p>The larger Framework and LLM courses use two manifests each. The original manifest keeps the HTML course and its stable pack identity. A companion manifest holds the Markdown manuscripts with a distinct pack identity. All lesson files and existing resource identifiers are retained.</p><p>One native pack admits at most 256 resources. HTML and Markdown editions of the same lesson count as two resources. The course list counts lessons, so a course with 152 lessons can exceed the resource limit when both editions are placed in one manifest.</p><p>Load learning-packs/umicom-development-manuscripts.json for the Framework manuscripts, or learning-packs/llm-from-scratch-manuscripts.json for the LLM manuscripts. Each companion begins with an index linking its declared Markdown resources. Keep the complete checkout as the library root.</p><p>A link to the other edition may lie outside the selected pack and be refused by the native reader. Select the other manifest explicitly or use the browser presentation. Loading a companion uses another shelf slot; the shelf supports at most 32 packs.</p><p>Existing checkpoints remain recorded against their original pack, revision and resource identities. A moved manuscript keeps its resource ID, but this does not migrate its previous checkpoint to the companion pack. Review earlier records separately; no completion is inferred from the move.</p><p>After integration, verify each of the four manifests with the existing learning-pack verify command, substituting its path. Then qualify catalogue load, lesson navigation, Back/Forward and checkpoint history. Manifest restructuring and source checks alone do not establish these runtime results.</p></section><section id="compiler-continuation"><h2>Compiler continuation</h2><p><a href="../content/courses/building-a-compiler-in-c/continuation.html">Open the Compiler continuation guide</a>. The main Compiler row counts the 128 lessons in the whole course. The main offline manifest holds 122 lesson pairs. The continuation adds lessons 73 through 78 in both editions. Open the complete checkout as the library root and enter the continuation manifest separately.</p><p><code>learning-packs/building-a-compiler-in-c-continuation.json</code></p><p>Each loaded pack uses one of the 32 shelf places. The combined set exceeds the desktop full-text search budget of 256 documents. For body search, unload the other pack and search one set at a time. Removing a pack from the shelf leaves its files in place.</p><p>On a phone or tablet, use the course’s browser presentation. Native offline reading on mobile has not been qualified.</p></section>
+<section id="manuscript-companions"><h2>Larger courses and manuscript companions</h2><p>The larger Framework and LLM courses use two manifests each. The original manifest keeps the HTML course and its stable pack identity. A companion manifest holds the Markdown manuscripts with a distinct pack identity. All lesson files and existing resource identifiers are retained.</p><p>One native pack admits at most 256 resources. HTML and Markdown editions of the same lesson count as two resources. The course list counts lessons, so a course with 152 lessons can exceed the resource limit when both editions are placed in one manifest.</p><p>Load learning-packs/umicom-development-manuscripts.json for the Framework manuscripts, or learning-packs/llm-from-scratch-manuscripts.json for the LLM manuscripts. Each companion begins with an index linking its declared Markdown resources. Keep the complete checkout as the library root.</p><p>A link to the other edition may lie outside the selected pack and be refused by the native reader. Select the other manifest explicitly or use the browser presentation. Loading a companion uses another shelf slot; the shelf supports at most 32 packs.</p><p>Existing checkpoints remain recorded against their original pack, revision and resource identities. A moved manuscript keeps its resource ID, but this does not migrate its previous checkpoint to the companion pack. Review earlier records separately; no completion is inferred from the move.</p><p>After integration, verify each of the four manifests with the existing learning-pack verify command, substituting its path. Then qualify catalogue load, lesson navigation, Back/Forward and checkpoint history. Manifest restructuring and source checks alone do not establish these runtime results.</p></section><section id="compiler-continuation"><h2>Compiler continuation</h2><!-- Earlier catalogue guidance retained. The companion now includes the rectangular table exercise. <p><a href="../content/courses/building-a-compiler-in-c/continuation.html">Open the Compiler continuation guide</a>. The main Compiler row counts the 128 lessons in the whole course. The main offline manifest holds 122 lesson pairs. The continuation adds lessons 73 through 78 in both editions. Open the complete checkout as the library root and enter the continuation manifest separately.</p> --><p><a href="../content/courses/building-a-compiler-in-c/continuation.html">Open the Compiler continuation guide</a>. The main Compiler row counts the 129 lessons in the whole course. The main offline manifest holds 122 lesson pairs. The continuation includes lessons 73 through 78 and the rectangular initializer lab in both editions. Open the complete checkout as the library root and enter the continuation manifest separately.</p><p><code>learning-packs/building-a-compiler-in-c-continuation.json</code></p><p>Each loaded pack uses one of the 32 shelf places. The combined set exceeds the desktop full-text search budget of 256 documents. For body search, unload the other pack and search one set at a time. Removing a pack from the shelf leaves its files in place.</p><p>On a phone or tablet, use the course’s browser presentation. Native offline reading on mobile has not been qualified.</p></section>
 <h2>Verify files from a terminal</h2>
 <p>After the native umicom command has been built, this command checks every file in one pack without running the lesson examples:</p>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Applications&quot;
@@ -123,7 +123,14 @@
 <tr><td><a href="assembly-foundations.json">Assembly tools and first instructions</a></td><td><code>learning-packs/assembly-foundations.json</code></td><td>3</td></tr>
 <tr><td><a href="tms-cash-forecast-c.json">Follow a cash forecast in C</a></td><td><code>learning-packs/tms-cash-forecast-c.json</code></td><td>2</td></tr>
 <tr><td><a href="language-course-finder.json">Programming languages and the alphabetical course finder</a></td><td><code>learning-packs/language-course-finder.json</code></td><td>155</td></tr>
-<tr><td><a href="library-guides.json">Language introductions, subject tutorials and project user guides</a></td><td><code>learning-packs/library-guides.json</code></td><td>200</td></tr>
+<tr><td><a href="library-guides.json">Language introductions, subject tutorials and project user guides</a></td><td><code>learning-packs/library-guides.json</code></td><td>201</td></tr>
+<tr><td><a href="umicom-kernel-from-scratch-practice.html">Kernel native practice</a></td><td><code>learning-packs/umicom-kernel-from-scratch-practice.json</code></td><td>2</td></tr>
+<tr><td><a href="language-syntax-reference.html">Language syntax reference</a></td><td><code>learning-packs/language-syntax-reference.json</code></td><td>18</td></tr>
+<tr><td><a href="media-desktop-workflows.json">Media Studio desktop lessons</a></td><td><code>learning-packs/media-desktop-workflows.json</code></td><td>3</td></tr>
+<tr><td><a href="healthcare-desktop-workflows.json">Healthcare desktop lessons</a></td><td><code>learning-packs/healthcare-desktop-workflows.json</code></td><td>4</td></tr>
+<tr><td><a href="accountant-desktop-workflows.json">Accountant desktop lessons</a></td><td><code>learning-packs/accountant-desktop-workflows.json</code></td><td>3</td></tr>
+<tr><td><a href="exchange-desktop-workflows.json">Exchange desktop lessons</a></td><td><code>learning-packs/exchange-desktop-workflows.json</code></td><td>4</td></tr>
+<tr><td><a href="desk-desktop-workflows.json">Desk desktop lessons</a></td><td><code>learning-packs/desk-desktop-workflows.json</code></td><td>3</td></tr>
 <tr><td><a href="first-projects.json">First projects in computing</a></td><td><code>learning-packs/first-projects.json</code></td><td>15</td></tr>
 <!-- The previous count is retained for review after adding the common-radix lesson.
 <tr><td>Building a Compiler in C</td><td><code>learning-packs/building-a-compiler-in-c.json</code></td><td>104</td></tr>
@@ -182,8 +189,10 @@
 <!-- The earlier catalogue counted 127 lessons. The current row includes the signed cast exercise.
 <tr><td>Building a Compiler in C</td><td><code>learning-packs/building-a-compiler-in-c.json</code></td><td>127</td></tr>
 -->
-<tr><td>Building a Compiler in C</td><td><code>learning-packs/building-a-compiler-in-c.json</code></td><td>128</td></tr>
-<tr><td>Building a Compiler in C — continuation</td><td><code>learning-packs/building-a-compiler-in-c-continuation.json</code></td><td>6</td></tr>
+<!-- Earlier course count retained. The additional lesson is listed in the matching course. <tr><td>Building a Compiler in C</td><td><code>learning-packs/building-a-compiler-in-c.json</code></td><td>128</td></tr> -->
+<tr><td>Building a Compiler in C</td><td><code>learning-packs/building-a-compiler-in-c.json</code></td><td>129</td></tr>
+<!-- Earlier course count retained. The additional lesson is listed in the matching course. <tr><td>Building a Compiler in C — continuation</td><td><code>learning-packs/building-a-compiler-in-c-continuation.json</code></td><td>6</td></tr> -->
+<tr><td>Building a Compiler in C — continuation</td><td><code>learning-packs/building-a-compiler-in-c-continuation.json</code></td><td>7</td></tr>
 <tr><td>Building a Text Editor in C</td><td><code>learning-packs/building-a-text-editor.json</code></td><td>14</td></tr>
 <!-- Retain the preceding course count for comparison with the counters lesson.
 <tr><td>Building a Web Server in C</td><td><code>learning-packs/building-a-web-server-in-c.json</code></td><td>45</td></tr>
@@ -259,20 +268,36 @@
 <tr><td>Learning Algorithms</td><td><code>learning-packs/learning-algorithms.json</code></td><td>9</td></tr>
 <tr><td>Android Development</td><td><code>learning-packs/learning-android.json</code></td><td>18</td></tr>
 <tr><td>Learning Bootstrap</td><td><code>learning-packs/learning-bootstrap.json</code></td><td>2</td></tr>
-<tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>41</td></tr>
+<!-- The earlier row is retained. The response-time exercise adds one lesson to the course. <tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>41</td></tr> -->
+<!-- The earlier count excludes the six ordered build and language practice lessons. <tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>42</td></tr> -->
+<!-- The old count predates the register and array lessons. <tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>48</td></tr> -->
+<!-- The prior count predates the standard library, maths, recursion, allocation and file lessons. <tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>51</td></tr> -->
+<!-- The prior count predates the build, library and data-type lessons. <tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>61</td></tr> -->
+<!-- The prior count predates the desktop and report workshop. <tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>71</td></tr> -->
+<!-- The prior count predates the checked report and editor appendix. <tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>76</td></tr> -->
+<!-- The earlier count predates the three worked library examples. <tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>80</td></tr> -->
+<!-- Earlier count retained. Two editor and build lessons now follow the basics. <tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>83</td></tr> -->
+<!-- Earlier count retained. The library comparison lab adds one lesson.
+<tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>85</td></tr>
+-->
+<tr><td>Learning C</td><td><code>learning-packs/learning-c.json</code></td><td>86</td></tr>
+<tr><td>Characters and operators in C</td><td><code>learning-packs/c-characters-and-operators.json</code></td><td>4</td></tr>
+<tr><td>Tables, text and file streams in C</td><td><code>learning-packs/c-report-data.json</code></td><td>3</td></tr>
 <tr><td>Learning CMake</td><td><code>learning-packs/learning-cmake.json</code></td><td>12</td></tr>
 <tr><td><a href="learning-cakephp.json">Learning CakePHP</a></td><td><code>learning-packs/learning-cakephp.json</code></td><td>2</td></tr>
 <tr><td><a href="building-umicom-framework-in-java.json">Build an Umicom-style framework from scratch in Java</a></td><td><code>learning-packs/building-umicom-framework-in-java.json</code></td><td>2</td></tr>
 <tr><td><a href="building-umicom-framework-in-php.json">Build an Umicom-style framework from scratch in PHP</a></td><td><code>learning-packs/building-umicom-framework-in-php.json</code></td><td>2</td></tr>
 <tr><td>Learning CodeIgniter</td><td><code>learning-packs/learning-codeigniter.json</code></td><td>2</td></tr>
 <tr><td>Introduction to Computers</td><td><code>learning-packs/learning-computer-architecture.json</code></td><td>8</td></tr>
-<tr><td>Learning C++</td><td><code>learning-packs/learning-cpp.json</code></td><td>9</td></tr>
+<!-- Prior count retained. The new worked examples extend the course. <tr><td>Learning C++</td><td><code>learning-packs/learning-cpp.json</code></td><td>9</td></tr> -->
+<tr><td>Learning C++</td><td><code>learning-packs/learning-cpp.json</code></td><td>10</td></tr>
 <tr><td>Learning CSS</td><td><code>learning-packs/learning-css.json</code></td><td>8</td></tr>
 <tr><td>Learning Cyber Security</td><td><code>learning-packs/learning-cyber-security.json</code></td><td>24</td></tr>
 <!-- Retain the earlier D course count after adding the report review module.
 <tr><td>Learning D Language</td><td><code>learning-packs/learning-d.json</code></td><td>51</td></tr>
 -->
-<tr><td>Learning D Language</td><td><code>learning-packs/learning-d.json</code></td><td>62</td></tr>
+<!-- The prior count is retained. Complete worked lessons extend this course. <tr><td>Learning D Language</td><td><code>learning-packs/learning-d.json</code></td><td>62</td></tr> -->
+<tr><td>Learning D Language</td><td><code>learning-packs/learning-d.json</code></td><td>63</td></tr>
 <tr><td>Learning Data Structures</td><td><code>learning-packs/learning-data-structures.json</code></td><td>25</td></tr>
 <tr><td>Learning Flutter</td><td><code>learning-packs/learning-flutter.json</code></td><td>20</td></tr>
 <tr><td>Learning GTK4</td><td><code>learning-packs/learning-gtk4.json</code></td><td>26</td></tr>
@@ -281,19 +306,23 @@
 <tr><td>Learning iPhone Development</td><td><code>learning-packs/learning-iphone-development.json</code></td><td>18</td></tr>
 <!-- Earlier course count is retained here for review. <tr><td>Learning Java</td><td><code>learning-packs/learning-java.json</code></td><td>10</td></tr> -->
 <!-- Retain the previous Java catalogue row for review. <tr><td>Learning Java</td><td><code>learning-packs/learning-java.json</code></td><td>48</td></tr> -->
-<tr><td>Learning Java</td><td><code>learning-packs/learning-java.json</code></td><td>55</td></tr>
+<!-- The earlier count is retained. The Java grouping exercise extends the course. <tr><td>Learning Java</td><td><code>learning-packs/learning-java.json</code></td><td>55</td></tr> -->
+<tr><td>Learning Java</td><td><code>learning-packs/learning-java.json</code></td><td>56</td></tr>
 <tr><td>Web development and web servers</td><td><code>learning-packs/learning-web-servers.json</code></td><td>22</td></tr>
 <tr><td>Learning JavaScript</td><td><code>learning-packs/learning-javascript.json</code></td><td>13</td></tr>
 <!-- Earlier count retained. Eight opening lessons extend the existing course. <tr><td>Learning Kotlin</td><td><code>learning-packs/learning-kotlin.json</code></td><td>12</td></tr> --><tr><td>Learning Kotlin</td><td><code>learning-packs/learning-kotlin.json</code></td><td>20</td></tr>
 <!-- Earlier count before the receipt MVC lesson.
 <tr><td>Learning Laravel</td><td><code>learning-packs/learning-laravel.json</code></td><td>2</td></tr>
 -->
-<tr><td>Learning Laravel</td><td><code>learning-packs/learning-laravel.json</code></td><td>3</td></tr>
+<!-- Prior count retained. The new worked examples extend the course. <tr><td>Learning Laravel</td><td><code>learning-packs/learning-laravel.json</code></td><td>3</td></tr> -->
+<!-- Prior count retained. The new worked examples extend the course. <tr><td>Learning Laravel</td><td><code>learning-packs/learning-laravel.json</code></td><td>5</td></tr> -->
+<tr><td>Learning Laravel</td><td><code>learning-packs/learning-laravel.json</code></td><td>7</td></tr>
 <tr><td>Learning Linux Development</td><td><code>learning-packs/learning-linux-development.json</code></td><td>3</td></tr>
 <tr><td>Learning NoSQL and MongoDB</td><td><code>learning-packs/learning-nosql.json</code></td><td>8</td></tr>
 <!-- Earlier count retained. Eight foundation lessons extend the original course. <tr><td>Learning Pascal</td><td><code>learning-packs/learning-pascal.json</code></td><td>16</td></tr> -->
 <tr><td>Learning Pascal</td><td><code>learning-packs/learning-pascal.json</code></td><td>24</td></tr>
-<tr><td>Learning PHP</td><td><code>learning-packs/learning-php.json</code></td><td>12</td></tr>
+<!-- Prior count retained. The new worked examples extend the course. <tr><td>Learning PHP</td><td><code>learning-packs/learning-php.json</code></td><td>12</td></tr> -->
+<tr><td>Learning PHP</td><td><code>learning-packs/learning-php.json</code></td><td>13</td></tr>
 <!-- The previous count is retained for review. <tr><td>Learning Pine Script</td><td><code>learning-packs/learning-pinescript.json</code></td><td>2</td></tr> -->
 <tr><td>Learning Pine Script</td><td><code>learning-packs/learning-pinescript.json</code></td><td>10</td></tr>
 <tr><td>Learning Python</td><td><code>learning-packs/learning-python.json</code></td><td>14</td></tr>
@@ -315,7 +344,8 @@
 <!-- Earlier count before the tested receipt endpoint lesson.
 <tr><td>Learning Spring Framework</td><td><code>learning-packs/learning-spring-framework.json</code></td><td>2</td></tr>
 -->
-<tr><td>Learning Spring Framework</td><td><code>learning-packs/learning-spring-framework.json</code></td><td>3</td></tr>
+<!-- The prior count is retained. Complete worked lessons extend this course. <tr><td>Learning Spring Framework</td><td><code>learning-packs/learning-spring-framework.json</code></td><td>3</td></tr> -->
+<tr><td>Learning Spring Framework</td><td><code>learning-packs/learning-spring-framework.json</code></td><td>5</td></tr>
 <!-- Earlier count retained. Two native snapshot lessons extend the same SQL course. <tr><td>Learning SQL</td><td><code>learning-packs/learning-sql.json</code></td><td>11</td></tr> --><!-- Earlier count retained. The observed-edit lesson extends the Learning SQL sequence. <tr><td>Learning SQL</td><td><code>learning-packs/learning-sql.json</code></td><td>13</td></tr> --><!-- Before the outbox foundations and keyword reference, the SQL course had fourteen lessons.
 <tr><td>Learning SQL</td><td><code>learning-packs/learning-sql.json</code></td><td>14</td></tr>
 -->
@@ -365,7 +395,7 @@
 -->
 <!-- Former count retained. The next row matches the current lesson list.
 <tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>148</td></tr>
---><tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>166</td></tr>
+--><tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>250</td></tr>
 <!-- Keep the previous OS row for comparison. The active row includes the dependency diagnostic lesson. -->
 <template data-umicom-preserved-catalogue="previous-os-course-count"><tr><td>Umicom OS from Scratch</td><td><code>learning-packs/umicom-os-from-scratch.json</code></td><td>68</td></tr></template>
 <!-- Retain the previous OS course count after linking the new boot report lesson.
@@ -383,7 +413,9 @@
 <!-- Earlier count retained for review after adding the guest guide lesson.
 <tr><td>Umicom OS from Scratch</td><td><code>learning-packs/umicom-os-from-scratch.json</code></td><td>75</td></tr>
 -->
-<tr><td>Umicom OS from Scratch</td><td><code>learning-packs/umicom-os-from-scratch.json</code></td><td>76</td></tr>
+<!-- The earlier count is retained. The new lesson reviews a standalone Kernel capture. <tr><td>Umicom OS from Scratch</td><td><code>learning-packs/umicom-os-from-scratch.json</code></td><td>76</td></tr> -->
+<!-- Earlier course count retained. The additional lesson is listed in the matching course. <tr><td>Umicom OS from Scratch</td><td><code>learning-packs/umicom-os-from-scratch.json</code></td><td>77</td></tr> -->
+<tr><td>Umicom OS from Scratch</td><td><code>learning-packs/umicom-os-from-scratch.json</code></td><td>78</td></tr>
 <!-- The previous catalogue count remains for review after adding the counted progress lesson.
 <tr><td>Learning Build Systems</td><td><code>learning-packs/learning-build-systems.json</code></td><td>27</td></tr>
 -->
@@ -440,7 +472,7 @@
 -->
 <!-- Former count retained. The next row matches the current lesson list.
 <tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>148</td></tr>
---><tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>166</td></tr>
+--><tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>250</td></tr>
 <tr><td>Accessible Statement Review</td><td><code>learning-packs/accessible-statement-review.json</code></td><td>2</td></tr>
 <tr><td>AngularJS and Legacy Statement Screens</td><td><code>learning-packs/angularjs-legacy-statements.json</code></td><td>3</td></tr>
 <tr><td>Banking Technology Foundations</td><td><code>learning-packs/banking-technology-foundations.json</code></td><td>5</td></tr>
@@ -506,7 +538,12 @@
 -->
 <!-- Former count retained. The next row matches the current lesson list.
 <tr><td>Automated Testing with Umicom Framework</td><td><code>learning-packs/automated-testing-with-umicom.json</code></td><td>19</td></tr>
---><tr><td>Automated Testing with Umicom Framework</td><td><code>learning-packs/automated-testing-with-umicom.json</code></td><td>22</td></tr>
+-->
+<!-- The earlier count is retained. Two output-reuse lessons now follow the CI introduction. <tr><td>Automated Testing with Umicom Framework</td><td><code>learning-packs/automated-testing-with-umicom.json</code></td><td>22</td></tr> -->
+<!-- The earlier count is retained. Two lessons now cover finding and fixing a compiler error.
+<tr><td>Automated Testing with Umicom Framework</td><td><code>learning-packs/automated-testing-with-umicom.json</code></td><td>24</td></tr>
+-->
+<tr><td>Automated Testing with Umicom Framework</td><td><code>learning-packs/automated-testing-with-umicom.json</code></td><td>26</td></tr>
 <tr><td>Programming across languages</td><td><code>learning-packs/programming-across-languages.json</code></td><td>9</td></tr>
 <tr><td>Python 3.14 keyword reference</td><td><code>learning-packs/python-keyword-reference.json</code></td><td>8</td></tr>
 <tr><td>RabbitMQ Outbox Practice in C23</td><td><code>learning-packs/rabbitmq-c23-outbox.json</code></td><td>3</td></tr>
@@ -565,6 +602,230 @@
 <!-- The previous counts are retained for review. The active rows include both new Pi 4 lessons.
 <tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>164</td></tr>
 <tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>164</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both new Cortex-M3 lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>166</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>166</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both new x64 lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>168</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>168</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both x64 cooperative lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>170</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>170</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both new Arm64 lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>172</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>172</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both FAT16 recovery lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>174</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>174</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both read cancellation lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>176</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>176</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both mutation-record lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>178</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>178</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both Ethernet receive lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>180</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>180</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both Pi 4 boot record lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>182</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>182</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both Arm64 fault lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>184</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>184</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both x64 fault lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>186</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>186</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both Cortex-M3 timer-switch lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>188</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>188</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both mounted rename lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>190</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>190</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both Arm64 CVM lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>192</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>192</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both x64 CVM lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>194</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>194</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both VirtIO transmit lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>196</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>196</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both detached FAT16 lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>198</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>198</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both FAT16 scratch inspection lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>200</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>200</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both native CVM result lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>202</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>202</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both CVM console and firmware lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>204</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>204</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both processor state lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>206</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>206</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both CVM expression lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>208</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>208</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both exported boot handoff lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>210</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>210</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both FAT16 recovery preview lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>212</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>212</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both live boot record lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>214</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>214</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both allocator and board boot record lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>216</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>216</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both processor transition lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>218</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>218</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both device and disk observation lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>220</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>220</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both IPC result storage lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>222</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>222</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both IPv6 frame inspection lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>224</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>224</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both pending block reset lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>226</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>226</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both accepted IPC messages lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>228</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>228</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both cached FAT16 entry lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>230</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>230</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both UEFI graphics lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>232</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>232</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both scheduled UDP lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>234</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>234</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both native application lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>236</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>236</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include both native TCP and HTTP lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>238</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>238</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include the TCP finish and reset lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>240</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>240</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include the TCP handshake and receive-gap lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>242</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>242</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include the audio playback and underrun lessons.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>244</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>244</td></tr>
+-->
+
+<!-- Earlier library count retained for review.
+<tr><td><a href="library-guides.json">Language introductions, subject tutorials and project user guides</a></td><td><code>learning-packs/library-guides.json</code></td><td>200</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include the VirtIO display lesson.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>246</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>246</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include the VirtIO display refresh lesson.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>247</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>247</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include the FAT16 recovery lesson.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>248</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>248</td></tr>
+-->
+
+<!-- The previous counts are retained for review. The active rows include the checked-shift report lesson.
+<tr><td>Umicom Kernel from Scratch</td><td><code>learning-packs/umicom-kernel-from-scratch.json</code></td><td>249</td></tr>
+<tr><td>Umicom Kernel from Scratch — Markdown manuscripts</td><td><code>learning-packs/umicom-kernel-from-scratch-manuscripts.json</code></td><td>249</td></tr>
 -->
 
 </main></body></html>

@@ -176,3 +176,5 @@ Change `68` to `50` and expect HTTP `404` because the receipt is missing. Change
 Add a unit test for receipt `92` at position `3`. Then open the corresponding local URL and compare what the unit test proves with what the browser shows. In the [receipt lookup lab](../../../courses/automated-testing-with-umicom/lessons/19-test-a-receipt-lookup.html), compare the same four values and missing result in pseudocode, C, Java, Umicom C, Python and RV64 Assembly. [Follow the receipt through Laravel MVC](../learning-laravel/03-follow-a-receipt-through-mvc.md) to see how a PHP controller sends its result to a template.
 
 [Course contents](index.md) · [Read this lesson as HTML](../../../courses/learning-spring-framework/lessons/03-test-a-receipt-endpoint.html)
+
+[Next · Validate a release-check request](04-validate-a-release-check-request.md)

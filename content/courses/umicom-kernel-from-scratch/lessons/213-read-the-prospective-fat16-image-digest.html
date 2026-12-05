@@ -1,0 +1,58 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/213-read-the-prospective-fat16-image-digest.html
+
+PURPOSE:
+Compare the resulting whole-image digest for both recovery directions.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read the prospective FAT16 image digest | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read the prospective FAT16 image digest</h1>
+<p>Once the planner admits both files, it recovers a separate copy in memory. It gives you the SHA-256 value that copy would have. The two directions can be checked against different hand-prepared results.</p>
+<h2>1. Trace the torn sector</h2>
+<p>In the test fixture, only the first two bytes of sector 3 differ between the old and new sector. The interrupted copy has one byte from each.</p>
+<pre><code>State                 First two bytes of sector 3
+Original              24 25
+Interrupted           42 25
+Replacement           42 43</code></pre>
+<p>The numbers are hexadecimal. Rolling forward uses the replacement sector. Rolling back uses the original sector. The rest of the image is kept from the checked source.</p>
+<h2>2. Read the report fields</h2>
+<p>The sealed fixture is generation 2, operation 67, in slot 1. In either direction the planner reports one changed sector and one torn sector.</p>
+<pre><code>generation         2
+operation          67
+slot               1
+changed_sectors    1
+torn_sectors       1
+result_sha256      SHA-256 of the complete prospective image</code></pre>
+<p>The test computes the expected digest from <code>replacement.raw</code> for forward and <code>original.raw</code> for back. The result includes all sectors, so it covers the source bytes the recovery kept as well as the bytes it replaced.</p>
+<h2>3. Compare both directions on your computer</h2>
+<p>Keep the build from the previous lesson. Run these cases in PowerShell or Bash from the Kernel checkout.</p>
+<pre><code>ctest --test-dir build/fat16-plan --output-on-failure --no-tests=error -R &quot;^kernel[.]host[.]fat16_recovery_plan[.](forward|back)$&quot;</code></pre>
+<p>Expect two selected tests. If one fails, compare the reported generation and operation with the fixture first. Then check which result file belongs to the direction you selected. The command layout and input sizes are in <code>tools/fat16-recovery-audit/MUTATION_SLOT.md</code>.</p>
+<p><strong>Recap.</strong> A preview names the record and reports the digest of the full proposed copy. Keep the recovery direction with the result.</p>
+<nav aria-label="Lesson links"><a href="212-verify-the-two-fat16-recovery-inputs.html">Previous · Verify the two FAT16 recovery inputs</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/213-read-the-prospective-fat16-image-digest.md">Markdown edition</a></nav>
+<p><a href="214-save-the-accepted-arm64-boot-record.html">Next · Save the accepted Arm64 boot record</a></p>
+</article></main>
+</body>
+</html>

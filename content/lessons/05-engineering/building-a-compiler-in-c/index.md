@@ -313,3 +313,7 @@ Choose an input mode, preview a change and submit one complete block.
 Predict the value of a cast and compare checked instruction files.
 
 1. [Read a signed cast in complete C](128-read-a-signed-cast-in-complete-c.md)
+
+## Work with rectangular initializers
+
+- [Initialize a table one cell at a time](129-initialize-a-table-one-cell-at-a-time.md)

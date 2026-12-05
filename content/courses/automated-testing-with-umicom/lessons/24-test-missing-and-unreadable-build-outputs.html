@@ -1,0 +1,157 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/automated-testing-with-umicom/lessons/24-test-missing-and-unreadable-build-outputs.html
+
+PURPOSE:
+Exercise the build reuse rule with named CTest cases.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test missing and unreadable build outputs — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Test missing and unreadable build outputs</h1>
+<p>Open the practice folder from <a href="23-decide-when-to-reuse-a-build-output.html">Decide when to reuse a build output</a>. The C source contains the decision rule, and the header contains its declarations. Now you will check the rule with repeatable examples. A test supplies a known observation, so you can test an unreadable output without changing any real file permissions.</p>
+<h2>1. Make each case report its own result</h2>
+<p>Save the complete file below as <code>test_build_reuse.c</code>. Each row gives the inputs, the observation and the independently chosen answer. The program takes one case name. It exits with <code>0</code> when the answer matches, <code>1</code> when the rule gave the wrong answer, or <code>2</code> when you supplied the wrong case name or number of arguments.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/native/retained-build-output/test_build_reuse.c
+ *
+ * PURPOSE:
+ * Run one named output-reuse case and distinguish test failure from invocation failure.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &quot;build_reuse.h&quot;
+
+#include &lt;stddef.h&gt;
+#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+struct reuse_case {
+    const char *name;
+    unsigned requested;
+    unsigned saved;
+    enum build_output output;
+    enum build_action expected;
+};
+
+static const struct reuse_case cases[] = {
+    {&quot;matching&quot;, 42, 42, BUILD_OUTPUT_MATCHES, BUILD_ACTION_REUSE},
+    {&quot;missing&quot;, 42, 42, BUILD_OUTPUT_MISSING, BUILD_ACTION_REBUILD},
+    {&quot;wrong&quot;, 42, 42, BUILD_OUTPUT_WRONG, BUILD_ACTION_REBUILD},
+    {&quot;unreadable&quot;, 42, 42, BUILD_OUTPUT_UNREADABLE, BUILD_ACTION_STOP},
+    {&quot;changed&quot;, 43, 42, BUILD_OUTPUT_MATCHES, BUILD_ACTION_REBUILD},
+    {&quot;changed_unreadable&quot;, 43, 42, BUILD_OUTPUT_UNREADABLE, BUILD_ACTION_REBUILD},
+};
+
+static const char *action_name(enum build_action action)
+{
+    switch (action) {
+    case BUILD_ACTION_REBUILD:
+        return &quot;rebuild&quot;;
+    case BUILD_ACTION_REUSE:
+        return &quot;reuse&quot;;
+    case BUILD_ACTION_STOP:
+        return &quot;stop and inspect&quot;;
+    }
+
+    return &quot;unknown action&quot;;
+}
+
+static int check_case(const struct reuse_case *entry)
+{
+    const enum build_action actual = decide_build_reuse(entry-&gt;requested, entry-&gt;saved, entry-&gt;output);
+
+    if (actual != entry-&gt;expected) {
+        fprintf(stderr, &quot;%s: expected %s, got %s\n&quot;, entry-&gt;name,
+                action_name(entry-&gt;expected), action_name(actual));
+        return 1;
+    }
+
+    printf(&quot;%s: %s\n&quot;, entry-&gt;name, action_name(actual));
+    return 0;
+}
+
+int main(int argc, char *argv[])
+{
+    if (argc != 2) {
+        fputs(&quot;Supply one test case name.\n&quot;, stderr);
+        return 2;
+    }
+
+    for (size_t index = 0; index &lt; sizeof(cases) / sizeof(cases[0]); ++index) {
+        if (strcmp(argv[1], cases[index].name) == 0) {
+            return check_case(&amp;cases[index]);
+        }
+    }
+
+    fprintf(stderr, &quot;Unknown test case: %s\n&quot;, argv[1]);
+    return 2;
+}
+</code></pre>
+<h2>2. Register the cases with CTest</h2>
+<p>Save this file as <code>CMakeLists.txt</code>. The first part builds the native test program. The loop names each case separately, then tells CTest which argument to pass to the program. This lets you rerun one failure by name.</p>
+<pre><code># Umicom Bits2Banking
+# File: content/labs/native/retained-build-output/CMakeLists.txt
+#
+# PURPOSE:
+# Build a small native test fixture and register six named CTest cases.
+#
+# AUTHOR AND ORGANISATION:
+# Sammy Hegab
+# Umicom Foundation
+#
+# LICENCE:
+# MIT
+
+cmake_minimum_required(VERSION 3.26)
+project(retained_build_output LANGUAGES C)
+
+enable_testing()
+
+add_executable(build-reuse-test build_reuse.c test_build_reuse.c)
+set_target_properties(build-reuse-test PROPERTIES
+    C_STANDARD 23
+    C_STANDARD_REQUIRED YES
+    C_EXTENSIONS NO
+)
+
+foreach(case_name IN ITEMS matching missing wrong unreadable changed changed_unreadable)
+    add_test(NAME &quot;build_reuse.${case_name}&quot; COMMAND build-reuse-test &quot;${case_name}&quot;)
+endforeach()
+</code></pre>
+<h2>3. Build and check all six cases</h2>
+<p>In PowerShell or Bash, open the folder that contains <code>CMakeLists.txt</code>. You need CMake 3.26 or newer, Ninja and a C compiler with C23 support. Check that <code>cmake --version</code> and <code>ninja --version</code> work in that terminal. Then run these commands in order.</p>
+<pre><code class="language-text">cmake -S . -B build -G Ninja
+cmake --build build
+ctest --test-dir build --output-on-failure --no-tests=error
+</code></pre>
+<p>Look for six passing cases. If CTest cannot find the program, check whether the build command finished successfully. If it reports that no tests were found, check that <code>--test-dir build</code> points to the folder you configured.</p>
+<p><img src="../../../assets/illustrations/retained-build-output/retained-output-test-result.png" style="max-width:100%;height:auto" alt="Terminal mock-up showing all six CTest cases and one deliberately wrong expected result"></p>
+<h2>Exercise and explanation</h2>
+<p>In your practice copy of <code>test_build_reuse.c</code>, change just the expected answer for <code>missing</code> from <code>BUILD_ACTION_REBUILD</code> to <code>BUILD_ACTION_REUSE</code>. Leave the decision function alone. Rebuild and run the single case in PowerShell or Bash.</p>
+<pre><code class="language-text">cmake --build build
+ctest --test-dir build -R &quot;^build_reuse[.]missing$&quot; --output-on-failure --no-tests=error
+</code></pre>
+<p>Read <code>missing: expected reuse, got rebuild</code>. This tells you which case ran, what the test asked for, and what the rule returned. Restore <code>BUILD_ACTION_REBUILD</code>, rebuild and rerun the full set.</p>
+<p>Framework checks a similar decision while it runs an incremental build. The classroom program feeds in the observation directly. The Framework regression also checks that a missing artifact queues work again and that a failed inspection leaves the queued stage available for another attempt. In a real build, also inspect the artifact and confirm whether dependent stages ran when they needed to.</p>
+<nav aria-label="Course"><a rel="prev" href="23-decide-when-to-reuse-a-build-output.html">Previous · Decide when to reuse a build output</a> · <a href="../index.html">Course contents</a></nav>
+<p><a href="25-find-the-right-file-in-a-build-log.html">Find the right file in a build log</a></p>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

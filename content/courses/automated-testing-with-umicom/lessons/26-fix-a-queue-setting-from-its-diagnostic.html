@@ -1,0 +1,64 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/automated-testing-with-umicom/lessons/26-fix-a-queue-setting-from-its-diagnostic.html
+
+PURPOSE:
+Check a local program, use the reported location to repair a supplied header, then run it.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fix a queue setting from its diagnostic — Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Fix a queue setting from its diagnostic</h1>
+<p>A small utility reports how many queue slots remain. The limit comes from a header, a separate text file that supplies the program with a definition. You will check a working copy, introduce one error and use the reported location to repair it.</p>
+<h2>1. Put both files in a practice folder</h2>
+<ul>
+<li><a href="../../../labs/native/queue-diagnostics/queue_request.uc">Queue utility</a></li>
+<li><a href="../../../labs/native/queue-diagnostics/queue-settings.h">Queue settings</a></li>
+</ul>
+<p>Save <code>queue_request.uc</code> and <code>queue-settings.h</code> together in a folder where you can edit files. Open a terminal in that folder. The program uses the queue limit and subtracts the two reserved slots.</p>
+<pre><code class="language-c">#include &quot;queue_settings.h&quot;
+
+int main(void) {
+    int reserved_slots = 2;
+    return QUEUE_LIMIT - reserved_slots;
+}</code></pre>
+<p>Make a copy of the header with a space in its name. In PowerShell, run the first command. In Bash, run the second.</p>
+<pre><code class="language-powershell">Copy-Item -LiteralPath './queue-settings.h' -Destination './queue settings.h'</code></pre>
+<pre><code class="language-bash">cp ./queue-settings.h 'queue settings.h'</code></pre>
+<h2>2. Check the working program</h2>
+<p>In either shell, run the following command. It needs an Umicom C compiler whose help lists <code>check SOURCE --diagnostics=gcc</code>.</p>
+<pre><code class="language-text">umicom-c check queue_request.uc --diagnostics=gcc --header queue_settings.h &quot;queue settings.h&quot;</code></pre>
+<p>The name <code>queue_settings.h</code> is the name after <code>#include</code> in the program. The quoted path is the file to read from your folder. Expect a line that starts with <code>Syntax and bytecode structure accepted:</code>. The check examines the source without running the calculation.</p>
+<h2>3. Find a mistake in the header</h2>
+<p>Open <code>queue settings.h</code>. Replace the line <code>#define QUEUE_LIMIT 40</code> with <code>#error &quot;queue limit is missing&quot;</code>, then save it. Repeat the same check. The <code>#error</code> directive deliberately tells the compiler to stop.</p>
+<figure><pre><code>queue settings.h:16:1: error: selected #error directive
+└──── file ────┘ │ │
+                 │ └─ start of the directive
+                 └─── line in the supplied header</code></pre><figcaption>Editor location mock-up. With the supplied header, the directive is on line 16.</figcaption></figure>
+<p>Open the path named before the line and column. The program includes <code>queue_settings.h</code>, but the error points to your physical copy, <code>queue settings.h</code>. Read that file to see the quoted message you wrote.</p>
+<h2>4. Restore the setting and run the program</h2>
+<p>Replace your <code>#error</code> line with <code>#define QUEUE_LIMIT 40</code>. Save the file and run the check from step 2 again. When it is accepted, run the utility.</p>
+<pre><code class="language-text">umicom-c run queue_request.uc --header queue_settings.h &quot;queue settings.h&quot;</code></pre>
+<p>Look for <code>Result: 38</code>. If the compiler says it cannot open the header, check your current directory, the spelling of <code>queue settings.h</code> and the quotes around it.</p>
+<h2>Check your understanding</h2>
+<p>Which value would leave 10 slots after reserving two? Change 40 to 12 in your copy, repeat the check and run the utility. Expect <code>Result: 10</code>. The program file stays the same.</p>
+<nav aria-label="Lesson navigation"><ul>
+<li><a href="../index.html">Course contents</a></li>
+<li><a href="../../../lessons/05-engineering/automated-testing-with-umicom/26-fix-a-queue-setting-from-its-diagnostic.md">Written lesson</a></li>
+<li><a href="25-find-the-right-file-in-a-build-log.html">Find the right file in a build log</a></li>
+</ul></nav>
+</main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

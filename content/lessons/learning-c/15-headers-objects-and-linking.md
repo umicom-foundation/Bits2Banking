@@ -97,7 +97,9 @@ Open [umicom-kernel/cmake/DiskInspection.cmake](https://github.com/umicom-founda
 
 Working with more information · Lesson 4 of 4.
 
-[Previous: Let a function read memory you still own](10-pointers-and-borrowing.md) · [Next: Connect borrowed memory to bounded system input](11-bounded-spans-and-rejection.md)
+[Previous: Let a function read memory you still own](10-pointers-and-borrowing.md) · [Next: Choose a standard-library header](choose-a-standard-library-header.md)
+
+[Go directly to the systems lesson](11-bounded-spans-and-rejection.md).
 
 
 <!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->

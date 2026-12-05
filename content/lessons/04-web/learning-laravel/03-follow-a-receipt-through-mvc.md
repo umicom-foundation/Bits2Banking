@@ -130,3 +130,5 @@ Position 2
 **Recap.** The route matches the URL, the controller decides how to respond, the model supplies the lookup and the view displays the answer. The model can be tested before starting the local server.
 
 [Review the unit tests and CI lesson](../../05-engineering/automated-testing-with-umicom/19-test-a-receipt-lookup.md) · [Return to the course](index.md)
+
+[Next · Check query values and return JSON](04-check-query-values-and-return-json.md)

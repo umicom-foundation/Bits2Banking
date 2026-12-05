@@ -1,0 +1,175 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-java/lessons/group-release-checks-in-java.html
+
+PURPOSE:
+Use integer arithmetic and test three known cases in Java.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Group release checks in Java — Bits2Banking</title>
+  <link rel="stylesheet" href="../../assets/umicom-learning.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning Java</strong>
+</header>
+<main id="main">
+<h1>Group release checks in Java</h1>
+<p>When a release has 14 checks and you review them in groups of four, there are three full groups and two checks left. You will write the calculation in Java, then check four cases with a second class.</p>
+<h2>1. Check the tools and make a practice folder</h2>
+<p>Follow <a href="../../../lessons/03-native-code/learning-java/foundations/01-set-up-java.md">Set up Java on your computer</a> if needed. In PowerShell or Bash, <code>javac -version</code> should show your JDK. Create a new practice folder called <code>release-check-groups</code> and open it in your editor and terminal.</p>
+<h2>2. Work out what the operators do</h2>
+<p><code>14 / 4</code> gives 3 because the operands are whole numbers. <code>14 % 4</code> returns the remainder, 2. The example uses a positive group size. The expression <code>remaining == 0 ? &quot;No partial group&quot; : &quot;Partial group&quot;</code> selects which message to print. Try the calculation on paper before typing.</p>
+<p><img src="../../../assets/illustrations/learning-c/group-release-checks.png" style="max-width:100%;height:auto" alt="Illustration showing why 14 checks make three full groups and leave two checks"></p>
+<h2>3. Write the program and run it</h2>
+<p>Save this file as <code>ReleaseCheckGroups.java</code>. Java uses the same name for the public class and the source file. The <code>remainderFor</code> method takes the two numbers and returns the remainder so the main class and its test can share the calculation.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/java-path/ReleaseCheckGroups.java
+ *
+ * PURPOSE:
+ *   Use integer arithmetic and test three known cases in Java.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+public class ReleaseCheckGroups {
+    static int remainderFor(int checks, int groupSize) {
+        return checks % groupSize;
+    }
+
+    public static void main(String[] args) {
+        final int checks = 14;
+        final int groupSize = 4;
+        int fullGroups = checks / groupSize;
+        int remaining = remainderFor(checks, groupSize);
+
+        System.out.println(&quot;Full groups: &quot; + fullGroups);
+        System.out.println(&quot;Remaining: &quot; + remaining);
+        System.out.println(remaining == 0 ? &quot;No partial group&quot; : &quot;Partial group&quot;);
+    }
+}
+</code></pre>
+<p>Type one line at a time in PowerShell or Bash. Stay in the practice folder.</p>
+<pre><code class="language-text">javac ReleaseCheckGroups.java
+java -cp . ReleaseCheckGroups
+</code></pre>
+<pre><code class="language-text">Full groups: 3
+Remaining: 2
+Partial group
+</code></pre>
+<p>The <code>-cp .</code> option tells Java to look in this folder for the compiled class. If Java cannot find the class, check that the first command succeeded and that you are still in the folder containing <code>ReleaseCheckGroups.class</code>.</p>
+<h2>4. Check four known results</h2>
+<p>Save the second file as <code>ReleaseCheckGroupsTest.java</code> in the same folder.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/java-path/ReleaseCheckGroupsTest.java
+ *
+ * PURPOSE:
+ *   Test the exact and partial group cases.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+public class ReleaseCheckGroupsTest {
+    public static void main(String[] args) {
+        check(14, 4, 2);
+        check(12, 4, 0);
+        check(3, 4, 3);
+        check(-14, 4, -2);
+        System.out.println(&quot;PASS: 4 group cases&quot;);
+    }
+
+    private static void check(int checks, int groupSize, int expected) {
+        int actual = ReleaseCheckGroups.remainderFor(checks, groupSize);
+        if (actual != expected) {
+            throw new AssertionError(&quot;Expected &quot; + expected + &quot;, got &quot; + actual);
+        }
+    }
+}
+</code></pre>
+<pre><code class="language-text">javac ReleaseCheckGroups.java ReleaseCheckGroupsTest.java
+java -cp . ReleaseCheckGroupsTest
+</code></pre>
+<p>Look for <code>PASS: 4 group cases</code>. The cases cover a remainder, an exact group count, a total smaller than one group and a signed correction. For the correction, <code>-14 % 4</code> gives <code>-2</code>, as in C. Each expected value is a number you can check by hand.</p>
+<h2>Exercise and explanation</h2>
+<p>Change <code>check(12, 4, 0)</code> to <code>check(12, 4, 1)</code>, save, compile both files and run the test. It should report <code>Expected 1, got 0</code>. The calculation stays the same. You changed the answer the test expects. Restore the <code>0</code> and rerun to confirm that the tests pass again.</p>
+<p><a href="../../c-characters-and-operators/lessons/group-checks-and-compare-totals.html">Work through the same grouping in C</a>.</p>
+<details><summary>Compare the operation in other languages</summary>
+
+<p>With 14 checks and 4 per group, the remainder is 2. All examples assume a nonnegative count and a positive group size.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">return the remainder when checks is divided by group_size
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int sample(int checks, int group_size)
+{
+    return checks % group_size;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int sample(int checks, int groupSize) {
+    return checks % groupSize;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    int checks = 14;
+    int group_size = 4;
+    return checks % group_size;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def sample(checks, group_size):
+    return checks % group_size
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>Pass the two inputs in <code>edi</code> and <code>esi</code>. The signed division leaves the remainder in <code>edx</code>. The result is in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl sample
+sample:
+    movl %edi, %eax
+    cltd
+    idivl %esi
+    movl %edx, %eax
+    ret
+</code></pre>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="11-install-the-jdk-and-run-a-class.html">Previous · Install the JDK and run a class</a>
+  <a href="../index.html">Course contents</a>
+  <a rel="next" href="12-add-values-in-a-loop.html">Next · Add values in a loop</a>
+</nav>
+<p>Try the same grouping in <a href="../../learning-d/lessons/group-release-checks-with-d.html">D</a> or put it behind a <a href="../../learning-spring-framework/lessons/04-validate-a-release-check-request.html">local Spring endpoint</a>.</p>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

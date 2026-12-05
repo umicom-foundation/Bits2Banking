@@ -11,6 +11,16 @@ Read a script for the explanation, examples and demonstration notes. The times a
 <!-- The first group is separated from the rest of the scripts by its topic.
 ## Video scripts
 -->
+## Welcome to Bits2Banking
+
+[Opening video scripts](scripts/meet-umicom/index.md). Meet the team, then follow the conversation from open source to the computer on the desk.
+
+[Watch “Hey Sammy, what are you working on today?”](scripts/meet-umicom/watch/index.md) · 30 seconds.
+
+## Computer foundations
+
+[Short scripts from computers to C](scripts/computer-foundations/index.md). Start with a handover note, then follow the computer, binary, Assembly and C lessons.
+
 ## First scripts
 
 - [What is a computer?](scripts/01-what-is-a-computer.md) — about 7 minutes. [Written lesson](../lessons/01-computers/01-inside-a-computer.md).

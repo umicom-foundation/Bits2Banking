@@ -41,11 +41,16 @@ The exercises share fictional accounts and transactions. You can start with any 
 
 ## Larger courses and manuscript companions
 
+<!-- Earlier description retained for review. The Kernel now also has a separate native practice pack.
 The larger Framework, LLM and Kernel courses use two manifests each. The original manifest keeps the HTML course and its stable pack identity. A companion manifest holds the Markdown manuscripts with a distinct pack identity. All lesson files and existing resource identifiers are retained.
+-->
+The Framework, LLM and Kernel courses each have an HTML lesson pack and a companion for the Markdown manuscripts. The Kernel also has a practice pack for its C exercises.
 
 One native pack admits at most 256 resources. HTML and Markdown editions of the same lesson count as two resources. The course list counts lessons, so a course with 152 lessons can exceed the resource limit when both editions are placed in one manifest.
 
 Load learning-packs/umicom-development-manuscripts.json for the Framework manuscripts, learning-packs/llm-from-scratch-manuscripts.json for the LLM manuscripts, or learning-packs/umicom-kernel-from-scratch-manuscripts.json for the Kernel manuscripts. Each companion begins with an index linking its declared Markdown resources. Keep the complete checkout as the library root.
+
+For the two C exercises, load [Kernel native practice](umicom-kernel-from-scratch-practice.html). For the lookup tables, load the [Language syntax reference](language-syntax-reference.html). Each guide names the corresponding manifest.
 
 A link to the other edition may lie outside the selected pack and be refused by the native reader. Select the other manifest explicitly or use the browser presentation. Loading a companion uses another shelf slot; the shelf supports at most 32 packs.
 
@@ -166,7 +171,16 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Assembly tools and first instructions | `learning-packs/assembly-foundations.json` | 3 |
 | Follow a cash forecast in C | `learning-packs/tms-cash-forecast-c.json` | 2 |
 | Programming languages and the alphabetical course finder | `learning-packs/language-course-finder.json` | 155 |
-| Language introductions, subject tutorials and project user guides | `learning-packs/library-guides.json` | 200 |
+| Language introductions, subject tutorials and project user guides | `learning-packs/library-guides.json` | 201 |
+| Kernel native practice | `learning-packs/umicom-kernel-from-scratch-practice.json` | 2 |
+| Language syntax reference | `learning-packs/language-syntax-reference.json` | 18 |
+| Accountant desktop lessons | `learning-packs/accountant-desktop-workflows.json` | 3 |
+| Desk desktop lessons | `learning-packs/desk-desktop-workflows.json` | 3 |
+| Exchange desktop lessons | `learning-packs/exchange-desktop-workflows.json` | 4 |
+| Healthcare desktop lessons | `learning-packs/healthcare-desktop-workflows.json` | 4 |
+| Media Studio desktop lessons | `learning-packs/media-desktop-workflows.json` | 3 |
+| Characters and operators in C | `learning-packs/c-characters-and-operators.json` | 4 |
+| Tables, text and file streams in C | `learning-packs/c-report-data.json` | 3 |
 | First projects in computing | `learning-packs/first-projects.json` | 15 |
 | Building a Compiler in C | `learning-packs/building-a-compiler-in-c.json` | 128 |
 | Building a Compiler in C — continuation | `learning-packs/building-a-compiler-in-c-continuation.json` | 6 |
@@ -252,7 +266,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Safer C Programming | `learning-packs/safer-c-programming.json` | 43 |
 | Learning Umicom Framework | `learning-packs/umicom-development.json` | 208 |
 | Learning Umicom Framework — Markdown manuscripts | `learning-packs/umicom-development-manuscripts.json` | 208 |
-| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 166 |
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 250 |
 | Umicom OS from Scratch | `learning-packs/umicom-os-from-scratch.json` | 76 |
 | Learning Build Systems | `learning-packs/learning-build-systems.json` | 35 |
 | Multikernel systems and workload isolation | `learning-packs/multikernel-systems.json` | 11 |
@@ -265,7 +279,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning FreeBASIC | `learning-packs/learning-freebasic.json` | 48 |
 | Native languages through C and assembly | `learning-packs/native-language-interoperability.json` | 12 |
 | Preparing Data for LLM Training | `learning-packs/preparing-llm-training-data.json` | 34 |
-| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 166 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 250 |
 | Accessible Statement Review | `learning-packs/accessible-statement-review.json` | 2 |
 | AngularJS and Legacy Statement Screens | `learning-packs/angularjs-legacy-statements.json` | 3 |
 | Banking Technology Foundations | `learning-packs/banking-technology-foundations.json` | 5 |
@@ -342,6 +356,230 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 <!-- The previous counts are retained for review. The active rows include both new Pi 4 lessons.
 | Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 164 |
 | Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 164 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both new Cortex-M3 lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 166 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 166 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both new x64 lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 168 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 168 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both x64 cooperative lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 170 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 170 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both new Arm64 lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 172 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 172 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both FAT16 recovery lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 174 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 174 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both read cancellation lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 176 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 176 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both mutation-record lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 178 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 178 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both Ethernet receive lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 180 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 180 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both Pi 4 boot record lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 182 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 182 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both Arm64 fault lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 184 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 184 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both x64 fault lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 186 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 186 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both Cortex-M3 timer-switch lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 188 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 188 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both mounted rename lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 190 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 190 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both Arm64 CVM lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 192 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 192 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both x64 CVM lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 194 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 194 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both VirtIO transmit lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 196 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 196 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both detached FAT16 lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 198 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 198 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both FAT16 scratch inspection lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 200 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 200 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both native CVM result lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 202 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 202 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both CVM console and firmware lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 204 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 204 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both processor state lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 206 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 206 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both CVM expression lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 208 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 208 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both exported boot handoff lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 210 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 210 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both FAT16 recovery preview lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 212 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 212 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both live boot record lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 214 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 214 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both allocator and board boot record lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 216 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 216 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both processor transition lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 218 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 218 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both device and disk observation lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 220 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 220 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both IPC result storage lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 222 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 222 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both IPv6 frame inspection lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 224 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 224 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both pending block reset lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 226 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 226 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both accepted IPC messages lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 228 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 228 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both cached FAT16 entry lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 230 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 230 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both UEFI graphics lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 232 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 232 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both scheduled UDP lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 234 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 234 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both native application lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 236 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 236 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include both native TCP and HTTP lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 238 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 238 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include the TCP finish and reset lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 240 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 240 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include the TCP handshake and receive-gap lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 242 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 242 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include the audio playback and underrun lessons.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 244 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 244 |
+-->
+
+<!-- Earlier library count retained for review.
+| Language introductions, subject tutorials and project user guides | `learning-packs/library-guides.json` | 200 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include the VirtIO display lesson.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 246 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 246 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include the VirtIO display refresh lesson.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 247 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 247 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include the FAT16 recovery lesson.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 248 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 248 |
+-->
+
+<!-- The previous counts are retained for review. The active rows include the checked-shift report lesson.
+| Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 249 |
+| Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 249 |
 -->
 
 ## Keep native packs stable during website publication

@@ -76,3 +76,5 @@ In the C fragment `input` is a `struct Amount`. The native lab runs all three ca
 3. If the shell cannot find a compiler or PHP, start with the pseudocode and compare your predicted result with the examples.
 
 [Course contents](index.md) · [Previous lesson · Stream values and read source markers](11-stream-values-and-read-source-markers.md) · [HTML edition](../../../courses/learning-php/lessons/12-use-types-and-contextual-words.html) · [Complete C23 lab](../../../labs/native/php-keyword-comparison/main.c)
+
+[Next · Group release checks in PHP](13-group-release-checks-in-php.md)

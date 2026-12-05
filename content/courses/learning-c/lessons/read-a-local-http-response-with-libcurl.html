@@ -1,0 +1,234 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/read-a-local-http-response-with-libcurl.html
+
+PURPOSE:
+Request a local health response and collect its bytes with a fixed limit.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Read a local HTTP reply with libcurl — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Read a local HTTP reply with libcurl</h1>
+<p>The SQLite lesson read rows from inside the program. Here, a second program already has the information you need. You will ask the Bits2Banking practice server whether it is ready and display its reply in C.</p>
+<h2>1. See where the reply comes from</h2>
+<p><strong>HTTP</strong> is a way for a client to send a request and a server to answer it. In this lesson, the client sends <code>GET /health</code>. The server replies with a number and some text. A status of <code>200</code> means it handled the request successfully. libcurl handles the request and gives your program the status and body separately.</p>
+<p>The address <code>127.0.0.1</code> points back to your own computer. Port <code>8765</code> identifies the practice server. Both programs stay on this computer. You will use the native C server already supplied with the Bits2Banking project.</p>
+<p><img src="../../../assets/illustrations/learning-c/libcurl-local-health.png" style="max-width:100%;height:auto" alt="Diagram showing a GET request from the C client to the local server and a 200 response with a JSON body"></p>
+<h2>2. Prepare the two terminals</h2>
+<p>Use the compiler from <a href="set-up-your-workspace.html">Set up your workspace</a>. You also need Git, CMake 3.24 or newer, Ninja and the libcurl development files. Use your Bits2Banking checkout. If you only have the offline lessons, you can fetch the example sources from PowerShell or Bash by running <code>git clone https://github.com/umicom-foundation/Bits2Banking.git</code>, then <code>cd Bits2Banking</code>.</p>
+<p>On Windows, install the package from the <strong>MSYS2 UCRT64</strong> terminal:</p>
+<pre><code class="language-bash">pacman -S --needed mingw-w64-ucrt-x86_64-curl mingw-w64-ucrt-x86_64-pkgconf
+</code></pre>
+<p>On Ubuntu, use Bash:</p>
+<pre><code class="language-bash">sudo apt install libcurl4-openssl-dev pkg-config
+</code></pre>
+<p>In the terminal used to compile your client, run <code>pkg-config --modversion libcurl</code>. Use libcurl 7.85.0 or later for the protocol option in this lesson.</p>
+<p>In the first terminal, run these commands from the project root. Stop if CMake or the build reports an error. Leave the server running when you see its listening address.</p>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">$env:Path = &#39;C:\msys64\ucrt64\bin;&#39; + $env:Path
+cmake -S &#39;.\labs\native\http-loopback-server&#39; -B &#39;.\build\c-library-server&#39; -G Ninja -DCMAKE_C_COMPILER=gcc -DBUILD_TESTING=OFF
+cmake --build &#39;.\build\c-library-server&#39; --target btb-http-server
+.\build\c-library-server\btb-http-server.exe --port 8765
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">cmake -S labs/native/http-loopback-server -B build/c-library-server -G Ninja -DCMAKE_C_COMPILER=gcc-14 -DBUILD_TESTING=OFF
+cmake --build build/c-library-server --target btb-http-server
+./build/c-library-server/btb-http-server --port 8765
+</code></pre>
+<p>If port <code>8765</code> is in use by an earlier practice server, stop that server first. You can also choose another unused port by changing it in both the launch command and the C URL below.</p>
+<h2>3. Write the client</h2>
+<p>Open the second terminal in your practice folder. Save this program as <code>read_local_health.c</code>. A <strong>callback</strong> is a function you pass to a library so it can call your code at the right time. Our callback receives pieces of the reply. It copies them into a 128-byte array only while they fit. <code>used</code> records exactly how many bytes are in that array, so the program can print the response without looking for a string terminator.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/read_local_health.c
+ *
+ * PURPOSE:
+ *   Read a bounded health response from the Bits2Banking loopback server.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;curl/curl.h&gt;
+#include &lt;stdbool.h&gt;
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;
+
+struct response {
+    char bytes[128];
+    size_t used;
+    bool exceeds_limit;
+};
+
+static size_t collect(char *data, size_t size, size_t count, void *context)
+{
+    struct response *body = context;
+    const size_t space = sizeof body-&gt;bytes - body-&gt;used;
+
+    if (size == 0 || count == 0) {
+        return 0;
+    }
+
+    /* Check before multiplying or copying. A short return stops the transfer. */
+    if (count &gt; space / size) {
+        body-&gt;exceeds_limit = true;
+        return 0;
+    }
+
+    const size_t length = size * count;
+    memcpy(body-&gt;bytes + body-&gt;used, data, length);
+    body-&gt;used += length;
+    return length;
+}
+
+int main(void)
+{
+    if (curl_global_init(CURL_GLOBAL_DEFAULT) != CURLE_OK) {
+        fputs(&quot;Could not start libcurl.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    CURL *request = curl_easy_init();
+    if (request == NULL) {
+        fputs(&quot;Could not create an HTTP request.\n&quot;, stderr);
+        curl_global_cleanup();
+        return EXIT_FAILURE;
+    }
+
+    struct response body = {0};
+    long status = 0;
+    int result = EXIT_FAILURE;
+
+    /* The lesson always uses the local lab server, even on a proxy network. */
+    if (curl_easy_setopt(request, CURLOPT_URL, &quot;http://127.0.0.1:8765/health&quot;) != CURLE_OK ||
+        curl_easy_setopt(request, CURLOPT_PROTOCOLS_STR, &quot;http&quot;) != CURLE_OK ||
+        curl_easy_setopt(request, CURLOPT_NOPROXY, &quot;*&quot;) != CURLE_OK ||
+        curl_easy_setopt(request, CURLOPT_FOLLOWLOCATION, 0L) != CURLE_OK ||
+        curl_easy_setopt(request, CURLOPT_HTTP_VERSION, (long)CURL_HTTP_VERSION_1_1) != CURLE_OK ||
+        curl_easy_setopt(request, CURLOPT_TIMEOUT_MS, 3000L) != CURLE_OK ||
+        curl_easy_setopt(request, CURLOPT_WRITEFUNCTION, collect) != CURLE_OK ||
+        curl_easy_setopt(request, CURLOPT_WRITEDATA, (void *)&amp;body) != CURLE_OK) {
+        fputs(&quot;Could not configure the local request.\n&quot;, stderr);
+    } else {
+        CURLcode transfer = curl_easy_perform(request);
+        if (body.exceeds_limit) {
+            fprintf(stderr, &quot;Response exceeds %zu bytes.\n&quot;, sizeof body.bytes);
+        } else if (transfer != CURLE_OK) {
+            fprintf(stderr, &quot;Transfer failed: %s\n&quot;, curl_easy_strerror(transfer));
+        } else if (curl_easy_getinfo(request, CURLINFO_RESPONSE_CODE, &amp;status) != CURLE_OK) {
+            fputs(&quot;Could not read the HTTP status.\n&quot;, stderr);
+        } else if (status != 200) {
+            fprintf(stderr, &quot;Unexpected HTTP status: %ld\n&quot;, status);
+        } else if (printf(&quot;HTTP %ld\n&quot;, status) &lt; 0 ||
+                   fwrite(body.bytes, 1, body.used, stdout) != body.used ||
+                   fflush(stdout) == EOF) {
+            fputs(&quot;Could not display the response.\n&quot;, stderr);
+        } else {
+            result = EXIT_SUCCESS;
+        }
+    }
+
+    curl_easy_cleanup(request);
+    curl_global_cleanup();
+    return result;
+}
+</code></pre>
+<p>The callback returns the number of bytes copied. When a piece is too large, the callback stops the transfer. The program prints the body only after the transfer succeeds and the server returns <code>200</code>. The request uses the fixed loopback address, skips proxies, and waits at most three seconds.</p>
+<h2>4. Build it and read the reply</h2>
+<p>PowerShell with the UCRT64 bin directory on its path:</p>
+<pre><code class="language-powershell">$flags = (pkg-config --cflags --libs libcurl) -split &#39;\s+&#39; | Where-Object { $_ }
+gcc -std=c23 -Wall -Wextra -Wpedantic read_local_health.c -o read_local_health.exe @flags
+.\read_local_health.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic read_local_health.c $(pkg-config --cflags --libs libcurl) -o read_local_health
+./read_local_health
+</code></pre>
+<pre><code class="language-text">HTTP 200
+{&quot;service&quot;:&quot;bits2banking-http-lab&quot;,&quot;status&quot;:&quot;ready&quot;}
+</code></pre>
+<p>The first line comes from the status. The second is the body supplied by the server. If the compiler cannot find <code>curl/curl.h</code>, check that <code>pkg-config --cflags libcurl</code> exits successfully in the same terminal.</p>
+<h2>Exercise and explanation</h2>
+<p>Leave the server running and change <code>bytes[128]</code> to <code>bytes[16]</code>. Build the client again. The response is longer than 16 bytes, so it should print <code>Response exceeds 16 bytes.</code> without showing a partial reply. Restore the array to 128 bytes when you finish.</p>
+<p>Now return to the first terminal and stop the server with <strong>Ctrl+C</strong>. Run the client again in the second terminal. The diagnostic should begin <code>Transfer failed:</code>. There is no status or body because no server accepted the request.</p>
+<details><summary>Compare the small calculation in other languages</summary>
+
+<p>For one-byte units, the decision is whether the incoming byte count fits in the space left. With 12 bytes and 16 bytes of space the answer is 1. With 20 bytes the answer is 0.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">return 1 if incoming is at most remaining, otherwise return 0
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int fits(unsigned incoming, unsigned remaining)
+{
+    return incoming &lt;= remaining;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int fits(int incoming, int remaining) {
+    return incoming &lt;= remaining ? 1 : 0;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    int incoming = 12;
+    int remaining = 16;
+    if (incoming &lt;= remaining) return 1;
+    return 0;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def fits(incoming, remaining):
+    return int(incoming &lt;= remaining)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>Put <code>incoming</code> in <code>edi</code> and <code>remaining</code> in <code>esi</code>. The return value is in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    xorl %eax, %eax
+    cmpl %esi, %edi
+    setbe %al
+    ret
+</code></pre>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="read-a-check-count-with-sqlite.html">Previous · Read a check count from SQLite in C</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="draw-check-progress-with-sdl2.html">Next · Draw a check progress bar with SDL2</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

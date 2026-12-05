@@ -1,0 +1,53 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/175-read-a-sector-after-a-partial-write.html
+
+PURPOSE:
+Compare the bytes that survive a failed sector write on a disposable fixture.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read a sector after a partial write | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read a sector after a partial write</h1>
+<p>The first data write in this Kernel exercise starts at byte zero of <code>FRAG.BIN</code>. Its first sector holds 512 bytes. The simulated device copies the first 256 bytes of that sector and then reports an error. By this point both dirty markers are already on disk. The file write returns an error and reports zero accepted bytes in both cases you will try.</p>
+<h2>1. Predict which bytes survive</h2>
+<p>Write down what you expect at offset 255 and at offset 256. Offset 255 is the last byte in the new prefix. Offset 256 is the first byte the device did not change. On a cached device the unflushed prefix disappears during the restart. A device with immediate persistence keeps it.</p>
+<pre><code>Offsets in the first sector  0 ................. 255 | 256 ............... 511
+After cached restart          Original bytes         | Original bytes
+After immediate persistence   New bytes              | Original bytes</code></pre>
+<h2>2. Follow the read in C</h2>
+<p>Open <code>tests/disk_writable_filesystem/mounted_restart_cases.inc</code> in the local Kernel checkout. Find the call to <code>UmicomKernelBlockRead</code>. The fixture opens a fresh read-only block handle. The read uses the address of the affected sector, a count of one sector, and a 512-byte output buffer.</p>
+<pre><code>UmicomU8 sectorBytes[512];
+UmicomKernelBlockStatus status = UmicomKernelBlockRead(
+    &amp;domain, handle, sector, 1U, sectorBytes, sizeof sectorBytes);</code></pre>
+<p>The test checks that the call succeeded before comparing the buffer with the expected bytes. A separate read-only filesystem mount refuses both images because both FAT copies are dirty. Reading the device sector directly gives you evidence even when the filesystem cannot open the file.</p>
+<h2>3. Check the two data cases</h2>
+<p>Reuse the build from the previous lesson. In PowerShell or Bash, run the following command from the Kernel checkout.</p>
+<pre><code>ctest --test-dir build/disk-writable-filesystem --output-on-failure --no-tests=error -R &quot;^disk-writable-filesystem[.]restart[.]data-&quot;</code></pre>
+<p>CTest should list <code>data-cached</code> and <code>data-eager</code>. Both check the full surviving image against the fixture and expect the fresh mount to report a dirty volume. If a case fails, read its first assertion and see whether it concerns the write result, the raw bytes, or the mount attempt. Keep the original fixture available for comparison.</p>
+<p><strong>Recap.</strong> Use the write result to decide whether the operation was accepted. Use a read-only comparison to see what reached storage before the error.</p>
+<nav aria-label="Lesson links"><a href="174-check-what-a-fat16-dirty-marker-tells-you.html">Previous · Check what a FAT16 dirty marker tells you</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/175-read-a-sector-after-a-partial-write.md">Markdown edition</a></nav>
+<p><a href="176-stop-a-disk-read-before-it-starts.html">Next · Stop a disk read before it starts</a></p>
+</article></main>
+</body>
+</html>

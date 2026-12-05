@@ -73,4 +73,8 @@ Add `assert(remainingLessons(8, 3) == 5);` inside `unittest`, then rebuild with 
 
 [Previous lesson](01-install-and-run.md) · [Course contents](index.md) · [Learning C](../../learning-c/index.md)
 
-[Next lesson: Apply an existing function to a sequence](03-apply-a-function-to-a-sequence.md)
+[Next · Group release checks with D](group-release-checks-with-d.md)
+
+[Go directly to apply an existing function to a sequence](03-apply-a-function-to-a-sequence.md).
+
+<!-- Earlier route retained. The grouping exercise now sits between the same chapters. [Next lesson: Apply an existing function to a sequence](03-apply-a-function-to-a-sequence.md) -->

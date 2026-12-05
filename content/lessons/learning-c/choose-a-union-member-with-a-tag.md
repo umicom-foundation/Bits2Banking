@@ -1,0 +1,184 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/choose-a-union-member-with-a-tag.md
+
+PURPOSE:
+Hold either a count or a duration and use a tag to select the stored member.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+# Choose a union member with a tag
+
+A report line can carry a check count or an elapsed time. A **union**
+lets those alternatives use the same storage. Add a **tag**, which is
+an ordinary enum field that says which alternative you stored.
+
+## 1. Match the tag to the member
+
+```text
+kind is measurement_count     -> value.count
+kind is measurement_duration  -> value.milliseconds
+```
+
+A structure stores its fields separately. Inside the union, the two
+member types share storage. The tag is outside the union, so it remains
+available when you choose what to read.
+
+## 2. Save the complete program
+
+Save as `measurement_value.c`.
+
+```c
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/measurement_value.c
+ *
+ * PURPOSE:
+ *   Hold either a count or a duration and use a tag to select the stored member.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include <stdio.h>
+
+enum MeasurementKind {
+    measurement_count,
+    measurement_duration
+};
+
+struct Measurement {
+    enum MeasurementKind kind;
+    union {
+        unsigned count;
+        double milliseconds;
+    } value;
+};
+
+static void print_measurement(const struct Measurement *measurement)
+{
+    switch (measurement->kind) {
+    case measurement_count:
+        printf("Checks: %u\n", measurement->value.count);
+        break;
+    case measurement_duration:
+        printf("Duration: %.1f ms\n", measurement->value.milliseconds);
+        break;
+    default:
+        puts("Unknown measurement kind.");
+        break;
+    }
+}
+
+int main(void)
+{
+    const struct Measurement checks = {
+        .kind = measurement_count,
+        .value = {.count = 3U}
+    };
+    const struct Measurement elapsed = {
+        .kind = measurement_duration,
+        .value = {.milliseconds = 7.5}
+    };
+
+    print_measurement(&checks);
+    print_measurement(&elapsed);
+    return 0;
+}
+```
+
+A name such as `.milliseconds` in an initialiser selects the field when
+you create the value. The initialiser for `elapsed` selects the duration
+tag and writes the matching union member. The switch in the reader
+chooses the same member. Keep both choices together when an existing
+record changes its kind.
+
+## 3. Build and run
+
+PowerShell:
+
+```powershell
+gcc -std=c23 -Wall -Wextra -Wpedantic measurement_value.c -o measurement_value.exe
+.\measurement_value.exe
+```
+
+Bash:
+
+```bash
+gcc-14 -std=c23 -Wall -Wextra -Wpedantic measurement_value.c -o measurement_value
+./measurement_value
+```
+
+Expected terminal output (mock-up):
+
+```text
+Checks: 3
+Duration: 7.5 ms
+```
+
+## Exercise and explanation
+
+Change the first count to six. The count line changes and the duration
+line stays at 7.5 ms. To make the first record a duration instead, change
+both its tag and the named member in its initialiser. The switch would
+otherwise look at a member that does not describe the stored value.
+
+<details><summary>Compare the same operation in other languages</summary>
+
+These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
+
+**Pseudocode**
+
+```text
+for a count measurement, display its value 3
+```
+
+**C**
+
+```c
+unsigned value = checks.value.count;
+```
+
+**Java**
+
+```java
+int countValue = 3;
+```
+
+**Umicom C**
+
+```c
+int main(void) { return 3; }
+```
+
+**Python**
+
+```python
+count_value = 3
+```
+
+**x86-64 Assembly (GNU syntax)**
+
+```asm
+.text
+.globl compare_result
+compare_result:
+    movl $3, %eax
+    ret
+```
+
+Result: 3 for the fixed count record. The complete example selects it by its tag.
+
+</details>
+
+[Previous · Group fields in a structure](group-fields-in-a-structure.md) · [Course contents](index.md) · [Next · Read and change bitfields](read-and-change-bitfields.md)

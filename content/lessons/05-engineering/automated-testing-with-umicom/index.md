@@ -57,6 +57,16 @@ Write an expected result → Test one lookup → Read a CI workflow summary
 
 Take the lookup route to practise unit testing. Follow the target operations route when you need to review what a test is allowed to do before it starts.
 
+## Check when a build can reuse its output
+
+- [Decide when to reuse a build output](23-decide-when-to-reuse-a-build-output.md)
+- [Test missing and unreadable build outputs](24-test-missing-and-unreadable-build-outputs.md)
+
+## Follow a compiler diagnostic
+
+- [Find the right file in a build log](25-find-the-right-file-in-a-build-log.md)
+- [Fix a queue setting from its diagnostic](26-fix-a-queue-setting-from-its-diagnostic.md)
+
 ## Try the optional native lab
 
 The readings start with simple examples. For the optional native lab, use a C23 compiler and a Framework SDK with `UmiUatCheckTargetAdmission`.

@@ -1,0 +1,170 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/measure-magnitudes-and-distances.html
+
+PURPOSE:
+Compare integer and floating-point magnitudes and find the length of a diagonal.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Measure magnitudes and distances — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Measure magnitudes and distances</h1>
+<p>A chart marker moves three grid units across and four down. The distance
+between its start and end points is five grid units. This lesson uses
+<code>hypot</code> to find that distance and separates it from the sign of a reading.</p>
+<h2>1. Choose a function by the input type</h2>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Function</th>
+<th>Example result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>int</code></td>
+<td><code>abs</code> from <code>&lt;stdlib.h&gt;</code></td>
+<td><code>abs(-3)</code> gives 3</td>
+</tr>
+<tr>
+<td><code>long</code></td>
+<td><code>labs</code> from <code>&lt;stdlib.h&gt;</code></td>
+<td><code>labs(-120L)</code> gives 120</td>
+</tr>
+<tr>
+<td><code>double</code></td>
+<td><code>fabs</code> from <code>&lt;math.h&gt;</code></td>
+<td><code>fabs(-1.25)</code> gives 1.25</td>
+</tr>
+<tr>
+<td>Nonnegative <code>double</code></td>
+<td><code>sqrt</code> from <code>&lt;math.h&gt;</code></td>
+<td><code>sqrt(25.0)</code> gives 5.0</td>
+</tr>
+<tr>
+<td>Two <code>double</code> components</td>
+<td><code>hypot</code> from <code>&lt;math.h&gt;</code></td>
+<td><code>hypot(3.0, 4.0)</code> gives 5.0</td>
+</tr>
+</tbody></table>
+<p>Keep the signs if you need to know direction. Use the magnitude when
+you only need size. For <code>abs</code> and <code>labs</code>, the positive answer must fit
+the result type. The most negative signed value can fail that rule.</p>
+<h2>2. Build the example</h2>
+<p>Save as <code>measure_distance.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/measure_distance.c
+ *
+ * PURPOSE:
+ *   Compare integer and floating-point magnitudes and find the length of a diagonal.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;math.h&gt;
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(void)
+{
+    int difference = -3;
+    long offset = -120L;
+    double correction = -1.25;
+    double across = 3.0;
+    double down = 4.0;
+
+    printf(&quot;Difference magnitude: %d\n&quot;, abs(difference));
+    printf(&quot;Offset magnitude: %ld\n&quot;, labs(offset));
+    printf(&quot;Correction magnitude: %.2f\n&quot;, fabs(correction));
+    printf(&quot;Diagonal with hypot: %.2f\n&quot;, hypot(across, down));
+    printf(&quot;Square root of 25: %.2f\n&quot;, sqrt(25.0));
+    return 0;
+}
+</code></pre>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic measure_distance.c -o measure_distance.exe
+.\measure_distance.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic measure_distance.c -lm -o measure_distance
+./measure_distance
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Difference magnitude: 3
+Offset magnitude: 120
+Correction magnitude: 1.25
+Diagonal with hypot: 5.00
+Square root of 25: 5.00
+</code></pre>
+<p><code>hypot</code> represents the diagonal of a right-angled triangle. For small
+values like these, you can check it on paper. Square three and four,
+add 9 and 16, then find the square root of 25. In a program, <code>hypot</code>
+also avoids intermediate range problems that can arise from
+squaring large values yourself. The final result still has to fit.</p>
+<h2>Exercise and explanation</h2>
+<p>Change the two grid distances to 5.0 and 12.0. The diagonal becomes
+13.00. The last line still displays 5.00 because it takes the square root
+of a separate, fixed number.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">distance = square root of (3 squared + 4 squared)
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">double distance = hypot(3.0, 4.0);
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">double distance = Math.hypot(3.0, 4.0);
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 3 * 3 + 4 * 4; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">from math import hypot
+distance = hypot(3, 4)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $25, %eax
+    ret
+</code></pre>
+<p>Result: 5 grid units. The integer examples return 25, the squared distance before the square root.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="choose-a-standard-library-header.html">Previous · Choose a standard-library header</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="calculate-with-angles.html">Next · Calculate with angles</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

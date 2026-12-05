@@ -1,0 +1,188 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/read-and-write-one-character.html
+
+PURPOSE:
+Read the first status character and echo a supported report code.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Read and write one character in C — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Read and write one character in C</h1>
+<p>A small status report can begin with one code. Use <code>R</code> for ready and
+<code>H</code> for hold. In this exercise the program reads the first character
+from the terminal. Try one letter followed by Enter.</p>
+<p>Read <a href="average-three-response-times.html">the average exercise</a> first to see
+what it means for a program to read input and write output.</p>
+<h2>1. Save the source</h2>
+<p>Save this program as <code>read_status.c</code> in your practice folder.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/read_status.c
+ *
+ * PURPOSE:
+ *   Read the first status character and echo a supported report code.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int status = getchar();
+    if (status == EOF) {
+        fputs(ferror(stdin) ? &quot;Could not read the status.\n&quot;
+                            : &quot;No status was entered.\n&quot;, stderr);
+        return 1;
+    }
+    if (status != 'R' &amp;&amp; status != 'H') {
+        fputs(&quot;Enter R for ready or H for hold.\n&quot;, stderr);
+        return 1;
+    }
+
+    if (fputs(&quot;Status: &quot;, stdout) == EOF ||
+        putchar(status) == EOF || putchar('\n') == EOF ||
+        fflush(stdout) == EOF) {
+        return 1;
+    }
+    return 0;
+}
+</code></pre>
+<p><code>getchar()</code> reads the next character from standard input. Keep its result
+in an <code>int</code> so you can compare it with <code>EOF</code> before treating it as a
+character. <code>EOF</code> can mean there is no more input or that reading failed.
+<code>ferror(stdin)</code> distinguishes the failure. <code>putchar</code> writes one character
+to standard output, and the second call writes the newline.</p>
+<h2>2. Build and run</h2>
+<p>In PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic read_status.c -o read_status.exe
+.\read_status.exe
+</code></pre>
+<p>In Bash with the course&#39;s Ubuntu tools:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic read_status.c -o read_status
+./read_status
+</code></pre>
+<p>Expected terminal view (mock-up). The first line is what you type.</p>
+<pre><code class="language-text">R
+Status: R
+</code></pre>
+<p>A console normally waits for Enter before passing the line to the program.
+The program uses just the first character. Pressing Enter on an empty line
+sends a newline, which is rejected as an invalid code. Leading spaces are
+also read as characters.</p>
+<h2>3. Read the escape spellings</h2>
+<table>
+<thead>
+<tr>
+<th>Spelling</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>&#39;\n&#39;</code></td>
+<td>Newline</td>
+</tr>
+<tr>
+<td><code>&#39;\t&#39;</code></td>
+<td>Tab</td>
+</tr>
+<tr>
+<td><code>&#39;\r&#39;</code></td>
+<td>Carriage return</td>
+</tr>
+<tr>
+<td><code>&#39;\b&#39;</code></td>
+<td>Backspace</td>
+</tr>
+<tr>
+<td><code>&#39;\\&#39;</code></td>
+<td>Backslash</td>
+</tr>
+<tr>
+<td><code>&#39;\&#39;&#39;</code></td>
+<td>Single quote</td>
+</tr>
+<tr>
+<td><code>&#39;\122&#39;</code> and <code>&#39;\x52&#39;</code></td>
+<td>Octal and hexadecimal forms of 82. This is the code for <code>R</code> in ASCII.</td>
+</tr>
+</tbody></table>
+<p>Use <code>&#39;R&#39;</code> for the status check. Writing the character makes its meaning
+clear and leaves its code to the C implementation. A displayed character can take several bytes in a multibyte encoding. This
+exercise uses the two single-byte status codes.</p>
+<h2>Exercise and explanation</h2>
+<p>Run the program with <code>H</code>. It prints <code>Status: H</code>. Run it with <code>X</code> and check
+that it prints the message about the two permitted codes. Press Enter on
+an empty line. It gives the same error because the newline is present and
+is neither supported letter.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">accepted = first character is &#39;R&#39; or is &#39;H&#39;
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int accepted = status == &#39;R&#39; || status == &#39;H&#39;;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">boolean accepted = status == &#39;R&#39; || status == &#39;H&#39;;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { int status = 82; return status == 82 || status == 72; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">accepted = status in (&#39;R&#39;, &#39;H&#39;)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $82, %eax
+    cmpl $82, %eax
+    je .Laccept
+    cmpl $72, %eax
+    je .Laccept
+    xorl %eax, %eax
+    ret
+.Laccept:
+    movl $1, %eax
+    ret
+</code></pre>
+<p>Result: with R, the decision is true (1). The Assembly and Umicom C samples use ASCII 82 for R and 72 for H.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="follow-one-file-through-the-compiler.html">Previous · Follow one C file through the compiler</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="divide-work-into-batches.html">Next · Divide work into batches</a>
+</nav>
+<p>For more practice, follow <a href="../../c-characters-and-operators/index.html">Characters and operators in C</a>.</p>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

@@ -58,3 +58,5 @@ Unknown guide topic. Type guide to see the available topics.
 Use [the evidence lesson](06-read-qualification-evidence.md) to record which image and boot mode produced each transcript.
 
 [Previous · Compare edition plans](75-compare-edition-plans.md) · [Course outline](index.md) · [Read this lesson in HTML](../../../courses/umicom-os-from-scratch/lessons/76-read-the-guide-inside-the-guest.html)
+
+[Try the next practice · Read one x86-64 Kernel handoff](77-read-one-x64-kernel-handoff.md)

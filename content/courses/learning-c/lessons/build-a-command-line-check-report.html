@@ -1,0 +1,211 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/build-a-command-line-check-report.html
+
+PURPOSE:
+Read a short local test log and report passed, failed and skipped checks separately.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build a complete command-line check report — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Build a complete command-line check report</h1>
+<p>You can now put together a complete command-line tool. It reads a
+practice log and reports how many checks passed, failed, or were skipped.
+The program reads the log without changing it.</p>
+<h2>1. Make the input file</h2>
+<p>Open your practice folder and create <code>check-results.txt</code> with the four
+lines below. Press Enter after the last line and save it as plain text.</p>
+<pre><code class="language-text">pass
+skip
+fail
+pass
+</code></pre>
+<p>The expected totals are two passed, one failed and one skipped.
+Write the totals down before running the program. You can then check
+whether the program agrees.</p>
+<h2>2. Make the program</h2>
+<p>Create <code>check_report_cli.c</code> and type the complete example.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/check_report_cli.c
+ *
+ * PURPOSE:
+ *   Read a short local test log and report passed, failed and skipped checks separately.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;
+
+struct Counts {
+    unsigned passed;
+    unsigned failed;
+    unsigned skipped;
+};
+
+static int read_results(FILE *input, struct Counts *out)
+{
+    struct Counts counts = {0};
+    size_t records = 0;
+    char line[32];
+
+    while (fgets(line, sizeof line, input) != NULL) {
+        size_t length = strlen(line);
+        if (records == 100U || length == 0U || line[length - 1U] != '\n') {
+            return 0;
+        }
+
+        line[--length] = '\0';
+        if (length &gt; 0U &amp;&amp; line[length - 1U] == '\r') {
+            line[--length] = '\0';
+        }
+
+        if (strcmp(line, &quot;pass&quot;) == 0) {
+            ++counts.passed;
+        } else if (strcmp(line, &quot;fail&quot;) == 0) {
+            ++counts.failed;
+        } else if (strcmp(line, &quot;skip&quot;) == 0) {
+            ++counts.skipped;
+        } else {
+            return 0;
+        }
+        ++records;
+    }
+
+    if (ferror(input)) {
+        return 0;
+    }
+
+    /* Publish the report only after checking all of the input. */
+    *out = counts;
+    return 1;
+}
+
+int main(int argc, char *argv[])
+{
+    if (argc != 2 || argv[1][0] == '\0') {
+        fputs(&quot;Provide one check-results filename.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    FILE *input = fopen(argv[1], &quot;r&quot;);
+    if (input == NULL) {
+        perror(&quot;Could not open the check results&quot;);
+        return EXIT_FAILURE;
+    }
+
+    struct Counts counts;
+    int read_ok = read_results(input, &amp;counts);
+    int close_ok = fclose(input) == 0;
+    if (!read_ok || !close_ok) {
+        fputs(&quot;Could not read a complete check report.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    printf(&quot;Passed: %u\nFailed: %u\nSkipped: %u\n&quot;,
+           counts.passed, counts.failed, counts.skipped);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p><code>main</code> checks the argument and opens the supplied file. <code>read_results</code>
+walks through the records one line at a time. It removes the line
+ending and uses <code>strcmp</code> to decide which field of the structure to
+increase.</p>
+<p>The input rules are small enough to check by hand. Each line needs a
+terminating newline and must contain only <code>pass</code>, <code>fail</code>, or <code>skip</code>.
+The program refuses incomplete lines, unrecognised records and files
+with more than 100 records. A skipped check has a separate tally.</p>
+<p>The local structure holds counts while the file is being read.
+The result is copied back to <code>main</code> only after checking the full
+input. <code>main</code> closes the file before showing the totals.</p>
+<h2>3. Compile, run and check each line</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic check_report_cli.c -o check_report_cli.exe
+.\check_report_cli.exe check-results.txt
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic check_report_cli.c -o check_report_cli
+./check_report_cli check-results.txt
+</code></pre>
+<p><img src="../../../assets/illustrations/learning-c/check-report-cli-result.png" style="max-width:100%;height:auto" alt="PowerShell terminal mock-up showing the command and the results Passed: 2, Failed: 1, Skipped: 1"></p>
+<p>If the file cannot be opened, list the practice folder and compare
+the full filename with your command. If the program rejects the report,
+check the spelling of each record and the newline at the end.</p>
+<h2>Exercise and explanation</h2>
+<p>First add another <code>skip</code> on its own line and run the executable again.
+Only the skipped count should increase, to two. Then try a line that
+says <code>done</code>. The program should print the error and no totals, because
+a partly counted report could give the reader the wrong result.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">count how many entries equal pass in pass, skip, fail, pass
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned passed = 1U + 0U + 0U + 1U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int passed = 1 + 0 + 0 + 1;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 1 + 0 + 0 + 1; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">passed = [&#39;pass&#39;, &#39;skip&#39;, &#39;fail&#39;, &#39;pass&#39;].count(&#39;pass&#39;)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $2, %eax
+    ret
+</code></pre>
+<p>Result: 2 checks passed. The complete C program also counts and displays failures and skips.</p>
+</details>
+<nav aria-label="Course">
+  <!-- The new preceding lesson is ncurses. The earlier SQLite link remains available. <a rel="prev" href="read-a-check-count-with-sqlite.html">Previous · Read a check count from SQLite in C</a> -->
+  <a rel="prev" href="update-a-report-with-ncurses.html">Previous · Update a terminal checklist with ncurses</a>
+  <a href="read-a-check-count-with-sqlite.html">Go directly to: Read a check count from SQLite in C</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <!-- The earlier Next link is retained. The bounds lesson leads to the same systems reading. <a rel="next" href="11-bounded-spans-and-rejection.html">Next · Connect borrowed memory to bounded system input</a> -->
+  <a rel="next" href="check-the-number-and-label.html">Next · Check a report number and label before using them</a>
+  <a href="11-bounded-spans-and-rejection.html">Earlier route · Connect borrowed memory to bounded system input</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

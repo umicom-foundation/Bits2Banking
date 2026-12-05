@@ -403,6 +403,7 @@ nav:
           - "Develop with Umicom C": lessons/03-native-code/developing-with-umicom-c/index.md
           - "Build with the installed Framework SDK": simple-steps/framework-sdk-venue-report/index.md
           - "Prepare and verify boot media": simple-steps/boot-media/index.md
+          - "Review a virtual PC": simple-steps/boot-media/review-a-pc-guest.md
           - "Boot the ARM64 Foundation in QEMU": simple-steps/boot-media/review-foundation-aarch64.md
           - "Read a Secure Boot decision": simple-steps/boot-media/review-secure-boot.md
           - "Compare two signed boot files": simple-steps/boot-media/compare-signed-release-entries.md
@@ -436,6 +437,28 @@ nav:
       - "Language introductions": library/languages/index.md
       - "Subject tutorials": library/subjects/index.md
       - "Project user guides": library/projects/index.md
+      - "Media Studio desktop lessons":
+          - "Media Studio project guide": library/projects/media.md
+          - "Open Help and Learn in Media Studio": lessons/media/open-help-and-learn-in-media.md
+          - "Read a timeline cut in Media Studio": lessons/media/read-a-media-timeline-cut.md
+      - "Healthcare desktop lessons":
+          - "Healthcare project guide": library/projects/healthcare.md
+          - "Open Help and Learn in Healthcare": lessons/healthcare/open-help-and-learn-in-healthcare.md
+          - "Follow a partial access request": lessons/healthcare/follow-a-partial-access-request.md
+          - "Keep a fictional review draft": lessons/healthcare/keep-a-fictional-review-draft.md
+      - "Accountant desktop lessons":
+          - "Accountant project guide": library/projects/accountant.md
+          - "Open Help and Learn in Accountant": lessons/accountant/open-help-and-learn-in-accountant.md
+          - "Check a practice journal in Accountant": lessons/accountant/check-a-practice-journal-in-accountant.md
+      - "Exchange desktop lessons":
+          - "Exchange project guide": library/projects/exchange.md
+          - "Open Help and Learn in Exchange": lessons/exchange/open-help-and-learn-in-exchange.md
+          - "Read a practice Exchange order book": lessons/exchange/read-a-practice-exchange-order-book.md
+          - "Trace an Exchange fill to local settlement": lessons/exchange/trace-an-exchange-fill-to-local-settlement.md
+      - "Desk desktop lessons":
+          - "Desk project guide": library/projects/desktop.md
+          - "Open Help and Learn in Umicom Desk": lessons/desk/open-help-and-learn-in-desk.md
+          - "Choose an application in Desk": lessons/desk/choose-an-application-in-desk.md
       - "Build from scratch": library/build/index.md
       - "Banking and treasury": library/finance/index.md
       - "IDE and language workshops":
@@ -648,8 +671,27 @@ nav:
                   - "Repeating work with a loop": lessons/learning-c/05-repeat-with-a-boundary.md
                   - "Writing and calling a function": lessons/learning-c/06-functions-with-a-contract.md
                   - "Test what you promised and understand failures": lessons/learning-c/07-check-results-and-errors.md
+                  - "Type and save a C file in your editor": lessons/learning-c/type-and-save-your-first-check.md
+                  - "Build, run and test your first C check": lessons/learning-c/build-run-and-test-your-first-check.md
+                  - "Average three response times in C": lessons/learning-c/average-three-response-times.md
+              - "C practice: build, read input and check results":
+                  - "Follow one C file through the compiler": lessons/learning-c/follow-one-file-through-the-compiler.md
+                  - "Read and write one character in C": lessons/learning-c/read-and-write-one-character.md
+                  - "Divide work into batches": lessons/learning-c/divide-work-into-batches.md
+                  - "Follow an address and check flags": lessons/learning-c/follow-an-address-and-check-flags.md
+                  - "Trace a wrong result in C": lessons/learning-c/trace-a-wrong-result.md
+                  - "Repeat checks and choose an action": lessons/learning-c/repeat-checks-and-choose-an-action.md
+                  - "Compare C and inline assembly": lessons/learning-c/compare-c-and-inline-assembly.md
+              - "Characters and operators":
+                  - Overview: lessons/learning-c/characters-and-operators.md
+                  - "Write a report using escape sequences": lessons/learning-c/write-a-report-with-escape-sequences.md
+                  - "Count check codes from a stream": lessons/learning-c/count-check-codes-from-a-stream.md
+                  - "Group signed adjustments to a release report": lessons/learning-c/group-checks-and-compare-totals.md
+                  - "Pack and read fields in a report byte": lessons/learning-c/read-and-update-release-flags.md
               - "Working with more information":
                   - "Keep several values in an array": lessons/learning-c/09-arrays-and-valid-positions.md
+                  - "Keep status labels in a table": lessons/learning-c/keep-status-labels-in-a-table.md
+                  - "Sort and find test durations": lessons/learning-c/sort-and-find-test-durations.md
                   - "Group related values in a structure": lessons/learning-c/12-structures-and-complete-results.md
                   - "Let a function read memory you still own": lessons/learning-c/10-pointers-and-borrowing.md
                   - "Connect declarations, source files and the linker": lessons/learning-c/15-headers-objects-and-linking.md
@@ -657,6 +699,48 @@ nav:
                   - "Review the C basics": lessons/learning-c/foundations/03-review-the-c-basics.md
                   - "Read and write a forecast note": lessons/learning-c/foundations/04-read-and-write-a-forecast-note.md
                   - "Sketch a registration form and a login page": lessons/learning-c/foundations/05-sketch-registration-and-login.md
+              - "Standard-library headers and maths":
+                  - "Choose a standard-library header": lessons/learning-c/choose-a-standard-library-header.md
+                  - "Measure magnitudes and distances": lessons/learning-c/measure-magnitudes-and-distances.md
+                  - "Calculate with angles": lessons/learning-c/calculate-with-angles.md
+                  - "Work with exponents and logarithms": lessons/learning-c/work-with-exponents-and-logarithms.md
+              - "Recursion":
+                  - "Trace a recursive function": lessons/learning-c/trace-a-recursive-function.md
+              - "Memory allocation":
+                  - "Allocate and release a table": lessons/learning-c/allocate-and-release-a-table.md
+                  - "Grow a table with realloc": lessons/learning-c/grow-a-table-with-realloc.md
+              - "File handling":
+                  - "Write and read a text file": lessons/learning-c/write-and-read-a-text-file.md
+                  - "Read formatted fields from a file": lessons/learning-c/read-formatted-fields-from-a-file.md
+                  - "Read a fixed record at an offset": lessons/learning-c/read-a-fixed-record-at-an-offset.md
+              - "Tables, text and file streams":
+                  - Overview: lessons/learning-c/report-data-practice.md
+                  - "Total checks in a two-dimensional grid": lessons/learning-c/total-checks-in-a-grid.md
+                  - "Find a report prefix and read its ASCII code": lessons/learning-c/find-a-prefix-and-read-ascii.md
+                  - "Write and compare binary report bytes": lessons/learning-c/write-and-compare-binary-report-bytes.md
+              - "Build tools and libraries":
+                  - "Build a C program with Make": lessons/learning-c/build-a-c-program-with-make.md
+                  - "Configure a C project with CMake": lessons/learning-c/configure-a-c-project-with-cmake.md
+                  - "Link to a static C library": lessons/learning-c/link-to-a-static-c-library.md
+                  - "Load a shared C library": lessons/learning-c/load-a-shared-c-library.md
+                  - "Test static and shared C libraries": lessons/learning-c/test-static-and-shared-c-libraries.md
+              - "Declared types and linked records":
+                  - "Give a type a name with typedef": lessons/learning-c/give-a-type-a-name-with-typedef.md
+                  - "Name states with an enum": lessons/learning-c/name-states-with-an-enum.md
+                  - "Group fields in a structure": lessons/learning-c/group-fields-in-a-structure.md
+                  - "Choose a union member with a tag": lessons/learning-c/choose-a-union-member-with-a-tag.md
+                  - "Read and change bitfields": lessons/learning-c/read-and-change-bitfields.md
+                  - "Link records into a list": lessons/learning-c/link-records-into-a-list.md
+              - "Desktop programs and reports":
+                  - "Write your first GTK4 window": lessons/learning-c/open-a-first-gtk4-window.md
+                  - "Change a report when a button is clicked": lessons/learning-c/complete-a-check-with-a-gtk4-button.md
+                  - "Lay out a window and add a Help menu": lessons/learning-c/add-a-gtk4-help-menu.md
+                  - "Read a check count from SQLite in C": lessons/learning-c/read-a-check-count-with-sqlite.md
+                  - "Read a local HTTP reply with libcurl": lessons/learning-c/read-a-local-http-response-with-libcurl.md
+                  - "Draw a check progress bar with SDL2": lessons/learning-c/draw-check-progress-with-sdl2.md
+                  - "Update a terminal checklist with ncurses": lessons/learning-c/update-a-report-with-ncurses.md
+                  - "Build a complete command-line check report": lessons/learning-c/build-a-command-line-check-report.md
+                  - "Check a report number and label before using them": lessons/learning-c/check-the-number-and-label.md
               - "Further study: systems programming":
                   - "Connect borrowed memory to bounded system input": lessons/learning-c/11-bounded-spans-and-rejection.md
                   - "Pass a function to separate policy from mechanism": lessons/learning-c/13-function-pointers-and-test-doubles.md
@@ -678,6 +762,7 @@ nav:
                   - "Review the Java basics": lessons/03-native-code/learning-java/foundations/03-review-the-java-basics.md
                   - "Preview a receipt label": lessons/03-native-code/learning-java/foundations/04-preview-a-receipt-label.md
                   - "Install the JDK and run a class": lessons/03-native-code/learning-java/11-install-the-jdk-and-run-a-class.md
+                  - "Group release checks in Java": lessons/03-native-code/learning-java/group-release-checks-in-java.md
                   - "Add values in a loop": lessons/03-native-code/learning-java/12-add-values-in-a-loop.md
                   - "Total an array with a method": lessons/03-native-code/learning-java/13-total-an-array-with-a-method.md
                   - "Separate a record and its writer": lessons/03-native-code/learning-java/14-separate-a-record-and-its-writer.md
@@ -1509,6 +1594,7 @@ nav:
                   - "Understand append and repeated saves": lessons/03-native-code/learning-cpp/04-understand-append-and-repeated-save.md
                   - "Call an existing C model from C++": lessons/03-native-code/learning-cpp/05-call-a-framework-c-boundary.md
                   - "Check a language boundary with explicit cases": lessons/03-native-code/learning-cpp/06-test-a-language-boundary.md
+                  - "Return an optional grouping result in C++": lessons/03-native-code/learning-cpp/07-return-an-optional-grouping-result.md
                   - "Set up C++ on your computer": lessons/03-native-code/learning-cpp/foundations/01-set-up-cpp.md
                   - "How a C++ program works": lessons/03-native-code/learning-cpp/foundations/02-how-cpp-programs-work.md
                   - "Review the C++ basics": lessons/03-native-code/learning-cpp/foundations/03-review-the-cpp-basics.md
@@ -1598,6 +1684,7 @@ nav:
                   - "Release a request after an error": lessons/04-web/learning-php/10-release-a-request-after-an-error.md
                   - "Stream values and read source markers": lessons/04-web/learning-php/11-stream-values-and-read-source-markers.md
                   - "Use types and contextual words": lessons/04-web/learning-php/12-use-types-and-contextual-words.md
+                  - "Group release checks in PHP": lessons/04-web/learning-php/13-group-release-checks-in-php.md
 # The earlier SQL lesson list is retained here for menu review. The active course is under Courses > Web and databases > Learning SQL.
 #                   - "Read a transaction as one unit of work": lessons/04-web/learning-sql/03-read-a-transaction-as-a-unit.md
 #                   - "Tables, rows and questions": lessons/04-web/learning-sql/01-tables-rows-and-questions.md
@@ -2430,6 +2517,10 @@ nav:
               - "Read diagnostics at the stage that produced them": lessons/learning-c/31-read-diagnostics-by-stage.md
               - "Observe which files an incremental build rebuilds": lessons/learning-c/32-observe-incremental-rebuilds.md
               - "Review and extend a complete native consumer": lessons/learning-c/33-review-a-complete-native-consumer.md
+          - "Learning C — optional terminal editing":
+              - "Open a file and show its lines in ed": lessons/learning-c/open-and-list-a-file-in-ed.md
+              - "Edit and save the report notes": lessons/learning-c/change-and-save-a-file-in-ed.md
+              - "Move, copy and find lines in ed": lessons/learning-c/move-copy-and-find-lines-in-ed.md
           - "Learning Qt — desktop, web and mobile":
               - "A window, a program and an event loop": lessons/03-native-code/learning-qt/01-window-program-and-event-loop.md
               - "Build a small Qt consumer of the Framework SDK": lessons/03-native-code/learning-qt/02-build-a-small-qt-consumer.md
@@ -2784,6 +2875,7 @@ nav:
                       - "Read a build result with D": lessons/03-native-code/learning-d/foundations/03-read-a-build-result.md
                   - "Lesson 1": lessons/03-native-code/learning-d/01-install-and-run.md
                   - "Lesson 2": lessons/03-native-code/learning-d/02-contracts-and-unit-tests.md
+                  - "Group release checks with D": lessons/03-native-code/learning-d/group-release-checks-with-d.md
                   - "Apply an existing function to a sequence": lessons/03-native-code/learning-d/03-apply-a-function-to-a-sequence.md
                   - "Distinguish a slice from independent storage": lessons/03-native-code/learning-d/04-distinguish-a-slice-from-independent-storage.md
                   - "Name a module and import a function": lessons/03-native-code/learning-d/05-name-a-module-and-import-a-function.md
@@ -3296,6 +3388,12 @@ nav:
               - "Check available build and temporary space": lessons/05-engineering/automated-testing-with-umicom/17-check-available-build-and-temporary-space.md
               - "Separate a skip from a test that could not start": lessons/05-engineering/automated-testing-with-umicom/18-separate-a-skip-from-a-test-that-could-not-start.md
               - "Test the same receipt lookup in five languages": lessons/05-engineering/automated-testing-with-umicom/19-test-a-receipt-lookup.md
+              - Check when a build can reuse its output:
+                  - "Decide when to reuse a build output": lessons/05-engineering/automated-testing-with-umicom/23-decide-when-to-reuse-a-build-output.md
+                  - "Test missing and unreadable build outputs": lessons/05-engineering/automated-testing-with-umicom/24-test-missing-and-unreadable-build-outputs.md
+              - Follow a compiler diagnostic:
+                  - "Find the right file in a build log": lessons/05-engineering/automated-testing-with-umicom/25-find-the-right-file-in-a-build-log.md
+                  - "Fix a queue setting from its diagnostic": lessons/05-engineering/automated-testing-with-umicom/26-fix-a-queue-setting-from-its-diagnostic.md
           - "Software engineering and administration":
               - Overview: lessons/05-engineering/index.md
               - "16. Git: remember and review your changes": lessons/05-engineering/16-git.md
@@ -3844,6 +3942,8 @@ nav:
               - "Read the target and host package lists": lessons/06-umicom/umicom-os-from-scratch/74-read-the-target-and-host-package-lists.md
               - "Compare edition plans from one configuration": lessons/06-umicom/umicom-os-from-scratch/75-compare-edition-plans.md
               - "Read the guide inside the guest": lessons/06-umicom/umicom-os-from-scratch/76-read-the-guide-inside-the-guest.md
+              - "Read one x86-64 Kernel handoff": lessons/06-umicom/umicom-os-from-scratch/77-read-one-x64-kernel-handoff.md
+              - "Read a Foundation inventory refusal": lessons/06-umicom/umicom-os-from-scratch/78-read-a-foundation-inventory-refusal.md
 
           - "Multikernel systems and workload isolation":
               - "Course guide": lessons/06-umicom/multikernel-systems/index.md
@@ -3984,6 +4084,90 @@ nav:
               - Compare native service calls: lessons/06-umicom/umicom-kernel-from-scratch/163-compare-native-service-calls.md
               - Trace the Pi 4 timer interrupt: lessons/06-umicom/umicom-kernel-from-scratch/164-trace-the-pi-4-timer-interrupt.md
               - Identify the Pi 4 interrupt controller: lessons/06-umicom/umicom-kernel-from-scratch/165-identify-the-pi-4-interrupt-controller.md
+              - Prepare a Cortex-M3 task frame: lessons/06-umicom/umicom-kernel-from-scratch/166-prepare-a-cortex-m3-task-frame.md
+              - Switch between Cortex-M3 tasks: lessons/06-umicom/umicom-kernel-from-scratch/167-switch-between-cortex-m3-tasks.md
+              - Read two x64 page-table roots: lessons/06-umicom/umicom-kernel-from-scratch/168-read-two-x64-page-table-roots.md
+              - Follow two x64 programs to EXIT: lessons/06-umicom/umicom-kernel-from-scratch/169-follow-two-x64-programs-to-exit.md
+              - Read an x64 user trap frame: lessons/06-umicom/umicom-kernel-from-scratch/170-read-an-x64-user-trap-frame.md
+              - Resume two x64 programs: lessons/06-umicom/umicom-kernel-from-scratch/171-resume-two-x64-programs.md
+              - Check two Arm64 translation roots: lessons/06-umicom/umicom-kernel-from-scratch/172-check-two-arm64-translation-roots.md
+              - Restore an Arm64 user context: lessons/06-umicom/umicom-kernel-from-scratch/173-restore-an-arm64-user-context.md
+              - Check what a FAT16 dirty marker tells you: lessons/06-umicom/umicom-kernel-from-scratch/174-check-what-a-fat16-dirty-marker-tells-you.md
+              - Read a sector after a partial write: lessons/06-umicom/umicom-kernel-from-scratch/175-read-a-sector-after-a-partial-write.md
+              - Stop a disk read before it starts: lessons/06-umicom/umicom-kernel-from-scratch/176-stop-a-disk-read-before-it-starts.md
+              - Keep DMA pages until reset: lessons/06-umicom/umicom-kernel-from-scratch/177-keep-dma-pages-until-reset.md
+              - Check a recovery record before using it: lessons/06-umicom/umicom-kernel-from-scratch/178-check-a-recovery-record-before-using-it.md
+              - Recover the right stage of a FAT16 write: lessons/06-umicom/umicom-kernel-from-scratch/179-recover-the-right-stage-of-a-fat16-write.md
+              - Follow a frame through a VirtIO receive queue: lessons/06-umicom/umicom-kernel-from-scratch/180-follow-a-frame-through-a-virtio-receive-queue.md
+              - Check an Ethernet frame after refill: lessons/06-umicom/umicom-kernel-from-scratch/181-check-an-ethernet-frame-after-refill.md
+              - Find the original Pi 4 device tree: lessons/06-umicom/umicom-kernel-from-scratch/182-find-the-original-pi4-device-tree.md
+              - Check the Pi 4 boot record and its pages: lessons/06-umicom/umicom-kernel-from-scratch/183-check-the-pi4-boot-record-and-its-pages.md
+              - Read an Arm64 user fault: lessons/06-umicom/umicom-kernel-from-scratch/184-read-an-arm64-user-fault.md
+              - Resume the Arm64 program that did not fault: lessons/06-umicom/umicom-kernel-from-scratch/185-resume-the-arm64-program-that-did-not-fault.md
+              - Read the x64 page-fault frame: lessons/06-umicom/umicom-kernel-from-scratch/186-read-the-x64-page-fault-frame.md
+              - Return to the surviving x64 program: lessons/06-umicom/umicom-kernel-from-scratch/187-return-to-the-surviving-x64-program.md
+              - Follow a Cortex-M3 timer request: lessons/06-umicom/umicom-kernel-from-scratch/188-follow-a-cortex-m3-timer-request.md
+              - Check the Cortex-M3 register restore: lessons/06-umicom/umicom-kernel-from-scratch/189-check-the-cortex-m3-register-restore.md
+              - Read a FAT16 short-name change: lessons/06-umicom/umicom-kernel-from-scratch/190-read-a-fat16-short-name-change.md
+              - Rename a report and check it after reboot: lessons/06-umicom/umicom-kernel-from-scratch/191-rename-a-report-and-check-it-after-reboot.md
+              - Follow one CVM program across two architectures: lessons/06-umicom/umicom-kernel-from-scratch/192-follow-one-cvm-program-across-two-architectures.md
+              - Read the Arm64 CVM completion bitmap: lessons/06-umicom/umicom-kernel-from-scratch/193-read-the-arm64-cvm-completion-bitmap.md
+              - Follow the x64 CVM call and exit: lessons/06-umicom/umicom-kernel-from-scratch/194-follow-the-x64-cvm-call-and-exit.md
+              - Check the pinned x64 CVM boot: lessons/06-umicom/umicom-kernel-from-scratch/195-check-the-pinned-x64-cvm-boot.md
+              - Follow a VirtIO transmit buffer: lessons/06-umicom/umicom-kernel-from-scratch/196-follow-a-virtio-transmit-buffer.md
+              - Check a VirtIO transmit capture: lessons/06-umicom/umicom-kernel-from-scratch/197-check-a-virtio-transmit-capture.md
+              - Read two FAT16 recovery slots: lessons/06-umicom/umicom-kernel-from-scratch/198-read-two-fat16-recovery-slots.md
+              - Check FAT16 publication after an interruption: lessons/06-umicom/umicom-kernel-from-scratch/199-check-fat16-publication-after-an-interruption.md
+              - Inspect a FAT16 scratch file: lessons/06-umicom/umicom-kernel-from-scratch/200-inspect-a-fat16-scratch-file.md
+              - Recover a copy from a sealed FAT16 record: lessons/06-umicom/umicom-kernel-from-scratch/201-recover-a-copy-from-a-sealed-fat16-record.md
+              - Compare CVM case results across guests: lessons/06-umicom/umicom-kernel-from-scratch/202-compare-cvm-case-results-across-guests.md
+              - Find the first unset CVM case bit: lessons/06-umicom/umicom-kernel-from-scratch/203-find-the-first-unset-cvm-case-bit.md
+              - Match CVM console cases to a guest: lessons/06-umicom/umicom-kernel-from-scratch/204-match-cvm-console-cases-to-a-guest.md
+              - Check which firmware ran the CVM cases: lessons/06-umicom/umicom-kernel-from-scratch/205-check-which-firmware-ran-the-cvm-cases.md
+              - Restore an Arm64 page-table root: lessons/06-umicom/umicom-kernel-from-scratch/206-restore-an-arm64-page-table-root.md
+              - Check a register that clears when read: lessons/06-umicom/umicom-kernel-from-scratch/207-check-a-register-that-clears-when-read.md
+              - Follow two branches of a CVM update: lessons/06-umicom/umicom-kernel-from-scratch/208-follow-two-branches-of-a-cvm-update.md
+              - Compare CVM integer expressions across guests: lessons/06-umicom/umicom-kernel-from-scratch/209-compare-cvm-integer-expressions-across-guests.md
+              - Read the exact boot handoff file: lessons/06-umicom/umicom-kernel-from-scratch/210-read-the-exact-boot-handoff-file.md
+              - Compare boot record addresses and reservations: lessons/06-umicom/umicom-kernel-from-scratch/211-compare-boot-record-addresses-and-reservations.md
+              - Verify the two FAT16 recovery inputs: lessons/06-umicom/umicom-kernel-from-scratch/212-verify-the-two-fat16-recovery-inputs.md
+              - Read the prospective FAT16 image digest: lessons/06-umicom/umicom-kernel-from-scratch/213-read-the-prospective-fat16-image-digest.md
+              - Save the accepted Arm64 boot record: lessons/06-umicom/umicom-kernel-from-scratch/214-save-the-accepted-arm64-boot-record.md
+              - Compare Arm64 and x64 boot records: lessons/06-umicom/umicom-kernel-from-scratch/215-compare-arm64-and-x64-boot-records.md
+              - Check the RV64 allocator record: lessons/06-umicom/umicom-kernel-from-scratch/216-check-the-rv64-allocator-record.md
+              - Save a Pi 4 firmware record: lessons/06-umicom/umicom-kernel-from-scratch/217-save-a-pi4-firmware-record.md
+              - Confirm the x64 page-table root: lessons/06-umicom/umicom-kernel-from-scratch/218-confirm-the-x64-page-table-root.md
+              - Return a refused timer to boot: lessons/06-umicom/umicom-kernel-from-scratch/219-return-a-refused-timer-to-boot.md
+              - Check the Pi 4 timer arrival: lessons/06-umicom/umicom-kernel-from-scratch/220-check-the-pi4-timer-arrival.md
+              - Check a durable rename before publication: lessons/06-umicom/umicom-kernel-from-scratch/221-check-a-durable-rename-before-publication.md
+              - Separate IPC owner and result storage: lessons/06-umicom/umicom-kernel-from-scratch/222-separate-ipc-owner-and-result-storage.md
+              - Check endpoint publication after refusal: lessons/06-umicom/umicom-kernel-from-scratch/223-check-endpoint-publication-after-refusal.md
+              - Read an IPv6 frame length: lessons/06-umicom/umicom-kernel-from-scratch/224-read-an-ipv6-frame-length.md
+              - Check zero checksums in IPv6: lessons/06-umicom/umicom-kernel-from-scratch/225-check-zero-checksums-in-ipv6.md
+              - Follow one reset through two closes: lessons/06-umicom/umicom-kernel-from-scratch/226-follow-one-reset-through-two-closes.md
+              - Close a block handle before DMA starts: lessons/06-umicom/umicom-kernel-from-scratch/227-close-a-block-handle-before-dma-starts.md
+              - Separate queued and waiting messages: lessons/06-umicom/umicom-kernel-from-scratch/228-separate-queued-and-waiting-messages.md
+              - Read the queue after cancelling the sender: lessons/06-umicom/umicom-kernel-from-scratch/229-read-an-accepted-queue-after-sender-reap.md
+              - Read a FAT16 file length: lessons/06-umicom/umicom-kernel-from-scratch/230-read-a-fat16-file-length.md
+              - Compare a cached entry before writing: lessons/06-umicom/umicom-kernel-from-scratch/231-compare-a-cached-entry-before-writing.md
+              - Calculate a framebuffer row stride: lessons/06-umicom/umicom-kernel-from-scratch/232-calculate-a-framebuffer-row-stride.md
+              - Check a firmware graphics mode: lessons/06-umicom/umicom-kernel-from-scratch/233-check-a-firmware-graphics-mode.md
+              - Follow a UDP call through the scheduler: lessons/06-umicom/umicom-kernel-from-scratch/234-follow-a-udp-call-through-the-scheduler.md
+              - Retry a UDP receive after a buffer refusal: lessons/06-umicom/umicom-kernel-from-scratch/235-retry-a-udp-receive-after-refusal.md
+              - Run an RV64 Framework application: lessons/06-umicom/umicom-kernel-from-scratch/236-run-an-rv64-framework-application.md
+              - Resume a verified package after reboot: lessons/06-umicom/umicom-kernel-from-scratch/237-resume-a-verified-package-after-reboot.md
+              - Follow a user TCP connection: lessons/06-umicom/umicom-kernel-from-scratch/238-follow-a-user-tcp-connection.md
+              - Read an HTTP health reply: lessons/06-umicom/umicom-kernel-from-scratch/239-read-an-http-health-reply.md
+              - Finish one side of a TCP connection: lessons/06-umicom/umicom-kernel-from-scratch/240-finish-one-side-of-a-tcp-connection.md
+              - Recognise a TCP peer reset: lessons/06-umicom/umicom-kernel-from-scratch/241-recognise-a-tcp-peer-reset.md
+              - Read the last TCP handshake ACK: lessons/06-umicom/umicom-kernel-from-scratch/242-read-the-last-tcp-handshake-ack.md
+              - Find the first missing TCP byte: lessons/06-umicom/umicom-kernel-from-scratch/243-find-the-first-missing-tcp-byte.md
+              - Choose a stream for audio playback: lessons/06-umicom/umicom-kernel-from-scratch/244-choose-a-stream-for-audio-playback.md
+              - Trace a VirtIO audio underrun: lessons/06-umicom/umicom-kernel-from-scratch/245-trace-a-virtio-audio-underrun.md
+              - Choose an output for a VirtIO GPU frame: lessons/06-umicom/umicom-kernel-from-scratch/246-choose-a-virtio-gpu-output.md
+              - Refresh a VirtIO display: lessons/06-umicom/umicom-kernel-from-scratch/247-refresh-an-owned-virtio-scanout.md
+              - Verify a recovered FAT16 copy: lessons/06-umicom/umicom-kernel-from-scratch/248-verify-a-recovered-fat16-image.md
+              - Read a tagged CVM shift report: lessons/06-umicom/umicom-kernel-from-scratch/249-read-a-tagged-cvm-shift-report.md
       - Faith and service:
           - "Volume 1 — Islam: Blueprint for Life":
               - Overview: v001_islam_blueprint_for_life/index.md
@@ -4184,6 +4368,9 @@ nav:
               - "Introduction to Treasury Management Systems — Framework study":
                   - "A trade creates future obligations": "lessons/07-practical-domains/framework-studies/treasury-operations/trade-to-settlement.md"
                   - "Separate cash forecasts from valuations": "lessons/07-practical-domains/framework-studies/treasury-operations/cash-and-valuations.md"
+                  - "Open Help and Learn in TMS": "lessons/07-practical-domains/framework-studies/treasury-operations/open-help-and-learn-in-tms.md"
+                  - "Practise a dated cash forecast": "lessons/07-practical-domains/framework-studies/treasury-operations/practise-a-dated-cash-forecast.md"
+                  - "Read payment and settlement evidence": "lessons/07-practical-domains/framework-studies/treasury-operations/read-payment-and-settlement-evidence.md"
               - "Introduction to Trading and Post-Trade Systems":
                   - "An order is a request, a fill is an event": "lessons/07-practical-domains/framework-studies/trading-and-posttrade/orders-and-executions.md"
                   - "Understand exposure and collateral": "lessons/07-practical-domains/framework-studies/trading-and-posttrade/margin-and-collateral.md"
@@ -4218,6 +4405,7 @@ nav:
                   - "Treat zero as a real timestamp in an attempt quota": "lessons/07-practical-domains/framework-and-finance/trading-and-posttrade/31-treat-zero-as-a-real-timestamp.md"
                   - "Move chart state with the instrument identity": "lessons/07-practical-domains/framework-and-finance/trading-and-posttrade/32-move-chart-state-with-instrument-identity.md"
                   - "Qualify the identity and lifetime client against one SDK": "lessons/07-practical-domains/framework-and-finance/trading-and-posttrade/33-qualify-identity-lifetime-with-the-installed-sdk.md"
+                  - "Open Help and Learn in Trader": "lessons/07-practical-domains/framework-and-finance/trading-and-posttrade/34-open-help-and-learn-in-trader.md"
               - "Learning Bootstrap":
                   - "Classes and reusable components": "lessons/04-web/learning-bootstrap/01-classes-and-components.md"
                   - "Responsive columns and reading order": "lessons/04-web/learning-bootstrap/02-responsive-columns.md"
@@ -4230,6 +4418,9 @@ nav:
                   - "Compare a recorded artifact with current bytes": "lessons/06-umicom/framework-studies/studio-workflows/compare-a-recorded-artifact-identity.md"
                   - "Read a 32-bit debugger status": "lessons/06-umicom/framework-studies/studio-workflows/read-a-32-bit-debugger-status.md"
                   - "Read incomplete CTest console results": "lessons/06-umicom/framework-studies/studio-workflows/read-incomplete-ctest-console-results.md"
+                  - "Check the files from an applied Studio patch": "lessons/06-umicom/framework-studies/studio-workflows/check-an-applied-studio-patch.md"
+                  - "Save the build and test evidence for an edit": "lessons/06-umicom/framework-studies/studio-workflows/keep-build-and-test-evidence.md"
+                  - "Link a Studio patch to its build and test jobs": "lessons/06-umicom/framework-studies/studio-workflows/link-studio-patch-to-build-and-test.md"
               - "Introduction to Secure Connected Services":
                   - "Knowing who asked and what they may do": "lessons/06-umicom/framework-studies/secure-connected-services/identity-and-authority.md"
                   - "Turn an observation into a reviewed change": "lessons/06-umicom/framework-studies/secure-connected-services/reviewable-automation.md"
@@ -4296,6 +4487,10 @@ nav:
                   - "Recover from a failed open without replacing user data": "lessons/07-practical-domains/framework-and-finance/banking-and-payments/23-recover-from-a-failed-open.md"
                   - "Test native events while isolating persistent storage": "lessons/07-practical-domains/framework-and-finance/banking-and-payments/24-test-events-without-touching-user-data.md"
                   - "Observe a bank account at a retained revision": lessons/07-practical-domains/framework-and-finance/banking-and-payments/25-observe-an-account-at-a-retained-revision.md
+                  - "Open the installed Bank guide": lessons/07-practical-domains/framework-and-finance/banking-and-payments/26-open-the-installed-bank-guide.md
+                  - "Choose a read-only Bank review": lessons/07-practical-domains/framework-and-finance/banking-and-payments/27-choose-a-bank-review-view.md
+                  - "Find Help and Learn in Bank": lessons/07-practical-domains/framework-and-finance/banking-and-payments/28-find-help-and-learn-in-bank.md
+                  - "Practise a statement review in Bank": lessons/07-practical-domains/framework-and-finance/banking-and-payments/29-practise-a-statement-review-in-bank.md
               - "Introduction to Umicom Framework Architecture":
                   - "One service, several applications": "lessons/06-umicom/framework-studies/framework-boundaries/shared-services.md"
                   - "C interfaces and ownership across languages": "lessons/06-umicom/framework-studies/framework-boundaries/native-boundaries.md"
@@ -4329,6 +4524,10 @@ nav:
                   - "A route and a response": "lessons/04-web/learning-laravel/01-a-route-and-a-response.md"
                   - "A view with data": "lessons/04-web/learning-laravel/02-a-view-with-data.md"
                   - "Follow a receipt through MVC": "lessons/04-web/learning-laravel/03-follow-a-receipt-through-mvc.md"
+                  - "Check query values and return JSON": "lessons/04-web/learning-laravel/04-check-query-values-and-return-json.md"
+                  - "Test a validated JSON route": "lessons/04-web/learning-laravel/05-test-a-validated-json-route.md"
+                  - "Save release checks in SQLite": "lessons/04-web/learning-laravel/06-save-release-checks-in-sqlite.md"
+                  - "Read and test saved release checks": "lessons/04-web/learning-laravel/07-read-and-test-saved-release-checks.md"
               - "Learning Motorola 68000 Assembly":
                   - "Registers and a first calculation": "lessons/03-native-code/learning-68000-assembly/01-registers-and-a-calculation.md"
                   - "Addresses and bytes in memory": "lessons/03-native-code/learning-68000-assembly/02-addresses-and-memory.md"
@@ -4481,6 +4680,8 @@ nav:
                   - "A Java web request": "lessons/04-web/learning-spring-framework/01-a-java-web-request.md"
                   - "Supply a service through a constructor": "lessons/04-web/learning-spring-framework/02-supply-a-service-through-a-constructor.md"
                   - "Test a receipt endpoint": "lessons/04-web/learning-spring-framework/03-test-a-receipt-endpoint.md"
+                  - "Validate a release-check request": "lessons/04-web/learning-spring-framework/04-validate-a-release-check-request.md"
+                  - "Test valid and invalid Spring requests": "lessons/04-web/learning-spring-framework/05-test-valid-and-invalid-spring-requests.md"
               - "Learning React":
                   - "Components and their inputs": "lessons/04-web/learning-react/01-components-and-inputs.md"
                   - "Clicks and visible state": "lessons/04-web/learning-react/02-clicks-and-visible-state.md"
@@ -5865,6 +6066,7 @@ nav:
           - "Keep the accepted value during a console preview": lessons/05-engineering/building-a-compiler-in-c/126-keep-the-accepted-value-during-a-console-preview.md
           - "Submit a typed script as one block": lessons/05-engineering/building-a-compiler-in-c/127-submit-a-typed-script-as-one-block.md
           - "Read a signed cast in complete C": lessons/05-engineering/building-a-compiler-in-c/128-read-a-signed-cast-in-complete-c.md
+          - "Initialize a table one cell at a time": lessons/05-engineering/building-a-compiler-in-c/129-initialize-a-table-one-cell-at-a-time.md
           - "Building a Compiler in C — continuation": lessons/05-engineering/building-a-compiler-in-c/continuation.md
 
   - Projects:

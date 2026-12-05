@@ -1,0 +1,142 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/name-states-with-an-enum.html
+
+PURPOSE:
+Translate a named run state into a short test report label.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Name states with an enum — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Name states with an enum</h1>
+<p>A test-run screen needs to show whether work is waiting, has passed or
+has failed. Use an <strong>enumeration</strong> to give names to these alternatives.</p>
+<h2>1. Read the possible states</h2>
+<p><code>enum RunState</code> names the type. The constants start at zero because the
+first has an explicit value. The next two have values one and two.
+Inside the report, use their names so the reader does not have to
+remember which number means passed.</p>
+<h2>2. Save and build</h2>
+<p>Save as <code>run_state.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/run_state.c
+ *
+ * PURPOSE:
+ *   Translate a named run state into a short test report label.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+enum RunState {
+    run_waiting = 0,
+    run_passed,
+    run_failed
+};
+
+static const char *state_name(enum RunState state)
+{
+    switch (state) {
+    case run_waiting:
+        return &quot;waiting&quot;;
+    case run_passed:
+        return &quot;passed&quot;;
+    case run_failed:
+        return &quot;failed&quot;;
+    }
+    return &quot;unknown&quot;;
+}
+
+int main(void)
+{
+    enum RunState current = run_waiting;
+    printf(&quot;Before execution: %s\n&quot;, state_name(current));
+
+    current = run_passed;
+    printf(&quot;After execution: %s\n&quot;, state_name(current));
+    return 0;
+}
+</code></pre>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic run_state.c -o run_state.exe
+.\run_state.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic run_state.c -o run_state
+./run_state
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Before execution: waiting
+After execution: passed
+</code></pre>
+<p><code>state_name</code> handles each known case. The final return supplies a
+fallback for a value outside those cases. When a file or service sends
+a numeric state, validate the number before using it as an application
+state. A name in this C source does not define a file format.</p>
+<h2>Exercise and explanation</h2>
+<p>Change the assignment after the first line of output to <code>run_failed</code>.
+Waiting still appears first, and failed appears on the second line.
+You changed only the value passed to the same function.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">the state code 1 stands for passed
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">enum RunState current = run_passed;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int passed = 1;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 1; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">passed = 1
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $1, %eax
+    ret
+</code></pre>
+<p>Result: 1 for the fixed state code. The full program translates that code into readable text.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="give-a-type-a-name-with-typedef.html">Previous · Give a type a name with typedef</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="group-fields-in-a-structure.html">Next · Group fields in a structure</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

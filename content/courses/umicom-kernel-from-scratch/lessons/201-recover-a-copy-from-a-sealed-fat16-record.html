@@ -1,0 +1,55 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/201-recover-a-copy-from-a-sealed-fat16-record.html
+
+PURPOSE:
+Recover a separate FAT16 image from the exact sealed Stage or Finish record.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recover a copy from a sealed FAT16 record | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Recover a copy from a sealed FAT16 record</h1>
+<p>The sample FAT16 update has two parts. Stage saves the updated report while the filesystem is marked dirty. Finish restores the clean flags after Stage is complete. Each part has its own sealed record. The host exercise starts from an interrupted image and recovers a separate copy in either direction.</p>
+<h2>1. Choose the exact record and direction</h2>
+<p>Open <code>tools/fat16-recovery-audit/tests/mutation_guest_store_restarts.inc</code> in the Kernel checkout. Find the two calls to <code>PublishPhase</code>. The first publishes operation 101 as generation 1. The second publishes operation 102 as generation 2.</p>
+<pre><code>Admitted record             Roll back to              Roll forward to
+Generation 1, Stage         Original image            Complete dirty Stage image
+Generation 2, Finish        Complete dirty Stage      Complete clean Finish image</code></pre>
+<p>The fixture supplies the expected volume, generation and operation before recovery starts. That tells the tool which record to use with this image. A later valid record or an unexpected operation causes a refusal.</p>
+<h2>2. Follow one interrupted sector</h2>
+<p>Find the line that copies 21 bytes. It gives the current sector a prefix from the new version and leaves the rest as it was. Earlier steps may already have written other sectors.</p>
+<pre><code>Source sector          [new prefix][old remainder]
+Record gives           [complete old sector] and [complete new sector]
+Roll forward supplies  [complete new sector] in a separate copy
+Roll back supplies     [complete old sector] in a separate copy</code></pre>
+<p>The tool checks every affected sector before filling the output image. A value that belongs to neither version stops the operation. The destination and its report keep their previous values.</p>
+<h2>3. Verify both outcomes</h2>
+<p>Keep the host build from the previous lesson. In PowerShell or Bash, run the full fixture from the Kernel checkout.</p>
+<pre><code>ctest --test-dir build/fat16-recovery-audit --output-on-failure --no-tests=error -R &quot;^kernel[.]host[.]fat16_mutation_replay[.]detached-fixture-restarts$&quot;</code></pre>
+<p>In the fixture, find <code>ReplaySealedPhase</code>. It compares the whole output with the expected image in both directions. It also checks the forward copy with the independent guest evidence reader. The test uses disposable memory images, so you can inspect the process without writing to an existing FAT16 volume.</p>
+<p><strong>Recap.</strong> Match the record to the exact operation, then check all affected sectors before writing the recovery copy.</p>
+<nav aria-label="Lesson links"><a href="200-inspect-a-fat16-scratch-file.html">Previous · Inspect a FAT16 scratch file</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/201-recover-a-copy-from-a-sealed-fat16-record.md">Markdown edition</a></nav>
+<p><a href="202-compare-cvm-case-results-across-guests.html">Next · Compare CVM case results across guests</a></p>
+</article></main>
+</body>
+</html>

@@ -20,6 +20,12 @@ MIT for original learning material.
 
 A scheduling example can model appointments with fictional identifiers, a time and a room. These fields let people find conflicts without using patient details.
 
+## Learn in the Healthcare desktop
+
+- [Open Help and Learn in Healthcare](../../lessons/healthcare/open-help-and-learn-in-healthcare.md)
+- [Follow a partial access request](../../lessons/healthcare/follow-a-partial-access-request.md)
+- [Keep a fictional review draft](../../lessons/healthcare/keep-a-fictional-review-draft.md)
+
 ## Check a timetable
 
 1. Give two fictional appointments the same room and start time.

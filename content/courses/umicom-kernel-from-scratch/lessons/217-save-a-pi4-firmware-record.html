@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/217-save-a-pi4-firmware-record.html
+
+PURPOSE:
+Save and check the boot record published by the Pi 4 diagnostic.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Save a Pi 4 firmware record | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Save a Pi 4 firmware record</h1>
+<p>The Raspberry Pi 4 diagnostic uses the same boot record format as the virtual machines. It reads its own board and device tree. Use the matched files from one run to connect the addresses in the report with the boot that supplied them.</p>
+<h2>1. Identify the image and firmware</h2>
+<p>Follow <code>docs/RASPBERRY_PI_4_BOOT_HANDOFF_IMAGE.md</code> in the Kernel checkout to set up the lab boot partition. Keep a backup of its boot configuration. Write down which profile, firmware, tree, raw image and ELF you used. The standard image guide gives you this pair.</p>
+<pre><code>Boot partition     umicom-rpi4-boot-record-kernel8.img
+Debugger symbols   umicom-kernel-rpi4-boot-record.elf</code></pre>
+<p>Keep the corresponding build report as well. If you use the fixed DTB profile, take both files from that build directory. A mismatched ELF can still show a symbol at an address that belongs to a different image.</p>
+<h2>2. Read the outcome on the parked board</h2>
+<p>Attach through your existing lab GDB connection. Follow the board guide and let the diagnostic park first.</p>
+<pre><code>print UmicomKernelRpi4Handoff.completed
+print UmicomKernelRpi4Handoff.status
+print UmicomKernelRpi4Handoff.wireBytes</code></pre>
+<p>A completion value of 1 means the board finished the check. A status of zero means it accepted the record. If the status is nonzero, write down the value and check its <code>UmicomBootHandoffStatus</code> name in <code>include/umicom/kernel/boot_handoff.h</code>. A refusal with zero published bytes needs no dump.</p>
+<h2>3. Read the saved bytes</h2>
+<p>When completion is 1 and status is zero, save the range given by the board's byte count.</p>
+<pre><code>set $record = &amp;UmicomKernelRpi4Handoff.wire[0]
+set $length = UmicomKernelRpi4Handoff.wireBytes
+set $end = $record + $length
+dump binary memory pi4-boot-record.bin $record $end</code></pre>
+<p>Use the local reader from lesson 210. Look for <code>architecture=aarch64</code> and compare the image start with the Pi 4 build report. Check that a reservation covers the device tree's byte span. Keep any raw record with boot arguments local. If you cannot run the board exercise, use the synthetic Arm64 fixture in lesson 210 to practise reading the same report fields. Restore the backed-up boot configuration when you finish.</p>
+<p><strong>Recap.</strong> Record the board inputs, check the status, and use the exact bytes from that boot.</p>
+<nav aria-label="Lesson links"><a href="216-check-the-rv64-allocator-record.html">Previous · Check the RV64 allocator record</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/217-save-a-pi4-firmware-record.md">Markdown edition</a></nav>
+<p><a href="218-confirm-the-x64-page-table-root.html">Next · Confirm the x64 page-table root</a></p>
+</article></main>
+</body>
+</html>

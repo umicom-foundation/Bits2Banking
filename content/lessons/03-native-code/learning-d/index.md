@@ -30,6 +30,7 @@ Install the toolchain, use contracts and distinguish a slice from independent st
 
 1. [Install D and compile a first program](01-install-and-run.md)
 1. [Describe a contract and run D unit tests](02-contracts-and-unit-tests.md)
+1. [Group release checks with D](group-release-checks-with-d.md)
 1. [Apply an existing function to a sequence](03-apply-a-function-to-a-sequence.md)
 1. [Distinguish a slice from independent storage](04-distinguish-a-slice-from-independent-storage.md)
 

@@ -1,0 +1,74 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/move-copy-and-find-lines-in-ed.html
+
+PURPOSE:
+Reorder a report, find a line by text and handle unwritten changes.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Move, copy and find lines in ed — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Move, copy and find lines in ed</h1>
+<p>Start with the four lines you saved in <a href="change-and-save-a-file-in-ed.html">Edit and save the report notes</a>. You will put the failed check near the top, copy a line temporarily and find an entry by its text.</p>
+<h2>1. Move the failed check below the heading</h2>
+<p>Open <code>report-notes.txt</code> again using the command from <a href="open-and-list-a-file-in-ed.html">the first lesson</a>. Check the current line numbers with <code>1,$n</code>. <code>Database: failed</code> should be line 4.</p>
+<pre><code class="language-text">4m1
+1,$n
+</code></pre>
+<p><code>4m1</code> moves line 4 to the position after line 1. The moved line is now line 2. The existing run and window entries have shifted down.</p>
+<h2>2. Copy an entry and search for another</h2>
+<pre><code class="language-text">2t$
+1,$n
+/Window/n
+</code></pre>
+<p>The <code>t</code> command copies line 2 to the position after <code>$</code>, the last line. There are now two copies of <code>Database: failed</code>. The search <code>/Window/</code> looks forward for a line containing <code>Window</code>. A forward search wraps past the bottom of the buffer if needed. The <code>n</code> after the closing slash prints the matching line with its number. The result is line 4.</p>
+<p><img src="../../../assets/illustrations/learning-c/ed-search-report.png" style="max-width:100%;height:auto" alt="Terminal mock-up showing the duplicate database entry and the search finding Window at line 4"></p>
+<p>If a search returns <code>?</code>, use <code>h</code> to check the reason. Compare the capital <code>W</code> in the command with the spelling in the buffer. A quick <code>1,$n</code> will show the current text again.</p>
+<h2>3. Remove the temporary copy and exit with the work saved</h2>
+<pre><code class="language-text">5d
+1,$n
+q
+</code></pre>
+<p>The last command warns you about the unwritten changes with a <code>?</code>. You should still be in <code>ed</code>. Use <code>h</code> to read the warning. Then save and quit:</p>
+<pre><code class="language-text">w
+q
+</code></pre>
+<p>Use <code>Get-Content -LiteralPath &#39;.\report-notes.txt&#39;</code> in PowerShell or <code>cat report-notes.txt</code> in Bash to verify the order on disk. The heading comes first, then the database, run and window entries. The database entry appears once. A second <code>q</code> immediately after an unsaved warning can discard the edits. Pause at the warning and decide whether you want to keep them.</p>
+<h2>Try one change</h2>
+<p>Open the saved file, search for <code>/Run/n</code>, and use the displayed line number to move <code>Run: local</code> above the database entry. Check the buffer before saving. In the file from step 3, the command is <code>3m1</code>.</p>
+<h2>Exercise and explanation</h2>
+<p><code>m</code> moves the original line. <code>t</code> leaves the original in place and adds a copy. Display the buffer after either command to check the new positions.</p>
+<nav aria-label="Course">
+  <a rel="prev" href="change-and-save-a-file-in-ed.html">Previous · Edit and save the report notes</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/225-check-zero-checksums-in-ipv6.html
+
+PURPOSE:
+Find and interpret zero checksum fields in local UDP, TCP and ICMPv6 fixtures.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check zero checksums in IPv6 | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check zero checksums in IPv6</h1>
+<p>A checksum helps the reader detect changes in the bytes it receives. A checksum can calculate to zero. In these Kernel examples, UDP, ICMPv6 echo and TCP handle that result in different ways.</p>
+<h2>1. Find the two checksum bytes</h2>
+<p>Open <code>tests/network_packet/udp6_icmp6_write_tests.c</code> and find the <code>zero-checksums</code> case. In <code>tests/network_packet/tcp6_write_tests.c</code>, look for <code>checksum-zero</code>. Each case checks two bytes inside a frame in memory.</p>
+<pre><code>Protocol      Checksum offsets     Bytes when the computed checksum is zero
+ICMPv6 echo        56–57           00 00
+UDP                60–61           ff ff
+TCP                70–71           00 00</code></pre>
+<p>In this UDP profile the reader requires a checksum on the wire. The writer therefore records a computed zero as <code>ff ff</code>. The TCP and echo readers accept <code>00 00</code> when the rest of the bytes make it a valid checksum.</p>
+<h2>2. See what the checksum covers</h2>
+<p>The test helper prepares a pseudo-header, a short group of bytes built from fields in the IPv6 header. It then sums those bytes and the upper-layer message as two-byte words.</p>
+<pre><code>First 32 bytes   Source address and destination address
+Next 4 bytes     Upper-layer message length
+Next 4 bytes     Three zeros, then the protocol number
+Remaining bytes  Upper-layer header and data</code></pre>
+<p>When there is one byte left over, the sum pairs it with a zero. This last zero exists only for the calculation. The test checks that after carries are folded back into sixteen bits, the sum including the recorded checksum is <code>ffff</code>.</p>
+<h2>3. Run the two zero-checksum cases</h2>
+<p>If the hosted packet tests are already built, run this from the Kernel folder. It selects the UDP and echo case and the separate TCP case.</p>
+<pre><code>ctest --test-dir build/host-network-packet --output-on-failure --no-tests=error -R &quot;kernel[.]network_(ipv6_short_write[.]zero-checksums|tcp6_write[.]checksum-zero)$&quot;</code></pre>
+<p>Expect two tests. In the UDP case the test also writes <code>00 00</code> in place of <code>ff ff</code>. The sum still folds to <code>ffff</code>, but the UDP reader refuses the wire value. If the check fails, look first for the exact pair of bytes the test reports.</p>
+<p><strong>Recap.</strong> Check the protocol's rule for encoding a zero checksum as well as the arithmetic used to verify it.</p>
+<nav aria-label="Lesson links"><a href="224-read-an-ipv6-frame-length.html">Previous · Read an IPv6 frame length</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/225-check-zero-checksums-in-ipv6.md">Markdown edition</a></nav>
+<p><a href="226-follow-one-reset-through-two-closes.html">Next · Follow one reset through two closes</a></p>
+</article></main>
+</body>
+</html>

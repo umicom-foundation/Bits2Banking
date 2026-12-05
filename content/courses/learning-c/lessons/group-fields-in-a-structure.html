@@ -1,0 +1,152 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/group-fields-in-a-structure.html
+
+PURPOSE:
+Keep a report name and its two counts together in an array of C records.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Group fields in a structure — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Group fields in a structure</h1>
+<p>A report may need a name, a planned count and a completed count.
+A <strong>structure</strong> keeps these fields together, so a function can receive
+the whole record.</p>
+<h2>1. Draw one record</h2>
+<pre><code class="language-text">CheckReport
+  name       Editor smoke checks
+  planned    8
+  complete   5
+</code></pre>
+<p>The name points to a string literal. The two counts are stored in the
+record itself. The example holds the two complete report records in
+one array.</p>
+<h2>2. Save the example</h2>
+<p>Save as <code>run_record.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/run_record.c
+ *
+ * PURPOSE:
+ *   Keep a report name and its two counts together in an array of C records.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+struct CheckReport {
+    const char *name;
+    unsigned planned;
+    unsigned complete;
+};
+
+static void print_report(const struct CheckReport *report)
+{
+    if (report-&gt;complete &gt; report-&gt;planned) {
+        printf(&quot;%s: invalid counts\n&quot;, report-&gt;name);
+        return;
+    }
+
+    unsigned pending = report-&gt;planned - report-&gt;complete;
+    printf(&quot;%s: %u pending\n&quot;, report-&gt;name, pending);
+}
+
+int main(void)
+{
+    const struct CheckReport reports[] = {
+        {&quot;Editor smoke checks&quot;, 8U, 5U},
+        {&quot;Import checks&quot;, 4U, 4U}
+    };
+    size_t count = sizeof reports / sizeof reports[0];
+
+    for (size_t index = 0U; index &lt; count; ++index) {
+        print_report(&amp;reports[index]);
+    }
+    return 0;
+}
+</code></pre>
+<p><code>reports[index]</code> chooses one record. The ampersand passes its address.
+Inside <code>print_report</code>, <code>report-&gt;name</code> means the same as
+<code>(*report).name</code>. Use a dot when you have the structure itself and an
+arrow when you have a pointer to it. <code>const</code> in the parameter says that
+this function reads through the pointer without changing the record.</p>
+<h2>3. Build and run</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic run_record.c -o run_record.exe
+.\run_record.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic run_record.c -o run_record
+./run_record
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Editor smoke checks: 3 pending
+Import checks: 0 pending
+</code></pre>
+<h2>Exercise and explanation</h2>
+<p>Change the completed count in the second record from four to five.
+It now prints <code>Import checks: invalid counts</code>. The first record still
+prints three pending because each array element keeps its own fields.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">editor checks pending = 8 - 5
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned pending = reports[0].planned - reports[0].complete;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int pending = 8 - 5;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 8 - 5; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">pending = 8 - 5
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $8, %eax
+    subl $5, %eax
+    ret
+</code></pre>
+<p>Result: 3 pending in the editor report.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="name-states-with-an-enum.html">Previous · Name states with an enum</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="choose-a-union-member-with-a-tag.html">Next · Choose a union member with a tag</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

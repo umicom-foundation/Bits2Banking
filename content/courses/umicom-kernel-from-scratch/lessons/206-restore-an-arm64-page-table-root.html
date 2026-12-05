@@ -1,0 +1,64 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/206-restore-an-arm64-page-table-root.html
+
+PURPOSE:
+Follow a checked Arm64 page-table root change and its rollback.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Restore an Arm64 page-table root | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Restore an Arm64 page-table root</h1>
+<p>Two programs can use the same address and still read different memory. Each program starts with a different page-table root. The root tells the processor where to begin translating addresses. This exercise follows a switch that discovers a bad mapping and returns to the starting root.</p>
+<h2>1. Identify the two roots</h2>
+<p>Open <code>arch/aarch64/virt_elf_pair_probe.c</code> in the Kernel checkout. In <code>UmicomKernelAarch64VirtSelectElfPairInstance</code>, find the value read from <code>TTBR0_EL1</code>. That is the Arm64 register holding the active table root for these addresses. The code reads it before selecting a candidate.</p>
+<pre><code>Before the switch       Root A is active
+Temporary switch        Install root B and read back the register
+Mapping check refuses   Install root A again and read it back
+Refusal is reported     Root A is active and the saved frame is unchanged</code></pre>
+<p>The register can contain the intended root even when the mappings under that root fail a check. That is why the code checks both.</p>
+<p>After reinstalling root A, find <code>checkMappings(1U - slot, incomingBacking)</code> in <code>arch/aarch64/virt_elf_pair_switch.c</code>. The slots are numbered 0 and 1. If the requested slot was 1, the rollback checks slot 0 and uses the incoming program's backing address. That is the physical address of the pages the incoming program is meant to use.</p>
+<h2>2. Compare two refusals</h2>
+<p>Read <code>tests/aarch64_virt_entry/test_virt_elf_pair_switch.c</code>. Find the two cases below. The mock register report shows what the fixture reads. Root A is the incoming map.</p>
+<pre><code>Case               Readbacks in order    Result
+mapping-refused    Root B, then root A   Refused, with root A restored
+restore-refused    Root B, then root B   Restoration failed</code></pre>
+<!-- Earlier wording covered the restored root number. The supervisor now checks the mappings too.
+<p>If the b​​oot supervisor cannot confirm the restored root, it marks the pair unsafe and stops selecting tasks from it. The code that restores the next program's saved registers runs only after a successful root selection.</p>
+-->
+<p>If the boot supervisor cannot confirm the old root and its mappings, it stops selecting tasks from the pair. It restores the next program's saved registers only after a successful root selection.</p>
+<h2>3. Run the hosted exercise</h2>
+<p>In the Kernel checkout, open PowerShell or Bash with CMake, Ninja and a C23 compiler on PATH.</p>
+<pre><code>cmake -S tests/aarch64_virt_entry -B build/host-arm64-user-fault -G Ninja
+cmake --build build/host-arm64-user-fault --target umicom-aarch64-virt-elf-pair-switch-tests
+ctest --test-dir build/host-arm64-user-fault --output-on-failure --no-tests=error -R &quot;^kernel[.]aarch64_virt_elf_pair_switch[.]&quot;</code></pre>
+<!-- Earlier count was for the original root switch model.
+<p>Look for <code>mapping-refused</code> and <code>restore-refused</code> among the eight cases. These cases use ordinary values as stand-ins for hardware. The real guest exercise and its debugger fields are in <code>docs/AARCH64_VIRT_USER_FAULTS.md</code>.</p>
+-->
+<p>Look for <code>mapping-refused</code>, <code>restore-refused</code> and <code>restore-mapping-refused</code> among the ten cases. In the last case, the register returns root A but the mapping check fails. Write down whether another task may now be selected. The answer is no.</p>
+<p>These cases use ordinary values as stand-ins for hardware. The guest exercise and its debugger fields are in <code>docs/AARCH64_VIRT_USER_FAULTS.md</code>.</p>
+<p><strong>Recap.</strong> Confirm the new root before using its mappings. If a check refuses it, confirm the old root before continuing.</p>
+<nav aria-label="Lesson links"><a href="205-check-which-firmware-ran-the-cvm-cases.html">Previous · Check which firmware ran the CVM cases</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/206-restore-an-arm64-page-table-root.md">Markdown edition</a> · <a href="207-check-a-register-that-clears-when-read.html">Next · Check a register that clears when read</a></nav>
+</article></main>
+</body>
+</html>

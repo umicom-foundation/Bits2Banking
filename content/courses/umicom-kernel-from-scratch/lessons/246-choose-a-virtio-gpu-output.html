@@ -1,0 +1,98 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/246-choose-a-virtio-gpu-output.html
+
+PURPOSE:
+   Teach how a virtual display driver selects and retires an advertised output.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choose an output for a VirtIO GPU frame | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Choose an output for a VirtIO GPU frame</h1>
+<p>A *scanout* is a display output that shows pixels from a framebuffer. A VirtIO GPU can advertise several outputs. The Umicom Kernel checks which ones are enabled and chooses the first one large enough to show its test frame.</p>
+<h2>1. Read the output list</h2>
+<p>The test frame is 320 pixels wide and 240 pixels high. Start at output 0 and read each row in order. The first output that is enabled and has room for the whole frame wins.</p>
+<pre><code>Output         Enabled        Width × height       Can show the frame?
+0              No            800 × 600             No
+1              Yes           319 × 600             No
+2              Yes           320 × 240             Yes
+3              Yes           640 × 480             Yes</code></pre>
+<p>Choose output 2. It fits exactly. The driver keeps that number while the frame is visible. When it finishes, it disables output 2 before releasing the framebuffer.</p>
+<pre><code>Read outputs → choose 2 → show the frame on 2 → disable 2 → release the buffer</code></pre>
+<h2>2. Write the selection in C</h2>
+<p>Save this program as <code>select-output.c</code>. The loop reads only the advertised entries that fit in the table. The demo prints the two steps a driver would request. It does not need a GPU or a virtual machine.</p>
+<pre><code>#include &lt;stdbool.h&gt;
+#include &lt;stddef.h&gt;
+#include &lt;stdio.h&gt;
+
+struct output {
+    bool enabled;
+    unsigned width;
+    unsigned height;
+};
+
+int main(void)
+{
+    const struct output outputs[] = {
+        {false, 800, 600}, {true, 319, 600},
+        {true, 320, 240}, {true, 640, 480}
+    };
+    const size_t advertised = 4;
+    const size_t capacity = sizeof outputs / sizeof outputs[0];
+
+    if (advertised &gt; capacity) {
+        puts(&quot;Invalid output count&quot;);
+        return 1;
+    }
+    for (size_t id = 0; id &lt; advertised; ++id) {
+        const struct output current = outputs[id];
+        if (current.enabled &amp;&amp; current.width &gt;= 320 &amp;&amp; current.height &gt;= 240) {
+            printf(&quot;Show frame on output %zu\n&quot;, id);
+            printf(&quot;Disable output %zu\n&quot;, id);
+            return 0;
+        }
+    }
+    puts(&quot;No output can show the frame&quot;);
+    return 0;
+}</code></pre>
+<p>On Windows, open PowerShell in the folder with your source file.</p>
+<pre><code>gcc -std=c17 -Wall -Wextra select-output.c -o select-output.exe
+.\select-output.exe</code></pre>
+<p>In Bash, compile and run the same file.</p>
+<pre><code>gcc -std=c17 -Wall -Wextra select-output.c -o select-output
+./select-output</code></pre>
+<p>Compare your terminal with this expected output.</p>
+<pre><code>Show frame on output 2
+Disable output 2</code></pre>
+<p>Change <code>advertised</code> from 4 to 2, then compile and run again. The program prints <code>No output can show the frame</code>. It only checks outputs 0 and 1, even though the table still contains the other rows.</p>
+<h2>3. Compare with the Kernel driver</h2>
+<p>From the Kernel checkout, configure and build the hosted test. The same commands work in PowerShell and Bash with CMake, Ninja and a C23 compiler.</p>
+<pre><code>cmake -S tests/virtio_gpu_2d -B build/host-virtio-gpu-2d -G Ninja -DBUILD_TESTING=ON
+cmake --build build/host-virtio-gpu-2d --target umicom-virtio-gpu-2d-tests
+ctest --test-dir build/host-virtio-gpu-2d --output-on-failure --no-tests=error -R &quot;scanout-(later-enabled|outside-inventory)$&quot;</code></pre>
+<p>Expect two hosted cases. <code>scanout-later-enabled</code> checks output 2 in both the bind and disable requests. <code>scanout-outside-inventory</code> verifies that the driver stops before creating a resource when the only suitable row is outside the advertised list. For the RV64 guest and its display window, use <code>docs/VIRTIO_GPU_2D_OUTPUT.md</code> in the Kernel checkout.</p>
+<nav aria-label="Lesson links"><a href="245-trace-a-virtio-audio-underrun.html">Previous · Trace a VirtIO audio underrun</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/246-choose-a-virtio-gpu-output.md">Markdown edition</a></nav>
+<p><a href="247-refresh-an-owned-virtio-scanout.html">Next · Refresh a VirtIO display</a></p>
+</article></main>
+</body>
+</html>

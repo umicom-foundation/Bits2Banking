@@ -1,0 +1,164 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/read-and-change-bitfields.html
+
+PURPOSE:
+Store small run flags in fixed-width bitfields without depending on their raw layout.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Read and change bitfields — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Read and change bitfields</h1>
+<p>A one-bit flag can hold zero or one. A two-bit field can represent
+four different values. C lets you declare these widths inside a
+structure. You still read and write each field by its name.</p>
+<h2>1. Work out the value ranges</h2>
+<table>
+<thead>
+<tr>
+<th>C field</th>
+<th align="right">Width</th>
+<th>Unsigned values</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>started</code></td>
+<td align="right">1</td>
+<td>0, 1</td>
+</tr>
+<tr>
+<td><code>outcome</code></td>
+<td align="right">2</td>
+<td>0, 1, 2, 3</td>
+</tr>
+<tr>
+<td><code>recorded</code></td>
+<td align="right">1</td>
+<td>0, 1</td>
+</tr>
+</tbody></table>
+<p>This table shows what each field can hold. It does not show the
+fields&#39; positions in memory. Allocation order and padding depend
+on the implementation.</p>
+<h2>2. Save the program</h2>
+<p>Save as <code>run_bitfields.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/run_bitfields.c
+ *
+ * PURPOSE:
+ *   Store small run flags in fixed-width bitfields without depending on their raw layout.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+struct RunFlags {
+    unsigned started : 1;
+    unsigned outcome : 2;
+    unsigned recorded : 1;
+};
+
+int main(void)
+{
+    struct RunFlags run = {0};
+    run.started = 1U;
+    run.outcome = 2U;
+    run.recorded = 1U;
+
+    printf(&quot;Started: %u\n&quot;, (unsigned)run.started);
+    printf(&quot;Outcome code: %u\n&quot;, (unsigned)run.outcome);
+    printf(&quot;Recorded: %u\n&quot;, (unsigned)run.recorded);
+    return 0;
+}
+</code></pre>
+<p>The colon and number declare the width. Assign a value that fits.
+The explicit casts in the <code>printf</code> calls supply <code>unsigned</code> values
+for <code>%u</code> even if a small bitfield would otherwise promote to <code>int</code>.</p>
+<h2>3. Build and run</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic run_bitfields.c -o run_bitfields.exe
+.\run_bitfields.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic run_bitfields.c -o run_bitfields
+./run_bitfields
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Started: 1
+Outcome code: 2
+Recorded: 1
+</code></pre>
+<p>Use these fields as members of this C object. You cannot take a
+bitfield&#39;s address. For a file format or protocol, declare the byte
+format explicitly and use <a href="follow-an-address-and-check-flags.html">unsigned masks</a>
+to select known positions. Copying the raw bitfield structure would
+make the format depend on the compiler.</p>
+<h2>Exercise and explanation</h2>
+<p>Set <code>run.outcome</code> to three. It fits in two bits and changes only the
+outcome line. Four is outside the field&#39;s range. Check a value before
+assigning it if it comes from outside the program.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">the largest value in two bits is 2 times 2 minus 1
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned largest = (1U &lt;&lt; 2) - 1U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int largest = (1 &lt;&lt; 2) - 1;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return (1 &lt;&lt; 2) - 1; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">largest = (1 &lt;&lt; 2) - 1
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $1, %eax
+    shll $2, %eax
+    decl %eax
+    ret
+</code></pre>
+<p>Result: 3 is the largest value an unsigned two-bit field can hold.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="choose-a-union-member-with-a-tag.html">Previous · Choose a union member with a tag</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="link-records-into-a-list.html">Next · Link records into a list</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

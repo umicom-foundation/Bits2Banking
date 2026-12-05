@@ -1,0 +1,52 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/229-read-an-accepted-queue-after-sender-reap.html
+
+PURPOSE:
+Check an RV64 receiver after its blocked sender is cancelled and its pages are released.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read the queue after cancelling the sender | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read the queue after cancelling the sender</h1>
+<p>In the previous lesson, the sender filled the queue and waited on one more send. Now the Kernel cancels that task and reaps it, which releases the memory still owned by the task. The receiver then runs for the first time.</p>
+<h2>1. Check the queue before the receiver runs</h2>
+<p>Continue from <code>UmicomKernelUserTaskCancel</code> in <code>kernel/blocking_ipc_cancelled_send.inc</code>. Cancellation clears the sender's wait and closes its endpoint. Reaping returns the sender's pages. The guest checks the queue after both steps.</p>
+<pre><code>Before cancellation    Two endpoint handles    Four accepted messages
+After sender reap      One endpoint handle     Four accepted messages</code></pre>
+<p>The remaining endpoint belongs to the receiver. The first queued message still carries the original sender identity. The sender's pages can be gone because the queue holds its own copy.</p>
+<h2>2. Read to the end of the queue</h2>
+<p>The receiver uses the normal receive call for every message. It checks the sequence numbers and payload bytes. After reading four messages it calls receive once more.</p>
+<pre><code>First four calls    Receive messages in order, with their original bytes.
+Next call           Receive a peer-closed result.</code></pre>
+<p>A fifth message would fail this case. The fifth send never entered the queue, so cancelling that send leaves only the earlier four messages for the receiver.</p>
+<h2>3. Find the evidence in the guest log</h2>
+<p>In the existing RV64 Kernel build, run the named blocking IPC check.</p>
+<pre><code>ctest --preset riscv64-clang-debug --output-on-failure --no-tests=error -R &quot;^kernel[.]riscv64[.]blocking_ipc$&quot;</code></pre>
+<p>In the guest output, find <code>blocking-ipc.case=cancel-blocked-sender</code>. Look for <code>sender=reaped</code> followed by <code>owners=released</code> on the next result line. If either line is missing, read <code>blocking-ipc.reason=</code> for the step that stopped the guest.</p>
+<p><strong>Recap.</strong> Releasing the sender leaves the receiver's already accepted messages available. It also removes the sender's unaccepted call.</p>
+<nav aria-label="Lesson links"><a href="228-separate-queued-and-waiting-messages.html">Previous · Separate queued and waiting messages</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/229-read-an-accepted-queue-after-sender-reap.md">Markdown edition</a></nav>
+<p><a href="230-read-a-fat16-file-length.html">Next · Read a FAT16 file length</a></p>
+</article></main>
+</body>
+</html>

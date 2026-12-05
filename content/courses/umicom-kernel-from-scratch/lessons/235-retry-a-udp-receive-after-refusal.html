@@ -1,0 +1,64 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/235-retry-a-udp-receive-after-refusal.html
+
+PURPOSE:
+Check how an RV64 user program can retry a receive without losing its datagram.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retry a UDP receive after a buffer refusal | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Retry a UDP receive after a buffer refusal</h1>
+<p>The previous lesson followed a send into the Kernel. Now follow a reply back to the user program. The test program first offers a read-only page for the reply. You will see how it corrects the buffer address and gets the same message on its next call.</p>
+<h2>1. Follow the two receive attempts</h2>
+<p>An endpoint is the local address and port a program uses to exchange datagrams. This lab gives the program one endpoint and a known peer. When a reply arrives in time, the Kernel checks the sender and copies the message out of the network buffer. The message waits in the endpoint while the program tries to read it.</p>
+<pre><code>Incoming reply → one queued message
+
+First receive   → read-only user buffer → error, message stays queued
+Second receive  → writable user buffer  → copy, then clear the queue</code></pre>
+<p>Read the two calls to <code>UMICOM_UDP6_RECEIVE</code> in <code>programs/udp6_peer/main.c</code>. The first points to <code>expectedReply</code>, which the loader maps read-only. The second points to <code>reply</code>, which is writable. A different check arms a receive and waits until its time runs out. In that case the Kernel returns a timeout without asking the driver for a frame.</p>
+<h2>2. Build the two guests</h2>
+<p>Use the same RV64 Clang and QEMU tools as the Kernel boot exercises. Open the Kernel checkout. The scheduled user program runs in the initiator. The responder uses the ordinary Kernel peer profile. Build them in separate directories so their roles are easy to check.</p>
+<pre><code>cmake --preset riscv64-clang-debug -B build/rv64-peer-responder -DUMICOM_KERNEL_VIRTIO_NET_RECEIVE=ON -DUMICOM_KERNEL_VIRTIO_NET_PEER_ROLE=responder
+cmake --build build/rv64-peer-responder --target umicom-kernel --parallel 2
+cmake --preset riscv64-clang-debug -B build/rv64-udp6-user -DUMICOM_KERNEL_VIRTIO_NET_RECEIVE=ON -DUMICOM_KERNEL_VIRTIO_NET_PEER_ROLE=initiator -DUMICOM_KERNEL_VIRTIO_NET_USER_UDP6=ON
+cmake --build build/rv64-udp6-user --target umicom-kernel --parallel 2</code></pre>
+<p>Open <code>docs/NATIVE_UDP6_ABI.md</code> in the Kernel checkout and use its two-guest link setup. Start both guests paused, then resume the responder first. The loopback socket stays on your development computer and connects the two virtual Ethernet ports.</p>
+<h2>3. Read the result on each console</h2>
+<p>These are the key lines to look for. They are expected output from the exercise.</p>
+<pre><code>Initiator
+virtio-net.user-udp-unbound=checked
+virtio-net.user-udp-timeout=checked
+virtio-net.user-udp-reply=checked
+UMICOM_KERNEL_VIRTIO_NET_USER_UDP6_READY
+
+Responder
+virtio-net.peer-request=checked-and-replied
+UMICOM_KERNEL_VIRTIO_NET_PEER_READY</code></pre>
+<p>If the initiator reaches its role line and reports that the reply is missing, check that the responder resumed and that both launch commands used the same socket port. If the initiator reports a numbered client exit, read the corresponding return in <code>programs/udp6_peer/main.c</code> to find the first check that failed.</p>
+<p>In this exercise, the receive consumes bytes only after a complete user-memory copy. The final readiness line also tells you the Kernel has reclaimed the user task and confirmed the VirtIO reset.</p>
+<nav aria-label="Lesson links"><a href="234-follow-a-udp-call-through-the-scheduler.html">Previous · Follow a UDP call through the scheduler</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/235-retry-a-udp-receive-after-refusal.md">Markdown edition</a></nav>
+<p><a href="236-run-an-rv64-framework-application.html">Next · Run an RV64 Framework application</a></p>
+</article></main>
+</body>
+</html>

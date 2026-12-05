@@ -1,0 +1,195 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/load-a-shared-c-library.html
+
+PURPOSE:
+Build and run the report against a companion DLL or shared object.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Load a shared C library — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Load a shared C library</h1>
+<p>A <strong>shared library</strong> keeps its compiled code in a separate file that
+the operating system loads for the executable. The report still
+calculates the same pending count. This time keep the executable
+and its own library together in a practice folder.</p>
+<h2>1. Prepare the same three source files</h2>
+<p><strong>main.c</strong></p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/main.c
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+#include &quot;report.h&quot;
+
+int main(void)
+{
+    unsigned pending;
+    if (!report_remaining(8U, 5U, &amp;pending)) {
+        fputs(&quot;The report counts do not fit.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    printf(&quot;Pending checks: %u\n&quot;, pending);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p><strong>report.h</strong></p>
+<pre><code class="language-c">/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/report.h
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#ifndef LEARNING_C_REPORT_H
+#define LEARNING_C_REPORT_H
+
+/* Publish the count only when the completed count fits the plan. */
+int report_remaining(unsigned planned, unsigned complete, unsigned *out);
+
+#endif
+</code></pre>
+<p><strong>report.c</strong></p>
+<pre><code class="language-c">/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/report.c
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stddef.h&gt;
+
+#include &quot;report.h&quot;
+
+int report_remaining(unsigned planned, unsigned complete, unsigned *out)
+{
+    if (out == NULL || complete &gt; planned) {
+        return 0;
+    }
+
+    *out = planned - complete;
+    return 1;
+}
+</code></pre>
+<h2>2. Build for your platform</h2>
+<p>Run the Windows commands in PowerShell with MSYS2 UCRT64 GCC. Keep the DLL alongside
+the executable. The command asks the linker for an import library,
+which tells it which DLL will supply the function at runtime.</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic -shared report.c -o checkreport.dll &#39;-Wl,--out-implib,libcheckreport.dll.a,--export-all-symbols&#39;
+gcc -std=c23 -Wall -Wextra -Wpedantic main.c ./libcheckreport.dll.a -o check_report_shared.exe
+.\check_report_shared.exe
+</code></pre>
+<p>On the Linux course route with Bash, <code>-fPIC</code> produces code that can be
+loaded at different addresses. In the final command <code>$ORIGIN</code> is
+recorded for the loader, which interprets it as the directory
+containing the executable. Keep the single quotes so Bash passes
+the token unchanged.</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic -fPIC -c report.c -o report_shared.o
+gcc-14 -shared report_shared.o -o libcheckreport.so
+gcc-14 -std=c23 -Wall -Wextra -Wpedantic main.c -L. -lcheckreport &#39;-Wl,-rpath,$ORIGIN&#39; -o check_report_shared
+./check_report_shared
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Pending checks: 3
+</code></pre>
+<p>Keep the library built for this exercise beside the executable. If
+the program cannot load the library, first check the filename, placement
+and whether both files were made for the same target. If the failure
+comes from the linker instead, check the link command and import library
+or shared object before trying to launch.</p>
+<h2>Exercise and explanation</h2>
+<p>Copy only the executable to a new empty practice folder and try it
+from there. It can report a missing library if it cannot find another
+copy. Copy the matching library you built into the same folder and
+try again. The library is needed at launch because the executable
+does not contain the report function&#39;s implementation.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">pending = 8 - 5
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned pending = 8U - 5U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int pending = 8 - 5;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 8 - 5; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">pending = 8 - 5
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $8, %eax
+    subl $5, %eax
+    ret
+</code></pre>
+<p>Result: 3. The complete project supplies the function through a separate library.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="link-to-a-static-c-library.html">Previous · Link to a static C library</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+<!-- Earlier navigation retained. The library comparison lab now sits between these lessons.
+  <a rel="next" href="give-a-type-a-name-with-typedef.html">Next · Give a type a name with typedef</a>
+-->
+  <a rel="next" href="test-static-and-shared-c-libraries.html">Next · Test static and shared C libraries</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

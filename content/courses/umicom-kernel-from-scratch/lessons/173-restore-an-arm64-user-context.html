@@ -1,0 +1,58 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/173-restore-an-arm64-user-context.html
+
+PURPOSE:
+Follow an Arm64 supervisor call through saving and restoring a user context.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Restore an Arm64 user context | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Restore an Arm64 user context</h1>
+<p>A user program can ask the Arm64 Kernel to pause it with a supervisor call, <code>SVC</code>. The entry code saves the program's general registers on the Kernel stack. It reads the saved instruction address, stack pointer and processor state from separate system registers.</p>
+<h2>1. Find the saved values</h2>
+<p>The register record occupies 256 bytes. Use the byte offsets to locate <code>X1</code> and <code>X30</code>. Each register word is eight bytes.</p>
+<pre><code>Byte offset    Value
+0              X0
+8              X1
+240            X30
+248            Padding for stack alignment</code></pre>
+<p><code>ELR_EL1</code> holds the return instruction address. <code>SP_EL0</code> holds the user stack pointer. <code>SPSR_EL1</code> holds the saved processor state. The Kernel copies those values into the program's context when it accepts a yield.</p>
+<h2>2. Tell the two contexts apart</h2>
+<p>The first program receives <code>0x41</code> in <code>X0</code>. The peer gets <code>0x51</code>. Each program adds the register number to its seed. For <code>X30</code>, add <code>0x1e</code>.</p>
+<pre><code>Program   X0     X1     X30
+First     0x41   0x42   0x5f
+Peer      0x51   0x52   0x6f</code></pre>
+<p>Each program yields once, then exits after it resumes. The Kernel checks the root and the complete register record at every call. Returning to the earlier instruction without restoring the right registers would give the wrong values at EXIT.</p>
+<h2>3. Follow the Kernel's decision</h2>
+<p>Open the local Kernel checkout in PowerShell or Bash and use the hosted checks to follow the four calls. Run the commands in order and stop on any error.</p>
+<pre><code>cmake -S tests/aarch64_virt_entry -B build/host-arm64-user-context -G Ninja
+cmake --build build/host-arm64-user-context --target umicom-aarch64-virt-elf-pair-transition-tests
+ctest --test-dir build/host-arm64-user-context --output-on-failure --no-tests=error -R &quot;^kernel[.]aarch64_virt_elf_pair_transition[.]&quot;</code></pre>
+<p>The <code>full-sequence</code> case follows both yields and both exits. The <code>wrong-last-register</code> case changes <code>X30</code> and checks that the Kernel refuses the transition. To see the native result, find <strong>Pause and resume two Arm64 programs</strong> in <strong>docs/AARCH64_EXECUTABLE_ADMISSION.md</strong>. The debugger report should finish with four accepted calls and the first root restored.</p>
+<p><strong>Recap.</strong> The Kernel checks which program supplied the frame, selects the next root and restores that program's saved registers and return state.</p>
+<nav aria-label="Lesson links"><a href="172-check-two-arm64-translation-roots.html">Previous · Check two Arm64 translation roots</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/173-restore-an-arm64-user-context.md">Markdown edition</a></nav>
+<p><a href="174-check-what-a-fat16-dirty-marker-tells-you.html">Next · Check what a FAT16 dirty marker tells you</a></p>
+</article></main>
+</body>
+</html>

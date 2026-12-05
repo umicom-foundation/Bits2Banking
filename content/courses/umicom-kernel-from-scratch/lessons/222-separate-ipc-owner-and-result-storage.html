@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/222-separate-ipc-owner-and-result-storage.html
+
+PURPOSE:
+Give a blocking IPC snapshot its own checked storage.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Separate IPC owner and result storage | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Separate IPC owner and result storage</h1>
+<p>The scheduler keeps task states and saved registers. The blocking message service keeps each pending call and the data it owns. Both objects stay live while the kernel takes a snapshot. Put the snapshot in separate storage so it cannot overwrite either object.</p>
+<h2>1. Mark the ranges on paper</h2>
+<p>Write down a start address and a byte count for each object. Add the count to find the first address after the object. The addresses below are small examples. The real kernel measures each object with its type size.</p>
+<pre><code>Object       Start   Byte count   First address after
+Scheduler    1000    200          1200
+IPC owner    1536    200          1736
+Snapshot     1200     48          1248</code></pre>
+<p>The scheduler ends just before 1200. The snapshot begins at 1200, so those ranges are separate. If the snapshot begins at 1192 instead, its first eight bytes fall inside the scheduler.</p>
+<h2>2. Follow the two checks in the Kernel</h2>
+<p>Open <code>kernel/user_ipc.c</code> in the Kernel checkout. Find the attachment function and the result-storage check.</p>
+<pre><code>Attachment    Check the two live object ranges before reading either object.
+Snapshot      Check its alignment and both live object ranges before writing.
+End address   Refuse if adding a size would wrap the address space.</code></pre>
+<p>Alignment means a value starts at a suitable address for its type. It does not tell you whether another object occupies the same bytes. The code checks both requirements.</p>
+<h2>3. Run the local cases</h2>
+<p>Use the hosted build in <code>docs/BLOCKING_IPC.md</code>. Run these cases in PowerShell or Bash from the Kernel checkout.</p>
+<pre><code>ctest --test-dir build/native-blocking-ipc --output-on-failure --no-tests=error -R &quot;^kernel[.]blocking_ipc[.](attach|snapshot)-storage$&quot;</code></pre>
+<p>Expect two tests. The model compares the bytes of both live objects before and after refusal. The snapshot test also takes an ordinary caller-owned snapshot to show that correct storage still works.</p>
+<p><strong>Recap.</strong> Check the end, alignment and owner of each range before writing a report.</p>
+<nav aria-label="Lesson links"><a href="221-check-a-durable-rename-before-publication.html">Previous · Check a durable rename before publication</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/222-separate-ipc-owner-and-result-storage.md">Markdown edition</a> · <a href="223-check-endpoint-publication-after-refusal.html">Next · Check endpoint publication after refusal</a></nav>
+</article></main>
+</body>
+</html>

@@ -94,4 +94,8 @@ If `javac` is missing, find the installed JDK rather than a runtime-only install
 
 - [Java setup and first program](https://dev.java/learn/first-steps/first-java-code/)
 
-[Course guide](index.md) · [Next · Add values in a loop](12-add-values-in-a-loop.md)
+[Course guide](index.md) · [Next · Group release checks in Java](group-release-checks-in-java.md)
+
+[Go directly to add values in a loop](12-add-values-in-a-loop.md).
+
+<!-- Earlier navigation retained. The additional grouping example is now in the sequence. [Next · Add values in a loop](12-add-values-in-a-loop.md) -->

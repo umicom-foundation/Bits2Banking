@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/203-find-the-first-unset-cvm-case-bit.html
+
+PURPOSE:
+Locate the first case that stopped a native CVM diagnostic.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find the first unset CVM case bit | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Find the first unset CVM case bit</h1>
+<p>A bitmap uses each bit to answer a separate yes-or-no question. The CVM language diagnostic starts with all bits clear. After each check matches its expected result, the runner sets one bit. If a check fails, the runner stops there. That makes a partial bitmap a useful place to begin looking.</p>
+<h2>1. Read the bits from the right</h2>
+<p>The lowest bit is bit zero. It corresponds to selector 9. The next bit corresponds to selector 10, and the pattern continues to selector 25.</p>
+<pre><code>Selector            13  12  11  10   9
+Bit                  4   3   2   1   0
+Low bits of 0x007    0   0   1   1   1</code></pre>
+<p>For <code>0x007</code>, selectors 9, 10 and 11 matched. Selector 12 is the first one to read in the code. Selector 13 was never reached. Try <code>0x00f</code> on paper. It sets bits zero through three, so selector 13 is the first missing result.</p>
+<h2>2. Check that EXIT happened</h2>
+<p>If you booted a guest, use the report structure from that guest and the matching supervisor ELF in your debugger. The field names are different, but both reports distinguish a received result from a program that never returned.</p>
+<pre><code>Guest   Report                                  Fields to inspect
+Arm64   UmicomKernelAarch64VirtCvmReport          exitRecorded, bitmap
+x64     UmicomKernelX86BootStagedUserReport       observed, returned, restored, value</code></pre>
+<p>On Arm64, look for <code>exitRecorded = 1</code>. On x64, confirm that <code>observed</code>, <code>returned</code> and <code>restored</code> are all set. When those fields are missing, follow the guest guide back to the entry and mapping checks. A zero bitmap by itself cannot tell you whether selector 9 failed.</p>
+<h2>3. Check a partial result on your computer</h2>
+<p>With the hosted build from the previous lesson, run this from the Kernel checkout in PowerShell or Bash.</p>
+<pre><code>ctest --test-dir build/cvm-language-host --output-on-failure --no-tests=error -R &quot;^kernel[.]cvm[.]language_cases[.]first-mismatch$&quot;</code></pre>
+<p>Read the <code>first-mismatch</code> case in <code>tests/cvm_runtime/test_language_case_bitmap.c</code>. Its substitute runner returns a mismatched value at successive positions. The test checks that no later selector runs and that every earlier bit remains set. If CTest cannot find the build directory, return to step 3 of the previous lesson and create it before trying again.</p>
+<p><strong>Recap.</strong> Confirm the guest returned before interpreting the bitmap. Then read from bit zero up to the first clear bit.</p>
+<nav aria-label="Lesson links"><a href="202-compare-cvm-case-results-across-guests.html">Previous · Compare CVM case results across guests</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/203-find-the-first-unset-cvm-case-bit.md">Markdown edition</a></nav>
+<p><a href="204-match-cvm-console-cases-to-a-guest.html">Next · Match CVM console cases to a guest</a></p>
+</article></main>
+</body>
+</html>

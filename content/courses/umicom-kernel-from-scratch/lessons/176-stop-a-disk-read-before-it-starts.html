@@ -1,0 +1,58 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/176-stop-a-disk-read-before-it-starts.html
+
+PURPOSE:
+Follow the path where a caller cancels a read before it reaches a device.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stop a disk read before it starts | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Stop a disk read before it starts</h1>
+<p>A block driver needs to tell the device where to put the bytes it reads. It writes those instructions into a descriptor in a shared queue. Until the driver updates the available index, the device has no new descriptor to use. That makes the moment before publication a safe place to stop a read.</p>
+<h2>1. Check a stop flag</h2>
+<p><code>UmicomKernelBlockReadCancellable</code> takes a function that the driver calls during the read. A function passed this way is called a callback. Here it reads a flag that the caller has already set.</p>
+<pre><code>static UmicomBoolean StopRequested(void *context)
+{
+    const UmicomBoolean *stop = context;
+    return *stop;
+}</code></pre>
+<p>In this example the caller keeps the flag and buffer valid until the read returns. The callback returns quickly. It never opens or closes the device. When the driver has a read-only handle, the caller can set the flag to <code>UMICOM_TRUE</code> and pass it with the callback.</p>
+<pre><code>UmicomBoolean stop = UMICOM_TRUE;
+UmicomU8 sector[512] = {0};
+UmicomKernelBlockStatus status = UmicomKernelBlockReadCancellable(
+    domain, handle, 7U, 1U, sector, sizeof sector, StopRequested, &amp;stop);</code></pre>
+<p>The request asks for one sector, starting at sector 7. With this flag set and valid arguments, the driver returns <code>UMICOM_BLOCK_CANCELLED</code>. The buffer keeps its previous bytes and the same handle can be used again.</p>
+<h2>2. Check the read-only fixture</h2>
+<p>Use a local Kernel checkout with a C23 compiler, CMake 3.24 or newer, Ninja and an ELF linker that supports GNU <code>--wrap</code>. On Windows, open your WSL shell with those tools installed. On Linux, open Bash. Go to the Kernel checkout and run each command in order. The hosted case uses an in-memory device model, so a physical disk and QEMU are unnecessary.</p>
+<pre><code>cmake -S tests/virtio_block -B build/host-virtio-block -G Ninja
+cmake --build build/host-virtio-block
+ctest --test-dir build/host-virtio-block --output-on-failure --no-tests=error -R &quot;^block[.]cancel-before-publish$&quot;</code></pre>
+<p>If the linker cannot find its sanitizer runtime, add <code>-DUMICOM_BLOCK_SANITIZERS=OFF</code> to the first command and rerun the build. The fixture checks still run.</p>
+<h2>3. Check what the test proved</h2>
+<p>Look for <code>block.cancel-before-publish</code>. The test checks that the driver never sends the first request and changes neither DMA page. It then uses the original handle to read sector 7 and compares the returned bytes with the fixture.</p>
+<p><strong>Recap.</strong> Before publication, the driver can stop a read without starting a reset. In the next lesson, see what changes once the device can reach the buffers.</p>
+<nav aria-label="Lesson links"><a href="175-read-a-sector-after-a-partial-write.html">Previous · Read a sector after a partial write</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/176-stop-a-disk-read-before-it-starts.md">Markdown edition</a> · <a href="177-keep-dma-pages-until-reset.html">Next · Keep DMA pages until reset</a></nav>
+</article></main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/224-read-an-ipv6-frame-length.html
+
+PURPOSE:
+Read exact IPv6 transport lengths from local Kernel frame fixtures.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read an IPv6 frame length | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read an IPv6 frame length</h1>
+<p>A byte offset tells you where a field starts, counting from zero. In the following exercise, you will use offsets to find the length of a UDP message in a byte array from the Kernel tests. Open <code>tests/network_packet/udp6_icmp6_write_tests.c</code> in your editor and look for <code>expectedUdp</code>.</p>
+<h2>1. Find the start of each header</h2>
+<p>The array holds an Ethernet frame. The first fourteen bytes are the Ethernet header. The next forty bytes are the fixed IPv6 header. In this fixture the UDP header starts immediately after IPv6.</p>
+<pre><code>Frame offsets     What you are looking at
+00 through 13     Ethernet header
+14 through 53     IPv6 header
+54 through 61     UDP header
+62 through 64     Three bytes of message data</code></pre>
+<p>The numbers in this diagram are decimal. To find byte 14 in the C array, count fourteen elements from the first element at byte 0. The first byte of the IPv6 header is <code>0x62</code>. Its high four bits hold the number 6.</p>
+<h2>2. Compare the two length fields</h2>
+<p>Read the two bytes at offsets 18 and 19. Then read the two bytes at offsets 58 and 59. Each field puts the high byte first.</p>
+<pre><code>Offset    Hex bytes    Decimal    Field
+18–19     00 0b         11        IPv6 payload length
+58–59     00 0b         11        UDP datagram length</code></pre>
+<p>Both lengths are eleven because this fixture has eight bytes of UDP header and three bytes of message data. The entire frame array has sixty-five bytes. It also includes the Ethernet and IPv6 headers.</p>
+<h2>3. Check the other two arrays</h2>
+<p>In the same file, find <code>expectedEcho</code>. Then open <code>tests/network_packet/tcp6_write_tests.c</code> and find <code>golden</code>. Use the IPv6 length and next-header bytes to tell them apart.</p>
+<pre><code>Fixture          Next header     IPv6 payload calculation      Frame bytes
+UDP                   17         8-byte header + 3 data          65
+ICMPv6 echo           58         8-byte header + 5 data          67
+TCP                    6         20-byte header + 5 data         79</code></pre>
+<p>These offsets apply to the arrays in this lesson. An IPv6 packet with extension headers needs additional parsing to find its upper-layer message.</p>
+<p><strong>Recap.</strong> Use the IPv6 payload length to count what follows the fixed IPv6 header. In the UDP fixture, compare that count with the datagram length in the UDP header.</p>
+<nav aria-label="Lesson links"><a href="223-check-endpoint-publication-after-refusal.html">Previous · Check endpoint publication after refusal</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/224-read-an-ipv6-frame-length.md">Markdown edition</a> · <a href="225-check-zero-checksums-in-ipv6.html">Next · Check zero checksums in IPv6</a></nav>
+</article></main>
+</body>
+</html>

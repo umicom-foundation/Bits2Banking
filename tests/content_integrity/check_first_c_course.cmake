@@ -231,6 +231,143 @@ list(APPEND _sources
     labs/native/c-build-stages/test_runner.c
     labs/native/c-build-stages/CMakeLists.txt
     labs/native/c-build-stages/runner.c)
+# The original lab sequence remains above. Insert the complete practice
+# programs between the first-programs module and the first arrays chapter.
+list(FIND _identities "09-arrays-and-valid-positions" _first_arrays)
+if(_first_arrays LESS 0)
+    message(FATAL_ERROR "Learning C lost its arrays chapter")
+endif()
+list(INSERT _identities ${_first_arrays}
+    average-three-response-times
+    follow-one-file-through-the-compiler
+    read-and-write-one-character
+    divide-work-into-batches
+    follow-an-address-and-check-flags
+    trace-a-wrong-result
+    repeat-checks-and-choose-an-action)
+list(INSERT _sources ${_first_arrays}
+    labs/native/first-c-programs/average.c
+    labs/native/first-c-programs/course-outline/stage_sample.c
+    labs/native/first-c-programs/course-outline/read_status.c
+    labs/native/first-c-programs/course-outline/batch_count.c
+    labs/native/first-c-programs/course-outline/import_flags.c
+    labs/native/first-c-programs/course-outline/trace_batch.c
+    labs/native/first-c-programs/course-outline/check_runs.c)
+# The compiler-specific exercise follows the nested loop, with the portable
+# array exercises later. Resolve both destinations by their stable IDs.
+list(FIND _identities "09-arrays-and-valid-positions" _register_position)
+list(INSERT _identities ${_register_position} compare-c-and-inline-assembly)
+list(INSERT _sources ${_register_position} labs/native/first-c-programs/course-outline/register_step.c)
+list(FIND _identities "12-structures-and-complete-results" _table_position)
+list(INSERT _identities ${_table_position} keep-status-labels-in-a-table sort-and-find-test-durations)
+list(INSERT _sources ${_table_position} labs/native/first-c-programs/course-outline/status_table.c labs/native/first-c-programs/course-outline/sort_durations.c)
+# Insert the hosted library, recursion, allocation and file labs before
+# the existing systems sequence. All earlier lesson contracts stay active.
+list(FIND _identities "11-bounded-spans-and-rejection" _library_position)
+if(_library_position LESS 0)
+    message(FATAL_ERROR "Learning C lost its systems-reading transition")
+endif()
+list(INSERT _identities ${_library_position}
+    choose-a-standard-library-header
+    measure-magnitudes-and-distances
+    calculate-with-angles
+    work-with-exponents-and-logarithms
+    trace-a-recursive-function
+    allocate-and-release-a-table
+    grow-a-table-with-realloc
+    write-and-read-a-text-file
+    read-formatted-fields-from-a-file
+    read-a-fixed-record-at-an-offset)
+list(INSERT _sources ${_library_position}
+    labs/native/first-c-programs/course-outline/library_headers.c
+    labs/native/first-c-programs/course-outline/measure_distance.c
+    labs/native/first-c-programs/course-outline/measure_angle.c
+    labs/native/first-c-programs/course-outline/scale_readings.c
+    labs/native/first-c-programs/course-outline/count_checks_recursively.c
+    labs/native/first-c-programs/course-outline/allocate_table.c
+    labs/native/first-c-programs/course-outline/grow_table.c
+    labs/native/first-c-programs/course-outline/write_report.c
+    labs/native/first-c-programs/course-outline/scan_report.c
+    labs/native/first-c-programs/course-outline/read_record.c)
+# Insert Make, CMake, library linking and data-structure labs before
+# the existing systems sequence. All earlier lesson contracts stay active.
+list(FIND _identities "11-bounded-spans-and-rejection" _build_position)
+if(_build_position LESS 0)
+    message(FATAL_ERROR "Learning C lost its systems-reading transition")
+endif()
+list(INSERT _identities ${_build_position}
+    build-a-c-program-with-make
+    configure-a-c-project-with-cmake
+    link-to-a-static-c-library
+    load-a-shared-c-library
+    give-a-type-a-name-with-typedef
+    name-states-with-an-enum
+    group-fields-in-a-structure
+    choose-a-union-member-with-a-tag
+    read-and-change-bitfields
+    link-records-into-a-list)
+list(INSERT _sources ${_build_position}
+    labs/native/first-c-programs/course-outline/report_build/main.c
+    labs/native/first-c-programs/course-outline/report_build/main.c
+    labs/native/first-c-programs/course-outline/report_build/main.c
+    labs/native/first-c-programs/course-outline/report_build/main.c
+    labs/native/first-c-programs/course-outline/report_types.c
+    labs/native/first-c-programs/course-outline/run_state.c
+    labs/native/first-c-programs/course-outline/run_record.c
+    labs/native/first-c-programs/course-outline/measurement_value.c
+    labs/native/first-c-programs/course-outline/run_bitfields.c
+    labs/native/first-c-programs/course-outline/check_list.c)
+# Insert the graphical, SQLite and command-line labs before
+# the existing systems sequence. All earlier lesson contracts stay active.
+list(FIND _identities "11-bounded-spans-and-rejection" _desktop_position)
+if(_desktop_position LESS 0)
+    message(FATAL_ERROR "Learning C lost its systems-reading transition")
+endif()
+list(INSERT _identities ${_desktop_position}
+    open-a-first-gtk4-window
+    complete-a-check-with-a-gtk4-button
+    add-a-gtk4-help-menu
+    read-a-check-count-with-sqlite
+    build-a-command-line-check-report)
+list(INSERT _sources ${_desktop_position}
+    labs/native/first-c-programs/course-outline/first_window.c
+    labs/native/first-c-programs/course-outline/report_button.c
+    labs/native/first-c-programs/course-outline/report_help.c
+    labs/native/first-c-programs/course-outline/sqlite_report.c
+    labs/native/first-c-programs/course-outline/check_report_cli.c)
+# Teach the checked report before the existing systems sequence and
+# leave the terminal editor as an optional appendix after the main chapters.
+list(FIND _identities "11-bounded-spans-and-rejection" _checked_report_position)
+if(_checked_report_position LESS 0)
+    message(FATAL_ERROR "Learning C lost its systems-reading transition")
+endif()
+list(INSERT _identities ${_checked_report_position} "check-the-number-and-label")
+list(INSERT _sources ${_checked_report_position} "labs/native/first-c-programs/course-outline/read_saved_check.c")
+list(APPEND _identities
+    open-and-list-a-file-in-ed
+    change-and-save-a-file-in-ed
+    move-copy-and-find-lines-in-ed)
+list(APPEND _sources NONE NONE NONE)
+# Insert the library labs after SQLite to mirror the learner's route.
+list(FIND _identities "build-a-command-line-check-report" _extra_library_position)
+if(_extra_library_position LESS 0)
+    message(FATAL_ERROR "Learning C lost its command-line report transition")
+endif()
+list(INSERT _identities ${_extra_library_position}
+    read-a-local-http-response-with-libcurl
+    draw-check-progress-with-sdl2
+    update-a-report-with-ncurses)
+list(INSERT _sources ${_extra_library_position}
+    labs/native/first-c-programs/course-outline/read_local_health.c
+    labs/native/first-c-programs/course-outline/draw_check_progress.c
+    labs/native/first-c-programs/course-outline/update_checks_in_terminal.c)
+# Keep the two editor and test lessons between the basics and the project.
+list(FIND _identities "average-three-response-times" _editor_practice_position)
+if(_editor_practice_position LESS 0)
+    message(FATAL_ERROR "Learning C lost its response-time project")
+endif()
+list(INSERT _identities ${_editor_practice_position} type-and-save-your-first-check build-run-and-test-your-first-check)
+list(INSERT _sources ${_editor_practice_position} labs/native/first-c-programs/first-editor-check/first_check.c NONE)
 list(LENGTH _identities _expected_count)
 list(LENGTH _sources _expected_sources)
 if(NOT _count EQUAL _expected_count OR NOT _expected_sources EQUAL _expected_count)
@@ -320,8 +457,64 @@ foreach(_n RANGE 0 ${_last})
         require_text("${_html}" "UMI_STATUS_CAPACITY_EXCEEDED" "boundary result")
     endif()
 endforeach()
+# The original eight comparisons are retained. The response-time example
+# and the six practice lessons also embed their exact standalone source.
+if(FALSE)
 if(NOT _source_count EQUAL 8)
     message(FATAL_ERROR "All eight complete laboratory source comparisons must remain active")
+endif()
+endif()
+# Retain the prior fifteen-source gate. The new register and array labs
+# use the same exact C source comparison and extend the gate to eighteen.
+if(FALSE)
+if(NOT _source_count EQUAL 15)
+    message(FATAL_ERROR "All fifteen complete laboratory source comparisons must remain active")
+endif()
+endif()
+# Retain the previous gate for review. Ten standalone labs extend the
+# existing exact-source requirement to twenty-eight programs.
+if(FALSE)
+if(NOT _source_count EQUAL 18)
+    message(FATAL_ERROR "All eighteen complete laboratory source comparisons must remain active")
+endif()
+endif()
+# Keep the previous gate for review. Check the complete C entry-point copy
+# in every new lesson, including the four uses of the shared report fixture.
+if(FALSE)
+if(NOT _source_count EQUAL 28)
+    message(FATAL_ERROR "All twenty-eight complete laboratory source comparisons must remain active")
+endif()
+endif()
+# Preserve the previous gate for review. The five new lessons also
+# include their full standalone C programs in both editions.
+if(FALSE)
+if(NOT _source_count EQUAL 38)
+    message(FATAL_ERROR "All thirty-eight complete C source comparisons must remain active")
+endif()
+endif()
+# Preserve the previous gate for review. The bounds lesson adds one
+# complete C program, and the optional editor lessons use a text fixture.
+if(FALSE)
+if(NOT _source_count EQUAL 43)
+    message(FATAL_ERROR "All forty-three complete C source comparisons must remain active")
+endif()
+endif()
+# Preserve the previous gate for review. Three new library examples
+# add complete program copies to both editions.
+if(FALSE)
+if(NOT _source_count EQUAL 44)
+    message(FATAL_ERROR "All forty-four complete C source comparisons must remain active")
+endif()
+endif()
+# Preserve the previous count for review. The editor walkthrough
+# adds one full C program. The second chapter supplies its CMake file.
+if(FALSE)
+if(NOT _source_count EQUAL 47)
+    message(FATAL_ERROR "All forty-seven complete C source comparisons must remain active")
+endif()
+endif()
+if(NOT _source_count EQUAL 48)
+    message(FATAL_ERROR "All forty-eight complete C source comparisons must remain active")
 endif()
 
 # Module order is the learning path exposed to readers. Require an exact

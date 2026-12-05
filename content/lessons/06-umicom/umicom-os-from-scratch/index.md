@@ -193,3 +193,11 @@ Compare a standalone executable with reviewed bytes and record packaging and boo
 
 - [Compare edition plans from one configuration](75-compare-edition-plans.md)
 - [Read the guide inside the guest](76-read-the-guide-inside-the-guest.md)
+
+## Review a standalone Kernel capture
+
+- [Read one x86-64 Kernel handoff](77-read-one-x64-kernel-handoff.md)
+
+## Read a failed inventory measurement
+
+- [Read a Foundation inventory refusal](78-read-a-foundation-inventory-refusal.md)

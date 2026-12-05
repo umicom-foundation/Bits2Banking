@@ -1,0 +1,216 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-php/lessons/13-group-release-checks-in-php.html
+
+PURPOSE:
+Teach group release checks in php through a worked example.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group release checks in PHP — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Group release checks in PHP</h1>
+<p>A release report has 14 checks. You want to review them in groups of four. You will read two numbers from the terminal, work out the group totals and check what happens when an input is missing or invalid.</p>
+<h2>1. Check PHP and make a practice folder</h2>
+<p>Use <a href="../../../lessons/04-web/learning-php/foundations/01-set-up-php.md">Set up PHP on your computer</a>. The course uses Ubuntu Bash on Linux or inside WSL on Windows. If you already have PHP on Windows, you can use the same <code>php</code> commands in PowerShell. Run <code>php --version</code>, then create a new folder called <code>php-release-groups</code> and open it in your editor and terminal.</p>
+<h2>2. Separate reading from calculating</h2>
+<p><code>intdiv(14, 4)</code> gives three full groups. <code>14 % 4</code> gives the two checks left over. PHP&#39;s <code>/</code> can give a fractional value, so use <code>intdiv</code> for the whole-number group count. Decide which values are valid before dividing. This example accepts 0 to 1,000 checks and group sizes from 1 to 1,000.</p>
+<p><img src="../../../assets/illustrations/release-grouping/php-group-input.png" style="max-width:100%;height:auto" alt="Flowchart showing a terminal command passing to the PHP input check and then to the grouping rule"></p>
+<p>Save the calculation as <code>ReleaseGroups.php</code>. It belongs in its own file so a terminal program and a later Laravel controller can use the same rule.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/php-release-groups/ReleaseGroups.php
+ *
+ * PURPOSE:
+ * Keep one checked grouping rule available to the PHP and Laravel exercises.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+namespace App\Support;
+
+use InvalidArgumentException;
+
+final class ReleaseGroups
+{
+    /** @return array{fullGroups: int, remaining: int} */
+    public function group(int $checks, int $groupSize): array
+    {
+        if ($checks &lt; 0 || $checks &gt; 1000) {
+            throw new InvalidArgumentException('Checks must be between 0 and 1000.');
+        }
+        if ($groupSize &lt; 1 || $groupSize &gt; 1000) {
+            throw new InvalidArgumentException('Group size must be between 1 and 1000.');
+        }
+
+        return ['fullGroups' =&gt; intdiv($checks, $groupSize), 'remaining' =&gt; $checks % $groupSize];
+    }
+}
+</code></pre>
+<p>Save <code>group_checks.php</code> beside it. <code>$argv</code> holds what you typed. The script name comes first. <code>filter_var</code> converts a valid integer or returns <code>false</code>. The strict check <code>=== false</code> still allows a valid <code>0</code>.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/php-release-groups/group_checks.php
+ *
+ * PURPOSE:
+ * Read terminal arguments and display the two checked totals.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+use App\Support\ReleaseGroups;
+
+require __DIR__ . '/ReleaseGroups.php';
+
+if ($argc !== 3) {
+    fwrite(STDERR, &quot;Usage: php group_checks.php CHECKS GROUP_SIZE\n&quot;);
+    exit(1);
+}
+
+$checks = filter_var($argv[1], FILTER_VALIDATE_INT);
+$size = filter_var($argv[2], FILTER_VALIDATE_INT);
+if ($checks === false || $size === false) {
+    fwrite(STDERR, &quot;Enter two whole numbers.\n&quot;);
+    exit(1);
+}
+
+try {
+    $totals = (new ReleaseGroups())-&gt;group($checks, $size);
+} catch (InvalidArgumentException $problem) {
+    fwrite(STDERR, $problem-&gt;getMessage() . PHP_EOL);
+    exit(1);
+}
+
+printf(&quot;Full groups: %d\nRemaining: %d\n&quot;, $totals['fullGroups'], $totals['remaining']);
+</code></pre>
+<h2>3. Run the program and inspect the result</h2>
+<p>Run these commands one at a time in PowerShell or Bash. <code>php -l</code> checks the syntax of each file. The last command runs the program.</p>
+<pre><code class="language-text">php -l ReleaseGroups.php
+php -l group_checks.php
+php group_checks.php 14 4
+</code></pre>
+<pre><code class="language-text">Full groups: 3
+Remaining: 2
+</code></pre>
+<p>If PHP cannot find either file, list your folder with <code>Get-ChildItem -Name</code> in PowerShell or <code>ls</code> in Bash. If the program says it needs two whole numbers, check the input before changing the calculation.</p>
+<h2>4. Try known answers in a test file</h2>
+<p>Save <code>test_groups.php</code> in the same folder. The first loop compares actual results with known totals. The second checks that the rule rejects invalid requests. The test prints <code>PASS</code> only after all six cases finish.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/labs/php-release-groups/test_groups.php
+ *
+ * PURPOSE:
+ * Check three valid and three rejected grouping requests.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+use App\Support\ReleaseGroups;
+
+require __DIR__ . '/ReleaseGroups.php';
+
+$grouping = new ReleaseGroups();
+$valid = [[14, 4, 3, 2], [0, 4, 0, 0], [12, 4, 3, 0]];
+foreach ($valid as [$checks, $size, $groups, $remaining]) {
+    $expected = ['fullGroups' =&gt; $groups, 'remaining' =&gt; $remaining];
+    if ($grouping-&gt;group($checks, $size) !== $expected) {
+        fwrite(STDERR, &quot;Wrong result for $checks checks and a group of $size.\n&quot;);
+        exit(1);
+    }
+}
+
+$invalid = [[14, 0], [-1, 4], [1001, 4]];
+foreach ($invalid as [$checks, $size]) {
+    try {
+        $grouping-&gt;group($checks, $size);
+    } catch (InvalidArgumentException) {
+        continue;
+    }
+    fwrite(STDERR, &quot;Unexpected success for $checks checks and a group of $size.\n&quot;);
+    exit(1);
+}
+
+echo &quot;PASS: 6 grouping cases\n&quot;;
+</code></pre>
+<pre><code class="language-text">php -l test_groups.php
+php test_groups.php
+</code></pre>
+<p>Look for <code>PASS: 6 grouping cases</code>. Try <code>php group_checks.php 0 4</code> and compare it with <code>php group_checks.php many 4</code>. The first prints two zero totals, while the second reports invalid input.</p>
+<h2>Exercise and explanation</h2>
+<p>In the first test case, change the expected remainder to <code>1</code>. Run the test file and read the message. It fails because three full groups use 12 checks, leaving <code>2</code>. Restore the <code>2</code> and repeat the test. Next, try the same rule in <a href="../../learning-laravel/lessons/04-check-query-values-and-return-json.html">Laravel</a>.</p>
+<details><summary>Compare the operation in other languages</summary>
+
+<p>With 14 checks and 4 per group, the remainder is 2. All examples assume a nonnegative count and a positive group size.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">return the remainder when checks is divided by group_size
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int sample(int checks, int group_size)
+{
+    return checks % group_size;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int sample(int checks, int groupSize) {
+    return checks % groupSize;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    int checks = 14;
+    int group_size = 4;
+    return checks % group_size;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def sample(checks, group_size):
+    return checks % group_size
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>Pass the two inputs in <code>edi</code> and <code>esi</code>. The signed division leaves the remainder in <code>edx</code>. The result is in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl sample
+sample:
+    movl %edi, %eax
+    cltd
+    idivl %esi
+    movl %edx, %eax
+    ret
+</code></pre>
+</details><nav aria-label="Course"><a rel="prev" href="12-use-types-and-contextual-words.html">Previous · Use types and contextual words</a> · <a href="../index.html">Course contents</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-os-from-scratch/lessons/78-read-a-foundation-inventory-refusal.html
+
+PURPOSE:
+Trace a Foundation inventory refusal from a saved capture.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read a Foundation inventory refusal — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Read a Foundation inventory refusal</h1>
+<p>A Foundation guest checks the bytes in its package list and several program files before it starts services. If one input cannot be measured, the console may print a detail line naming that input. Then it prints <code>FOUNDATION_INVENTORY_ERROR</code>.</p>
+<h2>1. Open two practice captures</h2>
+<p>Use <code>content/labs/native/foundation-inventory-refusal</code> in your course checkout. These two extracts are practice files. They show the first lines to read when the inventory is missing.</p>
+<p>Open PowerShell or Bash in that folder.</p>
+<pre><code class="language-powershell">Get-Content -LiteralPath &#39;./missing-package.txt&#39;
+Get-Content -LiteralPath &#39;./unavailable-program.txt&#39;
+</code></pre>
+<pre><code class="language-bash">cat missing-package.txt
+cat unavailable-program.txt
+</code></pre>
+<p>The first file shows a package-list refusal.</p>
+<pre><code>UMICOM_INIT pid=1
+UMICOM_INVENTORY_REFUSAL cause=package-file file=/usr/share/umicom/packages.json
+FOUNDATION_INVENTORY_ERROR
+</code></pre>
+<p>The second shows a program-file refusal.</p>
+<pre><code>UMICOM_INIT pid=1
+UMICOM_INVENTORY_REFUSAL cause=program-file file=/usr/libexec/umicom-platform-check
+FOUNDATION_INVENTORY_ERROR
+</code></pre>
+<h2>2. Read the path and find the next check</h2>
+<p>In the first capture, <code>cause=package-file</code> names the inventory&#39;s package list. Look for <code>/usr/share/umicom/packages.json</code> in the matching bundle. In the second, <code>cause=program-file</code> names the platform-check program. A file can be present and still fail the measurement if it cannot be read or does not remain stable during the read.</p>
+<p><img src="../../../assets/illustrations/inventory-and-table/read-foundation-inventory-refusal.png" style="max-width:100%;height:auto" alt="Diagram showing a package-list refusal and where to look in the matching bundle"></p>
+<h2>Exercise and explanation</h2>
+<p>Suppose you open a saved capture and see <code>FOUNDATION_INVENTORY_ERROR</code> with no preceding detail. Keep the full capture and the boot receipt. Check which Foundation image produced them. An older image can report the error without naming a file. On a successful run, the inventory line itself carries the source ID and digests.</p>
+<p>Keep captures from later retries in separate folders. In the previous lesson, you matched a standalone Kernel serial capture to its checksum. The same habit helps here, with a Foundation boot receipt and bundle as the records for this route.</p>
+<nav aria-label="Course"><a rel="prev" href="77-read-one-x64-kernel-handoff.html">Previous · Read one x86-64 Kernel handoff</a> · <a href="../index.html">Course contents</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

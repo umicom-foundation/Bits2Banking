@@ -16,7 +16,53 @@ MIT
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Variables and simple calculations — Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
 </head><body><a href="#main">Skip to lesson</a><header><strong>Bits2Banking · Learning C</strong></header><main id="main"><p>First programs · Lesson 3 of 7</p><h1>Variables and simple calculations</h1><aside aria-label="Course position"><p>First programs · Lesson 3 of 7.</p><p>Before this lesson: <a href="02-build-and-run-one-step.html">Build and run your first C program</a>.</p></aside>
-<p>A message can contain a result that changes. This lesson introduces variables: named places for values. We will count unfinished lessons using the same small numbers throughout.</p><h2>1. Start with the question</h2><p>There are five lessons in a reading plan. Two are complete. How many remain? On paper, calculate <code>5 - 2 = 3</code>. A program can perform the same subtraction.</p><h2>2. Give each value a name</h2><pre><code>int total = 5;
+<p>A message can contain a result that changes. This lesson introduces variables: named places for values. We will count unfinished lessons using the same small numbers throughout.</p><h2>Choose a type for a value</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>What you can store</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>int</code></td>
+<td>A whole number in the range supported by your compiler</td>
+<td><code>int retries = 3;</code></td>
+</tr>
+<tr>
+<td><code>char</code></td>
+<td>A character code or a small integer</td>
+<td><code>char status = &#39;R&#39;;</code></td>
+</tr>
+<tr>
+<td><code>float</code></td>
+<td>A floating-point value with less precision than <code>double</code> on most machines</td>
+<td><code>float limit = 1.5f;</code></td>
+</tr>
+<tr>
+<td><code>double</code></td>
+<td>A floating-point value for calculations that may have a fraction</td>
+<td><code>double time_ms = 7.5;</code></td>
+</tr>
+</tbody></table>
+<p>The name follows the type. The first line below <strong>declares</strong> a variable and
+gives it a starting value. The second line <strong>assigns</strong> a new value to the same
+variable. The third declares a constant value you can use in an expression.</p>
+<pre><code class="language-c">int retries = 3;
+retries = retries + 1;
+const int max_retries = 5;
+</code></pre>
+<p><code>int</code> is often 32 bits on desktop systems. Use <code>sizeof(int)</code> for its size in
+C bytes and <code>INT_MIN</code> and <code>INT_MAX</code> from <code>&lt;limits.h&gt;</code> for the actual range.
+<code>sizeof(char)</code> is one C byte. <code>CHAR_BIT</code> tells you how many bits that byte has.
+For the range and precision of <code>float</code> and <code>double</code>, use <code>&lt;float.h&gt;</code>.</p>
+<p>C follows the operand types when dividing. <code>7 / 2</code> uses whole numbers and
+discards the fraction, giving <code>3</code>. <code>7 / 2.0</code> converts <code>7</code> to a <code>double</code> for
+the operation, giving <code>3.5</code>. Assigning <code>7 / 2</code> to a <code>double</code> later produces
+<code>3.0</code>, because the fraction has already gone. This difference matters when
+you <a href="average-three-response-times.html">average three response times</a>.</p>
+<h2>1. Start with the question</h2><p>There are five lessons in a reading plan. Two are complete. How many remain? On paper, calculate <code>5 - 2 = 3</code>. A program can perform the same subtraction.</p><h2>2. Give each value a name</h2><pre><code>int total = 5;
 int completed = 2;
 int remaining = total - completed;</code></pre><p><code>int</code> tells C that a value is an integer: a whole number such as 0, 2 or 5. The name after it identifies the variable. <code>=</code> gives the variable its starting value. Each semicolon ends a statement, which is one complete instruction.</p><p>In the third line, C reads the values of <code>total</code> and <code>completed</code>, subtracts them and stores the result in <code>remaining</code>. The variable names help people understand what the numbers mean.</p><pre>Name        Value after these three statements
 total       5

@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/231-compare-a-cached-entry-before-writing.html
+
+PURPOSE:
+Trace why a mounted operation refuses a different file identity before any media write.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare a cached entry before writing | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Compare a cached entry before writing</h1>
+<p>A mount keeps a copy of the directory record when a file is opened. The planner reads the disk again before changing it. If the planner sees a different record, the mount must stop before it writes to the wrong file state.</p>
+<h2>1. Compare the observations</h2>
+<p>Open <code>tests/disk_writable_filesystem/mounted_mutation_identity_cases.inc</code>. Follow the case from opening <code>FRAG.BIN</code> to changing the length in the test image.</p>
+<pre><code>Mounted copy            FRAG.BIN, 1300 bytes
+Verified disk plan      FRAG.BIN, 1299 bytes</code></pre>
+<p>The name, kind, first cluster and attributes stay the same. The length alone is enough to refuse the operation. The source check compares these fields individually so unused bytes in the C record do not determine identity.</p>
+<h2>2. Check where Stage stops</h2>
+<p>Find <code>UmicomLifecycleStage</code> in <code>kernel/fat16_update.c</code>. The plan checks the original directory sector first. Then Stage compares the planned entry with the saved copy.</p>
+<pre><code>Read and verify the original sectors.
+Compare the planned entry with the cached entry.
+Return UMICOM_VFS_CHANGED when the entries differ.
+Leave the image, mounted commit count and directory epoch as they were.</code></pre>
+<p>The mounted commit count records accepted operations. The directory epoch changes when the set of names changes. Both values stay unchanged in this case. The mount still allows existing descriptions to be closed.</p>
+<h2>3. Run the focused checks</h2>
+<p>From the Kernel directory, use the existing hosted writable filesystem build.</p>
+<pre><code>ctest --test-dir build/host-disk-writable-filesystem --output-on-failure --no-tests=error -R &quot;^disk-writable-filesystem[.]entry-drift[.]&quot;</code></pre>
+<p>Expect three cases. They try a write, a shrink and a removal. If one reports a write or flush, follow the entry comparison and check that it happens before the first dirty marker is written.</p>
+<p><strong>Recap.</strong> Check that the verified plan still describes the mounted file before allowing the drive to change it.</p>
+<nav aria-label="Lesson links"><a href="230-read-a-fat16-file-length.html">Previous · Read a FAT16 file length</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/231-compare-a-cached-entry-before-writing.md">Markdown edition</a></nav>
+<p><a href="232-calculate-a-framebuffer-row-stride.html">Next · Calculate a framebuffer row stride</a></p>
+</article></main>
+</body>
+</html>

@@ -33,6 +33,23 @@ MIT for original material; cited sources retain their own terms.
 <li>Decode or play the resulting file as a separate qualification step.</li>
 </ol>
 <p>A 1920×1080 RGB frame occupies 6,220,800 bytes before padding. One hundred twenty such frames occupy 746,496,000 bytes, about 712 MiB. This simple calculation excludes model weights, tensors, audio and encoder memory; it is not a total VRAM estimate. Stream frames through bounded storage where the backend permits it.</p>
+<h2>Follow two shots through a cut</h2>
+<p>A short repair video opens with a wide shot of a computer and cuts to a close-up of the network connector. A second is 1,000 milliseconds. The wide shot uses seconds 1 to 4 of one recording, so it fills the first 3 seconds of the edit. The close-up starts at second 8 in another recording. It plays immediately after the wide shot.</p>
+<ol>
+<li><a href="../examples/two-shot-repair.json" download>Download the two-shot recipe</a>. Save the two-shot recipe as two-shot-repair.json. A recipe is a small text file that lists the clips, their order and their start and end times. You can follow the example by opening it in a text editor. The two video files are optional for this timing exercise.</li>
+<li>For the command-line steps, use an installation of Umicom Media that lists recipes locate in its console help. Open PowerShell 7 in the folder where you saved the recipe. On Linux, first change the two paths inside the recipe from C:/Media/ to /media/. Keep the rest of each filename.</li>
+<li>Read both timeline ranges, then look up the last millisecond of the wide shot and the first millisecond of the close-up.</li>
+</ol>
+<pre><code>umicom-media-studio-console --help
+$recipe = (Resolve-Path -LiteralPath ./two-shot-repair.json).Path
+umicom-media-studio-console recipes inspect "$recipe"
+umicom-media-studio-console recipes locate "$recipe" 2999
+umicom-media-studio-console recipes locate "$recipe" 3000</code></pre>
+<p>The last two commands should print these lines.</p>
+<pre><code>Timeline 2999 ms: clip 1, source 3999 ms
+Timeline 3000 ms: clip 2, source 8000 ms</code></pre>
+<p>At 2,999 milliseconds, the wide shot is still playing. Add 2,999 to its source start of 1,000 to get 3,999. At 3,000 milliseconds, the close-up begins. Its offset is zero, so the correct source position is 8,000. The two shots together last 5,000 milliseconds. The last playable millisecond is 4,999.</p>
+<p>If PowerShell cannot find the console, use its installed full path with the call operator, for example &amp; "C:/umicom/installed/applications/bin/umicom-media-studio-console.exe" --help. If help lists only recipes inspect, you can read the clip ranges in that report and do the same calculation.</p>
 <h2>Preserve branding and provenance</h2>
 <p>Framework&#39;s video-render contract has UmiVideoRenderApplyWatermark for a trusted SVG. It describes required rendering support and rejects a missing supported branded render instead of silently using an unbranded fallback. General SDK preparation remains compatible with unbranded callers, so application wiring matters.</p>
 <p>Retain model identity, prompt, source asset rights, settings and operation ID beside the output. A generated clip and an edited clip should not lose their origin simply because both are MP4 files.</p>

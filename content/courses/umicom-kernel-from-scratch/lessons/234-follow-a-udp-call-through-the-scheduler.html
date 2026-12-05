@@ -1,0 +1,69 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/234-follow-a-udp-call-through-the-scheduler.html
+
+PURPOSE:
+Follow an RV64 UDP system call from the user program to the network driver.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Follow a UDP call through the scheduler | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Follow a UDP call through the scheduler</h1>
+<p>You can already build a packet in memory. Here you will follow a different step. A program asks Umicom Kernel to send a datagram through an endpoint the Kernel gave it. Open your Kernel checkout and keep <code>programs/udp6_peer/main.c</code> nearby.</p>
+<p>If you need to review how the payload and headers fit together, read <a href="121-encode-a-udp-frame-without-sending-it.html">Encode a UDP frame without sending it</a> first.</p>
+<h2>1. Find the point where the program asks for help</h2>
+<p>On RISC-V, <code>ecall</code> transfers control to the Kernel. The processor saves where the program stopped, then enters the Kernel in a mode that can check the request. This transfer is called a trap. The program uses registers to give the Kernel an operation number and the arguments for that operation.</p>
+<pre><code>User program
+  ecall
+    ↓
+Trap handler checks the caller, buffer and next instruction
+    ↓
+Scheduler restores the Kernel timer and address space
+    ↓
+Driver accepts a frame from Kernel memory
+    ↓
+User program resumes with a result</code></pre>
+<p>Notice that the driver step comes after the Kernel has restored its own address space. An address space is the set of mappings that tells the processor which memory a program can access. The trap handler can check a user buffer there. The driver needs the Kernel's own device and timer state, so the scheduler waits to call it until that state is back.</p>
+<h2>2. Read a small RISC-V call</h2>
+<p>The example below arms a receive window. It does not pass a buffer yet. The source file <code>include/umicom/kernel/udp6_abi.h</code> gives the operation and result names used by the C and Assembly code in this lesson.</p>
+<pre><code>#include &quot;umicom/kernel/udp6_abi.h&quot;
+
+li a7, UMICOM_USER_CALL_UDP6
+li a0, UMICOM_UDP6_ARM
+li a1, 0
+li a2, 10000
+li a3, 0
+ecall</code></pre>
+<p>For the send operation, <code>a1</code> instead holds the user buffer address and <code>a2</code> holds its length. After the Kernel resumes the program, <code>a0</code> holds the status, and <code>a1</code> holds the accepted byte count on success. The test host in this course uses the RV64 Kernel contract. The snippet belongs in an RV64 user program, where the endpoint has already been granted.</p>
+<h2>3. Check which code owns the outgoing bytes</h2>
+<p>Open <code>kernel/user_udp6.c</code>. Read <code>UmicomKernelUserUdp6Dispatch</code>, then <code>UmicomKernelUserUdp6Complete</code>. In the first, find the call that copies and encodes the user buffer. In the second, find the call to the sender. The driver receives a copy from Kernel memory. It has no reason to follow the original user address after the trap ends.</p>
+<p>From the Kernel checkout, use these commands in PowerShell or Bash. You need CMake, Ninja and Clang. The hosted case runs on your development computer and does not need a network adapter.</p>
+<pre><code>cmake -S tests/user_memory -B build/host-udp6-dispatch -G Ninja -DCMAKE_C_COMPILER=clang
+cmake --build build/host-udp6-dispatch --target umicom-udp6-dispatch-tests
+ctest --test-dir build/host-udp6-dispatch --output-on-failure --no-tests=error -R &quot;^kernel[.]udp6_dispatch[.]send$&quot;</code></pre>
+<p>Expect one case. The test overwrites the original user page after the trap has captured the send. The model driver must still receive the earlier bytes. If the test reports a difference, trace which copy each pointer refers to before looking at checksum code.</p>
+<p>The next lesson follows the return path and shows what happens when a program first offers a read-only receive buffer.</p>
+<nav aria-label="Lesson links"><a href="233-check-a-firmware-graphics-mode.html">Previous · Check a firmware graphics mode</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/234-follow-a-udp-call-through-the-scheduler.md">Markdown edition</a> · <a href="235-retry-a-udp-receive-after-refusal.html">Next · Retry a UDP receive after a buffer refusal</a></nav>
+</article></main>
+</body>
+</html>

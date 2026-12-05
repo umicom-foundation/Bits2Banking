@@ -45,6 +45,42 @@ int main(void)
 <p>Expect Result: 8. The supplied root contains normal.h. If the root entry is absent, a bracketed lookup cannot use cfg/normal.h instead. It also does not look in a system include directory.</p>
 <pre><code class="language-text">Quoted name inside cfg/entry.h → try cfg/normal.h, then normal.h.
 Bracketed name                → try normal.h.</code></pre>
+<h2>4. Use the header to read a statement row</h2>
+<p>Keep the same editor and terminal. A statement row such as A,7,9 has three fields. Each comma ends one field and starts the next. This example checks the two punctuation positions in that particular row. Quoted fields and file input come later.</p>
+<p><a href="../examples/count-fields.c">Download the program</a> · <a href="../examples/format.h">Download the format header</a></p>
+<p>Save both files in your practice folder. Open format.h. A header holds a setting the program reads before it runs. With USE_TABS set to false, FIELD_SEPARATOR means a comma. With true, it means a tab.</p>
+<p>Open count-fields.c. The two variables hold the commas from A,7,9. The count starts at 1 for the first field. Each comparison adds 1 for a match or 0 for a different character.</p>
+<pre><code class="language-text">Start with 1 field.
+If the first boundary matches the separator, add 1.
+If the second boundary matches the separator, add 1.
+Return the number of fields.</code></pre>
+<p>In PowerShell, use the compiler path you set during the workspace lesson.</p>
+<pre><code class="language-powershell">&amp; $uc run count-fields.c --header format.h format.h</code></pre>
+<p>In Bash, run this command.</p>
+<pre><code class="language-bash">umicom-c run count-fields.c --header format.h format.h</code></pre>
+<p>Expect Result: 3. The first format.h on the command line is the name in the include directive. The second is the file on your disk. Now change false to true in format.h, save it and run the same command. Expect Result: 1. Neither comma matches a tab. Restore false to use the comma format again.</p>
+<p>If the compiler cannot find the header, check that both files are in the terminal’s current folder and named exactly as shown. If it rejects the character or Boolean definition, use an Umicom C build that supports these two forms.</p>
+<details><summary>Count the same fields in ten other languages</summary>
+<p>Each example uses the same two boundary characters and separator. In the assembly example, a0 and a1 hold the boundaries and a2 holds the separator. The result returns in a0.</p>
+<table><thead><tr><th>Language course</th><th>Count the fields</th></tr></thead><tbody>
+<tr><td><a href="../../learning-c/lessons/choose-a-journey-limit.html">C</a></td><td><pre><code>int fields = 1 + (first == sep) + (second == sep);</code></pre></td></tr>
+<tr><td><a href="../../learning-cpp/lessons/choose-a-journey-limit.html">C++</a></td><td><pre><code>int fields = 1 + (first == sep) + (second == sep);</code></pre></td></tr>
+<tr><td><a href="../../learning-d/lessons/choose-a-journey-limit.html">D</a></td><td><pre><code>int fields = 1 + (first == sep ? 1 : 0) + (second == sep ? 1 : 0);</code></pre></td></tr>
+<tr><td><a href="../../learning-java/lessons/choose-a-journey-limit.html">Java</a></td><td><pre><code>int fields = 1 + (first == sep ? 1 : 0) + (second == sep ? 1 : 0);</code></pre></td></tr>
+<tr><td><a href="../../learning-python/lessons/choose-a-journey-limit.html">Python</a></td><td><pre><code>fields = 1 + int(first == sep) + int(second == sep)</code></pre></td></tr>
+<tr><td><a href="../../learning-javascript/lessons/choose-a-journey-limit.html">JavaScript</a></td><td><pre><code>const fields = 1 + Number(first === sep) + Number(second === sep);</code></pre></td></tr>
+<tr><td><a href="../../learning-rust/lessons/foundations/03-review-the-rust-basics.html">Rust</a></td><td><pre><code>let fields = 1 + ((first == sep) as i32) + ((second == sep) as i32);</code></pre></td></tr>
+<tr><td><a href="../../learning-pascal/lessons/foundations/03-review-the-pascal-basics.html">Pascal</a></td><td><pre><code>fields := 1 + Ord(first = sep) + Ord(second = sep);</code></pre></td></tr>
+<tr><td><a href="../../learning-freebasic/lessons/choose-a-journey-limit.html">FreeBASIC</a></td><td><pre><code>Dim fields As Integer = 1 + IIf(first = sep, 1, 0) + IIf(second = sep, 1, 0)</code></pre></td></tr>
+<tr><td><a href="../../learning-riscv-assembly/lessons/choose-a-journey-limit.html">RISC-V Assembly</a></td><td><pre><code>xor t0, a0, a2
+seqz t0, t0
+xor t1, a1, a2
+seqz t1, t1
+add a0, t0, t1
+addi a0, a0, 1</code></pre></td></tr>
+</tbody></table>
+</details>
+
 <h2>Read the same choice in another language</h2>
 <p>Selecting an include file happens before the program runs. Many languages choose a value inside a running program instead. The linked journey lessons compare that ordinary decision with identical inputs and show their expected results.</p>
 <details><summary>Compare the decision in ten languages</summary><p><a href="../../learning-c/lessons/choose-a-journey-limit.html">C</a> · <a href="../../learning-cpp/lessons/choose-a-journey-limit.html">C++</a> · <a href="../../learning-java/lessons/choose-a-journey-limit.html">Java</a> · <a href="../../learning-d/lessons/choose-a-journey-limit.html">D</a> · <a href="../../learning-python/lessons/choose-a-journey-limit.html">Python</a> · <a href="../../learning-rust/lessons/foundations/03-review-the-rust-basics.html">Rust</a> · <a href="../../learning-pascal/lessons/foundations/03-review-the-pascal-basics.html">Pascal</a> · <a href="../../learning-javascript/lessons/choose-a-journey-limit.html">JavaScript</a> · <a href="../../learning-freebasic/lessons/choose-a-journey-limit.html">FreeBASIC</a> · <a href="../../learning-riscv-assembly/lessons/choose-a-journey-limit.html">RISC-V Assembly</a></p></details>

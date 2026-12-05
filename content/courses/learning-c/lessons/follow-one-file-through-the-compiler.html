@@ -1,0 +1,178 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/follow-one-file-through-the-compiler.html
+
+PURPOSE:
+Keep a small test-plan calculation visible through GCC's build stages.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Follow one C file through the compiler — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Follow one C file through the compiler</h1>
+<p>A test plan counts each of 12 checks twice, once for each of two prepared
+configurations. The program prints 24 planned checks. You will build it one
+stage at a time and compare two versions of the assembly.</p>
+<p>Before you begin, open your <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">C practice folder</a>.
+It helps to have <a href="02-build-and-run-one-step.html">built your first program</a>
+and read <a href="../../../lessons/learning-c/foundations/02-understand-c-building-blocks.md">how a C program fits together</a>.</p>
+<h2>1. Save the file</h2>
+<p>Save the complete example as <code>stage_sample.c</code>. If you need a reminder of
+where the filename appears, use the file tab shown below. The screenshot is from the previous lesson.</p>
+<p><img src="../../../assets/screenshots/c-average-empty-editor.png" style="max-width:100%;height:auto" alt="Visual Studio Code showing the average.c tab from the previous lesson"></p>
+<p>Your tab will read <code>stage_sample.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/stage_sample.c
+ *
+ * PURPOSE:
+ *   Keep a small test-plan calculation visible through GCC's build stages.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+#define REPORT_MULTIPLIER 2U
+
+static unsigned planned_checks(unsigned complete, unsigned pending)
+{
+    unsigned subtotal = complete + pending;
+    return subtotal * REPORT_MULTIPLIER;
+}
+
+int main(void)
+{
+    unsigned total = planned_checks(8U, 4U);
+    printf(&quot;Planned checks: %u\n&quot;, total);
+    return 0;
+}
+</code></pre>
+<p>The line beginning with <code>#define</code> gives the preprocessor a name to replace.
+Where the source says <code>REPORT_MULTIPLIER</code>, the preprocessor substitutes <code>2U</code>.
+The <code>U</code> says this integer literal is unsigned. The <code>%u</code> in <code>printf</code> displays
+an unsigned integer.</p>
+<h2>2. Stop after each stage</h2>
+<p>Use <code>gcc</code> from the Windows setup. On Ubuntu, replace <code>gcc</code> below with
+<code>gcc-14</code> if that is the compiler installed in your practice environment.
+Use a compiler that accepts <code>-std=c23</code>. These commands work in PowerShell
+and Bash. Run one line at a time and stop if a command fails.</p>
+<pre><code class="language-text">gcc -std=c23 -E stage_sample.c -o stage_sample.i
+gcc -std=c23 -Wall -Wextra -Wpedantic -O0 -S stage_sample.i -o stage_sample.s
+gcc -c stage_sample.s -o stage_sample.o
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What to check in it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>stage_sample.i</code></td>
+<td>Open as text and find <code>planned_checks</code>. In the function, look for <code>2U</code> where the macro name used to be. The file also contains declarations introduced by <code>stdio.h</code>.</td>
+</tr>
+<tr>
+<td><code>stage_sample.s</code></td>
+<td>Open as text. Find the label for <code>planned_checks</code> and the instructions the compiler chose.</td>
+</tr>
+<tr>
+<td><code>stage_sample.o</code></td>
+<td>This binary object contains code, data and information for the linker. Leave it with the build files.</td>
+</tr>
+</tbody></table>
+<h2>3. Link and run</h2>
+<p>In PowerShell:</p>
+<pre><code class="language-powershell">gcc stage_sample.o -o stage_sample.exe
+.\stage_sample.exe
+</code></pre>
+<p>In Bash:</p>
+<pre><code class="language-bash">gcc stage_sample.o -o stage_sample
+./stage_sample
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Planned checks: 24
+</code></pre>
+<p>If you get a missing-file error, check that the previous stage made the
+file named in this command. Keep the four output files in the same practice
+folder while you are following the exercise.</p>
+<h2>4. Compare an optimised build</h2>
+<pre><code class="language-text">gcc -std=c23 -O2 -S stage_sample.c -o stage_sample_optimised.s
+</code></pre>
+<p>Search both <code>.s</code> files for <code>planned_checks</code> and <code>printf</code>. At <code>-O2</code> the compiler
+may put the calculation directly into <code>main</code> and may work out 24 while it
+compiles. The names or instructions can differ by version and processor.
+Build the optimised executable as well. Its printed result should be the
+same.</p>
+<pre><code class="language-powershell">gcc -std=c23 -O2 stage_sample.c -o stage_sample_optimised.exe
+.\stage_sample_optimised.exe
+</code></pre>
+<pre><code class="language-bash">gcc -std=c23 -O2 stage_sample.c -o stage_sample_optimised
+./stage_sample_optimised
+</code></pre>
+<h2>Exercise and explanation</h2>
+<p>Change <code>REPORT_MULTIPLIER</code> to <code>3U</code>. Regenerate the build files in order. The
+program should now print 36. If it still prints 24, check that you rebuilt
+the object and linked it before running the executable.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">planned = (8 + 4) * 2
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned planned = (8U + 4U) * 2U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int planned = (8 + 4) * 2;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return (8 + 4) * 2; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">planned = (8 + 4) * 2
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $8, %eax
+    addl $4, %eax
+    addl %eax, %eax
+    ret
+</code></pre>
+<p>Result: 24 planned checks.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="average-three-response-times.html">Previous · Average three response times in C</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="read-and-write-one-character.html">Next · Read and write one character in C</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

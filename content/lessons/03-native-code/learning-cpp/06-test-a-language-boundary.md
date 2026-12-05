@@ -68,3 +68,5 @@ Save the compiler versions, Framework SDK revision, command and result. A passin
 
 [Course contents](index.md) · [Previous lesson](05-call-a-framework-c-boundary.md)
 
+
+[Next · Return an optional grouping result in C++](07-return-an-optional-grouping-result.md)

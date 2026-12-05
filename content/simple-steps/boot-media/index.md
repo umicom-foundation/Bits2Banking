@@ -33,6 +33,8 @@ Start with a virtual machine and keep the source files, output and captures in a
 11. [Decide whether a physical target is ready](physical-readiness.md). List the evidence still needed for a specific computer and medium.
 12. [Review the evidence in C](evidence-lab.md). Run a small C23 exercise that distinguishes structural, virtual boot and hardware claims.
 
+For an x86-64 guest ISO or raw disk, [review a virtual PC before its first boot](review-a-pc-guest.md).
+
 For the optional CVM image, [compare a requested recovery with a controlled Umicom C failure](check-a-controlled-cvm-exit.md).
 
 After configuring the Foundation, [read an edition plan](read-an-os-edition-plan.md) to compare minimal, recovery and developer uses of the existing build recipes.

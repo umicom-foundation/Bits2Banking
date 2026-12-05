@@ -1,0 +1,114 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/build-run-and-test-your-first-check.html
+
+PURPOSE:
+Compile the saved file and check both outcomes with CTest.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build, run and test your first C check — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Build, run and test your first C check</h1>
+<p>You now have <code>first_check.c</code> in your practice folder. Before you start, check that <code>recorded</code> is still <code>4</code> and save the file. In this lesson you will compile it directly, build it as a small project, and use a test to check the result.</p>
+<h2>1. Open a terminal in the same folder</h2>
+<p>Follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a> if you have not installed the compiler. Use PowerShell with the UCRT64 tools on your path, or Bash with GCC 14. Open the terminal in <code>first-c-check</code>. <code>Get-ChildItem -Name</code> in PowerShell or <code>ls</code> in Bash should show <code>first_check.c</code>.</p>
+<h2>2. Compile and run once</h2>
+<p>A <strong>compiler</strong> turns the source into code your computer can run. These commands also ask GCC to link the program into a single executable file. If GCC reports an error, fix it before running the second line. An old executable can still be present after a failed build.</p>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic first_check.c -o first-check.exe
+.\first-check.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic first_check.c -o first-check
+./first-check
+</code></pre>
+<pre><code class="language-text">PASS: all release checks recorded.
+</code></pre>
+<p>If GCC says it cannot find the source file, list the files again. Confirm that you saved <code>first_check.c</code> and that the terminal is in its folder.</p>
+<h2>3. Describe the project to CMake</h2>
+<p>Once the direct run succeeds, add a second file in <code>first-c-check</code> named <code>CMakeLists.txt</code>. CMake uses it to prepare the build. Ninja follows the build instructions. CTest runs the test you register. Check that <code>cmake --version</code>, <code>ninja --version</code>, and <code>ctest --version</code> work in the same terminal. Use CMake 3.24 or newer.</p>
+<pre><code># Umicom Bits2Banking
+# File: labs/native/first-c-programs/first-editor-check/CMakeLists.txt
+#
+# PURPOSE:
+#   Build the beginner release check and register its first test.
+#
+# AUTHOR AND ORGANISATION:
+# Sammy Hegab
+# Umicom Foundation
+#
+# LICENCE:
+# MIT
+
+cmake_minimum_required(VERSION 3.24)
+project(FirstEditorCheck LANGUAGES C)
+
+add_executable(first-check first_check.c)
+set_target_properties(first-check PROPERTIES
+    C_STANDARD 23
+    C_STANDARD_REQUIRED YES
+    C_EXTENSIONS NO
+)
+
+enable_testing()
+add_test(NAME release-check COMMAND first-check)
+</code></pre>
+<p><code>add_executable</code> tells CMake which source to build. <code>add_test</code> registers that executable as a test. CTest uses the program&#39;s exit status, which comes from the return value in <code>main</code>. A line that says <code>PASS</code> is useful to read, but the test also needs the success status.</p>
+<h2>4. Configure, build, then test</h2>
+<p>Run one line at a time. Stop if a command reports an error.</p>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">cmake -S . -B build -G Ninja -DCMAKE_C_COMPILER=gcc
+cmake --build build
+ctest --test-dir build --output-on-failure --no-tests=error
+.\build\first-check.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">cmake -S . -B build -G Ninja -DCMAKE_C_COMPILER=gcc-14
+cmake --build build
+ctest --test-dir build --output-on-failure --no-tests=error
+./build/first-check
+</code></pre>
+<p><code>-S .</code> points CMake to your current folder, where <code>CMakeLists.txt</code> lives. <code>-B build</code> keeps generated files under <code>build</code>. CTest should report one passing test named <code>release-check</code>. The last command runs the same executable directly so you can read its message.</p>
+<p><img src="../../../assets/illustrations/learning-c/first-check-terminal-mockup.png" style="max-width:100%;height:auto" alt="Terminal mock-up showing the expected passing test and a later failure after changing the recorded count"></p>
+<h2>Exercise and explanation</h2>
+<ol>
+<li>Change <code>recorded</code> from <code>4</code> to <code>3</code> in <code>first_check.c</code> and save it.</li>
+<li>Run <code>cmake --build build</code> again, followed by <code>ctest --test-dir build --output-on-failure --no-tests=error</code>. The build should still succeed because <code>3</code> is valid C. The test should fail and show <code>FAIL: release check count differs.</code></li>
+<li>Change <code>recorded</code> back to <code>4</code>, save, build again and run the test. The test should pass again. If it still fails, check that you saved the file and rebuilt the same <code>build</code> directory that CTest is using.</li>
+</ol>
+<p>You have now seen two different results. A successful build produced an executable. The test checked what that executable did with the values it was given.</p>
+<nav aria-label="Course">
+  <a rel="prev" href="type-and-save-your-first-check.html">Previous · Type and save a C file in your editor</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="average-three-response-times.html">Next · Average three response times in C</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/build-a-c-program-with-make.html
+
+PURPOSE:
+Use the same report entry point with separately compiled C source.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build a C program with Make — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Build a C program with Make</h1>
+<p>A small test report has eight planned checks and five completed checks.
+The expected result is three pending. This time, put the calculation
+and the terminal output into two C files. Make will build the program
+and work out which files it needs to rebuild after a change.</p>
+<h2>1. Put the files together</h2>
+<p>Make a practice folder named <code>report-build</code>. Use the <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">C tool setup</a>
+if you do not have GCC yet.</p>
+<p>On Windows with MSYS2, open <strong>MSYS2 UCRT64</strong> and install GNU Make with
+<code>pacman -S --needed mingw-w64-ucrt-x86_64-make</code>. Then return to PowerShell
+with the UCRT64 compiler folder on your path and check
+<code>mingw32-make --version</code>. On Ubuntu, use <code>sudo apt install make</code> if
+<code>make --version</code> does not work.</p>
+<p>These are the editor and terminal screenshots from the average exercise.
+Open this practice folder and save the report files under the names below.</p>
+<p><img src="../../../assets/screenshots/c-average-open-command.png" style="max-width:100%;height:auto" alt="Author&#39;s terminal screenshot showing the code command in the earlier average exercise"></p>
+<p><img src="../../../assets/screenshots/c-average-empty-editor.png" style="max-width:100%;height:auto" alt="Author&#39;s editor screenshot showing the filename tab before entering code"></p>
+<h2>2. Save the complete C project</h2>
+<p>The header declares the function. The implementation checks the counts
+and writes the result through <code>out</code>. The main file calls the function
+and displays the result.</p>
+<p><strong>main.c</strong></p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/main.c
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+#include &quot;report.h&quot;
+
+int main(void)
+{
+    unsigned pending;
+    if (!report_remaining(8U, 5U, &amp;pending)) {
+        fputs(&quot;The report counts do not fit.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    printf(&quot;Pending checks: %u\n&quot;, pending);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p><strong>report.h</strong></p>
+<pre><code class="language-c">/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/report.h
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#ifndef LEARNING_C_REPORT_H
+#define LEARNING_C_REPORT_H
+
+/* Publish the count only when the completed count fits the plan. */
+int report_remaining(unsigned planned, unsigned complete, unsigned *out);
+
+#endif
+</code></pre>
+<p><strong>report.c</strong></p>
+<pre><code class="language-c">/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/report.c
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stddef.h&gt;
+
+#include &quot;report.h&quot;
+
+int report_remaining(unsigned planned, unsigned complete, unsigned *out)
+{
+    if (out == NULL || complete &gt; planned) {
+        return 0;
+    }
+
+    *out = planned - complete;
+    return 1;
+}
+</code></pre>
+<p><strong>Makefile</strong></p>
+<pre><code class="language-makefile"># Umicom Bits2Banking
+# File: labs/native/first-c-programs/course-outline/report_build/Makefile
+#
+# PURPOSE:
+#   Demonstrate the complete native check-report project.
+#
+# AUTHOR AND ORGANISATION:
+# Sammy Hegab
+# Umicom Foundation
+#
+# LICENCE:
+# MIT
+
+CC = gcc
+CFLAGS = -std=c23 -Wall -Wextra -Wpedantic
+EXEEXT ?=
+program = check_report$(EXEEXT)
+
+.PHONY: all
+all: $(program)
+
+$(program): main.o report.o
+	$(CC) $(LDFLAGS) main.o report.o -o $@ $(LDLIBS)
+
+main.o: main.c report.h
+	$(CC) $(CPPFLAGS) $(CFLAGS) -c $&lt; -o $@
+
+report.o: report.c report.h
+	$(CC) $(CPPFLAGS) $(CFLAGS) -c $&lt; -o $@
+</code></pre>
+<p>Make targets name files or actions. The files after the colon are
+<strong>prerequisites</strong>. A recipe describes how to produce the target.
+Start each recipe line with a real Tab. <code>$@</code> stands for the target and
+<code>$&lt;</code> is the first prerequisite. Both objects depend on the header.</p>
+<h2>3. Build and run</h2>
+<p>In PowerShell, run:</p>
+<pre><code class="language-powershell">mingw32-make CC=gcc EXEEXT=.exe
+.\check_report.exe
+</code></pre>
+<p>In Bash with the Ubuntu toolchain:</p>
+<pre><code class="language-bash">make CC=gcc-14
+./check_report
+</code></pre>
+<p>Expected terminal output after launching the executable (mock-up):</p>
+<pre><code class="language-text">Pending checks: 3
+</code></pre>
+<h2>Exercise and explanation</h2>
+<p>Change <code>5U</code> to <code>6U</code> in <code>main.c</code>, save it and run Make again. It should
+recompile <code>main.c</code> and relink the executable. The <code>report.o</code> file can
+be reused because neither its source nor its header changed. The
+new executable prints two pending checks. If Make reports a missing
+separator, check the indentation of the recipe lines and save again.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">pending = eight planned minus five complete
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned pending = 8U - 5U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int pending = 8 - 5;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 8 - 5; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">pending = 8 - 5
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $8, %eax
+    subl $5, %eax
+    ret
+</code></pre>
+<p>Result: 3 pending checks.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="read-a-fixed-record-at-an-offset.html">Previous · Read a fixed record at an offset</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="configure-a-c-project-with-cmake.html">Next · Configure a C project with CMake</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

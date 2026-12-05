@@ -1,0 +1,55 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/227-close-a-block-handle-before-dma-starts.html
+
+PURPOSE:
+Recognise a live cleanup handle after an incomplete VirtIO block open.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Close a block handle before DMA starts | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Close a block handle before DMA starts</h1>
+<p>Opening a VirtIO block device begins with a reset. The driver claims a slot and gives its caller a handle before setting up the device. If the reset takes too long, the caller may need that handle to finish cleanup even though no disk request was sent.</p>
+<h2>1. Follow the opening attempt</h2>
+<p>Open <code>kernel/virtio_block.c</code> and find <code>UmicomBlockOpenMode</code>. Read the code from the line that assigns <code>outHandle</code> to the first write of <code>UMICOM_VIRTIO_ACKNOWLEDGE</code>.</p>
+<pre><code>Claim the slot and publish a handle.
+Request the initial device reset.
+Read zero before moving on to device setup.
+If the reset still needs time, return the handle for cleanup.</code></pre>
+<p>The handle identifies a slot and its generation, a number that changes when a fresh owner takes the slot. During incomplete open, the handle lets the caller resume cleanup of that exact slot.</p>
+<h2>2. Compare cleanup with a normal open</h2>
+<p>Find <code>CheckInitialResetContinuesAcrossClose</code> in the hosted block cases. It starts a reset that lasts longer than the initial wait and the rollback wait in Open.</p>
+<pre><code>After Open returns pending     One reset write, no page allocations
+After Close finishes           Still one reset write, no page releases
+After the next Open            A different handle and a new reset write</code></pre>
+<p>The first close waits for the outstanding reset. A later open starts its own reset before negotiating the device and allocating queue memory.</p>
+<h2>3. Select the initial-open case</h2>
+<p>Use the same hosted build as in the previous lesson.</p>
+<pre><code>ctest --test-dir build/host-virtio-block --output-on-failure --no-tests=error -R &quot;^block[.]cancel-initial-reset-continuation$&quot;</code></pre>
+<p>Expect one test. If it fails while checking the next handle, find where Open increments the slot's generation. Then check whether the previous close completed before the fresh open began.</p>
+<p><strong>Recap.</strong> A returned handle can belong to an unfinished open. Close that handle to finish the reset before opening the slot again.</p>
+<nav aria-label="Lesson links"><a href="226-follow-one-reset-through-two-closes.html">Previous · Follow one reset through two closes</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/227-close-a-block-handle-before-dma-starts.md">Markdown edition</a></nav>
+<p><a href="228-separate-queued-and-waiting-messages.html">Next · Separate queued and waiting messages</a></p>
+</article></main>
+</body>
+</html>

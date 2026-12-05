@@ -1,0 +1,166 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/trace-a-wrong-result.html
+
+PURPOSE:
+Demonstrate a repeatable wrong result for the introductory debugger exercise.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trace a wrong result in C — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Trace a wrong result in C</h1>
+<p>A test plan lists five checks. Three are pending, so two have been
+completed. The sample below builds and prints a result, but the result
+is wrong. Find the line that made it wrong before changing it.</p>
+<h2>1. State the expected result</h2>
+<p>Write down five planned, three pending and two completed. This independent
+answer lets you check the program even when it reports a successful exit.</p>
+<p>Save this deliberately incorrect example as <code>trace_batch.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/trace_batch.c
+ *
+ * PURPOSE:
+ *   Demonstrate a repeatable wrong result for the introductory debugger exercise.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+static int completed_checks(int planned, int pending)
+{
+    /* This example deliberately demonstrates a wrong result.
+     * The lesson traces the operands before correcting the operator. */
+    int completed = planned + pending;
+    return completed;
+}
+
+int main(void)
+{
+    int completed = completed_checks(5, 3);
+    printf(&quot;Completed checks: %d\n&quot;, completed);
+    return 0;
+}
+</code></pre>
+<h2>2. Build with warnings and debugger information</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic -g -O0 trace_batch.c -o trace_batch.exe
+.\trace_batch.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic -g -O0 trace_batch.c -o trace_batch
+./trace_batch
+</code></pre>
+<p>Read and fix compiler diagnostics before launching. Here, adding two
+whole numbers is legal C. The compiler can accept the code even though
+the calculation is wrong.</p>
+<p>Expected terminal output before the fix (mock-up):</p>
+<pre><code class="language-text">Completed checks: 8
+</code></pre>
+<h2>3. Trace the values by printing them</h2>
+<p>Add this line in <code>completed_checks</code> just before <code>return completed;</code>.</p>
+<pre><code class="language-c">fprintf(stderr, &quot;planned=%d pending=%d completed=%d\n&quot;, planned, pending, completed);
+</code></pre>
+<p>Save, rebuild and run again. The line should report <code>planned=5 pending=3 completed=8</code>. Both inputs arrived correctly. Look at the operator that
+combines them. <code>stderr</code> is a separate stream for diagnostic text. Your
+terminal may show it together with the program&#39;s ordinary output.</p>
+<h2>4. Inspect the same decision in GDB</h2>
+<p>If GDB is installed, type <code>gdb .\trace_batch.exe</code> in PowerShell or
+<code>gdb ./trace_batch</code> in Bash. For the Windows course route, the debugger
+package is <code>mingw-w64-ucrt-x86_64-gdb</code> in the MSYS2 UCRT64 environment.
+On Ubuntu the package is <code>gdb</code>. If you are following the print-trace route,
+you can go straight to the correction.</p>
+<p>Type these at the <code>(gdb)</code> prompt. A <strong>breakpoint</strong> stops the program near
+the line where the selected function begins.</p>
+<pre><code class="language-text">break completed_checks
+run
+info args
+next
+print completed
+continue
+quit
+</code></pre>
+<p>Expected debugger view (mock-up). Source line numbers and the exact prompt
+layout depend on your build.</p>
+<pre><code class="language-text">(gdb) info args
+planned = 5
+pending = 3
+(gdb) next
+(gdb) print completed
+$1 = 8
+</code></pre>
+<p>If the debugger stops on the assignment, use <code>next</code> to execute that line
+before asking it to print <code>completed</code>. If it cannot find the function,
+rebuild with <code>-g -O0</code>, and check the path of the executable you loaded.</p>
+<h2>5. Correct and verify</h2>
+<p>Change the operator in <code>planned + pending</code> to minus, then rebuild.
+The output should be <code>Completed checks: 2</code>. Remove the temporary
+trace from your practice copy once you have used it.</p>
+<h2>Exercise and explanation</h2>
+<p>After correcting the operator, try five planned and five pending. Zero
+checks are complete. Try five planned and zero pending. All five are
+complete. These are useful boundary checks because the answer is known
+without the program.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">completed = 5 - 3
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int completed = 5 - 3;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int completed = 5 - 3;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 5 - 3; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">completed = 5 - 3
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $5, %eax
+    subl $3, %eax
+    ret
+</code></pre>
+<p>Result: 2 completed checks after the fix.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="follow-an-address-and-check-flags.html">Previous · Follow an address and check flags</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="repeat-checks-and-choose-an-action.html">Next · Repeat checks and choose an action</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

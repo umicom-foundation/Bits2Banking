@@ -1,0 +1,57 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/framework-and-finance/studio-workflows/lessons/link-studio-patch-to-build-and-test.html
+
+PURPOSE:
+Use the Studio build and test commands to collect evidence for an applied patch.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Link a Studio patch to its build and test jobs — Bits2Banking</title>
+<link rel="stylesheet" href="../../course.css">
+<link rel="stylesheet" href="../../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="icon" href="../../../../assets/branding/umicom.ico">
+</head>
+<body>
+<header class="site">
+<img class="umicom-wordmark" src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom">
+<h1>Link a Studio patch to its build and test jobs</h1>
+</header>
+<main>
+<p>A build or test result applies to a particular job. In Studio, the reviewed patch actions keep that job with the patch you selected and the build profile you used.</p>
+<h2>Before you start</h2>
+<p>Use a trusted, disposable C project with one working test and a Studio build that offers Build Reviewed Patch and Test Reviewed Patch. Review and apply one small patch first. Use the previous lesson if you need a local CMake and CTest exercise.</p>
+<h2>Run and read the two jobs</h2>
+<ol>
+<li>Open <strong>AI Patch Review</strong> and choose <strong>Show Action History</strong>. Note the patch ID. Check that the proposal has been applied to the open project.</li>
+<li>Choose <strong>Build Reviewed Patch</strong>. Wait for completion in <strong>Output</strong>, then read the history again. Note the build job number and result.</li>
+<li>Choose <strong>Test Reviewed Patch</strong>. Wait for completion and read the history again. If configuration or compilation stopped the job, the requested test phase may have no result.</li>
+<li>Make a small saved edit to a file in the patch. Read the history again. The earlier result remains available, and the follow-up read should tell you that the current files could not be confirmed.</li>
+</ol>
+<figure><figcaption>Example output from two completed jobs</figcaption><pre>Build job #7: OK.
+Requested phase: OK (exit 0).
+
+Test job #8: OK.
+Requested phase: OK (exit 0).
+
+Applied files matched at submission and at this follow-up read.</pre></figure>
+<h2>Keep the source evidence</h2>
+<p>Studio checks the patch files before submission and again when you inspect finished evidence. It does not freeze the entire project or record changes that happened between those reads. If you need to reproduce a result, save the source revision, uncommitted changes, build settings and test logs as shown in the previous lesson.</p>
+<h2>Check your understanding</h2>
+<p>Imagine configuration stops before the requested test phase. Record the failed job and leave the test phase without a result. Compare that with a test that ran and failed, and with a phase that succeeded but could not be written to history.</p>
+<nav aria-label="Lesson sequence"><a href="../index.html">Course contents</a> · <a href="keep-build-and-test-evidence.html">Previous lesson</a></nav>
+</main>
+<footer>Umicom Foundation</footer>
+</body>
+</html>

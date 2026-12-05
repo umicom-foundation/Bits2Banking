@@ -20624,6 +20624,594 @@
       "title": "Identify the Pi 4 interrupt controller"
     },
     {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/166-prepare-a-cortex-m3-task-frame.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/166-prepare-a-cortex-m3-task-frame.md",
+      "relationship": "paired-authored-editions",
+      "title": "Prepare a Cortex-M3 task frame"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/167-switch-between-cortex-m3-tasks.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/167-switch-between-cortex-m3-tasks.md",
+      "relationship": "paired-authored-editions",
+      "title": "Switch between Cortex-M3 tasks"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/168-read-two-x64-page-table-roots.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/168-read-two-x64-page-table-roots.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read two x64 page-table roots"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/169-follow-two-x64-programs-to-exit.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/169-follow-two-x64-programs-to-exit.md",
+      "relationship": "paired-authored-editions",
+      "title": "Follow two x64 programs to EXIT"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/170-read-an-x64-user-trap-frame.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/170-read-an-x64-user-trap-frame.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read an x64 user trap frame"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/171-resume-two-x64-programs.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/171-resume-two-x64-programs.md",
+      "relationship": "paired-authored-editions",
+      "title": "Resume two x64 programs"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/172-check-two-arm64-translation-roots.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/172-check-two-arm64-translation-roots.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check two Arm64 translation roots"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/173-restore-an-arm64-user-context.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/173-restore-an-arm64-user-context.md",
+      "relationship": "paired-authored-editions",
+      "title": "Restore an Arm64 user context"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/174-check-what-a-fat16-dirty-marker-tells-you.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/174-check-what-a-fat16-dirty-marker-tells-you.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check what a FAT16 dirty marker tells you"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/175-read-a-sector-after-a-partial-write.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/175-read-a-sector-after-a-partial-write.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read a sector after a partial write"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/176-stop-a-disk-read-before-it-starts.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/176-stop-a-disk-read-before-it-starts.md",
+      "relationship": "paired-authored-editions",
+      "title": "Stop a disk read before it starts"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/177-keep-dma-pages-until-reset.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/177-keep-dma-pages-until-reset.md",
+      "relationship": "paired-authored-editions",
+      "title": "Keep DMA pages until reset"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/178-check-a-recovery-record-before-using-it.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/178-check-a-recovery-record-before-using-it.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check a recovery record before using it"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/179-recover-the-right-stage-of-a-fat16-write.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/179-recover-the-right-stage-of-a-fat16-write.md",
+      "relationship": "paired-authored-editions",
+      "title": "Recover the right stage of a FAT16 write"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/180-follow-a-frame-through-a-virtio-receive-queue.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/180-follow-a-frame-through-a-virtio-receive-queue.md",
+      "relationship": "paired-authored-editions",
+      "title": "Follow a frame through a VirtIO receive queue"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/181-check-an-ethernet-frame-after-refill.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/181-check-an-ethernet-frame-after-refill.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check an Ethernet frame after refill"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/182-find-the-original-pi4-device-tree.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/182-find-the-original-pi4-device-tree.md",
+      "relationship": "paired-authored-editions",
+      "title": "Find the original Pi 4 device tree"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/183-check-the-pi4-boot-record-and-its-pages.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/183-check-the-pi4-boot-record-and-its-pages.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check the Pi 4 boot record and its pages"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/184-read-an-arm64-user-fault.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/184-read-an-arm64-user-fault.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read an Arm64 user fault"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/185-resume-the-arm64-program-that-did-not-fault.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/185-resume-the-arm64-program-that-did-not-fault.md",
+      "relationship": "paired-authored-editions",
+      "title": "Resume the Arm64 program that did not fault"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/186-read-the-x64-page-fault-frame.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/186-read-the-x64-page-fault-frame.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read the x64 page-fault frame"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/187-return-to-the-surviving-x64-program.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/187-return-to-the-surviving-x64-program.md",
+      "relationship": "paired-authored-editions",
+      "title": "Return to the surviving x64 program"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/188-follow-a-cortex-m3-timer-request.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/188-follow-a-cortex-m3-timer-request.md",
+      "relationship": "paired-authored-editions",
+      "title": "Follow a Cortex-M3 timer request"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/189-check-the-cortex-m3-register-restore.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/189-check-the-cortex-m3-register-restore.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check the Cortex-M3 register restore"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/190-read-a-fat16-short-name-change.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/190-read-a-fat16-short-name-change.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read a FAT16 short-name change"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/191-rename-a-report-and-check-it-after-reboot.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/191-rename-a-report-and-check-it-after-reboot.md",
+      "relationship": "paired-authored-editions",
+      "title": "Rename a report and check it after reboot"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/192-follow-one-cvm-program-across-two-architectures.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/192-follow-one-cvm-program-across-two-architectures.md",
+      "relationship": "paired-authored-editions",
+      "title": "Follow one CVM program across two architectures"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/193-read-the-arm64-cvm-completion-bitmap.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/193-read-the-arm64-cvm-completion-bitmap.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read the Arm64 CVM completion bitmap"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/194-follow-the-x64-cvm-call-and-exit.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/194-follow-the-x64-cvm-call-and-exit.md",
+      "relationship": "paired-authored-editions",
+      "title": "Follow the x64 CVM call and exit"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/195-check-the-pinned-x64-cvm-boot.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/195-check-the-pinned-x64-cvm-boot.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check the pinned x64 CVM boot"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/196-follow-a-virtio-transmit-buffer.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/196-follow-a-virtio-transmit-buffer.md",
+      "relationship": "paired-authored-editions",
+      "title": "Follow a VirtIO transmit buffer"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/197-check-a-virtio-transmit-capture.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/197-check-a-virtio-transmit-capture.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check a VirtIO transmit capture"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/198-read-two-fat16-recovery-slots.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/198-read-two-fat16-recovery-slots.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read two FAT16 recovery slots"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/199-check-fat16-publication-after-an-interruption.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/199-check-fat16-publication-after-an-interruption.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check FAT16 publication after an interruption"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/200-inspect-a-fat16-scratch-file.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/200-inspect-a-fat16-scratch-file.md",
+      "relationship": "paired-authored-editions",
+      "title": "Inspect a FAT16 scratch file"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/201-recover-a-copy-from-a-sealed-fat16-record.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/201-recover-a-copy-from-a-sealed-fat16-record.md",
+      "relationship": "paired-authored-editions",
+      "title": "Recover a copy from a sealed FAT16 record"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/202-compare-cvm-case-results-across-guests.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/202-compare-cvm-case-results-across-guests.md",
+      "relationship": "paired-authored-editions",
+      "title": "Compare CVM case results across guests"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/203-find-the-first-unset-cvm-case-bit.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/203-find-the-first-unset-cvm-case-bit.md",
+      "relationship": "paired-authored-editions",
+      "title": "Find the first unset CVM case bit"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/204-match-cvm-console-cases-to-a-guest.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/204-match-cvm-console-cases-to-a-guest.md",
+      "relationship": "paired-authored-editions",
+      "title": "Match CVM console cases to a guest"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/205-check-which-firmware-ran-the-cvm-cases.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/205-check-which-firmware-ran-the-cvm-cases.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check which firmware ran the CVM cases"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/206-restore-an-arm64-page-table-root.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/206-restore-an-arm64-page-table-root.md",
+      "relationship": "paired-authored-editions",
+      "title": "Restore an Arm64 page-table root"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/207-check-a-register-that-clears-when-read.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/207-check-a-register-that-clears-when-read.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check a register that clears when read"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/208-follow-two-branches-of-a-cvm-update.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/208-follow-two-branches-of-a-cvm-update.md",
+      "relationship": "paired-authored-editions",
+      "title": "Follow two branches of a CVM update"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/209-compare-cvm-integer-expressions-across-guests.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/209-compare-cvm-integer-expressions-across-guests.md",
+      "relationship": "paired-authored-editions",
+      "title": "Compare CVM integer expressions across guests"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/210-read-the-exact-boot-handoff-file.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/210-read-the-exact-boot-handoff-file.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read the exact boot handoff file"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/211-compare-boot-record-addresses-and-reservations.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/211-compare-boot-record-addresses-and-reservations.md",
+      "relationship": "paired-authored-editions",
+      "title": "Compare boot record addresses and reservations"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/212-verify-the-two-fat16-recovery-inputs.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/212-verify-the-two-fat16-recovery-inputs.md",
+      "relationship": "paired-authored-editions",
+      "title": "Verify the two FAT16 recovery inputs"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/213-read-the-prospective-fat16-image-digest.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/213-read-the-prospective-fat16-image-digest.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read the prospective FAT16 image digest"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/214-save-the-accepted-arm64-boot-record.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/214-save-the-accepted-arm64-boot-record.md",
+      "relationship": "paired-authored-editions",
+      "title": "Save the accepted Arm64 boot record"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/215-compare-arm64-and-x64-boot-records.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/215-compare-arm64-and-x64-boot-records.md",
+      "relationship": "paired-authored-editions",
+      "title": "Compare Arm64 and x64 boot records"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/216-check-the-rv64-allocator-record.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/216-check-the-rv64-allocator-record.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check the RV64 allocator record"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/217-save-a-pi4-firmware-record.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/217-save-a-pi4-firmware-record.md",
+      "relationship": "paired-authored-editions",
+      "title": "Save a Pi 4 firmware record"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/218-confirm-the-x64-page-table-root.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/218-confirm-the-x64-page-table-root.md",
+      "relationship": "paired-authored-editions",
+      "title": "Confirm the x64 page-table root"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/219-return-a-refused-timer-to-boot.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/219-return-a-refused-timer-to-boot.md",
+      "relationship": "paired-authored-editions",
+      "title": "Return a refused timer to boot"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/220-check-the-pi4-timer-arrival.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/220-check-the-pi4-timer-arrival.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check the Pi 4 timer arrival"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/221-check-a-durable-rename-before-publication.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/221-check-a-durable-rename-before-publication.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check a durable rename before publication"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/222-separate-ipc-owner-and-result-storage.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/222-separate-ipc-owner-and-result-storage.md",
+      "relationship": "paired-authored-editions",
+      "title": "Separate IPC owner and result storage"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/223-check-endpoint-publication-after-refusal.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/223-check-endpoint-publication-after-refusal.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check endpoint publication after refusal"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/224-read-an-ipv6-frame-length.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/224-read-an-ipv6-frame-length.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read an IPv6 frame length"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/225-check-zero-checksums-in-ipv6.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/225-check-zero-checksums-in-ipv6.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check zero checksums in IPv6"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/226-follow-one-reset-through-two-closes.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/226-follow-one-reset-through-two-closes.md",
+      "relationship": "paired-authored-editions",
+      "title": "Follow one reset through two closes"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/227-close-a-block-handle-before-dma-starts.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/227-close-a-block-handle-before-dma-starts.md",
+      "relationship": "paired-authored-editions",
+      "title": "Close a block handle before DMA starts"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/228-separate-queued-and-waiting-messages.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/228-separate-queued-and-waiting-messages.md",
+      "relationship": "paired-authored-editions",
+      "title": "Separate queued and waiting messages"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/229-read-an-accepted-queue-after-sender-reap.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/229-read-an-accepted-queue-after-sender-reap.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read the queue after cancelling the sender"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/230-read-a-fat16-file-length.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/230-read-a-fat16-file-length.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read a FAT16 file length"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/231-compare-a-cached-entry-before-writing.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/231-compare-a-cached-entry-before-writing.md",
+      "relationship": "paired-authored-editions",
+      "title": "Compare a cached entry before writing"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/232-calculate-a-framebuffer-row-stride.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/232-calculate-a-framebuffer-row-stride.md",
+      "relationship": "paired-authored-editions",
+      "title": "Calculate a framebuffer row stride"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/233-check-a-firmware-graphics-mode.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/233-check-a-firmware-graphics-mode.md",
+      "relationship": "paired-authored-editions",
+      "title": "Check a firmware graphics mode"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/234-follow-a-udp-call-through-the-scheduler.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/234-follow-a-udp-call-through-the-scheduler.md",
+      "relationship": "paired-authored-editions",
+      "title": "Follow a UDP call through the scheduler"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/235-retry-a-udp-receive-after-refusal.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/235-retry-a-udp-receive-after-refusal.md",
+      "relationship": "paired-authored-editions",
+      "title": "Retry a UDP receive after a buffer refusal"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/236-run-an-rv64-framework-application.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/236-run-an-rv64-framework-application.md",
+      "relationship": "paired-authored-editions",
+      "title": "Run an RV64 Framework application"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/237-resume-a-verified-package-after-reboot.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/237-resume-a-verified-package-after-reboot.md",
+      "relationship": "paired-authored-editions",
+      "title": "Resume a verified package after reboot"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/238-follow-a-user-tcp-connection.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/238-follow-a-user-tcp-connection.md",
+      "relationship": "paired-authored-editions",
+      "title": "Follow a user TCP connection"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/239-read-an-http-health-reply.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/239-read-an-http-health-reply.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read an HTTP health reply"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/240-finish-one-side-of-a-tcp-connection.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/240-finish-one-side-of-a-tcp-connection.md",
+      "relationship": "paired-authored-editions",
+      "title": "Finish one side of a TCP connection"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/241-recognise-a-tcp-peer-reset.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/241-recognise-a-tcp-peer-reset.md",
+      "relationship": "paired-authored-editions",
+      "title": "Recognise a TCP peer reset"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/242-read-the-last-tcp-handshake-ack.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/242-read-the-last-tcp-handshake-ack.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read the last TCP handshake ACK"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/243-find-the-first-missing-tcp-byte.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/243-find-the-first-missing-tcp-byte.md",
+      "relationship": "paired-authored-editions",
+      "title": "Find the first missing TCP byte"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/244-choose-a-stream-for-audio-playback.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/244-choose-a-stream-for-audio-playback.md",
+      "relationship": "paired-authored-editions",
+      "title": "Choose a stream for audio playback"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/245-trace-a-virtio-audio-underrun.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/245-trace-a-virtio-audio-underrun.md",
+      "relationship": "paired-authored-editions",
+      "title": "Trace a VirtIO audio underrun"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/246-choose-a-virtio-gpu-output.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/246-choose-a-virtio-gpu-output.md",
+      "relationship": "paired-authored-editions",
+      "title": "Choose an output for a VirtIO GPU frame"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/247-refresh-an-owned-virtio-scanout.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/247-refresh-an-owned-virtio-scanout.md",
+      "relationship": "paired-authored-editions",
+      "title": "Refresh a VirtIO display"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/248-verify-a-recovered-fat16-image.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/248-verify-a-recovered-fat16-image.md",
+      "relationship": "paired-authored-editions",
+      "title": "Verify a recovered FAT16 copy"
+    },
+    {
+      "course": "umicom-kernel-from-scratch",
+      "html": "content/courses/umicom-kernel-from-scratch/lessons/249-read-a-tagged-cvm-shift-report.html",
+      "markdown": "content/lessons/06-umicom/umicom-kernel-from-scratch/249-read-a-tagged-cvm-shift-report.md",
+      "relationship": "paired-authored-editions",
+      "title": "Read a tagged CVM shift report"
+    },
+    {
       "course": "umicom-os-from-scratch",
       "html": "content/courses/umicom-os-from-scratch/lessons/65-read-a-filesystem-header-within-its-partition.html",
       "markdown": "content/lessons/06-umicom/umicom-os-from-scratch/65-read-a-filesystem-header-within-its-partition.md",

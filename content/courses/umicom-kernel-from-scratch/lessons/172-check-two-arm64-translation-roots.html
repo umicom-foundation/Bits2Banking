@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/172-check-two-arm64-translation-roots.html
+
+PURPOSE:
+Follow the same Arm64 user address under two checked table roots.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check two Arm64 translation roots | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check two Arm64 translation roots</h1>
+<p>On Arm64, <code>TTBR0_EL1</code> identifies the translation table used for the lower virtual address range. The Kernel prepares two copies of the same program. Both copies use the same virtual address, while each root points to a different physical page.</p>
+<h2>1. Trace the address of the first instruction</h2>
+<p>In the hosted example, both copies use virtual address <code>0x401f0000</code>. The table shows the two physical destinations and the result after restoring the first root.</p>
+<pre><code>Root used      Virtual address    Physical destination
+First          0x401f0000         0x400b0000
+Peer           0x401f0000         0x400d0000
+First again    0x401f0000         0x400b0000</code></pre>
+<p>The Kernel keeps its own code, stack and serial device in the same places across all three observations. It leaves the physical table pools and program arenas out of the ordinary identity map.</p>
+<h2>2. Check the tables before switching</h2>
+<p>Open the local Kernel checkout in PowerShell or Bash. With CMake, Ninja and a C23 compiler available, run these commands in order. Stop if a command reports an error.</p>
+<pre><code>cmake -S tests/device_tree -B build/host-arm64-root-pair -G Ninja
+cmake --build build/host-arm64-root-pair --target umicom-aarch64-virt-elf-pair-tests
+ctest --test-dir build/host-arm64-root-pair --output-on-failure --no-tests=error -R &quot;^kernel[.]aarch64[.]virt_elf_pair[.]&quot;</code></pre>
+<p>The <code>overlap-backing</code> case checks that the two programs cannot use part of the same physical arena. The <code>distinct-maps</code> case compares both roots and checks that both table pools are absent from the ordinary map.</p>
+<h2>3. Check the live translations in QEMU</h2>
+<p>Open <strong>docs/AARCH64_EXECUTABLE_ADMISSION.md</strong> in the Kernel checkout and find <strong>Observe the same address under two roots</strong>. The guest clears its local translation cache after each root change. It can then ask the processor to translate an address and read the result in <code>PAR_EL1</code> without loading from that address.</p>
+<pre><code>Umicom Kernel AArch64 virt: both ELF roots checked and first restored</code></pre>
+<p>If the guest reports a refusal, open <strong>UmicomKernelAarch64VirtElfPairReport</strong> in the debugger. Compare the first and peer root values with the restored root. An unexpected identity alias also has its own address and translation result in the report.</p>
+<p><strong>Recap.</strong> The root selects the physical page. The guest checks both translations and checks the original one again after returning to it.</p>
+<nav aria-label="Lesson links"><a href="171-resume-two-x64-programs.html">Previous · Resume two x64 programs</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/172-check-two-arm64-translation-roots.md">Markdown edition</a> · <a href="173-restore-an-arm64-user-context.html">Next · Restore an Arm64 user context</a></nav>
+</article></main>
+</body>
+</html>

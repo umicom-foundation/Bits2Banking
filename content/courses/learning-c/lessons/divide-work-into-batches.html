@@ -1,0 +1,179 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/divide-work-into-batches.html
+
+PURPOSE:
+Use integer division and a remainder to size a batch of local checks.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Divide work into batches — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Divide work into batches</h1>
+<p>A local test runner has 17 checks to do. Each batch can hold five. Work
+out how many batches it needs before running anything. You will use the
+quotient, the remainder and a short choice expression.</p>
+<p>Read <a href="03-values-and-calculations.html">Variables and simple calculations</a> first.</p>
+<h2>1. Work it out on paper</h2>
+<p>Draw three groups of five. Two checks are still unassigned, so you need
+a fourth batch. If there were only 15 checks, three batches would be enough.</p>
+<pre><code class="language-text">[ 5 checks ]  [ 5 checks ]  [ 5 checks ]  [ 2 checks ]
+ full batch    full batch    full batch    last batch
+</code></pre>
+<h2>2. Save the program</h2>
+<p>Save as <code>batch_count.c</code> in the practice folder.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/batch_count.c
+ *
+ * PURPOSE:
+ *   Use integer division and a remainder to size a batch of local checks.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    unsigned checks = 17U;
+    unsigned capacity = 5U;
+    unsigned complete_batches = checks / capacity;
+    unsigned remainder = checks % capacity;
+    unsigned batches = complete_batches + (remainder != 0U ? 1U : 0U);
+
+    printf(&quot;Full batches: %u\n&quot;, complete_batches);
+    printf(&quot;Checks left over: %u\n&quot;, remainder);
+    printf(&quot;Batches needed: %u\n&quot;, batches);
+    return 0;
+}
+</code></pre>
+<p>The <code>/</code> operator gives the quotient when both operands are integers. The
+<code>%</code> operator gives the remainder. Here, <code>17 = 3 * 5 + 2</code>. For this example
+<code>capacity</code> is always five. If capacity comes from input in a later program,
+check that it is positive before dividing.</p>
+<p>The expression <code>remainder != 0U ? 1U : 0U</code> tests whether there is a
+remainder. Choose the first value when the test is true and the second
+when it is false. The parentheses make that selection a single value
+before we add it to <code>complete_batches</code>.</p>
+<h2>3. Build and check</h2>
+<p>In PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic batch_count.c -o batch_count.exe
+.\batch_count.exe
+</code></pre>
+<p>In Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic batch_count.c -o batch_count
+./batch_count
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Full batches: 3
+Checks left over: 2
+Batches needed: 4
+</code></pre>
+<h2>4. Read expressions in the right order</h2>
+<p>C gives some operators higher <strong>precedence</strong>, meaning they bind to their
+operands first. Use parentheses when they make the rule easier to read.</p>
+<table>
+<thead>
+<tr>
+<th>Example</th>
+<th>How C groups it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>-count + 3</code></td>
+<td><code>(-count) + 3</code>. Unary minus has one operand. Use a signed type for a negative reading.</td>
+</tr>
+<tr>
+<td><code>5 + 3 * 2</code></td>
+<td><code>5 + (3 * 2)</code>, which is 11.</td>
+</tr>
+<tr>
+<td><code>(5 + 3) * 2</code></td>
+<td>The parentheses change the grouping, giving 16.</td>
+</tr>
+<tr>
+<td><code>pending + done == total</code></td>
+<td><code>(pending + done) == total</code>.</td>
+</tr>
+<tr>
+<td><code>retries += 1</code></td>
+<td>Add one and store the result back in <code>retries</code>. For this simple variable, it has the same result as <code>retries = retries + 1</code>.</td>
+</tr>
+</tbody></table>
+<p>Precedence explains how an expression groups. It does not establish which
+function calls in an expression run first. Keep separate steps on separate
+lines when the order of their effects matters.</p>
+<h2>Exercise and explanation</h2>
+<p>Try 15 checks, then 0. The first gives three full batches, a remainder
+of zero and three batches needed. The second gives zeros on all three
+lines. Try six checks and predict the numbers before running the program.
+The result is one full batch, one check left over and two batches needed.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">batches = integer quotient of 17 / 5
+if 17 has a remainder after dividing by 5: add one batch
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned batches = 17U / 5U + (17U % 5U != 0U ? 1U : 0U);
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int batches = 17 / 5 + (17 % 5 != 0 ? 1 : 0);
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { int extra = 0; if (17 % 5 != 0) { extra = 1; } return 17 / 5 + extra; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">batches = 17 // 5 + (1 if 17 % 5 != 0 else 0)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $17, %eax
+    xorl %edx, %edx
+    movl $5, %ecx
+    divl %ecx
+    testl %edx, %edx
+    jz .Ldone
+    incl %eax
+.Ldone:
+    ret
+</code></pre>
+<p>Result: 4 batches.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="read-and-write-one-character.html">Previous · Read and write one character in C</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="follow-an-address-and-check-flags.html">Next · Follow an address and check flags</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

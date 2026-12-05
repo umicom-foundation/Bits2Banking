@@ -5,7 +5,7 @@
   "title": "Umicom Kernel from Scratch — Markdown manuscripts",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 35,
+  "revision": 79,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "umicom-kernel-from-scratch",
       "path": "learning-packs/umicom-kernel-from-scratch-manuscripts.html",
       "kind": "guide",
-      "sha256": "7d4a61feb60f39bd930026e063cd40a548d64ffe1251f9bfa522644ad206501a"
+      "sha256": "12a86a85cb855a799e05e82c6ff599e1166446bd768e657ca82808455a2b588c"
     },
     {
       "id": "resource-f4d0a65b1fc9ce0f759b859d",
@@ -1249,7 +1249,7 @@
       "topic": "umicom-kernel-from-scratch",
       "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/149-follow-an-arm64-kernel-start.md",
       "kind": "lesson",
-      "sha256": "37987d399cf4baf5762e90f94f59459236f6542f79636886bbe060bcca4ae2a5"
+      "sha256": "ef6c33ea3fc3a5e7fd67e1a808f9fdf26eb071e05b1d58fb96f8959cfd77dd12"
     },
     {
       "id": "resource-cd5a7908eea3a71c3acd3684",
@@ -1377,7 +1377,679 @@
       "topic": "umicom-kernel-from-scratch",
       "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/165-identify-the-pi-4-interrupt-controller.md",
       "kind": "lesson",
-      "sha256": "7faaa49a1f24461e1e8cbeba21b968db6da3946a94286cb45fea3717c2be30cf"
+      "sha256": "2c2ec119be0f7aeaf8d3732f668c16a171c02cde707ddf0066e0fe69e0e66217"
+    },
+    {
+      "id": "resource-c268500ee7372df768f0de0f",
+      "title": "Prepare a Cortex-M3 task frame",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/166-prepare-a-cortex-m3-task-frame.md",
+      "kind": "lesson",
+      "sha256": "73c612a77daec3c0c7edec4436d5bd1f08bbb987a72f0bf4179ee0a9ab495d63"
+    },
+    {
+      "id": "resource-f0ce310fe37b511d57bd046e",
+      "title": "Switch between Cortex-M3 tasks",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/167-switch-between-cortex-m3-tasks.md",
+      "kind": "lesson",
+      "sha256": "7ed5281831f0d2e7eb5ed79801f5fe9b6e8fc92c7f4953fc13a8be62a066148b"
+    },
+    {
+      "id": "resource-2cecc1c517a16fc71e18cef8",
+      "title": "Read two x64 page-table roots",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/168-read-two-x64-page-table-roots.md",
+      "kind": "lesson",
+      "sha256": "18a9d37c575e129325b43928e4d876ed934243a2a7b2dd25ee28eab5a0aa094c"
+    },
+    {
+      "id": "resource-44d5d5cd948bd3371255a509",
+      "title": "Follow two x64 programs to EXIT",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/169-follow-two-x64-programs-to-exit.md",
+      "kind": "lesson",
+      "sha256": "1dd7d4248c40bd579a260976185e270b93b2bedb452fd50ef5f555f28be22820"
+    },
+    {
+      "id": "resource-d59721c02f90a5dae95ad263",
+      "title": "Read an x64 user trap frame",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/170-read-an-x64-user-trap-frame.md",
+      "kind": "lesson",
+      "sha256": "cec7ad0df1ccbd9641aa1ffbe1c226b42898b4b693c1015f578593bab1e48c25"
+    },
+    {
+      "id": "resource-2436f8e01f0a7975c1ce8935",
+      "title": "Resume two x64 programs",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/171-resume-two-x64-programs.md",
+      "kind": "lesson",
+      "sha256": "2a6312fe9052663bae9c1dbbb5c3664aed9a192b5b044c1d7a11ef01dc81ab23"
+    },
+    {
+      "id": "resource-7ef94cf99328b58e285a7f5f",
+      "title": "Check two Arm64 translation roots",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/172-check-two-arm64-translation-roots.md",
+      "kind": "lesson",
+      "sha256": "d369a7a50cd0349bea26dcdff6370bb61a85be8ae44e5eb43240cf3e3bf61ec3"
+    },
+    {
+      "id": "resource-953bd5e466b27c0b88c14d51",
+      "title": "Restore an Arm64 user context",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/173-restore-an-arm64-user-context.md",
+      "kind": "lesson",
+      "sha256": "e26afdd23865a678a6c6e6444f3473a9018fb65eff1188c26c49e4f16cba9ce2"
+    },
+    {
+      "id": "resource-ebd2c2c4d9652295dca964c7",
+      "title": "Check what a FAT16 dirty marker tells you",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/174-check-what-a-fat16-dirty-marker-tells-you.md",
+      "kind": "lesson",
+      "sha256": "a15800d1415e91660bf1d2041da92b6e25740a6838b1042e614899dc869c22e7"
+    },
+    {
+      "id": "resource-2590d94e8bbb2614ab3aa2ca",
+      "title": "Read a sector after a partial write",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/175-read-a-sector-after-a-partial-write.md",
+      "kind": "lesson",
+      "sha256": "5f7b0e158783a94fa9d216ac53f3b3fa7bb55df16d1f63e4cbdcdad75bd74d3c"
+    },
+    {
+      "id": "resource-9320aef62e52ec6cd4be7401",
+      "title": "Stop a disk read before it starts",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/176-stop-a-disk-read-before-it-starts.md",
+      "kind": "lesson",
+      "sha256": "111c699cf878e29a097990c60ff9d121b55b98f2df33422452648ba80199168e"
+    },
+    {
+      "id": "resource-5573522c1da44d9b70af9c6e",
+      "title": "Keep DMA pages until reset",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/177-keep-dma-pages-until-reset.md",
+      "kind": "lesson",
+      "sha256": "16f37403fa77c3e47c769f46c061921b04fab93b33ab1cb0a370473eda133d07"
+    },
+    {
+      "id": "resource-e034c0b0107a4a35552a859b",
+      "title": "Check a recovery record before using it",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/178-check-a-recovery-record-before-using-it.md",
+      "kind": "lesson",
+      "sha256": "752c4f0d0a1cb5aebe85273dd717d1f96f0182c1dd61e8c158715346f0c32751"
+    },
+    {
+      "id": "resource-59d884995bbd6ace6b795471",
+      "title": "Recover the right stage of a FAT16 write",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/179-recover-the-right-stage-of-a-fat16-write.md",
+      "kind": "lesson",
+      "sha256": "884d4e6c150c22204de4c33fc9cba8081fe8ef9e0c2ca88fa6868498c9c04d47"
+    },
+    {
+      "id": "resource-f4e35c031e8d779f90282fac",
+      "title": "Follow a frame through a VirtIO receive queue",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/180-follow-a-frame-through-a-virtio-receive-queue.md",
+      "kind": "lesson",
+      "sha256": "6e2696ecd01b7099ebcd0ca9393da39bb7153e8bc410ce20eeff8217edd234bf"
+    },
+    {
+      "id": "resource-b2daaf3b87c59c6f6efc18ed",
+      "title": "Check an Ethernet frame after refill",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/181-check-an-ethernet-frame-after-refill.md",
+      "kind": "lesson",
+      "sha256": "48ff3b4e062878b691fc0f012ba8f9c781e0c0f2d3f580fed0ab0a9416238583"
+    },
+    {
+      "id": "resource-c2a7f049d50986e7ed937a84",
+      "title": "Find the original Pi 4 device tree",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/182-find-the-original-pi4-device-tree.md",
+      "kind": "lesson",
+      "sha256": "f7f7b22383890b6534665edf65024e797c61948d268d67ed985104859cb056b5"
+    },
+    {
+      "id": "resource-cca55df6e8feaebd9aa92192",
+      "title": "Check the Pi 4 boot record and its pages",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/183-check-the-pi4-boot-record-and-its-pages.md",
+      "kind": "lesson",
+      "sha256": "42d96dbfc71c020e225f0f4599d0b74462b3838d370def554aeb815f0e825eef"
+    },
+    {
+      "id": "resource-dd982d2d188eda2f4ccda67a",
+      "title": "Read an Arm64 user fault",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/184-read-an-arm64-user-fault.md",
+      "kind": "lesson",
+      "sha256": "d4d92ea693c631c9e46fc5c8c29c3ba0a7362f0160547e9d96452b42e090d628"
+    },
+    {
+      "id": "resource-5488621aa1039c66e807a634",
+      "title": "Resume the Arm64 program that did not fault",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/185-resume-the-arm64-program-that-did-not-fault.md",
+      "kind": "lesson",
+      "sha256": "cb6ab926866ce810a503bebb663f3790af0f9f2e3c9050e0eebd304ae4315473"
+    },
+    {
+      "id": "resource-b5ebe32bf433b49afa34ceb3",
+      "title": "Read the x64 page-fault frame",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/186-read-the-x64-page-fault-frame.md",
+      "kind": "lesson",
+      "sha256": "857d2db43502fb81aa47ff89dd9314f28aeef07cf1ae2dfa464afe941f11127a"
+    },
+    {
+      "id": "resource-5ac4b38f59cf2984867dad2e",
+      "title": "Return to the surviving x64 program",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/187-return-to-the-surviving-x64-program.md",
+      "kind": "lesson",
+      "sha256": "f221940d5afe7e46788dab8c08cfceb162c33d85c4c9dc23c839230036745485"
+    },
+    {
+      "id": "resource-64255524c165004e1e5d62a5",
+      "title": "Follow a Cortex-M3 timer request",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/188-follow-a-cortex-m3-timer-request.md",
+      "kind": "lesson",
+      "sha256": "988f1a6bfaddf1c81f98684ceed0be902e9aebf7864d2ae616975081b7fca1d8"
+    },
+    {
+      "id": "resource-37e422b28c33a29c4a31c6df",
+      "title": "Check the Cortex-M3 register restore",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/189-check-the-cortex-m3-register-restore.md",
+      "kind": "lesson",
+      "sha256": "2cd5d8a708465602246b4e80d9a637095289f201d352eacc4ac43153b1f2eb43"
+    },
+    {
+      "id": "resource-487da5977fb6605bed417d39",
+      "title": "Read a FAT16 short-name change",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/190-read-a-fat16-short-name-change.md",
+      "kind": "lesson",
+      "sha256": "ed20f964487f48874894dcd8b3b06d8238be2dc6529d0d2f8f6c14936ece07e6"
+    },
+    {
+      "id": "resource-50d706ef4599a6b5e352ee07",
+      "title": "Rename a report and check it after reboot",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/191-rename-a-report-and-check-it-after-reboot.md",
+      "kind": "lesson",
+      "sha256": "de6c9802942b0089eef4ad603c2ae8e63effcfb13dfd8160cb3416922629396d"
+    },
+    {
+      "id": "resource-04c4f85ee74e87225f60c184",
+      "title": "Follow one CVM program across two architectures",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/192-follow-one-cvm-program-across-two-architectures.md",
+      "kind": "lesson",
+      "sha256": "8a9e7a5614bcd3d6613d34aa6a370a271326816dbbeeb4188c1b8fa6f91c671c"
+    },
+    {
+      "id": "resource-3683aaa2bdba9869ff5a5e52",
+      "title": "Read the Arm64 CVM completion bitmap",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/193-read-the-arm64-cvm-completion-bitmap.md",
+      "kind": "lesson",
+      "sha256": "782439752380480aebce7e371c87b0825006853305d8cf2280b434d3967aec13"
+    },
+    {
+      "id": "resource-2c3469fa9172266c2af39ebf",
+      "title": "Follow the x64 CVM call and exit",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/194-follow-the-x64-cvm-call-and-exit.md",
+      "kind": "lesson",
+      "sha256": "d85610e219494fc537b1f9e73020a834574b3ec3ba1fe9792851a8482d07f909"
+    },
+    {
+      "id": "resource-9345185bc5d7619ccb8eb384",
+      "title": "Check the pinned x64 CVM boot",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/195-check-the-pinned-x64-cvm-boot.md",
+      "kind": "lesson",
+      "sha256": "d887270bc452a3bae2fef7ab3848e1bcaf050de1b4bf430f704a336cccd7b678"
+    },
+    {
+      "id": "resource-bf02eb9bd8cb12815b283c8a",
+      "title": "Follow a VirtIO transmit buffer",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/196-follow-a-virtio-transmit-buffer.md",
+      "kind": "lesson",
+      "sha256": "7692382a4823114c3199e1deb461c1663e51cb55a25dc54d02e7bf83dcc0bb98"
+    },
+    {
+      "id": "resource-24a393a40eef5c5d63fccbea",
+      "title": "Check a VirtIO transmit capture",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/197-check-a-virtio-transmit-capture.md",
+      "kind": "lesson",
+      "sha256": "4667f347312642059edb9b3ff90f8dce19f8092bdc8e986e85361cd62aada1b0"
+    },
+    {
+      "id": "resource-0e33a57ccc5756a201888994",
+      "title": "Read two FAT16 recovery slots",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/198-read-two-fat16-recovery-slots.md",
+      "kind": "lesson",
+      "sha256": "86d1cb2ac1d3c02539fb861c7f5b358b1d1a9670c7b7192843264a7e396509e1"
+    },
+    {
+      "id": "resource-175a9e4bd1fe2d40b27b1cc4",
+      "title": "Check FAT16 publication after an interruption",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/199-check-fat16-publication-after-an-interruption.md",
+      "kind": "lesson",
+      "sha256": "2a029bfbe252651c806bcc716b859ca655ecb83dd20a23390d1215ae5cb0ef41"
+    },
+    {
+      "id": "resource-0cd4d9880781d447fd9367a2",
+      "title": "Inspect a FAT16 scratch file",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/200-inspect-a-fat16-scratch-file.md",
+      "kind": "lesson",
+      "sha256": "0bb7abb8a5597a42720d3d5037ff6f6b12c8fa76fde350c20ce2de3c7b590227"
+    },
+    {
+      "id": "resource-4a4e33914165e140639b9506",
+      "title": "Recover a copy from a sealed FAT16 record",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/201-recover-a-copy-from-a-sealed-fat16-record.md",
+      "kind": "lesson",
+      "sha256": "5043fe2822c5ad6ddba7d2231d9bcb420bf4a31f026372c673ed268b56f4191e"
+    },
+    {
+      "id": "resource-89b0eb9a7343d270b558905c",
+      "title": "Compare CVM case results across guests",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/202-compare-cvm-case-results-across-guests.md",
+      "kind": "lesson",
+      "sha256": "ad4df44133896a4097f85f865b62f53925133effdfe2bac503900de8bc34e7f9"
+    },
+    {
+      "id": "resource-cccd132217ea7e27d8d86e4f",
+      "title": "Find the first unset CVM case bit",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/203-find-the-first-unset-cvm-case-bit.md",
+      "kind": "lesson",
+      "sha256": "198492a8f952cadd4866551423b3fddc0cd61dfa4c25a72b03195fd57640b3da"
+    },
+    {
+      "id": "resource-36c373fddc4084db03118cf0",
+      "title": "Match CVM console cases to a guest",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/204-match-cvm-console-cases-to-a-guest.md",
+      "kind": "lesson",
+      "sha256": "8a4e4d72fad981ef72be83d93e0aed90ac623935a4100d4d99818493f8636415"
+    },
+    {
+      "id": "resource-8fafe0696daf4b963e46253a",
+      "title": "Check which firmware ran the CVM cases",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/205-check-which-firmware-ran-the-cvm-cases.md",
+      "kind": "lesson",
+      "sha256": "cf1acd80af403fd5eb6f60de37c3d1e8b9f0a2d2f7b6bfda9d2aaf450bf3300b"
+    },
+    {
+      "id": "resource-fe33c220855bdcadfb60b360",
+      "title": "Restore an Arm64 page-table root",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/206-restore-an-arm64-page-table-root.md",
+      "kind": "lesson",
+      "sha256": "3abc79c48e0462524e4a150af29e9842f0b3f4e4984e576bcdabd92ab0c6f49d"
+    },
+    {
+      "id": "resource-6dc97784f95198123872bd7f",
+      "title": "Check a register that clears when read",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/207-check-a-register-that-clears-when-read.md",
+      "kind": "lesson",
+      "sha256": "1190ad9a243b13b28f4bca34257b6753c86a45ebe140a3448364251225ac7457"
+    },
+    {
+      "id": "resource-8fc2d2133de6c0f870df226b",
+      "title": "Follow two branches of a CVM update",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/208-follow-two-branches-of-a-cvm-update.md",
+      "kind": "lesson",
+      "sha256": "51de2d6b1da25a5c3626950bdd42fb301e97e3527e0fe486c9c1844d4541e8bd"
+    },
+    {
+      "id": "resource-d063147596cce70a0bb4520b",
+      "title": "Compare CVM integer expressions across guests",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/209-compare-cvm-integer-expressions-across-guests.md",
+      "kind": "lesson",
+      "sha256": "887b6ddbcf009f74461c1b925ec31bd53253b14f8b5eecec6371e99c26330b0f"
+    },
+    {
+      "id": "resource-1793a129ddcff7afa0abb347",
+      "title": "Read the exact boot handoff file",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/210-read-the-exact-boot-handoff-file.md",
+      "kind": "lesson",
+      "sha256": "78a5652c6a00169dc4d6de1244b5207cd025f7c23dcff03ac584f2ffad5f9b9e"
+    },
+    {
+      "id": "resource-b36f36ecd63124325f086fa9",
+      "title": "Compare boot record addresses and reservations",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/211-compare-boot-record-addresses-and-reservations.md",
+      "kind": "lesson",
+      "sha256": "85048f5db1287cf9238122c2a3715d35efce62a770b9e0b3b85db980f949a2ba"
+    },
+    {
+      "id": "resource-81b8bd1665fcd524e63e37dd",
+      "title": "Verify the two FAT16 recovery inputs",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/212-verify-the-two-fat16-recovery-inputs.md",
+      "kind": "lesson",
+      "sha256": "975565354a299c575279de0a0eec0fb2787193bb877037ba4301a384bbc4eafb"
+    },
+    {
+      "id": "resource-826b216309bb6d7a5a79c777",
+      "title": "Read the prospective FAT16 image digest",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/213-read-the-prospective-fat16-image-digest.md",
+      "kind": "lesson",
+      "sha256": "445a225f1cfa761a1abead9ef132e9ca91d294f8e9c432cf0f9046a007076b6d"
+    },
+    {
+      "id": "resource-fd61eceafb0204e5b723584e",
+      "title": "Save the accepted Arm64 boot record",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/214-save-the-accepted-arm64-boot-record.md",
+      "kind": "lesson",
+      "sha256": "bda9e7c71515a6404ce8892f6f63ace8e6a8c03099fc494062a2d09f0fb45194"
+    },
+    {
+      "id": "resource-6572020970d86a7b9e6129f4",
+      "title": "Compare Arm64 and x64 boot records",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/215-compare-arm64-and-x64-boot-records.md",
+      "kind": "lesson",
+      "sha256": "5c5a460e78565c5cae704bb13b675b7b2a7f829927b13d4e388b29d29125f741"
+    },
+    {
+      "id": "resource-0c04e3a0c07f7d7aff91adbb",
+      "title": "Check the RV64 allocator record",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/216-check-the-rv64-allocator-record.md",
+      "kind": "lesson",
+      "sha256": "2c33ed929678f5b22b7e75d8087b83b8c2516dbbb970f7bbb01c0458e9aed494"
+    },
+    {
+      "id": "resource-5e530c2e1dd901555d99ddf2",
+      "title": "Save a Pi 4 firmware record",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/217-save-a-pi4-firmware-record.md",
+      "kind": "lesson",
+      "sha256": "b5ee4b84689fa15fc6e02e1c175e47d145ac867c33140f4ac471952663e9ad8a"
+    },
+    {
+      "id": "resource-a9b65cf38e55a0fe79fbe2db",
+      "title": "Confirm the x64 page-table root",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/218-confirm-the-x64-page-table-root.md",
+      "kind": "lesson",
+      "sha256": "bf5f6fc7de7f91372d02876ceb3322c114cc265939060c59d4acd85e80285f3c"
+    },
+    {
+      "id": "resource-c50ee06386b49f4e103f7779",
+      "title": "Return a refused timer to boot",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/219-return-a-refused-timer-to-boot.md",
+      "kind": "lesson",
+      "sha256": "3cd019f6af56002159b98c4aa94933e2bbd17aeb1ccbfdf63fc85f962caec14a"
+    },
+    {
+      "id": "resource-919ae150f42ace9feb74672e",
+      "title": "Check the Pi 4 timer arrival",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/220-check-the-pi4-timer-arrival.md",
+      "kind": "lesson",
+      "sha256": "f3a6c7c6f7e54a3ba48f8a253269806d09c5ff9fd518f5e1094cc6a010423edb"
+    },
+    {
+      "id": "resource-2cc27c6f76b315b64e4b2c10",
+      "title": "Check a durable rename before publication",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/221-check-a-durable-rename-before-publication.md",
+      "kind": "lesson",
+      "sha256": "7b5b60c09c91244ac03ec5e3f160e850382e40628f4a367b4c1beeef84a3390e"
+    },
+    {
+      "id": "resource-bb8e29ac024f9ea71f3755b8",
+      "title": "Separate IPC owner and result storage",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/222-separate-ipc-owner-and-result-storage.md",
+      "kind": "lesson",
+      "sha256": "09d7aff993c2cee1c56414475e3e10ae437026ce9ee3b2faa87cc322e497671c"
+    },
+    {
+      "id": "resource-b435e5f688d15e2e61b18ce0",
+      "title": "Check endpoint publication after refusal",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/223-check-endpoint-publication-after-refusal.md",
+      "kind": "lesson",
+      "sha256": "4eb99d1ce7a66ec17d7f9a9d3ad0e1980fcf501be16b19c65375c581e57938e4"
+    },
+    {
+      "id": "resource-284ff3a814a1a4bd5ade5b5d",
+      "title": "Read an IPv6 frame length",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/224-read-an-ipv6-frame-length.md",
+      "kind": "lesson",
+      "sha256": "2991b224ad0db502f9ca24138c0ed181bd8f47df14d065bc9f2220469c21feb6"
+    },
+    {
+      "id": "resource-f8812509e47b804beda83a0d",
+      "title": "Check zero checksums in IPv6",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/225-check-zero-checksums-in-ipv6.md",
+      "kind": "lesson",
+      "sha256": "57ed5bf1e74c828361e94c597fde4197517f48bc2f6f7c4e2744ce0ee372388e"
+    },
+    {
+      "id": "resource-7573c1c494358674519b989e",
+      "title": "Follow one reset through two closes",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/226-follow-one-reset-through-two-closes.md",
+      "kind": "lesson",
+      "sha256": "748612af3077ff943b546b5dde8de921c1f9b25fb8401aa4b649da9c7be04ebf"
+    },
+    {
+      "id": "resource-2450aef69ea1344e93a27fdc",
+      "title": "Close a block handle before DMA starts",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/227-close-a-block-handle-before-dma-starts.md",
+      "kind": "lesson",
+      "sha256": "c62225cbcf3712cb676469ffd74b1da5a7f32aed972454e7570c9f642367d7ad"
+    },
+    {
+      "id": "resource-30a8c7f0bc120c611a4888a9",
+      "title": "Separate queued and waiting messages",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/228-separate-queued-and-waiting-messages.md",
+      "kind": "lesson",
+      "sha256": "ccb7f8de9fe0ef30e6c5836505c34a2a2983ebef617ef931a8deb1336e5a6b15"
+    },
+    {
+      "id": "resource-faca74afc6eaf64ab97c83db",
+      "title": "Read the queue after cancelling the sender",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/229-read-an-accepted-queue-after-sender-reap.md",
+      "kind": "lesson",
+      "sha256": "396c7527adeccdba52147d1c2f6bf380d3b6fdbc30ba69ada380835822081b4d"
+    },
+    {
+      "id": "resource-2d7caa963bc8c68b1b652d3a",
+      "title": "Read a FAT16 file length",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/230-read-a-fat16-file-length.md",
+      "kind": "lesson",
+      "sha256": "de807ea91ea812daad1cecd80ce59f3e7bed5430f27920b7b3a36eea27ebf566"
+    },
+    {
+      "id": "resource-4157d4b61bca95b2588e43ea",
+      "title": "Compare a cached entry before writing",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/231-compare-a-cached-entry-before-writing.md",
+      "kind": "lesson",
+      "sha256": "83bbea7895572380c772fac8cbeb9b83687b98dc1b7563740f0f0da1c7fb7be8"
+    },
+    {
+      "id": "resource-368e0799487abe68c1ed9385",
+      "title": "Calculate a framebuffer row stride",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/232-calculate-a-framebuffer-row-stride.md",
+      "kind": "lesson",
+      "sha256": "187b274133fd1c8a6313121ee133d70bdbcd6cddd26dfcdc6ee45f71e8562e41"
+    },
+    {
+      "id": "resource-7972724bf8596218b52af18a",
+      "title": "Check a firmware graphics mode",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/233-check-a-firmware-graphics-mode.md",
+      "kind": "lesson",
+      "sha256": "e8fc02e09ea95a127948fd97b1cdbe8444b06c0305deb7e3a9cfc77c57e2521b"
+    },
+    {
+      "id": "resource-a00d4397d7dd6934acded226",
+      "title": "Follow a UDP call through the scheduler",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/234-follow-a-udp-call-through-the-scheduler.md",
+      "kind": "lesson",
+      "sha256": "1a0a0bb2bec2eeb3ae375f92402fe8dd636abb5f19a69b0178d31493c94ba16d"
+    },
+    {
+      "id": "resource-96e1872b3d9a255d0efe85f1",
+      "title": "Retry a UDP receive after a buffer refusal",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/235-retry-a-udp-receive-after-refusal.md",
+      "kind": "lesson",
+      "sha256": "36d9b6b9ae137712927d400b50735af50e7579ce252a07ed423db0d55990bb52"
+    },
+    {
+      "id": "resource-56a20c05f7da71671e7d4dab",
+      "title": "Run an RV64 Framework application",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/236-run-an-rv64-framework-application.md",
+      "kind": "lesson",
+      "sha256": "f17d396ff8b0815a88099f5cb5c87b9ea07498d9dbdbd63bb2fa73180f5e74c9"
+    },
+    {
+      "id": "resource-010ce0f4ac7ca26f707a0fee",
+      "title": "Resume a verified package after reboot",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/237-resume-a-verified-package-after-reboot.md",
+      "kind": "lesson",
+      "sha256": "72d945faa675c486d5e9b13a2801b2618416da2750da754edbef4febcf952639"
+    },
+    {
+      "id": "resource-58a64701c03592c717e5ba14",
+      "title": "Follow a user TCP connection",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/238-follow-a-user-tcp-connection.md",
+      "kind": "lesson",
+      "sha256": "309ba7fb203ee3e96d5732e9356e77a4d5f87fe3ef97eadf0b72b422ca1a0db8"
+    },
+    {
+      "id": "resource-4c751b6cad406d48b1edcffc",
+      "title": "Read an HTTP health reply",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/239-read-an-http-health-reply.md",
+      "kind": "lesson",
+      "sha256": "88a982320f3cb3bd9f32515a390365b1e99c2ad9e82309cf164be8dd19c95f01"
+    },
+    {
+      "id": "resource-f85732c05b65f34b04ed10e1",
+      "title": "Finish one side of a TCP connection",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/240-finish-one-side-of-a-tcp-connection.md",
+      "kind": "lesson",
+      "sha256": "4a54889c70f38ce70feaa10b4474199044903060c79117274a689d8456ddb8c4"
+    },
+    {
+      "id": "resource-de1f3f9e968126c558cb5a61",
+      "title": "Recognise a TCP peer reset",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/241-recognise-a-tcp-peer-reset.md",
+      "kind": "lesson",
+      "sha256": "79cfa566a0a1e806a917f908707beac2bf11cb1869ef00a0dc0d3f9b81fde489"
+    },
+    {
+      "id": "resource-e685343d9d831801a2684797",
+      "title": "Read the last TCP handshake ACK",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/242-read-the-last-tcp-handshake-ack.md",
+      "kind": "lesson",
+      "sha256": "b9fa0cfa48c6254052e861f9c0eedad271ec08b20e116938cee1eda478790624"
+    },
+    {
+      "id": "resource-60478812d8502954610564f7",
+      "title": "Find the first missing TCP byte",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/243-find-the-first-missing-tcp-byte.md",
+      "kind": "lesson",
+      "sha256": "eb92f9efce6ba5b954be7f56d85a07454634b8e4c47ee3981ddc5195761eeaaa"
+    },
+    {
+      "id": "resource-7dabdf1b5923d65363fbfd7f",
+      "title": "Choose a stream for audio playback",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/244-choose-a-stream-for-audio-playback.md",
+      "kind": "lesson",
+      "sha256": "919764cb34f6bd637e2fa1d487d37adf9dcbf05cbe4d962c15b261ee09c4d8e2"
+    },
+    {
+      "id": "resource-df86d5104cf43efa0f92a7c2",
+      "title": "Trace a VirtIO audio underrun",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/245-trace-a-virtio-audio-underrun.md",
+      "kind": "lesson",
+      "sha256": "5af35bae67aded6c54de210bd17e333b11d5085a4a901f8665da447eb8c90b7c"
+    },
+    {
+      "id": "resource-85d58d69af25e842c6527680",
+      "title": "Choose an output for a VirtIO GPU frame",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/246-choose-a-virtio-gpu-output.md",
+      "kind": "lesson",
+      "sha256": "e2beffc09ac0df5cb505bd2b5f2f53514d36da444021780fcfe7b9f0d3a141df"
+    },
+    {
+      "id": "resource-b2a9da13e2ba02c572d4fbc2",
+      "title": "Refresh a VirtIO display",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/247-refresh-an-owned-virtio-scanout.md",
+      "kind": "lesson",
+      "sha256": "4cc97f4fe36aac4d712f1c608112911eb829bcd706c3497b497a48db34c84d00"
+    },
+    {
+      "id": "resource-7ba3a7f7dd92cd9b3b764147",
+      "title": "Verify a recovered FAT16 copy",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/248-verify-a-recovered-fat16-image.md",
+      "kind": "lesson",
+      "sha256": "9e6e94991501e3a2f73c8a3b8fd5533baf5fbf20273fee270909f361961dfc0a"
+    },
+    {
+      "id": "resource-a973b809b1f9565649e4f3da",
+      "title": "Read a tagged CVM shift report",
+      "topic": "umicom-kernel-from-scratch",
+      "path": "content/lessons/06-umicom/umicom-kernel-from-scratch/249-read-a-tagged-cvm-shift-report.md",
+      "kind": "lesson",
+      "sha256": "03c95bfd4d21e6a967ced8b689892a832df578c2f0a708124afa64e278cc03cb"
     }
   ]
 }

@@ -4,6 +4,10 @@
 2. [From computers to C](computer-to-c/index.md). Follow the parts of a computer, binary and processors before trying Assembly and C.
 3. [Your learning sequence](learning-sequence.md). Find tool setup and choose a project when you are ready.
 
+Meet the team in the [Bits2Banking opening video scripts](../videos/scripts/meet-umicom/index.md).
+
+Read the [computer foundations video scripts](../videos/scripts/computer-foundations/index.md) alongside the first two courses.
+
 <!-- The earlier list sent readers to setup before giving them the hardware and number-system route. The new course keeps setup close to the first program.
 1. Start with [Introduction to Computers](../lessons/00-getting-started/index.md). Learn what a computer does and how to save and find a file.
 2. [Set up your editor and terminal](learning-sequence.md#2-read-and-write-a-small-program).

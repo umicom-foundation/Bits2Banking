@@ -57,3 +57,5 @@ The selected test checks the order and address of all three reads. It also simul
 **Recap.** Use the base address and offset to locate each register. Decode the reported capacity from the returned word. Keep identification reads separate from interrupt acknowledgement.
 
 [Previous · Trace the Pi 4 timer interrupt](164-trace-the-pi-4-timer-interrupt.md) · [Course contents](index.md) · [HTML edition](../../../courses/umicom-kernel-from-scratch/lessons/165-identify-the-pi-4-interrupt-controller.html)
+
+[Next · Prepare a Cortex-M3 task frame](166-prepare-a-cortex-m3-task-frame.md)

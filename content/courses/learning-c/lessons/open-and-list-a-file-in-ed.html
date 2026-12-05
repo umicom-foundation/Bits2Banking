@@ -1,0 +1,83 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/open-and-list-a-file-in-ed.html
+
+PURPOSE:
+Open a practice file in ed and inspect a line or range.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open a file and show its lines in ed — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Open a file and show its lines in ed</h1>
+<p>Most editors let you see several lines while you type. A <strong>line editor</strong> works on one line or a range that you name. GNU <code>ed</code> opens the file in a <strong>buffer</strong>, a working copy in memory. You can show the lines you need, change them and decide when to write them to disk. It is handy when you only have a terminal.</p>
+<p>In this optional appendix you will open the notes for your <a href="build-a-command-line-check-report.html">command-line check report</a>, edit a few entries and check the file afterwards. Use a practice copy of the notes.</p>
+<h2>1. Make sure GNU ed is available</h2>
+<p>On Windows with MSYS2, open the <strong>MSYS2 UCRT64</strong> terminal to install <code>ed</code> if it is missing:</p>
+<pre><code class="language-bash">pacman -S --needed ed
+</code></pre>
+<p>Then open PowerShell in your practice folder and check the executable. Adjust the path if you installed MSYS2 in a different location.</p>
+<pre><code class="language-powershell">&amp; &#39;C:\msys64\usr\bin\ed.exe&#39; --version
+</code></pre>
+<p>On Ubuntu, open Bash. If <code>ed --version</code> cannot find the command, install it using the package manager before checking again.</p>
+<pre><code class="language-bash">sudo apt install ed
+ed --version
+</code></pre>
+<p>The version line should name GNU ed. The examples in this appendix use that version of the editor.</p>
+<h2>2. Prepare three lines to inspect</h2>
+<p>In your usual editor, create <code>report-notes.txt</code> in your practice folder. Save this text with LF line endings, including a newline after the last line. If your editor offers an encoding choice, select UTF-8 without a byte order mark.</p>
+<pre><code class="language-text">Umicom check report
+Window: passed
+Database: pending
+</code></pre>
+<h2>3. Open the file and display it</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">&amp; &#39;C:\msys64\usr\bin\ed.exe&#39; -p &#39;ed&gt; &#39; report-notes.txt
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">ed -p &#39;ed&gt; &#39; report-notes.txt
+</code></pre>
+<p>The <code>-p</code> option gives <code>ed</code> a visible prompt. The number printed above <code>ed&gt;</code> is the number of bytes read. Type each command below and press Enter. Leave the editor open for the next lesson.</p>
+<pre><code class="language-text">1,$n
+2p
+3l
+</code></pre>
+<p><code>1,$</code> means from the first line to the last. <code>n</code> prints that range with line numbers. <code>2p</code> displays the second line by itself. The last command uses a lower-case <code>l</code>, for <strong>list</strong>. It shows the third line with a <code>$</code> marking its end. That marker is part of the display. The <code>$</code> in the address <code>1,$</code> means the last line of the buffer.</p>
+<p><img src="../../../assets/illustrations/learning-c/ed-list-report.png" style="max-width:100%;height:auto" alt="Terminal mock-up showing the ed prompt and the results of 1,$n, 2p and 3l"></p>
+<p>If the byte count differs, check for an extra blank line, a byte order mark, or Windows CRLF line endings. If <code>1,$n</code> displays an unexpected first line, check that you opened <code>report-notes.txt</code> in your practice folder.</p>
+<h2>Exercise and explanation</h2>
+<p>Try <code>1p</code>. It prints only the heading. The address <code>1</code> tells the editor which line to print.</p>
+<nav aria-label="Course">
+  <a rel="prev" href="33-review-a-complete-native-consumer.html">Previous · Review and extend a complete native consumer</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="change-and-save-a-file-in-ed.html">Next · Edit and save the report notes</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

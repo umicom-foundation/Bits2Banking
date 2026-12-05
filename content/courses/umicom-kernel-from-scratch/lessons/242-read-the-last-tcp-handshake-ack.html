@@ -1,0 +1,53 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/242-read-the-last-tcp-handshake-ack.html
+
+PURPOSE:
+   Trace the TCP handshake and the first request bytes in the RV64 lab.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read the last TCP handshake ACK | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read the last TCP handshake ACK</h1>
+<p>A TCP sequence number tells the receiver where a byte belongs. Each side needs to know where the other side's stream begins. The exchange that establishes those starting positions is the <strong>handshake</strong>.</p>
+<h2>1. Read the opening exchange</h2>
+<p>Open your Umicom Kernel checkout in a terminal. The RV64 lab uses a test client called the initiator and a server called the responder. Read the lab source from PowerShell.</p>
+<pre><code>Get-Content .\platform\qemu-riscv64\network_tcp6_fixture.c</code></pre>
+<p>In Bash, open the same file.</p>
+<pre><code>cat platform/qemu-riscv64/network_tcp6_fixture.c</code></pre>
+<p>Find <code>initiatorSequence</code> and <code>responderSequence</code>. The lab gives them fixed values so you can follow every step.</p>
+<pre><code>Initiator                                Responder
+SYN      seq 1000  --------------------&gt;
+                  &lt;--------------------  SYN+ACK  seq 2000  ack 1001
+ACK      seq 1001  ack 2001  -----------&gt;</code></pre>
+<p>The SYN uses one sequence position. That is why the initiator's first application byte starts at 1001. An acknowledgment number points to the next sequence position the receiver needs.</p>
+<h2>2. Find the request line on the ACK</h2>
+<p>Look for <code>httpStart</code> and the first <code>Send</code> that uses it. The normal initiator includes that request line with the final ACK. The Kernel first checks the two sequence positions. It then copies the request bytes into the new socket's receive queue so the server can read them.</p>
+<h2>3. Read the expected opening replay</h2>
+<p>In the lab, the initiator waits for a second copy of SYN+ACK before it sends the final ACK. Both replies use the same sequence positions. This is the expected console line.</p>
+<pre><code>virtio-net.http6-opening-replay=checked</code></pre>
+<p>Once that line appears, the initiator can send its request line. The next lesson follows the byte positions after that point.</p>
+<nav aria-label="Lesson links"><a href="241-recognise-a-tcp-peer-reset.html">Previous · Recognise a TCP peer reset</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/242-read-the-last-tcp-handshake-ack.md">Markdown edition</a> · <a href="243-find-the-first-missing-tcp-byte.html">Next · Find the first missing TCP byte</a></nav>
+</article></main>
+</body>
+</html>

@@ -45,4 +45,6 @@ If the command rejects a transcript, check for missing or repeated numbered rows
 3. Read the whole-review counts first. If three tests are required and one passed, two rows still need attention. A skipped row may show `SKIP_RETURN_CODE=77`. Read its capability field to find the environment it needed. A missing-host row means the manifest has a requirement for that host with no matching host entry.
 4. In PowerShell, type `$LASTEXITCODE` immediately after the command. Zero means every listed requirement passed. One means requirements remain open or the manifest listed none. Two means the command could not read or write a usable review.
 
+[Next lesson](check-an-applied-studio-patch.md)
+
 [Previous lesson](read-a-32-bit-debugger-status.md) · [HTML edition](../../../../courses/framework-and-finance/studio-workflows/lessons/read-incomplete-ctest-console-results.html)

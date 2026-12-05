@@ -1,0 +1,164 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/c-characters-and-operators/lessons/count-check-codes-from-a-stream.html
+
+PURPOSE:
+Count a short character stream and distinguish invalid input from normal end of input.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Count check codes from a stream — Bits2Banking</title>
+  <link rel="stylesheet" href="../../learning-c/course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Characters and operators in C</strong>
+</header>
+<main id="main">
+<h1>Count check codes from a stream</h1>
+<p>The <a href="../../learning-c/lessons/read-and-write-one-character.html">previous character exercise</a> reads and displays one code. Now build a small report by reading a whole sequence of codes. Use <code>P</code> for a passed check and <code>F</code> for a failed one. A <strong>stream</strong> supplies values in order, one after another.</p>
+<h2>1. Follow the input through the program</h2>
+<p><code>getchar()</code> reads one character from standard input. Keep the result in an <code>int</code> so it can also hold <code>EOF</code>, the special result for end of input or a read error. The <code>while</code> loop reads again until <code>EOF</code>. Inside the loop, <code>continue</code> skips a newline or carriage return and starts the next read. After the loop, <code>ferror(stdin)</code> tells you whether reading stopped because of an error. Only then does the program display the totals.</p>
+<p><img src="../../../assets/illustrations/learning-c/check-key-flow.png" style="max-width:100%;height:auto" alt="Flowchart for reading input, counting P or F, repeating at line endings and checking EOF"></p>
+<h2>2. Type the complete program</h2>
+<p>Use PowerShell or Bash with the compiler from <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>. Save the file as <code>count_check_codes.c</code> in your practice folder.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/count_check_codes.c
+ *
+ * PURPOSE:
+ *   Count a short character stream and distinguish invalid input from normal end of input.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(void)
+{
+    unsigned passed = 0;
+    unsigned failed = 0;
+    int key;
+
+    while ((key = getchar()) != EOF) {
+        if (key == '\r' || key == '\n') {
+            continue;
+        }
+        if (key != 'P' &amp;&amp; key != 'F') {
+            fputs(&quot;Use only P, F or line endings.\n&quot;, stderr);
+            return EXIT_FAILURE;
+        }
+        if (passed + failed == 1000u) {
+            fputs(&quot;This example accepts at most 1000 check codes.\n&quot;, stderr);
+            return EXIT_FAILURE;
+        }
+        if (key == 'P') {
+            passed++;
+        } else {
+            failed++;
+        }
+    }
+    if (ferror(stdin)) {
+        fputs(&quot;Could not read input.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+    if (passed + failed == 0) {
+        fputs(&quot;No check codes received.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    printf(&quot;Passed: %u\nFailed: %u\n&quot;, passed, failed);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic count_check_codes.c -o count_check_codes.exe
+@(&#39;P&#39;, &#39;F&#39;, &#39;P&#39;) | .\count_check_codes.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic count_check_codes.c -o count_check_codes
+printf &#39;P\nF\nP\n&#39; | ./count_check_codes
+</code></pre>
+<p>The <code>|</code> in the terminal sends the three codes to the program&#39;s input. After the final newline, the pipe closes. The totals should be:</p>
+<pre><code class="language-text">Passed: 2
+Failed: 1
+</code></pre>
+<p>The practice program caps the report at 1,000 codes to keep the two counters small. The loop refuses anything other than uppercase <code>P</code>, uppercase <code>F</code>, or a line ending. It reads character by character, so <code>PF</code> on one line would count as two checks.</p>
+<h2>3. Try the two errors separately</h2>
+<p>Replace <code>F</code> in the first command with <code>X</code>. You should see <code>Use only P, F or line endings.</code> There should be no totals, even though the program read the first <code>P</code>.</p>
+<p>You can also supply empty input without typing a special key. In PowerShell on Windows, use <code>cmd /d /c &quot;.\count_check_codes.exe &lt; NUL&quot;</code> from the same folder. In Bash, use <code>./count_check_codes &lt; /dev/null</code>. Both commands give the program an empty input stream. The result should be <code>No check codes received.</code></p>
+<h2>Exercise and explanation</h2>
+<p>Try one <code>F</code> and no <code>P</code> codes. The program should print <code>Passed: 0</code> and <code>Failed: 1</code>. Reading a valid record for a failed check is still a successful read. The program uses its failure status for invalid or unreadable input.</p>
+<details><summary>Compare the operation in other languages</summary>
+
+<p>Check whether the already-read ASCII byte is uppercase P. The byte value 80 returns 1. The byte value 88 for uppercase X returns 0. The example compares the byte after input.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">return 1 if byte is 80, otherwise return 0
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int sample(int byte)
+{
+    return byte == 80;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int sample(int byteValue) {
+    return byteValue == 80 ? 1 : 0;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    int value = 80;
+    if (value == 80) return 1;
+    return 0;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def sample(byte_value):
+    return int(byte_value == 80)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>Pass the byte in <code>edi</code>. The result is in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl sample
+sample:
+    xorl %eax, %eax
+    cmpl $80, %edi
+    sete %al
+    ret
+</code></pre>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="write-a-report-with-escape-sequences.html">Previous · Write a report using escape sequences</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../../learning-c/glossary.html">Glossary</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="group-checks-and-compare-totals.html">Next · Group signed adjustments to a release report</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

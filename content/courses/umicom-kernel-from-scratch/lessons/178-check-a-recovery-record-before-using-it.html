@@ -1,0 +1,52 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/178-check-a-recovery-record-before-using-it.html
+
+PURPOSE:
+Read the size and checksum fields in a bounded FAT16 recovery record.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a recovery record before using it | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check a recovery record before using it</h1>
+<p>When the Kernel updates a file, each affected sector has an original version and an intended version. The FAT16 host exercise saves both versions in a recovery record. Each version is 512 bytes. The record also stores the sector number and identifies the operation and the source image.</p>
+<h2>1. Read the length field</h2>
+<p>Open <code>tools/fat16-recovery-audit/tests/mutation_record_tests.c</code> in your local Kernel checkout. Find the <code>Golden</code> function. Its <code>golden</code> array holds a small record with one sector entry. The sketch shows the first 16 bytes of the record in hexadecimal.</p>
+<pre><code>Offset  00 01 02 03 04 05 06 07 | 08 09 | 10 11 | 12 13 14 15
+Bytes   55 4d 49 46 31 36 52 00 | 01 00 | 40 00 | 48 04 00 00
+Field   Record name            | Ver.  | Header| Full length</code></pre>
+<p>The record puts the least significant byte first. The length bytes <code>48 04 00 00</code> give <code>0x448</code>, which is 1,096 bytes. Check it by adding 64 bytes for the header, 8 for the sector number, and 512 for each of the two versions.</p>
+<h2>2. Check the bytes before you trust the record</h2>
+<p>The reader compares the recorded length with the amount of data it received. It then checks the CRC, a value calculated from the bytes of the record. In the test, changing a single byte in either sector version should cause <code>UMICOM_FAT16_MUTATION_CHECKSUM</code>. A matching CRC still leaves two questions. Does the record name the expected operation, and does it belong to the image you are holding?</p>
+<pre><code>Check the exact size → check the CRC → check the operation and image evidence</code></pre>
+<h2>3. Run the two fixture cases</h2>
+<p>From your local Kernel checkout, use PowerShell or Bash with a C23 compiler, CMake 3.24 or newer, and Ninja. Run the three commands in order and stop on the first error. The tests handle byte arrays and need no disk image.</p>
+<pre><code>cmake -S tools/fat16-recovery-audit -B build/fat16-recovery-audit -G Ninja
+cmake --build build/fat16-recovery-audit
+ctest --test-dir build/fat16-recovery-audit --output-on-failure --no-tests=error -R &quot;^kernel[.]host[.]fat16_mutation_record[.](golden|checksum)$&quot;</code></pre>
+<p>Look for <code>golden</code> and <code>checksum</code>. The first compares the whole encoded array with an independently prepared example. The second changes a byte and checks that the reader leaves its output untouched when it refuses the record.</p>
+<p><strong>Recap.</strong> A record needs the right length, intact bytes and trusted evidence tying it to an image. In the next lesson, choose which phase of a FAT16 write the record describes.</p>
+<nav aria-label="Lesson links"><a href="177-keep-dma-pages-until-reset.html">Previous · Keep DMA pages until reset</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/178-check-a-recovery-record-before-using-it.md">Markdown edition</a> · <a href="179-recover-the-right-stage-of-a-fat16-write.html">Next · Recover the right stage of a FAT16 write</a></nav>
+</article></main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/241-recognise-a-tcp-peer-reset.html
+
+PURPOSE:
+   Distinguish an orderly end of input from a peer-aborted connection.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recognise a TCP peer reset | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Recognise a TCP peer reset</h1>
+<p>A FIN tells the other side that there are no more bytes to send. A reset, shown as RST in TCP, ends a connection abruptly. A program waiting for a socket read needs to tell the difference before it acts on the reply.</p>
+<h2>1. Read the two outcomes</h2>
+<p>Open the socket's register contract in your Umicom Kernel checkout.</p>
+<pre><code>Get-Content .\include\umicom\kernel\tcp6_socket_abi.h</code></pre>
+<p>Use the same path from Bash.</p>
+<pre><code>cat include/umicom/kernel/tcp6_socket_abi.h</code></pre>
+<p>Find <code>UMICOM_TCP6_EOF</code> and <code>UMICOM_TCP6_PEER_RESET</code>. The Kernel returns the status in <code>a0</code>. On a successful read it returns the byte count in <code>a1</code>. A reset returns zero in <code>a1</code>.</p>
+<pre><code>Read result              What it means
+OK with a byte count     Use the bytes the Kernel copied.
+EOF                      The peer finished and the buffer is empty.
+PEER_RESET               The peer aborted. This call returned no data.</code></pre>
+<h2>2. Decide what to do with partial input</h2>
+<p>Suppose a client sent the first line of a request and then sent a FIN. The server can still send a reply, so the native handler gives it a short <code>400 Bad Request</code> response.</p>
+<p>If the client resets the connection during the same partial request, the Kernel drops the remaining queued bytes. The server stops that exchange. Check the status before looking at the output buffer so that bytes left there by an earlier read do not become part of a new message.</p>
+<h2>3. Follow the result in the Kernel</h2>
+<p>Find <code>UMICOM_TCP6_PEER_RESET</code> in <code>kernel/user_tcp6.c</code>. The status comes from the socket owner and is translated before the task resumes. The socket handler verifies the configured peer and the receive position before it accepts a reset for this fixed-peer lab.</p>
+<nav aria-label="Lesson links"><a href="240-finish-one-side-of-a-tcp-connection.html">Previous · Finish one side of a TCP connection</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/241-recognise-a-tcp-peer-reset.md">Markdown edition</a></nav>
+<p><a href="242-read-the-last-tcp-handshake-ack.html">Next · Read the last TCP handshake ACK</a></p>
+</article></main>
+</body>
+</html>

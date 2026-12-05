@@ -1,0 +1,203 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/sort-and-find-test-durations.html
+
+PURPOSE:
+Sort recorded check durations and find a measurement in the sorted results.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sort and find test durations — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Sort and find test durations</h1>
+<p>Four automated checks took 30, 11, 22 and 16 milliseconds. To look for a
+measurement using binary search, first put the numbers in increasing order.
+This lesson uses two ways to sort the same four values and compares their
+results before searching.</p>
+<p>Read <a href="09-arrays-and-valid-positions.html">arrays and positions</a> first.</p>
+<h2>1. Swap a pair that is out of order</h2>
+<p>Start with the first two numbers. Since 30 is greater than 11, swap
+them. Compare 30 with 22 and swap again. After the last comparison,
+30 is in the final place, so the next pass can stop one position earlier.</p>
+<pre><code class="language-text">Start:              30 11 22 16
+After the first swap: 11 30 22 16
+After one pass:      11 22 16 30
+Final order:         11 16 22 30
+</code></pre>
+<h2>2. Save the program</h2>
+<p>Save as <code>sort_durations.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/sort_durations.c
+ *
+ * PURPOSE:
+ *   Sort recorded check durations and find a measurement in the sorted results.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+static void bubble_sort(unsigned values[], size_t count)
+{
+    for (size_t end = count; end &gt; 1U; --end) {
+        for (size_t right = 1U; right &lt; end; ++right) {
+            if (values[right - 1U] &gt; values[right]) {
+                unsigned temporary = values[right - 1U];
+                values[right - 1U] = values[right];
+                values[right] = temporary;
+            }
+        }
+    }
+}
+
+static int compare_duration(const void *first, const void *second)
+{
+    unsigned left = *(const unsigned *)first;
+    unsigned right = *(const unsigned *)second;
+    return (left &gt; right) - (left &lt; right);
+}
+
+static size_t find_duration(const unsigned values[], size_t count, unsigned wanted)
+{
+    size_t first = 0U;
+    size_t end = count;
+    while (first &lt; end) {
+        size_t middle = first + (end - first) / 2U;
+        if (values[middle] &lt; wanted) {
+            first = middle + 1U;
+        } else if (values[middle] &gt; wanted) {
+            end = middle;
+        } else {
+            return middle;
+        }
+    }
+    return count;
+}
+
+int main(void)
+{
+    unsigned by_hand[] = {30U, 11U, 22U, 16U};
+    unsigned by_library[] = {30U, 11U, 22U, 16U};
+    size_t count = sizeof by_hand / sizeof by_hand[0];
+    bubble_sort(by_hand, count);
+    qsort(by_library, count, sizeof by_library[0], compare_duration);
+
+    printf(&quot;Sorted durations:&quot;);
+    for (size_t index = 0U; index &lt; count; ++index) {
+        if (by_hand[index] != by_library[index]) {
+            fputs(&quot;\nSorting results differ.\n&quot;, stderr);
+            return 1;
+        }
+        printf(&quot; %u&quot;, by_library[index]);
+    }
+    putchar('\n');
+
+    const unsigned wanted = 22U;
+    size_t position = find_duration(by_library, count, wanted);
+    if (position == count) {
+        printf(&quot;%u ms was not found.\n&quot;, wanted);
+    } else {
+        printf(&quot;Found %u ms at index %zu.\n&quot;, wanted, position);
+    }
+    return 0;
+}
+</code></pre>
+<p>The first function is <strong>bubble sort</strong>. It compares neighbours and swaps
+them when the left value is larger. This is easy to trace with a few
+values. Repeating full passes is costly for large arrays.</p>
+<p>The library sort <code>qsort</code> needs the element count, each element&#39;s size
+and a function that compares two items. The comparison returns a
+negative value for smaller, zero for equal and a positive value for
+larger. Comparing both directions avoids subtracting the raw
+measurements, which could give a wrong sign for unsigned values.</p>
+<h2>3. Search the sorted array</h2>
+<p>Binary search keeps a range of possible positions. The start belongs
+to the range, while the end points just beyond it. With four values
+the range starts at <code>[0, 4)</code>. The middle position is 2, where we find 22.
+For a different value, each comparison can discard the half that cannot
+contain it. If the range becomes empty, return the count as the
+not-found result. A repeated value can match at more than one index.</p>
+<h2>4. Build and check</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic sort_durations.c -o sort_durations.exe
+.\sort_durations.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic sort_durations.c -o sort_durations
+./sort_durations
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Sorted durations: 11 16 22 30
+Found 22 ms at index 2.
+</code></pre>
+<h2>Exercise and explanation</h2>
+<p>Search for 16. The first probe is 22, so keep positions before index 2.
+The next probe is 16 at index 1. Now search for 18. The search narrows
+the range until it is empty because 18 sits between two recorded values
+and neither equals it.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">left = 30; right = 11
+if left &gt; right: first = right
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned first = (30U &gt; 11U) ? 11U : 30U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int first = Math.min(30, 11);
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { if (30 &gt; 11) { return 11; } return 30; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">first = min(30, 11)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $30, %eax
+    movl $11, %edx
+    cmpl %edx, %eax
+    cmovg %edx, %eax
+    ret
+</code></pre>
+<p>Result: 11 moves to the first position in the initial comparison. The complete program repeats this decision in the sort.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="keep-status-labels-in-a-table.html">Previous · Keep status labels in a table</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="12-structures-and-complete-results.html">Next · Group related values in a structure</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

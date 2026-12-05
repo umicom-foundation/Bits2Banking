@@ -1,0 +1,173 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/c-characters-and-operators/lessons/group-checks-and-compare-totals.html
+
+PURPOSE:
+Teach signed integer remainder, comparisons and unary and conditional operators.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Group signed adjustments to a release report — Bits2Banking</title>
+  <link rel="stylesheet" href="../../learning-c/course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Characters and operators in C</strong>
+</header>
+<main id="main">
+<h1>Group signed adjustments to a release report</h1>
+<p>Suppose a corrected release report needs to reverse 14 previously recorded checks. Four checks make a full group. Use signed numbers to express the correction, then decide what the report should say about the remaining checks.</p>
+<h2>1. Divide the adjustment into groups</h2>
+<p>Begin with the size of the correction. <code>14 / 4</code> gives 3 full groups. The <strong>remainder</strong> operator is <code>%</code>. <code>14 % 4</code> gives 2, because three full groups account for 12 checks. Use a positive group size. Dividing or taking the remainder by zero has undefined behaviour in C.</p>
+<p><img src="../../../assets/illustrations/learning-c/group-release-checks.png" style="max-width:100%;height:auto" alt="Illustration showing three complete groups of four checks and a group containing the remaining two"></p>
+<p>C integer division truncates toward zero. For the correction, <code>-14 / 4</code> is <code>-3</code> and <code>-14 % 4</code> is <code>-2</code>. Check the arithmetic: <code>-14</code> equals <code>(-3 * 4) + (-2)</code>. The signs record the direction of the change. They do not describe negative-sized batches.</p>
+<h2>2. Compare the values and choose a message</h2>
+<table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Question</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>a &lt; b</code> or <code>a &lt;= b</code></td>
+<td>Is <code>a</code> smaller, or smaller or equal?</td>
+</tr>
+<tr>
+<td><code>a &gt; b</code> or <code>a &gt;= b</code></td>
+<td>Is <code>a</code> larger, or larger or equal?</td>
+</tr>
+<tr>
+<td><code>a == b</code></td>
+<td>Are they equal?</td>
+</tr>
+<tr>
+<td><code>a != b</code></td>
+<td>Are they different?</td>
+</tr>
+</tbody></table>
+<p>These comparisons yield <code>1</code> for true and <code>0</code> for false in C. Use <code>==</code> when you want to compare. A single <code>=</code> assigns a value. The conditional operator <code>condition ? first : second</code> chooses one of two expressions. The program uses it to choose the direction and the partial-group message.</p>
+<p>A <strong>unary</strong> operator acts on one operand. <code>-14</code> applies unary minus to <code>14</code>. <code>+remaining</code> leaves the value unchanged here. <code>!remaining</code> yields <code>1</code> when <code>remaining</code> is zero and <code>0</code> otherwise. <code>++count</code> and <code>--count</code> update a variable by one. When the value is used as part of a larger expression, prefix <code>++count</code> gives the new value while postfix <code>count++</code> gives the old one. Start by putting such updates on their own line.</p>
+<h2>3. Type and run the whole example</h2>
+<p>Use the compiler from <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>. Save <code>group_release_checks.c</code> in your practice folder.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/group_release_checks.c
+ *
+ * PURPOSE:
+ *   Teach signed integer remainder, comparisons and unary and conditional operators.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    const int change = -14;
+    const int group_size = 4;
+    const int full_groups = change / group_size;
+    const int remaining = change % group_size;
+    const char *direction = change &lt; 0 ? &quot;reverse&quot; : &quot;add&quot;;
+    const char *summary = remaining == 0 ? &quot;No partial group&quot; : &quot;Partial group&quot;;
+
+    printf(&quot;Adjustment: %d (%s)\n&quot;, change, direction);
+    printf(&quot;Full-group adjustment: %d\n&quot;, full_groups);
+    printf(&quot;Remaining: %d\n&quot;, remaining);
+    printf(&quot;%s\n&quot;, summary);
+    if (change &lt; 0 &amp;&amp; remaining != 0) {
+        puts(&quot;Review the partial group.&quot;);
+    }
+    return 0;
+}
+</code></pre>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic group_release_checks.c -o group_release_checks.exe
+.\group_release_checks.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic group_release_checks.c -o group_release_checks
+./group_release_checks
+</code></pre>
+<pre><code class="language-text">Adjustment: -14 (reverse)
+Full-group adjustment: -3
+Remaining: -2
+Partial group
+Review the partial group.
+</code></pre>
+<h2>Exercise and explanation</h2>
+<p>Change <code>change</code> from <code>-14</code> to <code>-12</code>, save, compile and run again. The full-group adjustment remains <code>-3</code>, but its remainder becomes zero. The program chooses <code>No partial group</code> and skips <code>Review the partial group.</code> <code>change &lt; 0</code> is true, but <code>remaining != 0</code> is false. The <code>&amp;&amp;</code> requires both to be true. Then try <code>14</code> to see the direction switch from <code>reverse</code> to <code>add</code>.</p>
+<p><a href="../../learning-java/lessons/group-release-checks-in-java.html">Work through the same grouping in Java</a>.</p>
+<details><summary>Compare the operation in other languages</summary>
+
+<p>With 14 checks and 4 per group, the remainder is 2. All examples assume a nonnegative count and a positive group size.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">return the remainder when checks is divided by group_size
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int sample(int checks, int group_size)
+{
+    return checks % group_size;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int sample(int checks, int groupSize) {
+    return checks % groupSize;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    int checks = 14;
+    int group_size = 4;
+    return checks % group_size;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def sample(checks, group_size):
+    return checks % group_size
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>Pass the two inputs in <code>edi</code> and <code>esi</code>. The signed division leaves the remainder in <code>edx</code>. The result is in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl sample
+sample:
+    movl %edi, %eax
+    cltd
+    idivl %esi
+    movl %edx, %eax
+    ret
+</code></pre>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="count-check-codes-from-a-stream.html">Previous · Count check codes from a stream</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../../learning-c/glossary.html">Glossary</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="read-and-update-release-flags.html">Next · Pack and read fields in a report byte</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

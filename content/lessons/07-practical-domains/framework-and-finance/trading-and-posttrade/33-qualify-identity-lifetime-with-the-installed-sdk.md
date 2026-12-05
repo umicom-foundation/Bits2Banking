@@ -76,3 +76,5 @@ A build succeeded but CTest could not find an executable. Is that a passing beha
 [Open the laboratory guide](https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/framework/order-lifecycle/README.md). Offline, use labs/framework/order-lifecycle/README.md and identity_lifetime.c. Compilation, installed SDK linking and execution remain separate qualification steps.
 
 [Course contents](../../../../courses/framework-and-finance/trading-and-posttrade/index.html) · [HTML edition](../../../../courses/framework-and-finance/trading-and-posttrade/lessons/33-qualify-identity-lifetime-with-the-installed-sdk.html)
+
+[Next: Open Help and Learn in Trader](34-open-help-and-learn-in-trader.md)

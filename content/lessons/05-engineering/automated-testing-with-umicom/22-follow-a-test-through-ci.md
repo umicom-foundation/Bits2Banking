@@ -73,3 +73,5 @@ Check receipts  Failed
 **Check your understanding.** If the build failed before CTest ran, what do you know about the receipt rule? The run gives you no result for that rule. Fix the build, then run the check and read the new report.
 
 [Previous lesson · Run a unit test on your computer](21-run-a-unit-test-on-your-computer.md) · [Course contents](index.md) · [Continue · Write the expected result](01-write-the-expected-result.md) · [HTML edition](../../../courses/automated-testing-with-umicom/lessons/22-follow-a-test-through-ci.html)
+
+[Try the next practice · Decide when to reuse a build output](23-decide-when-to-reuse-a-build-output.md)

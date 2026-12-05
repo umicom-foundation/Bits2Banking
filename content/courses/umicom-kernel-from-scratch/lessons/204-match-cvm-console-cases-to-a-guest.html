@@ -1,0 +1,55 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/204-match-cvm-console-cases-to-a-guest.html
+
+PURPOSE:
+Choose the host console fixture that matches the optional CVM features in a normal guest.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Match CVM console cases to a guest | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Match CVM console cases to a guest</h1>
+<p>When you start the normal Kernel image, the console can run a built-in CVM program. A number after the program name chooses a check. Some checks are present only when the image includes a particular feature. We will compare two builds that handle the same command differently.</p>
+<h2>1. Look up the check</h2>
+<p>Open <code>programs/cvm/main.c</code> in the Kernel checkout. Find the line with <code>CheckHostArtifact</code>. It is inside a conditional section. The build includes that section when a hosted Umicom C compiler supplies the bytecode. The compiled bytecode is called a hosted artifact here.</p>
+<pre><code>Command on either guest           run /bin/umicom-cvm.elf 73
+
+Guest built without hosted code   state=exited exit=49156
+Guest built with hosted code      state=exited exit=49225</code></pre>
+<p>The two exit values are deliberate. The first says that the guest refused the unavailable selector. The second says the guest checked the hosted bytecode.</p>
+<h2>2. Select the matching fixture</h2>
+<p>In the Windows PowerShell configure command in <code>docs/CVM_CONSOLE_EVIDENCE.md</code>, keep the normal system image path and enable the CVM tests. For a guest built with hosted bytecode and signed input, add these options.</p>
+<pre><code>-DUMICOM_CONSOLE_CVM_TESTS=ON
+-DUMICOM_CONSOLE_CVM_HOST_ARTIFACT_TESTS=ON
+-DUMICOM_CONSOLE_CVM_INT_INPUT_TESTS=ON</code></pre>
+<p>Each line is one CMake argument. Add the native options only if the guest has the matching linked object. Create a fresh host build directory when comparing different images so an old option does not carry over.</p>
+<h2>3. Read the console test result</h2>
+<p>Use the exact image and the host fixture you configured in the guide. In PowerShell, run the fixture from the Kernel checkout.</p>
+<pre><code>cmake --build build/host-cvm-session --target umicom-console-cvm-session-tests
+ctest --test-dir build/host-cvm-session --verbose --no-tests=error -R &quot;^kernel[.]console_session[.]cvm-program$&quot;</code></pre>
+<p>Expect the guest to return to its prompt after every command. After the final power-off, expect <code>UMICOM_KERNEL_SERIAL_SESSION_PASS</code>. If selector 73 returns 49156 when the fixture expects 49225, start by comparing the guest build options with the host test options.</p>
+<p><strong>Recap.</strong> Match the host fixture to the features compiled into the normal guest, then check the full console session.</p>
+<nav aria-label="Lesson links"><a href="203-find-the-first-unset-cvm-case-bit.html">Previous · Find the first unset CVM case bit</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/204-match-cvm-console-cases-to-a-guest.md">Markdown edition</a> · <a href="205-check-which-firmware-ran-the-cvm-cases.html">Next · Check which firmware ran the CVM cases</a></nav>
+</article></main>
+</body>
+</html>

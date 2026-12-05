@@ -1,0 +1,60 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/framework-and-finance/treasury-operations/lessons/practise-a-dated-cash-forecast.html
+
+PURPOSE:
+Practise a dated cash forecast.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practise a dated cash forecast | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"> Bits2Banking
+</a></div></header>
+<main id="main" class="simple-page"><article>
+<h1>Practise a dated cash forecast</h1>
+<p>A cash forecast uses expected receipts and payments to estimate future balances. A buffer is the balance you plan to keep available. This worked example shows why a plan can close above its buffer and still fall short earlier.</p>
+<h2>Set the practice dates</h2>
+<ol>
+<li>In TMS, select <strong>Cash planning</strong>. Start with a fresh plan. For the guide beside it, choose <strong>Help and Learn</strong>, then <strong>Practise a dated cash forecast</strong>.</li>
+<li>Enter <strong>December practice</strong> as the title, <strong>GBP</strong> as the currency, <strong>2</strong> decimal places, opening amount <strong>650.00</strong> and minimum buffer <strong>400.00</strong>.</li>
+<li>Set <strong>Start</strong> to <time datetime="2026-12-07">2026-12-07</time> and <strong>End</strong> to <time datetime="2026-12-09">2026-12-09</time>. Select <strong>Apply settings</strong>.</li>
+</ol>
+<h2>Add two entries</h2>
+<table>
+<thead><tr><th scope="col">Entry ID</th><th scope="col">Entry label</th><th scope="col">Entry date</th><th scope="col">Entry amount</th><th scope="col">Inflow?</th></tr></thead>
+<tbody>
+<tr><td><code>practice-payment</code></td><td>Supplier payment</td><td>2026-12-07</td><td>475.00</td><td>No</td></tr>
+<tr><td><code>practice-receipt</code></td><td>Customer receipt</td><td>2026-12-08</td><td>350.00</td><td>Yes</td></tr>
+</tbody></table>
+<p>Enter one row at a time. Check <strong>Include entry</strong> for both rows and select <strong>Add entry</strong> after each row. Enter positive amounts. The <strong>Inflow</strong> box determines whether an amount adds to or subtracts from cash.</p>
+<h2>Read the projection</h2>
+<table>
+<thead><tr><th scope="col">Date</th><th scope="col">Calculation</th><th scope="col">Closing cash</th><th scope="col">Above or below the buffer</th></tr></thead>
+<tbody>
+<tr><td>7 December</td><td>650.00 − 475.00</td><td>GBP 175.00</td><td>GBP 225.00 below</td></tr>
+<tr><td>8 December</td><td>175.00 + 350.00</td><td>GBP 525.00</td><td>GBP 125.00 above</td></tr>
+<tr><td>9 December</td><td>No change</td><td>GBP 525.00</td><td>GBP 125.00 above</td></tr>
+</tbody></table>
+<p>Look for <samp>First buffer shortfall: 2026-12-07</samp>. On paper, use the same dates and add or subtract each entry in order. If a row does not affect the projection, check its date and <strong>Include entry</strong>. To correct an existing entry, select it and use <strong>Update selected</strong>.</p>
+<nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="open-help-and-learn-in-tms.html">Previous lesson</a> · <a href="read-payment-and-settlement-evidence.html">Next lesson</a> · <a href="../../../../lessons/07-practical-domains/framework-studies/treasury-operations/practise-a-dated-cash-forecast.md">Markdown manuscript</a></p></nav>
+</article></main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body></html>

@@ -1,0 +1,194 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/link-to-a-static-c-library.html
+
+PURPOSE:
+Link a caller against an archive containing the report function.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Link to a static C library — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Link to a static C library</h1>
+<p>A <strong>static library</strong> groups compiled objects in an archive. The linker
+can use those objects when creating a program. Put the report function
+into a library, then build the caller from its own source.</p>
+<h2>1. Prepare the caller, declaration and implementation</h2>
+<p>Save these three files in a practice folder. You can reuse the files from
+the Make and CMake lessons.</p>
+<p><strong>main.c</strong></p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/main.c
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+#include &quot;report.h&quot;
+
+int main(void)
+{
+    unsigned pending;
+    if (!report_remaining(8U, 5U, &amp;pending)) {
+        fputs(&quot;The report counts do not fit.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    printf(&quot;Pending checks: %u\n&quot;, pending);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p><strong>report.h</strong></p>
+<pre><code class="language-c">/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/report.h
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#ifndef LEARNING_C_REPORT_H
+#define LEARNING_C_REPORT_H
+
+/* Publish the count only when the completed count fits the plan. */
+int report_remaining(unsigned planned, unsigned complete, unsigned *out);
+
+#endif
+</code></pre>
+<p><strong>report.c</strong></p>
+<pre><code class="language-c">/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/report.c
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stddef.h&gt;
+
+#include &quot;report.h&quot;
+
+int report_remaining(unsigned planned, unsigned complete, unsigned *out)
+{
+    if (out == NULL || complete &gt; planned) {
+        return 0;
+    }
+
+    *out = planned - complete;
+    return 1;
+}
+</code></pre>
+<h2>2. Create the archive and link the program</h2>
+<p>In PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic -c report.c -o report_static.o
+ar rcs libcheckreport.a report_static.o
+ar t libcheckreport.a
+gcc -std=c23 -Wall -Wextra -Wpedantic main.c ./libcheckreport.a -o check_report_static.exe
+.\check_report_static.exe
+</code></pre>
+<p>In Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic -c report.c -o report_static.o
+ar rcs libcheckreport.a report_static.o
+ar t libcheckreport.a
+gcc-14 -std=c23 -Wall -Wextra -Wpedantic main.c ./libcheckreport.a -o check_report_static
+./check_report_static
+</code></pre>
+<p><code>-c</code> makes an object without linking an executable. <code>ar rcs</code> adds or
+replaces that object, creates the archive if needed, and writes a
+symbol index. <code>ar t</code> lists the archive members. The final GCC command
+compiles <code>main.c</code> and links it to the archive. Put the archive after
+the code that needs it.</p>
+<p>Expected output from <code>ar t</code> and the executable (mock-up):</p>
+<pre><code class="language-text">report_static.o
+Pending checks: 3
+</code></pre>
+<p>The linked program does not reopen your <code>libcheckreport.a</code> archive at
+launch. Other runtime dependencies, such as the platform&#39;s C library,
+can still be shared.</p>
+<h2>Exercise and explanation</h2>
+<p>Why do we still include <code>report.h</code>? The compiler needs the declaration
+when it reads <code>main.c</code>. The linker uses the archive afterward to find
+the implementation. If the linker cannot find <code>report_remaining</code>,
+check that the archive includes the right object and appears in
+the link command.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">pending = 8 - 5
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned pending = 8U - 5U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int pending = 8 - 5;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 8 - 5; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">pending = 8 - 5
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $8, %eax
+    subl $5, %eax
+    ret
+</code></pre>
+<p>Result: 3. The complete project supplies the C implementation through a static archive.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="configure-a-c-project-with-cmake.html">Previous · Configure a C project with CMake</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="load-a-shared-c-library.html">Next · Load a shared C library</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

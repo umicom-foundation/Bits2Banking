@@ -51,6 +51,7 @@ ctest --test-dir build/host-pi4-gic-id --output-on-failure --no-tests=error -R &
 <p>The selected test checks the order and address of all three reads. It also simulates a failure at each read. The caller should receive no partial result after a failed read. If the test fails, read CTest's first reported assertion and compare the expected address with the table above. The Kernel's <strong>docs/RASPBERRY_PI_4_GIC_IDENTITY_IMAGE.md</strong> then shows how to inspect real register values with a debugger on a lab board.</p>
 <p><strong>Recap.</strong> Use the base address and offset to locate each register. Decode the reported capacity from the returned word. Keep identification reads separate from interrupt acknowledgement.</p>
 <nav aria-label="Lesson links"><a href="164-trace-the-pi-4-timer-interrupt.html">Previous · Trace the Pi 4 timer interrupt</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/165-identify-the-pi-4-interrupt-controller.md">Markdown edition</a></nav>
+<p><a href="166-prepare-a-cortex-m3-task-frame.html">Next · Prepare a Cortex-M3 task frame</a></p>
 </article></main>
 </body>
 </html>

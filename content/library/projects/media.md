@@ -20,6 +20,11 @@ MIT for original learning material.
 
 A media edit places pieces of sound or picture on a timeline. A source clip and the interval used in an edit are separate things.
 
+## Use the desktop guides
+
+- [Open Help and Learn in Media Studio](../../lessons/media/open-help-and-learn-in-media.md)
+- [Read a timeline cut in Media Studio](../../lessons/media/read-a-media-timeline-cut.md)
+
 ## Trim a timeline on paper
 
 1. Mark a source from second 0 to second 10.

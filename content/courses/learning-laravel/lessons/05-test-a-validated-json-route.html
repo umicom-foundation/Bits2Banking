@@ -1,0 +1,139 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-laravel/lessons/05-test-a-validated-json-route.html
+
+PURPOSE:
+Teach test a validated json route through a worked example.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test a validated JSON route — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Test a validated JSON route</h1>
+<p>Keep the files from <a href="04-check-query-values-and-return-json.html">Check query values and return JSON</a>. You will check the new route from a test without starting the practice server. This is a <strong>feature test</strong>. It checks how Laravel&#39;s route, request validation and controller work together.</p>
+<h2>1. Decide what should pass and what should be refused</h2>
+<table>
+<thead>
+<tr>
+<th>Request values</th>
+<th>Expected response</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>checks=14</code>, <code>groupSize=4</code></td>
+<td>HTTP <code>200</code> and totals <code>3</code> and <code>2</code>.</td>
+</tr>
+<tr>
+<td><code>checks=0</code>, <code>groupSize=4</code></td>
+<td>HTTP <code>200</code> and two zero totals.</td>
+</tr>
+<tr>
+<td><code>checks=14</code>, <code>groupSize=0</code></td>
+<td>HTTP <code>422</code> with an error for <code>groupSize</code>.</td>
+</tr>
+<tr>
+<td><code>checks=14</code>, no group size</td>
+<td>HTTP <code>422</code> with an error for <code>groupSize</code>.</td>
+</tr>
+<tr>
+<td><code>checks=many</code>, <code>groupSize=4</code></td>
+<td>HTTP <code>422</code> with an error for <code>checks</code>.</td>
+</tr>
+<tr>
+<td><code>checks=1001</code>, <code>groupSize=4</code></td>
+<td>HTTP <code>422</code> with an error for <code>checks</code>.</td>
+</tr>
+</tbody></table>
+<h2>2. Add the complete test</h2>
+<p>In the practice project, save <code>tests/Feature/ReleaseGroupingTest.php</code>. <code>getJson</code> asks for a JSON reply. <code>assertExactJson</code> checks both fields in the successful response. For a rejected request the test checks the <code>422</code> status and the name of the field with the error. It leaves the exact error wording free to change.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/laravel-release-groups/tests/Feature/ReleaseGroupingTest.php
+ *
+ * PURPOSE:
+ * Test JSON results and Laravel validation for six request cases.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+namespace Tests\Feature;
+
+use Tests\TestCase;
+
+final class ReleaseGroupingTest extends TestCase
+{
+    private const PATH = '/practice/release-check-groups';
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        config()-&gt;set('session.driver', 'array');
+    }
+
+    public function test_it_returns_both_totals(): void
+    {
+        $this-&gt;getJson(self::PATH . '?checks=14&amp;groupSize=4')
+            -&gt;assertOk()-&gt;assertExactJson(['fullGroups' =&gt; 3, 'remaining' =&gt; 2]);
+    }
+
+    public function test_zero_checks_is_a_valid_count(): void
+    {
+        $this-&gt;getJson(self::PATH . '?checks=0&amp;groupSize=4')
+            -&gt;assertOk()-&gt;assertExactJson(['fullGroups' =&gt; 0, 'remaining' =&gt; 0]);
+    }
+
+    public function test_group_size_cannot_be_zero(): void
+    {
+        $this-&gt;getJson(self::PATH . '?checks=14&amp;groupSize=0')
+            -&gt;assertUnprocessable()-&gt;assertJsonValidationErrors(['groupSize']);
+    }
+
+    public function test_group_size_must_be_supplied(): void
+    {
+        $this-&gt;getJson(self::PATH . '?checks=14')
+            -&gt;assertUnprocessable()-&gt;assertJsonValidationErrors(['groupSize']);
+    }
+
+    public function test_check_count_must_be_an_integer(): void
+    {
+        $this-&gt;getJson(self::PATH . '?checks=many&amp;groupSize=4')
+            -&gt;assertUnprocessable()-&gt;assertJsonValidationErrors(['checks']);
+    }
+
+    public function test_check_count_must_fit_the_range(): void
+    {
+        $this-&gt;getJson(self::PATH . '?checks=1001&amp;groupSize=4')
+            -&gt;assertUnprocessable()-&gt;assertJsonValidationErrors(['checks']);
+    }
+}
+</code></pre>
+<h2>3. Run just the new test class</h2>
+<p>Open PowerShell or Bash in the folder containing <code>artisan</code>. If you followed the WSL setup, run these commands in its Bash session. Checks should be run from the same project in which you saved the route.</p>
+<pre><code class="language-text">php -l tests/Feature/ReleaseGroupingTest.php
+php artisan test --filter=ReleaseGroupingTest
+</code></pre>
+<p>Look for six passing tests. The test uses Laravel&#39;s in-process request support, so it does not need an open port. It keeps session data in memory. If you see zero tests, check the filename, the <code>Tests\Feature</code> namespace, and the filter value.</p>
+<p><img src="../../../assets/illustrations/release-grouping/laravel-group-tests.png" style="max-width:100%;height:auto" alt="Terminal mock-up showing six passing Laravel tests and the deliberate expected-remainder failure"></p>
+<h2>Exercise and explanation</h2>
+<p>Change the first expected remainder to <code>1</code>. Run the same test command and locate the failed comparison. The response should still have <code>remaining</code> equal to <code>2</code>. Restore the test and run it again. The separate browser or curl check from the previous lesson is still useful when you want to confirm the project actually starts and listens on the chosen local port.</p>
+<nav aria-label="Course"><a rel="prev" href="04-check-query-values-and-return-json.html">Previous · Check query values and return JSON</a> · <a href="../index.html">Course contents</a></nav>
+<p><a rel="next" href="06-save-release-checks-in-sqlite.html">Next · Save release checks in SQLite</a></p>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

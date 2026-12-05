@@ -64,4 +64,8 @@ A module-not-found diagnostic usually means the compiler cannot locate progress.
 [Course contents](index.md) · [Next lesson](04-distinguish-a-slice-from-independent-storage.md)
 
 
-[Previous lesson: Describe a contract and run D unit tests](02-contracts-and-unit-tests.md)
+[Previous · Group release checks with D](group-release-checks-with-d.md)
+
+[Go directly to describe a contract and run d unit tests](02-contracts-and-unit-tests.md).
+
+<!-- Earlier route retained. The grouping exercise now sits between the same chapters. [Previous lesson: Describe a contract and run D unit tests](02-contracts-and-unit-tests.md) -->

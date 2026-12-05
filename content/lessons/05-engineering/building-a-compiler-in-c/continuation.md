@@ -45,3 +45,7 @@ The original lesson links to the main course index and to lessons 72 and 79 stil
 Each loaded pack uses one of the 32 shelf places. The combined set exceeds the desktop full-text search budget of 256 documents. For body search, unload the other pack and search one set at a time. Removing a pack from the shelf leaves its files in place.
 
 On a phone or tablet, use the course’s browser presentation. Native offline reading on mobile has not been qualified.
+
+## Rectangular initializer lab
+
+[Initialize a table one cell at a time](129-initialize-a-table-one-cell-at-a-time.md)

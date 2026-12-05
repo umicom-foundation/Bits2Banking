@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/221-check-a-durable-rename-before-publication.html
+
+PURPOSE:
+Compare durable FAT16 media with the mounted namespace after refusal.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a durable rename before publication | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check a durable rename before publication</h1>
+<p>A disk can contain a clean rename even when the mounted provider cannot confirm it changed the file it originally inspected. Use the hosted FAT16 rename exercise to see why the disk and the mount keep separate records.</p>
+<h2>1. Read the source entry</h2>
+<p>Open <code>tests/disk_writable_filesystem/mounted_rename_cases.inc</code> in the Kernel checkout. The provider has cached <code>/FRAG.BIN</code> at 1,300 bytes. After the provider reads the source, the simulated disk reports an otherwise valid entry with a length of 1,299 bytes.</p>
+<pre><code>Mounted source snapshot    /FRAG.BIN    1300 bytes
+Source seen by the planner /FRAG.BIN    1299 bytes
+Rule                       The mounted provider must confirm both entries before publishing.</code></pre>
+<p>The change keeps the file within the same three clusters. The lower layer can carry out the rename of the shorter file on disk. The mounted provider refuses because the completed operation disagrees with its original snapshot.</p>
+<h2>2. Compare both results</h2>
+<p>The lifecycle checks the disk and accepts one clean operation. The mounted provider keeps its previous directory epoch. A directory epoch changes when a mounted directory view changes.</p>
+<pre><code>Lifecycle     One committed operation, clean disk contains /SAVED.BIN.
+Mounted view Zero acknowledged operations, cached /FRAG.BIN unchanged.
+Mount status  corrupt-state</code></pre>
+<p>After such a refusal, stop using that mount for media operations. Preserve the disk copy and inspect it with a fresh read-only mount. The cached name describes what the refused mount last accepted.</p>
+<h2>3. Run the hosted case</h2>
+<p>Use the writable mount build from the Kernel checkout. If the build is new, configure and build the test target before running CTest. These commands work in PowerShell or Bash.</p>
+<pre><code>cmake -S tests/disk_writable_filesystem -B build/fat16-mounted-rename-host -G Ninja
+cmake --build build/fat16-mounted-rename-host --target umicom-disk-writable-filesystem-tests
+ctest --test-dir build/fat16-mounted-rename-host --output-on-failure --no-tests=error -R &quot;^disk-writable-filesystem[.]rename[.]result-disagrees$&quot;</code></pre>
+<p>Expect one selected test. It checks the entire simulated durable image as well as the two operation counts. For the normal guest workflow, use <code>docs/FAT16_MOUNTED_RENAME.md</code> and a disposable disk copy.</p>
+<p><strong>Recap.</strong> A clean disk operation and acceptance by a mounted view are two separate checks. Read both before deciding what to do next.</p>
+<nav aria-label="Lesson links"><a href="220-check-the-pi4-timer-arrival.html">Previous · Check the Pi 4 timer arrival</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/221-check-a-durable-rename-before-publication.md">Markdown edition</a></nav>
+<p><a href="222-separate-ipc-owner-and-result-storage.html">Next · Separate IPC owner and result storage</a></p>
+</article></main>
+</body>
+</html>

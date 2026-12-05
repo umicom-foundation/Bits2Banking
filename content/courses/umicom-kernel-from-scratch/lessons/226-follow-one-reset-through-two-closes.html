@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/226-follow-one-reset-through-two-closes.html
+
+PURPOSE:
+Trace a delayed VirtIO reset from published read cancellation to frame release.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Follow one reset through two closes | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Follow one reset through two closes</h1>
+<p>A cancellation tells the disk driver to stop waiting for a read. If the driver has already sent the request to the device, the device can still write to the two memory pages it was given. In this exercise you will follow one reset until the device gives those pages back.</p>
+<h2>1. Find the request and the reply</h2>
+<p>Open <code>kernel/virtio_block.c</code>. Find <code>UmicomBlockReset</code> and <code>UmicomBlockWaitZero</code>. The Status register is a place where the driver and device exchange a small value. Writing zero requests a reset. Reading zero confirms that the device has finished it.</p>
+<pre><code>Driver writes zero to Status     Request a reset.
+Driver reads a nonzero value     Keep the original handle and both pages.
+Driver reads zero                Record acknowledgement before releasing pages.</code></pre>
+<p>Find where <code>resetPending</code> changes. The driver sets it before writing and clears it only after the read returns zero.</p>
+<h2>2. Count the waits</h2>
+<p>In <code>tests/virtio_block/read_cancellation_cases.inc</code>, find <code>CheckResetContinuesAcrossClose</code>. The model takes 80 Status reads to finish. Each call gets a 32-tick wait, with one tick per unsuccessful Status read.</p>
+<pre><code>Call                    Reads still needed    Result
+Cancel published read         48              Reset pending
+Close the same handle         16              Reset pending
+Close the same handle          0              Both pages can be released</code></pre>
+<p>Find the assertion for <code>model.writes</code>. The two closes read the original request's status. They make no new Status writes. The case also checks the caller's output buffer before and after cleanup.</p>
+<h2>3. Check one result</h2>
+<p>From a Kernel checkout with the hosted block tests already built, run this one case.</p>
+<pre><code>ctest --test-dir build/host-virtio-block --output-on-failure --no-tests=error -R &quot;^block[.]cancel-reset-continuation$&quot;</code></pre>
+<p>Expect one test. If it fails at the assertion for <code>model.writes</code>, compare the write count after cancellation with the write count after the first close. A larger count means cleanup made an extra device write.</p>
+<p><strong>Recap.</strong> Give each wait a time limit. Keep waiting on the original reset until the device acknowledges it.</p>
+<nav aria-label="Lesson links"><a href="225-check-zero-checksums-in-ipv6.html">Previous · Check zero checksums in IPv6</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/226-follow-one-reset-through-two-closes.md">Markdown edition</a> · <a href="227-close-a-block-handle-before-dma-starts.html">Next · Close a block handle before DMA starts</a></nav>
+</article></main>
+</body>
+</html>

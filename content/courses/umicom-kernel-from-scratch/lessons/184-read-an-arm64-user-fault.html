@@ -1,0 +1,58 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/184-read-an-arm64-user-fault.html
+
+PURPOSE:
+Read the Arm64 syndrome and distinguish the instruction from its faulting address.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read an Arm64 user fault | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Read an Arm64 user fault</h1>
+<p>A user program can ask the processor to read from an unmapped address. The processor stops the instruction and transfers control to the Kernel. It leaves a record of what happened in several registers.</p>
+<h2>1. Find the instruction and the access</h2>
+<p>This example comes from the hosted Arm64 test. EL0 is where the user program ran. EL1 is where the Kernel handles the fault.</p>
+<pre><code>SPSR_EL1  0x000003c0  Saved state describes an EL0 program.
+ESR_EL1   0x92000007  The recorded cause is a read translation fault.
+ELR_EL1   0x40200020  This instruction issued the read.
+FAR_EL1   0x40201003  The read used this virtual address.</code></pre>
+<p>The read address can differ from the instruction address. For example, one machine instruction may load a byte from a buffer in a different page.</p>
+<h2>2. Read the cause in pieces</h2>
+<p>In the example, the six top bits of the 32-bit syndrome give the exception class. The low bits describe the cause inside that class.</p>
+<pre><code>ESR_EL1 = 0x92000007
+bits 31–26  0x24  Data abort from a lower exception level
+bit 25      1     The instruction is 32 bits wide
+bit 6       0     Read access
+bits 5–0    0x07  Translation fault at table level 3</code></pre>
+<p>The Kernel uses only the cause and addresses it has checked. A translation fault means a required mapping was missing. A permission fault means a mapping existed but did not allow that access.</p>
+<h2>3. Compare three hosted cases</h2>
+<p>From your local Kernel checkout, run each line in PowerShell or Bash with CMake, Ninja and a C23 compiler available.</p>
+<pre><code>cmake -S tests/aarch64_virt_entry -B build/host-arm64-user-fault -G Ninja
+cmake --build build/host-arm64-user-fault --target umicom-aarch64-virt-user-fault-tests
+ctest --test-dir build/host-arm64-user-fault --output-on-failure --no-tests=error -R &quot;^kernel[.]aarch64_virt_user_fault[.](read-translation|write-permission|invalid-far)$&quot;</code></pre>
+<p>Open <code>tests/aarch64_virt_entry/test_virt_user_fault.c</code> and find those cases. In <code>invalid-far</code>, the syndrome marks the fault address as invalid. The test checks that the refusal leaves the result untouched.</p>
+<p><strong>Recap.</strong> Use the saved state to identify the privilege level. Read the syndrome for the cause. Keep the address of the instruction separate from the address it tried to use.</p>
+<nav aria-label="Lesson links"><a href="183-check-the-pi4-boot-record-and-its-pages.html">Previous · Check the Pi 4 boot record and its pages</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/184-read-an-arm64-user-fault.md">Markdown edition</a> · <a href="185-resume-the-arm64-program-that-did-not-fault.html">Next · Resume the Arm64 program that did not fault</a></nav>
+</article></main>
+</body>
+</html>

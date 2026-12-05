@@ -1,0 +1,211 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/add-a-gtk4-help-menu.html
+
+PURPOSE:
+Arrange a GTK4 report and add a window-scoped Help action with a modal dialog.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lay out a window and add a Help menu — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Lay out a window and add a Help menu</h1>
+<p>A person opening a report for the first time may need to know what
+the count means. Keep the count visible and put the explanation in
+a <strong>Help</strong> menu. In this exercise the menu opens a small dialog.</p>
+<h2>1. Plan what the user will see</h2>
+<p>The count is on the left of a horizontal box. The <strong>Help</strong> button is
+on the right. Selecting <strong>About this report</strong> opens the dialog below.</p>
+<p><img src="../../../assets/illustrations/learning-c/gtk4-report-help-dialog.png" style="max-width:100%;height:auto" alt="Window mock-up showing the Help menu entry and the About Check report dialog with a Close button"></p>
+<h2>2. Save the example</h2>
+<p>Create <code>report_help.c</code> in your practice folder.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_help.c
+ *
+ * PURPOSE:
+ *   Arrange a GTK4 report and add a window-scoped Help action with a modal dialog.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;gtk/gtk.h&gt;
+
+static void close_about(GtkButton *button, gpointer data)
+{
+    (void)button;
+    gtk_window_destroy(GTK_WINDOW(data));
+}
+
+static void show_about(GSimpleAction *action, GVariant *parameter, gpointer data)
+{
+    (void)action;
+    (void)parameter;
+
+    GtkWidget *dialog = gtk_window_new();
+    gtk_window_set_title(GTK_WINDOW(dialog), &quot;About Check report&quot;);
+    gtk_window_set_default_size(GTK_WINDOW(dialog), 420, 150);
+    gtk_window_set_transient_for(GTK_WINDOW(dialog), GTK_WINDOW(data));
+    gtk_window_set_modal(GTK_WINDOW(dialog), TRUE);
+    gtk_window_set_destroy_with_parent(GTK_WINDOW(dialog), TRUE);
+
+    GtkWidget *box = gtk_box_new(GTK_ORIENTATION_VERTICAL, 12);
+    gtk_widget_set_margin_top(box, 18);
+    gtk_widget_set_margin_bottom(box, 18);
+    gtk_widget_set_margin_start(box, 18);
+    gtk_widget_set_margin_end(box, 18);
+    GtkWidget *message = gtk_label_new(&quot;This practice report starts with three pending checks.&quot;);
+    gtk_label_set_wrap(GTK_LABEL(message), TRUE);
+    gtk_label_set_xalign(GTK_LABEL(message), 0.0F);
+
+    GtkWidget *close = gtk_button_new_with_label(&quot;Close&quot;);
+    gtk_widget_set_halign(close, GTK_ALIGN_START);
+    g_signal_connect_object(close, &quot;clicked&quot;, G_CALLBACK(close_about), dialog, 0);
+    gtk_box_append(GTK_BOX(box), message);
+    gtk_box_append(GTK_BOX(box), close);
+    gtk_window_set_child(GTK_WINDOW(dialog), box);
+    gtk_window_present(GTK_WINDOW(dialog));
+}
+
+static void open_report(GtkApplication *application, gpointer data)
+{
+    (void)data;
+
+    GtkWidget *window = gtk_application_window_new(application);
+    gtk_window_set_title(GTK_WINDOW(window), &quot;Check report&quot;);
+    gtk_window_set_default_size(GTK_WINDOW(window), 400, 130);
+
+    GSimpleAction *about = g_simple_action_new(&quot;about&quot;, NULL);
+    g_signal_connect_object(about, &quot;activate&quot;, G_CALLBACK(show_about), window, 0);
+    g_action_map_add_action(G_ACTION_MAP(window), G_ACTION(about));
+    g_object_unref(about);
+
+    GtkWidget *row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 12);
+    gtk_widget_set_margin_start(row, 18);
+    gtk_widget_set_margin_end(row, 18);
+    gtk_widget_set_valign(row, GTK_ALIGN_CENTER);
+
+    GtkWidget *status = gtk_label_new(&quot;Pending checks: 3&quot;);
+    gtk_label_set_xalign(GTK_LABEL(status), 0.0F);
+    gtk_widget_set_hexpand(status, TRUE);
+    GtkWidget *help = gtk_menu_button_new();
+    gtk_menu_button_set_label(GTK_MENU_BUTTON(help), &quot;Help&quot;);
+    GMenu *menu = g_menu_new();
+    g_menu_append(menu, &quot;About this report&quot;, &quot;win.about&quot;);
+    gtk_menu_button_set_menu_model(GTK_MENU_BUTTON(help), G_MENU_MODEL(menu));
+    g_object_unref(menu);
+
+    gtk_box_append(GTK_BOX(row), status);
+    gtk_box_append(GTK_BOX(row), help);
+    gtk_window_set_child(GTK_WINDOW(window), row);
+    gtk_window_present(GTK_WINDOW(window));
+}
+
+int main(int argc, char *argv[])
+{
+    GtkApplication *application = gtk_application_new(
+        &quot;org.umicom.Bits2Banking.CheckReportHelp&quot;, G_APPLICATION_DEFAULT_FLAGS);
+    g_signal_connect(application, &quot;activate&quot;, G_CALLBACK(open_report), NULL);
+
+    int result = g_application_run(G_APPLICATION(application), argc, argv);
+    g_object_unref(application);
+    return result;
+}
+</code></pre>
+<p>Start reading in <code>open_report</code>. The horizontal box holds both controls.
+The status label takes the extra width, leaving Help at the other end.
+<code>GMenu</code> describes the item the user sees and the action it calls.</p>
+<p>The item runs <code>win.about</code>. The <code>win.</code> prefix means the action belongs
+to this window. GTK calls <code>show_about</code> when the item is selected.
+The dialog is <strong>modal</strong>, which means you deal with it before continuing
+in its parent window. The Close button destroys the dialog and leaves
+the report window open.</p>
+<h2>3. Build and check both windows</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">$libraryFlags = (pkg-config --cflags --libs gtk4) -split &#39;\s+&#39;
+gcc -std=c23 -Wall -Wextra -Wpedantic report_help.c -o report_help.exe @libraryFlags
+.\report_help.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic report_help.c $(pkg-config --cflags --libs gtk4) -o report_help
+./report_help
+</code></pre>
+<ol>
+<li>Check that <strong>Help</strong> is next to the count.</li>
+<li>Open <strong>Help</strong> and select <strong>About this report</strong>.</li>
+<li>Read the message and click <strong>Close</strong>.</li>
+<li>Check that the main window still displays three pending checks.</li>
+</ol>
+<p>If the menu opens but the item does nothing, look for the action name.
+The menu refers to <code>win.about</code>, and the action it expects on the window
+is named <code>about</code>.</p>
+<h2>Exercise and explanation</h2>
+<p>Change the sentence inside <code>show_about</code> and rebuild. The dialog shows the
+new sentence, while the count on the main window stays the same. The help
+text and the count are separate widgets with separate purposes.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">when the user chooses Help, show the report explanation
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">g_menu_append(menu, &quot;About this report&quot;, &quot;win.about&quot;);
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">String help = &quot;About this report&quot;;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">print(&quot;About this report&quot;)
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">help_label = &#39;About this report&#39;
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $1, %eax
+    ret
+</code></pre>
+<p>Result: The complete C example opens the report dialog. The short examples identify the same menu item or selection.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="complete-a-check-with-a-gtk4-button.html">Previous · Change a report when a button is clicked</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="read-a-check-count-with-sqlite.html">Next · Read a check count from SQLite in C</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

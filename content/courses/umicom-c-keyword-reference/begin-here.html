@@ -17,6 +17,7 @@ MIT for original learning material.
 <title>Return your first number in Umicom C | Bits2Banking</title><link rel="stylesheet" href="../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../assets/branding/umicom-icon.svg"><link rel="alternate icon" href="../../assets/branding/umicom.ico"></head>
 <body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="142" height="35"></a><nav class="site-nav" aria-label="Course navigation"><a href="../index.html">Courses</a><a href="../subject-directory.html">Browse by subject</a></nav></div></header>
 <main id="main" class="simple-page"><article><h1>Return your first number in Umicom C</h1>
+<!-- Full compiler and linker references moved to the course outline. Start this short exercise in the setup lesson’s terminal.
 <section data-language-foundation="umicom-c">
 <h2>Before the first exercise</h2>
 <p>Umicom C is a language developed in the Umicom project. The course uses the Umicom C toolchain to check and run the supported source examples.</p>
@@ -33,12 +34,35 @@ MIT for original learning material.
 <li><a href="../../lessons/03-native-code/umicom-c-keyword-reference/foundations/09-link-an-aarch64-starter-object.md">Link an AArch64 starter object</a></li>
 </ol>
 </section>
+-->
+<p>First <a href="lessons/set-up-your-workspace.html">set up Umicom C and open your workspace</a>. Keep the editor and its PowerShell terminal open.</p>
 
+<!-- The same addition is now demonstrated after setup, with a worked result and the saved compiler path.
 <p>A program can give an answer back to the tool that runs it. Imagine a course reader that has recorded two exercises. You finish one more. What number should it return?</p><h2>Write four short lines</h2><ol><li>Open a plain-text editor. Make a new file named <code>count.uc</code>. The ending <code>.uc</code> tells you this is Umicom C source code.</li><li>Type the program below. Save the file.</li></ol><pre><code>int main(void)
 {
     return 2 + 1;
 }</code></pre><p><code>main</code> is where this program begins. The two braces enclose its instructions. <code>return</code> hands back the answer to the addition. The semicolon ends that instruction.</p><h2>Check the answer</h2><ol><li>On paper, write the answer you expect.</li><li>If you have the Umicom C command installed, open a terminal in the folder where you saved the file. A terminal is a window where you type commands. Run each line below.</li></ol><pre><code>umicom-c check count.uc
 umicom-c run count.uc</code></pre><p>The first command checks whether the tool understands the file. The second evaluates it. Find the result <strong>3</strong>. The program returns a number and contains no instruction to print a sentence.</p><h2>Make one change</h2><p>Change <code>2</code> to <code>4</code>, save, and run the second command again. Expect <strong>5</strong>. If you still get 3, check that the saved file is the one named in the command. If the command cannot be found, you can still trace the addition on paper.</p>
-<section id="try-the-tools"><h2>Read the first error message</h2><p>Save a separate practice copy named missing-end.uc. In that copy only, remove the semicolon after the addition. Run this command and look for the reported location.</p><pre style="overflow-x:auto;max-width:100%"><code>umicom-c check missing-end.uc</code></pre><p>The check reports an error. Put the semicolon back, save the copy, and run the same command again. The check should now accept the file. Keeping the working version lets you compare the two lines.</p></section>
+
+-->
+<p>A program can calculate the time a job takes. In this exercise loading a file takes 2 minutes and checking it takes 1 more. You will enter the calculation and see the total in the terminal.</p>
+<h2>1. Save the calculation</h2><p>In your editor, select <strong>File → New Text File</strong>. Save it in the open project folder as <code>count.uc</code>. The <code>.uc</code> ending tells Umicom C which source profile to use. Type these lines and save the file.</p>
+<pre><code>int main(void)
+{
+    return 2 + 1;
+}</code></pre>
+<p><code>main</code> is where execution begins. The braces surround its instructions. The + sign adds the numbers. Here 2 minutes for loading and 1 minute for checking give 3 minutes in total. The word <code>return</code> gives the result back to the tool. The semicolon ends the instruction.</p>
+<h2>2. Check and run the file</h2><p>Use the terminal from setup. The first command checks your saved file. The second runs it.</p>
+<pre><code>&amp; $uc check count.uc
+&amp; $uc run count.uc</code></pre>
+<p>Look for <code>Result: 3</code>. If PowerShell cannot find the compiler, reopen the <a href="lessons/set-up-your-workspace.html">setup instructions</a> and set its path in this terminal.</p>
+<h2>3. Change the loading time</h2><p>Change <code>2</code> to <code>4</code> in the file and save. Run the second command again. You should see <code>Result: 5</code>. If you still see 3, check the file name and save your edit.</p>
+<section id="try-the-tools"><h2>Read the first error message</h2><p>Save a separate practice copy named missing-end.uc. In that copy only, remove the semicolon after the addition. Run this command and look for the reported location.</p><pre style="overflow-x:auto;max-width:100%"><!-- Use the same compiler as in the previous step.
+<code>umicom-c check missing-end.uc</code>
+-->
+<code>&amp; $uc check missing-end.uc</code></pre><p>The check reports an error. Put the semicolon back, save the copy, and run the same command again. The check should now accept the file. Keeping the working version lets you compare the two lines.</p></section>
+<!-- Keep readers in their selected language; the Framework project remains available separately.
 <nav aria-label="Continue learning"><p><a href="index.html">Full course outline</a> · <a href="lessons/01-enter-return-and-name-integers.html">Read the full lesson about whole numbers</a></p><p><a rel="next" href="../umicom-development/begin-here.html">Next · Use one counting rule in Umicom Framework</a></p></nav>
+-->
+<nav aria-label="Continue learning"><p><a rel="next" href="lessons/add-two-journey-times.html">Next in Umicom C · Give two durations names and add them</a> · <a href="lessons/01-enter-return-and-name-integers.html">Whole numbers and return</a> · <a href="index.html">Course contents</a></p><p>Another project: <a href="../umicom-development/begin-here.html">Use a counting rule in Umicom Framework</a>.</p></nav>
 </article></main></body></html>

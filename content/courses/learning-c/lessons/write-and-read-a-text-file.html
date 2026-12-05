@@ -1,0 +1,196 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/write-and-read-a-text-file.html
+
+PURPOSE:
+Create a local verification note and distinguish successful reading from a stream error.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Write and read a text file — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Write and read a text file</h1>
+<p>Save a two-line test note and read it back. You will give the program
+a new filename on the command line. Choose a practice folder where
+you can create your own files.</p>
+<h2>1. Choose the stream mode</h2>
+<p>A <code>FILE *</code> refers to a <strong>stream</strong>. C uses that stream to read or write
+the open file. The mode tells <code>fopen</code> what access you want.</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>&quot;r&quot;</code></td>
+<td>Read a file that already exists.</td>
+</tr>
+<tr>
+<td><code>&quot;w&quot;</code></td>
+<td>Start an empty text file. Opening an existing file in this mode discards its contents.</td>
+</tr>
+<tr>
+<td><code>&quot;wx&quot;</code></td>
+<td>Create a new text file and refuse an existing name.</td>
+</tr>
+<tr>
+<td><code>&quot;a&quot;</code></td>
+<td>Add output at the end of a file, creating it if needed.</td>
+</tr>
+<tr>
+<td><code>&quot;rb&quot;</code></td>
+<td>Read bytes in binary mode.</td>
+</tr>
+</tbody></table>
+<p>Use <code>&quot;wx&quot;</code> for the practice note so a second run with the same name
+leaves the earlier file in place.</p>
+<h2>2. Save the whole program</h2>
+<p>Save as <code>write_report.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/write_report.c
+ *
+ * PURPOSE:
+ *   Create a local verification note and distinguish successful reading from a stream error.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(int argc, char *argv[])
+{
+    if (argc != 2 || argv[1][0] == '\0') {
+        fputs(&quot;Provide one new file name, such as check-note.txt.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    FILE *output = fopen(argv[1], &quot;wx&quot;);
+    if (output == NULL) {
+        perror(&quot;Could not create the report&quot;);
+        return EXIT_FAILURE;
+    }
+
+    int written = fputs(&quot;Status: ready\nChecks: 3\n&quot;, output) != EOF;
+    if (fclose(output) != 0 || !written) {
+        fputs(&quot;Could not finish writing the report.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    FILE *input = fopen(argv[1], &quot;r&quot;);
+    if (input == NULL) {
+        perror(&quot;Could not reopen the report&quot;);
+        return EXIT_FAILURE;
+    }
+
+    char line[64];
+    int displayed = 1;
+    while (fgets(line, sizeof line, input) != NULL) {
+        if (fputs(line, stdout) == EOF) {
+            displayed = 0;
+            break;
+        }
+    }
+    int read_ok = !ferror(input);
+    if (fclose(input) != 0 || !read_ok || !displayed || fflush(stdout) == EOF) {
+        fputs(&quot;Could not finish displaying the report.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p><code>argc</code> is the number of argument strings. <code>argv[0]</code> names the program
+in ordinary invocations. <code>argv[1]</code> is the filename supplied after it.
+The check at the beginning requires that filename before the code
+uses it.</p>
+<p><code>fputs</code> writes text. Check both the write and <code>fclose</code> because a
+buffered write can fail when the stream closes. Then open the note for
+reading. <code>fgets</code> reads up to the buffer limit or a newline. Here both
+lines fit. The loop prints each chunk it receives. When <code>fgets</code>
+returns <code>NULL</code>, <code>ferror</code> tells you whether it stopped because reading
+failed.</p>
+<h2>3. Build, run, and look at the file</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic write_report.c -o write_report.exe
+.\write_report.exe check-note.txt
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic write_report.c -o write_report
+./write_report check-note.txt
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Status: ready
+Checks: 3
+</code></pre>
+<p>Open <code>check-note.txt</code> in the editor. It should contain the same two
+lines. If the program says it cannot create the file, check that
+you are in your practice folder and choose a name that does not
+already exist.</p>
+<h2>Exercise and explanation</h2>
+<p>Run the program without a filename. It gives usage guidance before
+opening a file. Run it with <code>check-note.txt</code> a second time. The
+original note remains because the exclusive create refuses that name.
+To practise again, provide another new filename.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">report the known count for the fixed input: 3
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">puts(&quot;Checks: 3&quot;);
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">System.out.println(&quot;Checks: 3&quot;);
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { print(3); return 0; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">print(&#39;Checks: 3&#39;)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $3, %eax
+    ret
+</code></pre>
+<p>Result: 3. The complete C program additionally writes, checks and reopens the note.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="grow-a-table-with-realloc.html">Previous · Grow a table with realloc</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="read-formatted-fields-from-a-file.html">Next · Read formatted fields from a file</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

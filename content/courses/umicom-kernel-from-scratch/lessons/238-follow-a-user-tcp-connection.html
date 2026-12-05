@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/238-follow-a-user-tcp-connection.html
+
+PURPOSE:
+   Trace a granted user socket from listen through close.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Follow a user TCP connection | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Follow a user TCP connection</h1>
+<p>A web server needs a way to receive bytes from another computer. In this RV64 lab, the Kernel gives one program a TCP socket. A socket is an endpoint the program can use to send and receive bytes. The Kernel manages the connection and the network device.</p>
+<p>Open the Umicom Kernel checkout in a terminal. To view the server source in PowerShell, run this command.</p>
+<pre><code>Get-Content .\programs\http6_server\main.c</code></pre>
+<p>In Bash, use this command.</p>
+<pre><code>cat programs/http6_server/main.c</code></pre>
+<h2>1. Find the listener</h2>
+<p>Find <code>UMICOM_TCP6_LISTEN</code>. The program calls it before reading any request. The Kernel already knows which peer and port this program may use. In the lab, the responder listens on port <code>8040</code>.</p>
+<p>Next, find <code>UMICOM_TCP6_ACCEPT</code>. A listener is where the program waits for a connection. Accept gives it a separate handle for the connected peer.</p>
+<pre><code>Client                  Kernel socket               HTTP task
+   |                          |                  LISTEN
+   |                          |                  ACCEPT waits
+   |------ TCP handshake ---&gt; |                  ACCEPT returns
+   |------ request bytes ---&gt; | ----------------&gt; READ
+   |&lt;----- reply bytes ------ | &lt;---------------- WRITE</code></pre>
+<h2>2. Follow one wait</h2>
+<p>When the connection has no bytes ready, the Kernel can pause the reading task. The program continues from the same call when bytes arrive. Find <code>UMICOM_TCP6_MAX_COPY</code> in the read loop. Each call can copy up to 64 bytes. If a request is longer, the caller saves the bytes it has and reads again.</p>
+<p>The server finishes by calling <code>UMICOM_TCP6_SHUTDOWN</code> and then <code>UMICOM_TCP6_CLOSE</code>. In this lab, shutdown waits for the two peers to finish sending. Close releases the program's handle.</p>
+<h2>Check your understanding</h2>
+<p>Which handle goes to <code>READ</code>? Use the handle returned by <code>ACCEPT</code>. The listener handle is for waiting for a connection.</p>
+<nav aria-label="Lesson links"><a href="237-resume-a-verified-package-after-reboot.html">Previous · Resume a verified package after reboot</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/238-follow-a-user-tcp-connection.md">Markdown edition</a> · <a href="239-read-an-http-health-reply.html">Next · Read an HTTP health reply</a></nav>
+</article></main>
+</body>
+</html>

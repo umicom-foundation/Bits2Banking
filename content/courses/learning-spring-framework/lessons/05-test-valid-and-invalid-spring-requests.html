@@ -1,0 +1,186 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-spring-framework/lessons/05-test-valid-and-invalid-spring-requests.html
+
+PURPOSE:
+Teach test valid and invalid spring requests through a worked example.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test valid and invalid Spring requests — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Test valid and invalid Spring requests</h1>
+<p>Keep the Maven project from <a href="04-validate-a-release-check-request.html">Validate a release-check request</a>. This time you will use tests to check the arithmetic and the way Spring handles a request. You can stop the practice server before starting these tests.</p>
+<h2>1. Identify the checks you need</h2>
+<p>The service should give <code>3</code> full groups and a remainder of <code>2</code> for <code>14</code> and <code>4</code>. The controller should return those two fields in a <code>200</code> response. A unit test checks the service without Spring. The other tests use <strong>MockMvc</strong>, which sends a test request through Spring MVC in the same process without opening a port.</p>
+<table>
+<thead>
+<tr>
+<th>Test input</th>
+<th>Expected result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>checks=14</code>, <code>groupSize=4</code></td>
+<td>HTTP <code>200</code>, with <code>fullGroups</code> equal to <code>3</code> and <code>remaining</code> equal to <code>2</code>.</td>
+</tr>
+<tr>
+<td><code>checks=14</code>, <code>groupSize=0</code></td>
+<td>HTTP <code>400</code>. A group size cannot be zero.</td>
+</tr>
+<tr>
+<td><code>checks=1001</code>, <code>groupSize=4</code></td>
+<td>HTTP <code>400</code>. The count exceeds the example&#39;s limit.</td>
+</tr>
+<tr>
+<td><code>checks=many</code>, <code>groupSize=4</code></td>
+<td>HTTP <code>400</code>. Spring cannot convert the text to an integer.</td>
+</tr>
+<tr>
+<td><code>checks=14</code>, no group size</td>
+<td>HTTP <code>400</code>. The required parameter is missing.</td>
+</tr>
+</tbody></table>
+<h2>2. Add the service tests</h2>
+<p>In the project from the previous lesson, create <code>src/test/java/org/umicom/learning/releasegroups</code>. Save the following as <code>ReleaseGroupingServiceTest.java</code> inside it. <code>assertEquals</code> compares the expected values with the result. <code>assertThrows</code> checks that the service rejects the request in the way the caller expects.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/spring-release-groups/src/test/java/org/umicom/learning/releasegroups/ReleaseGroupingServiceTest.java
+ *
+ * PURPOSE:
+ * Test the grouping arithmetic and rejected input ranges directly.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+package org.umicom.learning.releasegroups;
+
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+
+class ReleaseGroupingServiceTest {
+    private final ReleaseGroupingService grouping = new ReleaseGroupingService();
+
+    @Test
+    void returnsFullGroupsAndRemainder() {
+        assertEquals(new ReleaseGroupingService.GroupTotals(3, 2), grouping.group(14, 4));
+    }
+
+    @Test
+    void acceptsAnEmptyReport() {
+        assertEquals(new ReleaseGroupingService.GroupTotals(0, 0), grouping.group(0, 4));
+    }
+
+    @Test
+    void rejectsCountsOutsideTheAllowedRange() {
+        assertThrows(IllegalArgumentException.class, () -&gt; grouping.group(-1, 4));
+        assertThrows(IllegalArgumentException.class, () -&gt; grouping.group(1001, 4));
+    }
+
+    @Test
+    void rejectsInvalidGroupSizesBeforeDividing() {
+        assertThrows(IllegalArgumentException.class, () -&gt; grouping.group(14, 0));
+        assertThrows(IllegalArgumentException.class, () -&gt; grouping.group(14, 1001));
+    }
+}
+</code></pre>
+<h2>3. Add the request tests</h2>
+<p>Save <code>ReleaseGroupingWebTest.java</code> next to the other test. <code>@SpringBootTest</code> loads the application configuration in a mock web environment. <code>@AutoConfigureMockMvc</code> provides its test client. The test uses <code>param</code> to supply query values and checks the response status. In the successful case it also checks the content type and the named JSON fields.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/spring-release-groups/src/test/java/org/umicom/learning/releasegroups/ReleaseGroupingWebTest.java
+ *
+ * PURPOSE:
+ * Check Spring request mapping, the JSON response and invalid query values.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+package org.umicom.learning.releasegroups;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
+import org.springframework.http.MediaType;
+import org.springframework.test.web.servlet.MockMvc;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.MOCK)
+@AutoConfigureMockMvc
+class ReleaseGroupingWebTest {
+    private static final String ROUTE = &quot;/release-check-groups&quot;;
+
+    @Autowired
+    private MockMvc mvc;
+
+    @Test
+    void returnsGroupNumbersAsJson() throws Exception {
+        mvc.perform(get(ROUTE).param(&quot;checks&quot;, &quot;14&quot;).param(&quot;groupSize&quot;, &quot;4&quot;))
+            .andExpect(status().isOk())
+            .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_JSON))
+            .andExpect(jsonPath(&quot;$.fullGroups&quot;).value(3))
+            .andExpect(jsonPath(&quot;$.remaining&quot;).value(2));
+    }
+
+    @Test
+    void rejectsZeroGroupSize() throws Exception {
+        mvc.perform(get(ROUTE).param(&quot;checks&quot;, &quot;14&quot;).param(&quot;groupSize&quot;, &quot;0&quot;))
+            .andExpect(status().isBadRequest());
+    }
+
+    @Test
+    void rejectsAnOutOfRangeCount() throws Exception {
+        mvc.perform(get(ROUTE).param(&quot;checks&quot;, &quot;1001&quot;).param(&quot;groupSize&quot;, &quot;4&quot;))
+            .andExpect(status().isBadRequest());
+    }
+
+    @Test
+    void rejectsTextInsteadOfAnInteger() throws Exception {
+        mvc.perform(get(ROUTE).param(&quot;checks&quot;, &quot;many&quot;).param(&quot;groupSize&quot;, &quot;4&quot;))
+            .andExpect(status().isBadRequest());
+    }
+
+    @Test
+    void rejectsAMissingGroupSize() throws Exception {
+        mvc.perform(get(ROUTE).param(&quot;checks&quot;, &quot;14&quot;))
+            .andExpect(status().isBadRequest());
+    }
+}
+</code></pre>
+<h2>4. Run one group of tests, then run them together</h2>
+<p>From the folder containing <code>pom.xml</code>, check <code>mvn -v</code>, then run these commands one at a time in PowerShell or Bash. Maven uses the classes whose names follow <code>-Dtest</code>.</p>
+<pre><code class="language-text">mvn &#39;-Dtest=ReleaseGroupingServiceTest&#39; test
+mvn &#39;-Dtest=ReleaseGroupingWebTest&#39; test
+mvn test
+</code></pre>
+<p>Look for four service tests, five request tests, and a final total of nine tests with no failures or errors. Maven should report <code>BUILD SUCCESS</code>. If it reports no tests, check that both files are under <code>src/test/java</code> and that both names end in <code>Test.java</code>.</p>
+<p><img src="../../../assets/illustrations/release-checks/spring-group-test-results.png" style="max-width:100%;height:auto" alt="Terminal mock-up showing four service tests, five request tests and nine passing tests"></p>
+<h2>Exercise and explanation</h2>
+<p>Change the first request test to expect <code>remaining</code> equal to <code>1</code>. Run only the request tests. The test should fail because the service still returns <code>2</code>. Restore the expectation to <code>2</code> and rerun. The MockMvc test checks the Spring mapping and response. Keep the actual local request from the preceding lesson as a separate check that the application starts and listens on the expected address and port.</p>
+<nav aria-label="Course"><a rel="prev" href="04-validate-a-release-check-request.html">Previous · Validate a release-check request</a> · <a href="../index.html">Course contents</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

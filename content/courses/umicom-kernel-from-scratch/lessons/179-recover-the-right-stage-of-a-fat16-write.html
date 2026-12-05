@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/179-recover-the-right-stage-of-a-fat16-write.html
+
+PURPOSE:
+Explain why FAT16 Stage and Finish need separate recovery records.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recover the right stage of a FAT16 write | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Recover the right stage of a FAT16 write</h1>
+<p>The example updates two sectors belonging to <code>FRAG.BIN</code>. First, Stage clears the clean flags in both FAT copies and changes the file bytes. Finish then restores the clean flags. A restart can leave the image at any point along that sequence.</p>
+<h2>1. Compare the three images</h2>
+<p>Use the sketch to predict which sectors must be recorded for each phase. The file data is the same at the end of Stage and Finish.</p>
+<pre><code>Image          Primary FAT  Mirror FAT  FRAG.BIN data
+Original       Clean        Clean       Original bytes
+After Stage    Dirty        Dirty       Updated bytes
+After Finish   Clean        Clean       Updated bytes</code></pre>
+<p>A record made from the original and finished images has entries for the two file sectors. Both endpoints have the same FAT flags, so those flag sectors are absent. Applying that record to the dirty Stage image leaves both flags dirty, even when all its file bytes already match.</p>
+<h2>2. Use a record for each phase</h2>
+<p>The fixture makes one record for Stage and one for Finish. To roll forward, copy the desired phase's intended sector data into a separate image. To roll back, copy its original sector data. For example, rolling back just Finish gives you the dirty image that existed after Stage.</p>
+<pre><code>Stage record   Original image  → Dirty Stage image
+Finish record  Dirty Stage image → Clean Finish image</code></pre>
+<p>The hosted example checks every recorded sector before it copies the image. A sector may match one complete version or a prefix of one version followed by the other. Unknown bytes stop the operation. The original image stays available so you can compare it with the result.</p>
+<h2>3. Try the interruption points</h2>
+<p>From the local Kernel checkout, reuse the host build from the previous lesson and run this command in PowerShell or Bash.</p>
+<pre><code>ctest --test-dir build/fat16-recovery-audit --output-on-failure --no-tests=error -R &quot;^kernel[.]host[.]fat16_mutation_replay[.]guest-fixture-restarts$&quot;</code></pre>
+<p>The case compares the full 8 MiB fixture in both directions at 44 simulated interruption points. Open <code>tools/fat16-recovery-audit/tests/mutation_guest_restarts.inc</code> and find <code>stageOrder</code> and <code>finishOrder</code>. Stage records four sectors. Finish records two. Find where the test tries to apply the combined data-only record and checks that the independent verifier still refuses it as a finished image.</p>
+<p><strong>Recap.</strong> Record what changes within each phase, including changes that will be undone later. The example makes disposable copies in memory. Choosing the phase after a real outage requires trusted evidence of what reached storage.</p>
+<nav aria-label="Lesson links"><a href="178-check-a-recovery-record-before-using-it.html">Previous · Check a recovery record before using it</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/179-recover-the-right-stage-of-a-fat16-write.md">Markdown edition</a></nav>
+<p><a href="180-follow-a-frame-through-a-virtio-receive-queue.html">Next · Follow a frame through a VirtIO receive queue</a></p>
+</article></main>
+</body>
+</html>

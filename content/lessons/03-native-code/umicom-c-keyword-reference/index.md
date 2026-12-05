@@ -24,6 +24,7 @@ MIT for original learning material. Linked references retain their own terms.
 
 # Umicom C checked integer keywords and syntax
 
+<!-- The initial outline mixed setup with native linking. The same destinations now follow the first program under compiler tools.
 ## Before the first exercise
 
 Umicom C is a language developed in the Umicom project. The course uses the Umicom C toolchain to check and run the supported source examples.
@@ -39,6 +40,8 @@ Umicom C is a language developed in the Umicom project. The course uses the Umic
 7. [Link a Windows starter object](foundations/07-link-a-windows-starter-object.md)
 8. [Link a RISC-V starter object](foundations/08-link-a-risc-v-starter-object.md)
 9. [Link an AArch64 starter object](foundations/09-link-an-aarch64-starter-object.md)
+-->
+New to Umicom C? Start with the three lessons below. They use the same folder and program.
 
 
 ## Begin with one small project
@@ -49,12 +52,24 @@ Prepare the tools for Umicom C, then use the same journey to learn two things in
 2. [Add two journey times](add-two-journey-times.md)
 3. [Choose a journey limit](choose-a-journey-limit.md)
 
+For a shorter exercise after setup, [return your first number in Umicom C](../../00-getting-started/first-projects/umicom-c-keyword-reference.md).
 
-[Learning pathways](../../../start/connected-learning.md)
+
+[Learning pathways](../../../start/connected-learning.md)<!-- This transition now explains the order of the lessons.
+
 
 Read every dedicated word used by the current checked integer entry and its counted statements. Trace complete original programs before compiling them with Umicom C.
 
+
+-->
+
+
+After the first three lessons, use the language lessons below to name a number, choose between two values and repeat a calculation.
+
+<!-- The workspace lesson now supplies the editor and compiler used in the commands.
 Start with paper. For the optional practical run, use an Umicom C build that implements the counted-loop and input-profile commands. Type umicom-c --help before copying any example.
+-->
+To run the examples on Windows, follow Set up your workspace to install the editor and Umicom C. Keep the PowerShell terminal open after the compiler prints its help.
 
 ## Lessons in order
 
@@ -65,6 +80,22 @@ Start with paper. For the optional practical run, use an Umicom C build that imp
 - [Guard calculations with AND and OR](05-guard-calculations-with-and-or.md)
 - [Choose an action and classify source](06-choose-an-action-and-classify-source.md)
 - [Compare negative division and remainder](07-compare-negative-division.md)
+
+## Compiler tools and native programs
+
+Umicom C is a language developed in the Umicom project. The course uses the Umicom C toolchain to check and run the supported source examples.
+
+[Read the introduction to Umicom C](../../../start/language-introductions/umicom-c.md)
+
+1. [Set up the Umicom C tools](foundations/01-set-up-the-umicom-c-tools.md)
+2. [How the text and integer profiles work](foundations/02-understand-the-umicom-c-profiles.md)
+3. [Print your first line in Umicom C](foundations/03-print-your-first-line.md)
+4. [Check room for a boot image payload](foundations/04-check-a-boot-image-payload.md)
+5. [Link a native Umicom C text object](foundations/05-link-a-native-text-object.md)
+6. [Compare the native text output bytes](foundations/06-compare-native-text-output.md)
+7. [Link a Windows starter object](foundations/07-link-a-windows-starter-object.md)
+8. [Link a RISC-V starter object](foundations/08-link-a-risc-v-starter-object.md)
+9. [Link an AArch64 starter object](foundations/09-link-an-aarch64-starter-object.md)
 
 ## Continue in another course
 

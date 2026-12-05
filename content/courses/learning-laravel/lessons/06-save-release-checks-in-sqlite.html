@@ -1,0 +1,238 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-laravel/lessons/06-save-release-checks-in-sqlite.html
+
+PURPOSE:
+Show how to save a release-check calculation in SQLite.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Save release checks in SQLite — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Save release checks in SQLite</h1>
+<p>In <a href="05-test-a-validated-json-route.html">the previous lesson</a>, the grouping route calculated a result and sent it back. Once the request ended, there was no record to look up. Here you will save the same calculation in SQLite. SQLite keeps the data in a file on your computer.</p>
+<h2>1. Choose what to save</h2>
+<p>For 17 checks in groups of 5, the result is 3 full groups with 2 checks left. Keep the two inputs and the two totals. The database gives each row an ID so you can find that run again.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Why it is there</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td>Identifies one saved run.</td>
+</tr>
+<tr>
+<td><code>checks</code></td>
+<td>Keeps the total number of checks entered.</td>
+</tr>
+<tr>
+<td><code>group_size</code></td>
+<td>Keeps the number of checks per full group.</td>
+</tr>
+<tr>
+<td><code>full_groups</code></td>
+<td>Keeps the total reported at the time.</td>
+</tr>
+<tr>
+<td><code>remaining</code></td>
+<td>Keeps the number of checks left over.</td>
+</tr>
+</tbody></table>
+<h2>2. Set up the practice database</h2>
+<p>Open the Laravel 12 practice project from the earlier lessons. Make sure <code>artisan</code> and <code>.env</code> are in this folder, and that <code>app/Support/ReleaseGroups.php</code> still contains the class from <a href="04-check-query-values-and-return-json.html">the grouping lesson</a>.</p>
+<p>In PowerShell or Bash, run <code>php --ri pdo_sqlite</code>. Look for <code>PDO Driver for SQLite 3.x =&gt; enabled</code>. If PHP cannot find the extension, run <code>php --ini</code> to find the configuration used by this terminal. Enable PDO SQLite for that PHP installation before continuing.</p>
+<p>Create a separate file under the practice project&#39;s <code>database</code> folder. If you already made this file for the exercise, keep it.</p>
+<pre><code class="language-powershell">if (-not (Test-Path &#39;database/release-checks.sqlite&#39;)) {
+    New-Item -ItemType File -Path &#39;database/release-checks.sqlite&#39; | Out-Null
+}
+(Resolve-Path &#39;database/release-checks.sqlite&#39;).Path
+</code></pre>
+<pre><code class="language-bash">if [ ! -e database/release-checks.sqlite ]; then
+    touch database/release-checks.sqlite
+fi
+printf &#39;%s\n&#39; &quot;$(pwd)/database/release-checks.sqlite&quot;
+</code></pre>
+<p>In the practice project&#39;s <code>.env</code>, set <code>DB_CONNECTION=sqlite</code> and replace the value of <code>DB_DATABASE</code> with the full path the command printed. Enclose the path in double quotes. In a Windows path, use forward slashes such as <code>&quot;C:/practice/learning-portal/database/release-checks.sqlite&quot;</code>. In WSL, use the path printed by Bash. Run <code>php artisan config:clear</code> so Laravel reads the settings again.</p>
+<h2>3. Describe the table</h2>
+<p>A migration is a file that describes a change to the database. The <code>up</code> method creates the table. The <code>down</code> method describes how to reverse that change. Reversing this migration would drop its table and saved rows.</p>
+<p>Save the complete file as <code>database/migrations/2026_01_02_000000_create_release_check_runs_table.php</code>.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/laravel-release-groups/database/migrations/2026_01_02_000000_create_release_check_runs_table.php
+ *
+ * PURPOSE:
+ * Define the SQLite table used to store release-check results.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('release_check_runs', function (Blueprint $table): void {
+            $table-&gt;id();
+            $table-&gt;unsignedInteger('checks');
+            $table-&gt;unsignedInteger('group_size');
+            $table-&gt;unsignedInteger('full_groups');
+            $table-&gt;unsignedInteger('remaining');
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('release_check_runs');
+    }
+};
+</code></pre>
+<p>Run the commands below in the same terminal. The <code>--path</code> option picks this migration, so you can see the change you just made. <code>migrate:status</code> should show it as <code>Ran</code>. The other Laravel migrations can stay pending in this practice file.</p>
+<pre><code class="language-text">php artisan migrate --path=database/migrations/2026_01_02_000000_create_release_check_runs_table.php
+php artisan migrate:status
+</code></pre>
+<h2>4. Save the result from a terminal command</h2>
+<p>Save the next file as <code>app/Support/ReleaseCheckHistory.php</code>. The class calls <code>ReleaseGroups</code> first. When the inputs are valid, the query builder inserts a row and gives back its ID. That order matters because a rejected calculation should leave the table untouched.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/laravel-release-groups/app/Support/ReleaseCheckHistory.php
+ *
+ * PURPOSE:
+ * Save and retrieve a release check without exposing the database to callers.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+namespace App\Support;
+
+use Illuminate\Support\Facades\DB;
+
+final class ReleaseCheckHistory
+{
+    public function __construct(private readonly ReleaseGroups $groups)
+    {
+    }
+
+    public function record(int $checks, int $groupSize): int
+    {
+        // Compute and check the totals before writing any row.
+        $totals = $this-&gt;groups-&gt;group($checks, $groupSize);
+
+        return DB::table('release_check_runs')-&gt;insertGetId([
+            'checks' =&gt; $checks,
+            'group_size' =&gt; $groupSize,
+            'full_groups' =&gt; $totals['fullGroups'],
+            'remaining' =&gt; $totals['remaining'],
+        ]);
+    }
+
+    /** @return array{id: int, checks: int, groupSize: int, fullGroups: int, remaining: int}|null */
+    public function find(int $id): ?array
+    {
+        $record = DB::table('release_check_runs')-&gt;where('id', $id)-&gt;first();
+        if ($record === null) {
+            return null;
+        }
+
+        return [
+            'id' =&gt; (int) $record-&gt;id,
+            'checks' =&gt; (int) $record-&gt;checks,
+            'groupSize' =&gt; (int) $record-&gt;group_size,
+            'fullGroups' =&gt; (int) $record-&gt;full_groups,
+            'remaining' =&gt; (int) $record-&gt;remaining,
+        ];
+    }
+}
+</code></pre>
+<p>Save this file as <code>app/Console/Commands/RecordReleaseChecks.php</code>. Laravel looks in this folder for Artisan commands. A terminal argument is text, so the command checks that each argument represents an integer before handing it to the calculation.</p>
+<pre><code>&lt;?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/laravel-release-groups/app/Console/Commands/RecordReleaseChecks.php
+ *
+ * PURPOSE:
+ * Validate terminal input and record a release check.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+declare(strict_types=1);
+
+namespace App\Console\Commands;
+
+use App\Support\ReleaseCheckHistory;
+use Illuminate\Console\Command;
+use InvalidArgumentException;
+
+final class RecordReleaseChecks extends Command
+{
+    protected $signature = 'release-checks:record {checks} {groupSize}';
+
+    protected $description = 'Save the result of grouping one batch of release checks';
+
+    public function handle(ReleaseCheckHistory $history): int
+    {
+        $checks = filter_var($this-&gt;argument('checks'), FILTER_VALIDATE_INT);
+        $groupSize = filter_var($this-&gt;argument('groupSize'), FILTER_VALIDATE_INT);
+
+        if ($checks === false || $groupSize === false) {
+            $this-&gt;error('Enter whole numbers for checks and group size.');
+            return self::FAILURE;
+        }
+
+        try {
+            $id = $history-&gt;record($checks, $groupSize);
+        } catch (InvalidArgumentException $error) {
+            $this-&gt;error($error-&gt;getMessage());
+            return self::FAILURE;
+        }
+
+        $this-&gt;info('Saved release check run '.$id.'.');
+        return self::SUCCESS;
+    }
+}
+</code></pre>
+<p>Run the command once and keep the ID from the reply. A new database should report <code>Saved release check run 1.</code>. Each new accepted run gets another ID, even when you enter the same numbers.</p>
+<pre><code class="language-text">php artisan release-checks:record 17 5
+</code></pre>
+<p><img src="../../../assets/illustrations/release-check-history/sqlite-release-check-record.png" style="max-width:100%;height:auto" alt="Terminal mock-up of a successful migration and the first saved release-check run"></p>
+<h2>Exercise and explanation</h2>
+<p>Try <code>php artisan release-checks:record 17 0</code>. You should see <code>Group size must be between 1 and 1000.</code> and no new ID. Then try <code>php artisan release-checks:record 0 5</code>. Zero checks is a valid input and should produce a new ID. Keep both successful IDs for the next lesson. If Laravel reports <code>no such table</code>, check the database path and migration status in the terminal where you are working.</p>
+<nav aria-label="Course"><a rel="prev" href="05-test-a-validated-json-route.html">Previous · Test a validated JSON route</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="07-read-and-test-saved-release-checks.html">Next · Read and test saved release checks</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

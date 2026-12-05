@@ -1,0 +1,187 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/update-a-report-with-ncurses.html
+
+PURPOSE:
+Update a release checklist from a real terminal and restore it on exit.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Update a terminal checklist with ncurses — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Update a terminal checklist with ncurses</h1>
+<p>The SDL2 example used pixels. A terminal display can show the same release checks in rows and columns of text. With ncurses, you choose where the text goes, wait for a key and update the display in the same place.</p>
+<h2>1. Decide what the two keys should do</h2>
+<p>The screen starts at three completed checks out of four. Press <code>c</code> once to complete the last one. Press <code>c</code> again and the count stays at four. Press <code>q</code> to finish. Each key acts as soon as you press it. You do not need to press Enter.</p>
+<p><img src="../../../assets/illustrations/learning-c/ncurses-release-checks.png" style="max-width:100%;height:auto" alt="Terminal mock-up showing the report at 3 of 4 and again at 4 of 4 after pressing c"></p>
+<h2>2. Prepare a real terminal</h2>
+<p>This lesson uses Ubuntu. On Windows, use an existing Ubuntu installation in Windows Subsystem for Linux (WSL). In PowerShell, run <code>wsl --list --quiet</code> to see the installed distributions, then open your Ubuntu distribution. For a distribution named <code>Ubuntu</code>, use:</p>
+<pre><code class="language-powershell">wsl -d Ubuntu
+</code></pre>
+<p>The remaining commands run in the Ubuntu Bash session. Use <a href="set-up-your-workspace.html">the earlier terminal setup</a> to check <code>gcc-14</code> and open your practice folder. Install and check the development package:</p>
+<pre><code class="language-bash">sudo apt install libncurses-dev pkg-config
+pkg-config --modversion ncursesw
+</code></pre>
+<p>Run the program in an interactive terminal window. A build output panel or a redirected file does not provide the screen and keyboard it needs.</p>
+<h2>3. Write, build and run the program</h2>
+<p>Save the program as <code>update_checks_in_terminal.c</code>. <code>initscr</code> starts the terminal display. <code>cbreak</code> makes each key available without waiting for Enter, and <code>noecho</code> stops typed characters appearing over the report. <code>mvaddstr</code> and <code>mvprintw</code> use <strong>row first, then column</strong>, both starting at zero. <code>refresh</code> displays the changes.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/update_checks_in_terminal.c
+ *
+ * PURPOSE:
+ *   Show a small release checklist and update it from terminal input.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;curses.h&gt;
+#include &lt;stdbool.h&gt;
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+static int paint(int completed, int total)
+{
+    if (erase() == ERR) {
+        return ERR;
+    }
+    if (LINES &lt; 7 || COLS &lt; 36) {
+        if (LINES &gt; 0 &amp;&amp; COLS &gt; 1 &amp;&amp; addnstr(&quot;Make the terminal larger or press q.&quot;, COLS - 1) == ERR) {
+            return ERR;
+        }
+    } else if (mvaddstr(1, 2, &quot;Release checks&quot;) == ERR ||
+               mvprintw(3, 2, &quot;Complete: %d of %d&quot;, completed, total) == ERR ||
+               mvaddstr(5, 2, &quot;c  Complete one   q  Quit&quot;) == ERR) {
+        return ERR;
+    }
+    return refresh();
+}
+
+int main(void)
+{
+    int completed = 3;
+    const int total = 4;
+    bool finished = false;
+
+    if (initscr() == NULL) {
+        fputs(&quot;Could not start the terminal display.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    /* Read one key at a time without showing it over the report. */
+    if (cbreak() != ERR &amp;&amp; noecho() != ERR) {
+        while (paint(completed, total) != ERR) {
+            const int key = getch();
+            if (key == 'q' || key == ERR) {
+                finished = key == 'q';
+                break;
+            }
+            if (key == 'c' &amp;&amp; completed &lt; total) {
+                completed++;
+            }
+        }
+    }
+
+    /* Restore the terminal before printing with standard output. */
+    if (endwin() == ERR || !finished) {
+        fputs(&quot;The terminal display or input could not finish.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+    printf(&quot;Final status: %d of %d complete.\n&quot;, completed, total);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic update_checks_in_terminal.c $(pkg-config --cflags --libs ncursesw) -o update_checks_in_terminal
+./update_checks_in_terminal
+</code></pre>
+<p>Press <code>c</code>, then <code>c</code> again and check that the count stays at four. Press <code>q</code> and look for <code>Final status: 4 of 4 complete.</code> on your usual terminal. The program calls <code>endwin</code> before printing this line so the terminal can return to its usual mode.</p>
+<p>If the room for the report is too small, make the terminal at least 36 columns wide and 7 rows high and press a key to redraw. If the terminal capability cannot be found, use an ordinary Ubuntu terminal session rather than an IDE output pane.</p>
+<h2>Exercise and explanation</h2>
+<p>Run the program again and press <code>q</code> without recording any checks. It should print <code>Final status: 3 of 4 complete.</code> The loop only increases the count for <code>c</code> and only while there is a check left to complete. Other keys leave it alone.</p>
+<details><summary>Compare the small calculation in other languages</summary>
+
+<p>The calculation runs once when you press <code>c</code>. With a total of 4, a count of 3 becomes 4. A count of 4 stays where it is.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">if completed is below total, return completed plus 1
+return completed
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int complete_one(int completed, int total)
+{
+    if (completed &lt; total) return completed + 1;
+    return completed;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int completeOne(int completed, int total) {
+    if (completed &lt; total) return completed + 1;
+    return completed;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    int completed = 3;
+    int total = 4;
+    if (completed &lt; total) return completed + 1;
+    return completed;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def complete_one(completed, total):
+    if completed &lt; total:
+        return completed + 1
+    return completed
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>Put the inputs in <code>edi</code> and <code>esi</code>. The new count is returned in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    cmpl %esi, %edi
+    jge .Ldone
+    addl $1, %edi
+.Ldone:
+    movl %edi, %eax
+    ret
+</code></pre>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="draw-check-progress-with-sdl2.html">Previous · Draw a check progress bar with SDL2</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="build-a-command-line-check-report.html">Next · Build a complete command-line check report</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

@@ -61,7 +61,13 @@ You can distinguish build errors, behaviour mismatches, skips and executed passe
 
 **Previous:** [Writing and calling a function](06-functions-with-a-contract.md).
 
-**Next:** [Keep several values in an array](09-arrays-and-valid-positions.md).
+<!-- Keep the earlier course shortcut visible below. The main reading link now follows the expanded sequence. **Next:** [Keep several values in an array](09-arrays-and-valid-positions.md). -->
+**Next:** [Type and save a C file in your editor](type-and-save-your-first-check.md).
+
+[Go directly to the response-time project](average-three-response-times.md).
+
+<!-- The previous Next line is retained here. The new workflow leads to the same project. **Next:** [Average three response times in C](average-three-response-times.md). -->
+Earlier route: [Keep several values in an array](09-arrays-and-valid-positions.md).
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
 

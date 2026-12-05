@@ -98,9 +98,15 @@ You can distinguish the array's size, an element's index and the value stored th
 
 [Course contents](index.md) · [Words explained](../../courses/learning-c/glossary.html) · [Practical lab guide](../../courses/learning-c/practical-guide.html) · [Connected learning routes](../../start/systems-learning.md)
 
-**Previous:** [Test what you promised and understand failures](07-check-results-and-errors.md).
+<!-- Keep the earlier course shortcut visible below. The main reading link now follows the expanded sequence. **Previous:** [Test what you promised and understand failures](07-check-results-and-errors.md). -->
+**Previous:** [Compare C and inline assembly](compare-c-and-inline-assembly.md).
 
-**Next:** [Group related values in a structure](12-structures-and-complete-results.md).
+Earlier route: [Repeat checks and choose an action](repeat-checks-and-choose-an-action.md).
+Earlier route: [Test what you promised and understand failures](07-check-results-and-errors.md).
+
+**Next:** [Keep status labels in a table](keep-status-labels-in-a-table.md).
+
+Earlier route: [Group related values in a structure](12-structures-and-complete-results.md).
 
 Sammy Hegab · Umicom Foundation · MIT. Original learning material.
 

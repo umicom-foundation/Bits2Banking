@@ -1,0 +1,55 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/220-check-the-pi4-timer-arrival.html
+
+PURPOSE:
+Compare the timer handler sample with the admitted hardware deadline.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check the Pi 4 timer arrival | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check the Pi 4 timer arrival</h1>
+<p>An interrupt can arrive while the kernel is still in its wait loop, even if its deadline has just passed. Read the counter sample from the interrupt handler to decide whether the Pi 4 timer arrived in time.</p>
+<h2>1. Put the two samples in order</h2>
+<p>Open <code>arch/aarch64/rpi4_timer_irq.c</code> in the Kernel checkout. Use the start count taken before the probe programs the physical timer.</p>
+<pre><code>Start of wait       Store the start count, delay and deadline.
+Timer IRQ           Read the counter before acknowledging the expected source.
+Return from wait    Read the counter again after the handler completes.</code></pre>
+<p>The first elapsed sample belongs to the handler. The second includes the work that follows it. Compare the deadline with the handler sample when checking arrival.</p>
+<h2>2. Work through the boundary values</h2>
+<p>The hosted fixture uses a delay of 10 ticks and a deadline of 25 ticks. Assume the interrupt token and timer signal have already passed their checks.</p>
+<pre><code>Elapsed ticks     Result
+9                 Too early
+10                Inside the window
+24                Inside the window
+25                Deadline reached</code></pre>
+<p>The same calculation works across a counter wrap. If the counter starts five counts before its 56-bit rollover and the handler reads 19 after rollover, 24 ticks have elapsed. A sample of 20 after rollover reaches the deadline.</p>
+<h2>3. Check the local model</h2>
+<p>Use the hosted build from <code>docs/RASPBERRY_PI_4_TIMER_IRQ_CONTRACT.md</code>. Run the command below from the Kernel checkout in PowerShell or Bash.</p>
+<pre><code>ctest --test-dir build/rpi4-timer-irq-host --output-on-failure --no-tests=error -R &quot;^kernel[.]aarch64[.]rpi4_timer_irq_contract$&quot;</code></pre>
+<p>Expect one hosted test covering several boundaries. If you have the named Pi 4 setup, follow the timer image guide and compare <code>irqElapsedTicks</code>, <code>delayTicks</code> and <code>timeoutTicks</code> in the debugger report. An out-of-window timer leaves <code>irqStatus = 11</code>. The handler still finishes the ordinary token it acknowledged.</p>
+<p><strong>Recap.</strong> Compare the deadline with the counter when the handler sees the interrupt. The wait's final sample measures a later point.</p>
+<nav aria-label="Lesson links"><a href="219-return-a-refused-timer-to-boot.html">Previous · Return a refused timer to boot</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/220-check-the-pi4-timer-arrival.md">Markdown edition</a> · <a href="221-check-a-durable-rename-before-publication.html">Next · Check a durable rename before publication</a></nav>
+</article></main>
+</body>
+</html>

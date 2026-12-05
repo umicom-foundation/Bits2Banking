@@ -1,0 +1,174 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/read-formatted-fields-from-a-file.html
+
+PURPOSE:
+Write a report row and read its bounded text fields from the same stream.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Read formatted fields from a file — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Read formatted fields from a file</h1>
+<p>A one-line report stores the status beside the number of checks.
+Write the row with a format, then read the two fields back.</p>
+<p>This exercise writes its own small row. Read <a href="write-and-read-a-text-file.html">Write and read a text
+file</a> first.</p>
+<h2>1. Picture the file and the two fields</h2>
+<pre><code class="language-text">File row:        ready 3
+First field:     ready
+Second field:    3
+</code></pre>
+<p><code>fprintf</code> writes a format to a file stream. <code>fscanf</code> reads from a file
+stream using a format. Its result counts the fields it assigned.
+Here two fields are required.</p>
+<h2>2. Save the program</h2>
+<p>Save as <code>scan_report.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/scan_report.c
+ *
+ * PURPOSE:
+ *   Write a report row and read its bounded text fields from the same stream.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;errno.h&gt;
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+static int read_fields(FILE *stream, char status[16], unsigned long *count)
+{
+    char digits[16];
+    if (fscanf(stream, &quot;%15s %15s&quot;, status, digits) != 2 ||
+        digits[0] &lt; '0' || digits[0] &gt; '9') {
+        return 0;
+    }
+
+    errno = 0;
+    char *end;
+    unsigned long value = strtoul(digits, &amp;end, 10);
+    if (*end != '\0' || errno == ERANGE) {
+        return 0;
+    }
+    *count = value;
+    return 1;
+}
+
+int main(int argc, char *argv[])
+{
+    if (argc != 2 || argv[1][0] == '\0') {
+        fputs(&quot;Provide one new file name, such as check-row.txt.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    FILE *stream = fopen(argv[1], &quot;w+x&quot;);
+    if (stream == NULL) {
+        perror(&quot;Could not create the report row&quot;);
+        return EXIT_FAILURE;
+    }
+
+    char status[16];
+    unsigned long count = 0UL;
+    int ok = fprintf(stream, &quot;%s %u\n&quot;, &quot;ready&quot;, 3U) &gt;= 0 &amp;&amp;
+             fseek(stream, 0L, SEEK_SET) == 0 &amp;&amp;
+             read_fields(stream, status, &amp;count);
+
+    if (fclose(stream) != 0 || !ok) {
+        fputs(&quot;Could not write and read back the row.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    printf(&quot;Status: %s\nChecks: %lu\n&quot;, status, count);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p>The mode <code>&quot;w+x&quot;</code> opens a new file for both reading and writing. After
+writing the row, <code>fseek(stream, 0L, SEEK_SET)</code> puts the stream back at
+its beginning before you read.</p>
+<p>Each <code>%15s</code> can write up to fifteen characters and a null character.
+Both destination arrays have sixteen places. The program converts the
+digit text with <code>strtoul</code> after the scan, so it can check the range and
+that the complete token was numeric. The lesson controls the input by
+writing the short row first. An importer for other people&#39;s files would
+also check the entire row and reject overlong or trailing fields.</p>
+<h2>3. Build and read the result</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic scan_report.c -o scan_report.exe
+.\scan_report.exe check-row.txt
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic scan_report.c -o scan_report
+./scan_report check-row.txt
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Status: ready
+Checks: 3
+</code></pre>
+<p>Open <code>check-row.txt</code> to see the single line <code>ready 3</code>. The program
+prints the two fields on separate lines so you can check them easily.</p>
+<h2>Exercise and explanation</h2>
+<p>Change the count from <code>3U</code> to <code>5U</code> in <code>fprintf</code>. Rebuild and run with
+a different output filename. The old file keeps three checks. The new
+file should contain <code>ready 5</code>, and the terminal should report five.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">the second field of the known row is &#39;3&#39;; convert it to 3
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned long count = strtoul(&quot;3&quot;, NULL, 10);
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int count = Integer.parseInt(&quot;3&quot;);
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 3; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">count = int(&#39;3&#39;)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $3, %eax
+    ret
+</code></pre>
+<p>Result: 3 for the fixed row. The integer examples return the known numeric field.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="write-and-read-a-text-file.html">Previous · Write and read a text file</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="read-a-fixed-record-at-an-offset.html">Next · Read a fixed record at an offset</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/240-finish-one-side-of-a-tcp-connection.html
+
+PURPOSE:
+   Follow how a native HTTP server finishes writing while it continues reading.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finish one side of a TCP connection | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Finish one side of a TCP connection</h1>
+<p>TCP carries bytes in both directions. Each side can finish sending at a different time. When the native HTTP server has sent its reply, it can finish writing and still read the bytes the client has left to send. This is called a <strong>half-close</strong>.</p>
+<h2>1. Find the end of the reply</h2>
+<p>Open your Umicom Kernel checkout in a terminal. From the checkout folder, read the native server source.</p>
+<pre><code>Get-Content .\programs\http6_server\main.c</code></pre>
+<p>Use the same path from Bash.</p>
+<pre><code>cat programs/http6_server/main.c</code></pre>
+<p>Find the loop that calls <code>UMICOM_TCP6_WRITE</code>. It sends the reply in pieces. After the last piece is queued, the task calls <code>UMICOM_TCP6_FINISH_WRITES</code>.</p>
+<h2>2. Follow the two directions</h2>
+<p>The Kernel sends the queued response bytes before it sends its FIN. A FIN tells the peer that this side has finished sending. Read the arrows from top to bottom.</p>
+<pre><code>Server                          Client
+HTTP reply bytes  ------------&gt;
+FIN               ------------&gt;
+                  &lt;------------  Last client bytes
+ACK               ------------&gt;
+                  &lt;------------  Client FIN
+Final ACK         ------------&gt;</code></pre>
+<p>Back in the source, look at the loop after <code>UMICOM_TCP6_FINISH_WRITES</code>. The server reads until it gets <code>UMICOM_TCP6_EOF</code>, which means the client has finished and there are no more bytes to read. It then calls <code>SHUTDOWN</code> to wait for both directions to finish before it calls <code>CLOSE</code>.</p>
+<h2>3. Read the expected lab output</h2>
+<p>The native HTTP lab deliberately sends four more client bytes after the server's FIN. This is the line to look for on the client console during that lab.</p>
+<pre><code>virtio-net.http6-tail=acknowledged</code></pre>
+<p>The responder also has to complete shutdown. This confirms that it consumed the remaining input before releasing the connection.</p>
+<nav aria-label="Lesson links"><a href="239-read-an-http-health-reply.html">Previous · Read an HTTP health reply</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/240-finish-one-side-of-a-tcp-connection.md">Markdown edition</a> · <a href="241-recognise-a-tcp-peer-reset.html">Next · Recognise a TCP peer reset</a></nav>
+</article></main>
+</body>
+</html>

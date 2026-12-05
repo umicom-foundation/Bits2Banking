@@ -67,3 +67,5 @@ Compare `(onShelf - handedOut)` with `(signed int)(onShelf - handedOut)`. The fi
 In Umicom Studio, try inspecting the expression first and then building a separate artifact. Keep the source, expected value and generated file name together so someone else can repeat the check. The related signed local types lesson shows where the same type words appear in a declaration.
 
 [Course contents](index.md) · [Previous lesson · Submit a typed script as one block](127-submit-a-typed-script-as-one-block.md) · [Related lesson · Read equivalent signed local types](120-read-equivalent-signed-local-types.md) · [HTML edition](../../../courses/building-a-compiler-in-c/lessons/128-read-a-signed-cast-in-complete-c.html)
+
+[Next · Initialize a table one cell at a time](129-initialize-a-table-one-cell-at-a-time.md)

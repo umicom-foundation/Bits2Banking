@@ -1,0 +1,152 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/type-and-save-your-first-check.html
+
+PURPOSE:
+Save a complete release check as a C source file.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Type and save a C file in your editor — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+    <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146">
+  </picture>
+  <strong>Bits2Banking · Learning C</strong>
+</header>
+<main id="main">
+<h1>Type and save a C file in your editor</h1>
+<p>An editor saves the instructions you write. The compiler reads that saved file later. In this lesson you will make one C file for a small release check and see how it looks in a text editor. You only need one editor.</p>
+<h2>1. Make a practice folder</h2>
+<p>Create a folder named <code>first-c-check</code> where you keep your practice work. If you already have a folder with that name, choose a new one so the exercise keeps its own files. The next lesson builds the program in this same folder.</p>
+<p><img src="../../../assets/illustrations/learning-c/first-check-workflow.png" style="max-width:100%;height:auto" alt="Flowchart showing how a source file goes from typing and saving to compiling, running and testing"></p>
+<h2>2. Pick an editor and start a new file</h2>
+<h3>Visual Studio Code</h3>
+<ol>
+<li>Open Visual Studio Code and choose <strong>File → Open Folder</strong>. Select <code>first-c-check</code>.</li>
+<li>Press <strong>Ctrl+N</strong> for a new file.</li>
+<li>Type the program in step 3, then press <strong>Ctrl+S</strong>. Save it in <code>first-c-check</code> as <code>first_check.c</code>.</li>
+</ol>
+<p><img src="../../../assets/screenshots/c-average-empty-editor.png" style="max-width:100%;height:auto" alt="Author’s Visual Studio Code screenshot showing the source tab from an earlier C exercise"></p>
+<p>The screenshot shows the author opening <code>average.c</code> in an earlier exercise. In this lesson, look for <code>first_check.c</code> in the same place.</p>
+<h3>Umicom Studio IDE</h3>
+<ol>
+<li>Open Umicom Studio IDE. Choose the <strong>File</strong> menu and start a new document.</li>
+<li>Type the program in step 3. Use <strong>File → Save As</strong> to save it in <code>first-c-check</code> as <code>first_check.c</code>.</li>
+<li>If you already made the file in another editor, choose <strong>File → Open File</strong> and select it. Look for <code>first_check.c</code> in the active editor tab.</li>
+</ol>
+<p><img src="../../../assets/illustrations/learning-c/studio-first-check-mockup.png" style="max-width:100%;height:auto" alt="Umicom Studio IDE mock-up with the file menu, first_check.c tab and C source"></p>
+<h3>Notepad on Windows</h3>
+<ol>
+<li>Open Notepad. Start a blank document and type the program in step 3.</li>
+<li>Choose <strong>File → Save As</strong>. Open <code>first-c-check</code> and use <code>first_check.c</code> as the file name.</li>
+<li>Choose <strong>All files</strong> if the save dialog offers a file type. Use UTF-8 if the encoding option is shown. After saving, check that the name ends in <code>.c</code>.</li>
+</ol>
+<p>The mock-up below shows the plain text you should see. Colours and line numbers vary by editor. They do not go into the file.</p>
+<h2>3. Type this program and save it</h2>
+<p><code>expected</code> is the number of checks the release needs. <code>recorded</code> is the number it has. The <code>if</code> compares them using <code>==</code>. When they match, the program prints <code>PASS</code> and returns a success status. Otherwise, it prints <code>FAIL</code> and returns a failure status. The next lesson uses both messages and the status to check your work.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/first-editor-check/first_check.c
+ *
+ * PURPOSE:
+ *   Compare the recorded release check count with the expected count.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(void)
+{
+    const int expected = 4;
+    const int recorded = 4;
+
+    if (recorded == expected) {
+        puts(&quot;PASS: all release checks recorded.&quot;);
+        return EXIT_SUCCESS;
+    }
+
+    puts(&quot;FAIL: release check count differs.&quot;);
+    return EXIT_FAILURE;
+}
+</code></pre>
+<p><img src="../../../assets/illustrations/learning-c/text-editor-first-check-mockup.png" style="max-width:100%;height:auto" alt="Text editor mock-up with the complete release check program in first_check.c"></p>
+<h2>Exercise and explanation</h2>
+<p>Close the file tab and reopen <code>first_check.c</code> from your practice folder. Check that <code>recorded</code> still says <code>4</code>. Reopening the file shows what the editor saved to disk. If Windows shows <code>first_check.c.txt</code>, turn on <strong>File name extensions</strong> in File Explorer and rename the practice file to <code>first_check.c</code> before continuing.</p>
+<details><summary>Compare the same decision in other languages</summary>
+
+<p>The comparison returns <code>1</code> when both numbers are 4. It returns <code>0</code> when the recorded number is 3 and the expected number is 4. These are comparison results. The full program above translates a match into the shell&#39;s success status.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">if recorded equals expected, return 1
+return 0
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int counts_match(int recorded, int expected)
+{
+    return recorded == expected;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int countsMatch(int recorded, int expected) {
+    return recorded == expected ? 1 : 0;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    int recorded = 4;
+    int expected = 4;
+    if (recorded == expected) return 1;
+    return 0;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def counts_match(recorded, expected):
+    return int(recorded == expected)
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>The two inputs arrive in <code>edi</code> and <code>esi</code>. <code>sete</code> sets the low byte of the result to one when the comparison finds them equal.</p>
+<pre><code class="language-asm">.text
+.globl counts_match
+counts_match:
+    xorl %eax, %eax
+    cmpl %esi, %edi
+    sete %al
+    ret
+</code></pre>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="07-check-results-and-errors.html">Previous · Test what you promised and understand failures</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="build-run-and-test-your-first-check.html">Next · Build, run and test your first C check</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/216-check-the-rv64-allocator-record.html
+
+PURPOSE:
+Trace the exact RV64 memory plan into the exported boot record.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check the RV64 allocator record | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check the RV64 allocator record</h1>
+<p>A boot record can describe a reservation, but the record by itself does not reserve a page. Follow the RV64 boot path to see where the frame allocator takes ownership, then use a hosted case to separate the two checks.</p>
+<h2>1. Follow the order at startup</h2>
+<p>Open <code>kernel/boot_memory.c</code> in the Kernel checkout. Find the code that plans the reservations and read down to the point where the export is filled.</p>
+<pre><code>Build a page plan from the linked image and device tree.
+Install the reserved ranges in the physical frame allocator.
+Validate the allocator.
+Encode the same ranges and publish the accepted boot record.</code></pre>
+<p>A frame is a page of physical memory the allocator can track. Here the allocator has already committed its reservations when the export starts. If the wire format cannot represent part of the plan, the handoff can be unavailable while the allocator still owns its reservations.</p>
+<h2>2. Check a one-byte difference on the host</h2>
+<p>Open PowerShell or Bash in the Kernel checkout. Use the hosted build from <code>docs/RISCV64_BOOT_HANDOFF_EXPORT.md</code> and run the selected cases.</p>
+<pre><code>ctest --test-dir build/host-boot-handoff --output-on-failure --no-tests=error -R &quot;^kernel[.]boot_handoff[.]riscv[.](partial-page|wire-roundtrip)$&quot;</code></pre>
+<p>Expect two cases. In <code>partial-page</code>, the fixture takes a 0x2000-byte reservation at 0x80300000 and removes one byte. The resulting span still ends inside RAM and covers no part of the image or tree. The neutral record can store that address and length. The native projector refuses it because the early allocator plan only describes whole pages.</p>
+<h2>3. Compare the two checks during a boot</h2>
+<p>Follow the RV64 export guide and keep the serial output beside the file you save. These lines show which stage produced the record.</p>
+<pre><code>boot.memory=reserved
+boot.handoff=validated
+Umicom Kernel RV64 handoff export ready</code></pre>
+<p>Read the file with the local reader from lesson 210. The report should identify <code>riscv64</code> and one RAM range. Its reservations should cover the linked image and FDT. If the ready line is missing, use the last complete line to tell whether you reached export publication. Use the hosted test if you have no QEMU setup.</p>
+<p><strong>Recap.</strong> The allocator claims pages first. The boot record describes the plan that actually passed.</p>
+<nav aria-label="Lesson links"><a href="215-compare-arm64-and-x64-boot-records.html">Previous · Compare Arm64 and x64 boot records</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/216-check-the-rv64-allocator-record.md">Markdown edition</a> · <a href="217-save-a-pi4-firmware-record.html">Next · Save a Pi 4 firmware record</a></nav>
+</article></main>
+</body>
+</html>

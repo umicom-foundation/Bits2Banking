@@ -29,4 +29,6 @@ A machine definition describes the test. Seeing the expected marker in the guest
 
 [Open the step-by-step guide](../../lessons/08-system-administration/61-understand-virtual-machines-hosts-and-guests.md)
 
+[Review firmware and media for a virtual PC](../../simple-steps/boot-media/review-a-pc-guest.md)
+
 [Project user guides](index.md) · [Library](../index.md)

@@ -58,6 +58,12 @@ dtc --version</code></pre>
 <pre><code>cmake -S targets/aarch64_virt_direct -B build/aarch64-virt-direct -G Ninja -DCMAKE_C_COMPILER=clang -DCMAKE_ASM_COMPILER=clang
 cmake --build build/aarch64-virt-direct</code></pre>
 <p>Open <code>build/aarch64-virt-direct/umicom-kernel-aarch64-virt-header.txt</code> in your editor. Find the entry address <code>0x40080000</code>. The report gives two sizes. The file bytes are what QEMU reads from disk. The memory footprint also reserves room for the stack and zero-initialised data.</p>
+<h3>Check where the first instruction starts</h3>
+<p>The first branch skips the 64-byte header. Its target is byte 64, counting from zero. An Arm64 instruction takes four bytes, so that instruction needs bytes 64, 65, 66 and 67.</p>
+<pre><code>Byte offsets    0 .............. 63    64 65 66 67
+                |    Image header  |  | first word |</code></pre>
+<p>Count the bytes in a 67-byte file. Its last byte has offset 66, so the branch target is present but the word is incomplete. The Image check stops with <code>The AArch64 file does not contain a complete header and entry.</code> A 68-byte file clears this size check. Header fields, memory footprint and ELF entry address still have to pass their own checks.</p>
+<p>To try the boundary without booting a guest, use the hosted cases in <code>docs/AARCH64_VIRT_ENTRY.md</code> in the Kernel checkout. Compare the <code>virt.67</code> and <code>virt.68</code> case outcomes.</p>
 <h2>Start the guest and check the serial line</h2>
 <ol>
 <li>Run the first command to save the board's device tree.</li>

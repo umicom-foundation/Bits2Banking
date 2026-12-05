@@ -1,0 +1,161 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/grow-a-table-with-realloc.html
+
+PURPOSE:
+Grow a table with realloc while keeping the original allocation on failure.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grow a table with realloc — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Grow a table with realloc</h1>
+<p>The report has room for two durations. A third one arrives. Reserve a
+larger block without losing the two values you already stored.</p>
+<p>Read <a href="allocate-and-release-a-table.html">Allocate and release a table</a> first.</p>
+<h2>1. Check the requested size</h2>
+<p><code>realloc</code> takes a size in bytes. Before multiplying the element count
+by the size of one element, check that the product fits in <code>size_t</code>.
+<code>SIZE_MAX</code> is the largest possible <code>size_t</code> value. The requested count
+in this exercise is three, so the size is nonzero.</p>
+<h2>2. Save the complete program</h2>
+<p>Save as <code>grow_table.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/grow_table.c
+ *
+ * PURPOSE:
+ *   Grow a table with realloc while keeping the original allocation on failure.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdint.h&gt;
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(void)
+{
+    unsigned *times = malloc(2U * sizeof *times);
+    if (times == NULL) {
+        fputs(&quot;Could not allocate the original table.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+    times[0] = 12U;
+    times[1] = 18U;
+
+    const size_t needed = 3U;
+    if (needed &gt; SIZE_MAX / sizeof *times) {
+        free(times);
+        fputs(&quot;The requested table is too large.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    unsigned *grown = realloc(times, needed * sizeof *times);
+    if (grown == NULL) {
+        fputs(&quot;Could not grow the table. The old table was kept.\n&quot;, stderr);
+        free(times);
+        return EXIT_FAILURE;
+    }
+
+    times = grown;
+    times[2] = 15U;
+    printf(&quot;After growth: %u %u %u ms\n&quot;, times[0], times[1], times[2]);
+
+    free(times);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p>Keep the result of <code>realloc</code> in a separate pointer. With a nonzero size,
+a failure leaves the original block available. If you overwrite the
+only original pointer with <code>NULL</code>, you lose the address needed to
+release it. The example frees the old block and ends on failure.</p>
+<p>If allocation succeeds, the result may point elsewhere. The first
+two values are preserved. Use the returned pointer for future
+access, including making any new pointers into the table. The new
+element needs its own starting value.</p>
+<pre><code class="language-text">Before:        [ 12 ][ 18 ]
+After success: [ 12 ][ 18 ][ new space ]
+After writing: [ 12 ][ 18 ][ 15 ]
+</code></pre>
+<h2>3. Build and run</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic grow_table.c -o grow_table.exe
+.\grow_table.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic grow_table.c -o grow_table
+./grow_table
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">After growth: 12 18 15 ms
+</code></pre>
+<p>This lesson grows a nonempty table. If your program wants to discard
+a table, release it explicitly with <code>free</code>. Do not use a zero size as
+a way to test whether <code>realloc</code> works.</p>
+<h2>Exercise and explanation</h2>
+<p>Change <code>needed</code> to 4, assign <code>times[3] = 21U;</code> and add that element to
+the output. The first two numbers stay the same, and the four values
+should be 12, 18, 15 and 21. Allocate room for each new position before
+writing to it.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">with two entries, reserve room for one more: 2 + 1
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">size_t needed = 2U + 1U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int needed = 2 + 1;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 2 + 1; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">needed = 2 + 1
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $2, %eax
+    incl %eax
+    ret
+</code></pre>
+<p>Result: 3 entries. The program above uses the count to grow a C allocation.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="allocate-and-release-a-table.html">Previous · Allocate and release a table</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="write-and-read-a-text-file.html">Next · Write and read a text file</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

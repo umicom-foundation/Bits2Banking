@@ -1,0 +1,131 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/247-refresh-an-owned-virtio-scanout.html
+
+PURPOSE:
+   Teach display refresh, matching command replies and safe framebuffer release.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Refresh a VirtIO display | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Refresh a VirtIO display</h1>
+<p>In the previous lesson you chose a scanout, the output that shows a
+frame. To change what is on screen, keep that output and send it a new
+frame. The driver uploads the changed pixels, then asks the device to
+show them.</p>
+<h2>1. Follow a frame from memory to the window</h2>
+<p>The Kernel copies each row into its own framebuffer. If the source has
+extra bytes between rows, the driver skips those bytes. The transfer
+command gives the device the new pixels. The flush command updates the
+display.</p>
+<pre><code>Caller pixels → Copy visible rows → Transfer → Flush → Same display</code></pre>
+<p>A <strong>fence</strong> is a number sent with a command and returned in its reply.
+The driver checks the reply before it reuses the framebuffer. In this
+exercise the first frame finished on fence 6. The next two numbers belong
+to the refresh.</p>
+<pre><code>Fence 7   Transfer the second frame
+Fence 8   Flush the second frame
+Fence 9   Disable the output when the exercise ends</code></pre>
+<p>The display should change like this. The boxes are mock-ups of the
+320 by 240 window. Both frames use the same scanout.</p>
+<pre><code>Frame 1                             Frame 2
+┌──────────────────┐                ┌──────────────────┐
+│                  │                │                  │
+│  ███ Amber       │                │       Cyan ███  │
+│                  │                │                  │
+└──────────────────┘                └──────────────────┘</code></pre>
+<h2>2. Check the two replies in C</h2>
+<p>Open a text editor and save the following program as <code>refresh-fences.c</code>.
+The variable <code>next</code> is the first fence the driver has yet to use. The
+function compares the two replies with the requested fence numbers. The
+asterisk in <code>uint64_t *next</code> lets the function update the caller’s
+variable after both checks pass.</p>
+<pre><code>#include &lt;inttypes.h&gt;
+#include &lt;stdbool.h&gt;
+#include &lt;stdint.h&gt;
+#include &lt;stdio.h&gt;
+
+static bool confirm_refresh(uint64_t *next, uint64_t transfer, uint64_t flush)
+{
+    if (*next &gt; UINT64_MAX - 4 || transfer != *next || flush != *next + 1)
+        return false;
+
+    *next += 2;
+    return true;
+}
+
+int main(void)
+{
+    uint64_t next = 7;
+    const uint64_t transfer_reply = 7;
+    const uint64_t flush_reply = 8;
+
+    if (!confirm_refresh(&amp;next, transfer_reply, flush_reply)) {
+        puts(&quot;Reset required before releasing the framebuffer&quot;);
+        return 1;
+    }
+
+    puts(&quot;Second frame completed&quot;);
+    printf(&quot;Next fence: %&quot; PRIu64 &quot;\n&quot;, next);
+    return 0;
+}</code></pre>
+<p><code>uint64_t</code> is an unsigned 64-bit integer. <code>PRIu64</code> tells <code>printf</code> how
+to print that type. The upper limit leaves room for two refresh commands
+and three later commands to disable the output, detach the framebuffer
+and release the resource.</p>
+<p>Open PowerShell in the folder where you saved the file. Compile it and
+run it. If the compiler reports an error, correct it before running
+the program.</p>
+<pre><code>gcc -std=c17 -Wall -Wextra refresh-fences.c -o refresh-fences.exe
+.\refresh-fences.exe</code></pre>
+<p>If you use Bash, enter these commands in the same folder.</p>
+<pre><code>gcc -std=c17 -Wall -Wextra refresh-fences.c -o refresh-fences
+./refresh-fences</code></pre>
+<p>Your terminal should show these two lines.</p>
+<pre><code>Second frame completed
+Next fence: 9</code></pre>
+<p>Change <code>flush_reply</code> from 8 to 6, then compile and run again. A reply
+for the earlier frame cannot confirm the new one. The program prints
+<code>Reset required before releasing the framebuffer</code> and returns an error.</p>
+<h2>3. Compare the replies with the real display</h2>
+<p>In your Kernel checkout, open <code>docs/VIRTIO_GPU_2D_OUTPUT.md</code> and find
+<strong>Watch a frame refresh in QEMU</strong>. Follow the build and launch steps
+there. Keep the console visible beside the QEMU window.</p>
+<p>The first frame marker should appear with the amber bar, and the second
+with the cyan bar. Save a window capture for each frame and keep the
+console output. The marker shows that the device gave the expected
+reply. The two images show which pixels it displayed.</p>
+<p>If the first frame appears and the second is missing, look for
+<code>virtio-gpu.failure=</code>. A failed transfer and a failed flush name different
+steps. After a command failure, the driver waits for reset before the
+framebuffer can be released.</p>
+<h2>Review</h2>
+<p>The refresh uses the same display output and two new fence numbers.
+A valid transfer reply is followed by a valid flush reply. At shutdown,
+the driver disables the display resource and resets the device before
+returning its memory.</p>
+<nav aria-label="Lesson links"><a href="246-choose-a-virtio-gpu-output.html">Previous · Choose an output for a VirtIO GPU frame</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/247-refresh-an-owned-virtio-scanout.md">Markdown edition</a></nav>
+<p><a href="248-verify-a-recovered-fat16-image.html">Next · Verify a recovered FAT16 copy</a></p>
+</article></main>
+</body>
+</html>

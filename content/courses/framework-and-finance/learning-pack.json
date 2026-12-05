@@ -5,7 +5,7 @@
   "title": "Learning Umicom Framework and Financial Systems",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 15,
+  "revision": 21,
   "compatibility": {
     "minimum": [
       0,
@@ -65,7 +65,7 @@
       "topic": "studio-workflows",
       "path": "studio-workflows/index.html",
       "kind": "guide",
-      "sha256": "866669354c618712e33b7863810ce00abd5b80faecbb762d861a985e4d0357b8"
+      "sha256": "1b600174ed04035477fcb32bb02721013ccfd5a2d8931bcc3aeda7c97a6d7201"
     },
     {
       "id": "data-and-messaging.lessons.transactions",
@@ -153,7 +153,7 @@
       "topic": "banking-and-payments",
       "path": "banking-and-payments/index.html",
       "kind": "guide",
-      "sha256": "5c959ea5dc44870632065d4786524c5592988d10cda2bd1c8434057c7f144543"
+      "sha256": "dab0a9739497006926ebd09a5b738ecf5239aef7129284d75661543c643c02d4"
     },
     {
       "id": "treasury-operations.lessons.trade-to-settlement",
@@ -169,7 +169,31 @@
       "topic": "treasury-operations",
       "path": "treasury-operations/lessons/cash-and-valuations.html",
       "kind": "lesson",
-      "sha256": "c5f49bd4fc73402e39dd8f49e549fefeeb612a2845403b40822078979465f8f3"
+      "sha256": "02fccc343691eb551343bf7a681b0636a2806779473a1a23474191a81abdaed4"
+    },
+    {
+      "id": "treasury-operations.lessons.open-help-and-learn-in-tms",
+      "title": "Open Help and Learn in TMS",
+      "topic": "treasury-operations",
+      "path": "treasury-operations/lessons/open-help-and-learn-in-tms.html",
+      "kind": "lesson",
+      "sha256": "ab5b3a5019672c255523d23eb864e1940e09aa68b359d40feb148737aceb847f"
+    },
+    {
+      "id": "treasury-operations.lessons.practise-a-dated-cash-forecast",
+      "title": "Practise a dated cash forecast",
+      "topic": "treasury-operations",
+      "path": "treasury-operations/lessons/practise-a-dated-cash-forecast.html",
+      "kind": "lesson",
+      "sha256": "b0e83d836f38426b067f2109e5cb55b2e123971cd190fdce35eb8c4bad6f4ea9"
+    },
+    {
+      "id": "treasury-operations.lessons.read-payment-and-settlement-evidence",
+      "title": "Read payment and settlement evidence",
+      "topic": "treasury-operations",
+      "path": "treasury-operations/lessons/read-payment-and-settlement-evidence.html",
+      "kind": "lesson",
+      "sha256": "8a5d4b1a2a5ed5cc3c40f3fc98bcf7424eefd0c8516306038395761d11fa317e"
     },
     {
       "id": "treasury-operations.index",
@@ -177,7 +201,7 @@
       "topic": "treasury-operations",
       "path": "treasury-operations/index.html",
       "kind": "guide",
-      "sha256": "e598ed14d7af66319a338c268a159251c53cc7e61f402e4a94982e1552bb8084"
+      "sha256": "a42da3fd735fdeb8e7e87760e54ceff3c1f8a7e0c23254a12a909d788d1b303b"
     },
     {
       "id": "accounting-and-control.lessons.balanced-journals",
@@ -225,7 +249,7 @@
       "topic": "trading-and-posttrade",
       "path": "trading-and-posttrade/index.html",
       "kind": "guide",
-      "sha256": "a601543a89454d9c19a4480a7fdaece1f7bf3bf3181b0c42d90be865bc1704d0"
+      "sha256": "0aa0d67b29906409f78bb7dd0031bbbb19774e7e5f3d739a05ad67b9a3ec04aa"
     },
     {
       "id": "commodities-and-digital-assets.lessons.quantity-and-delivery",
@@ -393,7 +417,31 @@
       "topic": "studio-workflows",
       "path": "studio-workflows/lessons/read-incomplete-ctest-console-results.html",
       "kind": "lesson",
-      "sha256": "265a42ed9afea5eb152731534f0856198e97cf4f3ee274646da53653cb76cf26"
+      "sha256": "14ae47b5ba21f8a77ead9b3d60b81c9976f8083f94619344ab8eef29ea590e05"
+    },
+    {
+      "id": "studio-workflows.lessons.check-an-applied-studio-patch",
+      "title": "Check the files from an applied Studio patch",
+      "topic": "studio-workflows",
+      "path": "studio-workflows/lessons/check-an-applied-studio-patch.html",
+      "kind": "lesson",
+      "sha256": "146d592b5599bd5566e5186c1b938a8ec9c3f809f2dc0beb4dd95df5b2722040"
+    },
+    {
+      "id": "studio-workflows.lessons.keep-build-and-test-evidence",
+      "title": "Save the build and test evidence for an edit",
+      "topic": "studio-workflows",
+      "path": "studio-workflows/lessons/keep-build-and-test-evidence.html",
+      "kind": "lesson",
+      "sha256": "5c3c61ad075b26387cabf5b51089bbf9bef1f6c024c75ab24cb9cdb453dc8860"
+    },
+    {
+      "id": "studio-workflows.lessons.link-studio-patch-to-build-and-test",
+      "title": "Link a Studio patch to its build and test jobs",
+      "topic": "studio-workflows",
+      "path": "studio-workflows/lessons/link-studio-patch-to-build-and-test.html",
+      "kind": "lesson",
+      "sha256": "ef8fc76ba0695507e7bfda90a5ebf5995bd7b5c4d151292509251aac7e997161"
     },
     {
       "id": "banking-and-payments.lessons.03-follow-customer-account-and-currency",
@@ -577,7 +625,39 @@
       "topic": "banking-and-payments",
       "path": "banking-and-payments/lessons/25-observe-an-account-at-a-retained-revision.html",
       "kind": "lesson",
-      "sha256": "72cc328aea4351e1699758d762bee29a0a4883bddfdadd6e23105f2be53ab057"
+      "sha256": "a1cb776e3684393b09e4b2c399267f0eb8c8eda6b4013976e59b3e4df1f93bca"
+    },
+    {
+      "id": "banking-and-payments.lessons.26-open-the-installed-bank-guide",
+      "title": "Open the installed Bank guide",
+      "topic": "banking-and-payments",
+      "path": "banking-and-payments/lessons/26-open-the-installed-bank-guide.html",
+      "kind": "lesson",
+      "sha256": "0fb48b6143a1f5f0ffe754122075f2b37d3c1e1ea0f8363f67bd6bfb66e665fb"
+    },
+    {
+      "id": "banking-and-payments.lessons.27-choose-a-bank-review-view",
+      "title": "Choose a read-only Bank review",
+      "topic": "banking-and-payments",
+      "path": "banking-and-payments/lessons/27-choose-a-bank-review-view.html",
+      "kind": "lesson",
+      "sha256": "bb1afb42a6964034ab5c4357390b2c622b29e8f127e39cfd6913b2aebc59be8a"
+    },
+    {
+      "id": "banking-and-payments.lessons.28-find-help-and-learn-in-bank",
+      "title": "Find Help and Learn in Bank",
+      "topic": "banking-and-payments",
+      "path": "banking-and-payments/lessons/28-find-help-and-learn-in-bank.html",
+      "kind": "lesson",
+      "sha256": "4ad5c18cb9d294ea04564310ff78464a78bb1d18a53530473b17194bbc851d64"
+    },
+    {
+      "id": "banking-and-payments.lessons.29-practise-a-statement-review-in-bank",
+      "title": "Practise a statement review in Bank",
+      "topic": "banking-and-payments",
+      "path": "banking-and-payments/lessons/29-practise-a-statement-review-in-bank.html",
+      "kind": "lesson",
+      "sha256": "c2350c047bad88dc79f7176efb7a5c207834dc98414f49153ad22cdbec245538"
     },
     {
       "id": "trading-and-posttrade.lessons.03-read-a-local-order-request",
@@ -825,7 +905,15 @@
       "topic": "trading-and-posttrade",
       "path": "trading-and-posttrade/lessons/33-qualify-identity-lifetime-with-the-installed-sdk.html",
       "kind": "lesson",
-      "sha256": "c26651182bf3cf85ef78df9a8dc5bbfd3dd7bf6bf509087142af195a340e006a"
+      "sha256": "bbe063a407224ce0d44fd110c16fa9c3ba039b19bab3591e298dc173e0e9f6f6"
+    },
+    {
+      "id": "trading-and-posttrade.lessons.34-open-help-and-learn-in-trader",
+      "title": "Open Help and Learn in Trader",
+      "topic": "trading-and-posttrade",
+      "path": "trading-and-posttrade/lessons/34-open-help-and-learn-in-trader.html",
+      "kind": "lesson",
+      "sha256": "d8e00d26b073d76c75434783d0c65f13f99823871f77d6e71bc29663b36e49eb"
     }
   ]
 }

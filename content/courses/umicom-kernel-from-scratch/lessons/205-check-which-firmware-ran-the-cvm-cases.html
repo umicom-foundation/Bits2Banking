@@ -1,0 +1,56 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/205-check-which-firmware-ran-the-cvm-cases.html
+
+PURPOSE:
+Distinguish the linked RV64 diagnostic firmware from its two native user ELF files.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check which firmware ran the CVM cases | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Check which firmware ran the CVM cases</h1>
+<p>The previous lesson used the normal system image and its console. This lesson uses the diagnostic image, which runs its checks automatically. A receipt is a file that records which bytes were present when the build captured their identities.</p>
+<h2>1. Find the two receipts</h2>
+<p>Use the RV64 CVM build in <code>docs/CVM_CONSOLE_EVIDENCE.md</code> in the Kernel checkout. Check the output directory for both receipts.</p>
+<pre><code>qualification/identity.json
+  Linked Kernel ELF and its direct firmware role
+
+cvm-source-receipt.txt
+  CVM runtime and the two user ELFs built at O0 and O2</code></pre>
+<p>The diagnostic passes the Kernel ELF to QEMU with <code>-bios</code>. The two user programs are already embedded in that ELF. They are the programs the Kernel starts in user mode.</p>
+<h2>2. Read the firmware digest</h2>
+<p>A SHA-256 digest is a short fingerprint computed from the bytes of a file. Keep the original image untouched while you record its digest. Run the first command in PowerShell or the second in a Bash shell with <code>sha256sum</code>, from the Kernel checkout.</p>
+<pre><code>Get-FileHash -Algorithm SHA256 -LiteralPath build/riscv64-cvm-debug/bin/umicom-kernel.elf
+
+sha256sum build/riscv64-cvm-debug/bin/umicom-kernel.elf</code></pre>
+<p>Compare the result with <code>directFirmware.sha256</code> in <code>qualification/identity.json</code>. PowerShell may show uppercase letters and the receipt may show lowercase. Compare the value without regard to letter case.</p>
+<h2>3. Read the result beside the receipts</h2>
+<p>Run the diagnostic test from the Kernel checkout after following the build procedure in the guide.</p>
+<pre><code>ctest --test-dir build/riscv64-cvm-debug --verbose --no-tests=error -R &quot;^kernel[.]riscv64[.]cvm$&quot;</code></pre>
+<p>Look for <code>cvm.optimization=O0</code> and its case lines, then <code>cvm.optimization=O2</code> and its case lines. The guest prints <code>UMICOM_KERNEL_CVM_READY</code> at the end. Check that CTest also reports success. The runner checks that the firmware still has the expected digest after QEMU exits. If the receipt or image differs, rebuild the diagnostic and use a fresh run. Save the two receipts beside the transcript.</p>
+<p><strong>Recap.</strong> Keep the firmware identity, CVM receipt and case transcript together. Each records a different part of the same run.</p>
+<nav aria-label="Lesson links"><a href="204-match-cvm-console-cases-to-a-guest.html">Previous · Match CVM console cases to a guest</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/205-check-which-firmware-ran-the-cvm-cases.md">Markdown edition</a></nav>
+<p><a href="206-restore-an-arm64-page-table-root.html">Next · Restore an Arm64 page-table root</a></p>
+</article></main>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/configure-a-c-project-with-cmake.html
+
+PURPOSE:
+Configure and build the two C report sources using a separate CMake build folder.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Configure a C project with CMake — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Configure a C project with CMake</h1>
+<p>CMake reads a project description and writes instructions for another
+build tool. Here that tool is Ninja. Use the same pending-check calculation
+from the Make exercise and keep the generated files in a separate folder.</p>
+<h2>1. Prepare all four files</h2>
+<p>In your practice folder, save the following. The C example is the same
+project you used with Make.</p>
+<p><strong>main.c</strong></p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/main.c
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+#include &quot;report.h&quot;
+
+int main(void)
+{
+    unsigned pending;
+    if (!report_remaining(8U, 5U, &amp;pending)) {
+        fputs(&quot;The report counts do not fit.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    printf(&quot;Pending checks: %u\n&quot;, pending);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p><strong>report.h</strong></p>
+<pre><code class="language-c">/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/report.h
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#ifndef LEARNING_C_REPORT_H
+#define LEARNING_C_REPORT_H
+
+/* Publish the count only when the completed count fits the plan. */
+int report_remaining(unsigned planned, unsigned complete, unsigned *out);
+
+#endif
+</code></pre>
+<p><strong>report.c</strong></p>
+<pre><code class="language-c">/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/report_build/report.c
+ *
+ * PURPOSE:
+ *   Demonstrate the complete native check-report project.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stddef.h&gt;
+
+#include &quot;report.h&quot;
+
+int report_remaining(unsigned planned, unsigned complete, unsigned *out)
+{
+    if (out == NULL || complete &gt; planned) {
+        return 0;
+    }
+
+    *out = planned - complete;
+    return 1;
+}
+</code></pre>
+<p><strong>CMakeLists.txt</strong></p>
+<pre><code class="language-cmake"># Umicom Bits2Banking
+# File: labs/native/first-c-programs/course-outline/report_build/CMakeLists.txt
+#
+# PURPOSE:
+#   Demonstrate the complete native check-report project.
+#
+# AUTHOR AND ORGANISATION:
+# Sammy Hegab
+# Umicom Foundation
+#
+# LICENCE:
+# MIT
+
+cmake_minimum_required(VERSION 3.24)
+project(CheckReport LANGUAGES C)
+
+add_executable(check_report main.c report.c)
+set_target_properties(check_report PROPERTIES
+    C_STANDARD 23
+    C_STANDARD_REQUIRED YES
+    C_EXTENSIONS NO
+)
+</code></pre>
+<p><code>add_executable</code> names the output and lists both C source files. The
+properties request C23 and turn off compiler extensions for this target.
+CMake creates Ninja&#39;s instructions during <strong>configuration</strong>. Ninja reads
+them and invokes GCC when you build.</p>
+<h2>2. Configure, build and run</h2>
+<p>Check <code>cmake --version</code> and <code>ninja --version</code>. Run the following commands
+from the folder with <code>CMakeLists.txt</code>, one line at a time.</p>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">cmake -S . -B build-cmake -G Ninja -DCMAKE_C_COMPILER=gcc
+cmake --build build-cmake
+.\build-cmake\check_report.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">cmake -S . -B build-cmake -G Ninja -DCMAKE_C_COMPILER=gcc-14
+cmake --build build-cmake
+./build-cmake/check_report
+</code></pre>
+<p>Expected terminal output from the program (mock-up):</p>
+<pre><code class="language-text">Pending checks: 3
+</code></pre>
+<p><code>-S .</code> selects the current folder as the source. <code>-B build-cmake</code> keeps
+the generated files in their own directory. If CMake cannot find the
+compiler, check the setup for your shell. If an old build directory
+contains a different compiler choice, choose a new build directory for
+this exercise.</p>
+<h2>Exercise and explanation</h2>
+<p>Change the completed count to four and build again with
+<code>cmake --build build-cmake</code>. Launch the executable from the build folder.
+It prints four pending checks. Keep the CMake file as it is because
+the source filenames and target are still the same.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">pending = 8 - 5
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned pending = 8U - 5U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int pending = 8 - 5;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 8 - 5; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">pending = 8 - 5
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $8, %eax
+    subl $5, %eax
+    ret
+</code></pre>
+<p>Result: 3. Changing the build tool leaves the calculation the same.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="build-a-c-program-with-make.html">Previous · Build a C program with Make</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="link-to-a-static-c-library.html">Next · Link to a static C library</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

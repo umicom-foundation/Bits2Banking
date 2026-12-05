@@ -1,0 +1,176 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/repeat-checks-and-choose-an-action.html
+
+PURPOSE:
+Use a nested loop and a status switch to walk through local checks.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repeat checks and choose an action — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Repeat checks and choose an action</h1>
+<p>A runner tries three local checks in each of two groups. Some checks are
+skipped because an optional input is absent. A stop status ends the current
+group. Only passed checks go into the total.</p>
+<p>Read <a href="05-repeat-with-a-boundary.html">Repeating work with a loop</a> first.</p>
+<h2>1. Trace the two counters</h2>
+<p>The outer loop chooses the group. Each time it starts another group,
+the inner loop starts its check counter at one. Without a stop status,
+the inner loop would try checks 1, 2 and 3 before returning to the
+outer loop. This is a <strong>nested loop</strong>.</p>
+<h2>2. Save the complete program</h2>
+<p>Save as <code>check_runs.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/check_runs.c
+ *
+ * PURPOSE:
+ *   Use a nested loop and a status switch to walk through local checks.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    enum { skip, pass, stop };
+    unsigned passed = 0U;
+
+    for (int group = 1; group &lt;= 2; ++group) {
+        for (int check = 1; check &lt;= 3; ++check) {
+            int result = pass;
+            if (check == 2) {
+                result = skip;
+            }
+            if (group == 2 &amp;&amp; check == 3) {
+                result = stop;
+            }
+
+            printf(&quot;Group %d check %d: &quot;, group, check);
+            switch (result) {
+            case pass:
+                puts(&quot;pass&quot;);
+                ++passed;
+                break;
+            case skip:
+                puts(&quot;skip&quot;);
+                continue;
+            case stop:
+                puts(&quot;stop this group&quot;);
+                break;
+            }
+
+            if (result == stop) {
+                break;
+            }
+        }
+    }
+
+    printf(&quot;Passed: %u\n&quot;, passed);
+    return 0;
+}
+</code></pre>
+<p>The <code>enum</code> declaration gives three integer constants names. The <code>switch</code>
+compares the current result with each named <code>case</code>. In the pass case,
+<code>break</code> leaves the switch, and the loop continues with the code below it.
+In the skip case, <code>continue</code> applies to the inner <code>for</code> loop. The next
+check is tried after the counter increases.</p>
+<p>A stop uses two breaks. The first leaves the switch. The check below
+it then exits the inner loop, so the outer loop can continue. A
+<code>break</code> leaves the nearest enclosing loop or switch.</p>
+<h2>3. Build and run</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic check_runs.c -o check_runs.exe
+.\check_runs.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic check_runs.c -o check_runs
+./check_runs
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Group 1 check 1: pass
+Group 1 check 2: skip
+Group 1 check 3: pass
+Group 2 check 1: pass
+Group 2 check 2: skip
+Group 2 check 3: stop this group
+Passed: 3
+</code></pre>
+<h2>4. Read an unconditional branch</h2>
+<p>A <code>goto</code> jumps to a named label in the same function. You may see a forward
+jump to a single cleanup section once a C function has several resources to
+release. This program has no resources to release. Its two breaks make the
+scope of the stop visible. Look up <code>goto</code> and the other control words in the
+<a href="../../c23-keyword-reference/lessons/02-choose-and-repeat.html">C23 keyword reference</a>.</p>
+<h2>Exercise and explanation</h2>
+<p>Change the stop condition to <code>group == 1 &amp;&amp; check == 1</code>. Now the first
+group stops immediately, and the second group still tries all three
+checks. It passes checks one and three, so the total is two. This
+change makes the difference between stopping one group and stopping
+the whole program easy to see.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">group 1 passes twice; group 2 passes once
+total = passes in group 1 + passes in group 2
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">unsigned passed = 2U + 1U;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int passed = 2 + 1;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 2 + 1; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">passed = 2 + 1
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $2, %eax
+    addl $1, %eax
+    ret
+</code></pre>
+<p>Result: 3 passes for the original run. The complete C program shows how each control-flow decision produces those counts.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="trace-a-wrong-result.html">Previous · Trace a wrong result in C</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <!-- Keep the earlier route as a shortcut. The sequence now includes the new lesson. <a rel="next" href="09-arrays-and-valid-positions.html">Next · Keep several values in an array</a> -->
+<a rel="next" href="compare-c-and-inline-assembly.html">Next · Compare C and inline assembly</a>
+<a href="09-arrays-and-valid-positions.html">Next · Keep several values in an array</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-d/lessons/group-release-checks-with-d.html
+
+PURPOSE:
+Teach group release checks with d through a worked example.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group release checks with D — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Group release checks with D</h1>
+<p>The <a href="02-contracts-and-unit-tests.html">contract lesson</a> checked one returned number. In this example a function has to return two related numbers: how many release-check groups are full, and how many checks are left. You will also check what happens to the previous result if the next request is invalid.</p>
+<h2>1. Check the tools and count the groups on paper</h2>
+<p>Use <a href="../../../lessons/03-native-code/learning-d/foundations/01-set-up-the-d-tools.md">Set up the D tools</a> if needed. In your practice folder, run <code>dmd --version</code> in PowerShell or <code>ldc2 --version</code> in Bash. With 14 checks and a group size of 4, three groups use 12 checks and 2 remain. With a group size of 0, the function must stop before it divides.</p>
+<p><img src="../../../assets/illustrations/release-checks/d-group-totals.png" style="max-width:100%;height:auto" alt="Diagram showing that a valid grouping stores 3 and 2, while a rejected grouping leaves the earlier result alone"></p>
+<h2>2. Put the two values in one result</h2>
+<p>A <code>struct</code> groups fields that belong together. <code>GroupTotals</code> has two <code>uint</code> fields. A <code>uint</code> holds an unsigned whole number. The helper accepts only counts from 0 to 1,000 and group sizes from 1 to 1,000. It returns <code>true</code> when it writes a result. <code>ref</code> lets it update the <code>result</code> variable that the caller supplies. The assignment happens after both checks, so a rejected request leaves the caller&#39;s previous value in place.</p>
+<p>Create <code>group_release_checks.d</code> in your practice folder and type the complete program. The <code>unittest</code> block checks an ordinary request, an empty release, and rejected requests. The rejected cases use a result containing <code>7</code> and <code>8</code>, which makes it easy to see whether the function changed it.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/languages/d-first-program/group_release_checks.d
+ *
+ * PURPOSE:
+ * Compare valid and invalid release-group requests and retain the earlier result on failure.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+import std.stdio : stderr, writefln;
+
+struct GroupTotals
+{
+    uint fullGroups;
+    uint remaining;
+}
+
+bool tryGroupChecks(uint checks, uint groupSize, ref GroupTotals result) @safe pure nothrow
+{
+    if (checks &gt; 1000 || groupSize == 0 || groupSize &gt; 1000)
+        return false;
+
+    // Publish both numbers together after checking the input.
+    result = GroupTotals(checks / groupSize, checks % groupSize);
+    return true;
+}
+
+unittest
+{
+    GroupTotals result;
+
+    assert(tryGroupChecks(14, 4, result));
+    assert(result.fullGroups == 3 &amp;&amp; result.remaining == 2);
+    assert(tryGroupChecks(0, 4, result));
+    assert(result.fullGroups == 0 &amp;&amp; result.remaining == 0);
+
+    result = GroupTotals(7, 8);
+    assert(!tryGroupChecks(14, 0, result));
+    assert(!tryGroupChecks(1001, 4, result));
+    assert(!tryGroupChecks(14, 1001, result));
+    assert(result.fullGroups == 7 &amp;&amp; result.remaining == 8);
+}
+
+int main()
+{
+    GroupTotals result;
+    if (!tryGroupChecks(14, 4, result))
+    {
+        stderr.writeln(&quot;Cannot group the supplied checks.&quot;);
+        return 1;
+    }
+
+    writefln(&quot;Full groups: %s&quot;, result.fullGroups);
+    writefln(&quot;Remaining: %s&quot;, result.remaining);
+    return 0;
+}
+</code></pre>
+<h2>3. Compile with tests enabled and run</h2>
+<p>Run one line at a time and stop if the compiler reports an error.</p>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">dmd -unittest -of=group-release-checks.exe group_release_checks.d
+.\group-release-checks.exe --DRT-testmode=run-main
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">ldc2 -unittest -of=group-release-checks group_release_checks.d
+./group-release-checks --DRT-testmode=run-main
+</code></pre>
+<p>The D runtime runs the tests before the example in <code>main</code>. It may print a test summary. The example itself should display:</p>
+<pre><code class="language-text">Full groups: 3
+Remaining: 2
+</code></pre>
+<p>If you see application output without the tests you intended, check that the compile command has <code>-unittest</code> and that you ran the rebuilt executable. The source uses <code>@safe</code> for D&#39;s safe-code restrictions, <code>pure</code> to restrict access to outside state, and <code>nothrow</code> because this small helper reports invalid inputs through <code>false</code>.</p>
+<h2>Exercise and explanation</h2>
+<p>Change the first expected remainder from <code>2</code> to <code>1</code>, rebuild, and run again. The assertion should fail before the application output appears. Restore <code>2</code> and repeat until the example prints both totals. For the same calculation in another language, continue with <a href="../../learning-java/lessons/group-release-checks-in-java.html">Group release checks in Java</a>.</p>
+<details><summary>Compare the operation in other languages</summary>
+
+<p>With 14 checks and 4 per group, the remainder is 2. All examples assume a nonnegative count and a positive group size.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">return the remainder when checks is divided by group_size
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int sample(int checks, int group_size)
+{
+    return checks % group_size;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int sample(int checks, int groupSize) {
+    return checks % groupSize;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    int checks = 14;
+    int group_size = 4;
+    return checks % group_size;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def sample(checks, group_size):
+    return checks % group_size
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>Pass the two inputs in <code>edi</code> and <code>esi</code>. The signed division leaves the remainder in <code>edx</code>. The result is in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl sample
+sample:
+    movl %edi, %eax
+    cltd
+    idivl %esi
+    movl %edx, %eax
+    ret
+</code></pre>
+</details><nav aria-label="Course"><a rel="prev" href="02-contracts-and-unit-tests.html">Previous · Describe a contract and run D unit tests</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="03-apply-a-function-to-a-sequence.html">Next · Apply an existing function to a sequence</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

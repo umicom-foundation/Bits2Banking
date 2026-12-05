@@ -1,0 +1,67 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/218-confirm-the-x64-page-table-root.html
+
+PURPOSE:
+Read back an x64 root and verify restoration after refusal.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Confirm the x64 page-table root | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Confirm the x64 page-table root</h1>
+<p>The x64 paired-program test switches between two address spaces. Each program can use the same numbers for its instruction and data addresses, so the kernel checks which page-table root is active before it uses either saved context.</p>
+<h2>1. Follow the switch request</h2>
+<p>Open <code>arch/x86_64/boot_staged_root_switch.c</code> in the Kernel checkout. CR3 holds the active page-table root for this image. The input names the root the caller expects to be active and the root the caller wants to select.</p>
+<pre><code>Read the current CR3.
+If it differs from the expected root, stop before any write.
+If it already matches the requested root, keep it.
+Otherwise write and read back the requested root.
+If the new value cannot be confirmed, restore and check the incoming root.</code></pre>
+<p>The cooperative handler edits the saved frame after it confirms the new root. The sequential test also checks the root before it reads the program's data or restores the caller's tables.</p>
+<h2>2. Run the local controls</h2>
+<p>Use the hosted build in <code>docs/X86_64_EXECUTABLE_ADMISSION.md</code>. Run these cases in PowerShell or Bash from the Kernel checkout.</p>
+<pre><code>ctest --test-dir build/host-x64-pages --output-on-failure --no-tests=error -R &quot;^kernel[.]x86_early_user_pair_root[.](stale|rollback|restore-fails)$&quot;</code></pre>
+<p>Expect three cases. The host tests use ordinary integers for CR3 and check the order in which the selector calls the model. They do not change your computer's page tables.</p>
+<h2>3. Read the model on paper</h2>
+<p>In <code>tests/x86_early_page_tables/early_user_pair_root_tests.c</code>, the incoming root is <code>0x100000</code> and the requested peer is <code>0x125000</code>. Compare the outcome of each row.</p>
+<pre><code>Case             Writes recorded       End of the model
+stale            none                  incoming root was never confirmed
+rollback         peer, then first      first root confirmed
+restore-fails    peer, then first      first root could not be confirmed</code></pre>
+<p>Both of the last two rows record two writes. The difference is the value read back after restoration. In the native cooperative test either refusal stops the attempted context switch before the next user frame is installed.</p>
+<h2>4. Compare two CR3 observations</h2>
+<p>The writer returns the CR3 value it read back just after the write. The selector then reads CR3 separately. Follow these two cases in the same hosted model.</p>
+<table>
+<thead><tr><th scope="col">Case</th><th scope="col">What the model reports</th><th scope="col">What the selector does</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>candidate-read-disagrees</code></th><td>The write reports the peer. The separate read sees another root.</td><td>Restore the incoming root and report a refusal.</td></tr>
+<tr><th scope="row"><code>restore-read-disagrees</code></th><td>The rollback write reports the incoming root. The separate read sees another root.</td><td>Report that restoration failed.</td></tr>
+</tbody>
+</table>
+<pre><code>ctest --test-dir build/host-x64-pages --output-on-failure --no-tests=error -R &quot;^kernel[.]x86_early_user_pair_root[.](candidate-read-disagrees|restore-read-disagrees)$&quot;</code></pre>
+<p>Both cases record two writes and three separate reads. Mark the first read as the check before writing, the second as the check after selecting the peer and the third as the check after rollback.</p>
+<p><strong>Recap.</strong> Check which root is active. Treat restoring it as a separate operation with its own readback.</p>
+<nav aria-label="Lesson links"><a href="217-save-a-pi4-firmware-record.html">Previous · Save a Pi 4 firmware record</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/218-confirm-the-x64-page-table-root.md">Markdown edition</a> · <a href="219-return-a-refused-timer-to-boot.html">Next · Return a refused timer to boot</a></nav>
+</article></main>
+</body>
+</html>

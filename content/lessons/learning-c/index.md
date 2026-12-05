@@ -1,8 +1,15 @@
 # Learning C
 
+<!-- The short equipment-loan workshop is still available under project practice.
 ## Start learning C
 
 [Begin the five-lesson C basics course](equipment-desk/index.md). Set up your tools, work with whole numbers and build a program that keeps an equipment loan count.
+-->
+
+Learn how a C program goes from a text file to something your computer can
+run. Then work through short programs before moving on to records, files
+and applications. If files, folders and terminals are new to you, begin with
+[Introduction to Computers](../00-getting-started/index.md).
 
 ## Before the first exercise
 
@@ -44,6 +51,8 @@ Start here to practise printing, variables, keyboard input, decisions, `for` and
 5. [Repeating work with a loop](05-repeat-with-a-boundary.md)
 6. [Writing and calling a function](06-functions-with-a-contract.md)
 7. [Test what you promised and understand failures](07-check-results-and-errors.md)
+8. [Type and save a C file in your editor](type-and-save-your-first-check.md)
+9. [Build, run and test your first C check](build-run-and-test-your-first-check.md)
 
 ## Begin with one small project
 
@@ -56,18 +65,126 @@ Prepare the tools for C, then use the same journey to learn two things in order.
 
 Use this project to practise what you learned in First programs.
 
+You can also [build an equipment loan report](equipment-desk/index.md) or
+[average three response times](average-three-response-times.md). The average
+exercise starts at the editor and ends with a small report in the terminal.
+
+## C practice: build, read input and check results
+
+After the response-time exercise, work through these lessons to see how a
+C program is built, reads input, makes decisions and reports its results.
+
+1. [Follow one C file through the compiler](follow-one-file-through-the-compiler.md)
+2. [Read and write one character in C](read-and-write-one-character.md)
+3. [Divide work into batches](divide-work-into-batches.md)
+4. [Follow an address and check flags](follow-an-address-and-check-flags.md)
+5. [Trace a wrong result in C](trace-a-wrong-result.md)
+6. [Repeat checks and choose an action](repeat-checks-and-choose-an-action.md)
+7. [Compare C and inline assembly](compare-c-and-inline-assembly.md) (optional compiler-specific follow-up)
+
+## Characters and operators
+
+[Practise with characters and operators](characters-and-operators.md) after the single-character exercise. Format a report, count check codes, calculate a signed adjustment and read fields from a report byte.
+
 ## Working with more information
 
 Learn arrays, structures, pointers and separate source files after the first programs.
 
 1. [Keep several values in an array](09-arrays-and-valid-positions.md)
+2. [Keep status labels in a table](keep-status-labels-in-a-table.md)
+3. [Sort and find test durations](sort-and-find-test-durations.md)
 2. [Group related values in a structure](12-structures-and-complete-results.md)
 3. [Let a function read memory you still own](10-pointers-and-borrowing.md)
 4. [Connect declarations, source files and the linker](15-headers-objects-and-linking.md)
 
+## Where the course goes next
+
+```text
+Tools and program structure -> First programs -> A short project
+                                |
+                                v
+                    Arrays, strings, pointers and records
+                                |
+                                v
+                    Files and memory -> Build and link
+                                |
+                                v
+                    Command-line and desktop applications
+```
+
+| What you want to learn | Open these lessons |
+| --- | --- |
+| Read and format input and output | [The average exercise](average-three-response-times.md) covers input, formatting, escape sequences and validation. |
+| Choose and repeat | [Decisions](04-decisions-and-valid-input.md), [loops](05-repeat-with-a-boundary.md) and [the C23 control-flow keywords](../03-native-code/c23-keyword-reference/02-choose-and-repeat.md). |
+| Work with strings, arrays and records | [Arrays](09-arrays-and-valid-positions.md), [string boundaries](19-length-capacity-and-terminators.md) and [structures](12-structures-and-complete-results.md). |
+| Put code into functions and work with memory | [Functions](06-functions-with-a-contract.md), [pointers](10-pointers-and-borrowing.md), [allocation](20-allocation-outputs-and-lifetimes.md) and [callbacks](13-function-pointers-and-test-doubles.md). |
+| Work with files and handle errors | [Read a file](22-open-read-and-close-a-file.md) and [distinguish EOF from an error](23-chunks-eof-and-read-errors.md). |
+| Follow the build and inspect Assembly | [Build stages](26-read-the-build-map.md), [generated Assembly](28-inspect-generated-assembly.md) and [CMake](../../simple-steps/course-guides/learning-cmake.md). |
+| Build a larger application | [Work through a treasury console project](../../start/computer-to-c/tms-cash-forecast/index.md), then [learn how GTK4 connects a button to C code](../06-umicom/learning-gtk4/02-connect-a-button-to-a-shared-rule.md). |
+
 ## Review and practise
 
 [Review the C basics](foundations/03-review-the-c-basics.md) after the first programs and the lessons on arrays, structures and pointers. Then [read and write a forecast note](foundations/04-read-and-write-a-forecast-note.md), [follow a cash forecast in C](../../start/computer-to-c/tms-cash-forecast/index.md) or [sketch a registration form and a login page](foundations/05-sketch-registration-and-login.md).
+
+## Standard-library headers and maths
+
+1. [Choose a standard-library header](choose-a-standard-library-header.md)
+2. [Measure magnitudes and distances](measure-magnitudes-and-distances.md)
+3. [Calculate with angles](calculate-with-angles.md)
+4. [Work with exponents and logarithms](work-with-exponents-and-logarithms.md)
+
+## Recursion
+
+1. [Trace a recursive function](trace-a-recursive-function.md)
+
+## Memory allocation
+
+1. [Allocate and release a table](allocate-and-release-a-table.md)
+2. [Grow a table with realloc](grow-a-table-with-realloc.md)
+
+## File handling
+
+1. [Write and read a text file](write-and-read-a-text-file.md)
+2. [Read formatted fields from a file](read-formatted-fields-from-a-file.md)
+3. [Read a fixed record at an offset](read-a-fixed-record-at-an-offset.md)
+
+## Tables, text and file streams
+
+[Practise with tables, text, and streams](report-data-practice.md). Read a two-dimensional table, look up ASCII bytes and compare a binary file with its source bytes.
+
+## Build tools and libraries
+
+1. [Build a C program with Make](build-a-c-program-with-make.md)
+2. [Configure a C project with CMake](configure-a-c-project-with-cmake.md)
+3. [Link to a static C library](link-to-a-static-c-library.md)
+4. [Load a shared C library](load-a-shared-c-library.md)
+5. [Test static and shared C libraries](test-static-and-shared-c-libraries.md)
+
+## Declared types and linked records
+
+1. [Give a type a name with typedef](give-a-type-a-name-with-typedef.md)
+2. [Name states with an enum](name-states-with-an-enum.md)
+3. [Group fields in a structure](group-fields-in-a-structure.md)
+4. [Choose a union member with a tag](choose-a-union-member-with-a-tag.md)
+5. [Read and change bitfields](read-and-change-bitfields.md)
+6. [Link records into a list](link-records-into-a-list.md)
+
+## Desktop programs and reports
+
+1. [Write your first GTK4 window](open-a-first-gtk4-window.md)
+2. [Change a report when a button is clicked](complete-a-check-with-a-gtk4-button.md)
+3. [Lay out a window and add a Help menu](add-a-gtk4-help-menu.md)
+4. [Read a check count from SQLite in C](read-a-check-count-with-sqlite.md)
+5. [Read a local HTTP reply with libcurl](read-a-local-http-response-with-libcurl.md)
+6. [Draw a check progress bar with SDL2](draw-check-progress-with-sdl2.md)
+7. [Update a terminal checklist with ncurses](update-a-report-with-ncurses.md)
+8. [Build a complete command-line check report](build-a-command-line-check-report.md)
+9. [Check a report number and label before using them](check-the-number-and-label.md)
+
+<!-- Earlier numbering is retained. The new library examples come before the same report exercises.
+5. [Build a complete command-line check report](build-a-command-line-check-report.md)
+6. [Check a report number and label before using them](check-the-number-and-label.md)
+-->
 
 ## Further study: systems programming
 
@@ -138,3 +255,11 @@ Continue with preprocessing, assembly, object files, linking and incremental bui
 1. [Read diagnostics at the stage that produced them](31-read-diagnostics-by-stage.md)
 1. [Observe which files an incremental build rebuilds](32-observe-incremental-rebuilds.md)
 1. [Review and extend a complete native consumer](33-review-a-complete-native-consumer.md)
+
+## Optional appendix: edit files in a terminal
+
+Use GNU `ed` to open, update and check a short practice file from a terminal.
+
+1. [Open a file and show its lines in ed](open-and-list-a-file-in-ed.md)
+2. [Edit and save the report notes](change-and-save-a-file-in-ed.md)
+3. [Move, copy and find lines in ed](move-copy-and-find-lines-in-ed.md)

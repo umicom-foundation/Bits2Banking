@@ -61,6 +61,22 @@ Suppose you added a fifth lesson to a course. The lesson opens from a direct lin
 3. If several jobs report the same missing lesson, fix the shared course files once. A skipped deployment means the publication job did not run. Check its build first.
 4. After publishing the correction, open the run for the new commit. Check the course tests, site build and deployment individually. Finally, open the lesson from the published course home.
 
+## Find a lesson linked before its files were published
+
+On 2 December 2026 the Systems subject page linked to two Raspberry Pi 4 lessons. A learner could click their titles, but that revision contained neither lesson page. The course’s own list also ended one lesson pair earlier. The same mismatch appeared in three GitHub workflows.
+
+1. Open the [failed site check](https://github.com/umicom-foundation/Bits2Banking/actions/runs/46794331278). Under **Verify course order and offline learning packs**, find `test_subject_directory_includes_every_course_and_preserves_lesson_order`. It compares links on the subject page with the list in `course.json`. The two extra paths begin with `164-trace` and `165-identify`.
+2. In PowerShell, open the Bits2Banking Git checkout. Type these two commands. Each asks Git which lesson files were saved in one particular commit. You can stay on your current branch.
+
+```powershell
+git ls-tree -r --name-only 713af04c -- content/courses/umicom-kernel-from-scratch/lessons/164-trace-the-pi-4-timer-interrupt.html content/courses/umicom-kernel-from-scratch/lessons/165-identify-the-pi-4-interrupt-controller.html
+git ls-tree -r --name-only 85673621 -- content/courses/umicom-kernel-from-scratch/lessons/164-trace-the-pi-4-timer-interrupt.html content/courses/umicom-kernel-from-scratch/lessons/165-identify-the-pi-4-interrupt-controller.html
+```
+
+   The first command should print no paths and the second should print both HTML files. If Git reports an unknown revision, open the commits directly on GitHub. [Earlier revision](https://github.com/umicom-foundation/Bits2Banking/tree/713af04c3fb0036aea0eda7e9a4cd76a1ba7a451) · [Corrected revision](https://github.com/umicom-foundation/Bits2Banking/commit/856736210ef073ccc14540b72099582c3e56c04c).
+3. For a similar failure in your own course, place each completed HTML lesson and its Markdown manuscript in their course folders. Add the pair to `course.json` in teaching order. Open both pages from the course index and the subject directory. Include the current pack entries and resource checksums with those files.
+4. Open the [site validation for the corrected commit](https://github.com/umicom-foundation/Bits2Banking/actions/runs/46797150175). Then open the [publication run](https://github.com/umicom-foundation/Bits2Banking/actions/runs/46797150273) and find its **deploy** job. The first result tells you the checks passed. The second tells you this revision was published.
+
 [Repair an offline course after editing a lesson](repair-an-offline-course-after-editing-a-lesson.md) shows how to register the missing lesson and check its file contents.
 
 [Find the offline setup guide](../start/study-on-any-device.md)

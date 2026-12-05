@@ -1,0 +1,54 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/framework-and-finance/studio-workflows/lessons/check-an-applied-studio-patch.html
+
+PURPOSE:
+Verify the saved files from one reviewed patch before deciding what to test.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check the files from an applied Studio patch — Bits2Banking</title>
+<link rel="stylesheet" href="../../course.css">
+<link rel="stylesheet" href="../../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="icon" href="../../../../assets/branding/umicom.ico">
+</head>
+<body>
+<header class="site">
+<img class="umicom-wordmark" src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom">
+<h1>Check the files from an applied Studio patch</h1>
+</header>
+<main>
+<p>A patch is a proposed set of file changes. In Studio, approval records a decision about the proposal. Apply writes the approved changes to the workspace. Checking the applied files reads them back and compares their current bytes with the proposal.</p>
+<h2>Before you start</h2>
+<p>Use a disposable practice project and a Studio build that offers Check Applied Files in AI Patch Review. For the hands-on route, you need one recorded patch ready to review. You can also follow the example on paper and use the next lesson to run a local test.</p>
+<h2>Check one patch</h2>
+<ol>
+<li>Open <strong>AI Patch Review</strong>. Read the patch ID and file paths. Review the proposed edit before choosing <strong>Approve Patch</strong>.</li>
+<li>Select <strong>Apply Patch</strong> and use the same patch ID. Stop if the operation reports a conflict or incomplete recovery.</li>
+<li>Select <strong>Show Action History</strong>. Find the approval and the apply result. Note the ID beside the file list.</li>
+<li>Select <strong>Check Applied Files</strong>. Confirm the result names the same patch. Check that the number of matching files equals the total.</li>
+<li>Open the changed file in your practice project and make a harmless saved edit. Check again. The readback should identify the first file whose bytes differ. Restore your practice edit, save and repeat the check.</li>
+</ol>
+<h2>Read the result</h2>
+<figure><figcaption>Example output for a one-file patch</figcaption><pre>Patch studio.practice
+Applied files verified: 1/1.
+Project validation: no build or test was started.</pre></figure>
+<p>If the patch removed a file, the check expects that path to be absent. If the result names a file, inspect it in the project before you apply or revert anything. A saved change, a missing file or a read problem can stop the check.</p>
+<h2>Recap</h2>
+<p>Record three observations for the same patch ID: the approval, the file operation and the readback. The next lesson runs a test separately and saves the evidence.</p>
+<nav aria-label="Lesson sequence"><a href="../index.html">Course contents</a> · <a href="read-incomplete-ctest-console-results.html">Previous lesson</a> · <a href="keep-build-and-test-evidence.html">Next lesson</a></nav>
+</main>
+<footer>Umicom Foundation</footer>
+</body>
+</html>

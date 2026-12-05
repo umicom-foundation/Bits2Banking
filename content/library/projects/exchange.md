@@ -20,6 +20,12 @@ MIT for original learning material.
 
 An exchange brings together orders to buy and sell. A trading exercise can model the orders before introducing network or settlement code.
 
+## Learn in the Exchange desktop
+
+- [Open Help and Learn in Exchange](../../lessons/exchange/open-help-and-learn-in-exchange.md)
+- [Read a practice Exchange order book](../../lessons/exchange/read-a-practice-exchange-order-book.md)
+- [Trace an Exchange fill to local settlement](../../lessons/exchange/trace-an-exchange-fill-to-local-settlement.md)
+
 ## Match two sample orders
 
 1. Write a bid to buy 3 units at up to 10 and an offer to sell 2 at 10.

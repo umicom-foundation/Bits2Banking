@@ -1,0 +1,146 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/calculate-with-angles.html
+
+PURPOSE:
+Calculate trigonometric values in radians and recover a displayed angle.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculate with angles — Bits2Banking</title>
+  <link rel="stylesheet" href="../course.css">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+</head>
+<body>
+<a href="#main">Skip to lesson</a>
+<header><strong>Bits2Banking · Learning C</strong></header>
+<main id="main">
+<h1>Calculate with angles</h1>
+<p>A drawing tool needs to place a short marker at a 30-degree angle. If
+the marker is one unit long, its horizontal component is the cosine and
+its vertical component is the sine. Tangent gives the slope for this
+angle.</p>
+<h2>1. Convert degrees to radians</h2>
+<p>One full turn is 360 degrees or <code>2 × pi</code> radians. Multiply degrees by
+<code>pi / 180</code> before calling the maths functions. To display degrees again,
+multiply the radian result by <code>180 / pi</code>.</p>
+<h2>2. Save the program</h2>
+<p>Save as <code>measure_angle.c</code>.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/measure_angle.c
+ *
+ * PURPOSE:
+ *   Calculate trigonometric values in radians and recover a displayed angle.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;math.h&gt;
+#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    double pi = acos(-1.0);
+    double degrees = 30.0;
+    double angle = degrees * pi / 180.0;
+
+    double rise = sin(angle);
+    double run = cos(angle);
+    double slope = tan(angle);
+
+    printf(&quot;Angle in radians: %.3f\n&quot;, angle);
+    printf(&quot;Sine: %.3f\n&quot;, rise);
+    printf(&quot;Cosine: %.3f\n&quot;, run);
+    printf(&quot;Tangent: %.3f\n&quot;, slope);
+    printf(&quot;From sine: %.1f degrees\n&quot;, asin(rise) * 180.0 / pi);
+    printf(&quot;From cosine: %.1f degrees\n&quot;, acos(run) * 180.0 / pi);
+    printf(&quot;From tangent: %.1f degrees\n&quot;, atan(slope) * 180.0 / pi);
+    return 0;
+}
+</code></pre>
+<p><code>sin</code>, <code>cos</code> and <code>tan</code> take radians. <code>asin</code>, <code>acos</code> and <code>atan</code> return
+radians. <code>asin</code> and <code>acos</code> take values from -1 to 1. Each inverse selects
+a result from its own interval because several angles can give the
+same value. The angle of 30 degrees lies in all three intervals used
+here. Near 90 degrees, tangent is unsuitable for representing a
+near-vertical direction.</p>
+<h2>3. Build and run</h2>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic measure_angle.c -o measure_angle.exe
+.\measure_angle.exe
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic measure_angle.c -lm -o measure_angle
+./measure_angle
+</code></pre>
+<p>Expected terminal output (mock-up):</p>
+<pre><code class="language-text">Angle in radians: 0.524
+Sine: 0.500
+Cosine: 0.866
+Tangent: 0.577
+From sine: 30.0 degrees
+From cosine: 30.0 degrees
+From tangent: 30.0 degrees
+</code></pre>
+<p>The display rounds the values. Keep the original floating-point results
+for calculations instead of reusing the printed numbers as inputs.</p>
+<h2>Exercise and explanation</h2>
+<p>Try 45 degrees. Sine and cosine should each display 0.707 and tangent
+1.000. If the results look very different, check that you converted
+degrees to radians before calling the functions.</p>
+<details><summary>Compare the same operation in other languages</summary>
+
+<p>These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in <code>eax</code>. The Umicom C examples return it from <code>main</code>.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">half turn has 180 degrees; quarter turn is half of that
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int quarter_turn = 180 / 2;
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">int quarterTurn = 180 / 2;
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void) { return 180 / 2; }
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">quarter_turn = 180 // 2
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax)</strong></p>
+<pre><code class="language-asm">.text
+.globl compare_result
+compare_result:
+    movl $180, %eax
+    shrl $1, %eax
+    ret
+</code></pre>
+<p>Result: 90 degrees. The complete C example uses the same half-turn relationship to convert degrees to and from radians.</p>
+</details>
+<nav aria-label="Course">
+  <a rel="prev" href="measure-magnitudes-and-distances.html">Previous · Measure magnitudes and distances</a>
+  <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning map</a>
+  <a rel="next" href="work-with-exponents-and-logarithms.html">Next · Work with exponents and logarithms</a>
+</nav>
+</main>
+<footer>Sammy Hegab · Umicom Foundation · MIT</footer>
+</body>
+</html>

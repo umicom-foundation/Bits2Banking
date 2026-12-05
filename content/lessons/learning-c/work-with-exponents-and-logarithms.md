@@ -1,0 +1,160 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/work-with-exponents-and-logarithms.md
+
+PURPOSE:
+Use natural and base-ten logarithms and evaluate a small calibration polynomial.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+# Work with exponents and logarithms
+
+An instrumentation display may need to show readings that cover several
+orders of magnitude. Base-ten logarithms make powers of ten easy to compare.
+This exercise also shows a natural logarithm and a small calibration formula.
+
+## 1. Read the operations
+
+- `log(x)` gives the natural logarithm of a positive value.
+- `exp(x)` gives `e` raised to that power. In this example `exp(log(8.0))`
+  gives a value close to eight.
+- `log10(x)` gives the base-ten logarithm. Three powers of ten make 1,000,
+  so `log10(1000.0)` gives 3.
+
+Check input ranges before calling these functions with data from a user
+or file. The logarithms here start with fixed positive values.
+
+## 2. Save the example
+
+Save as `scale_readings.c`.
+
+```c
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/scale_readings.c
+ *
+ * PURPOSE:
+ *   Use natural and base-ten logarithms and evaluate a small calibration polynomial.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include <math.h>
+#include <stdio.h>
+
+int main(void)
+{
+    double ratio = 8.0;
+    double signal = 1000.0;
+    double sample = 2.0;
+    double natural = log(ratio);
+    double calibrated = (2.0 * sample + 3.0) * sample + 1.0;
+
+    printf("Natural log of %.1f: %.3f\n", ratio, natural);
+    printf("Recover the ratio: %.1f\n", exp(natural));
+    printf("Base-ten log of %.1f: %.1f\n", signal, log10(signal));
+    printf("Calibration at %.1f: %.1f\n", sample, calibrated);
+    return 0;
+}
+```
+
+The calibration expression is `2x² + 3x + 1`. Group it as
+`(2x + 3)x + 1` and follow the operations from left to right. For an input
+of two, the grouped expression gives 15. A function called `poly`
+appears in some older environments. It is not part of the C standard
+library. The explicit expression works with ordinary standard C.
+
+## 3. Build and run
+
+PowerShell:
+
+```powershell
+gcc -std=c23 -Wall -Wextra -Wpedantic scale_readings.c -o scale_readings.exe
+.\scale_readings.exe
+```
+
+Bash:
+
+```bash
+gcc-14 -std=c23 -Wall -Wextra -Wpedantic scale_readings.c -lm -o scale_readings
+./scale_readings
+```
+
+Expected terminal output (mock-up):
+
+```text
+Natural log of 8.0: 2.079
+Recover the ratio: 8.0
+Base-ten log of 1000.0: 3.0
+Calibration at 2.0: 15.0
+```
+
+## Exercise and explanation
+
+Set `signal` to 100.0 and `sample` to 3.0. The base-ten logarithm becomes
+2.0. The calibration becomes `(6 + 3) × 3 + 1`, so it displays 28.0.
+
+<details><summary>Compare the same operation in other languages</summary>
+
+These examples show the part of the program that makes the decision or calculation. In the x86-64 System V example, the function returns the result in `eax`. The Umicom C examples return it from `main`.
+
+**Pseudocode**
+
+```text
+calibrated = (2 * 2 + 3) * 2 + 1
+```
+
+**C**
+
+```c
+int calibrated = (2 * 2 + 3) * 2 + 1;
+```
+
+**Java**
+
+```java
+int calibrated = (2 * 2 + 3) * 2 + 1;
+```
+
+**Umicom C**
+
+```c
+int main(void) { return (2 * 2 + 3) * 2 + 1; }
+```
+
+**Python**
+
+```python
+calibrated = (2 * 2 + 3) * 2 + 1
+```
+
+**x86-64 Assembly (GNU syntax)**
+
+```asm
+.text
+.globl compare_result
+compare_result:
+    movl $2, %eax
+    addl %eax, %eax
+    addl $3, %eax
+    addl %eax, %eax
+    incl %eax
+    ret
+```
+
+Result: 15 for the fixed sample.
+
+</details>
+
+[Previous · Calculate with angles](calculate-with-angles.md) · [Course contents](index.md) · [Next · Trace a recursive function](trace-a-recursive-function.md)

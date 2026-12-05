@@ -4,6 +4,36 @@ First programs · Lesson 3 of 7
 
 A message can contain a result that changes. This lesson introduces variables: named places for values. We will count unfinished lessons using the same small numbers throughout.
 
+## Choose a type for a value
+
+| Type | What you can store | Example |
+| --- | --- | --- |
+| `int` | A whole number in the range supported by your compiler | `int retries = 3;` |
+| `char` | A character code or a small integer | `char status = 'R';` |
+| `float` | A floating-point value with less precision than `double` on most machines | `float limit = 1.5f;` |
+| `double` | A floating-point value for calculations that may have a fraction | `double time_ms = 7.5;` |
+
+The name follows the type. The first line below **declares** a variable and
+gives it a starting value. The second line **assigns** a new value to the same
+variable. The third declares a constant value you can use in an expression.
+
+```c
+int retries = 3;
+retries = retries + 1;
+const int max_retries = 5;
+```
+
+`int` is often 32 bits on desktop systems. Use `sizeof(int)` for its size in
+C bytes and `INT_MIN` and `INT_MAX` from `<limits.h>` for the actual range.
+`sizeof(char)` is one C byte. `CHAR_BIT` tells you how many bits that byte has.
+For the range and precision of `float` and `double`, use `<float.h>`.
+
+C follows the operand types when dividing. `7 / 2` uses whole numbers and
+discards the fraction, giving `3`. `7 / 2.0` converts `7` to a `double` for
+the operation, giving `3.5`. Assigning `7 / 2` to a `double` later produces
+`3.0`, because the fraction has already gone. This difference matters when
+you [average three response times](average-three-response-times.md).
+
 ## 1. Start with the question
 
 There are five lessons in a reading plan. Two are complete. How many remain? On paper, calculate `5 - 2 = 3`. A program can perform the same subtraction.

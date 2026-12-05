@@ -1,0 +1,55 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/umicom-kernel-from-scratch/lessons/232-calculate-a-framebuffer-row-stride.html
+
+PURPOSE:
+Use the x64 Kernel graphics fixture to calculate the byte span of padded display rows.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculate a framebuffer row stride | Umicom Bits2Banking</title>
+<link rel="stylesheet" href="../../assets/umicom-learning.css">
+<link rel="stylesheet" href="../../../assets/branding/umicom-brand.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" width="160" alt="Umicom"><span class="brand-course">Bits2Banking</span></a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<h1>Calculate a framebuffer row stride</h1>
+<p>A framebuffer holds the pixels that form a display image. The width tells you how many pixels you can see on a row. The stride tells you how far apart consecutive rows are in memory. A row can include extra space after its visible pixels.</p>
+<h2>1. Read the fixture values</h2>
+<p>Open <code>tests/x86_uefi_gop/gop_tests.c</code> in the Kernel checkout. In <code>Start</code>, find the values for width, height and pixels per scanline. A scanline is one row.</p>
+<pre><code>Visible width         1024 pixels
+Height                 768 rows
+Pixels per scanline   1056 stored pixel positions
+Bytes per pixel          4</code></pre>
+<p>The two supported formats put red, green and blue in three of the four bytes. The remaining byte is reserved. Whether the red or blue byte comes first, each pixel takes four bytes.</p>
+<h2>2. Sketch two rows</h2>
+<p>Measure each position from the start of the framebuffer. The first row uses 4,096 bytes for visible pixels. There are 128 more bytes before the second row begins.</p>
+<pre><code>Row 0 visible          0 through 4095
+Row 0 padding       4096 through 4223
+Row 1 starts        4224</code></pre>
+<p>If you looked for the second row at byte 4,096, you would be reading the first row's padding. Use the stride to calculate each row's start.</p>
+<h2>3. Check the full extent</h2>
+<p>Find <code>bytesUsed</code> in <code>kernel/x86_uefi_gop.c</code>. Compare the calculation with the value in the hosted test.</p>
+<pre><code>Row stride        1056 × 4 = 4224 bytes
+Row storage       4224 × 768 = 3244032 bytes</code></pre>
+<p>The graphics description must allow at least this many bytes. The test includes a window one byte too short. The check refuses that window before reporting a framebuffer.</p>
+<p><strong>Recap.</strong> Calculate stride from the number of stored positions per row. Multiply it by the height to get the row storage.</p>
+<nav aria-label="Lesson links"><a href="231-compare-a-cached-entry-before-writing.html">Previous · Compare a cached entry before writing</a> · <a href="../index.html">Course contents</a> · <a href="../../../lessons/06-umicom/umicom-kernel-from-scratch/232-calculate-a-framebuffer-row-stride.md">Markdown edition</a> · <a href="233-check-a-firmware-graphics-mode.html">Next · Check a firmware graphics mode</a></nav>
+</article></main>
+</body>
+</html>

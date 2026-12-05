@@ -1,0 +1,219 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/c-report-data/lessons/write-and-compare-binary-report-bytes.html
+
+PURPOSE:
+Choose a file mode and verify four exact bytes after a checked readback.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Write and compare binary report bytes — Bits2Banking</title><link rel="stylesheet" href="../../learning-c/course.css">
+<link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"></head>
+<body><a href="#main">Skip to content</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Write and compare binary report bytes</h1>
+<p>Use a <strong>text stream</strong> when you want to read or write text in the platform&#39;s usual form, such as report lines. Use a <strong>binary stream</strong> when the exact bytes matter. In this exercise a report file holds four bytes, including a newline value and a zero byte. You will compare what you write with what you read back.</p>
+<h2>1. Choose a file mode</h2>
+<table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Text</th>
+<th>Binary</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Read an existing file</td>
+<td><code>r</code></td>
+<td><code>rb</code></td>
+</tr>
+<tr>
+<td>Write from the beginning, replacing old contents</td>
+<td><code>w</code></td>
+<td><code>wb</code></td>
+</tr>
+<tr>
+<td>Write only to a newly created filename</td>
+<td><code>wx</code></td>
+<td><code>wbx</code></td>
+</tr>
+<tr>
+<td>Append output at the end</td>
+<td><code>a</code></td>
+<td><code>ab</code></td>
+</tr>
+<tr>
+<td>Open an existing file for reading and writing</td>
+<td><code>r+</code></td>
+<td><code>r+b</code> or <code>rb+</code></td>
+</tr>
+<tr>
+<td>Start an empty file for reading and writing</td>
+<td><code>w+</code></td>
+<td><code>w+b</code> or <code>wb+</code></td>
+</tr>
+<tr>
+<td>Create a new file for reading and writing</td>
+<td><code>w+x</code></td>
+<td><code>w+bx</code> or <code>wb+x</code></td>
+</tr>
+<tr>
+<td>Read and append output</td>
+<td><code>a+</code></td>
+<td><code>a+b</code> or <code>ab+</code></td>
+</tr>
+</tbody></table>
+<p><code>w</code> can discard existing contents. This example uses <code>w+bx</code>, so the file must have a new name. The <code>b</code> keeps the byte <code>0A</code> as written instead of translating it as a text newline. The <code>+</code> lets the program read and write on the same stream. When switching from writing to reading, use a flush or a positioning operation. When switching from reading to writing, use a positioning operation unless reading ended at end of file. Here <code>fseek</code> also returns the position to byte zero for the comparison.</p>
+<p><img src="../../../assets/illustrations/learning-c/c-report-byte-readback.png" style="max-width:100%;height:auto" alt="Flowchart showing creation of a new binary file, writing four bytes, seeking to byte zero, and reading the same four bytes"></p>
+<h2>2. Pick the function for each job</h2>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Check to make</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>fopen</code></td>
+<td>Check for <code>NULL</code> before using the stream.</td>
+</tr>
+<tr>
+<td><code>fgetc</code> and <code>fputc</code></td>
+<td>They read or write one byte as a character value. Check for <code>EOF</code>.</td>
+</tr>
+<tr>
+<td><code>fgets</code> and <code>fputs</code></td>
+<td>Read a bounded text string or write a zero-terminated string. <code>fputs</code> does not add a newline.</td>
+</tr>
+<tr>
+<td><code>fscanf</code> and <code>fprintf</code></td>
+<td>Read or write fields using a format. Check conversions on input and a negative result on output.</td>
+</tr>
+<tr>
+<td><code>fread</code> and <code>fwrite</code></td>
+<td>Check the number of items transferred. With an item size of one, the count is in bytes.</td>
+</tr>
+<tr>
+<td><code>fseek</code> and <code>ftell</code></td>
+<td>Move or inspect the stream position. Check for a nonzero result from <code>fseek</code> or <code>-1L</code> from <code>ftell</code>.</td>
+</tr>
+<tr>
+<td><code>feof</code> and <code>ferror</code></td>
+<td>After a read attempt, tell end of file from a read error.</td>
+</tr>
+<tr>
+<td><code>fflush</code> and <code>fclose</code></td>
+<td>Send buffered output as appropriate and release the open stream. Check the result.</td>
+</tr>
+</tbody></table>
+<h2>3. Write and verify the four bytes</h2>
+<p>Use the compiler from <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>. Save <code>read_back_report_bytes.c</code>. Run it in your practice folder with an unused filename.</p>
+<pre><code>/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: labs/native/first-c-programs/course-outline/read_back_report_bytes.c
+ *
+ * PURPOSE:
+ *   Choose a file mode and verify four exact bytes after a checked readback.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;
+
+int main(int argc, char *argv[])
+{
+    if (argc != 2 || argv[1][0] == '\0') {
+        fputs(&quot;Give a new filename for the byte exercise.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    const unsigned char original[] = {0x42, 0x0A, 0x54, 0x00};
+    unsigned char received[sizeof original];
+    FILE *stream = fopen(argv[1], &quot;w+bx&quot;);
+    if (stream == NULL) {
+        fputs(&quot;Could not create the file. Choose an unused name.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    /* A checked seek returns to byte zero and separates writing from reading. */
+    const int transfer_ok = fwrite(original, 1, sizeof original, stream) == sizeof original &amp;&amp;
+        fseek(stream, 0, SEEK_SET) == 0 &amp;&amp;
+        fread(received, 1, sizeof received, stream) == sizeof received;
+    const int closed = fclose(stream);
+    if (!transfer_ok || closed == EOF || memcmp(original, received, sizeof original) != 0) {
+        fputs(&quot;The byte comparison did not complete.\n&quot;, stderr);
+        return EXIT_FAILURE;
+    }
+
+    printf(&quot;Bytes: %02X %02X %02X %02X\n&quot;, (unsigned)received[0],
+           (unsigned)received[1], (unsigned)received[2], (unsigned)received[3]);
+    return EXIT_SUCCESS;
+}
+</code></pre>
+<p>PowerShell:</p>
+<pre><code class="language-powershell">gcc -std=c23 -Wall -Wextra -Wpedantic read_back_report_bytes.c -o read_back_report_bytes.exe
+.\read_back_report_bytes.exe report-bytes-01.bin
+</code></pre>
+<p>Bash:</p>
+<pre><code class="language-bash">gcc-14 -std=c23 -Wall -Wextra -Wpedantic read_back_report_bytes.c -o read_back_report_bytes
+./read_back_report_bytes report-bytes-01.bin
+</code></pre>
+<pre><code class="language-text">Bytes: 42 0A 54 00
+</code></pre>
+<p><code>memcmp</code> compares the number of bytes you give it. The final <code>00</code> is part of this record. A string function such as <code>strlen</code> would stop at the first zero and would not count it. If creation fails, check that the folder is writable and that the filename is new.</p>
+<h2>Exercise and explanation</h2>
+<p>Run the executable again with the same filename. It should refuse to create it. Give the next run a new name, change <code>0x54</code> to <code>0x55</code>, then rebuild and run it. Compare the third byte in the output. For longer files, continue with <a href="../../learning-c/lessons/23-chunks-eof-and-read-errors.html">Read a file in bounded chunks</a>.</p>
+<details><summary>Compare the operation in other languages</summary>
+
+<p>Read the number 42 written in hexadecimal. It has the decimal value 66. The number is the same even when a terminal uses a different display encoding.</p>
+<p><strong>Pseudocode</strong></p>
+<pre><code class="language-text">return four times sixteen plus two
+</code></pre>
+<p><strong>C</strong></p>
+<pre><code class="language-c">int sample(void)
+{
+    return 0x42;
+}
+</code></pre>
+<p><strong>Java</strong></p>
+<pre><code class="language-java">static int sample() {
+    return 0x42;
+}
+</code></pre>
+<p><strong>Umicom C</strong></p>
+<pre><code class="language-c">int main(void)
+{
+    return 0x42;
+}
+</code></pre>
+<p><strong>Python</strong></p>
+<pre><code class="language-python">def sample():
+    return 0x42
+</code></pre>
+<p><strong>x86-64 Assembly (GNU syntax, System V ABI)</strong></p>
+<p>This function takes no arguments. The result is in <code>eax</code>.</p>
+<pre><code class="language-asm">.text
+.globl sample
+sample:
+    movl $0x42, %eax
+    ret
+</code></pre>
+</details>
+<nav aria-label="Companion lessons"><a rel="prev" href="find-a-prefix-and-read-ascii.html">Previous · Find a report prefix and read its ASCII code</a> · <a href="../index.html">Companion contents</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

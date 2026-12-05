@@ -1092,6 +1092,510 @@
       "title": "Identify the Pi 4 interrupt controller",
       "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/165-identify-the-pi-4-interrupt-controller.md",
       "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/166-prepare-a-cortex-m3-task-frame.html",
+      "title": "Prepare a Cortex-M3 task frame",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/166-prepare-a-cortex-m3-task-frame.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/167-switch-between-cortex-m3-tasks.html",
+      "title": "Switch between Cortex-M3 tasks",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/167-switch-between-cortex-m3-tasks.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/168-read-two-x64-page-table-roots.html",
+      "title": "Read two x64 page-table roots",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/168-read-two-x64-page-table-roots.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/169-follow-two-x64-programs-to-exit.html",
+      "title": "Follow two x64 programs to EXIT",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/169-follow-two-x64-programs-to-exit.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/170-read-an-x64-user-trap-frame.html",
+      "title": "Read an x64 user trap frame",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/170-read-an-x64-user-trap-frame.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/171-resume-two-x64-programs.html",
+      "title": "Resume two x64 programs",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/171-resume-two-x64-programs.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/172-check-two-arm64-translation-roots.html",
+      "title": "Check two Arm64 translation roots",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/172-check-two-arm64-translation-roots.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/173-restore-an-arm64-user-context.html",
+      "title": "Restore an Arm64 user context",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/173-restore-an-arm64-user-context.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/174-check-what-a-fat16-dirty-marker-tells-you.html",
+      "title": "Check what a FAT16 dirty marker tells you",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/174-check-what-a-fat16-dirty-marker-tells-you.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/175-read-a-sector-after-a-partial-write.html",
+      "title": "Read a sector after a partial write",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/175-read-a-sector-after-a-partial-write.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/176-stop-a-disk-read-before-it-starts.html",
+      "title": "Stop a disk read before it starts",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/176-stop-a-disk-read-before-it-starts.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/177-keep-dma-pages-until-reset.html",
+      "title": "Keep DMA pages until reset",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/177-keep-dma-pages-until-reset.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/178-check-a-recovery-record-before-using-it.html",
+      "title": "Check a recovery record before using it",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/178-check-a-recovery-record-before-using-it.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/179-recover-the-right-stage-of-a-fat16-write.html",
+      "title": "Recover the right stage of a FAT16 write",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/179-recover-the-right-stage-of-a-fat16-write.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/180-follow-a-frame-through-a-virtio-receive-queue.html",
+      "title": "Follow a frame through a VirtIO receive queue",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/180-follow-a-frame-through-a-virtio-receive-queue.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/181-check-an-ethernet-frame-after-refill.html",
+      "title": "Check an Ethernet frame after refill",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/181-check-an-ethernet-frame-after-refill.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/182-find-the-original-pi4-device-tree.html",
+      "title": "Find the original Pi 4 device tree",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/182-find-the-original-pi4-device-tree.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/183-check-the-pi4-boot-record-and-its-pages.html",
+      "title": "Check the Pi 4 boot record and its pages",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/183-check-the-pi4-boot-record-and-its-pages.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/184-read-an-arm64-user-fault.html",
+      "title": "Read an Arm64 user fault",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/184-read-an-arm64-user-fault.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/185-resume-the-arm64-program-that-did-not-fault.html",
+      "title": "Resume the Arm64 program that did not fault",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/185-resume-the-arm64-program-that-did-not-fault.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/186-read-the-x64-page-fault-frame.html",
+      "title": "Read the x64 page-fault frame",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/186-read-the-x64-page-fault-frame.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/187-return-to-the-surviving-x64-program.html",
+      "title": "Return to the surviving x64 program",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/187-return-to-the-surviving-x64-program.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/188-follow-a-cortex-m3-timer-request.html",
+      "title": "Follow a Cortex-M3 timer request",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/188-follow-a-cortex-m3-timer-request.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/189-check-the-cortex-m3-register-restore.html",
+      "title": "Check the Cortex-M3 register restore",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/189-check-the-cortex-m3-register-restore.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/190-read-a-fat16-short-name-change.html",
+      "title": "Read a FAT16 short-name change",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/190-read-a-fat16-short-name-change.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/191-rename-a-report-and-check-it-after-reboot.html",
+      "title": "Rename a report and check it after reboot",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/191-rename-a-report-and-check-it-after-reboot.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/192-follow-one-cvm-program-across-two-architectures.html",
+      "title": "Follow one CVM program across two architectures",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/192-follow-one-cvm-program-across-two-architectures.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/193-read-the-arm64-cvm-completion-bitmap.html",
+      "title": "Read the Arm64 CVM completion bitmap",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/193-read-the-arm64-cvm-completion-bitmap.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/194-follow-the-x64-cvm-call-and-exit.html",
+      "title": "Follow the x64 CVM call and exit",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/194-follow-the-x64-cvm-call-and-exit.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/195-check-the-pinned-x64-cvm-boot.html",
+      "title": "Check the pinned x64 CVM boot",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/195-check-the-pinned-x64-cvm-boot.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/196-follow-a-virtio-transmit-buffer.html",
+      "title": "Follow a VirtIO transmit buffer",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/196-follow-a-virtio-transmit-buffer.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/197-check-a-virtio-transmit-capture.html",
+      "title": "Check a VirtIO transmit capture",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/197-check-a-virtio-transmit-capture.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/198-read-two-fat16-recovery-slots.html",
+      "title": "Read two FAT16 recovery slots",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/198-read-two-fat16-recovery-slots.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/199-check-fat16-publication-after-an-interruption.html",
+      "title": "Check FAT16 publication after an interruption",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/199-check-fat16-publication-after-an-interruption.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/200-inspect-a-fat16-scratch-file.html",
+      "title": "Inspect a FAT16 scratch file",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/200-inspect-a-fat16-scratch-file.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/201-recover-a-copy-from-a-sealed-fat16-record.html",
+      "title": "Recover a copy from a sealed FAT16 record",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/201-recover-a-copy-from-a-sealed-fat16-record.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/202-compare-cvm-case-results-across-guests.html",
+      "title": "Compare CVM case results across guests",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/202-compare-cvm-case-results-across-guests.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/203-find-the-first-unset-cvm-case-bit.html",
+      "title": "Find the first unset CVM case bit",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/203-find-the-first-unset-cvm-case-bit.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/204-match-cvm-console-cases-to-a-guest.html",
+      "title": "Match CVM console cases to a guest",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/204-match-cvm-console-cases-to-a-guest.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/205-check-which-firmware-ran-the-cvm-cases.html",
+      "title": "Check which firmware ran the CVM cases",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/205-check-which-firmware-ran-the-cvm-cases.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/206-restore-an-arm64-page-table-root.html",
+      "title": "Restore an Arm64 page-table root",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/206-restore-an-arm64-page-table-root.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/207-check-a-register-that-clears-when-read.html",
+      "title": "Check a register that clears when read",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/207-check-a-register-that-clears-when-read.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/208-follow-two-branches-of-a-cvm-update.html",
+      "title": "Follow two branches of a CVM update",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/208-follow-two-branches-of-a-cvm-update.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/209-compare-cvm-integer-expressions-across-guests.html",
+      "title": "Compare CVM integer expressions across guests",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/209-compare-cvm-integer-expressions-across-guests.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/210-read-the-exact-boot-handoff-file.html",
+      "title": "Read the exact boot handoff file",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/210-read-the-exact-boot-handoff-file.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/211-compare-boot-record-addresses-and-reservations.html",
+      "title": "Compare boot record addresses and reservations",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/211-compare-boot-record-addresses-and-reservations.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/212-verify-the-two-fat16-recovery-inputs.html",
+      "title": "Verify the two FAT16 recovery inputs",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/212-verify-the-two-fat16-recovery-inputs.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/213-read-the-prospective-fat16-image-digest.html",
+      "title": "Read the prospective FAT16 image digest",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/213-read-the-prospective-fat16-image-digest.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/214-save-the-accepted-arm64-boot-record.html",
+      "title": "Save the accepted Arm64 boot record",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/214-save-the-accepted-arm64-boot-record.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/215-compare-arm64-and-x64-boot-records.html",
+      "title": "Compare Arm64 and x64 boot records",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/215-compare-arm64-and-x64-boot-records.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/216-check-the-rv64-allocator-record.html",
+      "title": "Check the RV64 allocator record",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/216-check-the-rv64-allocator-record.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/217-save-a-pi4-firmware-record.html",
+      "title": "Save a Pi 4 firmware record",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/217-save-a-pi4-firmware-record.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/218-confirm-the-x64-page-table-root.html",
+      "title": "Confirm the x64 page-table root",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/218-confirm-the-x64-page-table-root.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/219-return-a-refused-timer-to-boot.html",
+      "title": "Return a refused timer to boot",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/219-return-a-refused-timer-to-boot.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/220-check-the-pi4-timer-arrival.html",
+      "title": "Check the Pi 4 timer arrival",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/220-check-the-pi4-timer-arrival.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/221-check-a-durable-rename-before-publication.html",
+      "title": "Check a durable rename before publication",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/221-check-a-durable-rename-before-publication.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/222-separate-ipc-owner-and-result-storage.html",
+      "title": "Separate IPC owner and result storage",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/222-separate-ipc-owner-and-result-storage.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/223-check-endpoint-publication-after-refusal.html",
+      "title": "Check endpoint publication after refusal",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/223-check-endpoint-publication-after-refusal.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/224-read-an-ipv6-frame-length.html",
+      "title": "Read an IPv6 frame length",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/224-read-an-ipv6-frame-length.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/225-check-zero-checksums-in-ipv6.html",
+      "title": "Check zero checksums in IPv6",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/225-check-zero-checksums-in-ipv6.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/226-follow-one-reset-through-two-closes.html",
+      "title": "Follow one reset through two closes",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/226-follow-one-reset-through-two-closes.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/227-close-a-block-handle-before-dma-starts.html",
+      "title": "Close a block handle before DMA starts",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/227-close-a-block-handle-before-dma-starts.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/228-separate-queued-and-waiting-messages.html",
+      "title": "Separate queued and waiting messages",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/228-separate-queued-and-waiting-messages.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/229-read-an-accepted-queue-after-sender-reap.html",
+      "title": "Read the queue after cancelling the sender",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/229-read-an-accepted-queue-after-sender-reap.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/230-read-a-fat16-file-length.html",
+      "title": "Read a FAT16 file length",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/230-read-a-fat16-file-length.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/231-compare-a-cached-entry-before-writing.html",
+      "title": "Compare a cached entry before writing",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/231-compare-a-cached-entry-before-writing.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/232-calculate-a-framebuffer-row-stride.html",
+      "title": "Calculate a framebuffer row stride",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/232-calculate-a-framebuffer-row-stride.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/233-check-a-firmware-graphics-mode.html",
+      "title": "Check a firmware graphics mode",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/233-check-a-firmware-graphics-mode.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/234-follow-a-udp-call-through-the-scheduler.html",
+      "title": "Follow a UDP call through the scheduler",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/234-follow-a-udp-call-through-the-scheduler.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/235-retry-a-udp-receive-after-refusal.html",
+      "title": "Retry a UDP receive after a buffer refusal",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/235-retry-a-udp-receive-after-refusal.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/236-run-an-rv64-framework-application.html",
+      "title": "Run an RV64 Framework application",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/236-run-an-rv64-framework-application.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/237-resume-a-verified-package-after-reboot.html",
+      "title": "Resume a verified package after reboot",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/237-resume-a-verified-package-after-reboot.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/238-follow-a-user-tcp-connection.html",
+      "title": "Follow a user TCP connection",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/238-follow-a-user-tcp-connection.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/239-read-an-http-health-reply.html",
+      "title": "Read an HTTP health reply",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/239-read-an-http-health-reply.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/240-finish-one-side-of-a-tcp-connection.html",
+      "title": "Finish one side of a TCP connection",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/240-finish-one-side-of-a-tcp-connection.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/241-recognise-a-tcp-peer-reset.html",
+      "title": "Recognise a TCP peer reset",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/241-recognise-a-tcp-peer-reset.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/242-read-the-last-tcp-handshake-ack.html",
+      "title": "Read the last TCP handshake ACK",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/242-read-the-last-tcp-handshake-ack.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/243-find-the-first-missing-tcp-byte.html",
+      "title": "Find the first missing TCP byte",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/243-find-the-first-missing-tcp-byte.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/244-choose-a-stream-for-audio-playback.html",
+      "title": "Choose a stream for audio playback",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/244-choose-a-stream-for-audio-playback.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/245-trace-a-virtio-audio-underrun.html",
+      "title": "Trace a VirtIO audio underrun",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/245-trace-a-virtio-audio-underrun.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/246-choose-a-virtio-gpu-output.html",
+      "title": "Choose an output for a VirtIO GPU frame",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/246-choose-a-virtio-gpu-output.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/247-refresh-an-owned-virtio-scanout.html",
+      "title": "Refresh a VirtIO display",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/247-refresh-an-owned-virtio-scanout.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/248-verify-a-recovered-fat16-image.html",
+      "title": "Verify a recovered FAT16 copy",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/248-verify-a-recovered-fat16-image.md",
+      "kind": "guided-lesson"
+    },
+    {
+      "path": "lessons/249-read-a-tagged-cvm-shift-report.html",
+      "title": "Read a tagged CVM shift report",
+      "manuscript": "../../lessons/06-umicom/umicom-kernel-from-scratch/249-read-a-tagged-cvm-shift-report.md",
+      "kind": "guided-lesson"
     }
   ],
   "claims": {
@@ -1614,6 +2118,391 @@
       "lessons": [
         "lessons/164-trace-the-pi-4-timer-interrupt.html",
         "lessons/165-identify-the-pi-4-interrupt-controller.html"
+      ]
+    },
+    {
+      "id": "cortex-m3-cooperative-tasks",
+      "title": "Run tasks on Cortex-M3",
+      "description": "Find the saved registers on a process stack, then follow two tasks as they take turns.",
+      "lessons": [
+        "lessons/166-prepare-a-cortex-m3-task-frame.html",
+        "lessons/167-switch-between-cortex-m3-tasks.html"
+      ]
+    },
+    {
+      "id": "x64-independent-programs",
+      "title": "Run separate x64 programs",
+      "description": "Follow a virtual address through two page-table roots, then check what each program wrote.",
+      "lessons": [
+        "lessons/168-read-two-x64-page-table-roots.html",
+        "lessons/169-follow-two-x64-programs-to-exit.html"
+      ]
+    },
+    {
+      "id": "x64-cooperative-programs",
+      "title": "Pause and resume x64 programs",
+      "description": "Find the registers saved when a program enters the Kernel, then follow two programs as they take turns.",
+      "lessons": [
+        "lessons/170-read-an-x64-user-trap-frame.html",
+        "lessons/171-resume-two-x64-programs.html"
+      ]
+    },
+    {
+      "id": "arm64-elf-roots-and-contexts",
+      "title": "Run separate programs on Arm64",
+      "description": "Check two Arm64 roots, then follow both programs as the Kernel saves and restores their registers.",
+      "lessons": [
+        "lessons/172-check-two-arm64-translation-roots.html",
+        "lessons/173-restore-an-arm64-user-context.html"
+      ]
+    },
+    {
+      "id": "fat16-partial-write-restart",
+      "title": "Check a FAT16 write after restart",
+      "description": "Follow a failed write from the dirty markers to the bytes that survive a restart.",
+      "lessons": [
+        "lessons/174-check-what-a-fat16-dirty-marker-tells-you.html",
+        "lessons/175-read-a-sector-after-a-partial-write.html"
+      ]
+    },
+    {
+      "id": "virtio-read-cancellation",
+      "title": "Cancel a disk read safely",
+      "description": "Compare a stop before submission with a stop after the device can access the buffers.",
+      "lessons": [
+        "lessons/176-stop-a-disk-read-before-it-starts.html",
+        "lessons/177-keep-dma-pages-until-reset.html"
+      ]
+    },
+    {
+      "id": "fat16-mutation-records",
+      "title": "Inspect a FAT16 recovery record",
+      "description": "Check the record before choosing which complete image to produce.",
+      "lessons": [
+        "lessons/178-check-a-recovery-record-before-using-it.html",
+        "lessons/179-recover-the-right-stage-of-a-fat16-write.html"
+      ]
+    },
+    {
+      "id": "virtio-ethernet-receive",
+      "title": "Receive and keep an Ethernet frame",
+      "description": "Follow one Ethernet frame through a VirtIO queue and check what survives refill.",
+      "lessons": [
+        "lessons/180-follow-a-frame-through-a-virtio-receive-queue.html",
+        "lessons/181-check-an-ethernet-frame-after-refill.html"
+      ]
+    },
+    {
+      "id": "rpi4-boot-record",
+      "title": "Read the Raspberry Pi 4 boot record",
+      "description": "Compare the original device-tree location with the shared boot record and its reserved pages.",
+      "lessons": [
+        "lessons/182-find-the-original-pi4-device-tree.html",
+        "lessons/183-check-the-pi4-boot-record-and-its-pages.html"
+      ]
+    },
+    {
+      "id": "arm64-el0-faults",
+      "title": "Handle an Arm64 user fault",
+      "description": "Read a user fault, match the owning root and return to the surviving program.",
+      "lessons": [
+        "lessons/184-read-an-arm64-user-fault.html",
+        "lessons/185-resume-the-arm64-program-that-did-not-fault.html"
+      ]
+    },
+    {
+      "id": "x64-peer-page-faults",
+      "title": "Handle an x64 peer page fault",
+      "description": "Read the saved error word and follow the first program back to its own context.",
+      "lessons": [
+        "lessons/186-read-the-x64-page-fault-frame.html",
+        "lessons/187-return-to-the-surviving-x64-program.html"
+      ]
+    },
+    {
+      "id": "cortex-m3-deferred-switch",
+      "title": "Switch Cortex-M3 tasks after a timer interrupt",
+      "description": "Follow a timer request to PendSV and check that the first task gets its registers back.",
+      "lessons": [
+        "lessons/188-follow-a-cortex-m3-timer-request.html",
+        "lessons/189-check-the-cortex-m3-register-restore.html"
+      ]
+    },
+    {
+      "id": "fat16-mounted-rename",
+      "title": "Rename a file on a mounted FAT16 disk",
+      "description": "Read what the directory entry changes, then check the saved name on a fresh boot.",
+      "lessons": [
+        "lessons/190-read-a-fat16-short-name-change.html",
+        "lessons/191-rename-a-report-and-check-it-after-reboot.html"
+      ]
+    },
+    {
+      "id": "arm64-cvm-baseline",
+      "title": "Run the original CVM cases on Arm64",
+      "description": "Compare one bytecode program across two processors and check how the Arm64 guest reports completion.",
+      "lessons": [
+        "lessons/192-follow-one-cvm-program-across-two-architectures.html",
+        "lessons/193-read-the-arm64-cvm-completion-bitmap.html"
+      ]
+    },
+    {
+      "id": "x64-cvm-baseline",
+      "title": "Run the original CVM cases on x64",
+      "description": "Read the x64 call and interrupt return, then check which executable the UEFI guest ran.",
+      "lessons": [
+        "lessons/194-follow-the-x64-cvm-call-and-exit.html",
+        "lessons/195-check-the-pinned-x64-cvm-boot.html"
+      ]
+    },
+    {
+      "id": "virtio-transmit",
+      "title": "Send Ethernet frames through VirtIO",
+      "description": "Follow the transmit buffer and check which Ethernet bytes reached the emulator.",
+      "lessons": [
+        "lessons/196-follow-a-virtio-transmit-buffer.html",
+        "lessons/197-check-a-virtio-transmit-capture.html"
+      ]
+    },
+    {
+      "id": "fat16-detached-scratch",
+      "title": "Keep a FAT16 recovery record through an interruption",
+      "description": "Read two recovery slots and follow the checks around each durable write.",
+      "lessons": [
+        "lessons/198-read-two-fat16-recovery-slots.html",
+        "lessons/199-check-fat16-publication-after-an-interruption.html"
+      ]
+    },
+    {
+      "id": "fat16-scratch-inspection",
+      "title": "Inspect and use a sealed FAT16 record",
+      "description": "Inspect the exact scratch file and recover a separate image copy with trusted evidence.",
+      "lessons": [
+        "lessons/200-inspect-a-fat16-scratch-file.html",
+        "lessons/201-recover-a-copy-from-a-sealed-fat16-record.html"
+      ]
+    },
+    {
+      "id": "native-cvm-language-results",
+      "title": "Read a CVM result from the guest",
+      "description": "Follow one set of bytecode checks into two guest programs and use the result to find the first failing case.",
+      "lessons": [
+        "lessons/202-compare-cvm-case-results-across-guests.html",
+        "lessons/203-find-the-first-unset-cvm-case-bit.html"
+      ]
+    },
+    {
+      "id": "cvm-console-and-firmware-identity",
+      "title": "Match the CVM console and boot evidence",
+      "description": "Match a normal console test to its guest features and identify the separate diagnostic firmware.",
+      "lessons": [
+        "lessons/204-match-cvm-console-cases-to-a-guest.html",
+        "lessons/205-check-which-firmware-ran-the-cvm-cases.html"
+      ]
+    },
+    {
+      "id": "preserve-live-processor-state",
+      "title": "Keep processor state through a refused check",
+      "description": "Trace how a refused Arm64 map is restored and how a Cortex-M3 timer refusal preserves a sticky flag.",
+      "lessons": [
+        "lessons/206-restore-an-arm64-page-table-root.html",
+        "lessons/207-check-a-register-that-clears-when-read.html"
+      ]
+    },
+    {
+      "id": "native-cvm-expression-cases",
+      "title": "Trace CVM expressions from bytecode to exit",
+      "description": "Follow one conditional update and read the integer expression result shared by the native guests.",
+      "lessons": [
+        "lessons/208-follow-two-branches-of-a-cvm-update.html",
+        "lessons/209-compare-cvm-integer-expressions-across-guests.html"
+      ]
+    },
+    {
+      "id": "inspect-exported-boot-handoff",
+      "title": "Inspect an exported boot handoff",
+      "description": "Read one synthetic boot record locally and check the relationship between image bytes and reserved pages.",
+      "lessons": [
+        "lessons/210-read-the-exact-boot-handoff-file.html",
+        "lessons/211-compare-boot-record-addresses-and-reservations.html"
+      ]
+    },
+    {
+      "id": "fat16-digest-recovery-preview",
+      "title": "Check a FAT16 recovery preview",
+      "description": "Use independently recorded file identities and compare the planned recovery with exact expected bytes.",
+      "lessons": [
+        "lessons/212-verify-the-two-fat16-recovery-inputs.html",
+        "lessons/213-read-the-prospective-fat16-image-digest.html"
+      ]
+    },
+    {
+      "id": "live-boot-record-exports",
+      "title": "Save and compare live boot records",
+      "description": "Save the accepted bytes from a local diagnostic and compare two boot records without treating their addresses as portable.",
+      "lessons": [
+        "lessons/214-save-the-accepted-arm64-boot-record.html",
+        "lessons/215-compare-arm64-and-x64-boot-records.html"
+      ]
+    },
+    {
+      "id": "allocator-and-board-boot-records",
+      "title": "Check allocator and board boot records",
+      "description": "Compare a RISC-V allocator witness with Raspberry Pi 4 firmware evidence and check both local records.",
+      "lessons": [
+        "lessons/216-check-the-rv64-allocator-record.html",
+        "lessons/217-save-a-pi4-firmware-record.html"
+      ]
+    },
+    {
+      "id": "safe-processor-transition-refusals",
+      "title": "Check failed processor transitions",
+      "description": "Trace what the Kernel can still safely use after a refused page-table switch or timer request.",
+      "lessons": [
+        "lessons/218-confirm-the-x64-page-table-root.html",
+        "lessons/219-return-a-refused-timer-to-boot.html"
+      ]
+    },
+    {
+      "id": "validate-device-and-disk-observations",
+      "title": "Check device and disk observations",
+      "description": "Use the Pi 4 counter to check a timer interrupt and compare a durable FAT16 rename with its mounted view.",
+      "lessons": [
+        "lessons/220-check-the-pi4-timer-arrival.html",
+        "lessons/221-check-a-durable-rename-before-publication.html"
+      ]
+    },
+    {
+      "id": "blocking-ipc-result-ownership",
+      "title": "Check blocking IPC result storage",
+      "description": "Use the Kernel host model to keep wait reports and endpoint tokens separate from the live scheduler.",
+      "lessons": [
+        "lessons/222-separate-ipc-owner-and-result-storage.html",
+        "lessons/223-check-endpoint-publication-after-refusal.html"
+      ]
+    },
+    {
+      "id": "inspect-ipv6-frame-bytes",
+      "title": "Inspect IPv6 frame bytes",
+      "description": "Read the length fields in a local IPv6 fixture and check how each protocol records a zero checksum.",
+      "lessons": [
+        "lessons/224-read-an-ipv6-frame-length.html",
+        "lessons/225-check-zero-checksums-in-ipv6.html"
+      ]
+    },
+    {
+      "id": "observe-pending-block-reset",
+      "title": "Observe a pending block reset",
+      "description": "Use the block driver tests to follow a single reset through cancellation and an incomplete open.",
+      "lessons": [
+        "lessons/226-follow-one-reset-through-two-closes.html",
+        "lessons/227-close-a-block-handle-before-dma-starts.html"
+      ]
+    },
+    {
+      "id": "drain-accepted-ipc-messages",
+      "title": "Drain accepted IPC messages",
+      "description": "Follow a blocked send through cancellation, then check the messages the receiver still owns.",
+      "lessons": [
+        "lessons/228-separate-queued-and-waiting-messages.html",
+        "lessons/229-read-an-accepted-queue-after-sender-reap.html"
+      ]
+    },
+    {
+      "id": "match-cached-fat16-entries",
+      "title": "Match cached FAT16 entries",
+      "description": "Read a directory entry and trace how the mounted filesystem refuses a stale change before writing.",
+      "lessons": [
+        "lessons/230-read-a-fat16-file-length.html",
+        "lessons/231-compare-a-cached-entry-before-writing.html"
+      ]
+    },
+    {
+      "id": "observe-uefi-graphics-mode",
+      "title": "Observe a UEFI graphics mode",
+      "description": "Calculate the space between display rows and follow the read-only x64 graphics preflight.",
+      "lessons": [
+        "lessons/232-calculate-a-framebuffer-row-stride.html",
+        "lessons/233-check-a-firmware-graphics-mode.html"
+      ]
+    },
+    {
+      "id": "scheduled-native-udp",
+      "title": "Run a scheduled UDP client",
+      "description": "Follow a real RISC-V system call to VirtIO, then check how a receive survives a refused destination.",
+      "lessons": [
+        "lessons/234-follow-a-udp-call-through-the-scheduler.html",
+        "lessons/235-retry-a-udp-receive-after-refusal.html"
+      ]
+    },
+    {
+      "id": "native-app-and-package",
+      "title": "Run and install native applications",
+      "description": "Run a small Framework tool and use a verified FAT16 stage to install the Umicom C starter tool.",
+      "lessons": [
+        "lessons/236-run-an-rv64-framework-application.html",
+        "lessons/237-resume-a-verified-package-after-reboot.html"
+      ]
+    },
+    {
+      "id": "native-tcp-and-http",
+      "title": "Follow a native TCP and HTTP exchange",
+      "description": "Trace how the Kernel lends a socket to a user program and how that program answers an HTTP request.",
+      "lessons": [
+        "lessons/238-follow-a-user-tcp-connection.html",
+        "lessons/239-read-an-http-health-reply.html"
+      ]
+    },
+    {
+      "id": "native-tcp-finish-and-reset",
+      "title": "Close a TCP connection and recognise a reset",
+      "description": "Follow an orderly TCP finish and see how the Kernel reports an abrupt end to a user task.",
+      "lessons": [
+        "lessons/240-finish-one-side-of-a-tcp-connection.html",
+        "lessons/241-recognise-a-tcp-peer-reset.html"
+      ]
+    },
+    {
+      "id": "native-tcp-opening-and-gaps",
+      "title": "Open a TCP connection and recover missing bytes",
+      "description": "Trace the handshake, the first request bytes and the ACK that identifies a gap.",
+      "lessons": [
+        "lessons/242-read-the-last-tcp-handshake-ack.html",
+        "lessons/243-find-the-first-missing-tcp-byte.html"
+      ]
+    },
+    {
+      "id": "native-audio-streams",
+      "title": "Play audio through VirtIO",
+      "description": "Follow a playback stream from discovery to an underrun and reset.",
+      "lessons": [
+        "lessons/244-choose-a-stream-for-audio-playback.html",
+        "lessons/245-trace-a-virtio-audio-underrun.html"
+      ]
+    },
+    {
+      "id": "native-virtio-display",
+      "title": "Present a frame through VirtIO",
+      "description": "Choose a virtual display output and retire its framebuffer.",
+      "lessons": [
+        "lessons/246-choose-a-virtio-gpu-output.html",
+        "lessons/247-refresh-an-owned-virtio-scanout.html"
+      ]
+    },
+    {
+      "id": "verify-fat16-recovery-copy",
+      "title": "Verify FAT16 recovery",
+      "description": "Compare an existing recovered copy with the expected bytes from a pinned recovery plan.",
+      "lessons": [
+        "lessons/248-verify-a-recovered-fat16-image.html"
+      ]
+    },
+    {
+      "id": "cvm-shift-report",
+      "title": "Read a checked CVM shift result",
+      "description": "Match the report to the right native program before reading its completed cases.",
+      "lessons": [
+        "lessons/249-read-a-tagged-cvm-shift-report.html"
       ]
     }
   ]
