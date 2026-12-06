@@ -83,7 +83,7 @@ Record inputs, expected outputs and refusal cases before extending the example. 
 
 [Terminal and editor setup guide](../../learning-c/terminal-to-visual-studio.md)
 
-[Previous lesson](04-submodules-and-application-dependencies.md) · [Course contents](index.md)
+[Previous lesson](04-submodules-and-application-dependencies.md) · [Next lesson](06-troubleshoot-github-workflows-and-yaml.md) · [Course contents](index.md)
 
 ## Technical references
 

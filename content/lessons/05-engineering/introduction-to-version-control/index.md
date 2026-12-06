@@ -9,5 +9,6 @@ Follow the reading order below. Each lesson gives its own setup recap and links 
 3. [Remotes and safe updates](03-remotes-and-safe-updates.md)
 4. [Submodules and application dependencies](04-submodules-and-application-dependencies.md)
 5. [Read a parent pin and a child checkout](05-read-a-parent-pin-and-a-child-checkout.md)
+6. [Troubleshoot GitHub workflows and YAML](06-troubleshoot-github-workflows-and-yaml.md)
 
 [Open the illustrated course](../../../courses/introduction-to-version-control/index.html).

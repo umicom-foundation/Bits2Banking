@@ -212,7 +212,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Introduction to Operating Systems | `learning-packs/introduction-to-operating-systems.json` | 12 |
 | Introduction to Programming | `learning-packs/introduction-to-programming.json` | 16 |
 | Introduction to Treasury Management Systems | `learning-packs/introduction-to-treasury-management-systems.json` | 25 |
-| Introduction to Version Control | `learning-packs/introduction-to-version-control.json` | 5 |
+| Introduction to Version Control | `learning-packs/introduction-to-version-control.json` | 6 |
 | Learning Motorola 6800 Assembly | `learning-packs/learning-6800-assembly.json` | 2 |
 | Learning Motorola 68000 Assembly | `learning-packs/learning-68000-assembly.json` | 4 |
 | Learning Algorithms | `learning-packs/learning-algorithms.json` | 9 |
