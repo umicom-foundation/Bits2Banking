@@ -22,6 +22,8 @@ MIT
 <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
 <main id="main"><h1>Group release checks with D</h1>
 <p>The <a href="02-contracts-and-unit-tests.html">contract lesson</a> checked one returned number. In this example a function has to return two related numbers: how many release-check groups are full, and how many checks are left. You will also check what happens to the previous result if the next request is invalid.</p>
+<h2>Before you begin</h2>
+<p>Complete <a href="../../../lessons/03-native-code/learning-d/foundations/01-set-up-the-d-tools.md">Set up the D tools</a> and keep that terminal open in your practice folder. Have a text editor ready to save <code>group_release_checks.d</code>. The first step below checks the compiler before you build the example and its tests.</p>
 <h2>1. Check the tools and count the groups on paper</h2>
 <p>Use <a href="../../../lessons/03-native-code/learning-d/foundations/01-set-up-the-d-tools.md">Set up the D tools</a> if needed. In your practice folder, run <code>dmd --version</code> in PowerShell or <code>ldc2 --version</code> in Bash. With 14 checks and a group size of 4, three groups use 12 checks and 2 remain. With a group size of 0, the function must stop before it divides.</p>
 <p><img src="../../../assets/illustrations/release-checks/d-group-totals.png" style="max-width:100%;height:auto" alt="Diagram showing that a valid grouping stores 3 and 2, while a rejected grouping leaves the earlier result alone"></p>

@@ -21,9 +21,11 @@ The **host** is the computer running your virtual machine. The **guest** is the 
 Your host terminal → Guest console → The guide files inside the image
 ~~~
 
-## Open the guide
+## Before you begin
 
 Use a Foundation image built with the installed guide. Start a normal, interactive boot in your existing virtual machine. Keep automatic shutdown off. If you used a boot recipe for an automated test, use your interactive recipe for this exercise.
+
+## Open the guide
 
 1. Wait for `umicom>`. Type `guide` and press Enter. The prompt is already on the screen.
 2. Look for `Umicom OS Foundation guide`. Open the first topic by typing `guide first-boot`.

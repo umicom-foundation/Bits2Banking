@@ -158,11 +158,27 @@ foreach(_id IN ITEMS learning-android learning-kotlin learning-flutter learning-
             message(FATAL_ERROR "${_id}/${_path}: ${_source_problem}")
         endif()
         string(JSON _title GET "${_course}" lessons ${_i} title)
+        # A lesson may use a numbered chapter or an authored semantic slug.
+        # Keep the original numbered-only policy for review; the active rule
+        # still requires one canonical local filename and a unique identity.
+        if(FALSE)
         if(NOT _path MATCHES "^lessons/[0-9]+-[a-z0-9-]+[.]html$" OR _path IN_LIST _seen)
             message(FATAL_ERROR "${_id}: invalid or duplicate lesson ${_path}")
         endif()
+        endif()
+        if(NOT _path MATCHES "^lessons/[a-z0-9]+(-[a-z0-9]+)*[.]html$" OR _path IN_LIST _seen)
+            message(FATAL_ERROR "${_id}: invalid or duplicate lesson ${_path}")
+        endif()
         list(APPEND _seen "${_path}")
+        # Both editions must retain the same numbered or semantic identity.
+        # Preserve the earlier manuscript grammar alongside its replacement.
+        if(FALSE)
         if(NOT _manuscript MATCHES "^[.][.]/[.][.]/lessons/[a-z0-9-]+/${_id}/[0-9]+-[a-z0-9-]+[.]md$")
+            message(FATAL_ERROR "${_id}: unexpected manuscript ${_manuscript}")
+        endif()
+        endif()
+        get_filename_component(_lesson_slug "${_path}" NAME_WE)
+        if(NOT _manuscript MATCHES "^[.][.]/[.][.]/lessons/[a-z0-9-]+/${_id}/${_lesson_slug}[.]md$")
             message(FATAL_ERROR "${_id}: unexpected manuscript ${_manuscript}")
         endif()
         # Nested package files are valid teaching sources. Keep the original

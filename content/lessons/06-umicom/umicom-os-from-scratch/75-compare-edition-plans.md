@@ -19,7 +19,7 @@ MIT
 
 The same saved Foundation configuration can fit more than one edition. An **edition plan** lists the packages and startup mode an edition needs. The matrix reads one saved configuration, then checks it against minimal, recovery, developer, server and desktop.
 
-## What to have ready
+## Prepare the saved configuration
 
 Use a prepared Foundation workspace with a verified `configured.umi` record. Keep the path to the release-boundary tool, the workspace path, the source SHA-256 from preparation and the recorded Framework revision together. The [package lists lesson](74-read-the-target-and-host-package-lists.md) explains the other reports in the same workspace.
 

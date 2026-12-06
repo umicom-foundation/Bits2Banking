@@ -17,6 +17,10 @@ MIT
 
 The [contract lesson](02-contracts-and-unit-tests.md) checked one returned number. In this example a function has to return two related numbers: how many release-check groups are full, and how many checks are left. You will also check what happens to the previous result if the next request is invalid.
 
+## Before you begin
+
+Complete [Set up the D tools](foundations/01-set-up-the-d-tools.md) and keep that terminal open in your practice folder. Have a text editor ready to save `group_release_checks.d`. The first step below checks the compiler before you build the example and its tests.
+
 ## 1. Check the tools and count the groups on paper
 
 Use [Set up the D tools](foundations/01-set-up-the-d-tools.md) if needed. In your practice folder, run `dmd --version` in PowerShell or `ldc2 --version` in Bash. With 14 checks and a group size of 4, three groups use 12 checks and 2 remain. With a group size of 0, the function must stop before it divides.

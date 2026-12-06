@@ -39,4 +39,4 @@ Run `legal-info-package-review` with the same path and identifier. Read `unrecor
 
 Try a paper example. Your target list records a library at version 2.4, and your host list records a compiler at version 19. The library’s archive is missing from the review. Your note should identify the library and version as a target package with an archive gap. Record the compiler separately as a host tool.
 
-[Course contents](index.md) · [Previous · Review an executable before OS packaging](73-review-an-executable-before-os-packaging.md) · [HTML edition](../../../courses/umicom-os-from-scratch/lessons/74-read-the-target-and-host-package-lists.html)
+[Course contents](index.md) · [Next · Compare edition plans](75-compare-edition-plans.md) · [Previous · Review an executable before OS packaging](73-review-an-executable-before-os-packaging.md) · [HTML edition](../../../courses/umicom-os-from-scratch/lessons/74-read-the-target-and-host-package-lists.html)

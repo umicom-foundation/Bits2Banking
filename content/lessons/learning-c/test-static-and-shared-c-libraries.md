@@ -237,4 +237,8 @@ cmake --build build
 ctest --test-dir build -R '^message_size[.]shared$' --output-on-failure --no-tests=error
 ~~~
 
+### Answer and explanation
+
+The failing row passes 17 bytes with a limit of 16. The expression `bytes > 0U && bytes <= limit` therefore returns `false`. Changing the expected answer to `true` makes the test report `one byte over limit` and return failure; it does not change the library rule. Restore `false`, rebuild, and both link variants should pass the same five boundary cases.
+
 [Previous · Load a shared C library](load-a-shared-c-library.md) · [Course contents](index.md) · [Next · Give a type a name with typedef](give-a-type-a-name-with-typedef.md)

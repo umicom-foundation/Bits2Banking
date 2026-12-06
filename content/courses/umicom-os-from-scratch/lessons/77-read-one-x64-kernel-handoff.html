@@ -22,6 +22,7 @@ MIT
 <img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
 <main id="main"><h1>Read one x86-64 Kernel handoff</h1>
 <p>When an x86-64 guest starts, the firmware can hand control over to the standalone Umicom Kernel. The Kernel writes a short result to <strong>COM1</strong>, a serial port. Your virtual machine can save the characters from that port as a text file. You can review a finished capture without starting the guest again.</p>
+<h2>Before you begin</h2>
 <p>This exercise uses practice text files. The command reads those files on your computer. It needs an installed <code>umicom-os-release-boundary</code> with the <code>--review-x64-kernel-handoff</code> option. If your version lacks that option, read the examples and predict the results.</p>
 <h2>1. Recognise the three captures</h2>
 <p>Open the course checkout at <code>content/labs/native/x64-kernel-handoff-review</code>, or save each block under the name shown. Keep the line break after the last line.</p>

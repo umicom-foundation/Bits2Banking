@@ -84,7 +84,8 @@ MESSAGE_SIZE_EXPORT bool message_size_allowed(size_t bytes, size_t limit);
 bool message_size_allowed(size_t bytes, size_t limit)
 {
     return bytes &gt; 0U &amp;&amp; bytes &lt;= limit;
-}</code></pre>
+}
+</code></pre>
 <h2>3. Read the caller and build file</h2>
 <p>The caller includes only <code>message_size.h</code>. It asks the library to decide, then compares its decision with the expected answer. One executable links to the archive and the other links to the shared library.</p>
 <h3>test_message_size.c</h3>
@@ -201,8 +202,14 @@ message_size.shared   Passed
 <p>In your practice copy, change the expected answer for <code>one byte over limit</code> to <code>true</code>. Rebuild and run just the shared case. You should see the name of the boundary that failed. Change the answer back to <code>false</code>, rebuild and run both cases again.</p>
 <pre><code class="language-text">cmake --build build
 ctest --test-dir build -R '^message_size[.]shared$' --output-on-failure --no-tests=error</code></pre>
+<details><summary>Answer and explanation</summary>
+<p>The failing row passes 17 bytes with a limit of 16. The expression <code>bytes &gt; 0U &amp;&amp; bytes &lt;= limit</code> therefore returns <code>false</code>. Changing the expected answer to <code>true</code> makes the test report <code>one byte over limit</code> and return failure; it does not change the library rule. Restore <code>false</code>, rebuild, and both link variants should pass the same five boundary cases.</p>
+</details>
 <nav aria-label="Course">
   <a rel="prev" href="load-a-shared-c-library.html">Previous · Load a shared C library</a>
   <a href="../index.html">Course contents</a>
+  <a href="../glossary.html">Glossary</a>
+  <a href="../practical-guide.html">Practical guide</a>
+  <a href="../../learning-paths.html">Learning paths</a>
   <a rel="next" href="give-a-type-a-name-with-typedef.html">Next · Give a type a name with typedef</a>
 </nav></main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

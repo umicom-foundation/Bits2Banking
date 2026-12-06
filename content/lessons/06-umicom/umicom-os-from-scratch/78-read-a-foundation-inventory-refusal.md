@@ -17,11 +17,13 @@ MIT
 
 A Foundation guest checks the bytes in its package list and several program files before it starts services. If one input cannot be measured, the console may print a detail line naming that input. Then it prints `FOUNDATION_INVENTORY_ERROR`.
 
-## 1. Open two practice captures
+## Before you begin
 
 Use `content/labs/native/foundation-inventory-refusal` in your course checkout. These two extracts are practice files. They show the first lines to read when the inventory is missing.
 
 Open PowerShell or Bash in that folder.
+
+## 1. Open two practice captures
 
 ```powershell
 Get-Content -LiteralPath './missing-package.txt'

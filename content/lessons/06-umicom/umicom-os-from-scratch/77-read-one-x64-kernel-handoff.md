@@ -17,6 +17,8 @@ MIT
 
 When an x86-64 guest starts, the firmware can hand control over to the standalone Umicom Kernel. The Kernel writes a short result to **COM1**, a serial port. Your virtual machine can save the characters from that port as a text file. You can review a finished capture without starting the guest again.
 
+## Before you begin
+
 This exercise uses practice text files. The command reads those files on your computer. It needs an installed `umicom-os-release-boundary` with the `--review-x64-kernel-handoff` option. If your version lacks that option, read the examples and predict the results.
 
 ## 1. Recognise the three captures

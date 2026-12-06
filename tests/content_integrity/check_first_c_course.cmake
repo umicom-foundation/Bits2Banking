@@ -300,6 +300,7 @@ list(INSERT _identities ${_build_position}
     configure-a-c-project-with-cmake
     link-to-a-static-c-library
     load-a-shared-c-library
+    test-static-and-shared-c-libraries
     give-a-type-a-name-with-typedef
     name-states-with-an-enum
     group-fields-in-a-structure
@@ -311,6 +312,7 @@ list(INSERT _sources ${_build_position}
     labs/native/first-c-programs/course-outline/report_build/main.c
     labs/native/first-c-programs/course-outline/report_build/main.c
     labs/native/first-c-programs/course-outline/report_build/main.c
+    content/labs/native/message-size-library/message_size.c
     labs/native/first-c-programs/course-outline/report_types.c
     labs/native/first-c-programs/course-outline/run_state.c
     labs/native/first-c-programs/course-outline/run_record.c
@@ -375,6 +377,9 @@ if(NOT _count EQUAL _expected_count OR NOT _expected_sources EQUAL _expected_cou
 endif()
 math(EXPR _last "${_count} - 1")
 set(_source_count 0)
+# The published message-size library adds a separate exact source contract;
+# all forty-eight original first-program comparisons remain required.
+set(_library_source_count 0)
 set(_ordered_paths)
 foreach(_n RANGE 0 ${_last})
     list(GET _identities ${_n} _id)
@@ -424,8 +429,15 @@ foreach(_n RANGE 0 ${_last})
     if(NOT _source_error STREQUAL "NOTFOUND" OR NOT _source STREQUAL _expected_source)
         message(FATAL_ERROR "Source identity changed for ${_id}")
     endif()
-    if(_source MATCHES "^labs/native/first-c-programs/")
-        math(EXPR _source_count "${_source_count} + 1")
+    if(_source MATCHES "^labs/native/first-c-programs/" OR
+       _source STREQUAL "content/labs/native/message-size-library/message_size.c")
+        set(_code_tag "<pre><code>")
+        if(_source MATCHES "^labs/native/first-c-programs/")
+            math(EXPR _source_count "${_source_count} + 1")
+        else()
+            math(EXPR _library_source_count "${_library_source_count} + 1")
+            set(_code_tag "<pre><code class=\"language-c\">")
+        endif()
         require_file("${REPOSITORY_ROOT}/${_source}")
         file(READ "${REPOSITORY_ROOT}/${_source}" _code)
         foreach(_text IN ITEMS _code _md _html)
@@ -436,7 +448,7 @@ foreach(_n RANGE 0 ${_last})
         string(REPLACE "<" "&lt;" _encoded "${_encoded}")
         string(REPLACE ">" "&gt;" _encoded "${_encoded}")
         string(REPLACE "\"" "&quot;" _encoded "${_encoded}")
-        require_text("${_html}" "<pre><code>${_encoded}</code></pre>" "complete browser C example: ${_id}")
+        require_text("${_html}" "${_code_tag}${_encoded}</code></pre>" "complete browser C example: ${_id}")
     elseif(_source MATCHES "^umicom-kernel/")
         string(REGEX REPLACE "^umicom-kernel/" "" _kernel_file "${_source}")
         require_text("${_html}" "href=\"https://github.com/umicom-foundation/umicom-kernel/blob/main/${_kernel_file}\"" "published Kernel reading: ${_id}")
@@ -515,6 +527,9 @@ endif()
 endif()
 if(NOT _source_count EQUAL 48)
     message(FATAL_ERROR "All forty-eight complete C source comparisons must remain active")
+endif()
+if(NOT _library_source_count EQUAL 1)
+    message(FATAL_ERROR "The message-size library must retain its complete C source comparison")
 endif()
 
 # Module order is the learning path exposed to readers. Require an exact

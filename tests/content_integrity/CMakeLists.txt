@@ -201,6 +201,8 @@ endif()
 # Validate that distinction while retaining strict local laboratory existence.
 if(BUILD_TESTING)
     foreach(_case IN ITEMS
+        published-local published-local-missing published-local-directory published-local-parent
+        published-local-dot published-local-empty-segment content-nonlab
         local-nested local-nested-missing local-nested-directory local-nested-parent
         local local-missing local-directory compiler-relative compiler-sibling kernel-sibling framework-sibling compiler-public framework-public kernel-public studio-public unapproved-repository branch-change query fragment empty-segment dot-segment parent-segment extra-parent absolute encoded trailing-slash local-traversal empty os-public)
         add_test(NAME btb.education.source_reference.${_case}

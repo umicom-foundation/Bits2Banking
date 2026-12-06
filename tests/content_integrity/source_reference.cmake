@@ -20,6 +20,11 @@ function(BtbValidateSourceReference source repository_root result reason)
     if(source MATCHES "^labs/(.+)$")
         set(_local TRUE)
         set(_path "labs/${CMAKE_MATCH_1}")
+    # Published laboratory sources live under docs_dir and are also local files.
+    # They share the same canonical-path, existence and physical-containment checks.
+    elseif(source MATCHES "^content/labs/(.+)$")
+        set(_local TRUE)
+        set(_path "content/labs/${CMAKE_MATCH_1}")
     elseif(source MATCHES "^https://github[.]com/umicom-foundation/(umicom-c|umicom-kernel|umicom-framework|umicom-studio-ide-module|umicom-os)/blob/main/(.+)$")
         set(_path "${CMAKE_MATCH_2}")
     elseif(source MATCHES "^([.][.]/)?(umicom-c|umicom-kernel)/(.+)$")
