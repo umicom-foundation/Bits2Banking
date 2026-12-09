@@ -5,9 +5,10 @@ hide:
 
 # Introduction to Computers
 
-Start with the keyboard, screen, processor, memory and storage. Then use a text editor to make a handover note, save it, update it and find it again.
+The course is for absolute beginners, so we are starting from the very basics
+If you already know what a keyboard, mouse,  monitor, processor, memory and storage like hard disks, USB, and SSD drives are, and you know what is meant by input and output devices, then you can skip the introduction to computers step and move to using a text editor like Notepad or progress to IDE's (Integrated Development Environments). We highly recommend you follow the courses, lessons and steps in order, and if anything is not clear, please reach out with feedback so we can make improvements to our courses.
 
-To follow the steps, use a Windows, Ubuntu or Mac computer with its built-in text editor and a folder where you can save files. If you are reading on a phone, the examples show what should appear at each step.
+To follow the steps, use a Windows, Ubuntu or Mac computer with its built-in text editor and create a folder where you can save files.
 
 ## Lessons in order
 
@@ -22,7 +23,7 @@ To follow the steps, use a Windows, Ubuntu or Mac computer with its built-in tex
 
 ## After lesson 8
 
-Continue with [From computers to C](../../start/computer-to-c/index.md). Its first lesson identifies the parts that held and processed your note.
+Continue with [From computers to C](../../start/computer-to-c/index.md). Its first lesson identifies the parts that hold and process your note.
 
 [Standalone course](../../courses/learning-computer-architecture/index.html) · [Earlier reading and paper activities](../../courses/computing-from-the-beginning/lessons/01-learning-at-your-own-pace.html)
 
