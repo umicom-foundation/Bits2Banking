@@ -22,9 +22,34 @@ Read a short expression as separate pieces, recognise their order and evaluate i
 
 ## Start with a small working model
 
+<!-- Preserve the earlier prompt for editorial review. The worked explanation below introduces the concept before the practical steps.
 Write 12 + 3. Circle the first number, the operator and the second number. Predict what the program should do with 12 + and no final number.
+-->
+A compiler reads `12 + 3` as three pieces. It reads both digits of `12` before it moves on to `+`. It then expects another number. The table shows where that process stops.
+
+| Input | What the compiler reads | Result |
+| --- | --- | --- |
+| `12 + 3` | number, addition, number | 15 |
+| `12 +` | number, addition, end of input | The second number is missing. |
 
 The complete expression gives 15. The incomplete expression needs a diagnostic at the missing operand. Keeping the first 12 intact matters when reading more than one digit.
+
+## Follow one decision
+
+A **branch** lets a program choose what to do next. The Kernel review tool includes an example that compares a value with 5. Its decision in plain language is
+
+~~~text
+If the value is less than 5, use the first calculation.
+Otherwise, use the second calculation.
+~~~
+
+1. For a value of 4, the comparison `4 < 5` is true. The first calculation runs.
+2. A second 4 follows the same path. It gives another result without showing a new path.
+3. At exactly 5, `5 < 5` is false. The second calculation runs.
+
+The first and third inputs demonstrate both choices. A test report can keep their positions, 1 and 3, even when it omits the actual input values.
+
+[Follow these inputs in the Kernel review tool](kernel.md#replay-a-decision)
 
 [Open the first lesson](../../lessons/05-engineering/building-a-compiler-in-c/01-source-and-execution.md) · [Full project course](../../courses/building-a-compiler-in-c/index.html)
 
