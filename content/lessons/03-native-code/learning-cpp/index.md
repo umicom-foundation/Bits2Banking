@@ -62,3 +62,9 @@ A successful save does not tell us whether a file was replaced or extended. The 
 ## Group release checks
 
 [Return an optional grouping result in C++](07-return-an-optional-grouping-result.md) and run its checks with the examples in the lesson.
+
+## Read a test report in C++
+
+1. [Read one result from a report](08-read-a-test-result.md)
+2. [Count every result in the report](09-count-every-result.md)
+3. [Share the counting function between two programs](10-share-the-counting-function.md)

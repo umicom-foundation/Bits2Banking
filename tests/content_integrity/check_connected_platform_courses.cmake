@@ -42,21 +42,30 @@ endfunction()
 
 file(READ "${REPOSITORY_ROOT}/knowledge/registries/lesson-media.json" _registry)
 file(READ "${REPOSITORY_ROOT}/mkdocs.yml" _navigation)
-string(JSON _entry_count LENGTH "${_registry}" lessons)
-if(_entry_count LESS 1)
-    message(FATAL_ERROR "The lesson edition registry is empty")
-endif()
-math(EXPR _last_entry "${_entry_count} - 1")
-foreach(_entry RANGE 0 ${_last_entry})
-    # Extract one record before its fields. Each JSON call reparses its input;
-    # parsing the full edition registry twice per row made this bounded audit
-    # exceed its time limit as the course catalogue grew. The original reads
-    # remain below for review; validation and duplicate detection are unchanged.
-    if(FALSE)
-    string(JSON _html GET "${_registry}" lessons ${_entry} html)
-    string(JSON _markdown GET "${_registry}" lessons ${_entry} markdown)
-    endif()
-    string(JSON _record GET "${_registry}" lessons ${_entry})
+# The former loop reparsed the entire catalogue for each lesson. Keep its field
+# selection here for comparison with the per-record reads below.
+# string(JSON _entry_count LENGTH "${_registry}" lessons)
+# if(_entry_count LESS 1)
+#     message(FATAL_ERROR "The lesson edition registry is empty")
+# endif()
+# math(EXPR _last_entry "${_entry_count} - 1")
+# foreach(_entry RANGE 0 ${_last_entry})
+#     # Extract one record before its fields. Each JSON call reparses its input;
+#     # parsing the full edition registry twice per row made this bounded audit
+#     # exceed its time limit as the course catalogue grew. The original reads
+#     # remain below for review; validation and duplicate detection are unchanged.
+#     if(FALSE)
+#     string(JSON _html GET "${_registry}" lessons ${_entry} html)
+#     string(JSON _markdown GET "${_registry}" lessons ${_entry} markdown)
+#     endif()
+#     string(JSON _record GET "${_registry}" lessons ${_entry})
+#     string(JSON _html GET "${_record}" html)
+#     string(JSON _markdown GET "${_record}" markdown)
+include("${CMAKE_CURRENT_LIST_DIR}/lesson_media_rows.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/check_lesson_media_rows.cmake")
+BtbLessonMediaRows(_registry _lesson_rows)
+foreach(_encoded IN LISTS _lesson_rows)
+    BtbReadRecord("${_encoded}" _record)
     string(JSON _html GET "${_record}" html)
     string(JSON _markdown GET "${_record}" markdown)
     string(SHA256 _key "${_html}")

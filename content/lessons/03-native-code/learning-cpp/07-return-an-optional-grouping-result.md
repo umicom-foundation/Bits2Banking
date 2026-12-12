@@ -198,4 +198,4 @@ sample:
 
 </details>
 
-[Previous · Check a language boundary with explicit cases](06-test-a-language-boundary.md) · [Course contents](index.md)
+[Previous · Check a language boundary with explicit cases](06-test-a-language-boundary.md) · [Course contents](index.md) · [Next · Read one result from a report](08-read-a-test-result.md)

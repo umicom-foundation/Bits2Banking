@@ -5,7 +5,7 @@
   "title": "Learning C++",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 12,
+  "revision": 13,
   "compatibility": {
     "minimum": [
       0,
@@ -33,7 +33,7 @@
       "topic": "learning-cpp",
       "path": "content/courses/learning-cpp/index.html",
       "kind": "guide",
-      "sha256": "8baa07dfd84b5ba2929f2cbe61191897ab961e3d3eb81ea2af337d13591ee7c4"
+      "sha256": "b68ee2f6f832ec201ca76f29ae9cc148d45a7aa2c355838de7ffa444ac0b5078"
     },
     {
       "id": "resource-1a7bee971c2f80f0769ba8c9",
@@ -209,7 +209,7 @@
       "topic": "learning-cpp",
       "path": "content/lessons/03-native-code/learning-cpp/07-return-an-optional-grouping-result.md",
       "kind": "lesson",
-      "sha256": "dc66f2dd711d22433f86ccc16d688978b37fd7393a294d5cb73b5651822c75c2"
+      "sha256": "4a6d2af6be893b7414028cc84b71043663f1e62f45125e60e14f02a8114455d5"
     },
     {
       "id": "resource-751aff71ece992bcacc83fcd",
@@ -217,7 +217,7 @@
       "topic": "learning-cpp",
       "path": "content/courses/learning-cpp/lessons/07-return-an-optional-grouping-result.html",
       "kind": "lesson",
-      "sha256": "d48dd2f1a70ae837c58e16a7027aad37201a17484fb8429b039435bf12a26d1a"
+      "sha256": "881fc525ca78649b786208de0e39e0a4b892c8f511da84a29fd4d94ab362628c"
     },
     {
       "id": "resource-fa4dcd762b77462d46959405",
@@ -266,6 +266,102 @@
       "path": "content/courses/assets/umicom-learning.css",
       "kind": "example",
       "sha256": "0d5c1cafc1cf8d1a08d0f22860b28358fac8951e83ee0d3d1533a14cb4e46324"
+    },
+    {
+      "id": "resource-0e8230c1a7dff5ad54ec079b",
+      "title": "Read one result from a report",
+      "topic": "learning-cpp",
+      "path": "content/courses/learning-cpp/lessons/08-read-a-test-result.html",
+      "kind": "lesson",
+      "sha256": "c29e4a398a2f6a4f34e8e8ae3e15b92568bea18a98117b46fff5acccbcf52070"
+    },
+    {
+      "id": "resource-51e16b22d1dd92f8f741f38a",
+      "title": "Read one result from a report — written lesson",
+      "topic": "learning-cpp",
+      "path": "content/lessons/03-native-code/learning-cpp/08-read-a-test-result.md",
+      "kind": "lesson",
+      "sha256": "f0156e3dccf36225bd521eccb79f0aa9d5eabb8a314b4c255e2e7db1431468b8"
+    },
+    {
+      "id": "resource-67a20c43bd669c7d79d6470e",
+      "title": "Count every result in the report",
+      "topic": "learning-cpp",
+      "path": "content/courses/learning-cpp/lessons/09-count-every-result.html",
+      "kind": "lesson",
+      "sha256": "b327f70e546f7baa0176ed3ccbcceb367a2ebcc61f0bb5263076ad6af0af85e1"
+    },
+    {
+      "id": "resource-525fe0112c20fbd115490251",
+      "title": "Count every result in the report — written lesson",
+      "topic": "learning-cpp",
+      "path": "content/lessons/03-native-code/learning-cpp/09-count-every-result.md",
+      "kind": "lesson",
+      "sha256": "5f1892154f47156a4f13c6512286f29120cc43687128025bc62b65c5560e6c7b"
+    },
+    {
+      "id": "resource-5699e3b3602adb6f0d9121e0",
+      "title": "Share the counting function between two programs",
+      "topic": "learning-cpp",
+      "path": "content/courses/learning-cpp/lessons/10-share-the-counting-function.html",
+      "kind": "lesson",
+      "sha256": "de8e6f6d6b34540d8f2dc217650bc6f6d194fbbf7f8af7acc5d7b1d0c6cbf265"
+    },
+    {
+      "id": "resource-7254946b8510467dfea08fdc",
+      "title": "Share the counting function between two programs — written lesson",
+      "topic": "learning-cpp",
+      "path": "content/lessons/03-native-code/learning-cpp/10-share-the-counting-function.md",
+      "kind": "lesson",
+      "sha256": "21da65d752cd91c5209ba1497667dbf835657b372d309a5b9ff3d16fa915441e"
+    },
+    {
+      "id": "resource-7d7ce407fb97c0ee2eb07444",
+      "title": "first.cpp",
+      "topic": "learning-cpp",
+      "path": "content/labs/cpp-report-reader/first.cpp",
+      "kind": "example",
+      "sha256": "36433d213a4ddaed3cca53e442634e435b8d212f7611a13c91aa5cd24aaf7f0c"
+    },
+    {
+      "id": "resource-2a522ace439182a3d0fa9808",
+      "title": "count.cpp",
+      "topic": "learning-cpp",
+      "path": "content/labs/cpp-report-reader/count.cpp",
+      "kind": "example",
+      "sha256": "60c18ecd72242ba9ad4d20ac2bf615e1226520bce0a1c75675f228461c26fb01"
+    },
+    {
+      "id": "resource-a6f2fa079bfa4d9008d754f9",
+      "title": "summary.hpp",
+      "topic": "learning-cpp",
+      "path": "content/labs/cpp-report-reader/summary.hpp",
+      "kind": "example",
+      "sha256": "660b95973741af3b56bddb30c033af55ab9c15d5a9f79963ab08406f90fc7b52"
+    },
+    {
+      "id": "resource-1fe8b1d125e4331fd934677d",
+      "title": "summary.cpp",
+      "topic": "learning-cpp",
+      "path": "content/labs/cpp-report-reader/summary.cpp",
+      "kind": "example",
+      "sha256": "4283a96ec0539d78594925109503a3de56824a7bff75fc6f697491109464c754"
+    },
+    {
+      "id": "resource-61434555211f68549aeabef2",
+      "title": "report.cpp",
+      "topic": "learning-cpp",
+      "path": "content/labs/cpp-report-reader/report.cpp",
+      "kind": "example",
+      "sha256": "d41337cdcedffad972c0de0b94902e6b7edb9d2e2522015b0346d3f99d724f59"
+    },
+    {
+      "id": "resource-9ecb34df5c52ffa303db93d2",
+      "title": "check.cpp",
+      "topic": "learning-cpp",
+      "path": "content/labs/cpp-report-reader/check.cpp",
+      "kind": "example",
+      "sha256": "cc56f91c56948fc576cf8a51f5f10907693f1bd7b5be2d6b2836dfae3660d063"
     }
   ]
 }

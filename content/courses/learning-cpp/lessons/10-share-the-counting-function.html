@@ -1,0 +1,121 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-cpp/lessons/10-share-the-counting-function.html
+
+PURPOSE:
+Share the counting function between two programs.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Share the counting function between two programs — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Share the counting function between two programs</h1>
+<p>The reader opens a real file. A second program will check the counting rule using text held in memory. Both can call the same C++ function.</p>
+<p><a href="../../../lessons/03-native-code/learning-cpp/foundations/01-set-up-cpp.md">Set up the C++ tools</a></p>
+<h2>1. Declare the interface</h2>
+<p>In your <code>report-reader</code> folder, create <code>summary.hpp</code>. A header gives both programs the same declaration. <code>Totals</code> names three values that travel together. Empty braces set each count to zero. The <code>std::istream&amp;</code> parameter lets the function read through the caller’s stream.</p>
+<pre><code>#ifndef BITS2BANKING_REPORT_SUMMARY_HPP
+#define BITS2BANKING_REPORT_SUMMARY_HPP
+#include &lt;cstddef&gt;
+#include &lt;iosfwd&gt;
+
+struct Totals {
+    std::size_t passed{}, failed{}, skipped{};
+};
+
+// On failure, preserve the caller's totals and describe the problem in errors.
+bool summarize(std::istream&amp; input, Totals&amp; totals, std::ostream&amp; errors);
+#endif</code></pre>
+<h2>2. Implement the rule once</h2>
+<p>Save <code>summary.cpp</code> next to the header. The function fills a local set of counts. It copies them to the caller only after the whole report is read. If a row is invalid, the caller keeps its previous totals.</p>
+<pre><code>#include "summary.hpp"
+#include &lt;istream&gt;
+#include &lt;ostream&gt;
+#include &lt;string&gt;
+
+bool summarize(std::istream&amp; input, Totals&amp; totals, std::ostream&amp; errors)
+{
+    Totals pending;
+    std::size_t row{};
+    std::string line;
+    while (std::getline(input, line)) {
+        ++row;
+        if (!line.empty() &amp;&amp; line.back() == '\r') line.pop_back();
+        if (line == "PASS") ++pending.passed;
+        else if (line == "FAIL") ++pending.failed;
+        else if (line == "SKIP") ++pending.skipped;
+        else {
+            errors &lt;&lt; "Unknown result on line " &lt;&lt; row &lt;&lt; ": " &lt;&lt; line &lt;&lt; '\n';
+            return false;
+        }
+    }
+    if (input.bad() || !input.eof()) {
+        errors &lt;&lt; "Could not finish reading the report\n";
+        return false;
+    }
+    // Publish the counts only after all the rows are accounted for.
+    totals = pending;
+    return true;
+}</code></pre>
+<h2>3. Connect the reader</h2>
+<p>Save <code>report.cpp</code>. It opens a file, calls the function and displays the totals. Include both <code>.cpp</code> filenames when building. One defines <code>main</code> and the other defines <code>summarize</code>.</p>
+<pre><code>#include "summary.hpp"
+#include &lt;fstream&gt;
+#include &lt;iostream&gt;
+
+int main()
+{
+    // Keep the choice of filename outside the shared counting function.
+    std::ifstream input{"results.txt"};
+    if (!input) {
+        std::cerr &lt;&lt; "Could not open results.txt\n";
+        return 1;
+    }
+    Totals totals;
+    if (!summarize(input, totals, std::cerr)) return 1;
+    std::cout &lt;&lt; "Passed " &lt;&lt; totals.passed &lt;&lt; ", failed " &lt;&lt; totals.failed
+              &lt;&lt; ", skipped " &lt;&lt; totals.skipped &lt;&lt; '\n';
+}</code></pre>
+<h2>4. Check the function in memory</h2>
+<p>Save <code>check.cpp</code>. A string stream supplies the same characters as a file. The last case supplies an unknown result and checks that the previous counts survive.</p>
+<pre><code>#include "summary.hpp"
+#include &lt;iostream&gt;
+#include &lt;sstream&gt;
+
+int main()
+{
+    // Cover Windows line endings and a final row without a newline.
+    std::ostringstream errors;
+    Totals totals;
+    std::istringstream sample{"PASS\r\nFAIL\r\nSKIP"};
+    if (!summarize(sample, totals, errors) || totals.passed != 1 ||
+        totals.failed != 1 || totals.skipped != 1) return 1;
+    std::istringstream empty{""};
+    if (!summarize(empty, totals, errors) || totals.passed || totals.failed || totals.skipped)
+        return 1;
+    totals = {4, 1, 2};
+    std::istringstream invalid{"PASS\nWAIT"};
+    if (summarize(invalid, totals, errors) || totals.passed != 4 ||
+        totals.failed != 1 || totals.skipped != 2 ||
+        errors.str() != "Unknown result on line 2: WAIT\n") return 1;
+    std::cout &lt;&lt; "Report checks passed\n";
+}</code></pre>
+<h2>5. Build both programs</h2>
+<p>Enter the following in PowerShell. In Bash omit <code>.exe</code> and run <code>./report</code> and <code>./check</code>. With the original three rows, the reader prints <code>Passed 1, failed 1, skipped 1</code>. The check prints <code>Report checks passed</code>.</p>
+<pre><code>g++ -std=c++17 -Wall -Wextra report.cpp summary.cpp -o report.exe
+.\report.exe
+g++ -std=c++17 -Wall -Wextra check.cpp summary.cpp -o check.exe
+.\check.exe</code></pre>
+<p>If the linker reports an undefined reference to <code>summarize</code>, check that <code>summary.cpp</code> appears in the build command. The header tells the compiler how to call the function. The linker needs its definition.</p>
+<nav aria-label="Course"><a rel="prev" href="09-count-every-result.html">Previous · Count every result in the report</a> · <a href="../index.html">Course contents</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

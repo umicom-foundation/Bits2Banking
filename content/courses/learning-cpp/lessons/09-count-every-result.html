@@ -1,0 +1,72 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-cpp/lessons/09-count-every-result.html
+
+PURPOSE:
+Count every result in the report.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Count every result in the report — Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a href="#main">Skip to lesson</a><header><picture>
+<source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg">
+<img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></header>
+<main id="main"><h1>Count every result in the report</h1>
+<p>The report has three rows. Read them in order and keep a separate count for each outcome. A skipped test did not run, so it gets its own total.</p>
+<p><a href="../../../lessons/03-native-code/learning-cpp/foundations/01-set-up-cpp.md">Set up the C++ tools</a></p>
+<h2>1. Follow the changing counts</h2>
+<p>Keep the <code>results.txt</code> file from the previous lesson. Before the first read, all three counts are zero. After <code>PASS</code> they are 1, 0, 0. After <code>FAIL</code> they are 1, 1, 0. After <code>SKIP</code> they are 1, 1, 1.</p>
+<pre><code>Start the three counts at zero.
+While another line can be read:
+    Add one to the matching count.
+    For an unknown word, report its line and stop.
+Show the three counts.</code></pre>
+<h2>2. Use a loop and a decision</h2>
+<p>Save the program below as <code>count.cpp</code>. The <code>while</code> loop runs once per successful read. The <code>if</code> chain chooses one counter. <code>++</code> adds one. Removing a trailing carriage return lets a report saved on Windows be read on Linux too.</p>
+<pre><code>#include &lt;cstddef&gt;
+#include &lt;fstream&gt;
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+
+int main()
+{
+    std::ifstream input{"results.txt"};
+    if (!input) {
+        std::cerr &lt;&lt; "Could not open results.txt\n";
+        return 1;
+    }
+    std::size_t passed{}, failed{}, skipped{}, row{};
+    std::string line;
+    // Test the read itself so the final row can end at the end of the file.
+    while (std::getline(input, line)) {
+        ++row;
+        if (!line.empty() &amp;&amp; line.back() == '\r') line.pop_back();
+        if (line == "PASS") ++passed;
+        else if (line == "FAIL") ++failed;
+        else if (line == "SKIP") ++skipped;
+        else {
+            std::cerr &lt;&lt; "Unknown result on line " &lt;&lt; row &lt;&lt; ": " &lt;&lt; line &lt;&lt; '\n';
+            return 1;
+        }
+    }
+    if (input.bad() || !input.eof()) {
+        std::cerr &lt;&lt; "Could not finish reading results.txt\n";
+        return 1;
+    }
+    std::cout &lt;&lt; "Passed " &lt;&lt; passed &lt;&lt; ", failed " &lt;&lt; failed
+              &lt;&lt; ", skipped " &lt;&lt; skipped &lt;&lt; '\n';
+}</code></pre>
+<h2>3. Run with a known input</h2>
+<p>In PowerShell enter <code>g++ -std=c++17 -Wall -Wextra count.cpp -o count.exe</code> followed by <code>.\count.exe</code>. In Bash use <code>g++ -std=c++17 -Wall -Wextra count.cpp -o count</code> followed by <code>./count</code>. With the original three rows you should see <code>Passed 1, failed 1, skipped 1</code>.</p>
+<p>Add a fourth row containing <code>FAIL</code>. Run the program again to see <code>Passed 1, failed 2, skipped 1</code>. Change that fourth row to <code>WAIT</code>. The program now reports <code>Unknown result on line 4: WAIT</code>. Delete the fourth row and save the sample for the next lesson.</p>
+<p>An empty report produces three zeros. A missing report produces an error. Only one of these cases supplied a readable file.</p>
+<nav aria-label="Course"><a rel="prev" href="08-read-a-test-result.html">Previous · Read one result from a report</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="10-share-the-counting-function.html">Next · Share the counting function between two programs</a></nav>
+</main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

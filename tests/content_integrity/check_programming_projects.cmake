@@ -29,17 +29,29 @@ endfunction()
 set(_courses introduction-to-programming learning-data-structures learning-algorithms
     learning-pascal safer-c-programming building-a-text-editor building-a-compiler-in-c)
 file(READ "${REPOSITORY_ROOT}/knowledge/registries/lesson-media.json" _registry)
-string(JSON _entries LENGTH "${_registry}" lessons)
-math(EXPR _last_entry "${_entries} - 1")
-# Index edition pairs by their published HTML identity. Independent path
-# searches would miss an entry that accidentally pairs two different lessons.
-foreach(_entry RANGE 0 ${_last_entry})
-    string(JSON _course GET "${_registry}" lessons ${_entry} course)
+# The former loop reparsed the entire catalogue for each lesson. Keep its field
+# selection here for comparison with the per-record reads below.
+# string(JSON _entries LENGTH "${_registry}" lessons)
+# math(EXPR _last_entry "${_entries} - 1")
+# # Index edition pairs by their published HTML identity. Independent path
+# # searches would miss an entry that accidentally pairs two different lessons.
+# foreach(_entry RANGE 0 ${_last_entry})
+#     string(JSON _course GET "${_registry}" lessons ${_entry} course)
+#     if(NOT _course IN_LIST _courses)
+#         continue()
+#     endif()
+#     string(JSON _html GET "${_registry}" lessons ${_entry} html)
+#     string(JSON _markdown GET "${_registry}" lessons ${_entry} markdown)
+include("${CMAKE_CURRENT_LIST_DIR}/lesson_media_rows.cmake")
+BtbLessonMediaRows(_registry _lesson_rows)
+foreach(_encoded IN LISTS _lesson_rows)
+    BtbReadRecord("${_encoded}" _record)
+    string(JSON _course GET "${_record}" course)
     if(NOT _course IN_LIST _courses)
         continue()
     endif()
-    string(JSON _html GET "${_registry}" lessons ${_entry} html)
-    string(JSON _markdown GET "${_registry}" lessons ${_entry} markdown)
+    string(JSON _html GET "${_record}" html)
+    string(JSON _markdown GET "${_record}" markdown)
     string(SHA256 _key "${_html}")
     if(DEFINED _pair_${_key})
         message(FATAL_ERROR "Duplicate lesson media identity: ${_html}")
