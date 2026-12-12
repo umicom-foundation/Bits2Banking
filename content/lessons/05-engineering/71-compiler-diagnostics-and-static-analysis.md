@@ -22,6 +22,13 @@ The new C23 laboratories compile with:
 
 Do not silence a warning merely to make the log shorter. Inspect the type, the range and the reason for the conversion. An explicit cast does not make an unsafe operation safe.
 
+### Follow two warnings from the Umicom C tools
+
+1. Read the filename and line in the warning. In the debugger, GCC reported that a local named `current` hid a function parameter with the same name. The parameter held the chain of calls that led to the pause. The local held the declaration of the paused function.
+2. Give the local a name that describes its value, such as `declaration`. Use that name when displaying the function. Rebuild with `-Wshadow`, pause inside a named function and use `where` to check which function the debugger displays.
+3. A different warning in the command-line tool referred to a string longer than 4,095 characters. C joins adjacent quoted strings into one literal, even when each line is short. The Umicom C help writer divided the text into several calls to `fputs` on the same output stream.
+4. To check a change like this, capture the complete output of `umicom-c --help` before and after the edit. Compare the lines in order, including spacing. Rebuild with warnings enabled and check the diagnostic has cleared.
+
 ## 3. Examine one checked calculation
 
 Open `labs/native/bounded-ledger-line/ledger_line.c`. The account-number parser contains:

@@ -95,10 +95,32 @@ ctest --test-dir build --output-on-failure --no-tests=error
 ## Exercise and scope
 
 1. Predict x after int x=7; x+=x*2; and then confirm 21 by tracing the loads and store.
+<!-- The first four-operator milestone rejected remainder assignment. Keep the original exercise here as design history.
 2. Reject int x+=1;, return x+=1;, x%=2; and x + = 2;. Explain why each is outside this grammar.
+-->
+2. Try `x %= 2;` on an initialized integer. It stores the remainder. In `int x += 1;`, replace `+=` with `=` because this line declares the variable. In `return x += 1;`, place the update on its own line before `return x;`.
 3. Compare the operations for x*=7; and x=x*7;. Their computation agrees, while operator source locations can differ.
 4. Record the tested compiler source, toolchain and results. Qualify Framework consumers and Kernel guests separately; hosted tests do not establish GUI or SDK execution.
 
 Read the implementation and tests alongside umicom-c/docs/compound-assignments.md. These statements add no loops, pointers, floating-point values, assignment expressions or arbitrary source-language translation. Extending a shared runtime carefully means naming its supported boundary and testing that boundary, not claiming compatibility from a familiar spelling.
+
+## Follow a byte counter through two assignments
+
+1. Check your compiler. Run `umicom-c profile --require-source chained-local-assignment`. Look for `profile.source-supported=true`. If the command is unknown, use the separate statements in step 3 with a compiler that supports unsigned byte locals.
+2. Save this complete program as `counter.uc`. The first variable holds a running total. The second is an eight-bit counter, which holds numbers from 0 to 255.
+
+~~~c
+int main(void)
+{
+    int total = 20;
+    unsigned char count = 254;
+    /* Use the counter value that actually fits in its storage. */
+    total -= count += 5;
+    return total;
+}
+~~~
+
+3. Follow the assignments from the right. First, `count += 5;` calculates 259. Storing 259 in the counter leaves 3. Next, `total -= count;` subtracts that stored 3 from 20. These two separate statements produce the same result as the line in the example.
+4. Run `umicom-c run counter.uc`. Read 17 as the result. Change the starting counter from 254 to 250 and run it again. This time 255 fits, so the total becomes −235. The difference comes from the byte store between the addition and the subtraction. [C assignment reference](https://en.cppreference.com/c/language/operator_assignment)
 
 [Course contents](index.md) · [Previous lesson](72-bound-recursive-expression-parsing.md) · [Next lesson](74-lower-braced-conditional-statements.md)

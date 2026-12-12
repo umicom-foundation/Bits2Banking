@@ -52,6 +52,36 @@ From the Umicom OS checkout, use the directory of your configured foundation-tes
 
 This exercise distinguishes parser evidence from startup evidence. A parser returning a valid flag establishes how it read the string. A separate operating-system test establishes what a launched system does with an admitted flag.
 
+## Follow the recovery option from the menu to the Kernel
+
+GRUB is the program that displays a list of startup choices before the operating system starts. A menu entry contains the command that loads the kernel. You can inspect that command without writing an image.
+
+1. Open PowerShell in the directory containing `umicom-os-control-centre.exe`. This example needs the version built with Framework boot media support. Use these sample identifiers for the preview only.
+
+~~~powershell
+$esp = 'ABCD-1234'
+$root = '01234567-89ab-4cde-9012-3456789abcde'
+.\umicom-os-control-centre.exe boot-menu $esp $root --default recovery --timeout wait
+~~~
+
+2. Read the first two lines. GRUB counts from zero, so entry `1` is the second choice. A timeout of `-1` waits for a selection.
+
+~~~text
+set default=1
+set timeout=-1
+~~~
+
+3. Find the entry headed `Umicom OS recovery (persistent root)`. Follow its `linux` line to `umicom.recovery=1`. This is a separate argument to the kernel. The normal entry carries `umicom.recovery=0`.
+4. Now preview normal startup with a ten-second countdown.
+
+~~~powershell
+.\umicom-os-control-centre.exe boot-menu $esp $root --default normal --timeout 10
+~~~
+
+The first two values are now `0` and `10`. Both entries still contain their original recovery arguments. The menu selects which command to run. The parser from the previous step interprets the arguments in that command.
+
+If the console does not recognise `boot-menu`, check that the application and Framework SDK both support menu previews. Neither sample command opens a drive.
+
 [Course contents](index.md) · [Previous: Check the minimum space for a FAT32 volume](66-check-the-minimum-space-for-fat32.md) · [HTML edition](../../../courses/umicom-os-from-scratch/lessons/67-keep-boot-option-text-in-its-argument.html)
 
 [Next lesson · Count the slots both GPT tables need](68-count-the-slots-both-gpt-tables-need.md)

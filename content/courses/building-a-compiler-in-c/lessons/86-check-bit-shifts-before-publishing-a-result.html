@@ -62,4 +62,50 @@ Instructions: 12</code></pre>
 <ol><li>Run the focused CTest command below after building. A failed test is a reason to inspect the log, not to alter the expected answer until it passes.</li><li>Predict 3 &lt;&lt; 2, 32 &gt;&gt; 3 and 1 &lt;&lt; 2 + 1 on paper, then run small programs. The answers are 12, 4 and 8.</li><li>Try counts -1, 31 and 32 with left values zero, one and INT32_MAX. Explain which rule allows or rejects each pair.</li><li>Declare const int value = 21 and try value &lt;&lt;= 1. Explain why this is a source mutation error before execution.</li><li>Try 0 &amp;&amp; (1 &lt;&lt; 32). Explain why short-circuit evaluation can skip the arithmetic fault while still requiring valid source syntax.</li><li>Read tests/test_shifts.c. Locate an independent literal-byte test and a native comparison that only executes defined, representable C arithmetic.</li></ol>
 <h2>Recover from common problems</h2>
 <p>If PowerShell cannot find the executable, check whether the build completed and whether you used its actual output directory. If compilation refuses an existing .umcb file, choose a new output filename; that refusal protects previous artifacts. If check accepts a program but run fails, inspect the operator's source position and operand values. If another compiler produces a result for negative shifts, that does not change this VM's documented subset. If a consumer rejects format 7, query the linked runtime's capability mask and align source, headers and libraries before transferring the program. Do not relabel the header to make incompatible code appear older.</p>
+<h2>Follow one shift through three runs</h2>
+<p>Use the same program for all three inputs. The first run works. The middle run stops at a shift. The third run shows whether the program can start again with a different input.</p>
+<p>Open <code>tools/cvm-fault-replay/inputs/left-mul/add-mul-add.c</code> in the Umicom Kernel checkout. The host supplies <code>value</code> when it starts the program. To follow the calculation, start with the first row and move from left to right.</p>
+<table><thead><tr><th>Input</th><th>Multiply by 3</th><th>Add 9</th><th>Multiply by 6</th><th>Add 29</th><th>Shift 1 left by that count</th></tr></thead><tbody>
+<tr><td>−3</td><td>−9</td><td>0</td><td>0</td><td>29</td><td>536870912</td></tr>
+<tr><td>0</td><td>0</td><td>9</td><td>54</td><td>83</td><td>Refused</td></tr>
+<tr><td>−4</td><td>−12</td><td>−3</td><td>−18</td><td>11</td><td>2048</td></tr>
+</tbody></table>
+<p>For the middle row the count is 83. The checked machine allows counts from 0 to 31. It stops before moving any bits. It never prints the previous answer as the result of that row.</p>
+<pre><code class="language-text">Start with the input
+Multiply by 3, add 9, multiply by 6, then add 29
+If the count is below 0 or above 31, report a bad count
+Otherwise, if the count is 31, report that 1 shifted left would be too large
+Otherwise return 1 shifted left by the count</code></pre>
+<h3>Run the example in the checked machine</h3>
+<p>Use the <a href="../../../umicom/windows-development/">Windows development setup</a>. Put <code>umicom-kernel</code> and <code>umicom-c</code> next to each other. In PowerShell or Bash, start in the folder containing both checkouts. Run each command separately.</p>
+<pre><code class="language-text">cmake -S umicom-kernel/tools/cvm-fault-replay -B build/replay -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build/replay --target umicom-cvm-fault-replay
+cd umicom-kernel/tools/cvm-fault-replay</code></pre>
+<p>In PowerShell run the following command.</p>
+<pre><code class="language-powershell">&amp; ../../../build/replay/umicom-cvm-fault-replay.exe --case left-mul/add-mul-add.c</code></pre>
+<p>In Bash use this command.</p>
+<pre><code class="language-bash">../../../build/replay/umicom-cvm-fault-replay --case left-mul/add-mul-add.c</code></pre>
+<p>Look for these three lines.</p>
+<pre><code class="language-text">input=-3 result=536870912
+input=0 refused &lt;&lt; operand=83
+input=-4 result=2048</code></pre>
+<p>If the tool cannot open <code>left.txt</code>, check that your current directory is <code>cvm-fault-replay</code>. Keep the rejected example inside the checked machine. In ordinary C, shifting a 32-bit integer by 83 has undefined behaviour.</p>
+<h3>Compare the last step</h3>
+<p>After the arithmetic, the three counts are 29, 83 and 11. For this example the value being shifted is always 1. A count from 0 through 30 gives a positive result that fits a signed 32-bit integer. Each version below uses −1 to signal refusal so that the comparison never performs an invalid shift.</p>
+<table><thead><tr><th>Language</th><th>Calculate the result from <code>count</code></th></tr></thead><tbody>
+<tr><td>C, C++ and Umicom C</td><td><code>return count &gt;= 0 &amp;&amp; count &lt;= 30 ? 1 &lt;&lt; count : -1;</code></td></tr>
+<tr><td>Java</td><td><code>return count &gt;= 0 &amp;&amp; count &lt;= 30 ? 1 &lt;&lt; count : -1;</code></td></tr>
+<tr><td>Python</td><td><code>return 1 &lt;&lt; count if 0 &lt;= count &lt;= 30 else -1</code></td></tr>
+</tbody></table>
+<p>For RISC-V RV32I, place the count in register <code>a0</code>. An unsigned comparison treats a negative bit pattern as a very large number. One branch can therefore reject both negative counts and counts above 30.</p>
+<pre><code class="language-asm">    li   t0, 30
+    bltu t0, a0, refused
+    li   t1, 1
+    sll  a0, t1, a0
+    ret
+refused:
+    li   a0, -1
+    ret</code></pre>
+<p>For the language lessons, see <a href="../../learning-c/index.html">C</a>, <a href="../../learning-cpp/index.html">C++</a>, <a href="../../umicom-c-keyword-reference/index.html">Umicom C</a>, <a href="../../learning-java/index.html">Java</a>, <a href="../../learning-python/index.html">Python</a> and <a href="../../learning-riscv-assembly/index.html">RISC-V</a>.</p>
+<p>The comparison code chooses a signal value. The checked machine reports an error separately so it can keep every integer available for real answers.</p>
 <h2>Further reading</h2><ul><li><a href="https://github.com/umicom-foundation/umicom-c/blob/main/docs/checked-shifts.md">Checked shift guide and contract</a></li><li><a href="https://github.com/umicom-foundation/umicom-c/blob/main/tests/test_shifts.c">Independent regression cases</a></li></ul><nav aria-label="Previous lesson"><a href="85-check-document-snapshots-before-building.html">Previous: Check document snapshots before building</a></nav><nav aria-label="Continuing practice"><a href="87-inspect-managed-memory-without-collecting.html">Next: Inspect managed memory without collecting</a></nav></article></main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

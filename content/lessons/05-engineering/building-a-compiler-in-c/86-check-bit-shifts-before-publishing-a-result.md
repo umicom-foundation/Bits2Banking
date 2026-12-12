@@ -147,6 +147,87 @@ ctest --test-dir build/windows-ucrt64-debug -R "umicom.c.shifts|umicom.c.cli-shi
 If PowerShell cannot find the executable, check whether the build completed and whether you used its actual output directory. If compilation refuses an existing .umcb file, choose a new output filename; that refusal protects previous artifacts. If check accepts a program but run fails, inspect the operator's source position and operand values. If another compiler produces a result for negative shifts, that does not change this VM's documented subset. If a consumer rejects format 7, query the linked runtime's capability mask and align source, headers and libraries before transferring the program. Do not relabel the header to make incompatible code appear older.
 
 
+## Follow one shift through three runs
+
+Use the same program for all three inputs. The first run works. The middle run stops at a shift. The third run shows whether the program can start again with a different input.
+
+Open `tools/cvm-fault-replay/inputs/left-mul/add-mul-add.c` in the Umicom Kernel checkout. The host supplies `value` when it starts the program. To follow the calculation, start with the first row and move from left to right.
+
+| Input | Multiply by 3 | Add 9 | Multiply by 6 | Add 29 | Shift 1 left by that count |
+| ---: | ---: | ---: | ---: | ---: | --- |
+| −3 | −9 | 0 | 0 | 29 | 536870912 |
+| 0 | 0 | 9 | 54 | 83 | Refused |
+| −4 | −12 | −3 | −18 | 11 | 2048 |
+
+For the middle row the count is 83. The checked machine allows counts from 0 to 31. It stops before moving any bits. It never prints the previous answer as the result of that row.
+
+~~~text
+Start with the input
+Multiply by 3, add 9, multiply by 6, then add 29
+If the count is below 0 or above 31, report a bad count
+Otherwise, if the count is 31, report that 1 shifted left would be too large
+Otherwise return 1 shifted left by the count
+~~~
+
+### Run the example in the checked machine
+
+Use the [Windows development setup](../../../umicom/windows-development.md). Put `umicom-kernel` and `umicom-c` next to each other. In PowerShell or Bash, start in the folder containing both checkouts. Run each command separately.
+
+~~~text
+cmake -S umicom-kernel/tools/cvm-fault-replay -B build/replay -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build/replay --target umicom-cvm-fault-replay
+cd umicom-kernel/tools/cvm-fault-replay
+~~~
+
+In PowerShell run the following command.
+
+~~~powershell
+& ../../../build/replay/umicom-cvm-fault-replay.exe --case left-mul/add-mul-add.c
+~~~
+
+In Bash use this command.
+
+~~~bash
+../../../build/replay/umicom-cvm-fault-replay --case left-mul/add-mul-add.c
+~~~
+
+Look for these three lines.
+
+~~~text
+input=-3 result=536870912
+input=0 refused << operand=83
+input=-4 result=2048
+~~~
+
+If the tool cannot open `left.txt`, check that your current directory is `cvm-fault-replay`. Keep the rejected example inside the checked machine. In ordinary C, shifting a 32-bit integer by 83 has undefined behaviour.
+
+### Compare the last step
+
+After the arithmetic, the three counts are 29, 83 and 11. For this example the value being shifted is always 1. A count from 0 through 30 gives a positive result that fits a signed 32-bit integer. Each version below uses −1 to signal refusal so that the comparison never performs an invalid shift.
+
+| Language | Calculate the result from `count` |
+| --- | --- |
+| C, C++ and Umicom C | `return count >= 0 && count <= 30 ? 1 << count : -1;` |
+| Java | `return count >= 0 && count <= 30 ? 1 << count : -1;` |
+| Python | `return 1 << count if 0 <= count <= 30 else -1` |
+
+For RISC-V RV32I, place the count in register `a0`. An unsigned comparison treats a negative bit pattern as a very large number. One branch can therefore reject both negative counts and counts above 30.
+
+~~~asm
+    li   t0, 30
+    bltu t0, a0, refused
+    li   t1, 1
+    sll  a0, t1, a0
+    ret
+refused:
+    li   a0, -1
+    ret
+~~~
+
+For the language lessons, see [C](../../learning-c/index.md), [C++](../../03-native-code/learning-cpp/index.md), [Umicom C](../../03-native-code/developing-with-umicom-c/index.md), [Java](../../03-native-code/learning-java/index.md), [Python](../../02-programming/learning-python/index.md) and [RISC-V](../../03-native-code/learning-riscv-assembly/index.md).
+
+The comparison code chooses a signal value. The checked machine reports an error separately so it can keep every integer available for real answers.
+
 ## Further reading
 
 - [Checked shift guide and contract](https://github.com/umicom-foundation/umicom-c/blob/main/docs/checked-shifts.md)

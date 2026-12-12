@@ -117,5 +117,22 @@ int main()
 g++ -std=c++17 -Wall -Wextra check.cpp summary.cpp -o check.exe
 .\check.exe</code></pre>
 <p>If the linker reports an undefined reference to <code>summarize</code>, check that <code>summary.cpp</code> appears in the build command. The header tells the compiler how to call the function. The linker needs its definition.</p>
+<h2>6. Keep the row check inside one file</h2>
+<p>Both programs need <code>summarize</code>. Only <code>summary.cpp</code> needs to recognise the text <code>PASS</code>. Give that comparison a name so the difference is visible.</p>
+<ol start="1"><li>Open <code>summary.cpp</code>. Place this function below the includes and above <code>summarize</code>.</li></ol>
+<pre><code class="language-cpp">// Only the report parser needs to know this spelling.
+static bool isPass(const std::string&amp; line)
+{
+    return line == "PASS";
+}</code></pre>
+<ol start="2"><li>In <code>summarize</code>, replace only the line that counts a pass with the line below. Keep the two <code>else if</code> lines that follow it.</li></ol>
+<pre><code class="language-cpp">if (isPass(line)) ++pending.passed;</code></pre>
+<ol start="3"><li>Save the file. Repeat both build commands in step 5 and run both programs. The reader still shows one pass, one failure and one skipped row. The check still prints <code>Report checks passed</code>.</li></ol>
+<p>At file scope, <code>static</code> gives this function <strong>internal linkage</strong>. Its name belongs to this file. The reader can call <code>summarize</code> because the header declares it and the build links its definition. The reader has no reason to call <code>isPass</code>.</p>
+<table><thead><tr><th>Message</th><th>First thing to check</th></tr></thead><tbody>
+<tr><td><code>isPass</code> was not declared</td><td>Put its definition above the call in <code>summary.cpp</code>.</td></tr>
+<tr><td>Undefined reference to <code>summarize</code></td><td>Include <code>summary.cpp</code> in the build command and match the declaration in <code>summary.hpp</code>.</td></tr>
+</tbody></table>
+<p>The same distinction matters in C. Umicom Kernel keeps its example instructions in one source file. The debugger checks ask that file for a read-only view of the instructions. They do not need their own copies.</p>
 <nav aria-label="Course"><a rel="prev" href="09-count-every-result.html">Previous · Count every result in the report</a> · <a href="../index.html">Course contents</a></nav>
 </main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

@@ -54,6 +54,34 @@ ctest --test-dir build/boot-handoff-audit --output-on-failure --no-tests=error -
 
 Expect two selected tests. Both compare the full report and check that opening the file leaves its bytes unchanged. If a test differs, read its first unexpected field and compare it with the input fixture in `tools/boot-handoff-audit/tests/make_fixture.c`. Use the linked Kernel and firmware from the same run if you compare a real boot record later.
 
+## 4. Find space for one page
+
+Suppose the loader needs a 4,096-byte page. The first 16,384 bytes of the Arm64 sample are reserved. The first possible start is the end of that reservation, `0x80004000`.
+
+1. In PowerShell, open the Kernel checkout. Use the reader and sample file you created in the previous lesson.
+
+~~~powershell
+$reader = './build/boot-handoff-audit/umicom-boot-handoff-audit.exe'
+$record = './build/boot-handoff-audit/lesson-record/boot record.bin'
+& $reader --find-ram 4096 $record
+~~~
+
+2. Find the line beginning with `candidate`. It gives the first address where the page fits.
+
+~~~text
+candidate=0x0000000080004000 bytes=4096 alignment=4096 reserved-by-query=0
+~~~
+
+3. Keep the same page size and require its start address to be a multiple of 65,536. This rule is called **alignment**.
+
+~~~powershell
+& $reader --find-ram 4096 --alignment 65536 $record
+~~~
+
+The first possible start moves to `0x80010000`. Only the position changed. The page still needs 4,096 bytes. The reader compares numbers in the file. It leaves the memory untouched, which is why the report says `reserved-by-query=0`.
+
+If you see a different start, check that you generated the `arm-fdt` sample. If a request cannot fit in one bank, the reader returns an error. Combining space on either side of a reservation would place part of the page over data in use.
+
 **Recap.** Read the exact spans and their containing reservation separately. A physical address in a report is information from the record.
 
 [Previous · Read the exact boot handoff file](210-read-the-exact-boot-handoff-file.md) · [Course contents](index.md) · [HTML edition](../../../courses/umicom-kernel-from-scratch/lessons/211-compare-boot-record-addresses-and-reservations.html)

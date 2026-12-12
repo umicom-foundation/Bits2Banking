@@ -70,6 +70,20 @@ If CMake cannot find `UmicomFrameworkConfig.cmake`, check that the path points t
 
 Run the same executable with `--reject-outflow` after its name. That option gives Day 2 a negative payment total. You should see `Cannot calculate forecast for day-2.` on the error stream. The program should return a failure status and print no report. Use `$LASTEXITCODE` in PowerShell or `echo $?` in Bash immediately after running it to check the status.
 
+## Compare a change in Umicom TMS
+
+If you have the TMS console and Cash Planning installed, use these steps to compare two saved plans. The small lab above can still be completed on its own.
+
+1. In Cash Planning, create a one-week GBP plan with an opening balance of 100.00 and one enabled payment of 25.00 inside the week. Save it as `baseline.json` in your practice folder.
+2. Change that same payment to 35.00. Keep its entry ID, currency and dates. Save the second plan to a new file called `scenario.json`.
+3. In PowerShell, use the full paths to those two files.
+
+   ~~~powershell
+   umicom-tms-console --cash-plan-compare "C:/Practice/baseline.json" "C:/Practice/scenario.json"
+   ~~~
+
+4. Read the baseline closing amount (7500) and the scenario closing amount (6500). The report uses pence. The change is −1000 pence, or £10 less cash at the end of the week. The comparison lists one changed entry.
+
 ## Recap
 
 Check the result of each Framework call before using its output. Finish checking all the rows before showing a report based on them.

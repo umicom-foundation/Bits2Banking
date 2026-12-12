@@ -2,7 +2,10 @@
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Understand skipped tests and host coverage | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><!-- Reuse the canonical SVG wordmark so course branding follows the shared asset. The previous text-only identity is retained for review. --><template data-umicom-preserved-brand="text-wordmark"><a class="logo" href="../../index.html">Umicom · Bits2Banking</a></template><a class="logo" href="../../index.html"><img src="../../../assets/branding/umicom-logo-on-dark.svg" width="160" alt="Umicom"> Bits2Banking</a><nav aria-label="Course navigation"><a href="../index.html">Umicom Framework Development</a></nav></div></header><main id="main" class="simple-page"><article><h1>Understand skipped tests and host coverage</h1><aside aria-label="Course position"><p>Build, test and investigate a change · Lesson 5 of 5.</p><p>Before this lesson: <a href="30-keep-test-data-separate.html">Keep test data separate from your work</a>.</p></aside>
 <p>Read the accompanying <a href="https://github.com/umicom-foundation/umicom-framework/blob/main/examples/host_coverage/main.c">Umicom source example</a>. Match the source revision to your installed SDK before comparing its behavior. This lesson uses saved sample reports; it does not ask you to connect to a broker, open private data or run the application tests named in those reports.</p>
 <p>A test is a program that checks a particular expectation. A result tells us what happened when that check was attempted. If a window test needs a display but the machine has no display session, the test may be skipped. That is useful information: we learned why the check did not complete. We have not learned whether the window works.</p>
+<!-- The worked exercise replaces generic preparation advice. Keep the earlier introduction for comparison.
 <p>This chapter explains how Umicom records that distinction, how to read a result message and how to connect an outstanding check to a suitable computer. You can first work through the tables with a pencil. The optional terminal exercise uses the small host-coverage example from the Framework SDK.</p>
+-->
+<p>Follow one window test from the saved report to a second run on a computer with a desktop session. The tables explain each result. Section 7 includes a PowerShell example you can run with the Umicom command line tool.</p>
 <h2>1. Distinguish an outcome from an explanation</h2>
 <p>An outcome is a category such as passed, failed or skipped. A message is a short piece of text saved beside that category. The message may identify a test-runner rule, but it does not always identify the underlying cause. For example, SKIP_RETURN_CODE=77 says that the program returned the number configured to mean skip. You must read the test output to find out which prerequisite was unavailable.</p>
 <table><thead><tr><th>Saved outcome</th><th>What it establishes</th><th>What to investigate next</th></tr></thead><tbody><tr><td>Passed</td><td>The named check reported success during that run.</td><td>Confirm the source revision, configuration and host match the requirement.</td></tr><tr><td>Failed</td><td>The check reported a failure.</td><td>Read the first assertion or diagnostic and the associated test output.</td></tr><tr><td>Timed out</td><td>The check did not finish inside its allowed time.</td><td>Investigate a blocked operation, unavailable dependency or slow environment before changing the limit.</td></tr><tr><td>Skipped</td><td>A configured condition prevented the normal check.</td><td>Find the stated prerequisite and arrange a suitable host.</td></tr><tr><td>Disabled</td><td>The check was explicitly disabled.</td><td>Find the configuration that disabled it and decide where it must run.</td></tr><tr><td>Not run</td><td>The check did not execute normally, for example because its executable was missing.</td><td>Check the build result and the exact executable path before retrying.</td></tr></tbody></table>
@@ -56,6 +59,44 @@ ctest --test-dir &quot;.\build\host-coverage-consumer&quot; --output-on-failure 
 <pre><code class="language-powershell">&amp; &quot;.\build\host-coverage-consumer\host-coverage-consumer.exe&quot; &quot;C:\umicom\_local\logs\testing\coverage.csv&quot; &quot;source-fingerprint-from-the-run&quot; --outstanding
 $LASTEXITCODE</code></pre>
 <p>PowerShell stores the exit status of the last native program in $LASTEXITCODE. Read it immediately after the command. Filtering changes the visible rows, not the coverage decision. If a plan requires two checks and only one passed, displaying only that pass still returns 1. An empty display also cannot establish a pass.</p>
+<h3>Find a skip that needs an explanation</h3>
+<p>A test called <code>example.open</code> tries to open a window. In this example the test runner recorded code 77. Its log also says that the computer had no desktop session. The code tells us the test skipped. The log tells us why.</p>
+<p>Use PowerShell 7 in a folder where you can create a new directory. Run <code>umicom test-report --help</code>. Look for <code>--coverage-skips</code>. If it is absent, use a newer Umicom CLI before continuing. The SDK example in the previous step is a separate program.</p>
+<p><strong>Step 1. Save a sample report.</strong> These commands create a new folder and a small XML file. XML uses opening and closing tags to group the result of each test.</p>
+<pre><code class="language-powershell">$work = New-Item -ItemType Directory -Path .\window-review -ErrorAction Stop
+Set-Location -LiteralPath $work.FullName
+$report = @'
+&lt;testsuite tests="1"&gt;
+  &lt;testcase name="example.open" status="notrun" time="0"&gt;
+    &lt;skipped message="SKIP_RETURN_CODE=77"/&gt;
+    &lt;system-out&gt;No desktop session available&lt;/system-out&gt;
+  &lt;/testcase&gt;
+&lt;/testsuite&gt;
+'@
+Set-Content -LiteralPath .\window.xml -Value $report -Encoding utf8</code></pre>
+<p>If <code>window-review</code> already exists, choose a new folder name in the first line and start again. Leave the earlier report intact.</p>
+<p><strong>Step 2. Describe the required check.</strong> A file hash is a fingerprint of the saved bytes. Calculate it after saving the report. The first data row names the computer and the XML file. The second names the test and the desktop feature it needs. The empty last field leaves room for a reason.</p>
+<pre><code class="language-powershell">$hash = (Get-FileHash -LiteralPath .\window.xml -Algorithm SHA256).Hash.ToLowerInvariant()
+$header = 'kind,host,configuration,source_identity,test,capability,report,report_sha256,skip_reason'
+$hostRow = "host,desktop,Debug,source-A,,,window.xml,$hash,"
+$testRow = 'require,desktop,Debug,,example.open,GTK display,,,'
+Set-Content -LiteralPath .\plan.csv -Value @($header, $hostRow, $testRow) -Encoding utf8</code></pre>
+<p><strong>Step 3. Find the missing reason.</strong> The command reads saved files. It does not open a window.</p>
+<pre><code class="language-powershell">umicom test-report --coverage-skips source-A .\plan.csv incomplete
+$LASTEXITCODE</code></pre>
+<p>Look for <code>Missing reason: 1</code> and <code>Reviewer reason: not recorded</code>. The command returns <code>1</code> because the window test has yet to pass. The program keeps the test output and the reviewer's explanation separate.</p>
+<p><strong>Step 4. Record what the log says.</strong> Open <code>window.xml</code> in a text editor and find the line inside <code>system-out</code>. Save the explanation in a second plan. Keep the original report unchanged.</p>
+<pre><code class="language-powershell">$reviewed = $testRow + 'No desktop session available'
+Set-Content -LiteralPath .\reviewed.csv -Value @($header, $hostRow, $reviewed) -Encoding utf8
+umicom test-report --coverage-skips source-A .\reviewed.csv incomplete
+$LASTEXITCODE
+umicom test-report --coverage-skips source-A .\reviewed.csv all
+$LASTEXITCODE</code></pre>
+<table><thead><tr><th>View</th><th>What you see</th><th>Exit code</th></tr></thead><tbody>
+<tr><td><code>incomplete</code></td><td>No matching rows. The reason and required capability are both present.</td><td>1</td></tr>
+<tr><td><code>all</code></td><td>The saved skip marker and the explanation appear on separate lines.</td><td>1</td></tr>
+</tbody></table>
+<p><strong>Step 5. Plan the rerun.</strong> For a real window test, sign in to a desktop session on the required computer. Run the same check on the same build and save a new report. Only a matching pass satisfies this requirement. If the command returns <code>2</code>, check the column names, commas, report path and file hash. Never edit a result to make it pass.</p>
 <h2>8. Investigate and collect a new observation</h2>
 <ol><li>Keep the original report and its build/configure logs. Record which source and environment produced them.</li><li>For a missing executable, inspect the first compiler or linker error and complete the relevant build before rerunning its check.</li><li>For a skip, read the saved testcase output and identify the actual prerequisite. Record an appropriate host or explicitly keep the requirement unsupported.</li><li>After a fix, run the affected check on the intended source and host. Keep the new report separately so an earlier failure is not erased.</li><li>Revisit the whole requirement list. A successful rerun satisfies only the requirements supported by that evidence.</li></ol>
 <p>If the SDK cannot be found, confirm that the selected prefix contains matching installed headers, libraries and package metadata. Do not point the consumer directly at source headers to conceal an incomplete installation. If a plan is refused, inspect its field names, duplicate requirements and report paths. If output says not recorded, return to the original report and process log instead of inventing a diagnosis.</p>
@@ -64,6 +105,22 @@ $LASTEXITCODE</code></pre>
 <p>Framework provides UmiReleaseQualificationPlanNext for an earlier attempt held in memory. It combines that record with two source observations and the current toolchain identity. A source observation records hashes of declared input bytes. The baseline observation describes the earlier inputs; the current observation describes the inputs available now. A toolchain is the compiler, relevant options, commands and environment used to build and test. A changed or unknown toolchain can invalidate an earlier result even when the source bytes match.</p>
 <table><thead><tr><th>Situation</th><th>What the planner does</th><th>Why</th></tr></thead><tbody><tr><td>A compatible earlier check failed</td><td>Keeps the exact test name due</td><td>Unchanged code does not repair a recorded failure.</td></tr><tr><td>The earlier scoped run did not contain the check</td><td>Keeps it due</td><td>No row means no recorded result for that check.</td></tr><tr><td>The earlier runner failed but listed some passes</td><td>Widens the work</td><td>An incomplete or unsuccessful runner cannot establish a fresh reusable success.</td></tr><tr><td>The source changed</td><td>Adds tests reached through the ownership graph</td><td>An old pass describes old inputs.</td></tr><tr><td>An outstanding name disappeared from registration</td><td>Widens to the configured graph</td><td>Removing a test must not silently erase an unresolved problem.</td></tr></tbody></table>
 <p>To trace a real implementation, open include/umicom/distribution/runtime/qualification_retry.h, then src/distribution/runtime/qualification_retry.c in the Framework repository. Read HistoryReasons before KnownPass: compatibility is checked before the service considers an individual pass. Find the call to UmiReleaseImpactFromObservationsWithTests. That shared graph combines changed inputs with required retries. The function returns an owned plan, so its test names remain available after the temporary history input is released.</p>
+<h3>List the failures for one computer</h3>
+<p>Use the PowerShell session from step 7. The <code>desktop</code> computer has one required test, <code>example.open</code>. It was skipped because the desktop session was unavailable.</p>
+<ol start="1"><li>Ask for the failures and timeouts recorded for that computer.</li></ol>
+<pre><code class="language-powershell">umicom test-report --coverage-retry-list source-A .\reviewed.csv desktop Debug
+$LASTEXITCODE</code></pre>
+<p>The command returns 1 and reports no matching failures. The test still needs a run. An empty list can also mean the source or computer did not match. Use <code>umicom test-report --coverage-host source-A .\reviewed.csv desktop Debug</code> to see the skip.</p>
+<ol start="2"><li>Compare that result with a separate example where the test started and timed out. In the same practice folder, use two new filenames. These commands create sample data and leave the earlier report in place.</li></ol>
+<pre><code class="language-powershell">$sample = "&lt;testsuite tests='1'&gt;&lt;testcase name='example.open' status='fail' time='30'&gt;&lt;failure message='Timeout'/&gt;&lt;/testcase&gt;&lt;/testsuite&gt;"
+Set-Content -LiteralPath .\timeout.xml -Value $sample -Encoding utf8
+$digest = (Get-FileHash -LiteralPath .\timeout.xml -Algorithm SHA256).Hash.ToLowerInvariant()
+$computer = "host,desktop,Debug,source-A,,,timeout.xml,$digest,"
+Set-Content -LiteralPath .\timeout.csv -Value @($header, $computer, $testRow) -Encoding utf8
+umicom test-report --coverage-retry-list source-A .\timeout.csv desktop Debug
+$LASTEXITCODE</code></pre>
+<ol start="3"><li>The command prints <code>example.open</code> on its own line. Exit code 0 means it produced a list. No test has run again. Exit code 2 indicates a command, file or output problem. Check the name of the report and its saved hash.</li></ol>
+<ol start="4"><li>In Studio, open the saved coverage plan for <code>source-A</code> and choose <code>Failed or timed out</code> in the outcome list. Select <code>Apply filter</code>. The timeout remains visible. Switch to the full list to review skips and missing results before deciding what to run.</li></ol>
 <h2>10. Reopen evidence after an application restart</h2>
 <p>A pointer is a location in a running program, not a durable record. After the program exits, that pointer cannot recover its earlier attempt. A saved report keeps the data instead. UmiReleaseQualificationPlanFromReport accepts bounded report bytes and a separately retained SHA-256 receipt. SHA-256 turns bytes into a fixed-size digest. Comparing that digest with a trusted earlier receipt can detect changed bytes. It does not prove who wrote the report or whether its tests really ran.</p>
 <ol><li>Read the report through a bounded host file service. Keep its earlier receipt separately; do not calculate a new receipt from an unfamiliar file and call that independent verification.</li><li>Provide the current inventory and source observation. Supply the earlier baseline only when you actually retained it. Without a baseline, request broader work rather than inventing old source evidence.</li><li>Call UmiReleaseQualificationPlanFromReport and check its status before inspecting the output. Corrupt reports are errors, not empty passing selections.</li><li>Retain the old report. Execute any selected work as a new attempt with new output and a new identity.</li></ol>

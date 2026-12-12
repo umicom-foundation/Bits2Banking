@@ -18,6 +18,29 @@
 <p>Completed calls BtbActivityAdvance, the same function used by the console. It then formats either a new count or a readable Framework error and changes the label text. It does not duplicate the validation rule.</p>
 <p>The callback temporarily retains the window with g_object_ref and releases it with g_object_unref. This keeps attached state alive while observable label notifications run. Such lifetime decisions matter when a larger application can close or rebuild a panel from another callback.</p>
 <p>The example stores no files and makes no network requests. Closing and reopening its window starts a new count. Persistence would be a separate feature with an explicit storage contract.</p>
+<h2>Check the GTK tools on Windows</h2>
+<p>For this window, use the installed GTK library. You can build the example without rebuilding GTK itself.</p>
+<ol start="1"><li>Complete <a href="../../../umicom/windows-development/">Windows setup</a>. Open <strong>MSYS2 UCRT64</strong> from the Start menu. This terminal uses a set of programs built for 64-bit Windows.</li></ol>
+<ol start="2"><li>Type these commands, one line at a time.</li></ol>
+<pre><code class="language-bash">echo "$MSYSTEM"
+command -v gcc
+pkg-config --modversion gtk4</code></pre>
+<p>The first line should print <code>UCRT64</code>. The compiler path should start with <code>/ucrt64/bin/</code>. The last command asks the package lookup tool for the installed GTK version. Look for a number starting with <code>4.</code>. If the library cannot be found, check the GTK installation before building the window.</p>
+<h3>When a GTK source build stops at Meson</h3>
+<p>Meson prepares the build instructions for GTK itself. If the terminal prints <code>meson: command not found</code>, it stopped before compiling GTK. Check which program the terminal can find.</p>
+<pre><code class="language-bash">type -a meson</code></pre>
+<p>If another installation comes first, reopen <strong>MSYS2 UCRT64</strong> and check again. If there is no result, start from an <a href="https://www.msys2.org/docs/updating/">up-to-date MSYS2 installation</a> and install the <a href="https://packages.msys2.org/package/mingw-w64-ucrt-x86_64-meson">UCRT64 Meson package</a>.</p>
+<pre><code class="language-bash">pacman -S --needed mingw-w64-ucrt-x86_64-meson
+meson --version</code></pre>
+<p>A version number confirms that Meson starts. For the window below, switch back to PowerShell and use CMake.</p>
+<h3>Check the library location</h3>
+<p>Meson asks a tool called <code>pkg-config</code> where to find the libraries used by a window. Cairo is the library that draws shapes and text. Use it to check that the tools and libraries come from the same installation.</p>
+<ol start="1"><li>Stay in the MSYS2 UCRT64 terminal. Run these commands in order.</li></ol>
+<pre><code class="language-bash">pkg-config --modversion cairo
+pkg-config --variable=pcfiledir cairo
+pkg-config --variable=prefix cairo</code></pre>
+<ol start="2"><li>The first line gives the version. The second gives the folder containing <code>cairo.pc</code>, a short text file with build settings. The third gives the base folder for this installation. For example, <code>C:/msys64/ucrt64/lib/pkgconfig</code> and <code>C:/msys64/ucrt64</code> agree. A path containing <code>mingw64</code> points to a different set of libraries.</li></ol>
+<ol start="3"><li>From the UmicomGTK checkout, run <code>source tools/check-ucrt64.sh</code>. It checks the other required libraries too. If it reports an unexpected package, run <code>printenv PKG_CONFIG_PATH PKG_CONFIG_LIBDIR</code>. These variables can direct the tool to a second installation. Open a fresh UCRT64 shell and repeat the check before configuring the window.</li></ol>
 <h2>Enable the optional GTK target</h2>
 <p>Install the tools and SDK described in <a href="../../../umicom/windows-development/">Windows setup</a>. Reconfigure the existing lab with its graphical option enabled:</p>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Bits2Banking&quot;

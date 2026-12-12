@@ -140,4 +140,35 @@ g++ -std=c++17 -Wall -Wextra check.cpp summary.cpp -o check.exe
 
 If the linker reports an undefined reference to `summarize`, check that `summary.cpp` appears in the build command. The header tells the compiler how to call the function. The linker needs its definition.
 
+## 6. Keep the row check inside one file
+
+Both programs need `summarize`. Only `summary.cpp` needs to recognise the text `PASS`. Give that comparison a name so the difference is visible.
+
+1. Open `summary.cpp`. Place this function below the includes and above `summarize`.
+
+~~~cpp
+// Only the report parser needs to know this spelling.
+static bool isPass(const std::string& line)
+{
+    return line == "PASS";
+}
+~~~
+
+2. In `summarize`, replace only the line that counts a pass with the line below. Keep the two `else if` lines that follow it.
+
+~~~cpp
+if (isPass(line)) ++pending.passed;
+~~~
+
+3. Save the file. Repeat both build commands in step 5 and run both programs. The reader still shows one pass, one failure and one skipped row. The check still prints `Report checks passed`.
+
+At file scope, `static` gives this function **internal linkage**. Its name belongs to this file. The reader can call `summarize` because the header declares it and the build links its definition. The reader has no reason to call `isPass`.
+
+| Message | First thing to check |
+| --- | --- |
+| `isPass` was not declared | Put its definition above the call in `summary.cpp`. |
+| Undefined reference to `summarize` | Include `summary.cpp` in the build command and match the declaration in `summary.hpp`. |
+
+The same distinction matters in C. Umicom Kernel keeps its example instructions in one source file. The debugger checks ask that file for a read-only view of the instructions. They do not need their own copies.
+
 [Previous · Count every result in the report](09-count-every-result.md) · [Course contents](index.md)

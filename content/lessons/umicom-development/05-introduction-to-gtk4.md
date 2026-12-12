@@ -34,6 +34,53 @@ The callback temporarily retains the window with g_object_ref and releases it wi
 
 The example stores no files and makes no network requests. Closing and reopening its window starts a new count. Persistence would be a separate feature with an explicit storage contract.
 
+## Check the GTK tools on Windows
+
+For this window, use the installed GTK library. You can build the example without rebuilding GTK itself.
+
+1. Complete [Windows setup](../../umicom/windows-development.md). Open **MSYS2 UCRT64** from the Start menu. This terminal uses a set of programs built for 64-bit Windows.
+2. Type these commands, one line at a time.
+
+~~~bash
+echo "$MSYSTEM"
+command -v gcc
+pkg-config --modversion gtk4
+~~~
+
+The first line should print `UCRT64`. The compiler path should start with `/ucrt64/bin/`. The last command asks the package lookup tool for the installed GTK version. Look for a number starting with `4.`. If the library cannot be found, check the GTK installation before building the window.
+
+### When a GTK source build stops at Meson
+
+Meson prepares the build instructions for GTK itself. If the terminal prints `meson: command not found`, it stopped before compiling GTK. Check which program the terminal can find.
+
+~~~bash
+type -a meson
+~~~
+
+If another installation comes first, reopen **MSYS2 UCRT64** and check again. If there is no result, start from an [up-to-date MSYS2 installation](https://www.msys2.org/docs/updating/) and install the [UCRT64 Meson package](https://packages.msys2.org/package/mingw-w64-ucrt-x86_64-meson).
+
+~~~bash
+pacman -S --needed mingw-w64-ucrt-x86_64-meson
+meson --version
+~~~
+
+A version number confirms that Meson starts. For the window below, switch back to PowerShell and use CMake.
+
+### Check the library location
+
+Meson asks a tool called `pkg-config` where to find the libraries used by a window. Cairo is the library that draws shapes and text. Use it to check that the tools and libraries come from the same installation.
+
+1. Stay in the MSYS2 UCRT64 terminal. Run these commands in order.
+
+~~~bash
+pkg-config --modversion cairo
+pkg-config --variable=pcfiledir cairo
+pkg-config --variable=prefix cairo
+~~~
+
+2. The first line gives the version. The second gives the folder containing `cairo.pc`, a short text file with build settings. The third gives the base folder for this installation. For example, `C:/msys64/ucrt64/lib/pkgconfig` and `C:/msys64/ucrt64` agree. A path containing `mingw64` points to a different set of libraries.
+3. From the UmicomGTK checkout, run `source tools/check-ucrt64.sh`. It checks the other required libraries too. If it reports an unexpected package, run `printenv PKG_CONFIG_PATH PKG_CONFIG_LIBDIR`. These variables can direct the tool to a second installation. Open a fresh UCRT64 shell and repeat the check before configuring the window.
+
 ## Enable the optional GTK target
 
 Install the tools and SDK described in [Windows setup](../../umicom/windows-development.md). Reconfigure the existing lab with its graphical option enabled:
