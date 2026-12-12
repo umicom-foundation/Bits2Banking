@@ -62,6 +62,20 @@ PUBLISH the new options after the input passes validation
 </code></pre>
 <p>From the Umicom OS checkout, use the directory of your configured foundation-test build. If that directory is <code>build/native-foundation</code>, run <code>ctest --test-dir build/native-foundation -R 'options-(quoted-data|init-divider|quoted-init-divider|open-quote|directive-spelling)' --output-on-failure --no-tests=error</code>. Expect five named cases with the current test registrations. If CTest finds none, confirm the build directory and its source revision.</p>
 <p>This exercise distinguishes parser evidence from startup evidence. A parser returning a valid flag establishes how it read the string. A separate operating-system test establishes what a launched system does with an admitted flag.</p>
+<h2>Follow the recovery option from the menu to the Kernel</h2>
+<p>GRUB is the program that displays a list of startup choices before the operating system starts. A menu entry contains the command that loads the kernel. You can inspect that command without writing an image.</p>
+<ol start="1"><li>Open PowerShell in the directory containing <code>umicom-os-control-centre.exe</code>. This example needs the version built with Framework boot media support. Use these sample identifiers for the preview only.</li></ol>
+<pre><code class="language-powershell">$esp = 'ABCD-1234'
+$root = '01234567-89ab-4cde-9012-3456789abcde'
+.\umicom-os-control-centre.exe boot-menu $esp $root --default recovery --timeout wait</code></pre>
+<ol start="2"><li>Read the first two lines. GRUB counts from zero, so entry <code>1</code> is the second choice. A timeout of <code>-1</code> waits for a selection.</li></ol>
+<pre><code class="language-text">set default=1
+set timeout=-1</code></pre>
+<ol start="3"><li>Find the entry headed <code>Umicom OS recovery (persistent root)</code>. Follow its <code>linux</code> line to <code>umicom.recovery=1</code>. This is a separate argument to the kernel. The normal entry carries <code>umicom.recovery=0</code>.</li></ol>
+<ol start="4"><li>Now preview normal startup with a ten-second countdown.</li></ol>
+<pre><code class="language-powershell">.\umicom-os-control-centre.exe boot-menu $esp $root --default normal --timeout 10</code></pre>
+<p>The first two values are now <code>0</code> and <code>10</code>. Both entries still contain their original recovery arguments. The menu selects which command to run. The parser from the previous step interprets the arguments in that command.</p>
+<p>If the console does not recognise <code>boot-menu</code>, check that the application and Framework SDK both support menu previews. Neither sample command opens a drive.</p>
 <nav aria-label="Lesson navigation"><a href="../index.html">Course contents</a> · <a href="66-check-the-minimum-space-for-fat32.html">Previous: Check the minimum space for a FAT32 volume</a> · <a href="../../../lessons/06-umicom/umicom-os-from-scratch/67-keep-boot-option-text-in-its-argument.md">Markdown edition</a></nav>
 <p><a rel="next" href="68-count-the-slots-both-gpt-tables-need.html">Next lesson · Count the slots both GPT tables need</a></p>
 </article></main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>
