@@ -49,6 +49,25 @@ Otherwise, use the second calculation.
 
 The first and third inputs demonstrate both choices. A test report can keep their positions, 1 and 3, even when it omits the actual input values.
 
+## Keep the comparison together
+
+Suppose a display always shows 10 rows. If there is any data, it adds a heading. In C, a true comparison gives 1 and a false comparison gives 0.
+
+~~~text
+Start with 10 rows.
+If the item count is above zero, add one row.
+Show the total.
+~~~
+
+| Items | Compare first | Add the heading if needed | Rows |
+| --- | --- | --- | --- |
+| 0 | `0 < 0` is false | `10 + 0` | 10 |
+| 3 | `0 < 3` is true | `10 + 1` | 11 |
+
+The expression `10 + (0 < items)` describes those steps. Now move the parentheses to get `(10 + 0) < items`. With three items, the computer compares 10 with 3 and returns 0. The second expression asks a different question. Both are valid C.
+
+A compiler check can use both inputs. Zero catches a change from `<` to `<=`. Three checks that the heading appears when it should. Compare the [C++ setting example](../languages/cpp.md#change-one-setting-with-xor) for another expression where each symbol matters.
+
 [Follow these inputs in the Kernel review tool](kernel.md#replay-a-decision)
 
 [Open the first lesson](../../lessons/05-engineering/building-a-compiler-in-c/01-source-and-execution.md) · [Full project course](../../courses/building-a-compiler-in-c/index.html)

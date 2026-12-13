@@ -55,6 +55,24 @@ input=3 new-edges=1
 
 The result `missing=0 decisions=0` means this example has no remaining unseen decision outcomes. The program ran on the computer you are using. To investigate how far a separate system started, [compare two saved boot reports](os.md#compare-two-saved-boot-reports).
 
+## Keep the inputs that matter
+
+Use the same four values in the same folder. This time ask the reviewer which inputs it can leave out while keeping every decision outcome it observed.
+
+~~~powershell
+.\umicom-cvm-branch-review.exe --reduce lt-add-mul-div-mod 4 4 5 6
+~~~
+
+~~~text
+inputs=2 observed=2
+input=1 essential-edges=1
+input=3 essential-edges=1
+~~~
+
+An **edge** is one route out of a decision. The first 4 takes the route below 5. The first 5 takes the other route. Removing either from the short list loses one route. The second 4 and the 6 can stay out of this particular replay.
+
+Keep the original inputs when checking numeric results. The values 5 and 6 take the same route but can produce different answers. If the command reports a stopped input, look up its position in the original list and correct that failure before using a shorter list. An older tool that lacks `--reduce` can still run the two-value `--gaps` example above.
+
 [Open the first lesson](../../lessons/06-umicom/umicom-kernel-from-scratch/understand-your-first-boot.md) · [Full project course](../../courses/umicom-kernel-from-scratch/index.html)
 
 [Build from scratch](index.md) · [Library](../index.md)
