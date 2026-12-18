@@ -33,7 +33,11 @@ class LearningBranding(unittest.TestCase):
     def setUp(self):
         self.temp = TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
-        self.root = Path(self.temp.name)
+        # Windows may return a short alias for the temporary directory.
+        # Match the publishing hook and its canonical site root before comparing paths. Keep
+        # the original spelling below to explain the broken containment check.
+        # self.root = Path(self.temp.name)
+        self.root = Path(self.temp.name).resolve()
         self.docs, self.site = self.root / 'content', self.root / 'site'
         self.page = self.site / 'courses/learning-c/lessons/one.html'
         self.page.parent.mkdir(parents=True)

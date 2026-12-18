@@ -21,6 +21,26 @@ The desktop reader uses the same Umicom Framework learning catalogue as Umicom S
    Expect the configure step to select the requested SDK prefix. The command tests check help and argument refusals before a window opens. Start the application separately to review window appearance and reading behaviour.
 3. If CMake reports a missing component or resource, check the SDK origin, package contents and toolchain. If the executable reports a missing GTK runtime library, use the matching runtime environment supplied by the SDK. The application builds with the SDK's approved SVG and Windows ICO resources.
 
+## Start with computers or C
+
+1. Open PowerShell in the Bits2Banking folder. Check that you can see both `content` and `learning-packs`. Use the reader built in the previous section.
+2. Start with the computer course. The last part of the command is the filename in `learning-packs` without `.json`.
+
+   ```powershell
+   $library = (Get-Location).Path
+   $reader = '.\build\bits2banking-desktop\bin\umicom-bits2banking.exe'
+   & $reader --root $library --course computing-from-the-beginning
+   ```
+
+3. Wait for the pack to load. Choose its course guide and open the first lesson. To find a specific result, open the results list and type part of the displayed title. Clear the search to see the other results again.
+4. Close that reader window. Open the C course in the same terminal.
+
+   ```powershell
+   & $reader --root $library --course c-from-the-beginning
+   ```
+
+If the course cannot be found, run `Get-ChildItem .\learning-packs -Name` to check the spelling. Use one name made of lowercase letters, digits and single hyphens. For another relative path, use the manifest form below. Choose only one of the two options.
+
 ## Open a local course
 
 1. Start the application from any folder. With no options, the catalogue opens and lets you choose the library and relative manifest yourself. Set the library to the folder containing `content` and `learning-packs`.

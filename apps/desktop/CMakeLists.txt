@@ -51,7 +51,10 @@ install(TARGETS umicom-bits2banking RUNTIME DESTINATION "${CMAKE_INSTALL_BINDIR}
 
 if(BUILD_TESTING)
     # Exercise argument admission before GTK registration or application launch.
-    foreach(case help root-only manifest-only relative-root parent-manifest duplicate extra)
+    # Keep the original manifest cases and exercise the short selector before opening GTK.
+    # foreach(case help root-only manifest-only relative-root parent-manifest duplicate extra)
+    foreach(case help root-only manifest-only relative-root parent-manifest duplicate extra
+            course-only course-twice course-path course-hyphen course-mixed course-relative)
         add_test(NAME "bits2banking.desktop.arguments.${case}"
             COMMAND "${CMAKE_COMMAND}" "-DTOOL=$<TARGET_FILE:umicom-bits2banking>"
                 "-DCASE=${case}" "-DROOT=${CMAKE_CURRENT_SOURCE_DIR}"

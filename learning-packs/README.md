@@ -225,7 +225,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Build an Umicom-style framework from scratch in PHP | `learning-packs/building-umicom-framework-in-php.json` | 2 |
 | Learning CodeIgniter | `learning-packs/learning-codeigniter.json` | 2 |
 | Introduction to Computers | `learning-packs/learning-computer-architecture.json` | 8 |
-| Learning C++ | `learning-packs/learning-cpp.json` | 10 |
+| Learning C++ | `learning-packs/learning-cpp.json` | 13 |
 | Learning CSS | `learning-packs/learning-css.json` | 8 |
 | Learning Cyber Security | `learning-packs/learning-cyber-security.json` | 24 |
 | Learning D Language | `learning-packs/learning-d.json` | 63 |
@@ -580,6 +580,10 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 <!-- The previous counts are retained for review. The active rows include the checked-shift report lesson.
 | Umicom Kernel from Scratch | `learning-packs/umicom-kernel-from-scratch.json` | 249 |
 | Umicom Kernel from Scratch — Markdown manuscripts | `learning-packs/umicom-kernel-from-scratch-manuscripts.json` | 249 |
+-->
+
+<!-- The previous total counted only numbered chapters. The catalogue also includes setup.
+| Learning C++ | `learning-packs/learning-cpp.json` | 10 |
 -->
 
 ## Keep native packs stable during website publication
