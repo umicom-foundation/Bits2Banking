@@ -62,4 +62,22 @@ Three equal pieces of 1,333 milliseconds would total 3,999. The first piece gets
 
 **Finish the edit.** Play across both cuts. The picture should continue in order. Select **Undo** once to return to the single trim. If **Split in thirds** is missing, check that the installed Media version includes the sequence editor update.
 
+## Keep one cut and join the other
+
+Use the same four-second trim. If you already chose **Undo**, select **Split in thirds** again. This exercise uses one recording at the start of an otherwise empty timeline. Its first frame comes from 2000 ms in the recording and appears at 0 ms in the movie.
+
+| Cut | Time in the recording | Time in the movie |
+| --- | ---: | ---: |
+| First | 3334 ms | 1334 ms |
+| Second | 4667 ms | 2667 ms |
+
+Subtract 2000 from each recording time to get the movie time. Use the movie times in the timeline fields.
+
+1. In **Split clip**, set **Timeline start** to **1334** and **Timeline end (excluded)** to **4000**.
+2. Choose **Join cuts in range**. The cut at 1334 stays because it sits on the start mark. The cut at 2667 disappears because the range contains footage on both sides of it.
+3. Select each of the two remaining clips. The first uses the recording from 2000 to 3334 ms. The second now runs from 3334 to 6000 ms. The movie still lasts four seconds.
+4. Choose **Undo**. All three pieces should return. Choose **Whole timeline**, then **Join cuts in range**. Both cuts are inside the marks. The result should be a single clip from 2000 to 6000 ms. One **Undo** restores both cuts.
+
+If a cut stays in place, compare the source file and the two times at the cut. Ending at 3334 and starting again at 3400 leaves a gap of 66 ms. Joining would put those 66 ms back into the video. Media keeps that cut so your edit stays intact.
+
 [Previous: Open Help and Learn in Media Studio](open-help-and-learn-in-media.md)

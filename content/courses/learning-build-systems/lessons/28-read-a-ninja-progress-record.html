@@ -93,5 +93,21 @@ ninja: build stopped: subcommand failed.
 </code></pre>
 <ol start="4"><li>Save the file and build again. CMake can reuse the compiled copy of <code>main.c</code> and add the new object for <code>save.c</code>. Check that the build finishes with exit code zero before launching the new program.</li></ol>
 <p>The Framework progress reader handles the first line. A separate reader, <code>UmiBuildNinjaFailuresInspect</code>, finds the output name on the second line. Studio can show <strong>First failed output in preview</strong> even when the progress line is no longer visible. One marker can name several outputs. The first diagnostic below it explains what went wrong.</p>
+<h2>Find two failed outputs in one build</h2>
+<p>A project can make more than one program. Each program is a <strong>target</strong> with its own list of source files. Suppose the notes project also builds a small program called <code>notes-check</code>. Its file <code>check_save.c</code> calls <code>save_note()</code> to check that a note can be saved.</p>
+<p>Before the correction above, a build that tried to link both programs could leave this short record. The order can vary.</p>
+<pre><code class="language-text">FAILED: notes.exe
+ld: main.c: undefined reference to 'save_note'
+FAILED: notes-check.exe
+ld: check_save.c: undefined reference to 'save_note'
+</code></pre>
+<ol><li>In Studio, open <strong>Output</strong> and select the completed build. Choose <strong>Next failed target</strong>. Studio selects <code>notes.exe</code> in this example. Read the line below it. The caller is in <code>main.c</code>.</li>
+<li>Choose <strong>Next failed target</strong> again. Now the caller is in <code>check_save.c</code>. Both programs need the same function. <strong>Previous failed target</strong> takes you back within this build. <strong>Previous failure</strong> opens a different failed command.</li>
+<li>Keep the correction for <code>notes</code>. Find the existing line that creates <code>notes-check</code> and add the second line below it.</li></ol>
+<pre><code class="language-cmake">add_executable(notes-check check_save.c)
+target_sources(notes-check PRIVATE save.c)
+</code></pre>
+<p>The second line adds <code>save.c</code> to the files CMake uses to build <code>notes-check</code>. Here <code>PRIVATE</code> means that other targets do not inherit this source file. You still have just one definition of <code>save_note()</code> in the project.</p>
+<p>Save <code>CMakeLists.txt</code> and build both programs. If the missing file was the only problem, both links now succeed. Check the final result before running either program. If the target buttons are unavailable, search for <code>FAILED:</code> in the full log.</p>
 <nav aria-label="Lesson navigation"><a href="../index.html">Course contents</a> · <a href="27-check-available-storage-before-building.html">Previous lesson · Check available storage before building</a> · <a href="26-recognize-stale-tests-after-a-failed-build.html">Related lesson · Recognize stale tests after a failed build</a> · <a href="../../../lessons/05-engineering/learning-build-systems/28-read-a-ninja-progress-record.md">Markdown edition</a> · <a rel="next" href="29-see-which-library-ninja-will-link.html">Next lesson · See which library Ninja will link</a></nav>
 </article></main><footer><p>Sammy Hegab · Umicom Foundation · MIT</p></footer></body></html>

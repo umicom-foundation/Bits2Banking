@@ -259,6 +259,14 @@ endif()
 # Include the nested module selected by Studio in the owner education suite.
 # Root course catalogues alone cannot detect a stale copy of its resource hashes.
 if(BUILD_TESTING)
+    # Validate every course edition during native content review. The
+    # independent Studio collection and legacy catalogue checks stay active.
+    add_test(NAME btb.education.learning_pack_resources
+        COMMAND "${CMAKE_COMMAND}" "-DREPOSITORY_ROOT=${_btb_repo_root}"
+            -P "${CMAKE_CURRENT_LIST_DIR}/check_learning_pack_resources.cmake")
+    set_tests_properties(btb.education.learning_pack_resources PROPERTIES
+        TIMEOUT 180 LABELS "education;content;identity;offline")
+
     add_test(NAME btb.education.studio_learning_collection
         COMMAND "${CMAKE_COMMAND}" "-DREPOSITORY_ROOT=${_btb_repo_root}"
             -P "${CMAKE_CURRENT_LIST_DIR}/check_studio_learning_collection.cmake")

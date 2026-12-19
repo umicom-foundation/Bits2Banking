@@ -89,6 +89,32 @@ add_executable(notes main.c save.c)
 
 The Framework progress reader handles the first line. A separate reader, `UmiBuildNinjaFailuresInspect`, finds the output name on the second line. Studio can show **First failed output in preview** even when the progress line is no longer visible. One marker can name several outputs. The first diagnostic below it explains what went wrong.
 
+## Find two failed outputs in one build
+
+A project can make more than one program. Each program is a **target** with its own list of source files. Suppose the notes project also builds a small program called `notes-check`. Its file `check_save.c` calls `save_note()` to check that a note can be saved.
+
+Before the correction above, a build that tried to link both programs could leave this short record. The order can vary.
+
+~~~text
+FAILED: notes.exe
+ld: main.c: undefined reference to 'save_note'
+FAILED: notes-check.exe
+ld: check_save.c: undefined reference to 'save_note'
+~~~
+
+1. In Studio, open **Output** and select the completed build. Choose **Next failed target**. Studio selects `notes.exe` in this example. Read the line below it. The caller is in `main.c`.
+2. Choose **Next failed target** again. Now the caller is in `check_save.c`. Both programs need the same function. **Previous failed target** takes you back within this build. **Previous failure** opens a different failed command.
+3. Keep the correction for `notes`. Find the existing line that creates `notes-check` and add the second line below it.
+
+~~~cmake
+add_executable(notes-check check_save.c)
+target_sources(notes-check PRIVATE save.c)
+~~~
+
+The second line adds `save.c` to the files CMake uses to build `notes-check`. Here `PRIVATE` means that other targets do not inherit this source file. You still have just one definition of `save_note()` in the project.
+
+Save `CMakeLists.txt` and build both programs. If the missing file was the only problem, both links now succeed. Check the final result before running either program. If the target buttons are unavailable, search for `FAILED:` in the full log.
+
 [Course contents](index.md) · [Previous lesson · Check available storage before building](27-check-available-storage-before-building.md) · [Related lesson · Recognize stale tests after a failed build](26-recognize-stale-tests-after-a-failed-build.md) · [HTML edition](../../../courses/learning-build-systems/lessons/28-read-a-ninja-progress-record.html)
 
 [Next lesson · See which library Ninja will link](29-see-which-library-ninja-will-link.md)

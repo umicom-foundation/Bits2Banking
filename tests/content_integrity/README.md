@@ -1,5 +1,7 @@
 # Read-only C23 course inventory smoke test
 
+![Umicom](../../content/assets/branding/umicom-wordmark.svg) · [Umicom icon](../../content/assets/branding/umicom-icon.svg) · [Windows icon](../../content/assets/branding/umicom.ico)
+
 **Owner:** Umicom Foundation · **Author:** Sammy Hegab · **Licence:** MIT.
 
 This is a test-only validator for Bits2Banking repository layout. Production
@@ -84,6 +86,21 @@ A missing site destination is an error, not skipped coverage. Preview the websit
 ## Introductory C course
 
 The first_c_course structural check verifies lesson navigation and complete displayed examples against the source files in labs/native/first-c-programs. It does not compile those files. Build and run the separate laboratory to check its outputs and count contract. Keyboard, zoom, screen-reader and first-time-learner review remain distinct activities.
+
+## Check the course files before a full build
+
+Each file in `learning-packs` lists the resources for one course. The recorded SHA-256 value identifies the exact bytes of each resource. A browser can show the latest HTML lesson while the offline reader still has an older Markdown file.
+
+1. Open PowerShell in the Bits2Banking repository.
+2. Run this read-only check. It needs CMake 3.22 or later. It works before compilation.
+
+   ~~~powershell
+   cmake -P tests/content_integrity/check_learning_pack_resources.cmake
+   ~~~
+
+3. Look for the number of verified resources and packs. If the check reports **Changed resource**, compare that file with the reviewed lesson. For example, a missing section in the Markdown edition can explain a mismatch even when the HTML edition passes.
+4. Bring in the missing edition. If the content was intentionally revised, review both editions and update their pack together. Never replace a checksum just to silence the error.
+5. Run the same command again. After configuring the content project, the same check runs as `btb.education.learning_pack_resources`. Keep the separate Studio and full catalogue checks.
 
 ## Check the learning collection selected by Studio
 
