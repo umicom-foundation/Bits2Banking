@@ -64,6 +64,21 @@ if ($space.AvailableBytes -contains 0) {
 <h2>Read the numbers before compiling</h2>
 <p>The output has two entries showing the directory, its drive and its available bytes. If both paths are on the same volume, they share its space. Count that space once. If the drives differ, measure and budget each location independently.</p>
 <p>The result is a snapshot. A measurement can change while other processes write files. A successful measurement also gives no estimate of a full build’s needs. Use the project’s known requirements and leave room for intermediate objects, linking, reports and concurrent jobs.</p>
+<h2>Read a space check in a build log</h2>
+<p>A team wants at least 8 GiB free before starting the next build step. One GiB is 1,024 MiB, so the team sets a minimum of 8,192 MiB. The build log shows these two lines.</p>
+<pre><code class="language-text">Available 8053063680 bytes (7680 MiB)
+Minimum 8589934592 bytes, shortfall 536870912 bytes
+</code></pre>
+<ol>
+<li>Read the available amount in parentheses. The drive has 7,680 MiB available to this account.</li>
+<li>Subtract 7,680 from 8,192. The difference is 512 MiB. That is the extra space needed to reach the threshold. Compiling will take more space.</li>
+<li>Check which folder the line refers to. If the working folder and the log folder share a drive, moving files between those folders will leave the same amount free.</li>
+</ol>
+<p>If you have the updated UmicomGTK command in the folder shown below, try the same check from your practice folder. Otherwise, continue with the C example below. The command reads the available space without starting a build.</p>
+<pre><code class="language-powershell">&amp; 'C:\umicom\UmicomGTK\cli\umicom-gtk-bootstrap.exe' gtk volume $PWD.Path --min-free-mib 8192
+$LASTEXITCODE
+</code></pre>
+<p>Read the exit code immediately. A zero means the folder met the minimum at that moment. A 3 means it fell short. A 1 indicates a measurement or output problem. A 2 means the command arguments need correcting. If a build stopped because of a shortfall, recover space and measure again before retrying.</p>
 <h2>Compile one C object</h2>
 <p>You need GCC with C23 support available as gcc.exe in this PowerShell session. The commands create a fresh practice directory under the output folder. Run the first block to get the source path and then save the C example at that path. Open the file with a text editor that saves plain UTF-8 and keeps the .c extension.</p>
 <pre><code class="language-powershell">$gcc = (Get-Command gcc.exe -CommandType Application -ErrorAction Stop).Source

@@ -66,6 +66,29 @@ If no test is listed, use `ctest --test-dir build/hosted -N` to inspect the conf
 
 A Studio build view can retain these fields and present a clear progress update while another shared service collects diagnostics and final outcomes. Continue with the earlier saved-test lesson when comparing results after a failed build.
 
+## Find the error when the last step fails
+
+Suppose a notes project contains `main.c` and `save.c`. The first file calls `save_note()`. The second file defines it. A linker combines the compiled files into one program. Here is a shortened build log.
+
+~~~text
+[3/3] Linking C executable notes.exe
+FAILED: [code=1] notes.exe
+ld: main.c: undefined reference to 'save_note'
+ninja: build stopped: subcommand failed.
+~~~
+
+1. Start with `[3/3]`. Ninja reached the last action, linking the program. The next line says that this action failed. Some versions print just `FAILED: notes.exe`.
+2. Read the line below the marker. The linker could not find the code for `save_note`. In Studio, open **Output** and search for `FAILED:`. If Studio shows only the end of the output, search the full build log.
+3. Open `CMakeLists.txt`. In this example it contains `add_executable(notes main.c)`. The file that defines the function is missing from the list. Check that the spelling in `save.c` matches the call. Then include that file in the target as shown below.
+
+~~~cmake
+add_executable(notes main.c save.c)
+~~~
+
+4. Save the file and build again. CMake can reuse the compiled copy of `main.c` and add the new object for `save.c`. Check that the build finishes with exit code zero before launching the new program.
+
+The Framework progress reader handles the first line. A separate reader, `UmiBuildNinjaFailuresInspect`, finds the output name on the second line. Studio can show **First failed output in preview** even when the progress line is no longer visible. One marker can name several outputs. The first diagnostic below it explains what went wrong.
+
 [Course contents](index.md) · [Previous lesson · Check available storage before building](27-check-available-storage-before-building.md) · [Related lesson · Recognize stale tests after a failed build](26-recognize-stale-tests-after-a-failed-build.md) · [HTML edition](../../../courses/learning-build-systems/lessons/28-read-a-ninja-progress-record.html)
 
 [Next lesson · See which library Ninja will link](29-see-which-library-ninja-will-link.md)

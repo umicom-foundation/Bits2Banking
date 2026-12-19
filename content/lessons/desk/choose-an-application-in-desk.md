@@ -37,4 +37,28 @@ An **application entry** names a program that Desk knows about. **Availability**
 
 If the application appears under **Needs attention**, read its status before making another launch request. If you changed a filter, open the selection and verify the checkboxes again. A filter can hide a row while leaving its selection in place.
 
+## Save a Desk workspace without starting another application
+
+The **Application Centre** is a panel in Desk. A workspace file records which panels you want together. You can inspect a saved workspace before using it on another computer.
+
+1. Open PowerShell in a folder where you can save files. Use a Desk installation that includes the workspace command. List the layouts and panel names.
+
+    ~~~powershell
+    & "C:\umicom\installed\applications\bin\umicom-desk-console.exe" --workspace --list
+    ~~~
+
+2. Find `workstation` in the list. This layout already includes global search. Add the Application Centre, leave out the operations panel and save the result.
+
+    ~~~powershell
+    & "C:\umicom\installed\applications\bin\umicom-desk-console.exe" --workspace --layout workstation --hide operations --show application-centre --save-as "$PWD/desk.umiworkspace"
+    ~~~
+
+3. Read the saved selection in a new command. The list should contain both `global-search` and `application-centre`.
+
+    ~~~powershell
+    & "C:\umicom\installed\applications\bin\umicom-desk-console.exe" --workspace --open "$PWD/desk.umiworkspace"
+    ~~~
+
+If the filename already exists, use a different name in both commands. Saving the panel list leaves the running desktop alone. To start a program, use **Launch selected** in Desk.
+
 [Previous: Open Help and Learn in Umicom Desk](open-help-and-learn-in-desk.md)
