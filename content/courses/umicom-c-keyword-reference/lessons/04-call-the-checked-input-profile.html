@@ -52,6 +52,21 @@ MIT for original learning material. Linked references retain their own terms.
 
 <p>The checked integer profile admits a bounded set of statements and expressions. Keep full C23 library calls, general functions, and floating-point examples in their own courses. Input syntax, type range, and the result range each have their own checks.</p>
 
+<h2 id="check-several-answers">Check several answers together</h2>
+<p>A starting balance of 250 cents is 2.50. Adding 25 cents gives 275 cents. Taking 15 cents away gives 235 cents. Each calculation starts again at 250.</p>
+<ol>
+<li>Keep <code>checked-input.uc</code> open. In the same terminal, run the following command with a version of Umicom C that lists <code>expect-inputs</code> in its help.
+<pre><code>umicom-c expect-inputs checked-input.uc 25 275 0 250 -15 235</code></pre></li>
+<li>Read each pair from left to right. The first number goes into the function. The second is the answer you expect.
+<table><thead><tr><th scope="col">Input in cents</th><th scope="col">Calculation</th><th scope="col">Expected answer</th></tr></thead>
+<tbody><tr><td>25</td><td>250 + 25</td><td>275</td></tr>
+<tr><td>0</td><td>250 + 0</td><td>250</td></tr>
+<tr><td>-15</td><td>250 - 15</td><td>235</td></tr></tbody></table></li>
+<li>Look for <code>checked=3 matched=3 different=0 refused=0</code>. Now change only the last number in the command from <code>235</code> to <code>234</code> and run it again.</li>
+<li>The message identifies pair 3. The function still returns 235. Correct the expected answer to 235 and repeat the command. You can check the arithmetic before changing any code.</li>
+</ol>
+<p>A different answer means the calculation finished. A refusal means it stopped before it could return a number. The <a href="#adjustment-limit">next example</a> shows where addition stops.</p>
+
 <h2 id="adjustment-limit">Find the last adjustment that fits</h2>
 <ol>
 <li>Keep the same file, <code>checked-input.uc</code>. The function adds 250 to each adjustment. A signed 32-bit integer can hold at most 2,147,483,647. Subtract 250 and the largest adjustment that still fits is 2,147,483,397.</li>
