@@ -98,9 +98,20 @@ function(CheckCourseDiscovery root out_error out_count)
         set(${out_error} "registry: invalid or empty lesson list" PARENT_SCOPE)
         return()
     endif()
+    # Keep the earlier indexed loop here for review. The common reader
+    # validates record boundaries once. Continue numbering errors from zero
+    # and preserve the returnable malformed-registry diagnostics above.
+#[===[
     math(EXPR _last "${_entries} - 1")
     foreach(_i RANGE 0 ${_last})
         string(JSON _entry GET "${_registry}" lessons ${_i})
+]===]
+    include("${CMAKE_CURRENT_LIST_DIR}/lesson_media_rows.cmake")
+    BtbLessonMediaRows(_registry _discovery_rows)
+    set(_i -1)
+    foreach(_encoded IN LISTS _discovery_rows)
+        math(EXPR _i "${_i} + 1")
+        BtbReadRecord("${_encoded}" _entry)
         string(JSON _html ERROR_VARIABLE _html_error GET "${_entry}" html)
         string(JSON _markdown ERROR_VARIABLE _md_error GET "${_entry}" markdown)
         if(NOT _html_error STREQUAL "NOTFOUND" OR NOT _md_error STREQUAL "NOTFOUND" OR

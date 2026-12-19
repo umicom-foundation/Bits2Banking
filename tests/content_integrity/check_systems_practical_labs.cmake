@@ -61,9 +61,18 @@ set(_required
     04-follow-a-discount-factor-and-its-failures
     03-follow-evidence-through-a-payment)
 set(_found)
+# Retain the old loop opening for review. Reading a single row from the
+# complete document repeated the same parse for every practical lesson.
+#[===[
 math(EXPR _last "${_count} - 1")
 foreach(_i RANGE 0 ${_last})
     string(JSON _html GET "${_registry}" lessons ${_i} html)
+]===]
+include("${CMAKE_CURRENT_LIST_DIR}/lesson_media_rows.cmake")
+BtbLessonMediaRows(_registry _practical_rows)
+foreach(_encoded IN LISTS _practical_rows)
+    BtbReadRecord("${_encoded}" _record)
+    string(JSON _html GET "${_record}" html)
     get_filename_component(_identity "${_html}" NAME_WE)
     if(NOT _identity IN_LIST _required)
         continue()
@@ -72,8 +81,14 @@ foreach(_i RANGE 0 ${_last})
         message(FATAL_ERROR "Duplicate practical lesson identity: ${_identity}")
     endif()
     list(APPEND _found "${_identity}")
+    # Read the other fields from the same decoded record. The original
+    # indexed reads are preserved to make the correspondence explicit.
+#[===[
     string(JSON _md GET "${_registry}" lessons ${_i} markdown)
     string(JSON _course GET "${_registry}" lessons ${_i} course)
+]===]
+    string(JSON _md GET "${_record}" markdown)
+    string(JSON _course GET "${_record}" course)
     if(NOT _html STREQUAL "content/courses/${_course}/lessons/${_identity}.html" OR
        NOT _md MATCHES "^content/lessons/[a-z0-9/-]+[.]md$" OR
        NOT _md MATCHES "/${_identity}[.]md$")

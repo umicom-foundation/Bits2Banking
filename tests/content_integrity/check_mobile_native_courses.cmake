@@ -104,6 +104,11 @@ math(EXPR _pair_last "${_pair_count} - 1")
 if(_pair_count LESS 1)
     message(FATAL_ERROR "The lesson-media registry is empty")
 endif()
+# Preserve the original split and fallback for review. A title containing
+# a colon followed by a bracket triggered one full registry parse per
+# lesson. The shared reader splits only top-level lesson records and
+# checks their count independently of punctuation in a title.
+#[===[
 # JSON GET reparses its input. Reading the whole catalogue for every
 # index made the first test scale quadratically. Parse the array once,
 # then split the formatted object boundaries, never the original prose.
@@ -149,6 +154,21 @@ else()
         set(_edition_md_${_key} "${_md}")
     endforeach()
 endif()
+
+]===]
+include("${CMAKE_CURRENT_LIST_DIR}/lesson_media_rows.cmake")
+BtbLessonMediaRows(_media _mobile_rows)
+foreach(_encoded IN LISTS _mobile_rows)
+    BtbReadRecord("${_encoded}" _entry)
+    string(JSON _html GET "${_entry}" html)
+    string(JSON _md GET "${_entry}" markdown)
+    string(SHA256 _key "${_html}")
+    if(NOT DEFINED _edition_count_${_key})
+        set(_edition_count_${_key} 0)
+    endif()
+    math(EXPR _edition_count_${_key} "${_edition_count_${_key}} + 1")
+    set(_edition_md_${_key} "${_md}")
+endforeach()
 
 function(RequireEdition html manuscript)
     string(SHA256 _key "${html}")

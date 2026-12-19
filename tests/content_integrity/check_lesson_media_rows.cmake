@@ -41,4 +41,7 @@ CheckRows([==[{"lessons":[{"text":"left[;right] %3B %25\\line\nnext","nested":[{
 # Starting with a nested array uses the reader's portable indexed path.
 CheckRows([==[{"lessons":[[{"text":"%5C;[]"}],{"n":3}]}]==])
 CheckRows([==[{"lessons":[{"single":"["}]}]==])
+# A bracket after a colon occurs in ordinary lesson titles. Read the two
+# paths with their own title even when adjacent rows contain a nested list.
+CheckRows([==[{"lessons":[{"html":"one.html","markdown":"one.md","title":"Two sequences: [A,B,C,D] and [A,B,X,Y]"},{"html":"two.html","markdown":"two.md","topics":["first","second"]}]}]==])
 message(STATUS "Lesson registry rows match indexed JSON reads")
