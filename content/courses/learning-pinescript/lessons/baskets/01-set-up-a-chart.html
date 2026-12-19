@@ -1,0 +1,42 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/baskets/01-set-up-a-chart.html
+
+PURPOSE:
+Set up a daily chart in TradingView.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original material. Linked resources retain their own terms.
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up a daily chart in TradingView | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<p>TradingView and Pine Script · 1 of 6</p>
+<h1>Set up a daily chart in TradingView</h1>
+<p>TradingView displays prices over time. In this course you will put two groups of funds on one line. By the end you will be able to change the symbols, see which group moved more, and check the numbers independently.</p>
+<h2>Open the chart</h2>
+<ol><li>In a desktop browser, open <a href="https://www.tradingview.com/chart/">TradingView Supercharts</a>. The browser is enough. Sign in if you want to save a script or an alert. Leave the trading panel closed.</li><li>Select the symbol at the top left. Type <code>IYT</code> with a capital letter <strong>I</strong>. Select <a href="https://www.tradingview.com/symbols/CBOE-IYT/">iShares U.S. Transportation ETF</a>. An ETF is a fund whose shares trade on an exchange. Its symbol is the short identifier used to find it.</li><li>Set the interval to <strong>1 day</strong>. Choose ordinary <strong>Candles</strong> and regular trading hours. Keep that chart as the clock for this project.</li><li>Move the crosshair over a completed day. Look for <strong>O</strong>, <strong>H</strong>, <strong>L</strong> and <strong>C</strong>. They tell you the opening price, the highest price, the lowest price and the closing price. Use <strong>C</strong> for all the comparisons.</li></ol>
+<h2>Locate the closing price</h2>
+<p>Here is an illustrative daily bar. Its opening price was 98. The closing price was 101. The thin line extends to the highest and lowest trades.</p>
+<pre><code class="language-text">103    |       High
+101  +---+     Close
+     |   |
+ 98  +---+     Open
+ 96    |       Low</code></pre>
+<p>A bar that is still forming can change. Move the crosshair one day back if the current session is open. The date under the crosshair and the closing price above it identify one observation.</p>
+<h2>Keep comparisons consistent</h2>
+<p>Open <a href="https://www.tradingview.com/symbols/CBOE-ITB/">ITB, the iShares U.S. Home Construction ETF</a>, in the same way. Its first character is also the letter <strong>I</strong>. Confirm the fund name, exchange and US dollar price. Return to IYT for the next lesson.</p>
+<p>Use the same interval, currency, session and price adjustment settings throughout. A change of currency or a split can move a ratio even if the businesses have changed very little.</p>
+<nav aria-label="Basket lessons"><a href="../../index.html#tradingview">Course contents</a> · <a href="02-compare-two-assets.html">Next — Compare two assets with a formula</a></nav></article></main></body></html>

@@ -1,3 +1,4 @@
+<!-- The six added comparison lessons extend this earlier catalogue entry. | Learning Pine Script | `learning-packs/learning-pinescript.json` | 10 | -->
 # Use Bits2Banking courses in Umicom Studio IDE
 
 ![Umicom](../content/assets/branding/umicom-wordmark.svg)
@@ -244,7 +245,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Learning NoSQL and MongoDB | `learning-packs/learning-nosql.json` | 8 |
 | Learning Pascal | `learning-packs/learning-pascal.json` | 24 |
 | Learning PHP | `learning-packs/learning-php.json` | 13 |
-| Learning Pine Script | `learning-packs/learning-pinescript.json` | 10 |
+| Learning Pine Script | `learning-packs/learning-pinescript.json` | 16 |
 | Learning Python | `learning-packs/learning-python.json` | 14 |
 | Learning Qt | `learning-packs/learning-qt.json` | 24 |
 | Learning RabbitMQ and Message Queues | `learning-packs/learning-rabbitmq.json` | 13 |

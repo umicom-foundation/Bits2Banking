@@ -1,5 +1,16 @@
 # Learning Pine Script
 
+## TradingView
+
+Compare two groups of funds with one formula. Start with an ordinary daily chart, then make a Pine indicator and check it against a local table of prices.
+
+1. [Set up a daily chart in TradingView](baskets/01-set-up-a-chart.md)
+2. [Compare two assets with a formula](baskets/02-compare-two-assets.md)
+3. [Give five funds and three funds equal weight within each group](baskets/03-build-two-baskets.md)
+4. [Create a two-fund Pine indicator](baskets/04-first-indicator.md)
+5. [Plot the eight-fund ratio in Pine Script](baskets/05-eight-fund-indicator.md)
+6. [Check the same prices in Umicom Trader](baskets/06-review-in-trader.md)
+
 ## Before the first exercise
 
 Pine Script is a language for describing calculations on charts in TradingView. The charting platform runs Pine scripts with the available chart data.

@@ -696,6 +696,13 @@ def test_pine_script_pack_keeps_foundations_before_the_original_indicators():
         "06-trace-a-simulated-order",
         "07-compare-a-chart-window-in-pine-and-c",
         "08-pine-script-v6-keywords",
+        # Preserve the complete original order before the linked basket project.
+        "01-set-up-a-chart",
+        "02-compare-two-assets",
+        "03-build-two-baskets",
+        "04-first-indicator",
+        "05-eight-fund-indicator",
+        "06-review-in-trader",
     ]
     available = [(course / step[field]).resolve() for step in sequence
                  for field in ("path", "manuscript")]

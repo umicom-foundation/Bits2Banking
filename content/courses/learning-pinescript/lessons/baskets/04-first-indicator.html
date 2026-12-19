@@ -1,0 +1,45 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/baskets/04-first-indicator.html
+
+PURPOSE:
+Create a two-fund Pine indicator.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original material. Linked resources retain their own terms.
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create a two-fund Pine indicator | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<p>TradingView and Pine Script · 4 of 6</p>
+<h1>Create a two-fund Pine indicator</h1>
+<p>Pine Script is TradingView’s chart language. An indicator calculates values and draws them. TradingView runs the script once for each historical bar, in time order. A <strong>series</strong> is the sequence of values these calculations produce. The latest bar can update many times.</p>
+<h2>Open a blank indicator</h2>
+<ol><li>Return to an ordinary daily IYT chart. Sign in to save your work.</li><li>Open <strong>Pine Editor</strong>. If another script is open, save it first. Use the editor menu to create a new indicator.</li><li>Replace the new example with the entire block below. Keep the version line first.</li><li>Save as <strong>Two closing prices</strong>. Select <strong>Add to chart</strong>. A separate line should appear below the main price chart.</li></ol>
+<pre><code class="language-pine">//@version=6
+indicator("Two closing prices", overlay = false)
+
+// Fetch the other close on the same interval. Leave missing bars empty.
+other = request.security("AMEX:XLU", timeframe.period, close, gaps = barmerge.gaps_on, lookahead = barmerge.lookahead_off)
+
+// Divide only after the host bar closes and a positive denominator exists.
+relative = barstate.isconfirmed and other &gt; 0 ? close / other : na
+plot(relative, "IYT divided by XLU", style = plot.style_linebr)</code></pre>
+<h2>Follow the calculation</h2>
+<div style="overflow-x:auto"><table><tr><th scope="col">Pine expression</th><th scope="col">Job</th></tr><tr><td><code>indicator</code></td><td>Names the study. Setting <code>overlay</code> to false gives it a separate scale.</td></tr><tr><td><code>request.security</code></td><td>Reads a value from a second symbol.</td></tr><tr><td><code>timeframe.period</code></td><td>Uses the interval selected on your chart.</td></tr><tr><td><code>close</code></td><td>Inside the request it belongs to XLU. Outside it belongs to the chart symbol.</td></tr><tr><td><code>condition ? value : na</code></td><td>Keeps a value only if the condition is true. Otherwise the observation is absent.</td></tr><tr><td><code>plot.style_linebr</code></td><td>Leaves a visible break across missing observations.</td></tr></table></div>
+<p>On a completed day with closes of 120 and 80, the line reads 1.5. Move to the same date in the Data Window to inspect the number. A blank current day is expected while that daily bar is still open.</p>
+<p>This first version uses the chart symbol for its top price. Keep the IYT chart open. The next version names all eight funds so switching the host does not silently replace the numerator.</p>
+<p><a href="https://www.tradingview.com/pine-script-docs/primer/first-indicator/">Create an indicator</a> · <a href="https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/">Request another symbol</a></p>
+<nav aria-label="Basket lessons"><a href="03-build-two-baskets.html">Previous lesson</a> · <a href="../../index.html#tradingview">Course contents</a> · <a href="05-eight-fund-indicator.html">Next — Plot the eight-fund ratio in Pine Script</a></nav></article></main></body></html>

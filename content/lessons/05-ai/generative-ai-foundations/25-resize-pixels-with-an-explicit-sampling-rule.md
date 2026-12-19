@@ -72,6 +72,17 @@ Two source pixels enlarged to four select indices 0,0,1,1. Because both survivin
 The illustration shows the selected source centers and the enlarged result. Each cell is an RGB triple. Only its red value is written because all three channels are equal in this grayscale example. The arrows represent copying a selected pixel, not averaging adjacent cells.
 
 
+## Keeping the edge sharp in a preview
+
+A video editor can resize an image once and draw the result again in a preview window. Zoom in on the boundary between a black pixel and a white pixel from our original row.
+
+1. Read the red channel in the resized image. After nearest-neighbor sampling, each value must still be 0 or 255.
+2. Compare the same row in the preview at one screen pixel per image pixel. A value of 254 on the white side means something changed after the resize.
+3. Check how the preview reads the image. A linear filter blends neighbors. Even a small contribution from black can give (255 × 254 + 0 × 1) ÷ 255 = 254. This calculation shows one possible cause.
+4. Repeat the comparison with the same visible rectangle. In GTK, a clip of 0,3,8,5 starts at column 0 and row 3 and shows eight columns and five rows. Keeping that rectangle fixed lets you compare the same pixels after each edit.
+
+For a sharp preview with the grids lined up, copy the nearest pixel again. Keep smooth filtering available for other zoom levels. Compare both the saved image and the preview to find the first stage where a channel changes.
+
 ## Measure the change with a histogram
 
 A histogram counts how often values appear. Before reduction, the red-channel count at 0 is two and at 255 is two. Afterwards, the count at 0 is zero and at 255 is two. The number of output pixels also changed, so compare proportions as well as raw counts. The dark proportion changed from two out of four to zero out of two. A histogram exposes this change, but it still does not preserve spatial positions or assess model quality.

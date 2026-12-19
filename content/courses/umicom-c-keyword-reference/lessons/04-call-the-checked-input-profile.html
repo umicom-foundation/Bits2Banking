@@ -52,13 +52,25 @@ MIT for original learning material. Linked references retain their own terms.
 
 <p>The checked integer profile admits a bounded set of statements and expressions. Keep full C23 library calls, general functions, and floating-point examples in their own courses. Input syntax, type range, and the result range each have their own checks.</p>
 
+<h2 id="adjustment-limit">Find the last adjustment that fits</h2>
+<ol>
+<li>Keep the same file, <code>checked-input.uc</code>. The function adds 250 to each adjustment. A signed 32-bit integer can hold at most 2,147,483,647. Subtract 250 and the largest adjustment that still fits is 2,147,483,397.</li>
+<li>Open a terminal in the folder where you saved the file. Run <code>umicom-c check-input-range checked-input.uc 0 50 25</code>. The last number is the step. This checks 0, 25 and 50. The totals are 250, 275 and 300. The summary should read <code>checked=3 returned=3 refused=0</code>.</li>
+<li>Run <code>umicom-c check-input-range checked-input.uc 2147483396 2147483398 1</code>. Sample 2 reaches the largest possible total. Sample 3 would go one higher. The program stops that addition to avoid an incorrect result.</li>
+<li>Look for <code>samples 3..3</code> beside the file location and <code>checked=3 returned=2 refused=1</code> in the summary. An exit code of 3 means at least one calculation was refused. Run the command again with 2147483397 as the last adjustment to check the two values that fit.</li>
+</ol>
+<p>If the tool prints its help instead, look for <code>check-input-range</code> in the command list. This exercise needs a compiler with that command. In PowerShell, <code>Get-Command umicom-c</code> shows which copy you launched.</p>
+
 <h2>Connect the exercise</h2>
 
 <ul>
 <li><a href="../../../umicom/native-statement-web-lab.md">Run the statement calculation on Umicom WebServer</a></li>
 </ul>
 
+<!-- The terminal example above now demonstrates the arithmetic. Keep the previous transition for comparison.
 <p>Follow the WebServer lab only in a training workspace. Its exercise and this smaller example use different posted totals. Compare the common entry and adjustment rule on paper first.</p>
+-->
+<p>Follow the WebServer lab only in a training workspace. Its exercise and this smaller example use different posted totals. Find the starting total in the lab before applying its adjustment.</p>
 
 <p><a rel="next" href="05-guard-calculations-with-and-or.html">Next lesson: Guard calculations with AND and OR</a></p>
 <h2>Continue in another course</h2>

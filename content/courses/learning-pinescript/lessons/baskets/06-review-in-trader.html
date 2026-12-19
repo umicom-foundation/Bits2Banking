@@ -1,0 +1,51 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/baskets/06-review-in-trader.html
+
+PURPOSE:
+Check the same prices in Umicom Trader.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original material. Linked resources retain their own terms.
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check the same prices in Umicom Trader | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<p>TradingView and Pine Script · 6 of 6</p>
+<h1>Check the same prices in Umicom Trader</h1>
+<p>Umicom Trader can calculate the same two groups from a table of closing prices. This example uses invented prices, so you can check the arithmetic without a data subscription or a broker account.</p>
+<h2>Prepare a reproducible comparison</h2>
+<h3>Step 1. Check your installation</h3>
+<p>Use an installation that includes the basket comparison command. In PowerShell, type the following command. The help should list <code>--compare-baskets</code>. If it is absent, check that the installed CLI and chart library include this feature.</p>
+<pre><code class="language-powershell">&amp; 'C:\umicom\installed\applications\bin\umicom-trader-console.exe' --help</code></pre>
+<h3>Step 2. Send four rows to Trader</h3>
+<p>Copy this block into PowerShell. The first line of the table names the columns. Each later row represents one interval. The example uses time in milliseconds since the start of 1970 UTC. The vertical bar passes the table to Trader.</p>
+<pre><code class="language-powershell">@'
+time_ms,IYT,ITB,XRT,KRE,SMH,XLU,XLP,XLV
+60000,100,100,100,100,100,100,100,100
+120000,105,105,105,105,105,100,100,100
+180000,105,105,105,105,,100,100,100
+240000,105,105,105,105,105,105,105,105
+'@ | &amp; 'C:\umicom\installed\applications\bin\umicom-trader-console.exe' --compare-baskets 'IYT,ITB,XRT,KRE,SMH' 'XLU,XLP,XLV'</code></pre>
+<h3>Step 3. Check the result</h3>
+<p>Read the two means, the ratio and the column called <code>index_100</code>. The two means have the symbol lists as their column names.</p>
+<div style="overflow-x:auto"><table><tr><th scope="col">Time</th><th scope="col">Top</th><th scope="col">Bottom</th><th scope="col">Ratio</th><th scope="col">Index</th><th scope="col">Missing</th></tr><tr><td>60000</td><td>100</td><td>100</td><td>1</td><td>100</td><td></td></tr><tr><td>120000</td><td>105</td><td>100</td><td>1.05</td><td>105</td><td></td></tr><tr><td>180000</td><td></td><td></td><td></td><td></td><td>SMH</td></tr><tr><td>240000</td><td>105</td><td>105</td><td>1</td><td>100</td><td></td></tr></table></div>
+<p>The blank SMH price prevents a calculation at 180000. At 240000 all the prices are present again. The original base of 100 is still in use.</p>
+<h2>Use a saved file</h2>
+<p>Make a UTF-8 CSV file called <code>closes.csv</code> with the same header. Use consistent closing prices from a source you have permission to use. Put one row per interval in increasing time order. Leave unavailable prices empty. In the folder containing that file, run the following line.</p>
+<pre><code class="language-powershell">Get-Content -LiteralPath .\closes.csv | &amp; 'C:\umicom\installed\applications\bin\umicom-trader-console.exe' --compare-baskets 'IYT,ITB,XRT,KRE,SMH' 'XLU,XLP,XLV'</code></pre>
+<p>For a two-fund comparison use columns <code>time_ms,IYT,XLU</code> and the arguments <code>'IYT' 'XLU'</code>. Trader checks the column names before doing any arithmetic. Duplicate times, nonpositive prices and the wrong set of symbols stop the report. A completely omitted row cannot be detected from price values alone.</p>
+<p>To compare with Pine, start the file on the first complete bar used as the Pine base. The two implementations use the same mathematics. Framework averages logarithms before taking an exponential to avoid multiplying large prices. Small rounding differences are normal. A large difference is a reason to check the base, symbols, adjustment convention and session times.</p>
+<nav aria-label="Basket lessons"><a href="05-eight-fund-indicator.html">Previous lesson</a> · <a href="../../index.html#tradingview">Course contents</a> · <a href="../foundations/08-pine-script-v6-keywords.html">Pine Script reference</a></nav></article></main></body></html>

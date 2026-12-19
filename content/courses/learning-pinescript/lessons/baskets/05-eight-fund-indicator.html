@@ -1,0 +1,99 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/baskets/05-eight-fund-indicator.html
+
+PURPOSE:
+Plot the eight-fund ratio in Pine Script.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original material. Linked resources retain their own terms.
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plot the eight-fund ratio in Pine Script | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<p>TradingView and Pine Script · 5 of 6</p>
+<h1>Plot the eight-fund ratio in Pine Script</h1>
+<p>Use a standard daily IYT chart with regular hours. This indicator checks each requested interval against that chart. A missing fund leaves a gap. Seven available prices cannot stand in for eight.</p>
+<h2>Add the study</h2>
+<ol><li>Open <strong>Pine Editor</strong> and create another blank indicator. Keep the two-fund example saved.</li><li>Copy the complete script below, including the first line. Save it as <strong>Two baskets</strong> and choose <strong>Add to chart</strong>.</li><li>Open <strong>Settings → Inputs</strong> on the indicator. Check the five top symbols and three bottom symbols. You can replace a symbol here without editing the formula. Keep the same currency and trading hours.</li><li>Initially leave <strong>Start at 100</strong> off. In the Data Window, divide <strong>Top mean</strong> by <strong>Bottom mean</strong>. The result should agree with <strong>Raw ratio</strong> to the displayed precision.</li></ol>
+<pre><code class="language-pine">//@version=6
+// Umicom Bits2Banking
+// File: basket-comparison.pine
+//
+// PURPOSE:
+// Compare two geometric means on aligned, closed chart bars.
+//
+// AUTHOR AND ORGANISATION:
+// Sammy Hegab
+// Umicom Foundation
+//
+// LICENCE:
+// MIT
+indicator("Two baskets | 5 over 3", overlay = false, precision = 6)
+
+// Choose each fund by its exchange and symbol in Settings, Inputs.
+a = input.symbol("CBOE:IYT", "Transportation", group = "Top")
+b = input.symbol("CBOE:ITB", "Home construction", group = "Top")
+c = input.symbol("AMEX:XRT", "Retail", group = "Top")
+d = input.symbol("AMEX:KRE", "Regional banks", group = "Top")
+e = input.symbol("NASDAQ:SMH", "Semiconductors", group = "Top")
+f = input.symbol("AMEX:XLU", "Utilities", group = "Bottom")
+g = input.symbol("AMEX:XLP", "Consumer staples", group = "Bottom")
+h = input.symbol("AMEX:XLV", "Health care", group = "Bottom")
+indexed = input.bool(false, "Start at 100")
+start = input.time(timestamp("01 Jan 2025 00:00 +0000"), "Earliest base date")
+
+// Repeated symbols would change the weights without changing the count.
+if barstate.isfirst
+    ids = array.from(a, b, c, d, e, f, g, h)
+    for i = 0 to 7
+        if array.indexof(ids, array.get(ids, i)) != i
+            runtime.error("Use eight different symbols in Inputs.")
+
+// Each request must describe the same interval as the host chart.
+// Blank, stale and nonpositive closes leave a break in the line.
+price(simple string id) =&gt;
+    [p, t0, t1] = request.security(id, timeframe.period, [close, time, time_close], gaps = barmerge.gaps_on, lookahead = barmerge.lookahead_off, ignore_invalid_symbol = true)
+    t0 == time and t1 == time_close and p &gt; 0 ? p : na
+
+// A fifth root gives each top fund one fifth of the log weight.
+// A cube root gives each bottom fund one third.
+top = math.pow(price(a) * price(b) * price(c) * price(d) * price(e), 1.0 / 5.0)
+bottom = math.pow(price(f) * price(g) * price(h), 1.0 / 3.0)
+ratio = barstate.isconfirmed and bottom &gt; 0 ? top / bottom : na
+
+// Keep one common base across gaps. Raw mode shows the original ratio.
+var float base = na
+if na(base) and time &gt;= start and not na(ratio)
+    base := ratio
+value = indexed ? 100.0 * ratio / base : ratio
+plot(value, "Basket comparison", color = color.teal, linewidth = 2, style = plot.style_linebr)
+plot(indexed and not na(base) ? 100.0 : na, "Base", color = color.gray)
+plot(top, "Top mean", display = display.data_window)
+plot(bottom, "Bottom mean", display = display.data_window)
+plot(ratio, "Raw ratio", display = display.data_window)
+
+// Compare consecutive complete observations only, never across a gap.
+crossed = ta.crossover(value, 100.0)
+alertcondition(indexed and crossed and not na(value[1]) and barstate.isconfirmed, "Above base", "The closed basket comparison crossed above 100.")</code></pre>
+<h2>Read the line</h2>
+<p>The two calls to <code>math.pow</code> take the roots from lesson 3. The function <code>price</code> checks for matching start and end times. The chart bar must be closed before a ratio is displayed. A confirmed host bar cannot guarantee that another feed will never revise its data.</p>
+<p>Turn <strong>Start at 100</strong> on. Choose a base date within your loaded history. The first complete bar on or after that date sets the base. For example, a change from 1.25 to 1.30 gives 100 times 1.30 divided by 1.25, or <strong>104</strong>. The raw value 1.30 and the indexed value 104 describe the same observation.</p>
+<p>If the line is blank, first switch off indexing. Check the symbols and their data availability. Use an ordinary daily chart with regular hours rather than an around-the-clock market. Check the earliest date shared by all eight funds. If you change the date or load less history, check the base again.</p>
+<h2>Set an optional alert</h2>
+<p>With indexing on, choose <strong>Create alert</strong>, select <strong>Two baskets</strong> and the condition <strong>Above base</strong>, then choose <strong>Once per bar close</strong>. The alert describes a move from at or below 100 to above 100 on consecutive complete bars. It sends no order. Recreate the alert after changing the symbols or the base because a running alert keeps the settings it was created with.</p>
+<p><a href="https://www.tradingview.com/pine-script-docs/concepts/alerts/">Alert settings</a> · <a href="https://www.tradingview.com/pine-script-reference/v6/">Pine v6 reference</a></p>
+<p><a href="../../examples/basket-comparison.pine" download>Download the Pine v6 source</a></p>
+<nav aria-label="Basket lessons"><a href="04-first-indicator.html">Previous lesson</a> · <a href="../../index.html#tradingview">Course contents</a> · <a href="06-review-in-trader.html">Next — Check the same prices in Umicom Trader</a></nav></article></main></body></html>

@@ -41,11 +41,23 @@ Save the example as `checked-input.uc`. In the same folder, run `umicom-c compil
 
 The checked integer profile admits a bounded set of statements and expressions. Keep full C23 library calls, general functions, and floating-point examples in their own courses. Input syntax, type range, and the result range each have their own checks.
 
+## Find the last adjustment that fits
+
+1. Keep the same file, `checked-input.uc`. The function adds 250 to each adjustment. A signed 32-bit integer can hold at most 2,147,483,647. Subtract 250 and the largest adjustment that still fits is 2,147,483,397.
+2. Open a terminal in the folder where you saved the file. Run `umicom-c check-input-range checked-input.uc 0 50 25`. The last number is the step. This checks 0, 25 and 50. The totals are 250, 275 and 300. The summary should read `checked=3 returned=3 refused=0`.
+3. Run `umicom-c check-input-range checked-input.uc 2147483396 2147483398 1`. Sample 2 reaches the largest possible total. Sample 3 would go one higher. The program stops that addition to avoid an incorrect result.
+4. Look for `samples 3..3` beside the file location and `checked=3 returned=2 refused=1` in the summary. An exit code of 3 means at least one calculation was refused. Run the command again with 2147483397 as the last adjustment to check the two values that fit.
+
+If the tool prints its help instead, look for `check-input-range` in the command list. This exercise needs a compiler with that command. In PowerShell, `Get-Command umicom-c` shows which copy you launched.
+
 ## Connect the exercise
 
 - [Run the statement calculation on Umicom WebServer](../../../umicom/native-statement-web-lab.md)
 
+<!-- The terminal example above now demonstrates the arithmetic. Keep the previous transition for comparison.
 Follow the WebServer lab only in a training workspace. Its exercise and this smaller example use different posted totals. Compare the common entry and adjustment rule on paper first.
+-->
+Follow the WebServer lab only in a training workspace. Its exercise and this smaller example use different posted totals. Find the starting total in the lab before applying its adjustment.
 
 ## Continue in another course
 

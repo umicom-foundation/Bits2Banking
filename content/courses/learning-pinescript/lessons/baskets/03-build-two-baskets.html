@@ -1,0 +1,41 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/baskets/03-build-two-baskets.html
+
+PURPOSE:
+Give five funds and three funds equal weight within each group.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original material. Linked resources retain their own terms.
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Give five funds and three funds equal weight within each group | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<p>TradingView and Pine Script · 3 of 6</p>
+<h1>Give five funds and three funds equal weight within each group</h1>
+<p>Suppose you want a single comparison covering eight industries. Put five funds in the top group and three in the bottom group. Start by checking the names of the funds you intend to use.</p>
+<div style="overflow-x:auto"><table><tr><th scope="col">Group</th><th scope="col">TradingView identifier</th><th scope="col">Industry</th></tr><tr><td>Top</td><td><a href="https://www.tradingview.com/symbols/CBOE-IYT/">CBOE:IYT</a></td><td>Transportation</td></tr><tr><td>Top</td><td><a href="https://www.tradingview.com/symbols/CBOE-ITB/">CBOE:ITB</a></td><td>Home construction</td></tr><tr><td>Top</td><td><a href="https://www.tradingview.com/symbols/AMEX-XRT/">AMEX:XRT</a></td><td>Retail</td></tr><tr><td>Top</td><td><a href="https://www.tradingview.com/symbols/AMEX-KRE/">AMEX:KRE</a></td><td>Regional banks</td></tr><tr><td>Top</td><td><a href="https://www.tradingview.com/symbols/NASDAQ-SMH/">NASDAQ:SMH</a></td><td>Semiconductors</td></tr><tr><td>Bottom</td><td><a href="https://www.tradingview.com/symbols/AMEX-XLU/">AMEX:XLU</a></td><td>Utilities</td></tr><tr><td>Bottom</td><td><a href="https://www.tradingview.com/symbols/AMEX-XLP/">AMEX:XLP</a></td><td>Consumer staples</td></tr><tr><td>Bottom</td><td><a href="https://www.tradingview.com/symbols/AMEX-XLV/">AMEX:XLV</a></td><td>Health care</td></tr></table></div>
+<h2>Build the formula in three steps</h2>
+<p>The <strong>geometric mean</strong> is a way to average positive numbers by multiplying them and taking a root. For example, 80 times 125 equals 10,000. Its square root is 100 because 100 times 100 equals 10,000. The two values are the same proportional distance from 100 in opposite directions.</p>
+<ol><li>Multiply the five top prices. Take the fifth root because there are five factors.</li><li>Multiply the three bottom prices. Take the cube root because there are three factors.</li><li>Divide the first mean by the second.</li></ol>
+<pre><code class="language-text">top    = (IYT * ITB * XRT * KRE * SMH) ^ (1 / 5)
+bottom = (XLU * XLP * XLV) ^ (1 / 3)
+ratio  = top / bottom</code></pre>
+<p>This is mathematical notation. In Pine, the power operation is <code>math.pow</code>. Using a third directly avoids truncating it to 0.3333333333.</p>
+<h2>Follow one change through the calculation</h2>
+<p>Start with every price at 100. Both means are 100. The ratio is 1. If the five top funds all rise to 105 and the bottom funds stay at 100, the ratio becomes 1.05. On a scale starting at 100 the new reading is 105.</p>
+<p>If only <strong>one</strong> top fund rises 10%, the ratio is multiplied by the fifth root of 1.10, about 1.01924. Its effect is approximately 1.92%. Each top fund has one fifth of the weight in the logarithm of its group. Each bottom fund has one third in its own group and moves the ratio in the opposite direction.</p>
+<p>A rising line can also occur when both groups fall and the bottom group falls further. Always inspect both groups before describing the move. These groupings are one research example. There is no universal buy or sell threshold.</p>
+<nav aria-label="Basket lessons"><a href="02-compare-two-assets.html">Previous lesson</a> · <a href="../../index.html#tradingview">Course contents</a> · <a href="04-first-indicator.html">Next — Create a two-fund Pine indicator</a></nav></article></main></body></html>

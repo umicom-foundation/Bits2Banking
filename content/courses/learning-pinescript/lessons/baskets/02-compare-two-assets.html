@@ -1,0 +1,37 @@
+<!doctype html>
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-pinescript/lessons/baskets/02-compare-two-assets.html
+
+PURPOSE:
+Compare two assets with a formula.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT for original material. Linked resources retain their own terms.
+-->
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare two assets with a formula | Bits2Banking</title>
+<link rel="stylesheet" href="../../../assets/umicom-learning.css">
+<link rel="icon" type="image/svg+xml" href="../../../../assets/branding/umicom-icon.svg">
+<link rel="alternate icon" href="../../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to lesson</a>
+<header class="site"><div class="topbar"><a class="logo" href="../../index.html">
+<img src="../../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom" width="160"> Bits2Banking</a></div></header>
+<main id="main" class="simple-page"><article class="article-content">
+<p>TradingView and Pine Script · 2 of 6</p>
+<h1>Compare two assets with a formula</h1>
+<p>A price ratio divides one price by another. If one IYT share costs 120 dollars and one XLU share costs 80 dollars, the IYT share costs 1.5 times as much. That number alone tells you nothing about which fund rose faster.</p>
+<h2>Put a ratio on a chart</h2>
+<ol><li>Open <strong>Symbol Search</strong> on the daily chart.</li><li>Enter <code>CBOE:IYT / AMEX:XLU</code>. Use the slash for division. Select the exchange-qualified ETF entries.</li><li>Confirm the expression. The vertical scale now shows a ratio. Use a line chart to follow closes.</li><li>Return to the same three completed dates on the individual fund charts to check the calculation. This exercise uses closing prices only. Intraday spread candles can be reconstructed differently.</li></ol>
+<h2>Compare three dates</h2>
+<div style="overflow-x:auto"><table><tr><th scope="col">Example day</th><th scope="col">IYT</th><th scope="col">XLU</th><th scope="col">IYT divided by XLU</th></tr><tr><td>Monday</td><td>120</td><td>80</td><td>1.50</td></tr><tr><td>Tuesday</td><td>126</td><td>84</td><td>1.50</td></tr><tr><td>Wednesday</td><td>126</td><td>90</td><td>1.40</td></tr></table></div>
+<p>On Tuesday both prices rose 5%. Their ratio stayed at 1.50. On Wednesday IYT stayed flat while XLU rose. The smaller ratio tells you that IYT lost ground relative to XLU.</p>
+<p>To show the change from Monday on a scale starting at 100, divide Wednesday’s ratio by Monday’s ratio and multiply by 100. The result is about <strong>93.33</strong>. The ratio fell about 6.67%. That figure measures the change in the ratio. An invested portfolio would require its own return calculation.</p>
+<p>Reversing the order also reverses the comparison. XLU divided by IYT on Monday is 80 divided by 120, about 0.667.</p>
+<p><a href="https://www.tradingview.com/support/solutions/43000502298-spread-charts-explained/">TradingView’s spread chart guide</a> lists addition, subtraction, multiplication and division. For fractional powers, use the Pine Editor introduced in lesson 4.</p>
+<nav aria-label="Basket lessons"><a href="01-set-up-a-chart.html">Previous lesson</a> · <a href="../../index.html#tradingview">Course contents</a> · <a href="03-build-two-baskets.html">Next — Give five funds and three funds equal weight within each group</a></nav></article></main></body></html>
