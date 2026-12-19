@@ -76,6 +76,21 @@ MIT for original learning material. Linked references retain their own terms.
 </ol>
 <p>If the tool prints its help instead, look for <code>check-input-range</code> in the command list. This exercise needs a compiler with that command. In PowerShell, <code>Get-Command umicom-c</code> shows which copy you launched.</p>
 
+<h2 id="check-an-expected-stop">Check that one large adjustment is refused</h2>
+<p>Keep using <code>checked-input.uc</code>. The starting amount is 250 cents. The last command checked a range. This time, give the program three specific outcomes to check.</p>
+<ol><li>Open the terminal in the folder containing the file. Run this command with a version of Umicom C that lists <code>arithmetic-error</code> under <code>expect-inputs</code>.
+<pre><code>umicom-c expect-inputs checked-input.uc 2147483397 2147483647 2147483398 arithmetic-error 25 275</code></pre></li>
+<li>Read the three pairs in order.
+<table><thead><tr><th scope="col">Adjustment</th><th scope="col">What the function should do</th></tr></thead>
+<tbody>
+<tr><th scope="row">2,147,483,397</th><td>Add 250 and return 2,147,483,647. This is the largest total that fits.</td></tr>
+<tr><th scope="row">2,147,483,398</th><td>Stop the addition. The total would be one cent too large.</td></tr>
+<tr><th scope="row">25</th><td>Start again at 250 and return 275. The previous stop must leave this calculation independent.</td></tr>
+</tbody></table></li>
+<li>Look for <code>checked=3 matched=3 different=0 refused=0</code>. The middle stop counts as a match because you asked for it. The last field counts <strong>unexpected</strong> stops.</li>
+<li>Change only <code>2147483398</code> to <code>2147483397</code> and repeat the command. The middle calculation can now finish. Pair 2 should report a different outcome. The first and third should still match.</li></ol>
+<p>In Studio, save the same file and use <code>umicom-studio-cvm-replay --expect</code> followed by its full path in quotes and the same six arguments. A disagreement points to a line and column in the saved file.</p>
+
 <h2>Connect the exercise</h2>
 
 <ul>
