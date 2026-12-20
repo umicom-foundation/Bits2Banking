@@ -72,6 +72,63 @@ The worked terminal programs use x86-64 Linux. The Assembly introduction also li
 
 - [14. Follow C into machine code](14-c-to-machine-code.md)
 
+### From source to machine instructions
+
+Use the picture from the margin exercise. [Keep the four build commands together](../../simple-steps/picture-frame-build.md) or follow one step at a time.
+
+- [14a. Find your code after preprocessing](14a-open-the-preprocessed-file.md)
+- [14b. Find main in the Assembly listing](14b-find-main-in-assembly.md)
+- [14c. Read an instruction inside an object file](14c-read-an-object.md)
+- [14d. Link the object and run the picture report](14d-link-and-launch.md)
+
+### Check one width in C and Assembly
+
+- [14e. Return an answer to the caller](14e-return-a-decision.md)
+- [14f. Share a function between two C files](14f-share-a-declaration.md)
+- [14g. Find the missing function at link time](14g-find-the-missing-object.md)
+- [14h. Find out which rule reached the executable](14h-rebuild-the-right-file.md)
+- [14i. Test the edges of the frame](14i-check-the-edges.md)
+- [14j. Follow an integer through a function call](14j-follow-an-argument.md)
+- [14k. Call the Assembly function from C](14k-link-an-assembly-function.md)
+- [14l. Compare two optimisation settings](14l-compare-optimisation.md)
+- [14m. Does a picture fit the frame?](14m-compare-width-checks.md)
+
+### Type the widths at the keyboard
+
+- [15. Read the first character you type](15-read-one-character.md)
+- [15a. Turn a digit into a number](15a-recognise-a-digit.md)
+- [15b. Read until the end of a line](15b-read-a-line.md)
+- [15c. Build 901 one digit at a time](15c-build-a-width.md)
+- [15d. Start the next attempt on a fresh line](15d-reject-the-whole-line.md)
+- [15e. Check several picture widths in one run](15e-print-the-layout.md)
+- [15f. Keep the zero in 901](15f-compare-place-value.md)
+
+[Check a saved list](../../simple-steps/check-picture-input.md) · [Find the files for each program](../../wiki/picture-frame-files.md)
+
+### Keep a list of pictures
+
+- [16. Find the second picture in a list](16-find-a-picture.md)
+- [16a. Count elements and bytes separately](16a-count-the-entries.md)
+- [16b. Print every picture with a for loop](16b-visit-the-list.md)
+- [16c. Find the first picture that needs attention](16c-find-the-first-problem.md)
+- [16d. Keep the picture number with its width](16d-keep-a-picture-record.md)
+- [16e. Print a short review sheet](16e-print-a-review-sheet.md)
+- [16f. Look up the second picture in five languages](16f-compare-array-access.md)
+
+[Check a short review sheet](../../simple-steps/review-picture-list.md).
+
+### Read the captions under the pictures
+
+- [17. Store a caption in a character array](17-end-of-a-string.md)
+- [17a. Measure the text and the room left over](17a-length-and-capacity.md)
+- [17b. Read a caption that contains a space](17b-read-a-caption.md)
+- [17c. Pass a file name with spaces to a program](17c-pass-a-file-name.md)
+- [17d. Open a caption file for reading](17d-open-a-caption-file.md)
+- [17e. Keep one caption per picture](17e-review-captions.md)
+- [17f. Count the space in Bay 2](17f-compare-text-length.md)
+
+[Compare two endings to a caption file](../../simple-steps/check-caption-list.md).
+
 Use [Count classroom supplies in C](classroom-stock/index.md) to practise input, decisions, loops and memory with one example.
 
 From here, continue with the [full C course](../../lessons/learning-c/index.md) and use the [C23 keyword course](../../courses/c23-keyword-reference/index.html) alongside it. Return to [Your learning sequence](../learning-sequence.md) when you want to choose a project.

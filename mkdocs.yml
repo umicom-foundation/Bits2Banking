@@ -205,6 +205,40 @@ nav:
               - "Keep records in an array": start/computer-to-c/classroom-stock/04-keep-records-in-an-array.md
               - "Allocate space for readings": start/computer-to-c/classroom-stock/05-allocate-space-for-readings.md
           - "Follow C into machine code": start/computer-to-c/14-c-to-machine-code.md
+          - "Find your code after preprocessing": start/computer-to-c/14a-open-the-preprocessed-file.md
+          - "Find main in the Assembly listing": start/computer-to-c/14b-find-main-in-assembly.md
+          - "Read an instruction inside an object file": start/computer-to-c/14c-read-an-object.md
+          - "Link the object and run the picture report": start/computer-to-c/14d-link-and-launch.md
+          - "Return an answer to the caller": start/computer-to-c/14e-return-a-decision.md
+          - "Share a function between two C files": start/computer-to-c/14f-share-a-declaration.md
+          - "Find the missing function at link time": start/computer-to-c/14g-find-the-missing-object.md
+          - "Find out which rule reached the executable": start/computer-to-c/14h-rebuild-the-right-file.md
+          - "Test the edges of the frame": start/computer-to-c/14i-check-the-edges.md
+          - "Follow an integer through a function call": start/computer-to-c/14j-follow-an-argument.md
+          - "Call the Assembly function from C": start/computer-to-c/14k-link-an-assembly-function.md
+          - "Compare two optimisation settings": start/computer-to-c/14l-compare-optimisation.md
+          - "Does a picture fit the frame?": start/computer-to-c/14m-compare-width-checks.md
+          - "Read the first character you type": start/computer-to-c/15-read-one-character.md
+          - "Turn a digit into a number": start/computer-to-c/15a-recognise-a-digit.md
+          - "Read until the end of a line": start/computer-to-c/15b-read-a-line.md
+          - "Build 901 one digit at a time": start/computer-to-c/15c-build-a-width.md
+          - "Start the next attempt on a fresh line": start/computer-to-c/15d-reject-the-whole-line.md
+          - "Check several picture widths in one run": start/computer-to-c/15e-print-the-layout.md
+          - "Keep the zero in 901": start/computer-to-c/15f-compare-place-value.md
+          - "Find the second picture in a list": start/computer-to-c/16-find-a-picture.md
+          - "Count elements and bytes separately": start/computer-to-c/16a-count-the-entries.md
+          - "Print every picture with a for loop": start/computer-to-c/16b-visit-the-list.md
+          - "Find the first picture that needs attention": start/computer-to-c/16c-find-the-first-problem.md
+          - "Keep the picture number with its width": start/computer-to-c/16d-keep-a-picture-record.md
+          - "Print a short review sheet": start/computer-to-c/16e-print-a-review-sheet.md
+          - "Look up the second picture in five languages": start/computer-to-c/16f-compare-array-access.md
+          - "Store a caption in a character array": start/computer-to-c/17-end-of-a-string.md
+          - "Measure the text and the room left over": start/computer-to-c/17a-length-and-capacity.md
+          - "Read a caption that contains a space": start/computer-to-c/17b-read-a-caption.md
+          - "Pass a file name with spaces to a program": start/computer-to-c/17c-pass-a-file-name.md
+          - "Open a caption file for reading": start/computer-to-c/17d-open-a-caption-file.md
+          - "Keep one caption per picture": start/computer-to-c/17e-review-captions.md
+          - "Count the space in Bay 2": start/computer-to-c/17f-compare-text-length.md
       - "Language foundations":
           - "How programming languages work": start/language-introductions/index.md
           - "Assembly": start/language-introductions/assembly.md
@@ -422,6 +456,10 @@ nav:
           - "10. Clone your repository": simple-steps/git-clone.md
           - "11. Build and test with CMake": simple-steps/build-project.md
           - "12. Plan a robot’s route": simple-steps/maze.md
+          - "Rebuild the picture report from a saved file": simple-steps/picture-frame-build.md
+          - "Repeat a picture layout check from a file": simple-steps/check-picture-input.md
+          - "Check the picture review sheet": simple-steps/review-picture-list.md
+          - "Check the last caption in a file": simple-steps/check-caption-list.md
           - "Step-by-step course guides": simple-steps/course-guides/index.md
           - "Study Bits2Banking on any device": start/study-on-any-device.md
           - "Practise a small example":
@@ -6178,6 +6216,7 @@ nav:
       - "Ask for student help": community/student-help/index.md
       - "Umicom contributor wiki":
           - "Start here": wiki/index.md
+          - "Which files make the picture program?": wiki/picture-frame-files.md
           - "Compiler and toolchain": wiki/toolchain.md
           - "Framework SDK": wiki/framework-sdk.md
           - "Read an SDK header identity error": wiki/sdk-header-identity.md

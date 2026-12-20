@@ -5,7 +5,7 @@
   "title": "From computers to C",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 11,
+  "revision": 14,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/index.md",
       "kind": "guide",
-      "sha256": "be9a87c587259159a17b0dd51346d75bbf0af8915a941150769984ba606b8809"
+      "sha256": "6acb0465fc596f48a91cb02404950d364d668b19fd4c762ec7b990ca1d2868a8"
     },
     {
       "id": "resource-0706d2453508a6131ab59aba",
@@ -273,7 +273,279 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/14-c-to-machine-code.md",
       "kind": "lesson",
-      "sha256": "8845b1968d08d4da2d8e036450a2407be4f2b81b2d74024ef51856ab0126d6be"
+      "sha256": "4aac72799b5d861cde0b3d7acfad5bccca0419337cbb6582611feb1073e3a5b8"
+    },
+    {
+      "id": "resource-ed64532415cefda13acfc111",
+      "title": "Find your code after preprocessing",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14a-open-the-preprocessed-file.md",
+      "kind": "lesson",
+      "sha256": "cfaa17843add1aedebbc6c5484e0ea9822d4d2f59ca7653434a8dd35cfcfef97"
+    },
+    {
+      "id": "resource-7237b498fd99309fa86b4bd2",
+      "title": "Find main in the Assembly listing",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14b-find-main-in-assembly.md",
+      "kind": "lesson",
+      "sha256": "729007dbe0e0c98bfe8023bd4d4bef428e6c556cc2abbf91dc5ed37569da33a1"
+    },
+    {
+      "id": "resource-780d9d46ca280571eb749ff1",
+      "title": "Read an instruction inside an object file",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14c-read-an-object.md",
+      "kind": "lesson",
+      "sha256": "31d18a2ec2d3fc52a86b68c17328b7f6b1188c4c8bedd0ef0911c3a7768a033e"
+    },
+    {
+      "id": "resource-59a87cb1852735d38618d9fe",
+      "title": "Link the object and run the picture report",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14d-link-and-launch.md",
+      "kind": "lesson",
+      "sha256": "679a83f8289d76e7fc0803148bf77c2d9ef60c052a4d1eeb5a6f84a028ded16f"
+    },
+    {
+      "id": "resource-0dea204e0afe232f1385a954",
+      "title": "Return an answer to the caller",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14e-return-a-decision.md",
+      "kind": "lesson",
+      "sha256": "bb6abb4e8aa66b28733a7b253108520937575275abcf316ad25eb08b58199b1d"
+    },
+    {
+      "id": "resource-30cb90114bfb07f9b79aa8f4",
+      "title": "Share a function between two C files",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14f-share-a-declaration.md",
+      "kind": "lesson",
+      "sha256": "7b9032dd5cc32ee6bb7ac1b398e6a5bda2f1839e1cfde18107a3db0cd653a9d3"
+    },
+    {
+      "id": "resource-7077bf1cc3526bd4166c773b",
+      "title": "Find the missing function at link time",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14g-find-the-missing-object.md",
+      "kind": "lesson",
+      "sha256": "60affd49e9e820ae2331038f693b8e8ad3590e9a0c4251e7e8d0e48bee80a570"
+    },
+    {
+      "id": "resource-4c9457a8c2e66257fd376e72",
+      "title": "Find out which rule reached the executable",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14h-rebuild-the-right-file.md",
+      "kind": "lesson",
+      "sha256": "5fd604691b7d23c9ad6ca831444df53d378a58e7aa27c0a573e2f3ef79bfb2c7"
+    },
+    {
+      "id": "resource-226ca8d5779e23d4b2ebee30",
+      "title": "Test the edges of the frame",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14i-check-the-edges.md",
+      "kind": "lesson",
+      "sha256": "bd71be2a726d46628d1d73459f002ec6d5d2b1022ebf28b58468e7cc91d4f6ea"
+    },
+    {
+      "id": "resource-da3076727d1b990498e828e6",
+      "title": "Follow an integer through a function call",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14j-follow-an-argument.md",
+      "kind": "lesson",
+      "sha256": "e08411017dfc527ed783f0ed5011e05ed593a78ca87cab90dd1e9ef905f4db5a"
+    },
+    {
+      "id": "resource-f7d729b1b712fcdce867612b",
+      "title": "Call the Assembly function from C",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14k-link-an-assembly-function.md",
+      "kind": "lesson",
+      "sha256": "b27b2ae71130b5c52b9e25dbc67d10209374ec17479adfea9603ae0c594b47fd"
+    },
+    {
+      "id": "resource-bed318d6a4e6df7e7a7197dc",
+      "title": "Compare two optimisation settings",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14l-compare-optimisation.md",
+      "kind": "lesson",
+      "sha256": "72b6aeed81a4764dd76145013120f169f0b6a3eff08eb57000b0f6e6f965f865"
+    },
+    {
+      "id": "resource-d3417cac9ab61f1fb93156ae",
+      "title": "Does a picture fit the frame?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/14m-compare-width-checks.md",
+      "kind": "lesson",
+      "sha256": "0e5c298d00562ce974fd2a88b21218ed3587bed0bf123b0f51e26684f546c74d"
+    },
+    {
+      "id": "resource-f5a584dbbd41d77e32b1d1a6",
+      "title": "Read the first character you type",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/15-read-one-character.md",
+      "kind": "lesson",
+      "sha256": "28314a5c2feb4df3b7ad093dbcbe77e22733815f420079f1d9640b66254e16b7"
+    },
+    {
+      "id": "resource-3db6a1f7eb087f4aaa6e569d",
+      "title": "Turn a digit into a number",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/15a-recognise-a-digit.md",
+      "kind": "lesson",
+      "sha256": "f16ba5040111652ce90ca889deb753cb930590ac79108b1a5da52ebf70fcd0f9"
+    },
+    {
+      "id": "resource-67cd4a77405cf793998c7845",
+      "title": "Read until the end of a line",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/15b-read-a-line.md",
+      "kind": "lesson",
+      "sha256": "35e7e4441b780f6ea91e7d6c5b0646e2d80e2f762e07e6e19c10f7c10ad9a5dc"
+    },
+    {
+      "id": "resource-286873d5ed8f0f0b8f07cd65",
+      "title": "Build 901 one digit at a time",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/15c-build-a-width.md",
+      "kind": "lesson",
+      "sha256": "9a250f2df5eeeb5e7c834dadbc8854ba9a6cc7429863e7313c261d3c71571154"
+    },
+    {
+      "id": "resource-37c4ce068bd3f5d1c8045cb4",
+      "title": "Start the next attempt on a fresh line",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/15d-reject-the-whole-line.md",
+      "kind": "lesson",
+      "sha256": "430c0a97b3fa0087d67a1a4880af908322de47c6138b28d441bbea410ac00264"
+    },
+    {
+      "id": "resource-a3dea6d9b2e780ea3e561ada",
+      "title": "Check several picture widths in one run",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/15e-print-the-layout.md",
+      "kind": "lesson",
+      "sha256": "0a563abe4c2c0e3213d9d376037ec639a9d48262ebff90d71b39d8638f9cde73"
+    },
+    {
+      "id": "resource-5b3b34002265664e45ac47d3",
+      "title": "Keep the zero in 901",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/15f-compare-place-value.md",
+      "kind": "lesson",
+      "sha256": "9b06305c6ab0c9a1c44542656b41a37e42697e8a086e775fe02531f4bffced05"
+    },
+    {
+      "id": "resource-fc39581ada0c6dcba5dee553",
+      "title": "Find the second picture in a list",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/16-find-a-picture.md",
+      "kind": "lesson",
+      "sha256": "b12a24ef7fe3f6864569d7c787e2e9d690b9ed0a4cfedf2864e76182e4d35377"
+    },
+    {
+      "id": "resource-86e82ab3b1eb4e61545ccafa",
+      "title": "Count elements and bytes separately",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/16a-count-the-entries.md",
+      "kind": "lesson",
+      "sha256": "dec4e0acf12155b1b4e94c563c225cfd28b2e22129118dbf3cd4837894893f89"
+    },
+    {
+      "id": "resource-10249abac21b66a28b4c2c74",
+      "title": "Print every picture with a for loop",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/16b-visit-the-list.md",
+      "kind": "lesson",
+      "sha256": "dd6193dcb9557615822696c2930438aae31ee7958a0d42b7b5ed0231769037d5"
+    },
+    {
+      "id": "resource-34c8ff668e8baa148065acda",
+      "title": "Find the first picture that needs attention",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/16c-find-the-first-problem.md",
+      "kind": "lesson",
+      "sha256": "4d92b2ea8444bb5dd3673183ba074eaded2f01e45def6c2d07b296505bcaab81"
+    },
+    {
+      "id": "resource-e0112ed7bee24bf761432acd",
+      "title": "Keep the picture number with its width",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/16d-keep-a-picture-record.md",
+      "kind": "lesson",
+      "sha256": "7109c7d539a938188ce76c108528214c6d580f3c8e87c7a26e42aa26fc552d1d"
+    },
+    {
+      "id": "resource-39140e8dcd691b6b97078bf6",
+      "title": "Print a short review sheet",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/16e-print-a-review-sheet.md",
+      "kind": "lesson",
+      "sha256": "e3abdd53986137abbd0ac9726e1cb62cac741c9b6541795099fc18a6c9a6ea3b"
+    },
+    {
+      "id": "resource-64f235be7dff442dc0c575f9",
+      "title": "Look up the second picture in five languages",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/16f-compare-array-access.md",
+      "kind": "lesson",
+      "sha256": "0c4dd2218af35b2029ea4a9579c4c067f3f8d5752b9d77cccbc38e9628681f6c"
+    },
+    {
+      "id": "resource-5cc48d032f2554ca1b0f5348",
+      "title": "Store a caption in a character array",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/17-end-of-a-string.md",
+      "kind": "lesson",
+      "sha256": "1234d754d528506dd0bf88b807d62db18f6f8c86baf17fe4819ee2a6429b1234"
+    },
+    {
+      "id": "resource-68ae1192eef9a94dd7f3ed2f",
+      "title": "Measure the text and the room left over",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/17a-length-and-capacity.md",
+      "kind": "lesson",
+      "sha256": "3a6ba312eea078c2e71ab87f7456dbfdadb3e9901acb49dcc7509c6c185385fc"
+    },
+    {
+      "id": "resource-452a567c1eb64ba653fda0df",
+      "title": "Read a caption that contains a space",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/17b-read-a-caption.md",
+      "kind": "lesson",
+      "sha256": "45979e07c5d57bec56d7b84499d6ab5726fba5e541846d51fa1fd2f4ccccc824"
+    },
+    {
+      "id": "resource-d7d7aa03e94334005ae41cbd",
+      "title": "Pass a file name with spaces to a program",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/17c-pass-a-file-name.md",
+      "kind": "lesson",
+      "sha256": "56441d1e3e38d45a3b0411c986ae1dd4744c958de0b1db66dc76294ae7426bef"
+    },
+    {
+      "id": "resource-03a3ce5dea4617c700bf2af3",
+      "title": "Open a caption file for reading",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/17d-open-a-caption-file.md",
+      "kind": "lesson",
+      "sha256": "18d8c0adaba2b1f4a565936873ea82920933c55c347b40acd1c61407a97bb010"
+    },
+    {
+      "id": "resource-56ebbe0acb4f4cca923ef839",
+      "title": "Keep one caption per picture",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/17e-review-captions.md",
+      "kind": "lesson",
+      "sha256": "c2c32f94d5cb30d6ae843c7b22c7bcc821e56d83eb22c19b84b0916126826896"
+    },
+    {
+      "id": "resource-0968a2f06993273b6c9b90d7",
+      "title": "Count the space in Bay 2",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/17f-compare-text-length.md",
+      "kind": "lesson",
+      "sha256": "a7cf93300ed16d24e4e44418049c914a052c8622ade9e7109db05ce4894a3e6e"
     },
     {
       "id": "resource-03ef7157c2a217f607421b6c",
@@ -657,7 +929,7 @@
       "topic": "computer-to-c",
       "path": "content/videos/scripts/meet-umicom/56-change-the-width.md",
       "kind": "guide",
-      "sha256": "bde99a1df88c3ac699718cd4549e61fc2d32d918f0458dc7051da925b4fd6167"
+      "sha256": "a8ceb4af34b7548710f09ac1acfebdcb43fd79b0ab64fb5bf14d706b7f09cf3b"
     },
     {
       "id": "resource-a241d08e7e4bcbc29351b50f",
@@ -674,6 +946,974 @@
       "path": "labs/native/picture-caption/margin.c",
       "kind": "example",
       "sha256": "c48c06053f0805a0145b16718b9d65aed5d522ea3e15b1bd6caac9ada3355a6f"
+    },
+    {
+      "id": "resource-59abf4d054ca769ce0e013cf",
+      "title": "Start with the file you saved",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/margin-include.png",
+      "kind": "image",
+      "sha256": "cfa2d7e3b8aea590d536c84bcbedae29feee9f7f1cfa527933e24ed0688b5d73"
+    },
+    {
+      "id": "resource-8b3b36a63bbb44b1f08df805",
+      "title": "Find your calculation again",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/margin-preprocessed.png",
+      "kind": "image",
+      "sha256": "81d4e5541991f598bf8c0c666459f99078603fa7fef8a835f2e072f2291423cb"
+    },
+    {
+      "id": "resource-83d8480ffb50a18eabfd3f3e",
+      "title": "Stop at readable Assembly",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/margin-assembly.png",
+      "kind": "image",
+      "sha256": "3a0bd6f048e3cba20a6feb53a69f4140dabec2784bb46349bd3bd2e2b54986a3"
+    },
+    {
+      "id": "resource-0f2245e160996bd58a116240",
+      "title": "Find a call inside main",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/margin-call.png",
+      "kind": "image",
+      "sha256": "7d72822b5d97c2309fd41110e2053a7eee08e4e1a8d0ec24fcdc3cf3a95667c2"
+    },
+    {
+      "id": "resource-1124260e02759dbc9cbe8e8f",
+      "title": "Choose a reader for the file",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/margin-object.png",
+      "kind": "image",
+      "sha256": "407f8c2531e579aa9dab67cdfaeec25f4eeb1a901aaf06f3eee98183dd77b09f"
+    },
+    {
+      "id": "resource-9d3d3cfb534be2a9dff87ab0",
+      "title": "Read one row of a disassembly",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/margin-bytes.png",
+      "kind": "image",
+      "sha256": "4896c17f58ecd742aa0f4a23b9f70342b6868bcbf38ef5740e892bb363cc4a8c"
+    },
+    {
+      "id": "resource-1713b2b7a96e16870b799a0b",
+      "title": "Which file can I launch?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/margin-link.png",
+      "kind": "image",
+      "sha256": "aee92496cef5b98f4091b2fd41ac871f092839e8fd7e6ca46181aff5aea5b938"
+    },
+    {
+      "id": "resource-bafda151db6f3a42b5c3b973",
+      "title": "Building and running are separate",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/margin-launch.png",
+      "kind": "image",
+      "sha256": "c471e829169cd644d8d37e9071488a44a7b271d578a67150494c0d33fd00fd60"
+    },
+    {
+      "id": "resource-b4d864a10a669bbe4b4e7c1c",
+      "title": "Pass one width to the function",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-argument.png",
+      "kind": "image",
+      "sha256": "21f5a83c15ad5133670422403df9333a2d68a7b4a7a472cc94edc95b45c55fb5"
+    },
+    {
+      "id": "resource-ca428821a45728b3c8382b75",
+      "title": "Two answers to two questions",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-returns.png",
+      "kind": "image",
+      "sha256": "ebf2f0221dd7788b847beb5510a6f0d347e3db832bfabfa95841c109a5f11776"
+    },
+    {
+      "id": "resource-2f214a1556e05279ef5382ff",
+      "title": "Read three files together",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-files.png",
+      "kind": "image",
+      "sha256": "6c58dfceebdfaf5b693f7efefbf95ea0a5fba1960ead11a2eaa4fbab9497b175"
+    },
+    {
+      "id": "resource-79c525380db6f6ac6b6bab36",
+      "title": "Look at the end of the line",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-header.png",
+      "kind": "image",
+      "sha256": "ccd32cce5c528bad571f7d6454bfef5514f7be2eb3885e58e72073fc6edab482"
+    },
+    {
+      "id": "resource-db11d83b03d3f7cee260c604",
+      "title": "Both objects exist. One was left out.",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-undefined.png",
+      "kind": "image",
+      "sha256": "a84abfc1a73a662eb74f9f1eb9273f7108d54c4bd1cc88ec5cc49a1b5c1ceee5"
+    },
+    {
+      "id": "resource-eb9139113eb5443b784da17f",
+      "title": "Match one name across the objects",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-symbols.png",
+      "kind": "image",
+      "sha256": "719e3c9060b52705eb6b1d80f0d0e5acc8b4b32fd72e8b8eaac8d2b867b3ec2a"
+    },
+    {
+      "id": "resource-d0eb641a2d05e6f9649cbb8c",
+      "title": "Make a second version of the rule",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-revisions.png",
+      "kind": "image",
+      "sha256": "4fecefda0e8a79d6a541dc44713fa2b10a0e19f2f60bb996cae7adb3b1cac863"
+    },
+    {
+      "id": "resource-2a0c20a514caeaa740ec454c",
+      "title": "Which rule reached the program?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-relink.png",
+      "kind": "image",
+      "sha256": "98e6e69fd72ec4ea3c0099fedd50efc5c4879b16d53092a167a288312f295822"
+    },
+    {
+      "id": "resource-8ed89d95391c6006ed30f335",
+      "title": "Check either side of each edge",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-edges.png",
+      "kind": "image",
+      "sha256": "38f3fdf0a5f9f37e259ead3d94362a2c03783de7b031c8da0de9f111f006ecb8"
+    },
+    {
+      "id": "resource-60f3968e77e0ac5381de9b8a",
+      "title": "Find the first wrong answer",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-failure.png",
+      "kind": "image",
+      "sha256": "5ddfaf038b29f906f5d7ea4c48376a89395cfa10d78a268dc00e5d25eebaa4ae"
+    },
+    {
+      "id": "resource-7c6cf075916ea16f99787b01",
+      "title": "Where the argument travels",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-registers.png",
+      "kind": "image",
+      "sha256": "80b2cc747a737db130508e02f0a93ae1c5542dd142b28b92395594f6bc143849"
+    },
+    {
+      "id": "resource-f27502466acd8bdf76a041ef",
+      "title": "Follow the path for 1281",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-jump.png",
+      "kind": "image",
+      "sha256": "45bc5f11a56146bdafaac25f6c059f462ffc474e9a9096c1a489c4616d698eae"
+    },
+    {
+      "id": "resource-9435083ef66996d19d83b296",
+      "title": "Make the name visible to the linker",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-assembly.png",
+      "kind": "image",
+      "sha256": "6f8df9272aaed3e23691df6a18c3ca975563858f6c6d6543f8944d386f6518a2"
+    },
+    {
+      "id": "resource-40d63e4d2e469d8b59616030",
+      "title": "Use one implementation at a time",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-swap.png",
+      "kind": "image",
+      "sha256": "36ec7985d43630eee0b99cdce5f9e6681dc313a031c4a53a990aaf4bc084f508"
+    },
+    {
+      "id": "resource-5f0ab72a555bee5934e345c7",
+      "title": "Keep both Assembly listings",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-options.png",
+      "kind": "image",
+      "sha256": "16932d2669e035891897ad8d96632c62486f36879a81066f9ccedb6c6db6ac11"
+    },
+    {
+      "id": "resource-62453fd25a1fc2bddb20f940",
+      "title": "Why one comparison can be enough",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/frame-optimised.png",
+      "kind": "image",
+      "sha256": "3711fc3fb09b310f810289dab278055c2fd53d5407e298e95ad1bf2f9b4bb0b1"
+    },
+    {
+      "id": "resource-f30ac5ce9199e2e1485bf24c",
+      "title": "Read one character",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-first.png",
+      "kind": "image",
+      "sha256": "69b8f59807eb24a1142aaf860be613f8c16dba009f05170060e349ba1def89ac"
+    },
+    {
+      "id": "resource-0e1f650624e61191317e005e",
+      "title": "What is left on the line?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-waiting.png",
+      "kind": "image",
+      "sha256": "3141082aa5a460ad939ee26a23eebb5335e1bb4902ef6585144c9ec62a3b3199"
+    },
+    {
+      "id": "resource-15467c28a8d85f479b824725",
+      "title": "A character and its value",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-codes.png",
+      "kind": "image",
+      "sha256": "90beb1ec23d0476937ab1af3a6c6d080b65ff9bd0cd01af36c58de8b48745b59"
+    },
+    {
+      "id": "resource-817ecfcdb1f09f4218c6d1f9",
+      "title": "Check before subtracting",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-digit.png",
+      "kind": "image",
+      "sha256": "80e48cc3f41619477bc49b32bc54342ece1dd4b4b58314c57ba9908b98eb1001"
+    },
+    {
+      "id": "resource-97139952f4b5b5c3415073dc",
+      "title": "Give the loop a fresh character",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-loop.png",
+      "kind": "image",
+      "sha256": "43de5df7b8c611dce9d8ef094394d50604252f5ba99cadf8daf5833069535b7f"
+    },
+    {
+      "id": "resource-7b4f6ac79261b5779831f463",
+      "title": "Two ways to reach the end",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-stop.png",
+      "kind": "image",
+      "sha256": "5b95d047e4ec52fe182d45d5ae6db7182cf853ddd08f7d04e199c94e1b9c3998"
+    },
+    {
+      "id": "resource-4976e4efe18e908a6fb0b3e3",
+      "title": "Build the width one digit at a time",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-shift.png",
+      "kind": "image",
+      "sha256": "eaec1e911dc55300377902076a704923aa32663bace678c5f7ab9f12154881d3"
+    },
+    {
+      "id": "resource-76e0bb688dd7696a5f49316f",
+      "title": "Check the length before multiplying",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-limit.png",
+      "kind": "image",
+      "sha256": "04b75adfcf72faef35c707a7e5949ad2cb0fcace459cce5e8abaa06820aa2861"
+    },
+    {
+      "id": "resource-7c1d454941ff9c3a4c328d9f",
+      "title": "Finish the rejected line",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-tail.png",
+      "kind": "image",
+      "sha256": "afdd654a90824fcc437364b0ab1676575f70695a1db4c3bff50304f116ca4a04"
+    },
+    {
+      "id": "resource-3ba20847b046d333d0870a2b",
+      "title": "Start the second attempt cleanly",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-reset.png",
+      "kind": "image",
+      "sha256": "db6a6daa40aa59cebd57d516ff93e6647b65bf7207a67c4db97b569cce826c27"
+    },
+    {
+      "id": "resource-b0706991ff24225933a22500",
+      "title": "Lay out several pictures",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-session.png",
+      "kind": "image",
+      "sha256": "8be530d5580ed0be0795cf802be79e04e47bba4b0ad706e5861889fdb9c845b1"
+    },
+    {
+      "id": "resource-ff703dc9960b1e9e2db7ee83",
+      "title": "Keep the input and rerun the check",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/input-replay.png",
+      "kind": "image",
+      "sha256": "4230cbd268470929fb1ba231bb4f859672586f9b73adaa8f3657c90547c22b09"
+    },
+    {
+      "id": "resource-a435ca2845ec4c3e84bcb77e",
+      "title": "Office conversation 57 — Where did the extra lines come from?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/57-before-the-compiler.md",
+      "kind": "guide",
+      "sha256": "092f2260326ab0079a329c94b02f696db9936eb20c40e8f7c1e98b6539e17ffe"
+    },
+    {
+      "id": "resource-81cd8519278f78024e346608",
+      "title": "Office conversation 58 — How do I recognise my program in Assembly?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/58-find-main.md",
+      "kind": "guide",
+      "sha256": "117214413a31cb3826b4b1a095a365384517de60803f4c8d46cdd988ac43475a"
+    },
+    {
+      "id": "resource-eaa73248076721759844dd00",
+      "title": "Office conversation 59 — Why won’t the editor show me the instructions?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/59-open-an-object.md",
+      "kind": "guide",
+      "sha256": "39b9914353086753245ccccc996c4f8c3045c8fd983ae72366e35c97d875d0b4"
+    },
+    {
+      "id": "resource-bbff0aa11eb2d724233b08f1",
+      "title": "Office conversation 60 — When does it become a program I can run?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/60-last-step.md",
+      "kind": "guide",
+      "sha256": "88fdf8b5acbfc82962117afd19def1e55f0dbc022e9461d8f712c14b2ae11204"
+    },
+    {
+      "id": "resource-8c03b8cbdf1c6acea35539b3",
+      "title": "Office conversation 61 — How can one mean yes and zero mean success?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/61-two-returns.md",
+      "kind": "guide",
+      "sha256": "36ba9f76c45a467c031d21fbf153900dcfe3c27382caaf13206afd392cf00fa7"
+    },
+    {
+      "id": "resource-edd83306f43e2575adc9d0b3",
+      "title": "Office conversation 62 — Why put a function name in a header?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/62-one-declaration.md",
+      "kind": "guide",
+      "sha256": "771fd7261ed4fd436f016f497b251143a60415fba5376ccb1584c6114be4e766"
+    },
+    {
+      "id": "resource-4e973b4aa98e1cb554006121",
+      "title": "Office conversation 63 — Why did both files compile but the build failed?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/63-missing-object.md",
+      "kind": "guide",
+      "sha256": "8eaf50626cd895a00a8bd38486a1588d5d802a3124b2ce8d08f2664cc4b52712"
+    },
+    {
+      "id": "resource-26f8c4fd22ba80563bccb725",
+      "title": "Office conversation 64 — Why is it still using yesterday’s width limit?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/64-yesterdays-rule.md",
+      "kind": "guide",
+      "sha256": "7d2ac3577ba6e4b9a0ff1c7854cc491711a3aab3f3a9f2b46ad5bd15da5e4516"
+    },
+    {
+      "id": "resource-5236f467e89b4d8d09b689c7",
+      "title": "Office conversation 65 — Which picture would catch a one-pixel mistake?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/65-one-pixel-out.md",
+      "kind": "guide",
+      "sha256": "2886b13414a837b49e930abd5f2abca0e81b5e5ca8204c23c075305858ce7a81"
+    },
+    {
+      "id": "resource-29d92eb68f78384745d8e2ae",
+      "title": "Office conversation 66 — Where does the processor put the width?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/66-where-width-goes.md",
+      "kind": "guide",
+      "sha256": "cf6f39bb22aa2e5175845e011f45b6f4a0978059f67a2527f647b2f79754b344"
+    },
+    {
+      "id": "resource-bf612b9b4ba343a4b3e7f108",
+      "title": "Office conversation 67 — Can the same C program call an Assembly function?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/67-new-body.md",
+      "kind": "guide",
+      "sha256": "581b2f038d7369adaf791ea58cc5ce4f811caa51a0d5dbb875354bf49bc896f0"
+    },
+    {
+      "id": "resource-5540cbad83acf7a610380409",
+      "title": "Office conversation 68 — Has the compiler missed a check?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/68-shorter-listing.md",
+      "kind": "guide",
+      "sha256": "3eda2c37921eddd8ec1ac64e3d96fbf2992737666c99ed9835290a73cd445af4"
+    },
+    {
+      "id": "resource-5bad1af39199a7de2b082080",
+      "title": "Office conversation 69 — Can I type a new width without rebuilding?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/69-first-key.md",
+      "kind": "guide",
+      "sha256": "90e8ac31d56b84b72293ed4cb3b9c5c4fa58eb1f7fb3c4c85697f2fd067c7886"
+    },
+    {
+      "id": "resource-dc8b2e5e77d58363a61f2351",
+      "title": "Office conversation 70 — Why did I get 57 when I typed 9?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/70-digit-or-number.md",
+      "kind": "guide",
+      "sha256": "7fc402adaf17800acc48e4326a14a02a5d053e8926f66973bf9a1fceeaed2c85"
+    },
+    {
+      "id": "resource-4c6583346d1e77254125a67f",
+      "title": "Office conversation 71 — How does the program know I’ve finished typing?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/71-where-to-stop.md",
+      "kind": "guide",
+      "sha256": "97ac7e41c8e94ec1a37c3c5056d571f2c505f400b61f143906a7280a343ecb31"
+    },
+    {
+      "id": "resource-af1bae69ea6739cc119f1b55",
+      "title": "Office conversation 72 — How do three keystrokes become 901?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/72-place-value.md",
+      "kind": "guide",
+      "sha256": "820486e11ed2bea3ec1f4ebd785030a29aa1fc7b05555342cb701b9c22e7fc12"
+    },
+    {
+      "id": "resource-064cca2bfaf8aa22311f1293",
+      "title": "Office conversation 73 — Why does my next attempt start with the last digit?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/73-try-again.md",
+      "kind": "guide",
+      "sha256": "80dbdda58d5f4f6e6468e42ba90849c876a8ab88be733f9f35019161b546f347"
+    },
+    {
+      "id": "resource-349f7742c103ee5fb7c2f2da",
+      "title": "Office conversation 74 — Can we check a whole set of pictures in one go?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/74-picture-desk.md",
+      "kind": "guide",
+      "sha256": "5422c8e82faaefc86b0b09a10d12cc141eaa0ba5cab3a9cb4b524f4c307c2a28"
+    },
+    {
+      "id": "resource-04524e84a3604edadbcc2eae",
+      "title": "Rebuild the picture report from a saved file",
+      "topic": "computer-to-c",
+      "path": "content/simple-steps/picture-frame-build.md",
+      "kind": "guide",
+      "sha256": "1db85137f0e6d5cccfb126682ec94c14bfebd5d536c6e522b28510bba6eca121"
+    },
+    {
+      "id": "resource-4198fb922d4d059741d89126",
+      "title": "Repeat a picture layout check from a file",
+      "topic": "computer-to-c",
+      "path": "content/simple-steps/check-picture-input.md",
+      "kind": "guide",
+      "sha256": "d3896e0f856433998ff0f14723d0eeb8c5e35363fec963649a2779b30ed82f11"
+    },
+    {
+      "id": "resource-56dd20589d5cd59cd06f811a",
+      "title": "Which files make the picture program?",
+      "topic": "computer-to-c",
+      "path": "content/wiki/picture-frame-files.md",
+      "kind": "guide",
+      "sha256": "152586258c702572311dbcaed9da27d27ab679335888314abe07ae7171801f97"
+    },
+    {
+      "id": "resource-4ab9d53e902955d2f7444eb1",
+      "title": "decision.c — Show the difference between a function answer and a program exit status.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/decision.c",
+      "kind": "example",
+      "sha256": "de4614c0f9b2cce04422557c03e68a4700544859d4de89a91ae8889d9a56f189"
+    },
+    {
+      "id": "resource-0a67b10d9854731aa78d5911",
+      "title": "frame.h — Declare the width check shared by the report and its callers.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/frame.h",
+      "kind": "example",
+      "sha256": "158bf3cc411185701d4575ea17d4b404a3e2515f15d7c6230c73ea5867478e04"
+    },
+    {
+      "id": "resource-8772082d55ef43e8e418ab71",
+      "title": "frame.c — Decide whether an integer width fits a 1280 pixel frame.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/frame.c",
+      "kind": "example",
+      "sha256": "c1a961508417a612daf910644ca4de571444bea294e67ae8e1394ffca802f026"
+    },
+    {
+      "id": "resource-81425c6e63dd47d4a5b79e12",
+      "title": "report.c — Display both margins using a width check defined in another file.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/report.c",
+      "kind": "example",
+      "sha256": "3a40ad5f9f2d6f85ae7ba2f10416b6f79a6dedee037c1a3fdf5bfb40674c69bf"
+    },
+    {
+      "id": "resource-2220bf09cb90f28e099b048b",
+      "title": "edges.c — Diagnose incorrect results at and immediately outside the frame boundaries.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/edges.c",
+      "kind": "example",
+      "sha256": "c1a4605e4023934b605fd602b0be7c9e500a13188164d476837e54b445625671"
+    },
+    {
+      "id": "resource-566dcbecdca1e1618185d08a",
+      "title": "frame-linux-x64.S — Implement the width check using the System V AMD64 calling convention.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/frame-linux-x64.S",
+      "kind": "example",
+      "sha256": "9e7050a738beab7a803a93544bc79906e9c9e5bcfea1d842147233ece112f876"
+    },
+    {
+      "id": "resource-3d46cb0be1632b90c34aa252",
+      "title": "first.c — Echo the first input character and report a missing read.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/first.c",
+      "kind": "example",
+      "sha256": "e31b9aaa23d52c4eb5ed3698b74aa96d6b6ebe316e478ce11e63e332801f0231"
+    },
+    {
+      "id": "resource-97ae26a66dd7e54b519f7df5",
+      "title": "digit.c — Distinguish a decimal character from its numeric value.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/digit.c",
+      "kind": "example",
+      "sha256": "ee61dc3d12c4632dabaa2d00237eb7ba4dbc54a7706e00ea86f3ae5d0d746896"
+    },
+    {
+      "id": "resource-3e5135c4a4de4bc286c4856b",
+      "title": "line.c — Show which characters arrive before newline or end of input.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/line.c",
+      "kind": "example",
+      "sha256": "fc3ea936e5a5cb1fecab4f576bb0fe7b5cc400b513a49766df0d15c09608339a"
+    },
+    {
+      "id": "resource-05a79d322dbcf8775e72938f",
+      "title": "number.c — Build one decimal width with a four digit limit.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/number.c",
+      "kind": "example",
+      "sha256": "74fb00c081d4ecf2b7bd6f84d66c86b1485ef0dea993a5d419e4e3d43cd0bf09"
+    },
+    {
+      "id": "resource-30b38796f696883baef2bbdb",
+      "title": "reader.h — Describe how a caller distinguishes a width, a rejected line and the end of input.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/reader.h",
+      "kind": "example",
+      "sha256": "343dfa60e6bebea061f1662472f0f372294519b99037851320b7076f050d6c79"
+    },
+    {
+      "id": "resource-dc4c9f5fd12c597119a71b70",
+      "title": "reader.c — Consume an entire input record before a caller retries.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/reader.c",
+      "kind": "example",
+      "sha256": "f144efa66ad7230e3805e3af85e7018c197a61c6ae68b7dc98ba47f429df2f2f"
+    },
+    {
+      "id": "resource-76fc6e7b6e66725fde66a877",
+      "title": "retry.c — Demonstrate recovery from invalid input on the next line.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/retry.c",
+      "kind": "example",
+      "sha256": "2c2fb539178905046bfa916e30a0e7338aadbdfd22e39e90698f18116c96c2a0"
+    },
+    {
+      "id": "resource-4113b95f95d96e42d67fa8e9",
+      "title": "pictures.c — Print one layout decision per line and report rejected input at exit.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/pictures.c",
+      "kind": "example",
+      "sha256": "ae91a9d097cabdb720d1fbe6f10e95783f42700f9d0764a77c1e7ec4a02fbd75"
+    },
+    {
+      "id": "resource-767b035bb02405310a79bfdf",
+      "title": "Picture numbers and array positions",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-positions.png",
+      "kind": "image",
+      "sha256": "898b8ad64adbc76d8850c8c4273085db5d07c85aa294f19481286d2f8d22f759"
+    },
+    {
+      "id": "resource-df16676cc95b628d64d8d070",
+      "title": "Correct only the second entry",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-correct.png",
+      "kind": "image",
+      "sha256": "ea7235eeef87c5a06fcb110d14e2730531a3b9ab0cd72a8047631aada0cddc23"
+    },
+    {
+      "id": "resource-16051f7df4725d2c10571b64",
+      "title": "How many bytes does the list use?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-size.png",
+      "kind": "image",
+      "sha256": "4b81cb73a1da1985af830521a81433cee370f72d4bcca7486ca4f7b1ca8d7ec6"
+    },
+    {
+      "id": "resource-da7245ee6cc3eef2d200af64",
+      "title": "From storage to a count",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-divide.png",
+      "kind": "image",
+      "sha256": "aaa7046c261a59033e7b97c7bce5a23fc9f447485c9c8f6347a5163cf68a864c"
+    },
+    {
+      "id": "resource-a33a95f46ac214b19e32fe29",
+      "title": "Read the three parts of for",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-for.png",
+      "kind": "image",
+      "sha256": "90ec4115d7ff24c3e5454a9ab27b5d31b5ed7ac7311b69076de62ba7f547be01"
+    },
+    {
+      "id": "resource-2837125b00c592d9623fce3e",
+      "title": "The last check makes no read",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-trace.png",
+      "kind": "image",
+      "sha256": "09a1cc57e57da1c2010398593562e92d37345e952418e00e89f63ca311f16d15"
+    },
+    {
+      "id": "resource-904455996aadb172b164cb5c",
+      "title": "Where does the search stop?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-search.png",
+      "kind": "image",
+      "sha256": "7022e7837e9ab004d666c609e7e82d0f073fdf37157c7dfb4c3c5ebc760f65c8"
+    },
+    {
+      "id": "resource-f8f914a60d74ca6334e5b8be",
+      "title": "What if every width fits?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-none.png",
+      "kind": "image",
+      "sha256": "abde22b7259865c2fc93644ad4fd2147eb812beadfb107f0ac8dcf38305f0943"
+    },
+    {
+      "id": "resource-58c48cffd0c4dd4fa118b623",
+      "title": "Keep the original number",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-record.png",
+      "kind": "image",
+      "sha256": "2482fc70fa5111a7ab2f6c6574cd0a46caea6f1881c989d8bfef849070848894"
+    },
+    {
+      "id": "resource-1fc88256ee44b22f06188985",
+      "title": "Move the whole record",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-move.png",
+      "kind": "image",
+      "sha256": "ee5b465894836439d3a2e5b8101af962b595c35d5f2fb59e44bfe9523bbcd182"
+    },
+    {
+      "id": "resource-d283cfd0949e2192b09e83aa",
+      "title": "Print just the lines to check",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-preview.png",
+      "kind": "image",
+      "sha256": "34b8afeb48c50089ee04e2ddeb97907be964b23f18fb8fbd1d1f12ea6f826c75"
+    },
+    {
+      "id": "resource-eb0e61ce0a86747d0db77143",
+      "title": "What happens at the limit?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/list-summary.png",
+      "kind": "image",
+      "sha256": "ec2e906963d90d29d2eb3350c13d18d60d4b5349453f8c39d181ff85f51ee77e"
+    },
+    {
+      "id": "resource-cd3909a1b5ac02f97f4fe9b5",
+      "title": "Office conversation 75 — Why is picture two at position one?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/75-second-picture.md",
+      "kind": "guide",
+      "sha256": "81e9cffb3d4f54d43800b55af52e0b8a35db7c6b175c31f66ba7a0fdc7ee04dc"
+    },
+    {
+      "id": "resource-5ddcdd50f5b4ae9162d748ff",
+      "title": "Office conversation 76 — Why does a list of three pictures have a size of twelve?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/76-bytes-or-pictures.md",
+      "kind": "guide",
+      "sha256": "73f29f2c1cd215184451d084431131b52a41e25bebec044a4357aaba66a50bb5"
+    },
+    {
+      "id": "resource-6b7487dc4bd19283454d11cd",
+      "title": "Office conversation 77 — How does a loop know when to stop?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/77-last-position.md",
+      "kind": "guide",
+      "sha256": "0b5fc27cd43650bdd100970d6bf2084ecc3a1b3807b8f628ebb910c2802f3789"
+    },
+    {
+      "id": "resource-1d1c9aadd857c2a6eaa11922",
+      "title": "Office conversation 78 — Which picture needs my attention first?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/78-find-a-problem.md",
+      "kind": "guide",
+      "sha256": "31d727c5e7bb3b543921433d96423c8bdc8ce63f598bf4e886b07b5af3fc125c"
+    },
+    {
+      "id": "resource-730d44b65f37b00373274133",
+      "title": "Office conversation 79 — How do I keep the right number on a picture?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/79-keep-the-label.md",
+      "kind": "guide",
+      "sha256": "f65f096d006c49905a62bbce640f9ec5c9326117bff935731f218d5631847517"
+    },
+    {
+      "id": "resource-ac4b2d5626da2078c0962eeb",
+      "title": "Office conversation 80 — Can I print just the pictures we need to change?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/80-print-a-review.md",
+      "kind": "guide",
+      "sha256": "754fd9494154f5ff44255d3dfacd4a7fd2e4117037349f061af349d53a35b4db"
+    },
+    {
+      "id": "resource-49626d0291bbcb4875bba6d1",
+      "title": "Check the picture review sheet",
+      "topic": "computer-to-c",
+      "path": "content/simple-steps/review-picture-list.md",
+      "kind": "guide",
+      "sha256": "20f99b85affec9e5ea4e78b8c2e65af23865ab2b94b037a93761361e203aec7e"
+    },
+    {
+      "id": "resource-e200eb476edb942988fd6b92",
+      "title": "position.c — Correct the second width while leaving the first and third entries untouched.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/position.c",
+      "kind": "example",
+      "sha256": "75514723d8b76369c320f75a7eeb37e8591b63f1f26baf25ed72bae617deba87"
+    },
+    {
+      "id": "resource-92a283fd8390ce0c64363a9b",
+      "title": "count.c — Derive the element count from the storage occupied by the local width array.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/count.c",
+      "kind": "example",
+      "sha256": "f33d5521c3c72b0013fee57a40d58b94fd4c03bdbe104139e1faf45e9e9b3e8d"
+    },
+    {
+      "id": "resource-3777a0516310085f2711ebfb",
+      "title": "visit.c — Print each saved width with a picture number starting at one.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/visit.c",
+      "kind": "example",
+      "sha256": "09c13217d69cdd89567c68fd4dce36d103d14bbdacd360d334848ebebe47815c"
+    },
+    {
+      "id": "resource-2f9cd5c53d26149075f65f68",
+      "title": "find.c — Report the first unsuitable width without indexing past the end.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/find.c",
+      "kind": "example",
+      "sha256": "56801463452e9aa954939b900819ff06d4db018b3e8753b97ec6001dc0ae39cb"
+    },
+    {
+      "id": "resource-b7cfda276f96e88745785c57",
+      "title": "record.c — Keep a picture number paired with its width when the display order changes.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/record.c",
+      "kind": "example",
+      "sha256": "81409e3cb7c31810c125212f99d150aa026878aaf8b4209f8b8ba81e88f724a2"
+    },
+    {
+      "id": "resource-e94d51b848c9fc79c9daa436",
+      "title": "review.c — Collect up to five entries and print the original row numbers of rejected pictures.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/review.c",
+      "kind": "example",
+      "sha256": "a60bdfb6b5c21e4cd455aa3b51ddf07749c59880e36dbe8b72fda0fd490a1f90"
+    },
+    {
+      "id": "resource-6c4825cc18991f866064d429",
+      "title": "Store the words under a picture",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-end.png",
+      "kind": "image",
+      "sha256": "e3d1abae7cb4d47c9856eb7f47b04a4fd897830f3e5e9f77654e8490d34e52ff"
+    },
+    {
+      "id": "resource-c6719008c97afa4e4a8c1140",
+      "title": "Stop earlier in the same array",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-zero.png",
+      "kind": "image",
+      "sha256": "f1a77aa2ad12b55ad2f26513e349d82408ed17087d82ed4ba650f9e0c8b4a960"
+    },
+    {
+      "id": "resource-971698829d6546f0bec4d36d",
+      "title": "Measure two different things",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-room.png",
+      "kind": "image",
+      "sha256": "928819bff94387484693cb9d2cf7c221ae665f0e3dcabcfd79aabf227bc83d08"
+    },
+    {
+      "id": "resource-4866df374704ae43ec2af49f",
+      "title": "Reserve the last place",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-spare.png",
+      "kind": "image",
+      "sha256": "d271152a0688b9518b8663ad4ec09c0648860112500931839e6ae540c5efc903"
+    },
+    {
+      "id": "resource-8ad73560fb5182a32e7062ab",
+      "title": "Where did the line break come from?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-newline.png",
+      "kind": "image",
+      "sha256": "d673d57d59f13818c796f19daff8853727ba369ed81c3e964dc3783b9f32e55d"
+    },
+    {
+      "id": "resource-eb2164b1f4710f09c4536efb",
+      "title": "Keep the space between the words",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-trim.png",
+      "kind": "image",
+      "sha256": "c935cb20e5080868da8fc2bb7f19540e6be382034dbd9dbf77b5684977f964ce"
+    },
+    {
+      "id": "resource-1a0d06028ee637778bd3ac1d",
+      "title": "What reached the program?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-arguments.png",
+      "kind": "image",
+      "sha256": "5200e55ca765a50d83e947a623d1402a859b76f232c1a5133add25d1516fb9d9"
+    },
+    {
+      "id": "resource-1e5f461adbe866993d154435",
+      "title": "Keep one name together",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-quote.png",
+      "kind": "image",
+      "sha256": "64ca8ce4ccb04e10485f1fc1cb278d3bb17d77fadb5de2aa1b2e662febe83eb4"
+    },
+    {
+      "id": "resource-6f606551e28f36b89220a75b",
+      "title": "First ask whether the open worked",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-open.png",
+      "kind": "image",
+      "sha256": "5320b93b3a76f070886873179f536cd317e03d96e125cdb41a96765e76daf2fb"
+    },
+    {
+      "id": "resource-96326e254e131cfbc60d719e",
+      "title": "Three runs with three different files",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-empty.png",
+      "kind": "image",
+      "sha256": "4136b13a088ea7bbe90b7732c00d26c8d18d63d95501a79dc1a26663f375a04a"
+    },
+    {
+      "id": "resource-f55c20f31eed7a4c710e5458",
+      "title": "One long line is still one picture",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-split.png",
+      "kind": "image",
+      "sha256": "4bf59bc3ad1be6f1b7fe79c5fc37a98b60ea05e5a59db42699b8d653b3597cd2"
+    },
+    {
+      "id": "resource-7116fb5ea1ff8a1dbff91f18",
+      "title": "Read the report beside the file",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/label-report.png",
+      "kind": "image",
+      "sha256": "d79c226831546bbbd66c7c11c4a1b24d898ee6fec4d62e397043f01d28804db1"
+    },
+    {
+      "id": "resource-a9f4d344dfca7e84b776be4f",
+      "title": "Office conversation 81 — How does C know where a caption ends?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/81-last-character.md",
+      "kind": "guide",
+      "sha256": "666592f2f86e8707b192b034c023d0cb90c4c815baab89a2570f65c31d9b6253"
+    },
+    {
+      "id": "resource-788dc23930a281c5aeb674f4",
+      "title": "Office conversation 82 — How much room is left for the caption?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/82-room-for-text.md",
+      "kind": "guide",
+      "sha256": "2994451027afa32c50284672b2b595157e90f095075fed03066ce1e320e4975f"
+    },
+    {
+      "id": "resource-36c360004f455fbaf71e9669",
+      "title": "Office conversation 83 — Why is there a gap after my caption?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/83-spaces-in-a-title.md",
+      "kind": "guide",
+      "sha256": "3b72f8be9e0f6f04673eba66310a6dc9602cf50535b2381d7bafd657700bc194"
+    },
+    {
+      "id": "resource-9be7cbff44da0a35448acacf",
+      "title": "Office conversation 84 — Why did one file name become two arguments?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/84-one-file-name.md",
+      "kind": "guide",
+      "sha256": "4a452e7e4b5f3ebea5b5ef04ae1ae30610a550f4daf09bc91493f1a853dc5c06"
+    },
+    {
+      "id": "resource-58d2d1dc7403fcfa0314c322",
+      "title": "Office conversation 85 — Did the program open an empty file or the wrong file?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/85-open-the-list.md",
+      "kind": "guide",
+      "sha256": "d869b249b0b8165d4d46b60e685fe5993f88e1e466071c9cfb5d6bae68ecb865"
+    },
+    {
+      "id": "resource-eeedec25f5351b24812d4580",
+      "title": "Office conversation 86 — Can one long caption throw off every picture number?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/86-whole-caption.md",
+      "kind": "guide",
+      "sha256": "06301a42db01d85692a722e7da96c76a9e907377b939c4ac31e363521546a0ed"
+    },
+    {
+      "id": "resource-54a37333b35b35d59e94e7d7",
+      "title": "Check the last caption in a file",
+      "topic": "computer-to-c",
+      "path": "content/simple-steps/check-caption-list.md",
+      "kind": "guide",
+      "sha256": "29dff0a7a2167d719bab35ff3640e89bcf3827ad5665e0fd3f9b23f701f665f8"
+    },
+    {
+      "id": "resource-2c6935d6679bf2494da8a752",
+      "title": "label.c — Show how a zero byte changes the part of a stored label that is displayed.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/label.c",
+      "kind": "example",
+      "sha256": "50e9aca91d185b20f5d4bb62d1e160a7cb025640ba529cc310fab7a6ee620cd1"
+    },
+    {
+      "id": "resource-7816715703f54d0ecbe86a68",
+      "title": "space.c — Reserve room for a terminator when measuring unused caption space.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/space.c",
+      "kind": "example",
+      "sha256": "ce0ddd5fe1eace99f8188aef0f53de4a5bb0726a2f2f7cbb7d3f48a524c04b48"
+    },
+    {
+      "id": "resource-c8b19d1bc6e199d3be5f6155",
+      "title": "caption-line.c — Read a short keyboard caption and handle the retained newline.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/caption-line.c",
+      "kind": "example",
+      "sha256": "01b9c37a8fee2780b321b853fedfe030561f42bb2b64c4aa7f4405acdad26eca"
+    },
+    {
+      "id": "resource-16d08ba932082f465f620c71",
+      "title": "path.c — List the arguments received before asking the program to open a file.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/path.c",
+      "kind": "example",
+      "sha256": "4239c16355de6ca88e83192b027a9cc13208c6dfbe8a31f205e7eb82c4a724c2"
+    },
+    {
+      "id": "resource-9c51f19e29d748804aa687e3",
+      "title": "open-list.c — Open a local list for reading and distinguish an empty file from an error.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/open-list.c",
+      "kind": "example",
+      "sha256": "c5b763482e59c7401b2e1641a91bf8df38834dc67a19da8d1c2ddfb4ae2b485d"
+    },
+    {
+      "id": "resource-925eb255317166985129b9bb",
+      "title": "captions.c — Read complete caption records, counting each rejected line only once.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-frame/captions.c",
+      "kind": "example",
+      "sha256": "905daa5da3f0458393856a384e05b4be5de3055d18a7041bbfd97ee8017de3a6"
     }
   ]
 }

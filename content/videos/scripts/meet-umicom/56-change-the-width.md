@@ -94,3 +94,5 @@ Load [heading-margins.png](../../../assets/illustrations/office-video/heading-ma
 **Sammy.** Remember the comparison we made in Assembly? We've asked the same question in C. Next, let's see what the compiler does with the instructions we've just written.
 
 [Work through the example](../../../start/computer-to-c/13f-name-the-margin.md) · [Previous episode](55-old-heading.md) · [Follow C into machine code](../../../start/computer-to-c/14-c-to-machine-code.md) · [Opening series](index.md)
+
+[Next episode · Where did the extra lines come from?](57-before-the-compiler.md)

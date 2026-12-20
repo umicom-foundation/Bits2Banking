@@ -130,6 +130,51 @@ Use the first image to ask the question. Load the second into the same screen sl
 | [55. I saved my changes. Why is the old heading still there?](55-old-heading.md) | [0:29 · Ask the disk copy](../../../assets/illustrations/office-video/heading-check.png) | [1:20 · Keep both versions](../../../assets/illustrations/office-video/heading-pair.png) |
 | [56. Can I change the width in just one place?](56-change-the-width.md) | [0:29 · Read the declaration](../../../assets/illustrations/office-video/heading-variables.png) | [1:20 · Leave the spare column on the right](../../../assets/illustrations/office-video/heading-margins.png) |
 
+## From the compiler to keyboard input
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [57. Where did the extra lines come from?](57-before-the-compiler.md) | [0:31 · Check the original](../../../assets/illustrations/office-video/margin-include.png) | [1:18 · Look near the bottom](../../../assets/illustrations/office-video/margin-preprocessed.png) |
+| [58. How do I recognise my program in Assembly?](58-find-main.md) | [0:30 · Stop one step later](../../../assets/illustrations/office-video/margin-assembly.png) | [1:20 · Find the call](../../../assets/illustrations/office-video/margin-call.png) |
+| [59. Why won’t the editor show me the instructions?](59-open-an-object.md) | [0:30 · Two different readers](../../../assets/illustrations/office-video/margin-object.png) | [1:20 · Read across one row](../../../assets/illustrations/office-video/margin-bytes.png) |
+| [60. When does it become a program I can run?](60-last-step.md) | [0:30 · Look for the new file](../../../assets/illustrations/office-video/margin-link.png) | [1:19 · Read the two results](../../../assets/illustrations/office-video/margin-launch.png) |
+| [61. How can one mean yes and zero mean success?](61-two-returns.md) | [0:31 · Ask about the picture](../../../assets/illustrations/office-video/frame-argument.png) | [1:18 · Ask about the program](../../../assets/illustrations/office-video/frame-returns.png) |
+| [62. Why put a function name in a header?](62-one-declaration.md) | [0:31 · Who needs what?](../../../assets/illustrations/office-video/frame-files.png) | [1:20 · Read the punctuation](../../../assets/illustrations/office-video/frame-header.png) |
+| [63. Why did both files compile but the build failed?](63-missing-object.md) | [0:32 · Read the last command](../../../assets/illustrations/office-video/frame-undefined.png) | [1:20 · Find both sides of the call](../../../assets/illustrations/office-video/frame-symbols.png) |
+| [64. Why is it still using yesterday’s width limit?](64-yesterdays-rule.md) | [0:30 · Check the two copies](../../../assets/illustrations/office-video/frame-revisions.png) | [1:18 · Compare link inputs](../../../assets/illustrations/office-video/frame-relink.png) |
+| [65. Which picture would catch a one-pixel mistake?](65-one-pixel-out.md) | [0:31 · Pick the four neighbours](../../../assets/illustrations/office-video/frame-edges.png) | [1:19 · Let the checker speak](../../../assets/illustrations/office-video/frame-failure.png) |
+| [66. Where does the processor put the width?](66-where-width-goes.md) | [0:31 · Agree where to look](../../../assets/illustrations/office-video/frame-registers.png) | [1:20 · Take the jump](../../../assets/illustrations/office-video/frame-jump.png) |
+| [67. Can the same C program call an Assembly function?](67-new-body.md) | [0:31 · Spell the name once](../../../assets/illustrations/office-video/frame-assembly.png) | [1:19 · Link two programs](../../../assets/illustrations/office-video/frame-swap.png) |
+| [68. Has the compiler missed a check?](68-shorter-listing.md) | [0:31 · Compare settings](../../../assets/illustrations/office-video/frame-options.png) | [1:19 · Move the whole range](../../../assets/illustrations/office-video/frame-optimised.png) |
+| [69. Can I type a new width without rebuilding?](69-first-key.md) | [0:30 · What did the program print?](../../../assets/illustrations/office-video/input-first.png) | [1:19 · One call at a time](../../../assets/illustrations/office-video/input-waiting.png) |
+| [70. Why did I get 57 when I typed 9?](70-digit-or-number.md) | [0:31 · Find the starting point](../../../assets/illustrations/office-video/input-codes.png) | [1:21 · What if the key is a letter?](../../../assets/illustrations/office-video/input-digit.png) |
+| [71. How does the program know I’ve finished typing?](71-where-to-stop.md) | [0:29 · Two places to read](../../../assets/illustrations/office-video/input-loop.png) | [1:20 · Two different endings](../../../assets/illustrations/office-video/input-stop.png) |
+| [72. How do three keystrokes become 901?](72-place-value.md) | [0:30 · Make room for each digit](../../../assets/illustrations/office-video/input-shift.png) | [1:21 · Watch the fifth key](../../../assets/illustrations/office-video/input-limit.png) |
+| [73. Why does my next attempt start with the last digit?](73-try-again.md) | [0:32 · What is waiting to be read?](../../../assets/illustrations/office-video/input-tail.png) | [1:22 · Wait for a real reply](../../../assets/illustrations/office-video/input-reset.png) |
+| [74. Can we check a whole set of pictures in one go?](74-picture-desk.md) | [0:30 · Match the rows](../../../assets/illustrations/office-video/input-session.png) | [1:22 · Run the same list again](../../../assets/illustrations/office-video/input-replay.png) |
+
+## Picture list and review sheet
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [75. Why is picture two at position one?](75-second-picture.md) | [0:30 · Start where your finger is](../../../assets/illustrations/office-video/list-positions.png) | [1:19 · Check both neighbours](../../../assets/illustrations/office-video/list-correct.png) |
+| [76. Why does a list of three pictures have a size of twelve?](76-bytes-or-pictures.md) | [0:29 · Count the storage](../../../assets/illustrations/office-video/list-size.png) | [1:20 · Ask a second question](../../../assets/illustrations/office-video/list-divide.png) |
+| [77. How does a loop know when to stop?](77-last-position.md) | [0:31 · Read the loop in order](../../../assets/illustrations/office-video/list-for.png) | [1:21 · An extra question](../../../assets/illustrations/office-video/list-trace.png) |
+| [78. Which picture needs my attention first?](78-find-a-problem.md) | [0:31 · Stop on the first problem](../../../assets/illustrations/office-video/list-search.png) | [1:20 · A list with no problem](../../../assets/illustrations/office-video/list-none.png) |
+| [79. How do I keep the right number on a picture?](79-keep-the-label.md) | [0:30 · Two members of one record](../../../assets/illustrations/office-video/list-record.png) | [1:19 · A place to put the first one](../../../assets/illustrations/office-video/list-move.png) |
+| [80. Can I print just the pictures we need to change?](80-print-a-review.md) | [0:31 · Keep the original line numbers](../../../assets/illustrations/office-video/list-preview.png) | [1:22 · Check the capacity](../../../assets/illustrations/office-video/list-summary.png) |
+
+## Reading picture captions
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [81. How does C know where a caption ends?](81-last-character.md) | [0:31 · Where should the reader stop?](../../../assets/illustrations/office-video/label-end.png) | [1:19 · Shorten the label](../../../assets/illustrations/office-video/label-zero.png) |
+| [82. How much room is left for the caption?](82-room-for-text.md) | [0:31 · Two questions about one array](../../../assets/illustrations/office-video/label-room.png) | [1:20 · Reserve the ending](../../../assets/illustrations/office-video/label-spare.png) |
+| [83. Why is there a gap after my caption?](83-spaces-in-a-title.md) | [0:30 · Look at the character after two](../../../assets/illustrations/office-video/label-newline.png) | [1:21 · Change one position](../../../assets/illustrations/office-video/label-trim.png) |
+| [84. Why did one file name become two arguments?](84-one-file-name.md) | [0:31 · Show each argument separately](../../../assets/illustrations/office-video/label-arguments.png) | [1:20 · Keep the words together](../../../assets/illustrations/office-video/label-quote.png) |
+| [85. Did the program open an empty file or the wrong file?](85-open-the-list.md) | [0:30 · Ask to read](../../../assets/illustrations/office-video/label-open.png) | [1:20 · Read three different outcomes](../../../assets/illustrations/office-video/label-empty.png) |
+| [86. Can one long caption throw off every picture number?](86-whole-caption.md) | [0:30 · Where is the end?](../../../assets/illustrations/office-video/label-split.png) | [1:21 · Give every line its number](../../../assets/illustrations/office-video/label-report.png) |
+
 ## Learning C screen references
 
 - [Set up the tools](../learning-c/01-check-your-c-tools.md). Use the [Windows PowerShell search screenshot](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg) before showing the compiler version in a practice terminal.

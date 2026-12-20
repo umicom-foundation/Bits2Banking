@@ -26,7 +26,16 @@ For episodes 17–34, use @image1 for the screen, @image2 for Sammy, @image3 for
 <!-- Earlier range for the previous shell exercise. Continue the same cast key in the C project.
 For episodes 17–50, use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara in every scene.
 -->
+<!-- Keep the previous range for the original picture captions. Use the same cast key for the compiler and input scenes.
 For episodes 17–56, use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara in every scene.
+-->
+<!-- Keep the previous range for the first keyboard exercises. Use the same cast key for the picture list scenes.
+For episodes 17–74, use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara in every scene.
+-->
+<!-- Keep the previous range for the earlier picture list. Use the same cast key for the caption scenes.
+For episodes 17–80, use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara in every scene.
+-->
+For episodes 17–86, use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara in every scene.
 
 <!-- Earlier wording for the first sixteen episodes is kept here now that the later scenes use one key.
 These slots apply only to the screen-shot prompts. The original cast references still apply to the dialogue scenes. Full-screen inserts can use the screen PNG by itself.
@@ -955,6 +964,426 @@ Zoom to @image1. @image2 indicates each part of the highlighted line from left t
 [Load heading-margins.png](../../../assets/illustrations/office-video/heading-margins.png) as @image1.
 
 Load the table into @image1. @image3 covers the answer columns. @image5 predicts the margins, then @image2 reveals the row for 901.
+
+## Episode 57 · [Where did the extra lines come from?](57-before-the-compiler.md)
+
+**0:31–1:18 · Office display**
+
+[Load margin-include.png](../../../assets/illustrations/office-video/margin-include.png) as @image1.
+
+Put @image1 on the monitor. @image2 points to the first line while @image4 follows the two numbers.
+
+**1:18–2:08 · Full-screen insert**
+
+[Load margin-preprocessed.png](../../../assets/illustrations/office-video/margin-preprocessed.png) as @image1.
+
+Replace @image1 with the terminal and text excerpt. @image3 follows the command. @image4 finds the width.
+
+## Episode 58 · [How do I recognise my program in Assembly?](58-find-main.md)
+
+**0:30–1:20 · Office display**
+
+[Load margin-assembly.png](../../../assets/illustrations/office-video/margin-assembly.png) as @image1.
+
+Show @image1 across the office display. @image2 traces the three boxes with a finger.
+
+**1:20–2:08 · Full-screen insert**
+
+[Load margin-call.png](../../../assets/illustrations/office-video/margin-call.png) as @image1.
+
+Replace @image1 with the short listing. @image5 points first to main and then to call.
+
+## Episode 59 · [Why won’t the editor show me the instructions?](59-open-an-object.md)
+
+**0:30–1:20 · Office display**
+
+[Load margin-object.png](../../../assets/illustrations/office-video/margin-object.png) as @image1.
+
+Show @image1 on the desk monitor. @image2 indicates the two file endings.
+
+**1:20–2:09 · Full-screen insert**
+
+[Load margin-bytes.png](../../../assets/illustrations/office-video/margin-bytes.png) as @image1.
+
+Change @image1 to the one-row example. @image4 covers the left column and @image3 reads from the centre.
+
+## Episode 60 · [When does it become a program I can run?](60-last-step.md)
+
+**0:30–1:19 · Office display**
+
+[Load margin-link.png](../../../assets/illustrations/office-video/margin-link.png) as @image1.
+
+Show @image1. @image3 follows the object on the left. @image2 points to the program on the right.
+
+**1:19–2:08 · Full-screen insert**
+
+[Load margin-launch.png](../../../assets/illustrations/office-video/margin-launch.png) as @image1.
+
+Replace @image1 with the two terminals. @image5 points to the two zeroes on one side. Pause on the launch command.
+
+## Episode 61 · [How can one mean yes and zero mean success?](61-two-returns.md)
+
+**0:31–1:18 · Office display**
+
+[Load frame-argument.png](../../../assets/illustrations/office-video/frame-argument.png) as @image1.
+
+Show @image1 behind the desk. @image2 slides the proof across to @image3 as he speaks.
+
+**1:18–2:06 · Full-screen insert**
+
+[Load frame-returns.png](../../../assets/illustrations/office-video/frame-returns.png) as @image1.
+
+Change @image1 to the table. @image3 follows the printed answer and then the last column.
+
+## Episode 62 · [Why put a function name in a header?](62-one-declaration.md)
+
+**0:31–1:20 · Office display**
+
+[Load frame-files.png](../../../assets/illustrations/office-video/frame-files.png) as @image1.
+
+Display @image1. @image2 shows @image4 the two C files with the header between them.
+
+**1:20–2:10 · Full-screen insert**
+
+[Load frame-header.png](../../../assets/illustrations/office-video/frame-header.png) as @image1.
+
+Change @image1 to the two extracts. @image5 points at the semicolon while @image4 follows the braces.
+
+## Episode 63 · [Why did both files compile but the build failed?](63-missing-object.md)
+
+**0:32–1:20 · Office display**
+
+[Load frame-undefined.png](../../../assets/illustrations/office-video/frame-undefined.png) as @image1.
+
+Put @image1 on the office screen. @image5 follows each output name. @image2 pauses at the third line.
+
+**1:20–2:09 · Full-screen insert**
+
+[Load frame-symbols.png](../../../assets/illustrations/office-video/frame-symbols.png) as @image1.
+
+Replace @image1 with the selected symbol rows. @image2 alternates between the two letters.
+
+## Episode 64 · [Why is it still using yesterday’s width limit?](64-yesterdays-rule.md)
+
+**0:30–1:18 · Office display**
+
+[Load frame-revisions.png](../../../assets/illustrations/office-video/frame-revisions.png) as @image1.
+
+Display @image1. @image2 follows the two limits. @image4 points to the new source name.
+
+**1:18–2:08 · Full-screen insert**
+
+[Load frame-relink.png](../../../assets/illustrations/office-video/frame-relink.png) as @image1.
+
+Replace @image1 with the table. @image3 reads across the two rows and @image2 marks the repeated caller.
+
+## Episode 65 · [Which picture would catch a one-pixel mistake?](65-one-pixel-out.md)
+
+**0:31–1:19 · Office display**
+
+[Load frame-edges.png](../../../assets/illustrations/office-video/frame-edges.png) as @image1.
+
+Show @image1. @image5 follows the inside edge of the frame. @image4 points out the adjacent rows.
+
+**1:19–2:09 · Full-screen insert**
+
+[Load frame-failure.png](../../../assets/illustrations/office-video/frame-failure.png) as @image1.
+
+Change @image1 to the mismatched row. @image2 covers the code while @image5 reads the message. Reveal the left side.
+
+## Episode 66 · [Where does the processor put the width?](66-where-width-goes.md)
+
+**0:31–1:20 · Office display**
+
+[Load frame-registers.png](../../../assets/illustrations/office-video/frame-registers.png) as @image1.
+
+Show @image1. @image2 labels the boxes EDI and EAX while @image5 writes the width.
+
+**1:20–2:11 · Full-screen insert**
+
+[Load frame-jump.png](../../../assets/illustrations/office-video/frame-jump.png) as @image1.
+
+Replace @image1 with the handwritten instructions. @image5 changes the input to 1281 and @image2 follows the jump to the label.
+
+## Episode 67 · [Can the same C program call an Assembly function?](67-new-body.md)
+
+**0:31–1:19 · Office display**
+
+[Load frame-assembly.png](../../../assets/illustrations/office-video/frame-assembly.png) as @image1.
+
+Show @image1. @image2 points to the global name. @image5 compares it with the header on the desk.
+
+**1:19–2:08 · Full-screen insert**
+
+[Load frame-swap.png](../../../assets/illustrations/office-video/frame-swap.png) as @image1.
+
+Swap @image1 to the two links. @image3 covers one panel at a time. @image2 points to the common object.
+
+## Episode 68 · [Has the compiler missed a check?](68-shorter-listing.md)
+
+**0:31–1:19 · Office display**
+
+[Load frame-options.png](../../../assets/illustrations/office-video/frame-options.png) as @image1.
+
+Load @image1 on the monitor. @image4 points to the two O options. @image2 asks @image3 to keep both files open.
+
+**1:19–2:12 · Full-screen insert**
+
+[Load frame-optimised.png](../../../assets/illustrations/office-video/frame-optimised.png) as @image1.
+
+Replace @image1 with the unsigned table. @image2 covers the top row until @image4 asks about zero.
+
+## Episode 69 · [Can I type a new width without rebuilding?](69-first-key.md)
+
+**0:30–1:19 · Office display**
+
+[Load input-first.png](../../../assets/illustrations/office-video/input-first.png) as @image1.
+
+Show @image1 on the terminal. @image4 types 901 and presses Enter. @image2 covers the line he typed.
+
+**1:19–2:09 · Full-screen insert**
+
+[Load input-waiting.png](../../../assets/illustrations/office-video/input-waiting.png) as @image1.
+
+Change @image1 to the four possible reads. @image2 follows the first row and @image4 points at Enter.
+
+## Episode 70 · [Why did I get 57 when I typed 9?](70-digit-or-number.md)
+
+**0:31–1:21 · Office display**
+
+[Load input-codes.png](../../../assets/illustrations/office-video/input-codes.png) as @image1.
+
+Display @image1. @image2 points to the first two rows. @image3 follows the distance to the last row.
+
+**1:21–2:10 · Full-screen insert**
+
+[Load input-digit.png](../../../assets/illustrations/office-video/input-digit.png) as @image1.
+
+Switch @image1 to the two entries. @image3 points out the x. @image4 follows the calculation on the left.
+
+## Episode 71 · [How does the program know I’ve finished typing?](71-where-to-stop.md)
+
+**0:29–1:20 · Office display**
+
+[Load input-loop.png](../../../assets/illustrations/office-video/input-loop.png) as @image1.
+
+Put @image1 on the screen. @image5 points to the first read. @image2 traces the highlighted line back to while.
+
+**1:20–2:09 · Full-screen insert**
+
+[Load input-stop.png](../../../assets/illustrations/office-video/input-stop.png) as @image1.
+
+Replace @image1 with the parallel output. @image5 reads the last line of each panel aloud.
+
+## Episode 72 · [How do three keystrokes become 901?](72-place-value.md)
+
+**0:30–1:21 · Office display**
+
+[Load input-shift.png](../../../assets/illustrations/office-video/input-shift.png) as @image1.
+
+Load @image1 on the monitor. @image2 points from the handwritten 90 to the middle row. @image4 follows the next calculation.
+
+**1:21–2:10 · Full-screen insert**
+
+[Load input-limit.png](../../../assets/illustrations/office-video/input-limit.png) as @image1.
+
+Swap @image1 to the two traces. @image3 points to the bottom of the right panel. @image2 pauses before the fifth digit.
+
+## Episode 73 · [Why does my next attempt start with the last digit?](73-try-again.md)
+
+**0:32–1:22 · Office display**
+
+[Load input-tail.png](../../../assets/illustrations/office-video/input-tail.png) as @image1.
+
+Display @image1. @image3 follows each character on the first line. @image2 stops at the x.
+
+**1:22–2:11 · Full-screen insert**
+
+[Load input-reset.png](../../../assets/illustrations/office-video/input-reset.png) as @image1.
+
+Replace @image1 with the corrected run. @image3 waits after the warning for three beats before typing 901. @image2 indicates the new line.
+
+## Episode 74 · [Can we check a whole set of pictures in one go?](74-picture-desk.md)
+
+**0:30–1:22 · Office display**
+
+[Load input-session.png](../../../assets/illustrations/office-video/input-session.png) as @image1.
+
+Show @image1. @image5 follows the two columns with a pencil. @image2 holds on the fourth row.
+
+**1:22–2:13 · Full-screen insert**
+
+[Load input-replay.png](../../../assets/illustrations/office-video/input-replay.png) as @image1.
+
+Replace @image1 with the file-to-report diagram. @image3 circles rows three and five on the list. @image2 points to the status.
+
+## Episode 75 · [Why is picture two at position one?](75-second-picture.md)
+
+**0:30–1:19 · Office display**
+
+[Load list-positions.png](../../../assets/illustrations/office-video/list-positions.png) as @image1.
+
+Show @image1 on the office display. @image2 moves a finger from the first picture to the second. @image5 follows the middle row.
+
+**1:19–2:09 · Full-screen insert**
+
+[Load list-correct.png](../../../assets/illustrations/office-video/list-correct.png) as @image1.
+
+Replace @image1 with the editor and output. @image3 reads the final row while @image2 indicates the square brackets.
+
+## Episode 76 · [Why does a list of three pictures have a size of twelve?](76-bytes-or-pictures.md)
+
+**0:29–1:20 · Office display**
+
+[Load list-size.png](../../../assets/illustrations/office-video/list-size.png) as @image1.
+
+Show @image1. @image2 points to the offsets in the middle column. @image4 counts across the first range.
+
+**1:20–2:09 · Full-screen insert**
+
+[Load list-divide.png](../../../assets/illustrations/office-video/list-divide.png) as @image1.
+
+Change @image1 to the division. @image4 follows the first two boxes. @image2 pauses before the count.
+
+## Episode 77 · [How does a loop know when to stop?](77-last-position.md)
+
+**0:31–1:21 · Office display**
+
+[Load list-for.png](../../../assets/illustrations/office-video/list-for.png) as @image1.
+
+Put @image1 on the centre monitor. @image2 follows the three parts with the cursor. @image5 indicates the print call.
+
+**1:21–2:10 · Full-screen insert**
+
+[Load list-trace.png](../../../assets/illustrations/office-video/list-trace.png) as @image1.
+
+Replace @image1 with the four checks. @image3 follows the numbered rows. @image5 points at the empty last entry.
+
+## Episode 78 · [Which picture needs my attention first?](78-find-a-problem.md)
+
+**0:31–1:20 · Office display**
+
+[Load list-search.png](../../../assets/illustrations/office-video/list-search.png) as @image1.
+
+Show @image1. @image2 walks the cursor down the widths. @image3 stops him on the third row.
+
+**1:20–2:12 · Full-screen insert**
+
+[Load list-none.png](../../../assets/illustrations/office-video/list-none.png) as @image1.
+
+Change @image1 to the four valid widths. @image2 points to the first question. @image3 covers the result while she follows the index.
+
+## Episode 79 · [How do I keep the right number on a picture?](79-keep-the-label.md)
+
+**0:30–1:19 · Office display**
+
+[Load list-record.png](../../../assets/illustrations/office-video/list-record.png) as @image1.
+
+Put @image1 on the monitor. @image2 points to each member and @image4 reads the second record.
+
+**1:19–2:11 · Full-screen insert**
+
+[Load list-move.png](../../../assets/illustrations/office-video/list-move.png) as @image1.
+
+Swap @image1 to the three moves. @image5 sets the first record aside. @image4 moves the other one across. @image2 marks the saved record.
+
+## Episode 80 · [Can I print just the pictures we need to change?](80-print-a-review.md)
+
+**0:31–1:22 · Office display**
+
+[Load list-preview.png](../../../assets/illustrations/office-video/list-preview.png) as @image1.
+
+Show @image1. @image5 points to the first printed row. @image4 counts the lines in the file. @image2 highlights the two original numbers.
+
+**1:22–2:13 · Full-screen insert**
+
+[Load list-summary.png](../../../assets/illustrations/office-video/list-summary.png) as @image1.
+
+Change @image1 to the capacity table. @image4 adds a sixth proof. @image3 looks for its line. @image2 indicates the last row.
+
+## Episode 81 · [How does C know where a caption ends?](81-last-character.md)
+
+**0:31–1:19 · Office display**
+
+[Load label-end.png](../../../assets/illustrations/office-video/label-end.png) as @image1.
+
+Put @image1 on the monitor. @image2 covers the last position with his hand. @image5 reads the other five aloud.
+
+**1:19–2:10 · Full-screen insert**
+
+[Load label-zero.png](../../../assets/illustrations/office-video/label-zero.png) as @image1.
+
+Swap @image1 to the two versions of the array. @image3 points to the space while @image2 traces the new ending.
+
+## Episode 82 · [How much room is left for the caption?](82-room-for-text.md)
+
+**0:31–1:20 · Office display**
+
+[Load label-room.png](../../../assets/illustrations/office-video/label-room.png) as @image1.
+
+Show @image1. @image4 points to sizeof and @image2 moves his finger down one line.
+
+**1:20–2:09 · Full-screen insert**
+
+[Load label-spare.png](../../../assets/illustrations/office-video/label-spare.png) as @image1.
+
+Replace @image1 with the table. @image2 points to the end marker and @image4 writes the longer title.
+
+## Episode 83 · [Why is there a gap after my caption?](83-spaces-in-a-title.md)
+
+**0:30–1:21 · Office display**
+
+[Load label-newline.png](../../../assets/illustrations/office-video/label-newline.png) as @image1.
+
+Display @image1. @image2 traces the characters after the digit. @image3 follows the closing bracket.
+
+**1:21–2:12 · Full-screen insert**
+
+[Load label-trim.png](../../../assets/illustrations/office-video/label-trim.png) as @image1.
+
+Replace @image1 with the line ending diagram. @image3 counts spaces and letters. @image2 indicates the last index.
+
+## Episode 84 · [Why did one file name become two arguments?](84-one-file-name.md)
+
+**0:31–1:20 · Office display**
+
+[Load label-arguments.png](../../../assets/illustrations/office-video/label-arguments.png) as @image1.
+
+Put @image1 on the office display. @image4 points to the number three. @image2 traces the words in brackets.
+
+**1:20–2:10 · Full-screen insert**
+
+[Load label-quote.png](../../../assets/illustrations/office-video/label-quote.png) as @image1.
+
+Change @image1 to the quoted examples. @image3 points to both quotation marks. @image2 waits for @image4 to read the result.
+
+## Episode 85 · [Did the program open an empty file or the wrong file?](85-open-the-list.md)
+
+**0:30–1:20 · Office display**
+
+[Load label-open.png](../../../assets/illustrations/office-video/label-open.png) as @image1.
+
+Put @image1 on the monitor. @image2 points to the mode and @image5 follows the check on the right.
+
+**1:20–2:10 · Full-screen insert**
+
+[Load label-empty.png](../../../assets/illustrations/office-video/label-empty.png) as @image1.
+
+Change @image1 to the three outcomes. @image5 points to the middle row. @image2 follows the third.
+
+## Episode 86 · [Can one long caption throw off every picture number?](86-whole-caption.md)
+
+**0:30–1:21 · Office display**
+
+[Load label-split.png](../../../assets/illustrations/office-video/label-split.png) as @image1.
+
+Show @image1. @image2 follows the second line with a finger. @image4 counts the bytes while @image5 points at the blank row.
+
+**1:21–2:12 · Full-screen insert**
+
+[Load label-report.png](../../../assets/illustrations/office-video/label-report.png) as @image1.
+
+Replace @image1 with the file and report. @image3 lines up the four photographs. @image2 indicates the last reply.
 
 <!-- Earlier local cues retained for comparison. The published labels above keep episode numbers and shot headings visible across Markdown lists.
 **1:32–2:19 · Projector**

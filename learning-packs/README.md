@@ -151,7 +151,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Shell and text-processing foundations | `learning-packs/shell-text-foundations.json` | 12 |
 | Application languages and rules | `learning-packs/application-language-foundations.json` | 16 |
 | Arrays, graphics and parallel computing | `learning-packs/numerical-graphics-foundations.json` | 14 |
-| From computers to C | `learning-packs/computer-to-c.json` | 36 |
+| From computers to C | `learning-packs/computer-to-c.json` | 70 |
 | RISC-V Assembly in a Linux terminal | `learning-packs/computer-to-c-riscv64.json` | 18 |
 | Count classroom supplies in C | `learning-packs/classroom-stock.json` | 5 |
 | Learning C foundations | `learning-packs/c-language-foundations.json` | 5 |
@@ -1064,4 +1064,16 @@ The Practice by course collection reports the number of exercises. Open its guid
 
 <!-- Retain the previous issue for comparison. The current computer course includes six lessons on editing, checking and running C.
 | From computers to C | `learning-packs/computer-to-c.json` | 30 |
+-->
+
+<!-- Retain the previous issue for comparison. The current computer course adds twenty lessons on compilation, functions and input.
+| From computers to C | `learning-packs/computer-to-c.json` | 36 |
+-->
+
+<!-- Retain the previous issue for comparison. The current computer course adds seven lessons on arrays and picture records.
+| From computers to C | `learning-packs/computer-to-c.json` | 56 |
+-->
+
+<!-- Retain the previous issue for comparison. The current computer course adds seven lessons on captions and file input.
+| From computers to C | `learning-packs/computer-to-c.json` | 63 |
 -->

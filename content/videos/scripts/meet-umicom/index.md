@@ -132,6 +132,56 @@ Islam wants to change one line in the report. [Follow the text from the editor t
 - **Episode 55** [I saved my changes. Why is the old heading still there?](55-old-heading.md) · 2:35
 - **Episode 56** [Can I change the width in just one place?](56-change-the-width.md) · 2:39
 
+## Inside a C build
+
+[Find the picture width in the file GCC prepares](../../../start/computer-to-c/14a-open-the-preprocessed-file.md), follow it into Assembly and find out how one missing equals sign changes the answer.
+
+- **Episode 57** [Where did the extra lines come from?](57-before-the-compiler.md) · 2:36
+- **Episode 58** [How do I recognise my program in Assembly?](58-find-main.md) · 2:37
+- **Episode 59** [Why won’t the editor show me the instructions?](59-open-an-object.md) · 2:37
+- **Episode 60** [When does it become a program I can run?](60-last-step.md) · 2:36
+- **Episode 61** [How can one mean yes and zero mean success?](61-two-returns.md) · 2:35
+- **Episode 62** [Why put a function name in a header?](62-one-declaration.md) · 2:39
+- **Episode 63** [Why did both files compile but the build failed?](63-missing-object.md) · 2:37
+- **Episode 64** [Why is it still using yesterday’s width limit?](64-yesterdays-rule.md) · 2:38
+- **Episode 65** [Which picture would catch a one-pixel mistake?](65-one-pixel-out.md) · 2:38
+- **Episode 66** [Where does the processor put the width?](66-where-width-goes.md) · 2:40
+- **Episode 67** [Can the same C program call an Assembly function?](67-new-body.md) · 2:37
+- **Episode 68** [Has the compiler missed a check?](68-shorter-listing.md) · 2:42
+
+## Type the widths at the keyboard
+
+[Read the first character](../../../start/computer-to-c/15-read-one-character.md). Follow the next two digits and keep each answer beside the right picture.
+
+- **Episode 69** [Can I type a new width without rebuilding?](69-first-key.md) · 2:38
+- **Episode 70** [Why did I get 57 when I typed 9?](70-digit-or-number.md) · 2:38
+- **Episode 71** [How does the program know I’ve finished typing?](71-where-to-stop.md) · 2:38
+- **Episode 72** [How do three keystrokes become 901?](72-place-value.md) · 2:38
+- **Episode 73** [Why does my next attempt start with the last digit?](73-try-again.md) · 2:40
+- **Episode 74** [Can we check a whole set of pictures in one go?](74-picture-desk.md) · 2:43
+
+## The picture review list
+
+[Correct a single entry](../../../start/computer-to-c/16-find-a-picture.md), then print the original picture numbers on a shorter report.
+
+- **Episode 75** [Why is picture two at position one?](75-second-picture.md) · 2:38
+- **Episode 76** [Why does a list of three pictures have a size of twelve?](76-bytes-or-pictures.md) · 2:39
+- **Episode 77** [How does a loop know when to stop?](77-last-position.md) · 2:38
+- **Episode 78** [Which picture needs my attention first?](78-find-a-problem.md) · 2:40
+- **Episode 79** [How do I keep the right number on a picture?](79-keep-the-label.md) · 2:41
+- **Episode 80** [Can I print just the pictures we need to change?](80-print-a-review.md) · 2:43
+
+## Captions and file names
+
+[Write the first caption](../../../start/computer-to-c/17-end-of-a-string.md). Keep spaces in a title, pass a file name to a program and check one line per picture.
+
+- **Episode 81** [How does C know where a caption ends?](81-last-character.md) · 2:38
+- **Episode 82** [How much room is left for the caption?](82-room-for-text.md) · 2:38
+- **Episode 83** [Why is there a gap after my caption?](83-spaces-in-a-title.md) · 2:41
+- **Episode 84** [Why did one file name become two arguments?](84-one-file-name.md) · 2:39
+- **Episode 85** [Did the program open an empty file or the wrong file?](85-open-the-list.md) · 2:40
+- **Episode 86** [Can one long caption throw off every picture number?](86-whole-caption.md) · 2:42
+
 <!-- The first run with fixed character references ended at 23. Keep its range for the earlier shot lists.
 Episodes 17–23 use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara throughout.
 -->
@@ -141,7 +191,16 @@ Episodes 17–34 use @image1 for the screen, @image2 for Sammy, @image3 for Isla
 <!-- Earlier range for the previous shell exercise. Continue the same cast key in the C project.
 Episodes 17–50 use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara throughout.
 -->
+<!-- Keep the previous range for the original picture captions. Use the same cast key for the compiler and input scenes.
 Episodes 17–56 use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara throughout.
+-->
+<!-- Keep the previous range for the first keyboard exercises. Use the same cast key for the picture list scenes.
+Episodes 17–74 use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara throughout.
+-->
+<!-- Keep the previous range for the earlier picture list. Use the same cast key for the caption scenes.
+Episodes 17–80 use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara throughout.
+-->
+Episodes 17–86 use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara throughout.
 
 ## Cast references
 
@@ -158,7 +217,16 @@ The cast table below applies to the dialogue scenes in episodes 1–16. Their sc
 <!-- Earlier range for the previous shell exercise. Continue the same cast key in the C project.
 The cast table below applies to the dialogue scenes in episodes 1–16. Their screen-shot cues list their own image slots. Use the five-slot key above for episodes 17–50.
 -->
+<!-- Keep the previous range for the original picture captions. Use the same cast key for the compiler and input scenes.
 The cast table below applies to the dialogue scenes in episodes 1–16. Their screen-shot cues list their own image slots. Use the five-slot key above for episodes 17–56.
+-->
+<!-- Keep the previous range for the first keyboard exercises. Use the same cast key for the picture list scenes.
+The cast table below applies to the dialogue scenes in episodes 1–16. Their screen-shot cues list their own image slots. Use the five-slot key above for episodes 17–74.
+-->
+<!-- Keep the previous range for the earlier picture list. Use the same cast key for the caption scenes.
+The cast table below applies to the dialogue scenes in episodes 1–16. Their screen-shot cues list their own image slots. Use the five-slot key above for episodes 17–80.
+-->
+The cast table below applies to the dialogue scenes in episodes 1–16. Their screen-shot cues list their own image slots. Use the five-slot key above for episodes 17–86.
 
 <!-- The original cast key accompanied the first four episodes. It now applies to the whole series.
 Use these same reference labels across all four episodes.
