@@ -31,6 +31,38 @@ reason-line=3
 
 This excerpt comes after the file checksum in the report. With `--require-export --explain`, the Umicom OS release tool returns 3 for this example. A missing explanation in an older log appears as unobserved with line zero.
 
+## Find out why there is no breakpoint frame
+
+A separate x64 startup probe sets up an interrupt descriptor table (IDT).
+The table tells the processor which code to run when it reaches a breakpoint.
+If setup fails, there will be no saved breakpoint frame.
+
+1. Find the handoff line in the saved serial log. Here is a short example.
+
+   ~~~text
+   Umicom Kernel x64 handoff ready
+   Umicom Kernel x64 early IDT refused
+   Reason: IDT vector entry
+   ~~~
+
+2. Read the lines in order. The Kernel accepted its startup information on
+   line 1. It stopped while checking the table on line 2. Line 3 points to
+   the list of handler addresses. Check the order of those addresses and
+   whether each one lies inside the Kernel code.
+3. To inspect your own saved log, open PowerShell in the folder containing
+   the OS release tool. Replace the sample path and `original-digest` with
+   your file and the 64 hexadecimal digits recorded when it was saved.
+
+   ~~~powershell
+   .\umicom-os-release-boundary.exe --review-x64-idt 'C:\captures\serial.log' 'original-digest'
+   $LASTEXITCODE
+   ~~~
+
+4. For this example, the command reports `idt=refused`, `reason-line=3`
+   and exit code **3**. An older log may lack the reason. Keep that cause
+   unknown. After a successful installation you should see `idt=ready`
+   and exit code **0**. You can then check the frame separately.
+
 ## Compare normal and recovery boot evidence
 
 The x86-64 direct-boot workflow saves a checksum list once it finishes verifying the bundle. It saves another list before and after each boot. Open `stages.txt` in the evidence artifact and find `bundle-pair`. The matching log explains whether the four observations agreed with the original list.

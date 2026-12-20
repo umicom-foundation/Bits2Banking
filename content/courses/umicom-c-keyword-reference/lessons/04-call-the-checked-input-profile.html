@@ -52,6 +52,22 @@ MIT for original learning material. Linked references retain their own terms.
 
 <p>The checked integer profile admits a bounded set of statements and expressions. Keep full C23 library calls, general functions, and floating-point examples in their own courses. Input syntax, type range, and the result range each have their own checks.</p>
 
+<h2 id="ordinary-balance">Keep the name you chose for a function</h2>
+<p>The command above expects a function called <code>umicom_run</code>. With <code>--c-entry</code>, you can give the same calculation a name that explains its job.</p>
+<ol>
+<li>Keep <code>checked-input.uc</code> for the next exercise. In the same folder, create a plain text file named <code>balance.c</code>. Enter these lines and save it.<pre><code class="language-c">int balance(int adjustment)
+{
+    return 250 + adjustment;
+}</code></pre></li>
+<li>The first line names the function <code>balance</code>. The value in brackets is the adjustment in cents. The return line adds it to the starting 250 cents. Open a terminal in the folder and run these commands.<pre><code class="language-text">umicom-c interpret balance.c --c-entry -15
+umicom-c compile-input balance.c balance.umcb --c-entry
+umicom-c exec-input balance.umcb -15
+umicom-c exec-input balance.umcb 25</code></pre></li>
+<li>The first command gives 235. The second saves the instructions in <code>balance.umcb</code>. The third uses those instructions to subtract 15 cents, giving 235 again. The last adds 25 cents to the original 250, giving 275.</li>
+<li>Change the starting amount to 300 in <code>balance.c</code> and save. Repeat the first command. Expect 285. Repeat the third command. It still gives 235 because the saved instructions still start at 250.</li>
+<li>Run <code>umicom-c compile-input balance.c revised.umcb --c-entry</code>, then <code>umicom-c exec-input revised.umcb -15</code>. Expect 285. Always choose a fresh output name so you keep the earlier calculation.</li>
+</ol>
+
 <h2 id="check-several-answers">Check several answers together</h2>
 <p>A starting balance of 250 cents is 2.50. Adding 25 cents gives 275 cents. Taking 15 cents away gives 235 cents. Each calculation starts again at 250.</p>
 <ol>
