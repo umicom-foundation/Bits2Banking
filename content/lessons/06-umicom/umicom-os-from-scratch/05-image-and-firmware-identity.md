@@ -70,6 +70,22 @@ Independent values --> Saved receipt checker <-- Receipt text
 
 Suppose two loader files have the same byte count and entry address. A different checksum still means the checker refuses the receipt. Use `--efi-loader-receipt` to compare the saved text. The output says whether the fields agree and records that no image or EFI inspection ran during this comparison.
 
+## Follow the loader into the Kernel
+
+The loader gives the Kernel a description of memory and the loaded image. This transfer is the handoff. On an x64 test machine, the Kernel can write its progress to COM1, the first serial port. A terminal can save those lines in a text file.
+
+~~~text
+Umicom Kernel x64 handoff ready
+Umicom Kernel x64 handoff export refused
+Reason: export stack
+~~~
+
+1. Read the first line. The Kernel accepted the information supplied by the loader.
+2. Read the second line. This build also tried to copy that information for a debugger. The copy stopped.
+3. Read the third line. The stack is the memory used for active function calls. The export check could not confirm its location or bounds. Keep all three lines together.
+
+The next lesson uses this same capture to separate the two results. You can follow the example without installing a virtual machine.
+
 ## Need an earlier explanation?
 
 [Review the foundation concepts](../../00-getting-started/07-applications-os-and-kernel.md), then use the [connected learning map](../../../courses/learning-paths.html#os) for the longer written chapters. For C syntax or compiler commands, use the map's first-programming route before running this lab.

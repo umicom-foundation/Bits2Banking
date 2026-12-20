@@ -12,6 +12,25 @@ Different checks answer different questions. A parser test checks accepted value
 
 The OS CI has separate user-space and independent foundation jobs. Download artifacts from failed runs too. The identity-transition test requires a private chroot and runs separately from unprivileged parser tests.
 
+## Trace the failed step in a saved startup log
+
+Use the three lines from the previous lesson. The example begins with the handoff, so the refusal is on line 2. A recording that also includes firmware messages will have different line numbers.
+
+~~~text
+entry=ready
+entry-line=1
+export=refused
+export-line=2
+reason=export stack
+reason-line=3
+~~~
+
+1. Read entry and export separately. The first check passed. The optional debugger copy failed.
+2. Use reason-line to go back to line 3 in the recording. Check the stack location in the loader and the Kernel before changing either one.
+3. Keep the original file. Changing its line endings changes its checksum, even if the words on screen look identical.
+
+This excerpt comes after the file checksum in the report. With `--require-export --explain`, the Umicom OS release tool returns 3 for this example. A missing explanation in an older log appears as unobserved with line zero.
+
 ## Compare normal and recovery boot evidence
 
 The x86-64 direct-boot workflow saves a checksum list once it finishes verifying the bundle. It saves another list before and after each boot. Open `stages.txt` in the evidence artifact and find `bundle-pair`. The matching log explains whether the four observations agreed with the original list.
