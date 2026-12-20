@@ -17,6 +17,8 @@ A **broker** is a business that provides access to financial markets. A **client
 
 The current Umicom broker inspector reads observations; it does not send, change or cancel orders. The main chart workspace uses simulation. Opening either window does not turn fictional prices into market observations.
 
+The **connection inspector** shows what the service reported. The separate **Broker trading** workspace includes an order ticket. Leave order entry disabled for this lesson. The example below uses numbers on the page.
+
 ## Follow the message path
 
 ```text
@@ -75,6 +77,46 @@ The example creates these defaults:
 Selecting IB Gateway changes the default Paper and Live ports to 4002 and 4001. Real installations can use different configured ports. A port number is therefore a setting, not evidence of an authenticated account type.
 
 The adapter uses `127.0.0.1`, the loopback address. This directs the connection to another program on the same computer.
+
+## Copy a price without placing an order
+
+A **quote** shows two prices. The **bid** is the price a buyer is offering. The **ask** is the price a seller is requesting. A **draft** is a form on your screen. It can hold a price without sending a message to a broker.
+
+Follow this example with fictional values. No account or connection is needed.
+
+1. A screen shows a bid of **7.20** and an ask of **7.21**. A draft from an earlier exercise still says **7.10**.
+2. A user selects **Copy ask to Buy draft**. Just before the program handles the click, the ask changes to **7.23**.
+3. The program compares the displayed ask with the latest one. The two differ, so it leaves **7.10** in the draft and asks the user to check the updated quote.
+4. The screen now shows **7.23**. The user chooses that ask. This time it still matches. The draft shows **7.23**. No order was sent.
+
+Here is the decision in pseudocode. Each line describes an action in ordinary language.
+
+~~~text
+Remember the ask shown beside the button
+When the user selects the button, read the current ask
+If the request changed, the ask expired or the observation changed
+    Keep the draft as it is and show a message
+Otherwise
+    Clear the old approval and copy the selected price into the draft
+~~~
+
+The same number can arrive twice. Umicom Framework also compares when that side was received. A new bid alone leaves the ask unchanged. In the source, `UmiIbkrObserveQuotePrice` checks the selection and `WorkspaceTicketCopyPrice` updates the form. Neither function submits an order.
+
+If the ask later changes to **7.25**, the form still holds **7.23**. The comparison beside **Show source** displays **7.25**. This is why the program stores two values. One belongs to the person editing the form. The other belongs to the changing feed.
+
+### Read the difference beside the draft
+
+Start each calculation from the **7.23** you copied. Subtract it from the latest ask.
+
+| Latest ask | Calculation | What the ticket shows |
+| --- | --- | --- |
+| 7.25 | 7.25 − 7.23 | +0.02 from 7.23 |
+| 7.22 | 7.22 − 7.23 | −0.01 from 7.23 |
+| 7.230 | 7.230 − 7.230 | The same price |
+
+The second line compares **7.22** with **7.23** because the draft never moved to **7.25**. In the last line the extra zero changes how the number looks. Its value stays the same.
+
+A **market depth** table also shows how many units are available at each price. Suppose a row shows 300 units and later shows 250 at the same price. The ticket reports a decrease in size. If another provider replaces the first one on that row, the ticket stops comparing them. Choose **Show source** to see who supplied the current row.
 
 ## Observe a refusal
 

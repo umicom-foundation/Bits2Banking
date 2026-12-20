@@ -65,6 +65,13 @@ MIT for original learning material. Linked references retain their own terms.
 <li>Look for <code>checked=3 matched=3 different=0 refused=0</code>. Now change only the last number in the command from <code>235</code> to <code>234</code> and run it again.</li>
 <li>The message identifies pair 3. The function still returns 235. Correct the expected answer to 235 and repeat the command. You can check the arithmetic before changing any code.</li>
 </ol>
+<h3>Check the expected amount before changing the code</h3>
+<ol>
+<li>Keep the same file. Run <code>umicom-c compare-answers checked-input.uc 25 275 0 251 -15 235</code>.</li>
+<li>The calculation for pair 2 is <code>250 + 0 = 250</code>. Adding zero leaves the amount unchanged.</li>
+<li>Look for <code>pair=2 reference=1 comparison=same-path</code>. Pair 1 and pair 2 went through the same addition. The program reached the return both times.</li>
+<li>Change <code>251</code> to <code>250</code> and run the command again. All three amounts should match.</li>
+</ol>
 <p>A different answer means the calculation finished. A refusal means it stopped before it could return a number. The <a href="#adjustment-limit">next example</a> shows where addition stops.</p>
 
 <h2 id="adjustment-limit">Find the last adjustment that fits</h2>

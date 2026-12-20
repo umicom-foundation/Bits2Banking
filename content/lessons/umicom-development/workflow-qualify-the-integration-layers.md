@@ -114,6 +114,68 @@ for cleanup. If you must guarantee those three seconds with the shorter
 22-second workflow limit, stop ordinary work by second 19. Read the stage
 outcomes and the remaining workflow time together when deciding what ran.
 
+## Follow a trade from input to acknowledgement
+
+An acknowledgement says that the receiver accepted a message. Reconciliation
+checks the values it accepted. In this exercise the receiver is a simulator
+in the same program. The input is built in. No account or connection is needed.
+
+1. Open **Umicom Studio IDE** and select **Test Explorer** in the Tests layout.
+2. Expand **Synthetic FX trade · Local simulator**. Select **pass** and choose
+   **Run case**. The expected result is five steps passed and one delivery.
+3. Expand **Report JSON**. The first step loads `FX-0042|eur|usd|125000`.
+   The four parts give a reference, two currencies and an amount in euro cents.
+   The mapper changes the currency codes to `EUR` and `USD`. It keeps the
+   amount as an integer. Here 125000 cents means EUR 1,250.00.
+4. Select **mismatch** and choose **Run case**. The simulator now replies
+   with 125001 cents. Read the last step. It says
+   `amount_minor expected 125000, received 125001`. The receipt still shows
+   one delivery and an acknowledgement. The one-cent difference explains
+   why the whole exercise failed.
+5. Switch back to **pass** to review its earlier result. Each choice keeps its
+   latest report until you close the panel. Select the JSON and copy it if
+   you need to keep it longer.
+
+### Run the same exercise in a terminal
+
+Open PowerShell in the folder that contains `umicom-studio-console.exe`.
+The first command runs the successful case. The second prints a report and
+deliberately returns exit code 1.
+
+```powershell
+.\umicom-studio-console.exe --fx-journey pass
+.\umicom-studio-console.exe --fx-journey mismatch
+```
+
+The TMS and Integration Studio consoles accept the same arguments.
+Compare `scenario`, `fixture_sha256` and the step names in `report.findings`
+before comparing results. The digest identifies the original input bytes.
+The case changes what happens to those bytes.
+
+| Select this case | What the report records |
+| --- | --- |
+| `invalid-mapping` | The mapper requests a field called `missing_units`. It stops before delivery. |
+| `cancel` | Cancellation stops the delivery step before it sends anything. |
+| `timeout` | The ticket arrived once. The simulated reply took 26 milliseconds and missed the 25 millisecond deadline. |
+| `duplicate` | The receiver refuses the repeated sequence number. The delivery count stays at one. |
+
+A step marked `not-run` had a failed prerequisite. Start with the first
+attempted step that failed. For a timeout, check the delivery count before
+assuming the request was lost. If the option is absent, check that your
+application was built with a Framework SDK providing `Umicom::fx_journey`.
+This exercise uses a simulated clock and sends no trades to a market.
+
+### Find the input behind a result
+
+In the **pass** report, find `mapping.fields`. Follow `units` to `amount_minor`.
+Its value is still `125000`. The `buy` field changes from `eur` to `EUR`
+because rule set `fx.map.v1` allows a case change.
+
+Now run **invalid-mapping**. The rule asks for `missing_units`, leaving
+`units` unused. The review lists the keys but every output value is `null`.
+Publishing just three fields would leave a ticket with no amount. A correct
+fix points the rule back to `units` and keeps the amount required.
+
 ## Review and recover
 
 A missing header or symbol requires checking the installed SDK identity. Preserve the command and output for a failed lab expectation. Controlled callbacks do not qualify real compilers, repository publication or a native GUI.

@@ -61,4 +61,32 @@ The **Application Centre** is a panel in Desk. A workspace file records which pa
 
 If the filename already exists, use a different name in both commands. Saving the panel list leaves the running desktop alone. To start a program, use **Launch selected** in Desk.
 
+## Put the Application Centre next to search
+
+Keep the same PowerShell window and the file you just saved. You can change the order of the list without starting Desk.
+
+1. Open the saved list and put the Application Centre immediately before global search. The first name after `--before` is the panel you want to move. The second name tells Desk where to put it.
+
+    ~~~powershell
+    & "C:\umicom\installed\applications\bin\umicom-desk-console.exe" --workspace --open "$PWD/desk.umiworkspace" --before application-centre global-search
+    ~~~
+
+    In the printed list, `application-centre` should be directly above `global-search`. Both panels must already be in the list.
+
+2. Compare this arrangement with the saved file. Each command opens a fresh copy, so include the move again.
+
+    ~~~powershell
+    & "C:\umicom\installed\applications\bin\umicom-desk-console.exe" --workspace --open "$PWD/desk.umiworkspace" --before application-centre global-search --compare-to "$PWD/desk.umiworkspace"
+    ~~~
+
+    A line starting with `Position` gives the saved position first, then the new position. If the two panels were already in this order, the command reports that the choices match.
+
+3. To keep both arrangements, save the new order under a second name.
+
+    ~~~powershell
+    & "C:\umicom\installed\applications\bin\umicom-desk-console.exe" --workspace --open "$PWD/desk.umiworkspace" --before application-centre global-search --save-as "$PWD/desk-search.umiworkspace"
+    ~~~
+
+    Open either file with `--workspace --open` to read its list. Use `--after` in place of `--before` to place the Application Centre below search.
+
 [Previous: Open Help and Learn in Umicom Desk](open-help-and-learn-in-desk.md)

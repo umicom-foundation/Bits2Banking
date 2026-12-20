@@ -87,6 +87,41 @@ Do not edit a generated HTML page under `site/` as the permanent source of a les
 
 **Check your understanding:** What does `doctor` check? What creates `site/index.html`? Why does serving Markdown source directly not produce the same site? What does `--build` do, and what happens if the build fails?
 
+## 6. Check the offline copy of a lesson
+
+A reader may download a course and open it without a connection. The download includes a list of the files it needs. This list is called a **manifest**. Each entry has a path and a checksum, a value calculated from the bytes of one file.
+
+For example, [the lesson on checked input](../03-native-code/umicom-c-keyword-reference/04-call-the-checked-input-profile.md) has a web page and a Markdown manuscript. Someone might update the web page and leave the previous manuscript in the download. A browser can still show the new page.
+
+1. In PowerShell, open the course repository. Check that the build tool CMake is available.
+
+    ```powershell
+    Set-Location 'C:\umicom\Umicom-Bits2Banking'
+    & 'C:\msys64\ucrt64\bin\cmake.exe' --version
+    ```
+
+    The first line of output should give a CMake version of 3.22 or later. If your copy is elsewhere, use its full path in both commands that call CMake.
+
+2. Check the files named by the course lists.
+
+    ```powershell
+    & 'C:\msys64\ucrt64\bin\cmake.exe' -P tests/content_integrity/check_learning_pack_resources.cmake
+    ```
+
+    When every entry agrees, the last message starts with `Verified` and gives the number of entries and packs checked. A mismatch names the course list and the affected path.
+
+3. To follow one entry, open `learning-packs/umicom-c-keyword-reference.json` in your editor. Find `04-call-the-checked-input-profile.md`. The `sha256` value in that entry belongs to the manuscript. Calculate the value for your copy.
+
+    ```powershell
+    Get-FileHash -Algorithm SHA256 -LiteralPath '.\content\lessons\03-native-code\umicom-c-keyword-reference\04-call-the-checked-input-profile.md' | Format-List Hash
+    ```
+
+    Compare all 64 characters. Uppercase and lowercase letters stand for the same digits here. The HTML file has its own entry and a different checksum because it contains page markup.
+
+4. If the report says `Missing resource`, restore the named file from that course edition. If it says `Changed resource`, compare the file with the intended lesson before replacing anything. A change in line endings also changes the bytes. Keep any work you still need.
+
+5. Repeat step 2 after the correction. Changing a number in the manifest just to silence an error could give readers the older lesson. When publishing an intentional revision, review the manuscript, web page and updated course list together.
+
 ### How it connects to Umicom
 
 The [native education tool](https://github.com/umicom-foundation/umicom-framework/tree/main/tools/umicom-education) is written in C23. Its local preview server is not a public hosting service. It binds to `127.0.0.1`, serves read-only files and has no TLS, user authentication or application API. The production and reusable networking services are part of Umicom Framework's wider web platform.

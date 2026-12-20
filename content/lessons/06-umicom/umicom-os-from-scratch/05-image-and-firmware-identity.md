@@ -14,6 +14,29 @@ The native command `umicom-os-image profile --file ABSOLUTE_PROFILE_PATH` prints
 
 Read `include/umicom/os_image/profile.h` and `src/os_image/profile.c` in Framework. Inspection and preparation use the same bounded grammar. A valid profile is not evidence that its sources exist or that their licences have been reviewed.
 
+### Check the profile before collecting source files
+
+A profile is a list of files. The line for a source file can stay the same even when somebody changes the code inside that file.
+
+1. Open a terminal where the image tool is on your search path. In the first command below, replace /work/umicomOS with the full path to your OS checkout.
+
+   ~~~bash
+   umicom-os-image profile --file /work/umicomOS/image/native/profile.umi
+   ~~~
+
+2. Read the file names. Save the 64 characters after profile-sha256= with your review notes. The linux-sha256 value belongs to the kernel archive.
+3. Later, repeat the command with --sha256 and the value you saved. Replace REVIEWED_DIGEST with those 64 characters.
+
+   ~~~bash
+   umicom-os-image profile --file /work/umicomOS/image/native/profile.umi --sha256 REVIEWED_DIGEST
+   ~~~
+
+4. Look for profile-identity=matched. If the program refuses the file, compare the two revisions before accepting a new list.
+
+For example, a maintainer adds plan_impact.h because plan.c includes that header. Adding its name changes the profile fingerprint. Editing a function inside plan.c leaves the list alone. Preparation reads the actual files and records a new source identifier for that second change.
+
+If you see profile-order=descending, open the reported line and the one above it. In the same directory, dns_query_guest.h must come before dns_stream_guest.inc. Move the entire record so each size and digest stays with its file. Save with LF line endings and inspect the list again.
+
 ## Exercise
 
 1. Read `include/umicom/os_image/boot_firmware.h` in Framework.

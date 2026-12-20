@@ -267,6 +267,14 @@ if(BUILD_TESTING)
     set_tests_properties(btb.education.learning_pack_resources PROPERTIES
         TIMEOUT 180 LABELS "education;content;identity;offline")
 
+    # Use a separate two-file catalogue to exercise the failure and the
+    # repair even when every course in this checkout is already consistent.
+    add_test(NAME btb.education.course_edition_recovery
+        COMMAND "${CMAKE_COMMAND}" "-DWORK=${CMAKE_CURRENT_BINARY_DIR}"
+            -P "${CMAKE_CURRENT_LIST_DIR}/check_course_edition_recovery.cmake")
+    set_tests_properties(btb.education.course_edition_recovery PROPERTIES
+        TIMEOUT 30 LABELS "education;content;identity;offline")
+
     add_test(NAME btb.education.studio_learning_collection
         COMMAND "${CMAKE_COMMAND}" "-DREPOSITORY_ROOT=${_btb_repo_root}"
             -P "${CMAKE_CURRENT_LIST_DIR}/check_studio_learning_collection.cmake")

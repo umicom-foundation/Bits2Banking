@@ -39,6 +39,13 @@ Use a Linux or WSL terminal with the prerequisites in the [OS development guide]
 
    Save the Buildroot commit, kernel version and archive digest printed by the selected profile. A profile describes the inputs you must use.
 
+   Save the value after `profile-sha256=` with your review notes. When you return, enter that saved fingerprint at the prompt below. The command compares the recipe with your earlier decision before collecting any files. If it stops, review the changed list before continuing. The kernel digest identifies a different file.
+
+   ~~~bash
+   read -r -p 'Reviewed profile SHA-256: ' REVIEWED_PROFILE
+   "$TOOL" profile --file "$OS/image/native/profile.umi" --sha256 "$REVIEWED_PROFILE"
+   ~~~
+
 2. Read the [pinned Buildroot preparation instructions](https://github.com/umicom-foundation/umicom-os/blob/main/docs/foundation/native-image-workflow.md). Enter your dedicated clean Buildroot checkout. Compare its commit to the profile and confirm that `git status --short` prints nothing. Prepare the x64 recipe in a new workspace only after those checks agree.
 
    ~~~bash
@@ -49,7 +56,12 @@ Use a Linux or WSL terminal with the prerequisites in the [OS development guide]
 
    ~~~bash
    RUN="$HOME/umicom-builds/os-x64-$STAMP"
+   # The earlier command checked only the current profile. Keep the same build inputs
+   # and repeat the saved identity check during capture in case the file changed.
+   # "$TOOL" prepare --os "$OS" --framework "$FW" --buildroot "$BR" \
+   # --output "$RUN" --arch x86_64 --git /usr/bin/git
    "$TOOL" prepare --os "$OS" --framework "$FW" --buildroot "$BR" \
+     --sha256 "$REVIEWED_PROFILE" \
      --output "$RUN" --arch x86_64 --git /usr/bin/git
    "$TOOL" configure --output "$RUN" --make /usr/bin/make
    "$TOOL" build --output "$RUN" --make /usr/bin/make --jobs 2

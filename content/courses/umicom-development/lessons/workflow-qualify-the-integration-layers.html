@@ -126,6 +126,31 @@ the cleanup cap is 3 seconds, and 5 seconds remain after it finishes.</p>
 for cleanup. If you must guarantee those three seconds with the shorter
 22-second workflow limit, stop ordinary work by second 19. Read the stage
 outcomes and the remaining workflow time together when deciding what ran.</p>
+<h2>Follow a trade from input to acknowledgement</h2>
+<p>An acknowledgement says the receiver accepted a message. Reconciliation checks the values it accepted. Here the receiver is a simulator in the same program. You need no account or connection.</p>
+<ol>
+<li>Open <strong>Umicom Studio IDE</strong> and choose <strong>Test Explorer</strong> in the Tests layout.</li>
+<li>Expand <strong>Synthetic FX trade · Local simulator</strong>. Select <strong>pass</strong> and choose <strong>Run case</strong>. Expect five steps passed and one delivery.</li>
+<li>Expand <strong>Report JSON</strong>. The first step loads <code>FX-0042|eur|usd|125000</code>. The four parts give a reference, two currencies and an amount in euro cents. Mapping changes the currency codes to <code>EUR</code> and <code>USD</code>. It keeps the amount as an integer. Here 125000 cents means EUR 1,250.00.</li>
+<li>Select <strong>mismatch</strong> and choose <strong>Run case</strong>. The simulator replies with 125001 cents. The final step reports <code>amount_minor expected 125000, received 125001</code>. The one-cent difference explains why the exercise fails even though the ticket was delivered and acknowledged.</li>
+<li>Switch back to <strong>pass</strong> to see the first result. Each case keeps its latest report until you close the panel. Select the JSON and copy it to keep it longer.</li>
+</ol>
+<h3>Run the same exercise in a terminal</h3>
+<p>Open PowerShell in the folder containing <code>umicom-studio-console.exe</code>. The first command runs the successful case. The second prints a report and deliberately returns exit code 1.</p>
+<pre><code class="language-powershell">.\umicom-studio-console.exe --fx-journey pass
+.\umicom-studio-console.exe --fx-journey mismatch</code></pre>
+<p>The TMS and Integration Studio consoles accept the same arguments. Compare <code>scenario</code>, <code>fixture_sha256</code> and the step names under <code>report.findings</code>. The digest identifies the original input bytes. The case changes what happens to them.</p>
+<table><thead><tr><th scope="col">Select this case</th><th scope="col">What the report records</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>invalid-mapping</code></th><td>The mapper requests a field called <code>missing_units</code>. It stops before delivery.</td></tr>
+<tr><th scope="row"><code>cancel</code></th><td>Cancellation stops the delivery step before it sends anything.</td></tr>
+<tr><th scope="row"><code>timeout</code></th><td>The ticket arrived once. The simulated reply took 26 milliseconds and missed the 25 millisecond deadline.</td></tr>
+<tr><th scope="row"><code>duplicate</code></th><td>The receiver refuses the repeated sequence number. The delivery count stays at one.</td></tr>
+</tbody></table>
+<p>A step marked <code>not-run</code> had a failed prerequisite. Start with the first attempted step that failed. For a timeout, check the delivery count before assuming the request was lost. If the option is absent, check that your application was built with a Framework SDK providing <code>Umicom::fx_journey</code>. This exercise uses a simulated clock and sends no trades to a market.</p>
+<h3>Find the input behind a result</h3>
+<p>In the <strong>pass</strong> report, find <code>mapping.fields</code>. Follow <code>units</code> to <code>amount_minor</code>. Its value is still <code>125000</code>. The <code>buy</code> field changes from <code>eur</code> to <code>EUR</code> because rule set <code>fx.map.v1</code> allows a case change.</p>
+<p>Now run <strong>invalid-mapping</strong>. The rule asks for <code>missing_units</code>, leaving <code>units</code> unused. The review lists the keys but every output value is <code>null</code>. Publishing just three fields would leave a ticket with no amount. A correct fix points the rule back to <code>units</code> and keeps the amount required.</p>
 <h2>Review and recover</h2><p>A missing header or symbol requires checking the installed SDK identity. Preserve the command and output for a failed lab expectation. Controlled callbacks do not qualify real compilers, repository publication or a native GUI.</p><p><a href="https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/native/lifecycle-execution/main.c">Read the C exercise</a> · <a href="https://github.com/umicom-foundation/umicom-framework/blob/main/include/umicom/developer/lifecycle_execution.h">Read the shared contract</a></p><p>Try the optional acceptance-testing module with a disposable database and a controlled child process. <a href="uat-compare-typed-query-results.html">Compare typed database results</a></p><nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="workflow-adapters-and-option-scope.html">Previous lesson</a> · <!-- Earlier reading link retained for review. The adjacent route follows the Framework course sequence after the UAT lessons were added.
 <a rel="next" href="deployment-models-and-real-providers.html">Next lesson</a>
 --><a rel="next" href="uat-compare-typed-query-results.html">Next lesson</a></p></nav><p><a href="../../../lessons/umicom-development/workflow-qualify-the-integration-layers.md">Markdown manuscript</a></p></article></main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>
