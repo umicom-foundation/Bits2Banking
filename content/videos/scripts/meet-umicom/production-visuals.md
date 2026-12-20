@@ -68,6 +68,68 @@ All of these visuals are 16:9 screen mock-ups. The [timed shot prompts](screen-s
 | [23. How do gates add two bits?](23-how-do-gates-add-two-bits.md) | [0:39 · Use XOR for the bit you write down](../../../assets/illustrations/office-video/xor-two-inputs.png) · [1:28 · Use AND for the carry](../../../assets/illustrations/office-video/half-adder-sum-and-carry.png) |
 -->
 
+## Follow the copy count
+
+Load each screen as @image1. The arrows and highlights in these illustrations identify the step being discussed. Use the full frame for both terminal commands.
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [24. Where did the third one come from?](24-a-third-input.md) | [0:29 · Give the carry a place](../../../assets/illustrations/office-video/three-inputs.png) | [1:16 · Count the three inputs](../../../assets/illustrations/office-video/full-adder-cases.png) |
+| [25. How can one carry start another?](25-two-carries.md) | [0:28 · Catch the first carry](../../../assets/illustrations/office-video/count-columns.png) | [1:13 · Follow both carries](../../../assets/illustrations/office-video/carry-path.png) |
+| [26. Why did the counter show two?](26-two-files-or-258.md) | [0:30 · Fill the eight places](../../../assets/illustrations/office-video/byte-limit.png) | [1:16 · Keep the high byte](../../../assets/illustrations/office-video/wide-count.png) |
+| [27. How does a counter keep its answer?](27-hold-the-count.md) | [0:29 · Hold the accepted count](../../../assets/illustrations/office-video/hold-edge.png) | [1:14 · Read the clock edges](../../../assets/illustrations/office-video/capture-count.png) |
+| [28. Where does the count start?](28-where-the-count-starts.md) | [0:27 · Count moves from the beginning](../../../assets/illustrations/office-video/record-layout.png) | [1:12 · Mark the width](../../../assets/illustrations/office-video/offset-ruler.png) |
+| [29. Why do the same bytes give two answers?](29-reading-the-pair.md) | [0:29 · Identify the units](../../../assets/illustrations/office-video/byte-weights.png) | [1:15 · Change the rule, keep the bytes](../../../assets/illustrations/office-video/swapped-weights.png) |
+| [30. How do I check the bytes myself?](30-read-four-bytes.md) | [0:30 · Supply bytes to PowerShell](../../../assets/illustrations/office-video/powershell-bytes.png) | [1:23 · Compare in Bash](../../../assets/illustrations/office-video/bash-bytes.png) |
+| [31. Which address is the processor using?](31-two-addresses.md) | [0:29 · Give each byte an address](../../../assets/illustrations/office-video/record-in-memory.png) | [1:17 · Follow the instruction separately](../../../assets/illustrations/office-video/pc-and-base.png) |
+| [32. Why did the processor read only two?](32-choose-the-load.md) | [0:30 · Read one byte](../../../assets/illustrations/office-video/byte-load.png) | [1:18 · Read the full field](../../../assets/illustrations/office-video/halfword-load.png) |
+
+## Inside a PNG
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [33. How does a file identify itself as a PNG?](33-first-bytes-of-a-picture.md) | [0:28 · Find the letters](../../../assets/illustrations/office-video/png-first-row.png) | [1:18 · Find the first chunk](../../../assets/illustrations/office-video/png-field-map.png) |
+| [34. Where does a picture keep its size?](34-picture-dimensions.md) | [0:29 · Count across one row](../../../assets/illustrations/office-video/png-width.png) | [1:16 · Count the rows](../../../assets/illustrations/office-video/png-height.png) |
+
+## Picture placement on RV64
+
+Use the first image to ask the question. Load the second into the same screen slot when the team checks the answer. The terminal stills show the expected output.
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [35. Where does the extra pixel go?](35-one-spare-pixel.md) | [0:29 · Leave room at the sides](../../../assets/illustrations/office-video/frame-centre.png) | [1:16 · Find the missing row](../../../assets/illustrations/office-video/frame-odd-row.png) |
+| [36. Where should the program start reading?](36-where-width-starts.md) | [0:28 · Count the bytes before the width](../../../assets/illustrations/office-video/frame-offsets.png) | [1:18 · Follow a different set of numbers](../../../assets/illustrations/office-video/frame-addresses.png) |
+| [37. Why does the editor say minus 124?](37-why-negative.md) | [0:29 · Give the first bit a weight](../../../assets/illustrations/office-video/frame-signed-byte.png) | [1:19 · Choose the load](../../../assets/illustrations/office-video/frame-unsigned-load.png) |
+| [38. Why shift by eight bits?](38-move-eight-places.md) | [0:29 · Leave eight places empty](../../../assets/illustrations/office-video/frame-shift.png) | [1:18 · Work out what the shift is worth](../../../assets/illustrations/office-video/frame-double.png) |
+| [39. How do two bytes become 900?](39-put-the-byte-in-place.md) | [0:28 · Follow just one column](../../../assets/illustrations/office-video/frame-join.png) | [1:20 · Put two ones in the same column](../../../assets/illustrations/office-video/frame-overlap.png) |
+| [40. Why read the two zeros?](40-four-reads.md) | [0:30 · Mark the place to return to](../../../assets/illustrations/office-video/frame-loop.png) | [1:19 · Walk the four reads](../../../assets/illustrations/office-video/frame-loop-trace.png) |
+| [41. How can we use the same code twice?](41-one-reader-twice.md) | [0:28 · Watch a0 change jobs](../../../assets/illustrations/office-video/frame-call.png) | [1:19 · Keep the first answer](../../../assets/illustrations/office-video/frame-return.png) |
+| [42. Did we get all 24 bytes?](42-short-read.md) | [0:29 · Leave the first ten alone](../../../assets/illustrations/office-video/frame-fill.png) | [1:18 · Listen for two meanings of zero](../../../assets/illustrations/office-video/frame-eof.png) |
+| [43. Does a file name tell us what’s inside?](43-check-the-label.md) | [0:29 · Read the letters after the length](../../../assets/illustrations/office-video/frame-prefix.png) | [1:19 · Find a difference by position](../../../assets/illustrations/office-video/frame-mismatch.png) |
+| [44. What if the picture is one row too tall?](44-too-tall.md) | [0:30 · Choose which check to make](../../../assets/illustrations/office-video/frame-bounds.png) | [1:19 · Keep the last row](../../../assets/illustrations/office-video/frame-fit.png) |
+| [45. How do we put 190 on the screen?](45-print-the-margin.md) | [0:29 · Count the tens](../../../assets/illustrations/office-video/frame-places.png) | [1:20 · Give each digit a character code](../../../assets/illustrations/office-video/frame-digits.png) |
+| [46. Can we check the layout before we record?](46-check-the-placement.md) | [0:29 · Start with a known answer](../../../assets/illustrations/office-video/frame-terminal.png) | [1:16 · Check the sums independently](../../../assets/illustrations/office-video/frame-result.png) |
+
+## Follow the file through the terminal
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [47. What happens if the last byte is missing?](47-one-byte-short.md) | [0:29 · Count the delivery](../../../assets/illustrations/office-video/shell-prefix-length.png) | [1:19 · Point to the last place](../../../assets/illustrations/office-video/shell-prefix-cut.png) |
+| [48. Is the difference at 18 or 19?](48-eighteen-or-nineteen.md) | [0:29 · Ask for a short comparison](../../../assets/illustrations/office-video/shell-first-change.png) | [1:18 · Line up the columns](../../../assets/illustrations/office-video/shell-two-scales.png) |
+| [49. Why is the report empty when I can see a message?](49-empty-report.md) | [0:29 · Decide what belongs in a result](../../../assets/illustrations/office-video/shell-two-streams.png) | [1:18 · Open both destinations](../../../assets/illustrations/office-video/shell-output-files.png) |
+| [50. Which command gave us zero?](50-three-statuses.md) | [0:29 · Follow the result through the pipe](../../../assets/illustrations/office-video/shell-pipeline.png) | [1:20 · Read the middle status](../../../assets/illustrations/office-video/shell-statuses.png) |
+
+## Changing a C program
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [51. Which file do I open to change the program?](51-which-file.md) | [0:30 · Follow the three tools](../../../assets/illustrations/office-video/edit-build-run.png) | [1:20 · Pick the source](../../../assets/illustrations/office-video/two-files.png) |
+| [52. Where does a C program begin?](52-where-to-begin.md) | [0:28 · Read the outline](../../../assets/illustrations/office-video/heading-source.png) | [1:20 · Predict the output](../../../assets/illustrations/office-video/heading-flow.png) |
+| [53. How do I get my message on the screen?](53-run-the-heading.md) | [0:30 · Run the Windows program](../../../assets/illustrations/office-video/heading-windows.png) | [1:21 · Read the Ubuntu prompt](../../../assets/illustrations/office-video/heading-bash.png) |
+| [54. Why is the compiler pointing at the next line?](54-line-above.md) | [0:29 · Read what came before](../../../assets/illustrations/office-video/heading-diagnostic.png) | [1:18 · Check each closing mark](../../../assets/illustrations/office-video/heading-repair.png) |
+| [55. I saved my changes. Why is the old heading still there?](55-old-heading.md) | [0:29 · Ask the disk copy](../../../assets/illustrations/office-video/heading-check.png) | [1:20 · Keep both versions](../../../assets/illustrations/office-video/heading-pair.png) |
+| [56. Can I change the width in just one place?](56-change-the-width.md) | [0:29 · Read the declaration](../../../assets/illustrations/office-video/heading-variables.png) | [1:20 · Leave the spare column on the right](../../../assets/illustrations/office-video/heading-margins.png) |
+
 ## Learning C screen references
 
 - [Set up the tools](../learning-c/01-check-your-c-tools.md). Use the [Windows PowerShell search screenshot](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg) before showing the compiler version in a practice terminal.

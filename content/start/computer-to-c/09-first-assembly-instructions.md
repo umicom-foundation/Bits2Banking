@@ -46,5 +46,16 @@ For **RISC-V Linux**, open the [RV64 terminal lessons](riscv64/index.md). For re
 For a separate architecture, use the [RISC-V study workspace](../../lessons/03-native-code/learning-riscv-assembly/set-up-your-workspace.md). Start with [two RISC-V additions](../../lessons/03-native-code/learning-riscv-assembly/add-two-journey-times.md), then return to the [RISC-V Assembly contents](../../lessons/03-native-code/learning-riscv-assembly/index.md).
 -->
 
+## Read the size of the load
+
+In the little-endian RV32I example, register `x10` points to the four bytes `43 50 02 01`. Compare the two lines below as a reading exercise.
+
+| Instruction | Starting location | What reaches the destination |
+| --- | --- | --- |
+| `lbu x5, 2(x10)` | Two bytes past the start | One byte, giving 2 |
+| `lhu x6, 2(x10)` | Two bytes past the start | Two bytes, giving 258 |
+
+Cover the first word on each line. The two addresses are identical. Uncover it and compare the B in LBU with the H in LHU. Those letters tell you which instruction reads a byte and which reads a halfword. [Trace the two results](08b-load-the-count.md) before trying a complete program.
+
 [Previous: Follow one instruction](08-follow-an-instruction.md) · [Next: Print Hello, world!](10-assembly-hello.md) · [Course contents](index.md)
 

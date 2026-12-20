@@ -133,5 +133,9 @@ The first result is `Within limit`. The second is `Over limit`. The third writes
 
 Try `08`. That input contains two digits and builds the number 8. Explain how the leading zero changes the count of digits while leaving the numeric result the same.
 
+## Try a picture file next
+
+Here you read the characters someone typed. In a picture, the width is already stored as a number. [Work out where to place a diagram](05-centre-a-picture.md) and then teach the program to read its dimensions.
+
 [Previous: Load, add and branch](03-load-add-and-branch.md) · [Next: Start learning C](../13-start-learning-c.md) · [RISC-V terminal lessons](index.md)
 

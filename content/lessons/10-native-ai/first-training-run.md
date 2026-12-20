@@ -32,7 +32,7 @@ and logs separate. Stop after a nonzero `$LASTEXITCODE` and inspect the log.
 ```powershell
 Set-Location "C:\umicom\Umicom-Applications"
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
-$LogRoot = "C:\umicom\_local\logs\first-llm-$(Get-Date -Format yyyyMMdd-HHmmss)"
+$LogRoot = "C:\umicom\_local\log\first-llm-$(Get-Date -Format yyyyMMdd-HHmmss)"
 New-Item -ItemType Directory -Force $LogRoot
 cmake -S ".\framework\learning\native-llm" -B ".\build\learning-bigram" -G Ninja -DCMAKE_BUILD_TYPE=Debug -DCMAKE_C_COMPILER="C:/msys64/ucrt64/bin/gcc.exe" -DBUILD_TESTING=ON 2>&1 | Tee-Object "$LogRoot\configure.log"
 $LASTEXITCODE
@@ -105,3 +105,8 @@ Next follow [the LLM course map](../../courses/llm-from-scratch/course-map.html)
 Proceed from numerical foundations to attention before the specialised
 distributed-learning or cryptographic-attestation studies. Those are later
 topics and are not prerequisites for understanding this first model.
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+$LogRoot = "C:\umicom\_local&#92;logs\first-llm-$(Get-Date -Format yyyyMMdd-HHmmss)"
+-->

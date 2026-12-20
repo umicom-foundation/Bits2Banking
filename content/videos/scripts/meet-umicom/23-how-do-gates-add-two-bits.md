@@ -85,6 +85,8 @@ Load [backup-half-adder-file-count.png](../../../assets/illustrations/office-vid
 
 **Continue reading** [Logic gates and a file backup](../../../start/computer-to-c/logic-gates-and-a-backup.md) · [Add two binary numbers](../../../start/computer-to-c/05-add-binary.md)
 
+**Next scene** @image4 brings two folder totals to the desk. Both are three. He has written the carry above the second column and wants to know why he now has three inputs. [Continue to episode 24](24-a-third-input.md).
+
 [Previous episode](22-what-does-not-flip.md) · [Opening series](index.md)
 
 <!-- Earlier application example retained for source comparison. This beginner lesson uses the computing example above.
@@ -233,4 +235,13 @@ Load [half-adder-sum-and-carry.png](../../../assets/illustrations/office-video/h
 **Continue reading** [Add two binary numbers](../../../start/computer-to-c/05-add-binary.md) · [Bits, bytes and digital logic](../../../lessons/01-computers/02-bits-and-logic.md)
 
 [Previous episode](22-what-does-not-flip.md) · [Opening series](index.md)
+-->
+
+<!-- Earlier local cues retained for comparison. The published labels above keep episode numbers and shot headings visible across Markdown lists.
+**Screen shot · Projector**
+**Screen shot · Full-screen insert**
+**Screen shot · Projector**
+**Screen shot · Full-screen insert**
+**Screen shot · Projector**
+**Screen shot · Full-screen insert**
 -->

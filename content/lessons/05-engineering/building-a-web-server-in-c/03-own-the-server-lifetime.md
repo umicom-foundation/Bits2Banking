@@ -28,10 +28,10 @@ The following commands configure the existing standalone Framework preset and bu
 ```text
 Set-Location "C:\umicom\Umicom-Applications\framework"
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
-New-Item -ItemType Directory -Force "C:\umicom\_local\logs\web-service"
-cmake --preset windows-ucrt64-debug -B ".\build\web-service-learning" -DUMICOM_BUILD_LEARNING_EXAMPLES=ON -DBUILD_TESTING=OFF 2>&1 | Tee-Object "C:\umicom\_local\logs\web-service\configure.log"
-cmake --build ".\build\web-service-learning" --target umicom-web-local-service-example --parallel 2 2>&1 | Tee-Object "C:\umicom\_local\logs\web-service\build.log"
-& ".\build\web-service-learning\bin\umicom-web-local-service-example.exe" --port 8080 2>&1 | Tee-Object "C:\umicom\_local\logs\web-service\run.log"
+New-Item -ItemType Directory -Force "C:\umicom\_local\log\web-service"
+cmake --preset windows-ucrt64-debug -B ".\build\web-service-learning" -DUMICOM_BUILD_LEARNING_EXAMPLES=ON -DBUILD_TESTING=OFF 2>&1 | Tee-Object "C:\umicom\_local\log\web-service\configure.log"
+cmake --build ".\build\web-service-learning" --target umicom-web-local-service-example --parallel 2 2>&1 | Tee-Object "C:\umicom\_local\log\web-service\build.log"
+& ".\build\web-service-learning\bin\umicom-web-local-service-example.exe" --port 8080 2>&1 | Tee-Object "C:\umicom\_local\log\web-service\run.log"
 ```
 
 The target is declared in `cmake/UmicomLocalWebService.cmake`, uses C23 and links `Umicom::web`. Configuration can still require dependencies from the selected Framework composition. The command does not claim that an unprepared machine has them. `BUILD_TESTING=OFF` means this exercise does not register a test suite; do not describe its manual browser checks as a CTest pass.
@@ -82,3 +82,11 @@ The server borrows the service while dispatching. Finish serving first, then rel
 
 <!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
 [Course outline · Building a Web Server in C](index.md)
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+New-Item -ItemType Directory -Force "C:\umicom\_local&#92;logs\web-service"
+cmake &#45;&#45;preset windows-ucrt64-debug -B ".\build\web-service-learning" -DUMICOM_BUILD_LEARNING_EXAMPLES=ON -DBUILD_TESTING=OFF 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\web-service\configure.log"
+cmake &#45;&#45;build ".\build\web-service-learning" &#45;&#45;target umicom-web-local-service-example &#45;&#45;parallel 2 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\web-service\build.log"
+&amp; ".\build\web-service-learning\bin\umicom-web-local-service-example.exe" &#45;&#45;port 8080 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\web-service\run.log"
+-->

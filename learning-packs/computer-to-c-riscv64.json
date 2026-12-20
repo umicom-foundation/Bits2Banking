@@ -5,7 +5,7 @@
   "title": "RISC-V Assembly in a Linux terminal",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 2,
+  "revision": 3,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "riscv64-console",
       "kind": "guide",
       "path": "content/start/computer-to-c/riscv64/index.md",
-      "sha256": "5da5ff0e17efce51801b8b9ecf7accf36cfbb3ab5429ab8b50e7d5b3dd4b3764"
+      "sha256": "0152ca7b914a002003b395484f433751bd56d3671eeefaf0ec1adea330cad714"
     },
     {
       "id": "resource-1e3bcb7141542585a6e25414",
@@ -57,7 +57,503 @@
       "topic": "riscv64-console",
       "kind": "lesson",
       "path": "content/start/computer-to-c/riscv64/04-read-a-number.md",
-      "sha256": "f83e23e65534656cab6f5f15f39b0bd4100c1dd4f18b418343a2d9c4da4b89d8"
+      "sha256": "0c1256afac6425fdbee10157a151bc1daa3d46554e3a29ca776cb45eadc92944"
+    },
+    {
+      "id": "resource-5bbe234d7a7665ebb4410196",
+      "title": "5. Centre a picture without losing a row",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/05-centre-a-picture.md",
+      "kind": "lesson",
+      "sha256": "025f21d2b3a9a08e7117e93831f3cbb2049868a4c03d896f353793d0f3206653"
+    },
+    {
+      "id": "resource-2b2ccf8139ec769303d747ee",
+      "title": "6. Find the width in memory",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/06-find-the-width.md",
+      "kind": "lesson",
+      "sha256": "5f99e237f9b070e3161429cad6d41c7654ee411e7287f419952ecea765bc6500"
+    },
+    {
+      "id": "resource-342662147f57bdf4122e8ca3",
+      "title": "7. Choose the unsigned byte load",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/07-load-an-unsigned-byte.md",
+      "kind": "lesson",
+      "sha256": "a2d2a7507de6c182da510463ebfc218b1c1159b4f1bbeeeb1bdf992260b6be77"
+    },
+    {
+      "id": "resource-085949d39906dc0412fe0b40",
+      "title": "8. Shift left by one byte",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/08-shift-one-byte.md",
+      "kind": "lesson",
+      "sha256": "2ac2334d57abbe125caadf450d1ec107118ff0223d43c1bd9bd629f4169df34c"
+    },
+    {
+      "id": "resource-d76d6e9c7871458d4a66f687",
+      "title": "9. Join the two parts with OR",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/09-join-two-bytes.md",
+      "kind": "lesson",
+      "sha256": "d7ddd0418eefde933a882a8bf9c73e4cbd0b5f514909111f3a1c86b47d2226ee"
+    },
+    {
+      "id": "resource-9f5b16d4b9dddd9c245b72c2",
+      "title": "10. Read exactly four bytes in a loop",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/10-trace-the-loop.md",
+      "kind": "lesson",
+      "sha256": "0bb46261ca1ffb15bbc2906d161738ba925e47542350b36cfcb1f539615e7261"
+    },
+    {
+      "id": "resource-b8953bdd0a6fa35a3c414ebc",
+      "title": "11. Read the width and height with one routine",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/11-call-the-reader.md",
+      "kind": "lesson",
+      "sha256": "e176ec128bbcf096d811bd892bc32a85d848159de5b654ca0f0c37e06dc0ebc0"
+    },
+    {
+      "id": "resource-8f4eeaa1bafa9364b8738c8e",
+      "title": "12. Fill a buffer before reading its fields",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/12-fill-the-buffer.md",
+      "kind": "lesson",
+      "sha256": "66b83ba30af17b82eaaf111069d7189704f947351dd5ddc66c3d9dcb8febae30"
+    },
+    {
+      "id": "resource-590f5ee632ea5114ef301362",
+      "title": "13. Check the header before using the numbers",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/13-check-the-header.md",
+      "kind": "lesson",
+      "sha256": "cc952997189de0910eb35d928b411497b4114da92c2abe386fea50a4d7aec966"
+    },
+    {
+      "id": "resource-5d47e5c46789ba838dedcff6",
+      "title": "14. Check both dimensions before subtracting",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/14-compare-before-subtracting.md",
+      "kind": "lesson",
+      "sha256": "b6df98eedbb7e32d62ccae69a9a00598e1275b1691b69783db157ee6c93ff13b"
+    },
+    {
+      "id": "resource-a648a860511a5a76086e7390",
+      "title": "15. Write the margin as four digits",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/15-write-four-digits.md",
+      "kind": "lesson",
+      "sha256": "594833e6972495b54b1a9c83f0690f93f1354d9a1fe10de841918702cf9c3c84"
+    },
+    {
+      "id": "resource-6258b801405b9518f348c36a",
+      "title": "16. Run the frame checker on both pictures",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/16-run-the-frame-check.md",
+      "kind": "lesson",
+      "sha256": "e2483b799dd387b3cf49a94366806ff0f607a2756f4d2cf43c52c9cc87eda43b"
+    },
+    {
+      "id": "resource-77476ccbe29bcff4943b92c0",
+      "title": "One picture width in five languages",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/compare-width-readers.md",
+      "kind": "lesson",
+      "sha256": "e70fcd2a21efd823f32f8604bb5067d8a70d7348b5d04736b8a210910bc22599"
+    },
+    {
+      "id": "resource-04ec8b7babbf628d6e1220a8",
+      "title": "The complete picture placement program",
+      "topic": "riscv64-console",
+      "path": "content/start/computer-to-c/riscv64/frame-checker-source.md",
+      "kind": "lesson",
+      "sha256": "d821e870a1e24004277f134895c8a289778cb1d7d33fdbd75333330fc8565a6d"
+    },
+    {
+      "id": "resource-d124b4ecdc4aba65c3b200c6",
+      "title": "read_width.s — Build a four-byte number and check it against a known image width.",
+      "topic": "riscv64-console",
+      "path": "labs/native/computer-to-c-riscv64/read_width.s",
+      "kind": "example",
+      "sha256": "7b9834273b200d36716432290a945de940e4f713ab5b76b66a373c7ee9ff584b"
+    },
+    {
+      "id": "resource-d44f8338d455d5d5220eca8e",
+      "title": "check_dimensions.s — Read a width and height from one sample using the same leaf routine.",
+      "topic": "riscv64-console",
+      "path": "labs/native/computer-to-c-riscv64/check_dimensions.s",
+      "kind": "example",
+      "sha256": "8e0d8fc268fb711c1f497ac13ccb9f7d4b77625f901ea41c7d6071c7d959cf16"
+    },
+    {
+      "id": "resource-5cb2e71ad50ff68aeb27d30b",
+      "title": "png_fields.s — Decode a big-endian field and recognise the first sixteen bytes of a PNG.",
+      "topic": "riscv64-console",
+      "path": "labs/native/computer-to-c-riscv64/png_fields.s",
+      "kind": "example",
+      "sha256": "7c93832b670795996634a5a5568c9e59b1e1128929ad0aceb19e059646236ef7"
+    },
+    {
+      "id": "resource-2c0d62556064702b5a76422b",
+      "title": "prefix_io.s — Read an exact prefix and write a complete result with Linux on RV64.",
+      "topic": "riscv64-console",
+      "path": "labs/native/computer-to-c-riscv64/prefix_io.s",
+      "kind": "example",
+      "sha256": "8e310ae7b1b46c4c33464c04634b701e3af9dc9b2f5bcc4f96c1d0a4ecf1cbf8"
+    },
+    {
+      "id": "resource-af08dab99cc9f38fafced4d2",
+      "title": "pixel_text.s — Write a bounded margin as four ASCII digits without a division instruction.",
+      "topic": "riscv64-console",
+      "path": "labs/native/computer-to-c-riscv64/pixel_text.s",
+      "kind": "example",
+      "sha256": "c9e43abb7385fc7b8fe340d26463a47134a3456a8d453062368081b030c55e2b"
+    },
+    {
+      "id": "resource-3df39d17932cdfb1c0ce28bb",
+      "title": "place_picture.s — Check a PNG prefix and report the four margins in a fixed video frame.",
+      "topic": "riscv64-console",
+      "path": "labs/native/computer-to-c-riscv64/place_picture.s",
+      "kind": "example",
+      "sha256": "10caa82fcafc2b5119b61419ba3c37b22c0ef7ff5cf8f4da16d1c0b308658c4f"
+    },
+    {
+      "id": "resource-f02f712c5455ae63416f7511",
+      "title": "Prepare the picture lab on Windows or Linux",
+      "topic": "riscv64-console",
+      "path": "content/simple-steps/prepare-the-frame-lab.md",
+      "kind": "guide",
+      "sha256": "80faa9dc266afb140786af855c38cf4f9b1a3fe428112b96daf7d9441129f099"
+    },
+    {
+      "id": "resource-274cb80bb329d195f395da97",
+      "title": "Build the picture placement program",
+      "topic": "riscv64-console",
+      "path": "content/simple-steps/build-the-frame-checker.md",
+      "kind": "guide",
+      "sha256": "dc1666f9a3a4524862b1b02cd8f0a39def91277020ce273478a2cdb2502075d3"
+    },
+    {
+      "id": "resource-988e7064c2755b536430a3fb",
+      "title": "Check the placement program one case at a time",
+      "topic": "riscv64-console",
+      "path": "content/simple-steps/check-frame-results.md",
+      "kind": "guide",
+      "sha256": "794bdf2da3d54e85fc5e4fefe70240c85cb434a51c6a871bb8216f00fd47fcb7"
+    },
+    {
+      "id": "resource-b3cb564e7f197ddf86f05fbf",
+      "title": "Picture reader messages and exit codes",
+      "topic": "riscv64-console",
+      "path": "content/wiki/picture-reader.md",
+      "kind": "guide",
+      "sha256": "e6237a7ef16d8493e77bad334c0f56d051240c1cfff05d6651cf4e8a81c50167"
+    },
+    {
+      "id": "resource-cc089584683f6348ac423b8b",
+      "title": "Centre the grid without stretching it",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-centre.png",
+      "kind": "image",
+      "sha256": "d60e3be34898f622665f87ff58e5459c8c16051dd23b1d0d2460b147a165f502"
+    },
+    {
+      "id": "resource-663a83dc474747c680f5ffe4",
+      "title": "Which row is missing?",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-odd-row.png",
+      "kind": "image",
+      "sha256": "720874b995dc5da84cbf08c059121bec62dba62e6eedefe7464660189e39a263"
+    },
+    {
+      "id": "resource-900ae2b7acfe3bb35ee2e040",
+      "title": "Count from the start of the file",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-offsets.png",
+      "kind": "image",
+      "sha256": "ffa8e6182c5e0e9883130bf1ab01893c8954ac01dc9f611e712db563eb8325dd"
+    },
+    {
+      "id": "resource-852d652ffcb7c20cdc74c892",
+      "title": "Where is the last byte of the width?",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-addresses.png",
+      "kind": "image",
+      "sha256": "f63196eb55a1ff0a7dd0a8cd56780f3b6cb4e41d4ec7e1bef35308d5341747a7"
+    },
+    {
+      "id": "resource-45d316942356a26b74359923",
+      "title": "One byte, two readings",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-signed-byte.png",
+      "kind": "image",
+      "sha256": "1c37052988b1c2242c4d90506a0fbc3a83a6670bfb87cf48e9f9aee5d4de31cc"
+    },
+    {
+      "id": "resource-a701580813c846f0eab54c43",
+      "title": "Compare two RV64 loads",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-unsigned-load.png",
+      "kind": "image",
+      "sha256": "36d2e33e282d97458b322cfcc40794726adc1a8bdadefc1307ab0ca05d16fa75"
+    },
+    {
+      "id": "resource-e3a102e44cbbb197a6a3db7e",
+      "title": "Make one byte of space",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-shift.png",
+      "kind": "image",
+      "sha256": "7bd7467bd1dd1f8e0aa3de8521c14b1bbe177d9c518ddc0655794e60f51844ef"
+    },
+    {
+      "id": "resource-43918b0e956fb3d0e9fc67ec",
+      "title": "Eight doublings, one instruction",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-double.png",
+      "kind": "image",
+      "sha256": "f3c2b53c7f47b7231415d019672c91653cc3cd21e8ff9977b7daab8e9df8a976"
+    },
+    {
+      "id": "resource-c7e44fa12e2d4097565ae6e2",
+      "title": "Put 84 in the low byte",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-join.png",
+      "kind": "image",
+      "sha256": "245a6e571e40bde7d5269b1c812867b8dbb1327e203242de627316b28b792de4"
+    },
+    {
+      "id": "resource-c99a7266a167933e48fc4d19",
+      "title": "Does OR always add the numbers?",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-overlap.png",
+      "kind": "image",
+      "sha256": "71777c8c798369a24541a2c4e20480da53443fb2005d39254d1e3a2034c9160c"
+    },
+    {
+      "id": "resource-f1ef3c9cc8b73fd21a93eecc",
+      "title": "One trip around the loop",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-loop.png",
+      "kind": "image",
+      "sha256": "b1abc497058c89423a728990fa83a061d29003dc592bb200eaa7eba24a2eb51b"
+    },
+    {
+      "id": "resource-3722318d30af01fa46841743",
+      "title": "When do we stop reading?",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-loop-trace.png",
+      "kind": "image",
+      "sha256": "f33316268f83aa394c5d3b4eb836b84fecc40477b12252871f668e2df8e5740d"
+    },
+    {
+      "id": "resource-23a1483f52ca64d77d2a26da",
+      "title": "One reader, two addresses",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-call.png",
+      "kind": "image",
+      "sha256": "f12180a1e20c929fcc459fd44c6e8717cd113be59f7bf47508d19dd04a61b623"
+    },
+    {
+      "id": "resource-8f042dd4e2226aec4b6ab501",
+      "title": "Which value survives the second call?",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-return.png",
+      "kind": "image",
+      "sha256": "8dcd8e6d8dea999b0c96bd107ff3f30f4b76e0c1ae5006cde2ace4f5c2c11760"
+    },
+    {
+      "id": "resource-08547ee68d2655cba1ded4f4",
+      "title": "Ask for 24 bytes and get only 10",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-fill.png",
+      "kind": "image",
+      "sha256": "fef112cb52a47d1cadc0177524147ad65864d7b4f3c3e6c9493f3623980a330b"
+    },
+    {
+      "id": "resource-146903ff89d000eb7ddf8e33",
+      "title": "What happens when the file ends?",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-eof.png",
+      "kind": "image",
+      "sha256": "7c674bcf51185eb937ae3df75be83d035f57e9a4f5dd3615ea85c859d3e2ee45"
+    },
+    {
+      "id": "resource-2bac0056b4be4c579097627a",
+      "title": "Look past the file name",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-prefix.png",
+      "kind": "image",
+      "sha256": "1d4d87124842f19de0c8d0317edd773e0cf702b2087aa52760bc7a6d1f19879e"
+    },
+    {
+      "id": "resource-abf2cddebe5f616c3bac3f5c",
+      "title": "Catch a difference after a zero",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-mismatch.png",
+      "kind": "image",
+      "sha256": "cdb52ff55fce75ecc162f294440f30a5dbe0bd238369b9471d2521f94e0755da"
+    },
+    {
+      "id": "resource-8119ea28e2e1e2de2fa23ebd",
+      "title": "Which pictures can we place?",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-bounds.png",
+      "kind": "image",
+      "sha256": "58bf576c8e1c40efced1e8477029cc9b056513bc64d87d5b1c5a298827fc3ad5"
+    },
+    {
+      "id": "resource-93d00e48c396cf6f82dd9e55",
+      "title": "Split the vertical gap once",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-fit.png",
+      "kind": "image",
+      "sha256": "05d58c6cf0735fd39d30efb1bfc7643ea037e72d48ffeef106ce127febef055f"
+    },
+    {
+      "id": "resource-268b0e8b547093c3949c0455",
+      "title": "How do we print a margin of 190?",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-places.png",
+      "kind": "image",
+      "sha256": "37d814d01d917f853e046350e29bdbf75e51afc02c10f34928a56264d4d39880"
+    },
+    {
+      "id": "resource-5d6030226c04eeca4806111f",
+      "title": "A number and the text you read",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-digits.png",
+      "kind": "image",
+      "sha256": "2b70fe3a5acfe3eb774e791591e3dfac31b5bf6c1b9292d994a3054a8aa87341"
+    },
+    {
+      "id": "resource-b2fdede2a04e788d89446ebe",
+      "title": "Try the image that fills the frame",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-terminal.png",
+      "kind": "image",
+      "sha256": "6d461ecb0c4046f4b7e0f131a872cf23dfe035609355154c42882215855fc0f8"
+    },
+    {
+      "id": "resource-e618a93fc2cdc4a2f0066682",
+      "title": "Check the second picture",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/frame-result.png",
+      "kind": "image",
+      "sha256": "34819e4361c6f5d1b4c45513c8ba63aeb9e05e031cab565b9c98eb198b780638"
+    },
+    {
+      "id": "resource-48f659ffa132e55b987aa9b2",
+      "title": "A four-byte copy report",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/office-video/record-layout.png",
+      "kind": "image",
+      "sha256": "0e23d3180aeaee64b005287b20e2b1099702d6d7caf5defc46bfcf32c0e95131"
+    },
+    {
+      "id": "resource-b4e5dc7a276ce2c0f3ba4ddb",
+      "title": "Read a row, then a column",
+      "topic": "riscv64-console",
+      "path": "content/assets/illustrations/learning-c/c-release-grid.png",
+      "kind": "image",
+      "sha256": "7ba54966156e29ebb5425d64aaf0211996068da36dbda558e2414bf482954274"
+    },
+    {
+      "id": "resource-55de7897f9de1d2811564293",
+      "title": "Office conversation 35 — Where does the extra pixel go?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/35-one-spare-pixel.md",
+      "kind": "guide",
+      "sha256": "fd8b391054842d1c8cf57724d797c0845e7f171368f52acb1f996dd9ca301c6a"
+    },
+    {
+      "id": "resource-8c8fa74e616a5329d3d73967",
+      "title": "Office conversation 36 — Where should the program start reading?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/36-where-width-starts.md",
+      "kind": "guide",
+      "sha256": "efd781eedc6b56366e970f6907871e7a6cf26ad7654a8638d6a89f51ea695677"
+    },
+    {
+      "id": "resource-7fd10aa651c597e25d56b0e5",
+      "title": "Office conversation 37 — Why does the editor say minus 124?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/37-why-negative.md",
+      "kind": "guide",
+      "sha256": "9fc407fe4f9934311e04d0148279e0f2daea837736081007d90d91646b52b5cd"
+    },
+    {
+      "id": "resource-5cf67f5ea6f899fe9709017e",
+      "title": "Office conversation 38 — Why shift by eight bits?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/38-move-eight-places.md",
+      "kind": "guide",
+      "sha256": "d1eaf4da134c5d0ee10c81cd12e43e4c0bf8f46a98c0e38e6da62eee7c09e5a3"
+    },
+    {
+      "id": "resource-c713690d006692cf7574b25f",
+      "title": "Office conversation 39 — How do two bytes become 900?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/39-put-the-byte-in-place.md",
+      "kind": "guide",
+      "sha256": "625bfc95f3aa7dc15d0673fdebf0f448207ade7f8137d00795af68f7a936bd73"
+    },
+    {
+      "id": "resource-84492184ba7a66e6b7bcb081",
+      "title": "Office conversation 40 — Why read the two zeros?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/40-four-reads.md",
+      "kind": "guide",
+      "sha256": "d81d868ba1464ce8e034b238e6485d8eece9aef8f6796717575653645362d79c"
+    },
+    {
+      "id": "resource-eed6d809f0fe2a57f5dd0389",
+      "title": "Office conversation 41 — How can we use the same code twice?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/41-one-reader-twice.md",
+      "kind": "guide",
+      "sha256": "c3707ad64571dea0259ed30637405e9d5ddc9f6b3078c25f6a777fc80da0e70a"
+    },
+    {
+      "id": "resource-49324e2f0d8f4724d2a5e341",
+      "title": "Office conversation 42 — Did we get all 24 bytes?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/42-short-read.md",
+      "kind": "guide",
+      "sha256": "3c880127ffa0f7a0a1303a76c9d8d701f53f7903365e89d2b2c6eeae734d8f54"
+    },
+    {
+      "id": "resource-c86d3beff5df9829d975b6f8",
+      "title": "Office conversation 43 — Does a file name tell us what’s inside?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/43-check-the-label.md",
+      "kind": "guide",
+      "sha256": "b1cd035ca9d1323df72c47faed496e0dd197b57a82cf73e9c6b0d69fe35bf5f6"
+    },
+    {
+      "id": "resource-a5e156e19e808c85ccc20f19",
+      "title": "Office conversation 44 — What if the picture is one row too tall?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/44-too-tall.md",
+      "kind": "guide",
+      "sha256": "df49d2df52a51e3f0d1c88c2e76de3348350c82c38caae4a817576504afcffd8"
+    },
+    {
+      "id": "resource-676a7083f534ff6eac1f3d42",
+      "title": "Office conversation 45 — How do we put 190 on the screen?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/45-print-the-margin.md",
+      "kind": "guide",
+      "sha256": "dfd073a159ef4c93e6a06190da98cc12d561db4b794bb85f55a24b42717b279d"
+    },
+    {
+      "id": "resource-6ea00ca171383e03d52d399a",
+      "title": "Office conversation 46 — Can we check the layout before we record?",
+      "topic": "riscv64-console",
+      "path": "content/videos/scripts/meet-umicom/46-check-the-placement.md",
+      "kind": "guide",
+      "sha256": "ff61956f40d83254f98693cb80947422e6ef27c19b419998edca6f307fad67b4"
     }
   ]
 }

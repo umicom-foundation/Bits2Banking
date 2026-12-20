@@ -29,6 +29,8 @@ C source → compiler → Assembly text → assembler → object file
                                  processor fetches instructions
 ```
 
+If you’re unsure which file you run after a build, [compare the two versions of a heading](13e-check-or-build.md). To practise following a calculation in C, [read the picture width example](13f-name-the-margin.md) first.
+
 ## Read one function
 
 Save this as `next_count.c`.

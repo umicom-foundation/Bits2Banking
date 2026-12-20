@@ -109,7 +109,7 @@ The scenarios include a pass, skip, disabled check, missing executable, stale so
 Once you have an actual coverage plan, pass its absolute path and the recorded source identity to the consumer. The optional --passed flag shows only passing rows. --outstanding shows the remaining rows. A final text argument matches literal test-name or capability text. The source identity in this illustration must be replaced with the identity recorded for your collected reports.
 
 ```powershell
-& ".\build\host-coverage-consumer\host-coverage-consumer.exe" "C:\umicom\_local\logs\testing\coverage.csv" "source-fingerprint-from-the-run" --outstanding
+& ".\build\host-coverage-consumer\host-coverage-consumer.exe" "C:\umicom\_local\log\testing\coverage.csv" "source-fingerprint-from-the-run" --outstanding
 $LASTEXITCODE
 ```
 
@@ -298,3 +298,8 @@ Build, test and investigate a change · Lesson 5 of 5.
 [Previous: Keep test data separate from your work](30-keep-test-data-separate.md) · [Module complete: return to course contents](index.md)
 
 [Next: Register shared application services](11-register-shared-services.md)
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+&amp; ".\build\host-coverage-consumer\host-coverage-consumer.exe" "C:\umicom\_local&#92;logs\testing\coverage.csv" "source-fingerprint-from-the-run" &#45;&#45;outstanding
+-->

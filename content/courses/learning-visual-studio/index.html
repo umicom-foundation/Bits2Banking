@@ -39,7 +39,7 @@
 <p>Open <strong>View &gt; Terminal</strong> and select a PowerShell terminal, or use a separate PowerShell window. Run each command separately and stop if <code>$LASTEXITCODE</code> is nonzero. Logs get a new directory every session.</p>
 <pre><code>Set-Location &quot;C:\umicom\umicom-c&quot;
 $env:Path = &quot;C:\msys64\ucrt64\bin;$env:Path&quot;
-$LogRoot = &quot;C:\umicom\_local\logs\visual-studio-$(Get-Date -Format yyyyMMdd-HHmmss)&quot;
+$LogRoot = &quot;C:\umicom\_local\log\visual-studio-$(Get-Date -Format yyyyMMdd-HHmmss)&quot;
 New-Item -ItemType Directory -Force $LogRoot
 cmake --preset windows-ucrt64-debug -DBUILD_TESTING=ON 2&gt;&amp;1 | Tee-Object &quot;$LogRoot\configure.log&quot;
 $LASTEXITCODE
@@ -100,3 +100,8 @@ ctest --preset windows-ucrt64-debug -R &quot;^umicom\.c\.cli-budget$&quot; --out
 -->
 <nav class="course-finder-links" aria-label="Course finder"><a href="../../library/course-index/find.html">All courses A–Z</a> · <a href="../../library/language-courses/browse.html">Programming language courses</a> · <a href="../../library/language-courses/study-visual-basic-net.html">Visual Basic .NET worked example</a></nav>
 </main><footer><div class="container"><p>Sammy Hegab · Umicom Foundation · MIT for these original lessons. Referenced projects retain their own licences.</p></div></footer></body></html>
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+$LogRoot = &amp;quot;C:\umicom\_local&#92;logs\visual-studio-$(Get-Date -Format yyyyMMdd-HHmmss)&amp;quot;
+-->

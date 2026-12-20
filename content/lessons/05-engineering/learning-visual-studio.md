@@ -83,7 +83,7 @@ nonzero. Logs get a new directory every session.
 ```powershell
 Set-Location "C:\umicom\umicom-c"
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
-$LogRoot = "C:\umicom\_local\logs\visual-studio-$(Get-Date -Format yyyyMMdd-HHmmss)"
+$LogRoot = "C:\umicom\_local\log\visual-studio-$(Get-Date -Format yyyyMMdd-HHmmss)"
 New-Item -ItemType Directory -Force $LogRoot
 cmake --preset windows-ucrt64-debug -DBUILD_TESTING=ON 2>&1 | Tee-Object "$LogRoot\configure.log"
 $LASTEXITCODE
@@ -211,3 +211,8 @@ published yet, read the same relative path in your local checkout.
 ## Continue from a terminal exercise
 
 The [terminal-to-Visual-Studio lab](../learning-c/terminal-to-visual-studio.md) starts with one small C program, keeps its compiler explicit, and follows configure, build, test and debugger commands. Its setup recap lets you begin without completing another course first.
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+$LogRoot = "C:\umicom\_local&#92;logs\visual-studio-$(Get-Date -Format yyyyMMdd-HHmmss)"
+-->

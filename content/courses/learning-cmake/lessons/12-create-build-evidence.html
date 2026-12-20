@@ -37,7 +37,7 @@ ctest --test-dir build/ledger-line --output-on-failure --no-tests=error</code></
 <p>Use a folder you choose for logs. Never place passwords, access tokens, account data or unrelated private files in a public report.</p>
 <h2>Record a small run</h2>
 <p>The following PowerShell example uses the parser lab. The timestamp gives this run a separate folder. Check the result after each command and stop if it failed.</p>
-<pre><code class="language-powershell">$RunLogs = &quot;C:/umicom/_local/logs/ledger-$(Get-Date -Format yyyyMMdd-HHmmss)&quot;
+<pre><code class="language-powershell">$RunLogs = &quot;C:/umicom/_local/log/ledger-$(Get-Date -Format yyyyMMdd-HHmmss)&quot;
 New-Item -ItemType Directory -Force $RunLogs
 cmake -S labs/native/bounded-ledger-line -B build/ledger-line -G Ninja -DBUILD_TESTING=ON 2&gt;&amp;1 | Tee-Object &quot;$RunLogs/configure.log&quot;
 $LASTEXITCODE
@@ -62,3 +62,8 @@ cmake -S labs/native/bounded-ledger-line -B build/ledger-line -G Ninja -DBUILD_T
 <p><a href="../../../../labs/native/build-evidence/README.md">Open the example source</a>.</p>
 <nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="11-generate-files-once.html">Previous: Give generated files one owner and complete dependencies</a></p>
 </nav><p><a href="../../../lessons/05-engineering/learning-cmake/12-create-build-evidence.md">Markdown manuscript</a></p></article></main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+&lt;pre&gt;&lt;code class="language-powershell"&gt;$RunLogs = &amp;quot;C:/umicom/_local&#47;logs/ledger-$(Get-Date -Format yyyyMMdd-HHmmss)&amp;quot;
+-->

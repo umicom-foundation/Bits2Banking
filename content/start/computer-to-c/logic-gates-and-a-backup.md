@@ -78,5 +78,11 @@ Say notes.txt and layout.txt both have **To copy** set to 1. Add one plus one in
 
 A circuit that does this for two input bits is called a **half adder**. It has no incoming carry. When layout.txt finishes copying, try its new input pair, 1 and 0. XOR gives sum 1 and AND gives carry 0. Read the carry first, then the sum. The count is `01`, or one file due.
 
+## When a third bit arrives
+
+Suppose each folder has three files. In binary that's `11` in each folder. Adding the two rightmost bits gives `10`. The zero stays in the ones column. The one goes into the twos column, where the two folders already contribute a 1 each. That column now needs three inputs.
+
+[Add the two folders with a full adder](05a-full-adder.md) or [follow the complete file count](from-counts-to-memory.md).
+
 [Read the half-adder script](../../videos/scripts/meet-umicom/23-how-do-gates-add-two-bits.md) · [Continue with binary addition](05-add-binary.md)
 

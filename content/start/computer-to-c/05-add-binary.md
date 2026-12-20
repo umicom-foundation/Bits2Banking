@@ -44,5 +44,11 @@ Check the answer with decimal place values. The result is 8 + 1.
 
 If a result has room for four bits, adding `1111` and `0001` leaves `0000` in those four bits and carries 1 beyond them. The full result is `10000`. Some processor instructions record the carry so another instruction can use it.
 
+## If you got five instead of nine
+
+Look at the twos in `0110 + 0011`. The two twos make a four. If you wrote zero and forgot to put that four into the next column, the answer would read `0101`. Add the missing four to five and you're back at nine.
+
+[Follow the carry across the page](05b-follow-the-carry.md) or [see how a full adder accepts it](05a-full-adder.md). Then try [adding three to a full byte](05c-beyond-one-byte.md).
+
 [Previous: Number systems](04-number-systems.md) · [Next: Store numbers, text and addresses](06-bits-in-memory.md) · [Course contents](index.md)
 

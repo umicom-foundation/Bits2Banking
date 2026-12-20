@@ -30,6 +30,16 @@ Then follow these lessons in order. You can do the first eight with paper and a 
 - [5. Add two binary numbers](05-add-binary.md)
 - [6. Store numbers, text and addresses](06-bits-in-memory.md)
 
+### Follow a file count through a computer
+
+A report says 258 files. A second display says 2. In [From a file count to a value in memory](from-counts-to-memory.md) you can follow both numbers from the same calculation. The first steps use [logic gates](logic-gates-and-a-backup.md) and a pencil. Later you can [read four bytes in a terminal](06c-inspect-four-bytes.md).
+
+If you've finished lessons 7 and 8, go straight to [the instruction and data addresses](08a-address-and-offset.md) and [compare two loads](08b-load-the-count.md).
+
+### Read a picture file
+
+[Inspect a PNG](../../simple-steps/inspect-a-png-header.md), [identify the header](06d-identify-a-png.md) and [read the width and height](06e-read-image-dimensions.md). Then [fit a second picture into a video frame](compare-two-png-headers.md). You can use the images already in the lessons.
+
 ## Processors and instructions
 
 - [7. Processor families and microcontrollers](07-processor-families.md)
@@ -53,6 +63,13 @@ The worked terminal programs use x86-64 Linux. The Assembly introduction also li
 ## C
 
 - [13. Start learning C](13-start-learning-c.md)
+- [13a. Which file do I edit?](13a-source-and-program.md)
+- [13b. Read a C program from the first line](13b-read-a-c-heading.md)
+- [13c. Save, build and run the heading](13c-save-build-run.md)
+- [13d. Use the first compiler message](13d-first-compiler-message.md)
+- [13e. Why does the old heading still appear?](13e-check-or-build.md)
+- [13f. Name the picture width in C](13f-name-the-margin.md)
+
 - [14. Follow C into machine code](14-c-to-machine-code.md)
 
 Use [Count classroom supplies in C](classroom-stock/index.md) to practise input, decisions, loops and memory with one example.

@@ -51,9 +51,9 @@ if (status != UMI_STATUS_OK) {
 <p>These commands assume that Umicom Applications has already been configured with its Windows UCRT64 all-applications preset and BUILD_TESTING enabled. Run each command separately and stop on an error. The named target is the small fixture regression executable; this command does not request every application target.</p>
 <pre><code class="language-powershell">Set-Location &quot;C:\umicom\Umicom-Applications&quot;
 $env:Path = &quot;C:\msys64\ucrt64\bin;$env:Path&quot;
-New-Item -ItemType Directory -Force &quot;C:\umicom\_local\logs\studio-test-ownership&quot;
-cmake --build --preset windows-ucrt64-all-debug --target umicom-studio-state-isolation-test --parallel 2 2&gt;&amp;1 | Tee-Object &quot;C:\umicom\_local\logs\studio-test-ownership\build.log&quot;
-ctest --preset windows-ucrt64-all-debug -R &quot;^studio[.]state_isolation[.]&quot; --output-on-failure --no-tests=error --output-log &quot;C:\umicom\_local\logs\studio-test-ownership\tests.log&quot;</code></pre>
+New-Item -ItemType Directory -Force &quot;C:\umicom\_local\log\studio-test-ownership&quot;
+cmake --build --preset windows-ucrt64-all-debug --target umicom-studio-state-isolation-test --parallel 2 2&gt;&amp;1 | Tee-Object &quot;C:\umicom\_local\log\studio-test-ownership\build.log&quot;
+ctest --preset windows-ucrt64-all-debug -R &quot;^studio[.]state_isolation[.]&quot; --output-on-failure --no-tests=error --output-log &quot;C:\umicom\_local\log\studio-test-ownership\tests.log&quot;</code></pre>
 <p>A compatible configured checkout should discover five cases. If the target or cases are missing, reconfigure the updated source tree using the repository’s development guide. Do not interpret zero tests as success. If a case fails, keep the log and printed fixture path. Check the first failed operation before changing the expected result.</p>
 <p>These checks cover the fixture helper. They do not prove that every Studio feature works or that every program is free of filesystem side effects. The individual service and native interaction regressions remain necessary. A test that could not run because its executable was missing is also different from an executed test that passed.</p>
 <h2>9. Think about parallel execution</h2>
@@ -70,3 +70,10 @@ ctest --preset windows-ucrt64-all-debug -R &quot;^studio[.]state_isolation[.]&qu
 <p><strong>Explanation:</strong> Capture the caller's directory, create a unique fixture, enter it before service initialization, and inspect the file underneath that fixture. After destroying services, restore the caller's directory and environment, then verify the caller's original marker remains unchanged. A successful compiler exit alone does not establish these facts.</p>
 </details>
 </section><p><a href="31-understand-skipped-tests-and-host-coverage.html">Next: Understand skipped tests and host coverage</a></p></article></main><footer><div class="container"><p>Sammy Hegab · Umicom Foundation · MIT. Original learning material.</p></div></footer></body></html>
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+New-Item -ItemType Directory -Force &amp;quot;C:\umicom\_local&#92;logs\studio-test-ownership&amp;quot;
+cmake &#45;&#45;build &#45;&#45;preset windows-ucrt64-all-debug &#45;&#45;target umicom-studio-state-isolation-test &#45;&#45;parallel 2 2&amp;gt;&amp;amp;1 | Tee-Object &amp;quot;C:\umicom\_local&#92;logs\studio-test-ownership\build.log&amp;quot;
+ctest &#45;&#45;preset windows-ucrt64-all-debug -R &amp;quot;^studio[.]state_isolation[.]&amp;quot; &#45;&#45;output-on-failure &#45;&#45;no-tests=error &#45;&#45;output-log &amp;quot;C:\umicom\_local&#92;logs\studio-test-ownership\tests.log&amp;quot;&lt;/code&gt;&lt;/pre&gt;
+-->

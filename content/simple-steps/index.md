@@ -35,6 +35,18 @@ Start with a Windows computer. Work through the steps in order. Type the command
 11. [Build and test with CMake](build-project.md). Run the project from a clean build folder.
 12. [Plan a robot’s route through a maze](maze.md). Check each move against the grid.
 
+## Look inside a file
+
+Once you can open a terminal, [locate a byte in the second row](read-a-byte-display.md). Then [inspect a picture from the course](inspect-a-png-header.md). You can check its original width and height without installing a picture editor.
+
+## Place a picture in a video frame
+
+After [the first RV64 programs](../start/computer-to-c/riscv64/index.md), try the same pictures in a terminal.
+
+1. [Get the tools and both images ready](prepare-the-frame-lab.md).
+2. [Build the program from four files](build-the-frame-checker.md).
+3. [See how it handles missing bytes and a picture one row too tall](check-frame-results.md).
+
 ## Choose what to learn next
 
 Use [student help](../community/student-help/index.md) for a short answer and a link to the full guide.

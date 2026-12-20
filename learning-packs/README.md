@@ -151,8 +151,8 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Shell and text-processing foundations | `learning-packs/shell-text-foundations.json` | 12 |
 | Application languages and rules | `learning-packs/application-language-foundations.json` | 16 |
 | Arrays, graphics and parallel computing | `learning-packs/numerical-graphics-foundations.json` | 14 |
-| From Bites, Byes, Computers, Programming to Banking Technology | `learning-packs/computer-to-c.json` | 16 |
-| RISC-V Assembly in a Linux terminal | `learning-packs/computer-to-c-riscv64.json` | 4 |
+| From computers to C | `learning-packs/computer-to-c.json` | 36 |
+| RISC-V Assembly in a Linux terminal | `learning-packs/computer-to-c-riscv64.json` | 18 |
 | Count classroom supplies in C | `learning-packs/classroom-stock.json` | 5 |
 | Learning C foundations | `learning-packs/c-language-foundations.json` | 5 |
 | Learning Python foundations | `learning-packs/python-language-foundations.json` | 4 |
@@ -319,7 +319,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Umicom C checked integer keywords and syntax | `learning-packs/umicom-c-keyword-reference.json` | 12 |
 | Practice by course (exercise collection) | `learning-packs/course-practice-catalogue.json` | 134 |
 | Follow daily cash movements with data tools | `learning-packs/daily-cash-practice.json` | 4 |
-| Shell practice with Bash and PowerShell | `learning-packs/shell-practice.json` | 3 |
+| Shell practice with Bash and PowerShell | `learning-packs/shell-practice.json` | 7 |
 | Study Bits2Banking on any device (guide collection) | `learning-packs/study-on-any-device.json` | 8 |
 | Web graphics you can explain | `learning-packs/web-graphics.json` | 3 |
 | Learning AArch64 Assembly | `learning-packs/learning-aarch64-assembly.json` | 13 |
@@ -1049,3 +1049,19 @@ The Practice by course collection reports the number of exercises. Open its guid
 -->
 
 <!-- The previous offline count excluded the byte inspection lesson. Previous entry: | From computers to C | `learning-packs/computer-to-c.json` | 14 | -->
+
+<!-- Previous listing retained for comparison. Use the pack title and count the lesson pages once, apart from images and guides.
+| From Bites, Byes, Computers, Programming to Banking Technology | `learning-packs/computer-to-c.json` | 16 |
+-->
+
+<!-- Keep the four-program listing for readers comparing the earlier console edition. The current total includes the picture lab and both reference lessons.
+| RISC-V Assembly in a Linux terminal | `learning-packs/computer-to-c-riscv64.json` | 4 |
+-->
+
+<!-- Retain the checklist-only count for comparison with the expanded shell course. The active table includes four picture exercises.
+| Shell practice with Bash and PowerShell | `learning-packs/shell-practice.json` | 3 |
+-->
+
+<!-- Retain the previous issue for comparison. The current computer course includes six lessons on editing, checking and running C.
+| From computers to C | `learning-packs/computer-to-c.json` | 30 |
+-->

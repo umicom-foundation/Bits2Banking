@@ -65,3 +65,5 @@ $nativeStatus
 Expect `7`. If the command is unavailable, review the [PowerShell setup steps](../../../simple-steps/powershell-setup.md) before trying again.
 
 [Previous lesson](02-compare-pipelines.md) · [Course overview](index.md) · [GNU grep exit status](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html) · [PowerShell automatic variables](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_automatic_variables)
+
+[Next · Count the bytes that reached the next command](04-count-a-prefix.md). Try a picture file to see how a successful command can still send too little data.

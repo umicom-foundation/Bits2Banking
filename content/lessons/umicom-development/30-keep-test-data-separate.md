@@ -112,9 +112,9 @@ These commands assume that Umicom Applications has already been configured with 
 ```powershell
 Set-Location "C:\umicom\Umicom-Applications"
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
-New-Item -ItemType Directory -Force "C:\umicom\_local\logs\studio-test-ownership"
-cmake --build --preset windows-ucrt64-all-debug --target umicom-studio-state-isolation-test --parallel 2 2>&1 | Tee-Object "C:\umicom\_local\logs\studio-test-ownership\build.log"
-ctest --preset windows-ucrt64-all-debug -R "^studio[.]state_isolation[.]" --output-on-failure --no-tests=error --output-log "C:\umicom\_local\logs\studio-test-ownership\tests.log"
+New-Item -ItemType Directory -Force "C:\umicom\_local\log\studio-test-ownership"
+cmake --build --preset windows-ucrt64-all-debug --target umicom-studio-state-isolation-test --parallel 2 2>&1 | Tee-Object "C:\umicom\_local\log\studio-test-ownership\build.log"
+ctest --preset windows-ucrt64-all-debug -R "^studio[.]state_isolation[.]" --output-on-failure --no-tests=error --output-log "C:\umicom\_local\log\studio-test-ownership\tests.log"
 ```
 
 A compatible configured checkout should discover five cases. If the target or cases are missing, reconfigure the updated source tree using the repository’s development guide. Do not interpret zero tests as success. If a case fails, keep the log and printed fixture path. Check the first failed operation before changing the expected result.
@@ -166,3 +166,10 @@ Sammy Hegab · Umicom Foundation · MIT. Original learning material.
 Build, test and investigate a change · Lesson 4 of 5.
 
 [Previous: Understand which program a test runs](09-understand-test-commands.md) · [Next: Understand skipped tests and host coverage](31-understand-skipped-tests-and-host-coverage.md)
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+New-Item -ItemType Directory -Force "C:\umicom\_local&#92;logs\studio-test-ownership"
+cmake &#45;&#45;build &#45;&#45;preset windows-ucrt64-all-debug &#45;&#45;target umicom-studio-state-isolation-test &#45;&#45;parallel 2 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\studio-test-ownership\build.log"
+ctest &#45;&#45;preset windows-ucrt64-all-debug -R "^studio[.]state_isolation[.]" &#45;&#45;output-on-failure &#45;&#45;no-tests=error &#45;&#45;output-log "C:\umicom\_local&#92;logs\studio-test-ownership\tests.log"
+-->

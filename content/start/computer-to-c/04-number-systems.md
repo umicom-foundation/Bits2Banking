@@ -49,5 +49,13 @@ To turn hexadecimal back into binary, replace each digit with its four-bit group
 
 **Your turn.** Convert 26 from decimal to binary and hexadecimal. The answers are `11010` and `1A`.
 
+## How many places do you need?
+
+Write `1111 1111` as two groups of four. Each group is fifteen, or F. The byte is `FF` in hex. The left F contributes 15 × 16 and the right F contributes 15. Together they give 255.
+
+Now put one more place to the left in binary. Its value is twice 128, or 256. You can write 256 as `1 0000 0000` in binary and `100` in hex. The digits `100` mean different values in different bases. Write `0x100` when you need to make the hexadecimal reading clear.
+
+[See two bits turn into a count](logic-gates-and-a-backup.md) before you add several columns.
+
 [Previous: Network layers](03-network-layers.md) · [Next: Add two binary numbers](05-add-binary.md) · [Course contents](index.md)
 

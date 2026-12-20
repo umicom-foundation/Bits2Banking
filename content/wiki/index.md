@@ -28,6 +28,8 @@ Start with one thing you want to change. Open its source guide, make one small e
 | A native application using the shared framework | [Framework SDK](framework-sdk.md) |
 | A Studio command that refuses to build a project | [Studio build command](studio-build.md) |
 | A bootable image or the Setup Centre wizard | [OS and Kernel boot media](boot-media.md) |
+| A picture that gives unexpected dimensions or margins | [Check the input, message and exit status](picture-reader.md) |
+| A number in a diagram, report or video script | [Check a byte example against its source and screen](review-a-byte-example.md) |
 | A student guide or a help answer | [Course maintenance](course-maintenance.md) |
 
 A source file is what the contributor edits. A generated file is what a tool produces from that source. In a contribution, show which source changed and give a command that reproduces the generated result.

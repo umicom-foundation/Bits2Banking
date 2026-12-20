@@ -18,7 +18,7 @@ tests/ai_training/test_training_bigram.c   behavioural regression</code></pre>
 <p>Run these in PowerShell, one at a time. The paths keep source, generated files and logs separate. Stop after a nonzero <code>$LASTEXITCODE</code> and inspect the log.</p>
 <pre><code>Set-Location &quot;C:\umicom\Umicom-Applications&quot;
 $env:Path = &quot;C:\msys64\ucrt64\bin;$env:Path&quot;
-$LogRoot = &quot;C:\umicom\_local\logs\first-llm-$(Get-Date -Format yyyyMMdd-HHmmss)&quot;
+$LogRoot = &quot;C:\umicom\_local\log\first-llm-$(Get-Date -Format yyyyMMdd-HHmmss)&quot;
 New-Item -ItemType Directory -Force $LogRoot
 cmake -S &quot;.\framework\learning\native-llm&quot; -B &quot;.\build\learning-bigram&quot; -G Ninja -DCMAKE_BUILD_TYPE=Debug -DCMAKE_C_COMPILER=&quot;C:/msys64/ucrt64/bin/gcc.exe&quot; -DBUILD_TESTING=ON 2&gt;&amp;1 | Tee-Object &quot;$LogRoot\configure.log&quot;
 $LASTEXITCODE
@@ -45,3 +45,8 @@ trains     -&gt; umicom</code></pre>
 <p><strong>Exercise:</strong> should increasing the learning rate always improve training? <strong>Answer:</strong> no. Larger updates can overshoot or become unstable. Keep the original example and use a separate reviewed experiment for such changes.</p>
 <p>Next follow <a href="../course-map.html">the LLM course map</a>. Proceed from numerical foundations to attention before the specialised distributed-learning or cryptographic-attestation studies. Those are later topics and are not prerequisites for understanding this first model.</p>
 </article></main><footer><div class="container"><p>Sammy Hegab · Umicom Foundation · MIT for these original lessons. Referenced projects retain their own licences.</p></div></footer></body></html>
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+$LogRoot = &amp;quot;C:\umicom\_local&#92;logs\first-llm-$(Get-Date -Format yyyyMMdd-HHmmss)&amp;quot;
+-->

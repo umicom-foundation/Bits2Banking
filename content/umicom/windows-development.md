@@ -26,7 +26,7 @@ Open **PowerShell** for the remaining commands:
 
 ~~~powershell
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
-New-Item -ItemType Directory -Force "C:\umicom\_local\logs\repository-publication"
+New-Item -ItemType Directory -Force "C:\umicom\_local\log\repository-publication"
 Get-Command git, cmake, ninja, gcc, clang, ld.lld, pkg-config, qemu-system-riscv64
 cmake --version
 gcc --version
@@ -64,9 +64,9 @@ Run each command separately and stop on failure. PowerShell does not automatical
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Applications"
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
-cmake --preset windows-ucrt64-all-debug -DBUILD_TESTING=ON -DUMICOM_BUILD_NATIVE_TOOL=ON 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\applications-configure-review.log"
-cmake --build --preset windows-ucrt64-all-debug --parallel 2 -- -k 0 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\applications-build-review.log"
-ctest --preset windows-ucrt64-all-debug --output-on-failure --no-tests=error --output-log "C:\umicom\_local\logs\repository-publication\applications-tests-review.log"
+cmake --preset windows-ucrt64-all-debug -DBUILD_TESTING=ON -DUMICOM_BUILD_NATIVE_TOOL=ON 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\applications-configure-review.log"
+cmake --build --preset windows-ucrt64-all-debug --parallel 2 -- -k 0 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\applications-build-review.log"
+ctest --preset windows-ucrt64-all-debug --output-on-failure --no-tests=error --output-log "C:\umicom\_local\log\repository-publication\applications-tests-review.log"
 ~~~
 
 Configuration should end with generated build files. Building should finish without FAILED or compiler errors. Ninja's -k 0 asks it to continue independent jobs after an error; it does not make that error acceptable. CTest should report its outcomes and return zero. Inspect skipped tests separately; a skipped GUI or platform check is not a pass.
@@ -92,7 +92,7 @@ The repository describes further native workflows in its docs/getting-started/NA
 Optional development installation, after a successful complete build:
 
 ~~~powershell
-cmake --install ".\build\windows-ucrt64-all-debug" --prefix "C:\umicom\installed\applications" 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\applications-install-review.log"
+cmake --install ".\build\windows-ucrt64-all-debug" --prefix "C:\umicom\installed\applications" 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\applications-install-review.log"
 ~~~
 
 Installation copies the configured artifacts. It does not prove that a package works without your development PATH, and it must not be used to conceal a missing executable.
@@ -104,10 +104,10 @@ The Framework is a library collection plus development tools, rather than one de
 ~~~powershell
 Set-Location "C:\umicom\Umicom-Applications\framework"
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
-cmake --preset windows-ucrt64-debug -DBUILD_TESTING=ON -DUMICOM_BUILD_NATIVE_TOOL=ON 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\framework-configure-review.log"
-cmake --build --preset windows-ucrt64-debug --parallel 2 -- -k 0 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\framework-build-review.log"
-ctest --preset windows-ucrt64-debug --output-on-failure --no-tests=error --output-log "C:\umicom\_local\logs\repository-publication\framework-tests-review.log"
-cmake --install ".\build\windows-ucrt64-debug" --prefix "C:\umicom\installed\framework" 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\framework-install-review.log"
+cmake --preset windows-ucrt64-debug -DBUILD_TESTING=ON -DUMICOM_BUILD_NATIVE_TOOL=ON 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\framework-configure-review.log"
+cmake --build --preset windows-ucrt64-debug --parallel 2 -- -k 0 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\framework-build-review.log"
+ctest --preset windows-ucrt64-debug --output-on-failure --no-tests=error --output-log "C:\umicom\_local\log\repository-publication\framework-tests-review.log"
+cmake --install ".\build\windows-ucrt64-debug" --prefix "C:\umicom\installed\framework" 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\framework-install-review.log"
 & ".\build\windows-ucrt64-debug\bin\umicom.exe" --help
 ~~~
 
@@ -120,9 +120,9 @@ The Windows build launches a user-space shell. It does not boot a replacement Wi
 ~~~powershell
 Set-Location "C:\umicom\umicomOS"
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
-cmake --preset gtk4-debug -DCMAKE_C_COMPILER=C:/msys64/ucrt64/bin/gcc.exe -DCMAKE_PREFIX_PATH=C:/msys64/ucrt64 -DBUILD_TESTING=ON -DUMICOM_OS_BUILD_TESTS=ON -DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:/umicom/umicomOS/build/gtk4-debug/bin 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\os-configure-review.log"
-cmake --build --preset gtk4-debug --parallel 2 -- -k 0 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\os-build-review.log"
-ctest --preset gtk4-debug --output-on-failure --no-tests=error --output-log "C:\umicom\_local\logs\repository-publication\os-tests-review.log"
+cmake --preset gtk4-debug -DCMAKE_C_COMPILER=C:/msys64/ucrt64/bin/gcc.exe -DCMAKE_PREFIX_PATH=C:/msys64/ucrt64 -DBUILD_TESTING=ON -DUMICOM_OS_BUILD_TESTS=ON -DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:/umicom/umicomOS/build/gtk4-debug/bin 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\os-configure-review.log"
+cmake --build --preset gtk4-debug --parallel 2 -- -k 0 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\os-build-review.log"
+ctest --preset gtk4-debug --output-on-failure --no-tests=error --output-log "C:\umicom\_local\log\repository-publication\os-tests-review.log"
 & ".\build\gtk4-debug\bin\umicom-os-shell.exe"
 ~~~
 
@@ -131,7 +131,7 @@ The explicit runtime directory gives the shell and tools a predictable bin folde
 Optional installation after qualification:
 
 ~~~powershell
-cmake --install ".\build\gtk4-debug" --prefix "C:\umicom\installed\os" 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\os-install-review.log"
+cmake --install ".\build\gtk4-debug" --prefix "C:\umicom\installed\os" 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\os-install-review.log"
 ~~~
 
 ## 6. Umicom Kernel
@@ -141,10 +141,10 @@ The Kernel cross-compiles for RISC-V. Cross-compilation means that your Windows 
 ~~~powershell
 Set-Location "C:\umicom\umicom-kernel"
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
-cmake --preset riscv64-clang-debug -DBUILD_TESTING=ON 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\kernel-configure-review.log"
-cmake --build --preset riscv64-clang-debug --target umicom-boot-memory-contracts --parallel 2 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\kernel-boot-link-review.log"
-cmake --build --preset riscv64-clang-debug --parallel 2 -- -k 0 2>&1 | Tee-Object "C:\umicom\_local\logs\repository-publication\kernel-build-review.log"
-ctest --preset riscv64-clang-debug --output-on-failure --no-tests=error --output-log "C:\umicom\_local\logs\repository-publication\kernel-tests-review.log"
+cmake --preset riscv64-clang-debug -DBUILD_TESTING=ON 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\kernel-configure-review.log"
+cmake --build --preset riscv64-clang-debug --target umicom-boot-memory-contracts --parallel 2 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\kernel-boot-link-review.log"
+cmake --build --preset riscv64-clang-debug --parallel 2 -- -k 0 2>&1 | Tee-Object "C:\umicom\_local\log\repository-publication\kernel-build-review.log"
+ctest --preset riscv64-clang-debug --output-on-failure --no-tests=error --output-log "C:\umicom\_local\log\repository-publication\kernel-tests-review.log"
 ~~~
 
 UMICOM_BUILD_NATIVE_TOOL belongs to Framework; it is not a Kernel option. The small boot-memory targets link the real boot source without libc at two optimisation levels. Their .elf files are link checks, not bootable firmware.
@@ -166,7 +166,7 @@ For the generated read-only block fixture:
 This fixture is synthetic block data, not a filesystem. Do not expect it to contain files. The filename umicom-writable-vfs-test.raw is not generated by the current configuration. To exercise writable filesystem persistence, use the existing fixture-managed checks:
 
 ~~~powershell
-ctest --preset riscv64-clang-debug -R "^kernel\.riscv64\.disk_writable_filesystem" --output-on-failure --no-tests=error --output-log "C:\umicom\_local\logs\repository-publication\kernel-disk-review.log"
+ctest --preset riscv64-clang-debug -R "^kernel\.riscv64\.disk_writable_filesystem" --output-on-failure --no-tests=error --output-log "C:\umicom\_local\log\repository-publication\kernel-disk-review.log"
 ~~~
 
 CTest prepares its synthetic disk and orders read-only, write and readback operations. Do not attach a physical host disk or reuse this test-owned disk for personal data. The bootable system and recovery images are in bin; no Windows installer is needed to launch them in QEMU.
@@ -187,3 +187,25 @@ CTest prepares its synthetic disk and orders read-only, write and readback opera
 Keep logs outside public repositories. A useful report includes the first error, the final summary, the source revision, compiler version and exact command. Never paste credentials, personal records or private conversations into public documentation.
 
 Continue with [Introduction to Umicom Framework](../lessons/umicom-development/02-introduction-to-framework.md), [Introduction to CMake](../lessons/umicom-development/03-introduction-to-cmake.md) and [Windows security detection review](windows-security-review.md).
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+New-Item -ItemType Directory -Force "C:\umicom\_local&#92;logs\repository-publication"
+cmake &#45;&#45;preset windows-ucrt64-all-debug -DBUILD_TESTING=ON -DUMICOM_BUILD_NATIVE_TOOL=ON 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\applications-configure-review.log"
+cmake &#45;&#45;build &#45;&#45;preset windows-ucrt64-all-debug &#45;&#45;parallel 2 &#45;&#45; -k 0 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\applications-build-review.log"
+ctest &#45;&#45;preset windows-ucrt64-all-debug &#45;&#45;output-on-failure &#45;&#45;no-tests=error &#45;&#45;output-log "C:\umicom\_local&#92;logs\repository-publication\applications-tests-review.log"
+cmake &#45;&#45;install ".\build\windows-ucrt64-all-debug" &#45;&#45;prefix "C:\umicom\installed\applications" 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\applications-install-review.log"
+cmake &#45;&#45;preset windows-ucrt64-debug -DBUILD_TESTING=ON -DUMICOM_BUILD_NATIVE_TOOL=ON 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\framework-configure-review.log"
+cmake &#45;&#45;build &#45;&#45;preset windows-ucrt64-debug &#45;&#45;parallel 2 &#45;&#45; -k 0 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\framework-build-review.log"
+ctest &#45;&#45;preset windows-ucrt64-debug &#45;&#45;output-on-failure &#45;&#45;no-tests=error &#45;&#45;output-log "C:\umicom\_local&#92;logs\repository-publication\framework-tests-review.log"
+cmake &#45;&#45;install ".\build\windows-ucrt64-debug" &#45;&#45;prefix "C:\umicom\installed\framework" 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\framework-install-review.log"
+cmake &#45;&#45;preset gtk4-debug -DCMAKE_C_COMPILER=C:/msys64/ucrt64/bin/gcc.exe -DCMAKE_PREFIX_PATH=C:/msys64/ucrt64 -DBUILD_TESTING=ON -DUMICOM_OS_BUILD_TESTS=ON -DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:/umicom/umicomOS/build/gtk4-debug/bin 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\os-configure-review.log"
+cmake &#45;&#45;build &#45;&#45;preset gtk4-debug &#45;&#45;parallel 2 &#45;&#45; -k 0 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\os-build-review.log"
+ctest &#45;&#45;preset gtk4-debug &#45;&#45;output-on-failure &#45;&#45;no-tests=error &#45;&#45;output-log "C:\umicom\_local&#92;logs\repository-publication\os-tests-review.log"
+cmake &#45;&#45;install ".\build\gtk4-debug" &#45;&#45;prefix "C:\umicom\installed\os" 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\os-install-review.log"
+cmake &#45;&#45;preset riscv64-clang-debug -DBUILD_TESTING=ON 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\kernel-configure-review.log"
+cmake &#45;&#45;build &#45;&#45;preset riscv64-clang-debug &#45;&#45;target umicom-boot-memory-contracts &#45;&#45;parallel 2 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\kernel-boot-link-review.log"
+cmake &#45;&#45;build &#45;&#45;preset riscv64-clang-debug &#45;&#45;parallel 2 &#45;&#45; -k 0 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\repository-publication\kernel-build-review.log"
+ctest &#45;&#45;preset riscv64-clang-debug &#45;&#45;output-on-failure &#45;&#45;no-tests=error &#45;&#45;output-log "C:\umicom\_local&#92;logs\repository-publication\kernel-tests-review.log"
+ctest &#45;&#45;preset riscv64-clang-debug -R "^kernel\.riscv64\.disk_writable_filesystem" &#45;&#45;output-on-failure &#45;&#45;no-tests=error &#45;&#45;output-log "C:\umicom\_local&#92;logs\repository-publication\kernel-disk-review.log"
+-->

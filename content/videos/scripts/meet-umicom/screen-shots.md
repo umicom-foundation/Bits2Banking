@@ -17,7 +17,16 @@ MIT
 
 Load the screen PNG as **`@image1`**. Use your saved Sammy character image as **`@image2`** when he is in the frame. Start a fresh set of image references for each shot.
 
+<!-- The first run with fixed character references ended at 23. Keep its range for the earlier shot lists.
 For episodes 17–23, use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara in every scene.
+-->
+<!-- Keep the earlier range for the first PNG pair. The same cast key continues through the placement project.
+For episodes 17–34, use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara in every scene.
+-->
+<!-- Earlier range for the previous shell exercise. Continue the same cast key in the C project.
+For episodes 17–50, use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara in every scene.
+-->
+For episodes 17–56, use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara in every scene.
 
 <!-- Earlier wording for the first sixteen episodes is kept here now that the later scenes use one key.
 These slots apply only to the screen-shot prompts. The original cast references still apply to the dialogue scenes. Full-screen inserts can use the screen PNG by itself.
@@ -483,4 +492,516 @@ Start wide with @image2 next to @image1 on the projector. Point to the middle ro
 [Load half-adder-sum-and-carry.png](../../../assets/illustrations/office-video/half-adder-sum-and-carry.png) as @image1.
 
 Show @image1 as @image4 remembers AND. Reveal the bottom result once @image5 has placed both cards. @image2 reads carry then sum as the camera holds the 1 and 0 under their place labels.
+-->
+
+## Episode 24 · [Where did the third one come from?](24-a-third-input.md)
+
+**0:29–1:16 · Projector:**
+
+[Load three-inputs.png](../../../assets/illustrations/office-video/three-inputs.png) as @image1.
+
+On the projector @image2 points to the two rightmost 1s on @image1. Hide the right panel until @image4 moves his pen to the twos.
+
+**1:16–2:04 · Full-screen insert:**
+
+[Load full-adder-cases.png](../../../assets/illustrations/office-video/full-adder-cases.png) as @image1.
+
+Cut to @image1. Hold the last row. @image2 follows the two output headings with the pointer. Leave the row on screen for four seconds.
+
+## Episode 25 · [How can one carry start another?](25-two-carries.md)
+
+**0:28–1:13 · Monitor:**
+
+[Load count-columns.png](../../../assets/illustrations/office-video/count-columns.png) as @image1.
+
+@image5 puts @image1 on the monitor. @image2 covers the carry line until she points to the fours. Keep all four headings visible.
+
+**1:13–2:00 · Full-screen insert:**
+
+[Load carry-path.png](../../../assets/illustrations/office-video/carry-path.png) as @image1.
+
+Take @image1 full screen. Read the rows downwards, pausing between the two highlighted rows. Finish by tracing the Write column upwards.
+
+## Episode 26 · [Why did the counter show two?](26-two-files-or-258.md)
+
+**0:30–1:16 · Office display:**
+
+[Load byte-limit.png](../../../assets/illustrations/office-video/byte-limit.png) as @image1.
+
+Show @image1 on the office display. Cover the bottom three rows of the right panel. Reveal one at a time as @image3 adds the files.
+
+**1:16–2:04 · Full-screen insert:**
+
+[Load wide-count.png](../../../assets/illustrations/office-video/wide-count.png) as @image1.
+
+Switch @image1 to the wider count. @image2 covers the high byte with his hand and uncovers it when @image4 gives the short answer.
+
+## Episode 27 · [How does a counter keep its answer?](27-hold-the-count.md)
+
+**0:29–1:14 · Projector:**
+
+[Load hold-edge.png](../../../assets/illustrations/office-video/hold-edge.png) as @image1.
+
+Show @image1 on the projector. @image2 points to the input, then follows the stored count across the three boxes. Hold on the middle box for three seconds.
+
+**1:14–2:03 · Full-screen insert:**
+
+[Load capture-count.png](../../../assets/illustrations/office-video/capture-count.png) as @image1.
+
+Show @image1 full screen with the last column covered. @image3 predicts rows B and C before the camera reveals their results.
+
+## Episode 28 · [Where does the count start?](28-where-the-count-starts.md)
+
+**0:27–1:12 · Monitor:**
+
+[Load record-layout.png](../../../assets/illustrations/office-video/record-layout.png) as @image1.
+
+@image2 points to offset 0 on @image1. @image5 moves her finger along the paper strip in time with each move on screen.
+
+**1:12–1:59 · Full-screen insert:**
+
+[Load offset-ruler.png](../../../assets/illustrations/office-video/offset-ruler.png) as @image1.
+
+Bring @image1 full screen. Hold on the caret under 02, then let the camera include 01. @image5 brackets both bytes on her strip.
+
+## Episode 29 · [Why do the same bytes give two answers?](29-reading-the-pair.md)
+
+**0:29–1:15 · Projector:**
+
+[Load byte-weights.png](../../../assets/illustrations/office-video/byte-weights.png) as @image1.
+
+Project @image1. @image2 points at 02, then at 01. Leave the total covered until @image3 reads the number of groups.
+
+**1:15–2:02 · Full-screen insert:**
+
+[Load swapped-weights.png](../../../assets/illustrations/office-video/swapped-weights.png) as @image1.
+
+Cut to @image1. Hold on both rows marked Bytes for a moment before moving down to Weights. @image5 points to her calculation on the right.
+
+## Episode 30 · [How do I check the bytes myself?](30-read-four-bytes.md)
+
+**0:30–1:23 · Monitor:**
+
+[Load powershell-bytes.png](../../../assets/illustrations/office-video/powershell-bytes.png) as @image1.
+
+Show @image1 on the office monitor. @image2 traces the brackets around byte and the four numbers. Pause for six seconds on the command. Zoom in only after the complete line has been shown.
+
+**1:23–2:09 · Full-screen insert:**
+
+[Load bash-bytes.png](../../../assets/illustrations/office-video/bash-bytes.png) as @image1.
+
+Switch to @image1 as a full-screen insert. Hold the two Bash commands together. @image4 follows the changed pair on the lower line.
+
+## Episode 31 · [Which address is the processor using?](31-two-addresses.md)
+
+**0:29–1:17 · Projector:**
+
+[Load record-in-memory.png](../../../assets/illustrations/office-video/record-in-memory.png) as @image1.
+
+Put @image1 on the projector. @image2 runs down the Address column. @image3 points to the first highlighted row and reads across to the byte.
+
+**1:17–2:06 · Office display:**
+
+[Load pc-and-base.png](../../../assets/illustrations/office-video/pc-and-base.png) as @image1.
+
+Show @image1 on the large office monitor. @image2 starts at the program counter on the left. Cross to x10 on the right only when the dialogue turns to the report.
+
+## Episode 32 · [Why did the processor read only two?](32-choose-the-load.md)
+
+**0:30–1:18 · Monitor:**
+
+[Load byte-load.png](../../../assets/illustrations/office-video/byte-load.png) as @image1.
+
+With @image1 on the monitor, @image2 points to the b in lbu, then to the 2 inside the instruction. @image5 traces the caret under 02.
+
+**1:18–2:08 · Full-screen insert:**
+
+[Load halfword-load.png](../../../assets/illustrations/office-video/halfword-load.png) as @image1.
+
+Replace @image1 with the halfword screen. Hold both caret marks in view. @image4 points to x6 while @image5 compares the new result with the board.
+
+## Episode 33 · [How does a file identify itself as a PNG?](33-first-bytes-of-a-picture.md)
+
+**0:28–1:18 · Monitor:**
+
+[Load png-first-row.png](../../../assets/illustrations/office-video/png-first-row.png) as @image1.
+
+Show @image1 on the monitor. @image2 runs a pointer over the first eight pairs after the long offset. Pause over 50, 4E and 47.
+
+**1:18–2:05 · Projector:**
+
+[Load png-field-map.png](../../../assets/illustrations/office-video/png-field-map.png) as @image1.
+
+Project @image1. Cover the bottom row. @image5 reads the two middle rows while @image2 indicates the decimal offset ranges.
+
+## Episode 34 · [Where does a picture keep its size?](34-picture-dimensions.md)
+
+**0:29–1:16 · Office display:**
+
+[Load png-width.png](../../../assets/illustrations/office-video/png-width.png) as @image1.
+
+Show @image1 on the office display. @image2 brackets only the first four pairs. Cover the calculation until @image4 reads the units position.
+
+**1:16–2:06 · Full-screen insert:**
+
+[Load png-height.png](../../../assets/illustrations/office-video/png-height.png) as @image1.
+
+Bring @image1 full screen. @image3 points to D0 on the left. Reveal one box at a time. Pause before showing 720.
+
+## Episode 35 · [Where does the extra pixel go?](35-one-spare-pixel.md)
+
+**0:29–1:16 · Office display**
+
+[Load frame-centre.png](../../../assets/illustrations/office-video/frame-centre.png) as @image1.
+
+Zoom to @image1. @image3 points to the outer border. @image2 traces one row from the left edge of the frame to the right. Cover the side labels until Sara answers.
+
+**1:16–2:08 · Full-screen insert**
+
+[Load frame-odd-row.png](../../../assets/illustrations/office-video/frame-odd-row.png) as @image1.
+
+Replace @image1 with the two calculations. Keep the right panel covered. @image5 points down the left column. Reveal the right panel after the pause.
+
+## Episode 36 · [Where should the program start reading?](36-where-width-starts.md)
+
+**0:28–1:18 · Monitor**
+
+[Load frame-offsets.png](../../../assets/illustrations/office-video/frame-offsets.png) as @image1.
+
+Fill the display with @image1. @image2 indicates the first row. @image4 follows the offsets down the left column. Hold on the width row.
+
+**1:18–2:06 · Memory viewer**
+
+[Load frame-addresses.png](../../../assets/illustrations/office-video/frame-addresses.png) as @image1.
+
+Zoom to the middle column of the new @image1. @image4 points to 0x1010. @image2 follows the four addresses and stops at 0x1013.
+
+## Episode 37 · [Why does the editor say minus 124?](37-why-negative.md)
+
+**0:29–1:19 · Projector**
+
+[Load frame-signed-byte.png](../../../assets/illustrations/office-video/frame-signed-byte.png) as @image1.
+
+Use @image1 on the projector. @image2 points to the two set bits on the left. @image3 reveals the signed column when asked.
+
+**1:19–2:07 · Full-screen insert**
+
+[Load frame-unsigned-load.png](../../../assets/illustrations/office-video/frame-unsigned-load.png) as @image1.
+
+Switch @image1 to the RV64 register viewer. Zoom to the final letter of lbu. @image2 keeps the two endings 84 visible together.
+
+## Episode 38 · [Why shift by eight bits?](38-move-eight-places.md)
+
+**0:29–1:18 · Full-screen insert**
+
+[Load frame-shift.png](../../../assets/illustrations/office-video/frame-shift.png) as @image1.
+
+Put @image1 full screen. @image2 indicates the low eight positions before the shift. @image5 moves a paper copy of 00000011 one group left.
+
+**1:18–2:06 · Office display**
+
+[Load frame-double.png](../../../assets/illustrations/office-video/frame-double.png) as @image1.
+
+Load the doubling table as @image1 on the office display. Reveal the row for four movements, then pause before the last row.
+
+## Episode 39 · [How do two bytes become 900?](39-put-the-byte-in-place.md)
+
+**0:28–1:20 · Full-screen insert**
+
+[Load frame-join.png](../../../assets/illustrations/office-video/frame-join.png) as @image1.
+
+Zoom to @image1. @image2 traces the divider between the bytes. @image3 covers the answer and uncovers one half at a time.
+
+**1:20–2:07 · Projector**
+
+[Load frame-overlap.png](../../../assets/illustrations/office-video/frame-overlap.png) as @image1.
+
+@image2 brings up the second @image1. @image3 points to the fours place in both panels. Pause on the right before revealing the results.
+
+## Episode 40 · [Why read the two zeros?](40-four-reads.md)
+
+**0:30–1:19 · Monitor**
+
+[Load frame-loop.png](../../../assets/illustrations/office-video/frame-loop.png) as @image1.
+
+Show @image1 on the monitor. @image2 draws an imaginary line below the two starting values. @image4 traces from next_byte to the branch.
+
+**1:19–2:11 · Office display**
+
+[Load frame-loop-trace.png](../../../assets/illustrations/office-video/frame-loop-trace.png) as @image1.
+
+Replace @image1 with the four rows. @image5 reveals them one at a time. @image4 holds a finger over the next byte on his printout.
+
+## Episode 41 · [How can we use the same code twice?](41-one-reader-twice.md)
+
+**0:28–1:19 · Monitor**
+
+[Load frame-call.png](../../../assets/illustrations/office-video/frame-call.png) as @image1.
+
+Zoom to @image1. @image2 points at the first call. Cover the highlighted line with a strip of paper while @image5 follows the second call.
+
+**1:19–2:06 · Projector**
+
+[Load frame-return.png](../../../assets/illustrations/office-video/frame-return.png) as @image1.
+
+Load the register table as @image1. @image5 points down the saved column. @image2 pauses on the row with fields plus four.
+
+## Episode 42 · [Did we get all 24 bytes?](42-short-read.md)
+
+**0:29–1:18 · Office display**
+
+[Load frame-fill.png](../../../assets/illustrations/office-video/frame-fill.png) as @image1.
+
+Use @image1 on the office screen. Cover the lower two rows. @image2 points to Received. @image3 reveals the next row after giving her answer.
+
+**1:18–2:06 · Full-screen insert**
+
+[Load frame-eof.png](../../../assets/illustrations/office-video/frame-eof.png) as @image1.
+
+Switch @image1 to the incomplete input diagram. Hold the middle box while @image3 reads the zero. @image2 points back to the empty final slot on paper.
+
+## Episode 43 · [Does a file name tell us what’s inside?](43-check-the-label.md)
+
+**0:29–1:19 · Monitor**
+
+[Load frame-prefix.png](../../../assets/illustrations/office-video/frame-prefix.png) as @image1.
+
+Zoom to @image1 on the desk monitor. @image4 indicates the first eight bytes. @image2 moves down to the two groups of four.
+
+**1:19–2:08 · Full-screen insert**
+
+[Load frame-mismatch.png](../../../assets/illustrations/office-video/frame-mismatch.png) as @image1.
+
+Switch @image1 to the two length columns. Cover the final values. @image3 points to the first zero on each side. Reveal the last pair together.
+
+## Episode 44 · [What if the picture is one row too tall?](44-too-tall.md)
+
+**0:30–1:19 · Office display**
+
+[Load frame-bounds.png](../../../assets/illustrations/office-video/frame-bounds.png) as @image1.
+
+Show @image1 on the office screen. @image5 points to the third case. @image2 then indicates the row with a width of zero.
+
+**1:19–2:10 · Full-screen insert**
+
+[Load frame-fit.png](../../../assets/illustrations/office-video/frame-fit.png) as @image1.
+
+Change @image1 to the three margin instructions. @image2 follows the calculation for the shorter picture. @image5 uncovers the final subtraction.
+
+## Episode 45 · [How do we put 190 on the screen?](45-print-the-margin.md)
+
+**0:29–1:20 · Projector**
+
+[Load frame-places.png](../../../assets/illustrations/office-video/frame-places.png) as @image1.
+
+Zoom to @image1. @image2 uses the four rows as a place-value chart. @image4 counts the tens on his fingers. Hold before showing the units.
+
+**1:20–2:09 · Full-screen insert**
+
+[Load frame-digits.png](../../../assets/illustrations/office-video/frame-digits.png) as @image1.
+
+Replace @image1 with the buffer display. @image3 points at the decimal character codes and @image2 points to the corresponding digits above them.
+
+## Episode 46 · [Can we check the layout before we record?](46-check-the-placement.md)
+
+**0:29–1:16 · Terminal**
+
+[Load frame-terminal.png](../../../assets/illustrations/office-video/frame-terminal.png) as @image1.
+
+Zoom to @image1 on the terminal. @image3 points to the less-than sign. Reveal the output and hold for three seconds before showing the status.
+
+**1:16–2:11 · Full-screen insert**
+
+[Load frame-result.png](../../../assets/illustrations/office-video/frame-result.png) as @image1.
+
+Change @image1 to the grid run. @image5 opens her sketch. Cover the calculations while @image4 checks across and @image3 checks down, then reveal both.
+
+## Episode 47 · [What happens if the last byte is missing?](47-one-byte-short.md)
+
+**0:29–1:19 · Monitor**
+
+[Load shell-prefix-length.png](../../../assets/illustrations/office-video/shell-prefix-length.png) as @image1.
+
+Show the first line of @image1 on the monitor. @image2 points left of the pipe. @image4 reads the number immediately below it. Reveal the second command.
+
+**1:19–2:07 · Full-screen insert**
+
+[Load shell-prefix-cut.png](../../../assets/illustrations/office-video/shell-prefix-cut.png) as @image1.
+
+Load the height panels into @image1. Zoom to offset 23 on the left. @image4 moves across to the same spot on the right.
+
+## Episode 48 · [Is the difference at 18 or 19?](48-eighteen-or-nineteen.md)
+
+**0:29–1:18 · Terminal**
+
+[Load shell-first-change.png](../../../assets/illustrations/office-video/shell-first-change.png) as @image1.
+
+@image2 points to 16 in the first command on @image1. @image3 uncovers the second comparison. Zoom to byte 19.
+
+**1:18–2:08 · Projector**
+
+[Load shell-two-scales.png](../../../assets/illustrations/office-video/shell-two-scales.png) as @image1.
+
+Put the table into @image1. @image3 covers the offset column. @image4 finds 05 and 03. @image2 reveals the column beside 19.
+
+## Episode 49 · [Why is the report empty when I can see a message?](49-empty-report.md)
+
+**0:29–1:18 · Office display**
+
+[Load shell-two-streams.png](../../../assets/illustrations/office-video/shell-two-streams.png) as @image1.
+
+Use the three boxes on @image1. @image2 points to the two lines in the last box. Keep both visible while @image3 reads them.
+
+**1:18–2:07 · Full-screen insert**
+
+[Load shell-output-files.png](../../../assets/illustrations/office-video/shell-output-files.png) as @image1.
+
+Show @image1 with the two file views. @image3 indicates the empty file on the left. @image2 reveals the message on the right.
+
+## Episode 50 · [Which command gave us zero?](50-three-statuses.md)
+
+**0:29–1:20 · Projector**
+
+[Load shell-pipeline.png](../../../assets/illustrations/office-video/shell-pipeline.png) as @image1.
+
+Show @image1 on the office projector. @image4 points to the first box and @image5 follows the ordinary output to the last one.
+
+**1:20–2:12 · Terminal**
+
+[Load shell-statuses.png](../../../assets/illustrations/office-video/shell-statuses.png) as @image1.
+
+Zoom to the new @image1. @image2 covers the line of statuses, asks for three predictions and then reveals the entire line at once.
+
+## Episode 51 · [Which file do I open to change the program?](51-which-file.md)
+
+**0:30–1:20 · Monitor**
+
+[Load edit-build-run.png](../../../assets/illustrations/office-video/edit-build-run.png) as @image1.
+
+Show @image1 on the office monitor. @image2 covers the middle box and @image3 points at the box on the right. Reveal the middle box when they reach GCC.
+
+**1:20–2:09 · Full-screen insert**
+
+[Load two-files.png](../../../assets/illustrations/office-video/two-files.png) as @image1.
+
+Load the two file descriptions into @image1. @image3 points to the words C source file. @image2 traces the steps on the left.
+
+## Episode 52 · [Where does a C program begin?](52-where-to-begin.md)
+
+**0:28–1:20 · Text editor**
+
+[Load heading-source.png](../../../assets/illustrations/office-video/heading-source.png) as @image1.
+
+Zoom to @image1. @image4 points at line one. @image2 brackets lines four through seven and returns to the highlighted line.
+
+**1:20–2:10 · Full-screen insert**
+
+[Load heading-flow.png](../../../assets/illustrations/office-video/heading-flow.png) as @image1.
+
+Replace @image1 with the side-by-side view. Cover the terminal. Let @image4 read the two statements before @image2 reveals the output.
+
+## Episode 53 · [How do I get my message on the screen?](53-run-the-heading.md)
+
+**0:30–1:21 · PowerShell**
+
+[Load heading-windows.png](../../../assets/illustrations/office-video/heading-windows.png) as @image1.
+
+Show @image1. @image5 indicates the file name and follows the build command to its last word. Zoom to the line starting with dot and backslash.
+
+**1:21–2:10 · Bash**
+
+[Load heading-bash.png](../../../assets/illustrations/office-video/heading-bash.png) as @image1.
+
+Switch @image1 to the Bash terminal. @image3 points out the slash and the absence of a file extension. @image2 compares the two output lines.
+
+## Episode 54 · [Why is the compiler pointing at the next line?](54-line-above.md)
+
+**0:29–1:18 · Editor and diagnostic**
+
+[Load heading-diagnostic.png](../../../assets/illustrations/office-video/heading-diagnostic.png) as @image1.
+
+Load @image1. @image5 indicates the word before in the shortened diagnostic. @image2 follows the code up from return to the preceding line.
+
+**1:18–2:07 · Projector**
+
+[Load heading-repair.png](../../../assets/illustrations/office-video/heading-repair.png) as @image1.
+
+Use the second @image1 on the projector. @image3 covers the right side. @image5 points to the quote and parenthesis. Reveal the semicolon last.
+
+## Episode 55 · [I saved my changes. Why is the old heading still there?](55-old-heading.md)
+
+**0:29–1:20 · PowerShell**
+
+[Load heading-check.png](../../../assets/illustrations/office-video/heading-check.png) as @image1.
+
+Bring @image1 onto the monitor. @image4 points to the saved line. @image2 follows the check to its final option and waits.
+
+**1:20–2:08 · Full-screen insert**
+
+[Load heading-pair.png](../../../assets/illustrations/office-video/heading-pair.png) as @image1.
+
+Change @image1 to the two program names. @image2 touches the word grid after the output option. @image4 reads each command before the output is revealed.
+
+## Episode 56 · [Can I change the width in just one place?](56-change-the-width.md)
+
+**0:29–1:20 · Text editor**
+
+[Load heading-variables.png](../../../assets/illustrations/office-video/heading-variables.png) as @image1.
+
+Zoom to @image1. @image2 indicates each part of the highlighted line from left to right. @image5 traces the uses of width and spare.
+
+**1:20–2:12 · Full-screen insert**
+
+[Load heading-margins.png](../../../assets/illustrations/office-video/heading-margins.png) as @image1.
+
+Load the table into @image1. @image3 covers the answer columns. @image5 predicts the margins, then @image2 reveals the row for 901.
+
+<!-- Earlier local cues retained for comparison. The published labels above keep episode numbers and shot headings visible across Markdown lists.
+**1:32–2:19 · Projector**
+**0:00–0:40 · Monitor**
+**0:40–1:24 · Full screen**
+**1:24–2:20 · Monitor**
+**2:20–3:09 · Monitor**
+**0:43–1:31 · Projector**
+**2:17–3:04 · Projector**
+**0:00–0:48 · Monitor**
+**0:00–0:48 · Full screen**
+**0:48–1:39 · Projector**
+**1:39–2:34 · Projector**
+**2:34–3:24 · Projector**
+**1:19–2:10 · Monitor**
+**1:21–2:10 · Full screen**
+**1:22–2:15 · Monitor**
+**1:23–2:12 · Monitor**
+**1:19–2:08 · Projector**
+**1:30–2:27 · Monitor · PowerShell**
+**1:30–2:27 · Monitor · Bash alternative**
+**0:00–0:38 · Monitor**
+**0:38–1:23 · Full screen**
+**1:14–1:57 · Monitor**
+**0:39–1:23 · Projector**
+**1:23–2:10 · Office display**
+**1:27–2:15 · Monitor**
+**2:15–3:02 · Projector**
+**2:15–3:10 · Projector**
+**0:39–1:23 · Full screen**
+**0:34–1:18 · Monitor · PowerShell**
+**0:34–1:18 · Monitor · Bash alternative**
+**0:00–0:35 · Monitor**
+**0:00–0:35 · Monitor · Studio editor**
+**0:00–0:35 · Monitor · Plain-text alternative**
+**1:19–2:13 · Full screen**
+**0:33–1:18 · Monitor**
+**1:18–2:11 · Projector**
+**0:34–1:18 · Projector**
+**1:18–2:08 · Full-screen insert**
+**1:19–2:17 · Full-screen insert**
+**0:31–1:13 · Monitor**
+**1:13–2:02 · Full-screen insert**
+**0:31–1:14 · Monitor**
+**1:14–2:03 · Full-screen insert**
+**0:29–1:09 · Monitor**
+**1:09–1:54 · Full-screen insert**
+**0:34–1:19 · Projector**
+**1:19–2:20 · Full-screen insert**
 -->

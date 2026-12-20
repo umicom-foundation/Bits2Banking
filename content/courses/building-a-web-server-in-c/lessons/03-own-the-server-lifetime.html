@@ -16,10 +16,10 @@
 <p>The following commands configure the existing standalone Framework preset and build only the example target plus its declared dependencies. They do not build all application executables or all test executables. Use a separate build directory when another build is active. Run one stage at a time and stop on an error.</p>
 <pre><code>Set-Location "C:\umicom\Umicom-Applications\framework"
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
-New-Item -ItemType Directory -Force "C:\umicom\_local\logs\web-service"
-cmake --preset windows-ucrt64-debug -B ".\build\web-service-learning" -DUMICOM_BUILD_LEARNING_EXAMPLES=ON -DBUILD_TESTING=OFF 2&gt;&amp;1 | Tee-Object "C:\umicom\_local\logs\web-service\configure.log"
-cmake --build ".\build\web-service-learning" --target umicom-web-local-service-example --parallel 2 2&gt;&amp;1 | Tee-Object "C:\umicom\_local\logs\web-service\build.log"
-&amp; ".\build\web-service-learning\bin\umicom-web-local-service-example.exe" --port 8080 2&gt;&amp;1 | Tee-Object "C:\umicom\_local\logs\web-service\run.log"</code></pre>
+New-Item -ItemType Directory -Force "C:\umicom\_local\log\web-service"
+cmake --preset windows-ucrt64-debug -B ".\build\web-service-learning" -DUMICOM_BUILD_LEARNING_EXAMPLES=ON -DBUILD_TESTING=OFF 2&gt;&amp;1 | Tee-Object "C:\umicom\_local\log\web-service\configure.log"
+cmake --build ".\build\web-service-learning" --target umicom-web-local-service-example --parallel 2 2&gt;&amp;1 | Tee-Object "C:\umicom\_local\log\web-service\build.log"
+&amp; ".\build\web-service-learning\bin\umicom-web-local-service-example.exe" --port 8080 2&gt;&amp;1 | Tee-Object "C:\umicom\_local\log\web-service\run.log"</code></pre>
 <p>The target is declared in <code>cmake/UmicomLocalWebService.cmake</code>, uses C23 and links <code>Umicom::web</code>. Configuration can still require dependencies from the selected Framework composition. The command does not claim that an unprepared machine has them. <code>BUILD_TESTING=OFF</code> means this exercise does not register a test suite; do not describe its manual browser checks as a CTest pass.</p>
 <h2>3. Observe one request</h2>
 <ol><li>Keep the server terminal open.</li><li>Open exactly <code>http://127.0.0.1:8080/</code> in a browser.</li><li>Expect the heading “Umicom local web service.”</li><li>Select the health link and compare its JSON with lesson 1.</li><li>Return to the home page, enter a short message and submit the form. Expect encoded plain text, not a saved record.</li><li>Return to the terminal and press Ctrl+C to stop.</li></ol>
@@ -33,3 +33,11 @@ cmake --build ".\build\web-service-learning" --target umicom-web-local-service-e
 <h2>Exercise</h2><p>Why destroy the server before the service?</p><details><summary>Explanation</summary><p>The server borrows the service while dispatching. Finish serving first, then release the borrower, then the borrowed object. Keeping that order prevents a server from referencing a destroyed service.</p></details>
 
 <nav aria-label="Lesson navigation"><a href="02-routes-and-handlers.html">Previous lesson</a> · <a href="../index.html">Course contents</a> · <a href="04-framing-errors-and-exercises.html">Next lesson</a></nav></article></main><footer><div class="container"><p>Sammy Hegab · Umicom Foundation · MIT. Original explanations and illustrations.</p></div></footer></body></html>
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+New-Item -ItemType Directory -Force "C:\umicom\_local&#92;logs\web-service"
+cmake &#45;&#45;preset windows-ucrt64-debug -B ".\build\web-service-learning" -DUMICOM_BUILD_LEARNING_EXAMPLES=ON -DBUILD_TESTING=OFF 2&amp;gt;&amp;amp;1 | Tee-Object "C:\umicom\_local&#92;logs\web-service\configure.log"
+cmake &#45;&#45;build ".\build\web-service-learning" &#45;&#45;target umicom-web-local-service-example &#45;&#45;parallel 2 2&amp;gt;&amp;amp;1 | Tee-Object "C:\umicom\_local&#92;logs\web-service\build.log"
+&amp;amp; ".\build\web-service-learning\bin\umicom-web-local-service-example.exe" &#45;&#45;port 8080 2&amp;gt;&amp;amp;1 | Tee-Object "C:\umicom\_local&#92;logs\web-service\run.log"&lt;/code&gt;&lt;/pre&gt;
+-->

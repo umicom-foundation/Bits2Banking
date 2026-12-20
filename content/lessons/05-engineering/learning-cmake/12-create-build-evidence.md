@@ -57,7 +57,7 @@ Use a folder you choose for logs. Never place passwords, access tokens, account 
 The following PowerShell example uses the parser lab. The timestamp gives this run a separate folder. Check the result after each command and stop if it failed.
 
 ~~~powershell
-$RunLogs = "C:/umicom/_local/logs/ledger-$(Get-Date -Format yyyyMMdd-HHmmss)"
+$RunLogs = "C:/umicom/_local/log/ledger-$(Get-Date -Format yyyyMMdd-HHmmss)"
 New-Item -ItemType Directory -Force $RunLogs
 cmake -S labs/native/bounded-ledger-line -B build/ledger-line -G Ninja -DBUILD_TESTING=ON 2>&1 | Tee-Object "$RunLogs/configure.log"
 $LASTEXITCODE
@@ -99,3 +99,8 @@ The existing builds-and-diagnostics course follows larger Umicom examples. The b
 ## Continue learning
 
 [Course contents](../../../courses/learning-cmake/index.html) · [Previous: Give generated files one owner and complete dependencies](11-generate-files-once.md)
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+$RunLogs = "C:/umicom/_local&#47;logs/ledger-$(Get-Date -Format yyyyMMdd-HHmmss)"
+-->

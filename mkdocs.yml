@@ -132,11 +132,28 @@ nav:
           - "Ports, USB and networks": start/computer-to-c/02-ports-and-networks.md
           - "Follow data through the network layers": start/computer-to-c/03-network-layers.md
           - "Decimal, binary and hexadecimal": start/computer-to-c/04-number-systems.md
+          - "Logic gates and a file backup": start/computer-to-c/logic-gates-and-a-backup.md
           - "Add two binary numbers": start/computer-to-c/05-add-binary.md
+          - "From a file count to a value in memory": start/computer-to-c/from-counts-to-memory.md
+          - "Where did the third one come from?": start/computer-to-c/05a-full-adder.md
+          - "How can one carry start another?": start/computer-to-c/05b-follow-the-carry.md
+          - "Why did the counter show two?": start/computer-to-c/05c-beyond-one-byte.md
+          - "How does a counter keep its answer?": start/computer-to-c/05d-hold-a-count.md
           - "Store numbers, text and addresses": start/computer-to-c/06-bits-in-memory.md
           - "Practice · Inspect a saved text file": start/computer-to-c/inspect-a-text-file-byte-by-byte.md
+          - "Where does the count start?": start/computer-to-c/06a-record-offsets.md
+          - "Why do the same bytes give two answers?": start/computer-to-c/06b-byte-order.md
+          - "How do I check the bytes myself?": start/computer-to-c/06c-inspect-four-bytes.md
+          - "Find a byte on the second row": simple-steps/read-a-byte-display.md
+          - "Read the first 24 bytes of a PNG": simple-steps/inspect-a-png-header.md
+          - "Identify a PNG header": start/computer-to-c/06d-identify-a-png.md
+          - "Find the width and height": start/computer-to-c/06e-read-image-dimensions.md
+          - "Compare two pictures": start/computer-to-c/compare-two-png-headers.md
           - "Processor families and microcontrollers": start/computer-to-c/07-processor-families.md
           - "Follow one instruction through the processor": start/computer-to-c/08-follow-an-instruction.md
+          - "Which address is the processor using?": start/computer-to-c/08a-address-and-offset.md
+          - "Why did the processor read only two?": start/computer-to-c/08b-load-the-count.md
+          - "Check another copy report": start/computer-to-c/check-a-copy-record.md
           - "Read your first Assembly instructions": start/computer-to-c/09-first-assembly-instructions.md
           - "Print Hello, world! in Assembly": start/computer-to-c/10-assembly-hello.md
           - "Read and echo input in Assembly": start/computer-to-c/11-assembly-input.md
@@ -152,7 +169,30 @@ nav:
               - "Read bytes and echo them": start/computer-to-c/riscv64/02-read-and-echo.md
               - "Load, add and branch": start/computer-to-c/riscv64/03-load-add-and-branch.md
               - "Read a number and check a limit": start/computer-to-c/riscv64/04-read-a-number.md
+              - "Prepare the picture lab on Windows or Linux": simple-steps/prepare-the-frame-lab.md
+              - "Centre a picture without losing a row": start/computer-to-c/riscv64/05-centre-a-picture.md
+              - "Find the width in memory": start/computer-to-c/riscv64/06-find-the-width.md
+              - "Choose the unsigned byte load": start/computer-to-c/riscv64/07-load-an-unsigned-byte.md
+              - "Shift left by one byte": start/computer-to-c/riscv64/08-shift-one-byte.md
+              - "Join the two parts with OR": start/computer-to-c/riscv64/09-join-two-bytes.md
+              - "Read exactly four bytes in a loop": start/computer-to-c/riscv64/10-trace-the-loop.md
+              - "Read the width and height with one routine": start/computer-to-c/riscv64/11-call-the-reader.md
+              - "Fill a buffer before reading its fields": start/computer-to-c/riscv64/12-fill-the-buffer.md
+              - "Check the header before using the numbers": start/computer-to-c/riscv64/13-check-the-header.md
+              - "Check both dimensions before subtracting": start/computer-to-c/riscv64/14-compare-before-subtracting.md
+              - "Write the margin as four digits": start/computer-to-c/riscv64/15-write-four-digits.md
+              - "The complete picture placement program": start/computer-to-c/riscv64/frame-checker-source.md
+              - "Build the picture placement program": simple-steps/build-the-frame-checker.md
+              - "Run the frame checker on both pictures": start/computer-to-c/riscv64/16-run-the-frame-check.md
+              - "Check the placement program one case at a time": simple-steps/check-frame-results.md
+              - "One picture width in five languages": start/computer-to-c/riscv64/compare-width-readers.md
           - "Start learning C": start/computer-to-c/13-start-learning-c.md
+          - "Which file do I edit?": start/computer-to-c/13a-source-and-program.md
+          - "Read a C program from the first line": start/computer-to-c/13b-read-a-c-heading.md
+          - "Save, build and run the heading": start/computer-to-c/13c-save-build-run.md
+          - "Use the first compiler message": start/computer-to-c/13d-first-compiler-message.md
+          - "Why does the old heading still appear?": start/computer-to-c/13e-check-or-build.md
+          - "Name the picture width in C": start/computer-to-c/13f-name-the-margin.md
           - "Follow a cash forecast in C":
               - "Overview": start/computer-to-c/tms-cash-forecast/index.md
               - "Work out the closing balance": start/computer-to-c/tms-cash-forecast/01-calculate-by-hand.md
@@ -389,6 +429,13 @@ nav:
               - "Practise Bash and PowerShell commands": practice/shell/index.md
           - "Short practice courses":
               - "Bash and PowerShell course": lessons/02-programming/shell-practice/index.md
+              - "Find a file with a space in its name": lessons/02-programming/shell-practice/01-navigate-and-quote.md
+              - "Filter lines and file properties": lessons/02-programming/shell-practice/02-compare-pipelines.md
+              - "Check what happened": lessons/02-programming/shell-practice/03-check-command-status.md
+              - "Count the bytes that arrived": lessons/02-programming/shell-practice/04-count-a-prefix.md
+              - "Find the first byte that differs": lessons/02-programming/shell-practice/05-find-a-difference.md
+              - "Separate a result from an error message": lessons/02-programming/shell-practice/06-separate-messages.md
+              - "Check each command in a pipeline": lessons/02-programming/shell-practice/07-check-each-command.md
               - "Bash and PowerShell steps": simple-steps/course-guides/shell-practice.md
               - "Web graphics course": lessons/04-web/web-graphics/index.md
               - "Web graphics steps": simple-steps/course-guides/web-graphics.md
@@ -6137,6 +6184,8 @@ nav:
           - "Check a Studio build command": wiki/studio-build.md
           - "OS and Kernel boot media": wiki/boot-media.md
           - "Course maintenance": wiki/course-maintenance.md
+          - "Review a byte example": wiki/review-a-byte-example.md
+          - "Picture reader messages and exit codes": wiki/picture-reader.md
           - "Repair an offline course after editing a lesson": wiki/repair-an-offline-course-after-editing-a-lesson.md
           - "Setup Centre user guide": umicom/setup-centre-boot-planning.md
           - "Develop Setup Centre": contributing/setup-centre/index.md
@@ -6162,6 +6211,7 @@ nav:
           - Original book catalogue and downloads: books/original-book-catalogue.md
       - Videos:
           - Video series: videos/index.md
+          - "Office video scripts": videos/scripts/meet-umicom/index.md
           - Faith, service and technology: videos/scripts/04-service-through-technology.md
           - What is a computer?: videos/scripts/01-what-is-a-computer.md
           - Git and your first change: videos/scripts/02-git-and-your-first-change.md

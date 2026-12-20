@@ -5,7 +5,7 @@
   "title": "From computers to C",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 8,
+  "revision": 11,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/index.md",
       "kind": "guide",
-      "sha256": "9b7b82ed0f624d264618071597228d3558168717991ab22701f6f316a046caf5"
+      "sha256": "be9a87c587259159a17b0dd51346d75bbf0af8915a941150769984ba606b8809"
     },
     {
       "id": "resource-0706d2453508a6131ab59aba",
@@ -57,7 +57,7 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/04-number-systems.md",
       "kind": "lesson",
-      "sha256": "eaa40a72ebb1c04a7681dacfa901a56825a96523721cd88dfb0a507a838913a6"
+      "sha256": "a631d943a8fd58a9b2a6651098bcc4d5d9fbbdfadc489190c931e1828888bca5"
     },
     {
       "id": "resource-1ca52dda386a0ffec9730594",
@@ -65,7 +65,39 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/05-add-binary.md",
       "kind": "lesson",
-      "sha256": "befa933cdf176a5d95dfbfcab7d4f79d90cba850f92528d500439ea8946c62c4"
+      "sha256": "51ab7f492bd7a8c8dbdb0951dab06ce62427d52e867f0e78db8b6409e824c78b"
+    },
+    {
+      "id": "resource-ac953e67ff1aed5cf462e378",
+      "title": "Where did the third one come from?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/05a-full-adder.md",
+      "kind": "lesson",
+      "sha256": "515c106e7368c0aeeaa77a547edf5136d2f363ff9682db69f41d61874d95a7e1"
+    },
+    {
+      "id": "resource-55fbf703fbb7bf96c55e2469",
+      "title": "How can one carry start another?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/05b-follow-the-carry.md",
+      "kind": "lesson",
+      "sha256": "3ce02670809ad4dbe5bf7b7e9b19192f3ce918343559e7d5a79c859ffe8fc819"
+    },
+    {
+      "id": "resource-a9a3cf93df4727b06e7776c7",
+      "title": "Why did the counter show two?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/05c-beyond-one-byte.md",
+      "kind": "lesson",
+      "sha256": "01d512b7b27d2e509e8b7dace1ba420aed4d19960230abfd5ce5436e79f33241"
+    },
+    {
+      "id": "resource-de3c04a7bdf807609e938b98",
+      "title": "How does a counter keep its answer?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/05d-hold-a-count.md",
+      "kind": "lesson",
+      "sha256": "312962e42dc5d8427bf36ded1f218aab310b9c3d9de302d07599c12ef92331b1"
     },
     {
       "id": "resource-30c122064d6a783b60968d10",
@@ -73,7 +105,47 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/06-bits-in-memory.md",
       "kind": "lesson",
-      "sha256": "9937e425125ab5de8c61ca67b6e2ee1230d6e30704eb8519623135d38f362871"
+      "sha256": "4a6bb9f627932f0c655caddde15ebc78e20783301ef283ee1919369b62b1f1bd"
+    },
+    {
+      "id": "resource-aff07a2c46cd6c51066aa953",
+      "title": "Where does the count start?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/06a-record-offsets.md",
+      "kind": "lesson",
+      "sha256": "c8ff481809afdf5d49cb378d11df868ef57663b2601344ab6f107c495474bb3a"
+    },
+    {
+      "id": "resource-8d936b8e1f94b5bdf923a249",
+      "title": "Why do the same bytes give two answers?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/06b-byte-order.md",
+      "kind": "lesson",
+      "sha256": "71f1c4a3e26eab4e80a00b06abeab4860800e74e021fb186bbc0b0c46b060fc5"
+    },
+    {
+      "id": "resource-943e296f7ab7cb982dc4e517",
+      "title": "How do I check the bytes myself?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/06c-inspect-four-bytes.md",
+      "kind": "lesson",
+      "sha256": "252acd06b78c50c57cc3fb0e3547d1107377af11a757bf98e3c22665404cdbf7"
+    },
+    {
+      "id": "resource-8cd09a62afd700f131873682",
+      "title": "How does a file identify itself as a PNG?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/06d-identify-a-png.md",
+      "kind": "lesson",
+      "sha256": "657d64ef02c85cae346a55f205c59bf0afa6e3dfd6a11f8d60e94e25e521731f"
+    },
+    {
+      "id": "resource-5e87edb6eadff6a7b9e84f07",
+      "title": "Where does a picture keep its size?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/06e-read-image-dimensions.md",
+      "kind": "lesson",
+      "sha256": "80d853dc9ba5b06d2cd7723182361c678f61ae1819e59fcbe9652ac537f4f34e"
     },
     {
       "id": "resource-a153148aba2857ce01a3ea71",
@@ -81,7 +153,7 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/07-processor-families.md",
       "kind": "lesson",
-      "sha256": "764acec2735fd88ada157f91137f8e39173946deb1af580ac00fafa26438c601"
+      "sha256": "fc2d07c173c6ae3552d75a0d43e3397f6eef26b903db0500b2d47daca840573e"
     },
     {
       "id": "resource-a3785eb6a22feaf04fe80945",
@@ -89,7 +161,23 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/08-follow-an-instruction.md",
       "kind": "lesson",
-      "sha256": "ad9bb7138d207984895052a283adb5762f5444f6b827cabca8d63a6f54d4d73a"
+      "sha256": "5ec0aab8cded9a49ec35c57c5be4e3e3a78d8b45d6aac85c2267e05f144e8556"
+    },
+    {
+      "id": "resource-217e3f61f5f22cb474090d02",
+      "title": "Which address is the processor using?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/08a-address-and-offset.md",
+      "kind": "lesson",
+      "sha256": "14307e739d13526021f1166ac1b404c0d1a404a653bdfa1e5f7ba396c338f3ce"
+    },
+    {
+      "id": "resource-8408d1b00adc3e1d0f1a0ad1",
+      "title": "Why did the processor read only two?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/08b-load-the-count.md",
+      "kind": "lesson",
+      "sha256": "ddd0bdf2e569aacd4c8978601aa1a7a50f5a115d6b94db2f9ae94dec495d6742"
     },
     {
       "id": "resource-82394923d23e3f21d5591eea",
@@ -97,7 +185,7 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/09-first-assembly-instructions.md",
       "kind": "lesson",
-      "sha256": "5cf7d34a662d663e6355e0f60406cb284f9cd4af85a93207dedd7b2e5b7d6e66"
+      "sha256": "3de1d1f85b519ea2a399e54102972402b9c888e8cd9a345290aba476dd55e1c3"
     },
     {
       "id": "resource-4ac588ab340154048477cae2",
@@ -129,7 +217,55 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/13-start-learning-c.md",
       "kind": "lesson",
-      "sha256": "3ffb9b1c682d6126b2a9fef212bac1729e3bdbec691bf3b2aaa74e3eaf3b7295"
+      "sha256": "669cbc3fe66dfc8ba839c114ab4f4f12e2b65ebd3bba4c5456e8d81dadee9462"
+    },
+    {
+      "id": "resource-7a2eeffee2c73d8226ccbcf5",
+      "title": "Which file do I edit?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/13a-source-and-program.md",
+      "kind": "lesson",
+      "sha256": "ec3d4bc43167fd1b23e0d846490d67bafa65537a912669810e22187121d0d352"
+    },
+    {
+      "id": "resource-b61a3033f07544e1995d0f9d",
+      "title": "Read a C program from the first line",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/13b-read-a-c-heading.md",
+      "kind": "lesson",
+      "sha256": "542b8e3d1871f3ed8b2b6bd62db409322565b50582230a4111cd277368d5fa69"
+    },
+    {
+      "id": "resource-632f987a2ab6635b275b9d45",
+      "title": "Save, build and run the heading",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/13c-save-build-run.md",
+      "kind": "lesson",
+      "sha256": "5e4f6a71f0f48e3e5802ee8f8c476c3af378003fd1c12f4e43b70f86156f0746"
+    },
+    {
+      "id": "resource-219c4ddf7d19e44bb02736d3",
+      "title": "Use the first compiler message",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/13d-first-compiler-message.md",
+      "kind": "lesson",
+      "sha256": "6b4e303c7ebdfceb310aa06134638d0427ae1d6daf80f8836129a9b954de87ff"
+    },
+    {
+      "id": "resource-7d339f9567e830056e59aaec",
+      "title": "Why does the old heading still appear?",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/13e-check-or-build.md",
+      "kind": "lesson",
+      "sha256": "b02c70f654212562860bc00f97c46fc0ef5763af2a8e34576b4115072b2e17fd"
+    },
+    {
+      "id": "resource-7c2ff9b4ac56f9440e0b46e2",
+      "title": "Name the picture width in C",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/13f-name-the-margin.md",
+      "kind": "lesson",
+      "sha256": "44685b0653717227e8d248c3c3804883d43e8ab46b7ba78c0b98d1688e6c79ba"
     },
     {
       "id": "resource-17319ffb01dab81de015c891",
@@ -137,7 +273,31 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/14-c-to-machine-code.md",
       "kind": "lesson",
-      "sha256": "bd9061c75c71257742028ff444e06eff37f018d10a47e3863db5bae36b255fc2"
+      "sha256": "8845b1968d08d4da2d8e036450a2407be4f2b81b2d74024ef51856ab0126d6be"
+    },
+    {
+      "id": "resource-03ef7157c2a217f607421b6c",
+      "title": "Check another copy report",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/check-a-copy-record.md",
+      "kind": "lesson",
+      "sha256": "5605712d04aa5627fa570b5b241f3a6b6ed802e10d8c3a9a513a49726b45bc73"
+    },
+    {
+      "id": "resource-f5638eb656aca35b112217ad",
+      "title": "Compare two pictures using their headers",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/compare-two-png-headers.md",
+      "kind": "lesson",
+      "sha256": "f71c985cb83092ec93190f3daf1403b9d2495ea5894d51e238e0098d01fea7eb"
+    },
+    {
+      "id": "resource-989108d0af6876a860b3ed3b",
+      "title": "From a file count to a value in memory",
+      "topic": "computer-to-c",
+      "path": "content/start/computer-to-c/from-counts-to-memory.md",
+      "kind": "lesson",
+      "sha256": "ebc97ee9d6fd501444412acf876ab854c8ad6fd6d9343ee32f3375cbeaedb3eb"
     },
     {
       "id": "resource-b0075986426a583686424dd5",
@@ -153,7 +313,367 @@
       "topic": "computer-to-c",
       "path": "content/start/computer-to-c/logic-gates-and-a-backup.md",
       "kind": "lesson",
-      "sha256": "8e212c9cbd2fed092c2f2781f365a58d40230f49c68244314c2926bc525e56e2"
+      "sha256": "5c360fa8fc1dd7ca72fbab6e6711b1a01a40897af1f85b74b05fa48effa3c0ac"
+    },
+    {
+      "id": "resource-179a0fd5f77acf7c06c04f59",
+      "title": "Why the twos column has three inputs",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/three-inputs.png",
+      "kind": "image",
+      "sha256": "d23f961e86a994608eb67f52685e9f22b75f54b8728208a7459eb4fb5b6e9e53"
+    },
+    {
+      "id": "resource-b211e3ea409f63fe37e57c65",
+      "title": "A full adder counts the ones in a column",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/full-adder-cases.png",
+      "kind": "image",
+      "sha256": "6ea23538fafa630b24d51a510ffc596c9e48d0d8206d753fbcc2b353afc458d6"
+    },
+    {
+      "id": "resource-7827467fffdd262199f07971",
+      "title": "Six files here and three more there",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/count-columns.png",
+      "kind": "image",
+      "sha256": "6c569423313003f684c6c18724d4994776f107cec6ef19423ad8fad14125379c"
+    },
+    {
+      "id": "resource-d0a30cbd1ef47b10bd95c339",
+      "title": "Read the carry from one row to the next",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/carry-path.png",
+      "kind": "image",
+      "sha256": "fe7c54fcc6f7afa5212c4ae6806094c418f769c852ff54dbe5e59beca72b7c24"
+    },
+    {
+      "id": "resource-46dae361beccd00037a9a127",
+      "title": "Three more files after 255",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/byte-limit.png",
+      "kind": "image",
+      "sha256": "197cbaff51b33ec8034829021e3671e7d982527b5df7080573cebeba1db06a10"
+    },
+    {
+      "id": "resource-0984c885d48b7d998d381b09",
+      "title": "Keep the next place as well",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/wide-count.png",
+      "kind": "image",
+      "sha256": "7f6e39bd7a5802807e74c26fabafc16c22a310ff58a5819ca1f83947d1c6a34f"
+    },
+    {
+      "id": "resource-605230b4b535cf756dfd9b08",
+      "title": "When can a register change?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/hold-edge.png",
+      "kind": "image",
+      "sha256": "8f2ef2a02eac709bcd2f05ff15df27891680a5848c9d3ab33cdc96d41d8f72d3"
+    },
+    {
+      "id": "resource-173fbbcc4c19123e1c9da514",
+      "title": "Follow the stored value at each rising edge",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/capture-count.png",
+      "kind": "image",
+      "sha256": "aef30438633e74f617a04a5a77d7e47e5fc07f6752f93a4fbaa5ea184645db2e"
+    },
+    {
+      "id": "resource-48f659ffa132e55b987aa9b2",
+      "title": "A four-byte copy report",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/record-layout.png",
+      "kind": "image",
+      "sha256": "0e23d3180aeaee64b005287b20e2b1099702d6d7caf5defc46bfcf32c0e95131"
+    },
+    {
+      "id": "resource-35cdd95ee955cfd7136bf580",
+      "title": "Find the start of the count",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/offset-ruler.png",
+      "kind": "image",
+      "sha256": "9f45fb3954aebcc7e35d2bb0f492bd9b9db8bfd996dfac225f63c92846bb7f86"
+    },
+    {
+      "id": "resource-4441a8782a3e28efddc96c42",
+      "title": "Read the low byte first",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/byte-weights.png",
+      "kind": "image",
+      "sha256": "9c53266227362575d95423aa26b9a030f37d9d3d21ab7e21c553f1435f8655bd"
+    },
+    {
+      "id": "resource-202f4e6f19de1b5c7d8aeebe",
+      "title": "What if the high byte came first?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/swapped-weights.png",
+      "kind": "image",
+      "sha256": "fee04af3bf739a8931af56e73201352dc963fec09ae81c14168577b2ea34875b"
+    },
+    {
+      "id": "resource-27e1620f54574eb8b308fa80",
+      "title": "Check four bytes in PowerShell",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/powershell-bytes.png",
+      "kind": "image",
+      "sha256": "a1a55ceec6c6e1baff0bd1cf652ead7a4e0bcc62a5f86027ee9be17e31a7ea25"
+    },
+    {
+      "id": "resource-d340817ee27d818307f94e7c",
+      "title": "Check the same bytes in Bash",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/bash-bytes.png",
+      "kind": "image",
+      "sha256": "714fe28077484fc62fba13e8da678678851820fd917e20db514c836fa9a619a0"
+    },
+    {
+      "id": "resource-ed267af2362c76284b6ff6b6",
+      "title": "Place the report at address 0x1000",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/record-in-memory.png",
+      "kind": "image",
+      "sha256": "6fa1880c5e702a001616b7777f6de8b2dbf3ff71522bc23d3a157b3a711fb923"
+    },
+    {
+      "id": "resource-a6021ccd471153b5db8fd3f6",
+      "title": "One address for the instruction, another for data",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/pc-and-base.png",
+      "kind": "image",
+      "sha256": "adf4660e602ba802abdf7951b1a301d16eb9701abe46fd16a051b541134e3e9a"
+    },
+    {
+      "id": "resource-c9ca21fbe0216d0abf4889fb",
+      "title": "A byte load takes just one byte",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/byte-load.png",
+      "kind": "image",
+      "sha256": "08b73f1e0cda31c10828aea3c3bae0d9adc7c693cf530119460acf2e932b0b88"
+    },
+    {
+      "id": "resource-fc4632cc1feb8887f20d7db6",
+      "title": "A halfword load takes two bytes",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/halfword-load.png",
+      "kind": "image",
+      "sha256": "5c7defe61532697eea1fa785fc3d55c6de3da12e5cffc45524bd5603844cfdb9"
+    },
+    {
+      "id": "resource-41e1b7977e527230d7839bf8",
+      "title": "Read the first 24 bytes of record-layout.png",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/png-first-row.png",
+      "kind": "image",
+      "sha256": "193d116675fb5b1dfd00b0ca811251107fe6da55f3b551d21b3730ba24a6dd6b"
+    },
+    {
+      "id": "resource-fd5564a1462735dc2061614b",
+      "title": "Find the image header",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/png-field-map.png",
+      "kind": "image",
+      "sha256": "315c290fc44685fe0c396ab8b4ad9e9b87cd3aaf6bf202c004a2299ea7dc4f7a"
+    },
+    {
+      "id": "resource-c044208e7676a01bab86388d",
+      "title": "Find the width in pixels",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/png-width.png",
+      "kind": "image",
+      "sha256": "7fe5c890f8a6a82e125a385f53605b2f4713a1bd4c6239c1ba2dc7082e192582"
+    },
+    {
+      "id": "resource-51c6a760514aa18e73a2c1dd",
+      "title": "Read the height in the same order",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/png-height.png",
+      "kind": "image",
+      "sha256": "c52dbb088925e1669e14bd8e9058adc23547e47e68213fb3e274aa959f887073"
+    },
+    {
+      "id": "resource-b4e5dc7a276ce2c0f3ba4ddb",
+      "title": "Read a row, then a column",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/learning-c/c-release-grid.png",
+      "kind": "image",
+      "sha256": "7ba54966156e29ebb5425d64aaf0211996068da36dbda558e2414bf482954274"
+    },
+    {
+      "id": "resource-cdf51b723fe2361bebee0ae4",
+      "title": "Find a byte on the second row",
+      "topic": "computer-to-c",
+      "path": "content/simple-steps/read-a-byte-display.md",
+      "kind": "guide",
+      "sha256": "bd21f1ed246b6af6fe3a114b03f2ac42a193ac2ee8d9159fc94c171f597cb558"
+    },
+    {
+      "id": "resource-609a5d25e5b476246c200c32",
+      "title": "Read the first 24 bytes of a PNG",
+      "topic": "computer-to-c",
+      "path": "content/simple-steps/inspect-a-png-header.md",
+      "kind": "guide",
+      "sha256": "1b44214d5a8f21fee9c6d3b7326bbfef76e899112b34a89993127a26abe1cf96"
+    },
+    {
+      "id": "resource-298483ecccea9144ad6791dd",
+      "title": "From a text file to a running program",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/edit-build-run.png",
+      "kind": "image",
+      "sha256": "dc4e7a52613f8a1e89c84be6057cedfb2029afdfad268fe7637e93b96e61aef6"
+    },
+    {
+      "id": "resource-bb9f6715dee2564b530ba194",
+      "title": "Two files in the same Windows folder",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/two-files.png",
+      "kind": "image",
+      "sha256": "92528b03aa8fbe2a2e2f7b4052a7f36da8c95e763b9d6712350839c66eb1f79f"
+    },
+    {
+      "id": "resource-8361952e21fc076d45e3dc41",
+      "title": "Read caption.c before you type it",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/heading-source.png",
+      "kind": "image",
+      "sha256": "ee874a9ab138662d386fdd632c0a1575f55d405a5c51576b2fd117be8d721c8d"
+    },
+    {
+      "id": "resource-819944a0473e04aff8b7bc2e",
+      "title": "What will the terminal show?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/heading-flow.png",
+      "kind": "image",
+      "sha256": "a622cf3f7c3c70eec4abe05dd0503a1ed52bcf1a0a180314e22dfbd9bde3abb9"
+    },
+    {
+      "id": "resource-526cba40f11334e09fcdf5c0",
+      "title": "Build the heading in PowerShell",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/heading-windows.png",
+      "kind": "image",
+      "sha256": "13798909991e0277a2a831e0d35e9a3e701f1a308a6c9e75495bdef6e6aa66e7"
+    },
+    {
+      "id": "resource-1c35dc18d1ab0f88987a50c6",
+      "title": "Build the heading in Bash",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/heading-bash.png",
+      "kind": "image",
+      "sha256": "227d87a7c623e31062586b9122fa77f6aa988aa8f02820bd7402ce2355364afa"
+    },
+    {
+      "id": "resource-ad1c1529f8cf848ab1e85854",
+      "title": "Where did the compiler stop?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/heading-diagnostic.png",
+      "kind": "image",
+      "sha256": "47e56c6768a9e57f164a3847abcb34cf4ae8f98881ed2adc57517ca0caf254ab"
+    },
+    {
+      "id": "resource-dd7eb9aa601dee46473ac978",
+      "title": "Read back to the end of the call",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/heading-repair.png",
+      "kind": "image",
+      "sha256": "b19d89e42c30b33ec8326f7c9926849406ba4c28811e2b1ea16d9c7577dabfd5"
+    },
+    {
+      "id": "resource-a742f3417b9579b2cbb88494",
+      "title": "A check can leave the old program in place",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/heading-check.png",
+      "kind": "image",
+      "sha256": "46f7c6df463929ac3baf14f2ed24b8568d119e1561512715d4de3c2b5c1ed783"
+    },
+    {
+      "id": "resource-1524752cdef0bd7bb17303fa",
+      "title": "Keep both programs for comparison",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/heading-pair.png",
+      "kind": "image",
+      "sha256": "151d14a0567e965512b68aee74973b0d9e883b7aa379343c46b3fe9aa3b84d27"
+    },
+    {
+      "id": "resource-f976a4652f0461c1a9ce75b4",
+      "title": "Name the two measurements",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/heading-variables.png",
+      "kind": "image",
+      "sha256": "2ebab5477c92c005d31d37d0bc2f9ee970529193d551d26e91332fac74d7d235"
+    },
+    {
+      "id": "resource-ef9f47ea425695a4a12d320d",
+      "title": "What if the grid is a column wider?",
+      "topic": "computer-to-c",
+      "path": "content/assets/illustrations/office-video/heading-margins.png",
+      "kind": "image",
+      "sha256": "37f8594003abe25f0a767cb7118c755f4717f9bbfa395fc3727077b9186013fa"
+    },
+    {
+      "id": "resource-f4a891fb67e7812dcfcf237e",
+      "title": "Office conversation 51 — Which file do I open to change the program?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/51-which-file.md",
+      "kind": "guide",
+      "sha256": "0d393784389a8b45dad4766ac8a89d0dbb28699ba0b72d22d2247c737f4ef01d"
+    },
+    {
+      "id": "resource-75649c1cc4539d06feea8ddf",
+      "title": "Office conversation 52 — Where does a C program begin?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/52-where-to-begin.md",
+      "kind": "guide",
+      "sha256": "072d27aff10b3d72b74b2900da437828f9a91367f683b1257041842bca165f12"
+    },
+    {
+      "id": "resource-9941986a4e263f3cc475243c",
+      "title": "Office conversation 53 — How do I get my message on the screen?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/53-run-the-heading.md",
+      "kind": "guide",
+      "sha256": "1cc598b48655dd0b030e1e248db6791713940da66e9c403f5d149dd6c56343cd"
+    },
+    {
+      "id": "resource-d1afb6eda5abae16e128340a",
+      "title": "Office conversation 54 — Why is the compiler pointing at the next line?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/54-line-above.md",
+      "kind": "guide",
+      "sha256": "65f6f5c5c9fb8d5046e26f0052f8e928b168f37adb9dc0e9fe8428ef9dc5dc9d"
+    },
+    {
+      "id": "resource-33c20382ecc154611efd2e0a",
+      "title": "Office conversation 55 — I saved my changes. Why is the old heading still there?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/55-old-heading.md",
+      "kind": "guide",
+      "sha256": "a893a1e716cf142fd737aa6e3256647fb0b48acaefd6f51bd95fca1fa2acaa86"
+    },
+    {
+      "id": "resource-d67ccd04c8c929796f85a252",
+      "title": "Office conversation 56 — Can I change the width in just one place?",
+      "topic": "computer-to-c",
+      "path": "content/videos/scripts/meet-umicom/56-change-the-width.md",
+      "kind": "guide",
+      "sha256": "bde99a1df88c3ac699718cd4549e61fc2d32d918f0458dc7051da925b4fd6167"
+    },
+    {
+      "id": "resource-a241d08e7e4bcbc29351b50f",
+      "title": "caption.c — Print the first heading for the picture layout exercise.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-caption/caption.c",
+      "kind": "example",
+      "sha256": "f565b50d6d88a7794f618924f1424e3e9e267ddefb8f3f83af0b94d905ab2069"
+    },
+    {
+      "id": "resource-dfccc8371739c58149f247ae",
+      "title": "margin.c — Calculate both horizontal margins without losing a spare column.",
+      "topic": "computer-to-c",
+      "path": "labs/native/picture-caption/margin.c",
+      "kind": "example",
+      "sha256": "c48c06053f0805a0145b16718b9d65aed5d522ea3e15b1bd6caac9ada3355a6f"
     }
   ]
 }

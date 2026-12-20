@@ -28,8 +28,8 @@ Checking only that the parser succeeded would miss division by zero. Running onl
 After building the test executables, this command runs the Umicom C tests from the repository directory:
 
 ```text
-New-Item -ItemType Directory -Force ./_local/logs
-ctest --preset windows-ucrt64-debug --output-on-failure --no-tests=error --output-log ./_local/logs/compiler-tests.log
+New-Item -ItemType Directory -Force C:/umicom/_local/log
+ctest --preset windows-ucrt64-debug --output-on-failure --no-tests=error --output-log C:/umicom/_local/log/compiler-tests.log
 ```
 
 Use a private log directory when retaining reports. Record the source revision, compiler, configuration and test command. A passing result from an earlier executable does not qualify a new source change. If no tests are discovered, investigate the configure step instead of calling the run successful.
@@ -63,3 +63,9 @@ Open `umicom-c/tests/test_roundtrip_corpus.c` in your Umicom source collection. 
 
 <!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
 [Course outline · Building a Compiler in C](index.md)
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+New-Item -ItemType Directory -Force ./_local&#47;logs
+ctest &#45;&#45;preset windows-ucrt64-debug &#45;&#45;output-on-failure &#45;&#45;no-tests=error &#45;&#45;output-log ./_local&#47;logs/compiler-tests.log
+-->

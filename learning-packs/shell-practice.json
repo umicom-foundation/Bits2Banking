@@ -5,7 +5,7 @@
   "title": "Shell practice with Bash and PowerShell",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 1,
+  "revision": 3,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "shell-practice",
       "path": "content/lessons/02-programming/shell-practice/index.md",
       "kind": "guide",
-      "sha256": "7193154108f341a4b7798f7559843c341061c337cd8c3257081e46a9e5145389"
+      "sha256": "f2a4bbebcf88f5cbe748a29e98b01d1dd948973f95ce26afac001a1c35cfee29"
     },
     {
       "id": "resource-fc0ce93e47f583a981e38ef2",
@@ -49,7 +49,7 @@
       "topic": "shell-practice",
       "path": "content/lessons/02-programming/shell-practice/03-check-command-status.md",
       "kind": "lesson",
-      "sha256": "36e1a7232ddbd66c889ffcb44f1d71dd5ba097cfbeb494416a359422766b339b"
+      "sha256": "c40eeadd3a8b16723a85b924dd1a1da18acac7b2a911718c22ad8c460eb6239a"
     },
     {
       "id": "resource-665e735e3c5a9356433bf9e4",
@@ -57,7 +57,151 @@
       "topic": "shell-practice",
       "path": "content/simple-steps/course-guides/shell-practice.md",
       "kind": "guide",
-      "sha256": "9095e7108c3037dfea03b6be80cb75f11606584d660bc41231b0b2bb8fd5e249"
+      "sha256": "e115889aed19ae8699c037d53230c8de67a71b661496eaada95532cfc5b9d978"
+    },
+    {
+      "id": "resource-ed820e79b3cde80b69f97665",
+      "title": "Count the bytes that arrived",
+      "topic": "shell-practice",
+      "path": "content/lessons/02-programming/shell-practice/04-count-a-prefix.md",
+      "kind": "lesson",
+      "sha256": "d6ff748e9cfed8b7e6bf3ca040755a9162badb44197a8691d355849b16eeb18a"
+    },
+    {
+      "id": "resource-3de2afebb3ca83247d460723",
+      "title": "Find the first byte that differs",
+      "topic": "shell-practice",
+      "path": "content/lessons/02-programming/shell-practice/05-find-a-difference.md",
+      "kind": "lesson",
+      "sha256": "bb79848cd798ba34d97e282bb93ffd29d7d3e3d1937704ea8eb2b23e9358590b"
+    },
+    {
+      "id": "resource-896038650e3bf696a5d33b2f",
+      "title": "Separate a result from an error message",
+      "topic": "shell-practice",
+      "path": "content/lessons/02-programming/shell-practice/06-separate-messages.md",
+      "kind": "lesson",
+      "sha256": "de06a071b647161ea1c0f31faf41f306b1bf6c29786d6f9ae21a8fb9d5e08c9e"
+    },
+    {
+      "id": "resource-68b9e2129389f8c1c1ceab1c",
+      "title": "Check each command in a pipeline",
+      "topic": "shell-practice",
+      "path": "content/lessons/02-programming/shell-practice/07-check-each-command.md",
+      "kind": "lesson",
+      "sha256": "9fc3ef7a9bf2b9a1b67d1bb3f151cf43e9114f034d3f1a10427ae1ac09fae298"
+    },
+    {
+      "id": "resource-f5186bdddd4beece19a3fac1",
+      "title": "How many bytes reached the pipe?",
+      "topic": "shell-practice",
+      "path": "content/assets/illustrations/office-video/shell-prefix-length.png",
+      "kind": "image",
+      "sha256": "7367e9c7720b009b70324ea8e025ad60d7f3db98bdc1ad8717030aeb692c412b"
+    },
+    {
+      "id": "resource-a4634e7628722024b4012e10",
+      "title": "Find the missing byte",
+      "topic": "shell-practice",
+      "path": "content/assets/illustrations/office-video/shell-prefix-cut.png",
+      "kind": "image",
+      "sha256": "b672beee76049ff5564753633eb06b1cc849794203342b0626425015ea6a2b22"
+    },
+    {
+      "id": "resource-e2f457bc81427a0aac9aa19b",
+      "title": "Where do the two files first differ?",
+      "topic": "shell-practice",
+      "path": "content/assets/illustrations/office-video/shell-first-change.png",
+      "kind": "image",
+      "sha256": "60c507b7110a47a68d59459602b640ba419d091f4f86e98663faf39d261c53d0"
+    },
+    {
+      "id": "resource-f16184f6b1205dc2b5282624",
+      "title": "Byte number and offset",
+      "topic": "shell-practice",
+      "path": "content/assets/illustrations/office-video/shell-two-scales.png",
+      "kind": "image",
+      "sha256": "aee236e44644b3a06877613bd90424019c52a77d5c313a2efdaf1dd85cc7c0b9"
+    },
+    {
+      "id": "resource-d6beac1ded2fb76b99d02dd7",
+      "title": "Two ways out of one program",
+      "topic": "shell-practice",
+      "path": "content/assets/illustrations/office-video/shell-two-streams.png",
+      "kind": "image",
+      "sha256": "530ea205937e86d6040a113be2715dfaaa40da39795123eb2cd375630e47dc45"
+    },
+    {
+      "id": "resource-b805d1d6edb3232a7ac1cf91",
+      "title": "A message can miss the report",
+      "topic": "shell-practice",
+      "path": "content/assets/illustrations/office-video/shell-output-files.png",
+      "kind": "image",
+      "sha256": "e0d41a36d7e5670aca3f9a37f473476f7e8499655fcd0dbb1ac6a2ca7f50f529"
+    },
+    {
+      "id": "resource-68fd483bac982e69261eeaef",
+      "title": "Follow one short input",
+      "topic": "shell-practice",
+      "path": "content/assets/illustrations/office-video/shell-pipeline.png",
+      "kind": "image",
+      "sha256": "e0b6f840df160afc795b443eecef067bcc97cadf5428ec6aba6040f08ca0c20d"
+    },
+    {
+      "id": "resource-c84f22c1e853ae8178ab334e",
+      "title": "Match each status to its command",
+      "topic": "shell-practice",
+      "path": "content/assets/illustrations/office-video/shell-statuses.png",
+      "kind": "image",
+      "sha256": "3e6707625e5b5144f4f039b824b72165d312bade20f803dd64105fc59147862e"
+    },
+    {
+      "id": "resource-48f659ffa132e55b987aa9b2",
+      "title": "A four-byte copy report",
+      "topic": "shell-practice",
+      "path": "content/assets/illustrations/office-video/record-layout.png",
+      "kind": "image",
+      "sha256": "0e23d3180aeaee64b005287b20e2b1099702d6d7caf5defc46bfcf32c0e95131"
+    },
+    {
+      "id": "resource-b4e5dc7a276ce2c0f3ba4ddb",
+      "title": "Read a row, then a column",
+      "topic": "shell-practice",
+      "path": "content/assets/illustrations/learning-c/c-release-grid.png",
+      "kind": "image",
+      "sha256": "7ba54966156e29ebb5425d64aaf0211996068da36dbda558e2414bf482954274"
+    },
+    {
+      "id": "resource-0de9e5fd1125e51c41bb8a35",
+      "title": "Office conversation 47 — What happens if the last byte is missing?",
+      "topic": "shell-practice",
+      "path": "content/videos/scripts/meet-umicom/47-one-byte-short.md",
+      "kind": "guide",
+      "sha256": "31a113100cdcc0a06a9282f2d2789e35590e7716b1ff5c6a35ab191c86e00f9a"
+    },
+    {
+      "id": "resource-42bf398c6d0f69296a2584e5",
+      "title": "Office conversation 48 — Is the difference at 18 or 19?",
+      "topic": "shell-practice",
+      "path": "content/videos/scripts/meet-umicom/48-eighteen-or-nineteen.md",
+      "kind": "guide",
+      "sha256": "7b45472f1bbab1cafb3eb7b8047bbf7286d54aa3b1f4700f80e0eeaee8b7b173"
+    },
+    {
+      "id": "resource-c7527737d34a3379a23b6635",
+      "title": "Office conversation 49 — Why is the report empty when I can see a message?",
+      "topic": "shell-practice",
+      "path": "content/videos/scripts/meet-umicom/49-empty-report.md",
+      "kind": "guide",
+      "sha256": "d48b7395c9d1429560e66a221b00e0b23a6ce258cc50989e1d416e014a8988ad"
+    },
+    {
+      "id": "resource-6b08d16b8e8523fbc724c336",
+      "title": "Office conversation 50 — Which command gave us zero?",
+      "topic": "shell-practice",
+      "path": "content/videos/scripts/meet-umicom/50-three-statuses.md",
+      "kind": "guide",
+      "sha256": "28e689bf386556ae6a6936e59df5479af2b3dd2ebe88e96ef8cb7058af344554"
     }
   ]
 }

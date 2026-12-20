@@ -16,6 +16,19 @@ MIT
 # 13. Start learning C
 
 
+## Your first C file, one step at a time
+
+If this is your first time writing C, start here. You’ll give a picture report a heading, find a missing punctuation mark and keep two versions of the program so you can see exactly what changed. You can start without doing the Assembly lab.
+
+1. [Which file do I edit?](13a-source-and-program.md)
+2. [Read a C program from the first line](13b-read-a-c-heading.md)
+3. [Save, build and run the heading](13c-save-build-run.md)
+4. [Use the first compiler message](13d-first-compiler-message.md)
+5. [Why does the old heading still appear?](13e-check-or-build.md)
+6. [Name the picture width in C](13f-name-the-margin.md)
+
+When you can save, build and run the heading, try the equipment handover below with a new file name.
+
 ## Prepare the editor and compiler
 
 Follow [Set up the C tools](../../lessons/learning-c/foundations/01-set-up-the-c-tools.md) for Windows or Ubuntu. Stop when the compiler prints its version and you have opened the practice folder. A compiler reads C source and produces a program you can run.

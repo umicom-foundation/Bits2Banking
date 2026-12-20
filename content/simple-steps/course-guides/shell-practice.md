@@ -29,3 +29,14 @@ Choose Bash or PowerShell 7. Use the same one for the whole exercise. Each comma
 If you cannot open a terminal yet, start with the [browser shell practice](../../practice/shell/index.md). It shows the commands supported in its sample workspace. If PowerShell 7 is missing on Windows, follow the [installation steps](../powershell-setup.md) before running the local course.
 
 [Open the full course](../../lessons/02-programming/shell-practice/index.md)
+
+## Try the same checks with picture files
+
+Move to a local terminal for this exercise. The first two steps use two pictures that you can save directly from the first lesson. Both are also included in the offline shell collection.
+
+1. [Measure a short sample](../../lessons/02-programming/shell-practice/04-count-a-prefix.md). Check the difference between the file length and the part you sent.
+2. [Locate the first different byte](../../lessons/02-programming/shell-practice/05-find-a-difference.md). Explain why byte 19 has offset 18.
+3. [Read the two output streams](../../lessons/02-programming/shell-practice/06-separate-messages.md). Keep the result and the explanation in separate files.
+4. [Follow the statuses](../../lessons/02-programming/shell-practice/07-check-each-command.md). Decide whether a successful last command means every earlier command worked.
+
+The Ubuntu examples for steps 3 and 4 use [the frame lab](../build-the-frame-checker.md). You can use the PowerShell examples independently.

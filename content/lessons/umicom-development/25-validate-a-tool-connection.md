@@ -132,10 +132,10 @@ First follow [Use an installed Framework SDK](06-use-an-installed-sdk.md). The c
 ```powershell
 Set-Location "C:\umicom\Umicom-Applications\framework"
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
-New-Item -ItemType Directory -Force "C:\umicom\_local\logs\learning"
-cmake -S ".\examples\language_lifecycle" -B "C:\umicom\_local\learning-build\language-lifecycle" -G Ninja -DCMAKE_BUILD_TYPE=Debug -DCMAKE_C_COMPILER=C:/msys64/ucrt64/bin/gcc.exe -DUMICOM_EXPECTED_SDK_PREFIX=C:/umicom/installed/framework 2>&1 | Tee-Object "C:\umicom\_local\logs\learning\language-configure.log"
-cmake --build "C:\umicom\_local\learning-build\language-lifecycle" --parallel 2 2>&1 | Tee-Object "C:\umicom\_local\logs\learning\language-build.log"
-ctest --test-dir "C:\umicom\_local\learning-build\language-lifecycle" --output-on-failure --no-tests=error --output-log "C:\umicom\_local\logs\learning\language-tests.log"
+New-Item -ItemType Directory -Force "C:\umicom\_local\log\learning"
+cmake -S ".\examples\language_lifecycle" -B "C:\umicom\_local\learning-build\language-lifecycle" -G Ninja -DCMAKE_BUILD_TYPE=Debug -DCMAKE_C_COMPILER=C:/msys64/ucrt64/bin/gcc.exe -DUMICOM_EXPECTED_SDK_PREFIX=C:/umicom/installed/framework 2>&1 | Tee-Object "C:\umicom\_local\log\learning\language-configure.log"
+cmake --build "C:\umicom\_local\learning-build\language-lifecycle" --parallel 2 2>&1 | Tee-Object "C:\umicom\_local\log\learning\language-build.log"
+ctest --test-dir "C:\umicom\_local\learning-build\language-lifecycle" --output-on-failure --no-tests=error --output-log "C:\umicom\_local\log\learning\language-tests.log"
 & "C:\umicom\_local\learning-build\language-lifecycle\umicom-language-lifecycle.exe" invalid-shutdown
 ```
 
@@ -202,3 +202,11 @@ Shared services and application lifetimes · Lesson 6 of 6.
 [Previous: Follow protocol message boundaries](22-follow-protocol-message-boundaries.md) · [Module complete: return to course contents](index.md)
 
 [Next: Build an offline learning reader](13-build-an-offline-learning-reader.md)
+
+<!-- Earlier examples used a different folder. Keep these lines for comparison.
+The active examples now save and read reports under the same log directory as the Framework build suite.
+New-Item -ItemType Directory -Force "C:\umicom\_local&#92;logs\learning"
+cmake -S ".\examples\language_lifecycle" -B "C:\umicom\_local\learning-build\language-lifecycle" -G Ninja -DCMAKE_BUILD_TYPE=Debug -DCMAKE_C_COMPILER=C:/msys64/ucrt64/bin/gcc.exe -DUMICOM_EXPECTED_SDK_PREFIX=C:/umicom/installed/framework 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\learning\language-configure.log"
+cmake &#45;&#45;build "C:\umicom\_local\learning-build\language-lifecycle" &#45;&#45;parallel 2 2&gt;&amp;1 | Tee-Object "C:\umicom\_local&#92;logs\learning\language-build.log"
+ctest &#45;&#45;test-dir "C:\umicom\_local\learning-build\language-lifecycle" &#45;&#45;output-on-failure &#45;&#45;no-tests=error &#45;&#45;output-log "C:\umicom\_local&#92;logs\learning\language-tests.log"
+-->

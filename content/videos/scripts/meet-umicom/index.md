@@ -74,7 +74,74 @@ The return card has room for one bit. Add more places to write a number, group e
 23. [How do gates add two bits?](23-how-do-gates-add-two-bits.md) · 3:00
 -->
 
+## From a file count to a value in memory
+
+A file list grows to 258, yet a second display says 2. Follow the count through the circuit, the report and the processor. [Keep the written steps beside you](../../../start/computer-to-c/from-counts-to-memory.md).
+
+- **Episode 24:** [Where did the third one come from?](24-a-third-input.md) · 2:30
+- **Episode 25:** [How can one carry start another?](25-two-carries.md) · 2:28
+- **Episode 26:** [Why did the counter show two?](26-two-files-or-258.md) · 2:26
+- **Episode 27:** [How does a counter keep its answer?](27-hold-the-count.md) · 2:28
+- **Episode 28:** [Where does the count start?](28-where-the-count-starts.md) · 2:26
+- **Episode 29:** [Why do the same bytes give two answers?](29-reading-the-pair.md) · 2:29
+- **Episode 30:** [How do I check the bytes myself?](30-read-four-bytes.md) · 2:31
+- **Episode 31:** [Which address is the processor using?](31-two-addresses.md) · 2:31
+- **Episode 32:** [Why did the processor read only two?](32-choose-the-load.md) · 2:34
+
+## Inside a PNG
+
+Sara opens the picture of the report and finds a different set of bytes. [Open the original illustration](../../../simple-steps/inspect-a-png-header.md) and read along.
+
+- **Episode 33:** [How does a file identify itself as a PNG?](33-first-bytes-of-a-picture.md) · 2:29
+- **Episode 34:** [Where does a picture keep its size?](34-picture-dimensions.md) · 2:31
+
+## Fit a diagram into the video
+
+Sara has a row missing from her calculation. Start with [the sketch](../../../start/computer-to-c/riscv64/05-centre-a-picture.md) and follow the team as they get the computer to check both pictures.
+
+- **Episode 35** [Where does the extra pixel go?](35-one-spare-pixel.md) · 2:35
+- **Episode 36** [Where should the program start reading?](36-where-width-starts.md) · 2:32
+- **Episode 37** [Why does the editor say minus 124?](37-why-negative.md) · 2:34
+- **Episode 38** [Why shift by eight bits?](38-move-eight-places.md) · 2:33
+- **Episode 39** [How do two bytes become 900?](39-put-the-byte-in-place.md) · 2:33
+- **Episode 40** [Why read the two zeros?](40-four-reads.md) · 2:37
+- **Episode 41** [How can we use the same code twice?](41-one-reader-twice.md) · 2:34
+- **Episode 42** [Did we get all 24 bytes?](42-short-read.md) · 2:33
+- **Episode 43** [Does a file name tell us what’s inside?](43-check-the-label.md) · 2:34
+- **Episode 44** [What if the picture is one row too tall?](44-too-tall.md) · 2:35
+- **Episode 45** [How do we put 190 on the screen?](45-print-the-margin.md) · 2:34
+- **Episode 46** [Can we check the layout before we record?](46-check-the-placement.md) · 2:39
+
+## Follow the file through the terminal
+
+Adam can open the picture, but the program reports an incomplete header. [Try the same commands](../../../lessons/02-programming/shell-practice/04-count-a-prefix.md) and find out how much of the file actually arrived.
+
+- **Episode 47** [What happens if the last byte is missing?](47-one-byte-short.md) · 2:33
+- **Episode 48** [Is the difference at 18 or 19?](48-eighteen-or-nineteen.md) · 2:34
+- **Episode 49** [Why is the report empty when I can see a message?](49-empty-report.md) · 2:34
+- **Episode 50** [Which command gave us zero?](50-three-statuses.md) · 2:40
+
+## From a C file to the screen
+
+Islam wants to change one line in the report. [Follow the text from the editor to the program](../../../start/computer-to-c/13a-source-and-program.md), then compare the two versions at the terminal.
+
+- **Episode 51** [Which file do I open to change the program?](51-which-file.md) · 2:34
+- **Episode 52** [Where does a C program begin?](52-where-to-begin.md) · 2:36
+- **Episode 53** [How do I get my message on the screen?](53-run-the-heading.md) · 2:36
+- **Episode 54** [Why is the compiler pointing at the next line?](54-line-above.md) · 2:33
+- **Episode 55** [I saved my changes. Why is the old heading still there?](55-old-heading.md) · 2:35
+- **Episode 56** [Can I change the width in just one place?](56-change-the-width.md) · 2:39
+
+<!-- The first run with fixed character references ended at 23. Keep its range for the earlier shot lists.
 Episodes 17–23 use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara throughout.
+-->
+<!-- Keep the earlier range for the first PNG pair. The same cast key continues through the placement project.
+Episodes 17–34 use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara throughout.
+-->
+<!-- Earlier range for the previous shell exercise. Continue the same cast key in the C project.
+Episodes 17–50 use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara throughout.
+-->
+Episodes 17–56 use @image1 for the screen, @image2 for Sammy, @image3 for Islam, @image4 for Adam and @image5 for Sara throughout.
 
 ## Cast references
 
@@ -82,7 +149,16 @@ Episodes 17–23 use @image1 for the screen, @image2 for Sammy, @image3 for Isla
 Use the same reference labels throughout the series.
 -->
 
+<!-- The first run with fixed character references ended at 23. Keep its range for the earlier shot lists.
 The cast table below applies to the dialogue scenes in episodes 1–16. Their screen-shot cues list their own image slots. Use the five-slot key above for episodes 17–23.
+-->
+<!-- Keep the earlier range for the first PNG pair. The same cast key continues through the placement project.
+The cast table below applies to the dialogue scenes in episodes 1–16. Their screen-shot cues list their own image slots. Use the five-slot key above for episodes 17–34.
+-->
+<!-- Earlier range for the previous shell exercise. Continue the same cast key in the C project.
+The cast table below applies to the dialogue scenes in episodes 1–16. Their screen-shot cues list their own image slots. Use the five-slot key above for episodes 17–50.
+-->
+The cast table below applies to the dialogue scenes in episodes 1–16. Their screen-shot cues list their own image slots. Use the five-slot key above for episodes 17–56.
 
 <!-- The original cast key accompanied the first four episodes. It now applies to the whole series.
 Use these same reference labels across all four episodes.
@@ -104,3 +180,29 @@ Use these same reference labels across all four episodes.
 The times include entrances, screen changes and pauses. Read each scene aloud with those actions before filming. Use the [approved Umicom wordmark](../../../assets/branding/umicom-wordmark.svg) on the end cards. If editing in Umicom Media, apply the Umicom logo watermark. Show practice data on the terminals and label mock-ups or expected output.
 
 [Continue with computer foundations](../computer-foundations/index.md) · [All video scripts](../../index.md)
+
+<!-- Earlier local cues retained for comparison. The published labels above keep episode numbers and shot headings visible across Markdown lists.
+1. [Welcome to Bits2Banking](01-welcome-to-bits2banking.md) · 2:50
+2. [What makes software open source?](02-open-source-and-closed-source.md) · 3:09
+3. [Why did we call it Bits2Banking?](03-why-bits2banking.md) · 3:04
+4. [What happens when you press a key?](04-a-look-inside-the-computer.md) · 3:47
+5. [Can I leave a note on this computer?](05-start-a-handover-note.md) · 2:42
+6. [How do you change one word without retyping the note?](06-edit-one-word.md) · 2:40
+7. [Where did you save it?](07-save-the-note-where-you-can-find-it.md) · 2:54
+8. [Can we record the return and keep the original?](08-keep-the-original-and-work-on-a-copy.md) · 2:46
+9. [Is the laptop return complete?](09-a-rule-for-the-equipment-return.md) · 2:46
+10. [Can you read the note without opening the editor?](10-read-the-note-in-a-terminal.md) · 3:16
+11. [Why is the terminal showing the old note?](11-why-the-terminal-shows-the-old-note.md) · 2:51
+12. [Which note has the answer?](12-find-the-right-answer-in-the-handover.md) · 2:34
+13. [If the USB cable fits, will it do the job?](13-usb-cables-that-look-the-same.md) · 2:57
+14. [Can two computers talk without the internet?](14-network-without-the-internet.md) · 3:02
+15. [How does a browser request get onto a cable?](15-follow-the-browsers-request.md) · 3:10
+16. [What can you say with one bit?](16-one-bit-two-answers.md) · 2:49
+17. [How do you read a binary number?](17-how-to-read-a-binary-number.md) · 2:42
+18. [How much fits in one byte?](18-what-is-in-a-byte.md) · 2:38
+19. [How does a byte become a letter?](19-how-a-byte-becomes-text.md) · 2:53
+20. [Can this file be copied?](20-when-does-and-say-yes.md) · 2:38
+21. [When should a backup report an error?](21-when-does-or-say-yes.md) · 2:37
+22. [Which files still need to be copied?](22-what-does-not-flip.md) · 2:28
+23. [How do gates count two files?](23-how-do-gates-add-two-bits.md) · 2:54
+-->

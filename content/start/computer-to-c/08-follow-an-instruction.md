@@ -51,5 +51,13 @@ Use an imaginary processor for the table. Each of its instructions takes four by
 With 12 at `0x0200`, the load copies 12 into the register. Adding 1 changes the register to 13. The store writes 13 to `0x0204`. The value at the original address stays 12.
 
 
+## Keep a separate line for each address
+
+Return to the first instruction in the table. Draw a line for the program counter and another for the data address. Put `0x0100` on the first line and `0x0200` on the second. If the stored value is 7, put 7 in a box labelled R1.
+
+Now advance to `0x0104`. The program counter has changed. So far the data at `0x0200` is still 7. After the addition the register holds 8. The last instruction writes 8 to a **different** location, `0x0204`.
+
+[Locate a count by its offset](08a-address-and-offset.md) to see how a RISC-V instruction can find a field inside a report.
+
 [Previous: Processor families](07-processor-families.md) · [Next: Read your first Assembly instructions](09-first-assembly-instructions.md) · [Course contents](index.md)
 

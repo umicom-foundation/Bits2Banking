@@ -47,5 +47,13 @@ To see a real example, [inspect the bytes of your equipment note](inspect-a-text
 <!-- The earlier prompt is retained for review. The worked explanation shows how to reach the result.
 **Your turn.** Put the UTF-8 bytes `C3 A9` in a diagram that begins at address `0x2000`. The second byte goes at `0x2001`.
 
+-->
+
+## Is the address part of the number?
+
+Move the bytes `41 00` from the table to addresses `0x3000` and `0x3001`. If you interpret them as one little-endian unsigned 16-bit number, you still have 65. Only their location changed. Now leave them there and change the first byte to `42`. The same address now gives you a different value, 66.
+
+[Find a field in a four-byte report](06a-record-offsets.md) and [work out which byte supplies the units](06b-byte-order.md). Use [the terminal guide](06c-inspect-four-bytes.md) to check your reading.
+
 [Previous: Binary addition](05-add-binary.md) · [Next: Processor families and microcontrollers](07-processor-families.md) · [Course contents](index.md)
 
