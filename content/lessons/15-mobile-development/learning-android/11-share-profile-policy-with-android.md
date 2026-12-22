@@ -26,11 +26,11 @@ The Kotlin object declares a platform call and loads its library. The applicatio
 
 ## Follow a successful value
 
-Begin with Sam_007. The Java string reaches Java_org_umicom_learning_profile_NativeProfile_canonical, which forwards to UmiAndroidProfileNameCanonical. The adapter creates an exact ASCII span and calls UmiLocalProfileNameBytes. The expected result is sam_007. Read each function in that order before building; identify where data is borrowed and where a new result is created.
+Begin with ABC_007. The Java string reaches Java_org_umicom_learning_profile_NativeProfile_canonical, which forwards to UmiAndroidProfileNameCanonical. The adapter creates an exact ASCII span and calls UmiLocalProfileNameBytes. The expected result is abc_007. Read each function in that order before building; identify where data is borrowed and where a new result is created.
 
 ## Exercise a refusal without changing policy
 
-Compare Sam_007, 1Sam and Sam Smith in the instrumented tests. The first succeeds; the latter two are refused. Do not add a Kotlin regular expression to make a rejected value pass: that would create another policy. If the requirements change, change the shared C contract and its tests first, then review every consumer. A canonical name does not establish account ownership or authenticate anyone.
+Compare ABC_007, 1abc and ab c in the instrumented tests. The first succeeds; the latter two are refused. Do not add a Kotlin regular expression to make a rejected value pass: that would create another policy. If the requirements change, change the shared C contract and its tests first, then review every consumer. A canonical name does not establish account ownership or authenticate anyone.
 
 ## Check and recover
 
@@ -53,3 +53,8 @@ Native Umicom CLI CMake/CTest commands do not replace this Gradle workflow. Revi
 [Lesson source](https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/mobile/android-framework-profile/profile_jni.c) · [Android JNI guidance](https://developer.android.com/ndk/guides/jni-tips) · [Instrumented test setup](https://developer.android.com/training/testing/instrumented-tests)
 
 [Course contents](index.md) · [Previous lesson](10-check-a-mobile-workflow.md) · [Next lesson](12-read-bounded-java-strings.md)
+
+<!-- The comparison uses the same identifiers as the input checks. The original wording remains for review.
+Begin with Sam_007. The Java string reaches Java_org_umicom_learning_profile_NativeProfile_canonical, which forwards to UmiAndroidProfileNameCanonical. The adapter creates an exact ASCII span and calls UmiLocalProfileNameBytes. The expected result is sam_007. Read each function in that order before building; identify where data is borrowed and where a new result is created.
+Compare Sam_007, 1Sam and Sam Smith in the instrumented tests. The first succeeds; the latter two are refused. Do not add a Kotlin regular expression to make a rejected value pass: that would create another policy. If the requirements change, change the shared C contract and its tests first, then review every consumer. A canonical name does not establish account ownership or authenticate anyone.
+-->

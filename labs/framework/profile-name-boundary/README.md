@@ -15,7 +15,7 @@ ctest --test-dir build/profile-name --output-on-failure --no-tests=error
 & ".\build\profile-name\btb-profile-name.exe"
 ~~~
 
-Stop at the first failed command. On Linux use the same CMake commands with the installed SDK path and run ./build/profile-name/btb-profile-name. Successful execution prints Canonical name: alice_7. Tests check exact bytes, invalid input, unchanged output and in-place validation.
+Stop at the first failed command. On Linux use the same CMake commands with the installed SDK path and run ./build/profile-name/btb-profile-name. Successful execution prints Canonical name: field_7. Tests check exact bytes, invalid input, unchanged output and in-place validation.
 
 If the package cannot be found, inspect its installation for lib/cmake/UmicomFramework. If the new symbol is unavailable, the installed header and library may predate this API; rebuild and install the matching Framework revision before configuring this consumer. A compiler error is not a successful test run.
 
@@ -27,3 +27,7 @@ If the package cannot be found, inspect its installation for lib/cmake/UmicomFra
 4. CMakeLists.txt links the installed security target rather than copying validation logic.
 
 Continue with [Learning Cyber Security](../../../content/courses/learning-cyber-security/index.html).
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+Stop at the first failed command. On Linux use the same CMake commands with the installed SDK path and run ./build/profile-name/btb-profile-name. Successful execution prints Canonical name: alice_7. Tests check exact bytes, invalid input, unchanged output and in-place validation.
+-->

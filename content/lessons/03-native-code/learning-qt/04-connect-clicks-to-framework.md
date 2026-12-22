@@ -49,7 +49,7 @@ Using one action path keeps the mouse and keyboard behaviours consistent. There 
 
 ## Try both routes
 
-Enter Alice_7 and click Check name. Expect Accepted name: alice_7. Replace it with the same input and press Enter. Expect the same result. Enter ../../other and try both routes again. Both should reject it.
+Enter Field_7 and click Check name. Expect Accepted name: field_7. Replace it with the same input and press Enter. Expect the same result. Enter ../../other and try both routes again. Both should reject it.
 
 ## Diagnose a silent button
 
@@ -72,3 +72,7 @@ Add a keyboard-only check to your manual checklist. State the input, the action 
 <!-- The original out-of-docs lab routes are retained for review: (../../../../labs/framework/qt-profile/README.md) (../../../../labs/framework/qt-profile/profile_window.cpp). Published manuscripts use repository source links because the site does not copy the labs directory. -->
 
 <!-- The earlier setup required an installed Umicom Framework SDK containing the security component and UmiLocalProfileNameBytes. The profile_name component now supplies the same policy without account-storage dependencies; the previous requirement is retained here for review. -->
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+Enter Alice_7 and click Check name. Expect Accepted name: alice_7. Replace it with the same input and press Enter. Expect the same result. Enter ../../other and try both routes again. Both should reject it.
+-->

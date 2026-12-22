@@ -39,7 +39,7 @@ Python's venv creates an isolated package environment using an interpreter you a
 | Compare Python AI tools requiring different interpreter versions | Separate Conda environments | Each experiment can have its own dependency set. |
 
 ## Worked decision
-Maya has a native C editor and a separate Python document-analysis experiment. The editor already builds with UCRT64. The experiment requests Python 3.12. She leaves the editor's build instructions alone and creates one Python environment for the experiment. She does not install a second GCC into that environment merely because GCC is available as a package.
+Compare the requirements of two projects. A C editor already builds with the UCRT64 compiler. A document analysis program requires Python 3.12. Keep the existing compiler for the editor. Create a separate environment for the Python program and check its interpreter version there. Install a compiler in that environment only if the build instructions for a dependency require one.
 
 Umicom keeps reusable product behaviour in native Framework services. The Python commands in this course inspect Python itself and exercise an external environment manager. They do not replace native product services or establish that a Python AI package is Umicom's own model.
 
@@ -53,3 +53,7 @@ Write three sentences: the project you are studying, the toolchain it already su
 
 
 [Course contents](index.md) · [Next lesson](02-install-miniforge-and-verify.md)
+
+<!-- Separate compiler selection from interpreter dependencies in the setup exercise. The previous text remains for comparison.
+Maya has a native C editor and a separate Python document-analysis experiment. The editor already builds with UCRT64. The experiment requests Python 3.12. She leaves the editor's build instructions alone and creates one Python environment for the experiment. She does not install a second GCC into that environment merely because GCC is available as a package.
+-->

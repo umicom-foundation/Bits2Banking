@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-refresh-c",
+  "title": "Update a label in a GTK callback",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-013957c7e14daad69396885d",
+      "title": "Update a label in a GTK callback",
+      "topic": "visitor-refresh-c",
+      "path": "content/start/visitor-refresh-c/index.md",
+      "kind": "guide",
+      "sha256": "93e3efdadb62b8356a85eba8ea9e998d5ac17e55afb4e959c9d6a7793c3e7646"
+    },
+    {
+      "id": "resource-8b45f4ee944002719aa913a4",
+      "title": "Prepare refresh_score.c",
+      "topic": "visitor-refresh-c",
+      "path": "content/start/visitor-refresh-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "cbb2683fcf4f622ded9d72bd52623efda257415b75086ee19b367943a55e0089"
+    },
+    {
+      "id": "resource-8b116549dd7388f29d217ca2",
+      "title": "Which text can I click?",
+      "topic": "visitor-refresh-c",
+      "path": "content/start/visitor-refresh-c/01-ask-button.md",
+      "kind": "lesson",
+      "sha256": "b0615c244345ee44ab23a5eca2fe1d456105fab65aeda9de78205e6f51490a27"
+    },
+    {
+      "id": "resource-bae622d78015a2a967312747",
+      "title": "Why does the result say Ready?",
+      "topic": "visitor-refresh-c",
+      "path": "content/start/visitor-refresh-c/02-clear-entry.md",
+      "kind": "lesson",
+      "sha256": "9703a231d485de2a10eae50239c717956a1e55d1cce52050f25ee209b02b328e"
+    },
+    {
+      "id": "resource-4736584426fa7fa45d9dde33",
+      "title": "What controls the order of the widgets?",
+      "topic": "visitor-refresh-c",
+      "path": "content/start/visitor-refresh-c/03-enable-clear.md",
+      "kind": "lesson",
+      "sha256": "205a8a3ac5eb383bf1cb37044c32b8a04173e91797218b582069f180bd7eb564"
+    },
+    {
+      "id": "resource-8bd3bba2fde21c178cb487db",
+      "title": "Which event changes the display?",
+      "topic": "visitor-refresh-c",
+      "path": "content/start/visitor-refresh-c/04-try-refresh.md",
+      "kind": "lesson",
+      "sha256": "3d656288b8371c58baa4881f6d38669f5ac20e0dedb1dee89610d49636238faf"
+    },
+    {
+      "id": "resource-543a609f7ee8fb093d565136",
+      "title": "Why does the callback receive a button?",
+      "topic": "visitor-refresh-c",
+      "path": "content/start/visitor-refresh-c/05-check-name-lines.md",
+      "kind": "lesson",
+      "sha256": "6840ee3d70e5ce789b207e638def577e65f330b56f675376caa5c50087d7051b"
+    },
+    {
+      "id": "resource-0585e0227b624327c5665ade",
+      "title": "How does the function reach the result?",
+      "topic": "visitor-refresh-c",
+      "path": "content/start/visitor-refresh-c/06-count-again.md",
+      "kind": "lesson",
+      "sha256": "ad6485f48f08356d2630ea27d84e03eabad46e3ee95ad1d876fb6d85249d634e"
+    },
+    {
+      "id": "resource-2575c28e4e3b332c111f375e",
+      "title": "Is another label created each time?",
+      "topic": "visitor-refresh-c",
+      "path": "content/start/visitor-refresh-c/07-repeat-filter.md",
+      "kind": "lesson",
+      "sha256": "a8c0449a9b07695b748a3dc126694fdcf9eeb85213bebd92c3a86da1ff86ddc0"
+    },
+    {
+      "id": "resource-abee2df5bd11437ad328fc25",
+      "title": "What happens when I restart?",
+      "topic": "visitor-refresh-c",
+      "path": "content/start/visitor-refresh-c/08-reload-window.md",
+      "kind": "lesson",
+      "sha256": "14d3f744e94ab643700a85d3fa85a0eb69252ac80f58a4b373a63a32773ed6a7"
+    },
+    {
+      "id": "resource-acde9ee704c9186ec4c1565c",
+      "title": "Episode 629 · Which text can I click?",
+      "topic": "visitor-refresh-c",
+      "path": "content/videos/scripts/meet-umicom/629-ask-button.md",
+      "kind": "guide",
+      "sha256": "40e9b690541da474441b96ec4669e7b7700164a28e8e1c644d1c160a7ace001b"
+    },
+    {
+      "id": "resource-7b6c7b7e1e89021744d785f6",
+      "title": "Episode 630 · Why does the result say Ready?",
+      "topic": "visitor-refresh-c",
+      "path": "content/videos/scripts/meet-umicom/630-clear-entry.md",
+      "kind": "guide",
+      "sha256": "551e3487c79992bcf6dd6906b41d603aee8435e3e9517a078b69e94f1e62c8e6"
+    },
+    {
+      "id": "resource-b4126f620becce2257e0ebed",
+      "title": "Episode 631 · What controls the order of the widgets?",
+      "topic": "visitor-refresh-c",
+      "path": "content/videos/scripts/meet-umicom/631-enable-clear.md",
+      "kind": "guide",
+      "sha256": "665259665b6cad85b41743b82ccf3440c22612c0b01913c5dc6cdcc9c331d0af"
+    },
+    {
+      "id": "resource-113fc34ee1b5eb3218e4bd4a",
+      "title": "Episode 632 · Which event changes the display?",
+      "topic": "visitor-refresh-c",
+      "path": "content/videos/scripts/meet-umicom/632-try-refresh.md",
+      "kind": "guide",
+      "sha256": "2721f449351e4cad6a8901bef7c9f6fd17cbacdf6e0ca329c473343638ffc987"
+    },
+    {
+      "id": "resource-452589d4068855e8381e2d18",
+      "title": "Episode 633 · Why does the callback receive a button?",
+      "topic": "visitor-refresh-c",
+      "path": "content/videos/scripts/meet-umicom/633-check-name-lines.md",
+      "kind": "guide",
+      "sha256": "c233bbfb76be82dd753e7c6975a980042f50b4a26b521df59e288497205a172f"
+    },
+    {
+      "id": "resource-67d6d0e777a284edc9ba08df",
+      "title": "Episode 634 · How does the function reach the result?",
+      "topic": "visitor-refresh-c",
+      "path": "content/videos/scripts/meet-umicom/634-count-again.md",
+      "kind": "guide",
+      "sha256": "30007f79c133b9ec19da794bead9fc84b00a879bbc39fbeaf6eaa7b0526d52dc"
+    },
+    {
+      "id": "resource-2b63000abd92ddd4a9295e1c",
+      "title": "Episode 635 · Is another label created each time?",
+      "topic": "visitor-refresh-c",
+      "path": "content/videos/scripts/meet-umicom/635-repeat-filter.md",
+      "kind": "guide",
+      "sha256": "884f50932f5613704f5b024fc53990237706ca6e36f23009fefd18bebc27d48c"
+    },
+    {
+      "id": "resource-a4e552c40e8fab4c28eaad08",
+      "title": "Episode 636 · What happens when I restart?",
+      "topic": "visitor-refresh-c",
+      "path": "content/videos/scripts/meet-umicom/636-reload-window.md",
+      "kind": "guide",
+      "sha256": "e05b8ae044be54470620997854c85ed37d7a4e63baf7e5cd8ae8987480994d7c"
+    },
+    {
+      "id": "resource-3c4349136a9c391d134b31d8",
+      "title": "refresh_score.c",
+      "topic": "visitor-refresh-c",
+      "path": "content/labs/native/c-workshop/refresh_score.c",
+      "kind": "example",
+      "sha256": "70d9bf3be0c9efd933641df70eee255330e540fa51677cfc3a960facb12bafe3"
+    },
+    {
+      "id": "resource-759b27337b1d3a731481abe2",
+      "title": "Update a label in a GTK callback · expected display",
+      "topic": "visitor-refresh-c",
+      "path": "content/assets/illustrations/c-workshop/refresh_score/output.svg",
+      "kind": "image",
+      "sha256": "ed32352c8df6c72c582b94262e54fed88061c605efdfd7375d3a18ac1890ffdb"
+    },
+    {
+      "id": "resource-a5b7f85000720f5e9647b816",
+      "title": "Which text can I click? · source",
+      "topic": "visitor-refresh-c",
+      "path": "content/assets/illustrations/c-workshop/refresh_score/step-1.svg",
+      "kind": "image",
+      "sha256": "1e6f34713b3a4c14c764ab465e355bd84e793e584a27dceff7d7b7aac709a966"
+    },
+    {
+      "id": "resource-2146de0606730651a30b4d04",
+      "title": "Why does the result say Ready? · source",
+      "topic": "visitor-refresh-c",
+      "path": "content/assets/illustrations/c-workshop/refresh_score/step-2.svg",
+      "kind": "image",
+      "sha256": "40c42a446619ee7b3481e821124ab2b871c2d591681ab613431c399c609dfe60"
+    },
+    {
+      "id": "resource-0595fb93161ca1558417361a",
+      "title": "What controls the order of the widgets? · source",
+      "topic": "visitor-refresh-c",
+      "path": "content/assets/illustrations/c-workshop/refresh_score/step-3.svg",
+      "kind": "image",
+      "sha256": "205feafdd382ba0f3bec8ddc8a185d8e85455a1a144806413baa13d4fca9fc85"
+    },
+    {
+      "id": "resource-5813cd6973d079725c2befc6",
+      "title": "Which event changes the display? · source",
+      "topic": "visitor-refresh-c",
+      "path": "content/assets/illustrations/c-workshop/refresh_score/step-4.svg",
+      "kind": "image",
+      "sha256": "190626f446e7a1d712729287000679a8c5934f4ebe35f25189ba8a08719cdc8b"
+    },
+    {
+      "id": "resource-e84a09381bbca3eb728064ef",
+      "title": "Why does the callback receive a button? · source",
+      "topic": "visitor-refresh-c",
+      "path": "content/assets/illustrations/c-workshop/refresh_score/step-5.svg",
+      "kind": "image",
+      "sha256": "61fe5f6648ff66021d8f80b4e7bab8ff2a9a6d6bd629ef0d5dc6a6c9892955a1"
+    },
+    {
+      "id": "resource-aee2a74b7ecb6a34f09a9d6c",
+      "title": "How does the function reach the result? · source",
+      "topic": "visitor-refresh-c",
+      "path": "content/assets/illustrations/c-workshop/refresh_score/step-6.svg",
+      "kind": "image",
+      "sha256": "2a9e01b77cc90b0c204ccd92d725d945ac996ebb3a3d5860acba19e80fabe454"
+    },
+    {
+      "id": "resource-808fe4ebc1a36df167ef1fa6",
+      "title": "Is another label created each time? · source",
+      "topic": "visitor-refresh-c",
+      "path": "content/assets/illustrations/c-workshop/refresh_score/step-7.svg",
+      "kind": "image",
+      "sha256": "774889c19083d3233920312884b84c8222bc5ac4b7f8fc6bd2ed523229f8cc5f"
+    },
+    {
+      "id": "resource-f5cbf9ee92c0b0b3656fb929",
+      "title": "What happens when I restart? · source",
+      "topic": "visitor-refresh-c",
+      "path": "content/assets/illustrations/c-workshop/refresh_score/step-8.svg",
+      "kind": "image",
+      "sha256": "93cc1141a8df3ebe3a834412dceb56f221214749b2140faa113ff3d95c086bdc"
+    }
+  ]
+}

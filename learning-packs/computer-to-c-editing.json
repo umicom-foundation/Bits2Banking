@@ -1,0 +1,1823 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.computer-to-c-editing",
+  "title": "Editing records in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 4,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-5b0df885e0b67f145310f6ab",
+      "title": "Editing records in C",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/index.md",
+      "kind": "guide",
+      "sha256": "a0d34bc22afb48864898fef173f37fd5403987b37d1635632f607f12c228478d"
+    },
+    {
+      "id": "resource-d50d309248c49b0c68a92091",
+      "title": "Set up the caption editor",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/00-files.md",
+      "kind": "lesson",
+      "sha256": "75cb0065583b1c6fd6f896d3aa58d14e411c3f3d6a8c6d2bd74a8560a9feedce"
+    },
+    {
+      "id": "resource-81864bd6d23f7ca76f1b04e6",
+      "title": "Make a private copy of a caption",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/01-preview.md",
+      "kind": "lesson",
+      "sha256": "735ce4ac3b4b34b9b9cfc31e993b9897ec54feacb4e1c03732e5a13e83f7357c"
+    },
+    {
+      "id": "resource-63c01960d5a15ed092b92ef2",
+      "title": "Follow a pointer to the original picture",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/02-alias.md",
+      "kind": "lesson",
+      "sha256": "0f8addaf445fab8bf8eb64859e91dcab5e28a82dc031b5d242e8ff2c19848bf5"
+    },
+    {
+      "id": "resource-865bc06b1f1ce8aecb99f3e3",
+      "title": "Mark the end of a shorter title",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/03-shorter.md",
+      "kind": "lesson",
+      "sha256": "e1771af6031b43ca97b62bee660dac42594a9a1ff24ca88dc0411bab16cec41f"
+    },
+    {
+      "id": "resource-7eddff754c5931f3bb8bd467",
+      "title": "Check a title before accepting it",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/04-fit.md",
+      "kind": "lesson",
+      "sha256": "aa1e2097a6fadf48abe9150ce6a884b4278189fd1462c935153d5ffe9f7af6e7"
+    },
+    {
+      "id": "resource-0ee28196d4b801d78a7ddf18",
+      "title": "Check whether anything changed",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/05-same.md",
+      "kind": "lesson",
+      "sha256": "d80d29fa59f90ac47d33ad563f7f7a32721e9f545332866b754bc2a8d49c3399"
+    },
+    {
+      "id": "resource-167f1f63b13847a7db21276d",
+      "title": "Preview a change and cancel it",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/06-decision.md",
+      "kind": "lesson",
+      "sha256": "641f3a42599fd97dc876547fb8c27df4a032b93a05c6c276e453be5c84b63838"
+    },
+    {
+      "id": "resource-0f2702ca387fb1b4b1717f4a",
+      "title": "Apply the edit after a change of order",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/07-moved-edit.md",
+      "kind": "lesson",
+      "sha256": "0badba7a893e4e0fd3ec119a803a9a29567fd855f833096a16fd17f3342f0344"
+    },
+    {
+      "id": "resource-6f842f393577ea40c42c684d",
+      "title": "Stop when the original has changed",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/08-conflict.md",
+      "kind": "lesson",
+      "sha256": "bd891b7cf7f9fc3e6f3285a1247f57a82f7f5d2d454b0be260f5b9ff3d35c24a"
+    },
+    {
+      "id": "resource-7ca4cb75f39a2bc60ffa55d5",
+      "title": "Undo one accepted edit",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/09-undo.md",
+      "kind": "lesson",
+      "sha256": "ba95a37207cd020979792240f757654fc6e66cc42571439c9faa785ef09c98e0"
+    },
+    {
+      "id": "resource-6ec4e4638f933412c25299d3",
+      "title": "Keep one step of Undo and Redo",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/10-history.md",
+      "kind": "lesson",
+      "sha256": "e120519651cbbf28a1e68297b47f4f6816d9abb8f83dc2c8b827890de9089461"
+    },
+    {
+      "id": "resource-2ba8fdfa4bc4192e512b4caf",
+      "title": "Read a title with spaces at the keyboard",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/11-typing.md",
+      "kind": "lesson",
+      "sha256": "497b700b35595ee636dcc51d39662aa899927a52a1ff76160446c0668a27cfcf"
+    },
+    {
+      "id": "resource-b94751a74be36e1705256f38",
+      "title": "Ask for a decision after the preview",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/12-confirm.md",
+      "kind": "lesson",
+      "sha256": "dd2a9d72c524297e8c43a098a1f8c72e0819afa475541adfe8b38eeb56188037"
+    },
+    {
+      "id": "resource-33b2392483fd4eee5216ed5c",
+      "title": "Choose and edit a picture at the terminal",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/13-desk.md",
+      "kind": "lesson",
+      "sha256": "0f75946764aecbba133f8a3e722b8454153bce16bfc3ef03e4e1231b46592cac"
+    },
+    {
+      "id": "resource-14e9fa4f2ce5f46199abc67b",
+      "title": "Read a list of requested corrections",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/14-plan.md",
+      "kind": "lesson",
+      "sha256": "3aed010ae2b0d7817d6363caec4f09e2d0c660d2071ed86cd817286e791196be"
+    },
+    {
+      "id": "resource-d8b6d935be47e8592be91d59",
+      "title": "Keep a set of corrections together",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/15-staging.md",
+      "kind": "lesson",
+      "sha256": "43d4187ae250aa270878f46b72429696242d6f36a2279ee40dbfde149554447d"
+    },
+    {
+      "id": "resource-d13f445a975cd9e304a49e5a",
+      "title": "Print only the captions that changed",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/16-difference.md",
+      "kind": "lesson",
+      "sha256": "fdddc537b8c660c4cc182e0cba0f017767e80c12f7d3167bdbd8047aa9826ed6"
+    },
+    {
+      "id": "resource-cfdb467ceeb5ee75a8e63a60",
+      "title": "Rehearse the export in a temporary file",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/17-proof-copy.md",
+      "kind": "lesson",
+      "sha256": "029b9f5a271804039cc57ad6bd8099d0ffc51ec92b8f48fc2beb0eccbbc53bd4"
+    },
+    {
+      "id": "resource-ec2dc531d3c5af59cc8b28e6",
+      "title": "Save under a fresh file name",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/18-new-copy.md",
+      "kind": "lesson",
+      "sha256": "e522e88630ed7b438e692783b7b19c5f46704386735996bc9929faadea71c0b2"
+    },
+    {
+      "id": "resource-73c01a3b0af9318ca872be15",
+      "title": "Check the file the printer will receive",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/19-read-back.md",
+      "kind": "lesson",
+      "sha256": "29de714e3fda91b39344bd879debb23348bdc00f3e8cde8efeb6a5e0ac90933e"
+    },
+    {
+      "id": "resource-4a954cbbd02562c73ed94b9b",
+      "title": "Review the changes and save a checked copy",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/20-editor.md",
+      "kind": "lesson",
+      "sha256": "568dc51c8dd8cc61ae6a19c708f7ab754ea97d2dc2ee457a6fc6d984545f2e13"
+    },
+    {
+      "id": "resource-f640d1e7a75c2da47bf9a322",
+      "title": "Compare the decision to accept an edit",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/21-decisions.md",
+      "kind": "lesson",
+      "sha256": "f70073054cca9a6df1b36177f16c3139f868fb3a8057209d4fd31835ea9c9204"
+    },
+    {
+      "id": "resource-fb8ffce0ab6bec3ff450efb1",
+      "title": "When two people edit a picture list",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/22-two-editors.md",
+      "kind": "lesson",
+      "sha256": "ca59e6bb639c2f2b4b555fbbcbe9394bc5bd8c0cd026ea1c04ba016dc2f20f16"
+    },
+    {
+      "id": "resource-a3d5c7004dcc3de3e47933e9",
+      "title": "Put three versions of a caption side by side",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/23-three-copies.md",
+      "kind": "lesson",
+      "sha256": "85dbe0b22050658eb9755d6a40dd9eba2cd6c795c3d25f4cca6f3b237b43b2cf"
+    },
+    {
+      "id": "resource-069a696a46396c85af4efb7c",
+      "title": "Recognise an edit that is already there",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/24-agreement.md",
+      "kind": "lesson",
+      "sha256": "d7505e005d3214bdb39d1920b3fcf1d4c7b503e7bc854eee194c080cc409785b"
+    },
+    {
+      "id": "resource-2f0e542c50df58c6c098b096",
+      "title": "Keep a correction made after the notes were written",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/25-old-note.md",
+      "kind": "lesson",
+      "sha256": "67d4dd705ea49f2c233ba4b2968e6c649e3edc41b00be84410a3c65a938892e4"
+    },
+    {
+      "id": "resource-967f6a0f9d6a774f4c24af38",
+      "title": "Distinguish two missing pictures",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/26-missing-id.md",
+      "kind": "lesson",
+      "sha256": "4590a1ceec9fe2d88f67fb16be26db780fc6103ce619ea2069e134438b5bc3ef"
+    },
+    {
+      "id": "resource-ddd7779c8d72ec5ad4de8e02",
+      "title": "Explain each correction before applying it",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/27-verdict.md",
+      "kind": "lesson",
+      "sha256": "61b8ad6f76a89d81e294f94fa4164ce56abdf5483e03c9fd6fc823add2983269"
+    },
+    {
+      "id": "resource-aa2489cbf4283c57f63415c4",
+      "title": "Keep the new cover and the extra photograph",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/28-combine.md",
+      "kind": "lesson",
+      "sha256": "cc20b0c39b96fdfc509e39e2f059157604f85e9e8596ba3e34eed6a6b5bae692"
+    },
+    {
+      "id": "resource-aaa7539bc17e2ea24faa2bb1",
+      "title": "Record a decision without hiding another conflict",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/29-resolution.md",
+      "kind": "lesson",
+      "sha256": "3ef02400f2d363cde78c11ea9f90fa1071913d6c2df4f84538605e281e5fbd1a"
+    },
+    {
+      "id": "resource-dec8437726c12a42051f3d80",
+      "title": "Check every reply with small examples",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/30-review-cases.md",
+      "kind": "lesson",
+      "sha256": "38771b53bd64d7d186d20049a5b79f1730330c1782b2f043427e44e2260ecd66"
+    },
+    {
+      "id": "resource-88be4e07a0f61c67482762e0",
+      "title": "Deliver a checked edition after a second review",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/31-final-proof.md",
+      "kind": "lesson",
+      "sha256": "a538a7c7e6119cfac5bcdfa72f26fddf854e0c331b1929ad4f89d55d248b117b"
+    },
+    {
+      "id": "resource-e3c00ffaffad768732d63aab",
+      "title": "A second booklet for reception",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/32-print-order.md",
+      "kind": "lesson",
+      "sha256": "e64f340607d4ff8e13457acddf1670470264ae666a71489baf73659933405530"
+    },
+    {
+      "id": "resource-0d3cba70667855144decdae1",
+      "title": "Match a page to an array element",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/33-page-number.md",
+      "kind": "lesson",
+      "sha256": "de88500a82438957c6b5141c5aed028b3d0fa1402c8b50f4486442c42e2c5d3d"
+    },
+    {
+      "id": "resource-999c166fde2de827f96a0f6c",
+      "title": "Exchange two photographs and check the brief",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/34-swap-pages.md",
+      "kind": "lesson",
+      "sha256": "8c3a9da9be34f0a5e235d0402bba27a48bb1fded2a2257b2b07ac4764ae58eec"
+    },
+    {
+      "id": "resource-e491c6f2f84c574e1a50cab8",
+      "title": "Make room at the front of the array",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/35-move-cover.md",
+      "kind": "lesson",
+      "sha256": "623cd17338a13351bf8680756a8784630ecb3280ac84de23e0053479fdaacf61"
+    },
+    {
+      "id": "resource-d3673e94b0500799cac2048a",
+      "title": "Move the first picture to the back with memmove",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/36-move-back.md",
+      "kind": "lesson",
+      "sha256": "4305ecb36fa40f264d4808f50ae7ee5f7015a6dfa871fd9a1d9504a9ea39c585"
+    },
+    {
+      "id": "resource-f9854f4dcbff96f4d62bcfdf",
+      "title": "Place a photograph on a chosen page",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/37-place-photo.md",
+      "kind": "lesson",
+      "sha256": "7a1bf5edfe65b0d4ee2db1bf39ae55f8ba71844175c663f3e03471be65f91164"
+    },
+    {
+      "id": "resource-63d9c0dda3e0a3d4711f0551",
+      "title": "Check every move on the four-page sheet",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/38-page-cases.md",
+      "kind": "lesson",
+      "sha256": "8f0448342fb337c6d0d6dadbe1841995b02b4a5445f728526b0e5b78c5aa9124"
+    },
+    {
+      "id": "resource-a6fe4fab7afd2f94e7117924",
+      "title": "Save a visitor guide and check the order",
+      "topic": "computer-to-c-editing",
+      "path": "content/start/computer-to-c/editing/39-visitor-proof.md",
+      "kind": "lesson",
+      "sha256": "63dc348974305f51eac28621b33def563228a9d4ffa649817eb5400e06ec2252"
+    },
+    {
+      "id": "resource-a73a10b40cd64df06b67ec35",
+      "title": "Prepare a corrected picture list for printing",
+      "topic": "computer-to-c-editing",
+      "path": "content/simple-steps/review-a-caption.md",
+      "kind": "guide",
+      "sha256": "6992c022c52adea56d4ec61f6c4d95c368edd48541a6c782eea9b511ac214394"
+    },
+    {
+      "id": "resource-cfefea5497c6c0b5c1b3068a",
+      "title": "Caption editor messages",
+      "topic": "computer-to-c-editing",
+      "path": "content/wiki/caption-editor.md",
+      "kind": "guide",
+      "sha256": "d82c07f2605872f4d09a96b693030682907094bfc817f9c1b66544c644d835e6"
+    },
+    {
+      "id": "resource-7665644b31500c2859819ac0",
+      "title": "Office conversation 165 — Can I see the change before you make it?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/165-preview.md",
+      "kind": "guide",
+      "sha256": "1c685c8d86570a5c5ca2164f1ba551229ae5fdfa5d7a0ef08009b6e89475a4e5"
+    },
+    {
+      "id": "resource-8f2c6b307382b33f84e077bb",
+      "title": "Office conversation 166 — Why did both captions change?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/166-alias.md",
+      "kind": "guide",
+      "sha256": "31985a9657d02b1edee9180c49d401d7b76ec7639db2b38268c2daeb2d40421d"
+    },
+    {
+      "id": "resource-563c793620888564dc761277",
+      "title": "Office conversation 167 — Where did those extra letters come from?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/167-shorter.md",
+      "kind": "guide",
+      "sha256": "fd2cf8fff30e76b6df013c2d54ba9ec1ccb2aef985b4cb1bdb2c129b0baeb35b"
+    },
+    {
+      "id": "resource-91cd9628c903eec128c00634",
+      "title": "Office conversation 168 — Can a title look right and still be wrong?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/168-fit.md",
+      "kind": "guide",
+      "sha256": "336c2472d0f9a8173b8346a78a4dffd768ea17a1b2d97c956f201fd45b79ee5e"
+    },
+    {
+      "id": "resource-15e2427e344445af9b6fcb17",
+      "title": "Office conversation 169 — Why is the editor asking me to save again?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/169-same.md",
+      "kind": "guide",
+      "sha256": "8dec41ed5b0175ae5a16f251792f417d83cd93a0def76b4f73cda8c61fd45a9b"
+    },
+    {
+      "id": "resource-aa43e12f43159ecc1bf68371",
+      "title": "Office conversation 170 — If I press Cancel, what has to go back?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/170-decision.md",
+      "kind": "guide",
+      "sha256": "b9679a6b5eb5a29fd03fb246a519db10513f0e6a7e5319bbc2c49dedb25484a0"
+    },
+    {
+      "id": "resource-a4681ce3c9d000ab7f608be4",
+      "title": "Office conversation 171 — Did I just rename the wrong photograph?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/171-moved-edit.md",
+      "kind": "guide",
+      "sha256": "5b4a4b8376f0034907383efce8c75761fae9071a9928ae7754d4f1e183e47952"
+    },
+    {
+      "id": "resource-61da5c7b6e3cfc406f6033db",
+      "title": "Office conversation 172 — Whose caption are we about to replace?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/172-conflict.md",
+      "kind": "guide",
+      "sha256": "2b67e72e79790dbe3d25eb4e3c531e3e101982e7753debcfe3e59a00f39ce3ba"
+    },
+    {
+      "id": "resource-0afc9e1d5cb6b53364c4674f",
+      "title": "Office conversation 173 — Can we take that change back?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/173-undo.md",
+      "kind": "guide",
+      "sha256": "8ce56b28b6e33a70773bbd928917f0f60a9f4cca63530ad794342adb0dc8bfaf"
+    },
+    {
+      "id": "resource-1f4b05d124d3f10f5fd15a75",
+      "title": "Office conversation 174 — Why did Redo disappear?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/174-history.md",
+      "kind": "guide",
+      "sha256": "7ca319648c346e8f0625cfbb912ef36fc35ccfc39d47e3f09de3b22be9239730"
+    },
+    {
+      "id": "resource-bf220fe1c928a9f03fd80b8a",
+      "title": "Office conversation 175 — Why did it take only the first word?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/175-typing.md",
+      "kind": "guide",
+      "sha256": "bf6647343e507403a867e4ace484a9a8d075f4406b5bf9e707de722bea13459f"
+    },
+    {
+      "id": "resource-ffb7ae9c1e5ef27cc3fc3bcd",
+      "title": "Office conversation 176 — Does a word beginning with a mean Apply?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/176-confirm.md",
+      "kind": "guide",
+      "sha256": "a9acfe6c53e8e3711b1f071fb9e842ce04708c4d85a6f88b2ae75fad29b1b5b4"
+    },
+    {
+      "id": "resource-300c549f4dfca58cb2521386",
+      "title": "Office conversation 177 — Can we edit the cover together?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/177-desk.md",
+      "kind": "guide",
+      "sha256": "1d1c37d06686faa2659448f3d6fd7652125988d9fcd587acd29da17e0363a793"
+    },
+    {
+      "id": "resource-4e6e3e5e20afe97e0c5aecad",
+      "title": "Office conversation 178 — Why has the photographer sent a second list?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/178-plan.md",
+      "kind": "guide",
+      "sha256": "d65df94e6d966dfdfc684381ac86de2ac474b23f35bfeff022ec0d7b1b32b192"
+    },
+    {
+      "id": "resource-5656927d886d544003420aab",
+      "title": "Office conversation 179 — What if the second picture is missing?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/179-staging.md",
+      "kind": "guide",
+      "sha256": "72212c5399753ea6c9108fe39f77630c896710338a0b44419452b08bc5d0be48"
+    },
+    {
+      "id": "resource-cef38b0888c6cf940d95f4b3",
+      "title": "Office conversation 180 — Do we really need three new labels?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/180-difference.md",
+      "kind": "guide",
+      "sha256": "95f4ab04dba5c57f560fed705d7535c965320eff7c2c30901f4b771eab1925e0"
+    },
+    {
+      "id": "resource-b337c34d3881ade78df7fe5f",
+      "title": "Office conversation 181 — Will a comma split my caption in two?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/181-proof-copy.md",
+      "kind": "guide",
+      "sha256": "ca6d98996ad5bc4e594d0aa1daf0af99fbbd1918989acec9ad955392b358a76e"
+    },
+    {
+      "id": "resource-e09973fdb92414e75f3a46ff",
+      "title": "Office conversation 182 — What happens if that file already exists?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/182-new-copy.md",
+      "kind": "guide",
+      "sha256": "9893681966d6bca48f72441a0b65c995c7a032426402af97ddcdd66208dbbd8c"
+    },
+    {
+      "id": "resource-c3177c33e780ae66810ce065",
+      "title": "Office conversation 183 — What if all the names are right but the cover is wrong?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/183-read-back.md",
+      "kind": "guide",
+      "sha256": "a9baba047c0dc99d518b02298d6cb6594b47d8619999114b8357e90c46d2e72b"
+    },
+    {
+      "id": "resource-8b0fc4870c41afcd94434a6f",
+      "title": "Office conversation 184 — Can we go from the correction slip to the finished file?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/184-editor.md",
+      "kind": "guide",
+      "sha256": "cc02163c6ad47a80b8bdfb2bfdb6069e0cdd9fa917656f825e1040785086d5d3"
+    },
+    {
+      "id": "resource-4dd070337a907f35edf8933f",
+      "title": "Which letter should change?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-preview-desk.png",
+      "kind": "image",
+      "sha256": "6073b7e079e1d6d38f45defc051a6e814ee0e72e25dfca872caabf6788b6fcde"
+    },
+    {
+      "id": "resource-890ab6abe1aded2dd8bcd9c7",
+      "title": "Two captions for one photograph",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-preview-result.png",
+      "kind": "image",
+      "sha256": "a1e4e6711ad9ada83a20bad6ba0117c6bb86000f2cd48d1e568deb43b9ed3386"
+    },
+    {
+      "id": "resource-84c2a69ddf4801a99c6b801f",
+      "title": "How many pictures are in memory?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-alias-desk.png",
+      "kind": "image",
+      "sha256": "98b2e6205e5dea28e4c0cea3e1eabc4e0eb5070ddfa14cdefd58b76159d41e99"
+    },
+    {
+      "id": "resource-259d79842cb03682cdc581f6",
+      "title": "A write through the pointer",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-alias-result.png",
+      "kind": "image",
+      "sha256": "05b23d114152394cec7526a005643eac851c51b53c9c8e87f96d4a1145f388ed"
+    },
+    {
+      "id": "resource-1bc7f36192628762f2d1f2dd",
+      "title": "Four new letters over an old label",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-shorter-desk.png",
+      "kind": "image",
+      "sha256": "c98073a89e042ea5fcd8eccbc9a2cbe5a3e3abdb429dbdae514cb4a3e32725b0"
+    },
+    {
+      "id": "resource-8cc3888e5d62ee99e7744569",
+      "title": "Stop after the k",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-shorter-result.png",
+      "kind": "image",
+      "sha256": "e5aa77f7f23b1620604a299dffb71ff0cc4b04ad48ebe99618daec0ba5c01953"
+    },
+    {
+      "id": "resource-eedc75c18d5c3c87a4773586",
+      "title": "The last place on the label",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-fit-desk.png",
+      "kind": "image",
+      "sha256": "c96c4ab227dcd7b0e4b89162816f482bd7979b1a9d1f7d288edddb932e11ebb4"
+    },
+    {
+      "id": "resource-e2733bc24da8159db922e3b6",
+      "title": "Three requests for picture 12",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-fit-result.png",
+      "kind": "image",
+      "sha256": "7e31a79fa92b81dfe05b4330e15d3d5ac1eeb660be18f00173b351c34c80ab5e"
+    },
+    {
+      "id": "resource-21881dcc2bde43a9bbbf4d23",
+      "title": "Is there anything to save?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-same-desk.png",
+      "kind": "image",
+      "sha256": "af1dbc172fdfcde843aecb6db9ee87177c22b988e5c286a513ac1ef6adc98b79"
+    },
+    {
+      "id": "resource-90e723877c2eada27a619a14",
+      "title": "Two checks for equality",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-same-result.png",
+      "kind": "image",
+      "sha256": "b2a9c125868443b3b5b43693271c3919a691f8d1b726abaad00e1ebdd7ca2c36"
+    },
+    {
+      "id": "resource-8e9f8382fe2854753fc91382",
+      "title": "The caption proof",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-decision-desk.png",
+      "kind": "image",
+      "sha256": "bd3384638b06bae2b1e7e74850050f5fa81b2302a52a76e6bbd667c0fd58dbcb"
+    },
+    {
+      "id": "resource-494cf5f239ddd41650184278",
+      "title": "Two runs of the same program",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-decision-result.png",
+      "kind": "image",
+      "sha256": "d67940a8429295c7a836032bb00cf63f90d208feeeb56f49473d04d1fa7fc0cd"
+    },
+    {
+      "id": "resource-744e95efc6c7e0d2aa727974",
+      "title": "Follow ID 12 across the page",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-moved-edit-desk.png",
+      "kind": "image",
+      "sha256": "7aba5dd568fe6deff73b4088f14bb112fb376480217ffc2eea9eefdc0621c6be"
+    },
+    {
+      "id": "resource-d7926789d9526b8288ce074a",
+      "title": "Only the first caption changes",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-moved-edit-result.png",
+      "kind": "image",
+      "sha256": "4bb0a573738017ed6b395469fe42f7651552d62955ad5e340313ddd4b19b4b3a"
+    },
+    {
+      "id": "resource-250d0097cb8e9dafd9ec6869",
+      "title": "Three captions for one picture",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-conflict-desk.png",
+      "kind": "image",
+      "sha256": "1e3cf360854762f1b953f0095b290856c0351bf379b0fad2b120eca9d38a2352"
+    },
+    {
+      "id": "resource-b07ac139244a10c5fdc1ce84",
+      "title": "A new decision is needed",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-conflict-result.png",
+      "kind": "image",
+      "sha256": "734de78b2e62c37b5d30b0930c5a93290ef5c8173e0f909f90e7cf9d1ead3dc7"
+    },
+    {
+      "id": "resource-77a9c72c8e3351310ab308a9",
+      "title": "Read the change in both directions",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-undo-desk.png",
+      "kind": "image",
+      "sha256": "d8b7eeef9503a9fcee9b4c1c40b8ea1a4ef0a0667464e67b624b7ac1920c185c"
+    },
+    {
+      "id": "resource-73276e12ce981bc1cd5d1c5f",
+      "title": "Check before going back",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-undo-result.png",
+      "kind": "image",
+      "sha256": "984268776e28c18628bf4dbe9968760dcc11bb3a51286ac062ffbceb5e4b070d"
+    },
+    {
+      "id": "resource-4f26749097e18e7c956c561f",
+      "title": "One step to remember",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-history-desk.png",
+      "kind": "image",
+      "sha256": "74ec66781bb1dde960c335b1e3940748329ada75ff5ff7e1ed3b3ca0c44b1c94"
+    },
+    {
+      "id": "resource-0eff6804026b614167afa165",
+      "title": "A different choice",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-history-result.png",
+      "kind": "image",
+      "sha256": "e1fdc6b00b3d024e11568ba3125c4515b0475a51a30c27f5228e0cb1b11d49b1"
+    },
+    {
+      "id": "resource-0251ec10b54f7789f32b8339",
+      "title": "One line with two words",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-typing-desk.png",
+      "kind": "image",
+      "sha256": "8f5f3472b4a45a619ab604ccf65027c120aa2b24697b620367b108d47c1cd7a0"
+    },
+    {
+      "id": "resource-10e3099f83f769589d44ffe1",
+      "title": "Two occasions to stop",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-typing-result.png",
+      "kind": "image",
+      "sha256": "35dfcfbf4734223977eec7c69d4d2fb7afe1e7f88f00c97c5639a695ee1e047e"
+    },
+    {
+      "id": "resource-036a32beb3b55d1501069005",
+      "title": "Wait for a complete answer",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-confirm-desk.png",
+      "kind": "image",
+      "sha256": "5719e595dff2234b2c1f9ace2c4104eb6f0979a49f9e420417355e21ec709c19"
+    },
+    {
+      "id": "resource-9e2dcd13f3ef97420a1f1655",
+      "title": "Two different endings",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-confirm-result.png",
+      "kind": "image",
+      "sha256": "9865d8cd5deaa9edb918c2ffeb3f1db97ad8401ecc68979403e829acf9dc5183"
+    },
+    {
+      "id": "resource-09b37ce4212f87047719ba29",
+      "title": "Select the picture before typing",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-desk-desk.png",
+      "kind": "image",
+      "sha256": "eacbbdaedeb06fe66c8b83864a8f0af2af502189a7ed808ac68d31ff5d40097b"
+    },
+    {
+      "id": "resource-97d6412f9e5bc1f1684e95bc",
+      "title": "What survives a second run?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-desk-result.png",
+      "kind": "image",
+      "sha256": "409fb46f949833cd3e8db2ce2bd99f35d2db6ebee8fa77991a8d2230408f54f4"
+    },
+    {
+      "id": "resource-e95a25177f3efff37cef85d1",
+      "title": "A shorter list arrives",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-plan-desk.png",
+      "kind": "image",
+      "sha256": "d09e6256c26cf0d1fe90ecb17d4f42da24ecd39fd3957831caad15a7e9168046"
+    },
+    {
+      "id": "resource-fb0195d1f8f1dd4fffd64460",
+      "title": "The photograph nobody mentioned",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-plan-result.png",
+      "kind": "image",
+      "sha256": "39195f77c381f53b2e53dc8eec484e23817b38c9e7db96f40c587e03b490226c"
+    },
+    {
+      "id": "resource-90f4c1665fcbf379831456b2",
+      "title": "The first change succeeds in the draft",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-staging-desk.png",
+      "kind": "image",
+      "sha256": "129741061e8d2471c218a3b34817bb55b4b7ce9e173e4d8e46197311ce80ca79"
+    },
+    {
+      "id": "resource-53ab96b99c88ba0369e08b5c",
+      "title": "There is no picture 99",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-staging-result.png",
+      "kind": "image",
+      "sha256": "2369575b1a2d45d7325971b722c61619f9f947d43f33371139cd3540a570e700"
+    },
+    {
+      "id": "resource-97964d55486cfbe9b4b757a5",
+      "title": "A request can repeat the old caption",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-difference-desk.png",
+      "kind": "image",
+      "sha256": "901d05056a2d390cf28f5f80e99ef1a5359b8a40be15af0011dce5abeda37912"
+    },
+    {
+      "id": "resource-6a1f21fff9e7e72dbceac997",
+      "title": "A smaller print order",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-difference-result.png",
+      "kind": "image",
+      "sha256": "bf77b2ea1ff69b501005029cc94edc4a05c161a95eeb40c75906bc1e9fc9eb1f"
+    },
+    {
+      "id": "resource-1fb27da08b76093eb7126d6c",
+      "title": "Where is the second column?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-proof-copy-desk.png",
+      "kind": "image",
+      "sha256": "7024553e4d13cf2d7614233d3f0951bb944cd6cfbd58fcd2aec8d09b0184c4e7"
+    },
+    {
+      "id": "resource-9981c46a884cb729b1f4648d",
+      "title": "Read the proof from the beginning",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-proof-copy-result.png",
+      "kind": "image",
+      "sha256": "cfcb6fc6e7ca2e20adc2610075aed70b4a21f23cf8fca842c2d3d63c96258e45"
+    },
+    {
+      "id": "resource-613cb8066ff724952ed6dd61",
+      "title": "Give the new list its own name",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-new-copy-desk.png",
+      "kind": "image",
+      "sha256": "c7ca93c09d71d130689f35243de01f679a11d26bf355fd25b82eef801b2c8b73"
+    },
+    {
+      "id": "resource-0d7e32ba44efec8888f84d94",
+      "title": "A name already in use",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-new-copy-result.png",
+      "kind": "image",
+      "sha256": "9b1d405856c5399cdca37644c1d13ddc6618834137cc449949a3829d2a2e44b9"
+    },
+    {
+      "id": "resource-6f06cc599a1f3dc569d3f9e2",
+      "title": "Three correct names, two possible covers",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-read-back-desk.png",
+      "kind": "image",
+      "sha256": "11d1d81d395098bad5bac838c7fc001ddfddd382d7c809fd95c8784efa3ad3b8"
+    },
+    {
+      "id": "resource-f631859c9fcbbb17f87516f8",
+      "title": "Point to the first difference",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-read-back-result.png",
+      "kind": "image",
+      "sha256": "80944385646e9d992c98249d16edc9af9081709c0182e1e976bde1b74bd4cdf9"
+    },
+    {
+      "id": "resource-bbe6ede2a6aa860bb748f457",
+      "title": "Two changes to review",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-editor-desk.png",
+      "kind": "image",
+      "sha256": "17fbaa5b6c3a4cc336de6127f1d3253193b691b5cf774ad16a9ffe2503c88ccd"
+    },
+    {
+      "id": "resource-6daab9c9c52df3e42e85811d",
+      "title": "Which message means the job is finished?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-editor-result.png",
+      "kind": "image",
+      "sha256": "78bf39cf1946c2f8ab5346ee80e0b8bcd5be6afe4cdc7f639d7079db05ca8bef"
+    },
+    {
+      "id": "resource-da50e153aac459d411d84628",
+      "title": "record.h — Declare a checked picture value and the outcomes of reading its fields.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/record.h",
+      "kind": "example",
+      "sha256": "58ae72c8847130d38b59ef21a677dd69131884c46243fdf32cd6b1df3f96a8fb"
+    },
+    {
+      "id": "resource-7212ac9e589f1829ef4b3785",
+      "title": "record.c — Parse an ASCII picture record without publishing a partial result.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/record.c",
+      "kind": "example",
+      "sha256": "4cad8baeba3618c24614b2ca466939333f7afdf7d0a3c867941e4a098b4daa4f"
+    },
+    {
+      "id": "resource-9735461105580c9e7c1b53ad",
+      "title": "row.h — Describe one bounded row and the results a caller must distinguish.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/row.h",
+      "kind": "example",
+      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+    },
+    {
+      "id": "resource-36235d0a672f6d9d019d0f7a",
+      "title": "row.c — Separate complete rows from overflow, embedded zero, input failure and the end of a stream.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/row.c",
+      "kind": "example",
+      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+    },
+    {
+      "id": "resource-9e2874a9b62719b0e596c70c",
+      "title": "sheet.h — Describe a four-picture sheet and its transactional load operation.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/sheet.h",
+      "kind": "example",
+      "sha256": "73a99f63bc8c344dd93cb6c7c24e909f4f45c07704d81036b619775d2e10b201"
+    },
+    {
+      "id": "resource-c1694ba0656be3d69181a821",
+      "title": "sheet.c — Read an entire sheet into temporary storage and diagnose the first failure.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/sheet.c",
+      "kind": "example",
+      "sha256": "38644bbf807f19c84d9a619c4010211268a1db4b10f7a91e0ad0fbb16fae3fde"
+    },
+    {
+      "id": "resource-6eb73527e5b4df9cf49da6da",
+      "title": "csv-picture.h — Describe the supported single-line CSV input and output contract.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/csv-picture.h",
+      "kind": "example",
+      "sha256": "18ab0fa0fd7bcc5db19d05d2c8eef5ed8eba3c8577afdeabb901e82638446d4e"
+    },
+    {
+      "id": "resource-495cc51087c8af0e25877243",
+      "title": "csv-picture.c — Decode and encode a two-column photograph without losing caption punctuation.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/csv-picture.c",
+      "kind": "example",
+      "sha256": "a53f1989c57b69f1d60f1d38fbfaa80b0edc450e809952f04e7f8ac4518e16a4"
+    },
+    {
+      "id": "resource-af12b17b32f6d909f07cdb5d",
+      "title": "csv-sheet.h — Declare the stream and file operations for a complete picture sheet.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/csv-sheet.h",
+      "kind": "example",
+      "sha256": "874d94444a3eb6443cd93426d87d4663f01af62f3fd260806e3d58a0cddf7bc6"
+    },
+    {
+      "id": "resource-2c1c3cdb2f21ed284d9da075",
+      "title": "csv-sheet.c — Validate headings, unique numbers and capacity before replacing the displayed sheet.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/csv-sheet.c",
+      "kind": "example",
+      "sha256": "9cd22840fae12363076c9c1bd5a782b066179088207e3fc3c2a2427720de6545"
+    },
+    {
+      "id": "resource-474f66c648ef48d33fff2526",
+      "title": "query.h — Define a search request and a result containing matching positions.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/query.h",
+      "kind": "example",
+      "sha256": "4d28d0f73eda35432ff4d2deddd497709b6efff1a723389592fe7c249fe745b2"
+    },
+    {
+      "id": "resource-a433b8398f5d78e2085bc040",
+      "title": "query.c — Check a search request and select matching pictures without changing the sheet.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/query.c",
+      "kind": "example",
+      "sha256": "ed8e92d9d41bf5cb9e074c49203fdba2fb4697cf73dc5a57e02bd50866272562"
+    },
+    {
+      "id": "resource-e9757593b01bf9e6c00ba938",
+      "title": "exhibit.csv — Supply three example captions including a quoted comma and a double quote.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/exhibit.csv",
+      "kind": "example",
+      "sha256": "eec84b439d1d80fc36aec3c429f67f3b45ae8128bc49cd2c2c1447ebc0826710"
+    },
+    {
+      "id": "resource-4f578cf30990f4c65495c2c1",
+      "title": "moved.csv — Move the cover picture without changing the three IDs or captions.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/moved.csv",
+      "kind": "example",
+      "sha256": "60ec4f77252cd6d5ea5967e005e23548298d6875d25ea2d91d7166a5efa9565f"
+    },
+    {
+      "id": "resource-4f00890f4f99af8d1ddcf8de",
+      "title": "edit.h — Describe the two pictures kept for a title change and the outcomes of a review.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/edit.h",
+      "kind": "example",
+      "sha256": "e5f75a7cb69ccd57f384df33afa02c3b05db24e8fdc0970cbe985faa433c4b92"
+    },
+    {
+      "id": "resource-0a533cbc68985810ab3441d1",
+      "title": "edit.c — Check a replacement title and look up its original record again before applying it.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/edit.c",
+      "kind": "example",
+      "sha256": "3c5f9c6bc341c16c2d57c9308d021d0488ba19d6e571a976ab9e49df17cbab06"
+    },
+    {
+      "id": "resource-a7065924c48bc0f03f9710fb",
+      "title": "corrections.h — Describe a group of corrections for a single edition of the picture sheet.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/corrections.h",
+      "kind": "example",
+      "sha256": "6952726cc2bcc915412d1a34547f81e30e19dac3be9f16607cc30dc8423ea859"
+    },
+    {
+      "id": "resource-4d6dfbdfacc61b78e39670e5",
+      "title": "corrections.c — Stage a complete set of caption requests and compare two sheets in print order.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/corrections.c",
+      "kind": "example",
+      "sha256": "327093a84738c605410761c38e05643622d8a1ae06303d57dd3bd1d73adf91e0"
+    },
+    {
+      "id": "resource-286db36fff98581b07c6debc",
+      "title": "edition.h — Declare the stream writer and the results of a separate file export.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/edition.h",
+      "kind": "example",
+      "sha256": "df027c8f4931fa5a9c7c14f3f300482001d89f877f870fab8329872916ed1ffe"
+    },
+    {
+      "id": "resource-bbd17de56f7b98e3e4d783a5",
+      "title": "edition.c — Write a checked sheet to a new file and report both creation and close failures.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/edition.c",
+      "kind": "example",
+      "sha256": "0dbbcc3a84e4f3e5d1f0cb335da76b7cb573a7f686231c4577ed87183588192d"
+    },
+    {
+      "id": "resource-8e8655c7e5d48410e6b3f9b6",
+      "title": "notes.txt — Reverse the order of the requested IDs to practise matching by number.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/notes.txt",
+      "kind": "example",
+      "sha256": "d8c4e2fceeb33686dd8caecad1e2a7b2e65002fea3561e3724f5d45de6fcbfa2"
+    },
+    {
+      "id": "resource-73cf3a9d20ba40af61cb542c",
+      "title": "absent.txt — Follow a valid correction with a missing picture number.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/absent.txt",
+      "kind": "example",
+      "sha256": "3756d9eca58a8550072ca5c8f3af4c932448bc74bb8e9079278706fdc0f5be60"
+    },
+    {
+      "id": "resource-2d209cf7575569365c3113dc",
+      "title": "mixed.txt — Repeat an existing caption before requesting a real edit.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/mixed.txt",
+      "kind": "example",
+      "sha256": "d7bd4a50a708ae54f8fc896fca47b6554881a78ca4b7e9df1c5baaf802e29c3c"
+    },
+    {
+      "id": "resource-f0cd15774e1f10d85e2335af",
+      "title": "repeat.txt — Exercise the duplicate request check for a single photograph.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/repeat.txt",
+      "kind": "example",
+      "sha256": "9f34a036e6d9b7104ffae3ae4a3a0dfe119d71abb3ce2f257d4b79553328dce9"
+    },
+    {
+      "id": "resource-f7e58ff370b2924652d1c7fd",
+      "title": "unchanged.txt — Exercise the decision to skip an export when the original already agrees.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/unchanged.txt",
+      "kind": "example",
+      "sha256": "fb39882440dea394e2e533d934f6e949b782b76d8df50070299f2a3ff41e6d36"
+    },
+    {
+      "id": "resource-d37185838a8eb147943e9b03",
+      "title": "approved.csv — Compare the finished edition with an independently supplied proof.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/approved.csv",
+      "kind": "example",
+      "sha256": "0acc84cc3e8bd396f158beb514a75cc707c4744fe26cd2f7096f924a6957d5fe"
+    },
+    {
+      "id": "resource-9bd9f746384f1c62c5304f05",
+      "title": "wrong-cover.csv — Keep all the approved captions but change which picture comes first.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/wrong-cover.csv",
+      "kind": "example",
+      "sha256": "945a7d3b47f48e700d7c17310d014140d8544e31229778a18ba843000fc1a9f1"
+    },
+    {
+      "id": "resource-f9ceac7ca0234d1788ba3451",
+      "title": "preview.c — Change one letter in a draft and keep the original caption.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/preview.c",
+      "kind": "example",
+      "sha256": "ad07080c4da24b3b6607ce1521a8ead1f0f5020d03cb6740c1b8d2c16739367f"
+    },
+    {
+      "id": "resource-8688fc4006677dcbaf014c0d",
+      "title": "alias.c — Distinguish a pointer to a picture from a separate picture value.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/alias.c",
+      "kind": "example",
+      "sha256": "9d7db5bdf651e90a593c99d800e236a3c1916ab62c0cb0fd7652de6a51cefd0e"
+    },
+    {
+      "id": "resource-00312d88602449fb00baf804",
+      "title": "shorter.c — Trace the end of a C string when a shorter title replaces a longer one.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/shorter.c",
+      "kind": "example",
+      "sha256": "e325ce9f9fe955caaf63e8ebdcef5b291d7367e6e55d9ca0c7397a8d8929018b"
+    },
+    {
+      "id": "resource-4a9a892e35110fa2a400a043",
+      "title": "fit.c — Reject an incomplete or invalid title before it reaches a preview.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/fit.c",
+      "kind": "example",
+      "sha256": "d3960be2424b22504463d2ee240232272008f980e24bec4f3b6731cc6a4ea6a7"
+    },
+    {
+      "id": "resource-3cd28137d86853453ddfe665",
+      "title": "same.c — Compare the picture number and the visible text separately.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/same.c",
+      "kind": "example",
+      "sha256": "4f14b24b24962f50e4b40af18cf445503db937bc0929c447e327f753e6fbf116"
+    },
+    {
+      "id": "resource-9c2c2b38e27a972b6faf73ad",
+      "title": "decision.c — Keep a proposed change apart from the current picture until the reader chooses Apply.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/decision.c",
+      "kind": "example",
+      "sha256": "64ae760739793c23aef5438852796f97e46b9587a7916e199a21dfbf13e0e9df"
+    },
+    {
+      "id": "resource-e69dbbd3ce323bf352c28c8c",
+      "title": "moved-edit.c — Find the original picture number again before replacing its row.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/moved-edit.c",
+      "kind": "example",
+      "sha256": "93802d7d236f5b7273a62c9362eaa0163f0a2af8db9424a3958d4a614fff3d9a"
+    },
+    {
+      "id": "resource-1c4bd57c7b69b4e78c31d841",
+      "title": "conflict.c — Refuse to apply an old preview over a different caption.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/conflict.c",
+      "kind": "example",
+      "sha256": "b1a5cfd6abeb808dbb7aea5a6cd15a19fa9b63aea61c59479fe318db26f79ede"
+    },
+    {
+      "id": "resource-0728e75b414641d90a437816",
+      "title": "undo.c — Build an inverse edit and check it before restoring the original.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/undo.c",
+      "kind": "example",
+      "sha256": "c58587fcf2d565657b0641936c0cbbbde18cc8fb6940cd9d56ef1a0faf263bba"
+    },
+    {
+      "id": "resource-51b219c633fd0b2a57b0f3a8",
+      "title": "history.c — Remember which direction is available and replace an abandoned edit.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/history.c",
+      "kind": "example",
+      "sha256": "2aa6dbf95110f7b52fe4f55eee84a095955691601af30c7e1e062d13c6b86389"
+    },
+    {
+      "id": "resource-f31f3ec13342109073856a37",
+      "title": "typing.c — Read one complete line before checking the proposed caption.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/typing.c",
+      "kind": "example",
+      "sha256": "29c5ffdcabc2c4e1d5456f1f6487d73bf705e58f5a6daba93475f57495facbde"
+    },
+    {
+      "id": "resource-d18df714e2f6604981edf8cf",
+      "title": "confirm.c — Accept a complete instruction and handle an uncertain answer without applying it.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/confirm.c",
+      "kind": "example",
+      "sha256": "7b01942d8ab7ac9298f9ddad5edc522881bd1f282781fba8a989010e22c792d6"
+    },
+    {
+      "id": "resource-20ea789cd42f842881764a51",
+      "title": "desk.c — Use the selected ID, read a title, show the proof and ask for a decision.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/desk.c",
+      "kind": "example",
+      "sha256": "d3c89c1f1f35357eddd2c96e2e72bc4eff2571e66b3a1656cedc9dcaf58c4b00"
+    },
+    {
+      "id": "resource-a24ecdab0e7dabe51801d55b",
+      "title": "plan.c — Match proposed titles to the existing catalogue by number.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/plan.c",
+      "kind": "example",
+      "sha256": "de2e646e21332863c4709d76b23a6169521eac0bd0a8d5744db974b6c6ae9efe"
+    },
+    {
+      "id": "resource-2096f73335e45e952afceea3",
+      "title": "staging.c — Make all requested changes to a working copy before exposing any of them.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/staging.c",
+      "kind": "example",
+      "sha256": "185b4a5a9afbb2ca3a91615d4354b2ff8938007e915fe4b9ef01b64d437bbca7"
+    },
+    {
+      "id": "resource-157670ed0dcf0f7049ccc930",
+      "title": "difference.c — Report meaningful title changes and leave identical requests out of the count.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/difference.c",
+      "kind": "example",
+      "sha256": "19ea1b3585004443e0cfb7d26fe551cfd613155e05e8485f42e996fff9897b10"
+    },
+    {
+      "id": "resource-52890ec58d5329982821c424",
+      "title": "proof-copy.c — Write a full sheet to a temporary stream and read the fields back in order.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/proof-copy.c",
+      "kind": "example",
+      "sha256": "03691df862b4a3ebbd75ab77828261b1ecaf2d9ed93e7d21b46f5bc895afd849"
+    },
+    {
+      "id": "resource-04876ba53b077bb2d925c059",
+      "title": "new-copy.c — Create a separate edition and check both writing and closing.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/new-copy.c",
+      "kind": "example",
+      "sha256": "600c1e9770c6be6a1798d0bd497cb47026f1efeb9200bd392814016e7ffc7f64"
+    },
+    {
+      "id": "resource-b285460743842f02766b87f9",
+      "title": "read-back.c — Compare the saved copy with the requested edition in display order.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/read-back.c",
+      "kind": "example",
+      "sha256": "6afdc1ce122cbd0b8fc03be8cfe2ff1a1731557d1ddf31d7166fe9743c25d95b"
+    },
+    {
+      "id": "resource-ab6c2ee379816ed1152479cb",
+      "title": "editor.c — Combine preview, cancellation, exclusive creation and an ordered read-back check.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/editor.c",
+      "kind": "example",
+      "sha256": "789f86977fbeef99f8836618ddb9e0a78f869b0a8f6419e16cf5842239d75498"
+    },
+    {
+      "id": "resource-b34655fc30f76a140d220cb6",
+      "title": "Check a new edition before sending it to print",
+      "topic": "computer-to-c-editing",
+      "path": "content/simple-steps/check-an-edition.md",
+      "kind": "guide",
+      "sha256": "36240293b1caeed366f95aded1f42e42f23f0cf17edde1aead4531e7b5aa702b"
+    },
+    {
+      "id": "resource-6ecb6949280610219899eeab",
+      "title": "Office conversation 185 — Who changed the name of the door?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/185-three-copies.md",
+      "kind": "guide",
+      "sha256": "26f4554541c742b3ec405054039503b45931d0ad542b017f4037d4d2243043eb"
+    },
+    {
+      "id": "resource-4cb03f49dccab8671b0b6e38",
+      "title": "Office conversation 186 — What if we both made the same correction?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/186-agreement.md",
+      "kind": "guide",
+      "sha256": "0b063695a811dfa643ab0e2e95353f17f12c0c4ed64d778c897f7f10bc405213"
+    },
+    {
+      "id": "resource-d88f8e853c5bbf3eb6bcdfc3",
+      "title": "Office conversation 187 — Did I ask you to put the old title back?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/187-old-note.md",
+      "kind": "guide",
+      "sha256": "e672bd88b95636e83790257bc12614d865b842bbd82c257b01615a7c0736ccc9"
+    },
+    {
+      "id": "resource-9a2c7994ff544ada57b2e953",
+      "title": "Office conversation 188 — Why can’t you find my photograph?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/188-missing-id.md",
+      "kind": "guide",
+      "sha256": "4a2a14fc474d3b71cdd5b5ed8a2597ca893ece1e832c20a116b99f4dfce287c1"
+    },
+    {
+      "id": "resource-c64126d6731b2c1e5c277ce1",
+      "title": "Office conversation 189 — Can I see which changes need my attention?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/189-verdict.md",
+      "kind": "guide",
+      "sha256": "db73e5ef4b3b2ce8428b7e72b00a0d316ac3a7e63f38a62e8791746748247cc7"
+    },
+    {
+      "id": "resource-af0dace40abbd25c72fb120a",
+      "title": "Office conversation 190 — Where did the picture of the lift go?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/190-combine.md",
+      "kind": "guide",
+      "sha256": "240287a84bf11a34e56b250094c4551f1aefdd9f6671dc4259649db04a7e1cb5"
+    },
+    {
+      "id": "resource-de9402c5852558cefd3cc6ec",
+      "title": "Office conversation 191 — Who gets to choose the final wording?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/191-resolution.md",
+      "kind": "guide",
+      "sha256": "141a0e63b920fc7f7f26acba3a17c051fbb33888bc8e57f0da9d1726e8d3b2a7"
+    },
+    {
+      "id": "resource-c0efd73be1dc6aa9702a8487",
+      "title": "Office conversation 192 — How do we know we haven’t missed a case?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/192-review-cases.md",
+      "kind": "guide",
+      "sha256": "436259879e0f7ba2401663002c2c6b2583057830637f63ecd3013527956970c6"
+    },
+    {
+      "id": "resource-6ea5de344676a05e2bd792af",
+      "title": "Office conversation 193 — Which four pictures are we sending to the printer?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/193-final-proof.md",
+      "kind": "guide",
+      "sha256": "d8edcf39c8529fc4fc20dfd9ffcfff64249c64111ca55d93e5cc4152b5540904"
+    },
+    {
+      "id": "resource-b657822b2eb32d40f5246db1",
+      "title": "Two labels arrive",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-three-copies-desk.png",
+      "kind": "image",
+      "sha256": "eae46f6c6d73b1e1bb83714d944a4720337609763a90226b0e3bc6996e21f5be"
+    },
+    {
+      "id": "resource-e5e1ab0ea6b605b734733b3b",
+      "title": "Bring back the original",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-three-copies-result.png",
+      "kind": "image",
+      "sha256": "2004a92e3e3bbd3de343aa5a5cad03192d1d96a2621879ea369dca26ae8d6b2c"
+    },
+    {
+      "id": "resource-4c111c2676babe4d6c1a9c39",
+      "title": "Two separate corrections",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-agreement-desk.png",
+      "kind": "image",
+      "sha256": "8a042b079574ca8a36ebfc5b7e862aaefadc535f207a16928d2be27cd3ddd071"
+    },
+    {
+      "id": "resource-1f7448fe73e1cca78945d2f4",
+      "title": "Is the request already satisfied?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-agreement-result.png",
+      "kind": "image",
+      "sha256": "9697199bbba2ef94a0e4b40767ec2550701ec40f22bef73d5bad317e61a2515b"
+    },
+    {
+      "id": "resource-64971831dab3769eb4157b84",
+      "title": "Read the dates on the papers",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-old-note-desk.png",
+      "kind": "image",
+      "sha256": "b40be5b697681c8a4e869da8e597424e80f13843685c595b6183556c6a96b389"
+    },
+    {
+      "id": "resource-e2a5ae0888df98e28ba2d41c",
+      "title": "An unchanged note",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-old-note-result.png",
+      "kind": "image",
+      "sha256": "c64c90d6d1cf1f4750885571eb58b5ba677cd28b3bdcc2460951c65ee1be6ca0"
+    },
+    {
+      "id": "resource-4a2020f07894827f3c6255ec",
+      "title": "Which list contained the picture?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-missing-id-desk.png",
+      "kind": "image",
+      "sha256": "9b35e295053d1f0b5d96bd905c3ac7560e7651998c5940e9afd7598b8049764d"
+    },
+    {
+      "id": "resource-6755f13ff4d0127cafb88ce8",
+      "title": "Two useful replies",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-missing-id-result.png",
+      "kind": "image",
+      "sha256": "e7d40ceea046c3ac11a1517d912fa69aaf18a9468924f4c298b9caf5d9875b77"
+    },
+    {
+      "id": "resource-cb8412b75b30b62464794b89",
+      "title": "Three requests, four photographs",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-verdict-desk.png",
+      "kind": "image",
+      "sha256": "97a5270261a3ae8a471d8c8944f6b3d6073175cd81adae90f14a07be4cafffc7"
+    },
+    {
+      "id": "resource-c2b61152c1572767136e7492",
+      "title": "Read every reply",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-verdict-result.png",
+      "kind": "image",
+      "sha256": "5412e32754b75643d4bafca6b0b7e16cde82a9ee2a6e97a6676138bcc08803a1"
+    },
+    {
+      "id": "resource-cd70379db73b09391943483e",
+      "title": "Which sheet should we keep?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-combine-desk.png",
+      "kind": "image",
+      "sha256": "7fcf5e7a42e7e6fd1725e1031601f0dcec5b897ad67d1ba04f0b9ae814761b1c"
+    },
+    {
+      "id": "resource-d066c3118c90b67d621bc8d2",
+      "title": "A single caption needs work",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-combine-result.png",
+      "kind": "image",
+      "sha256": "0bb8fa11cfcf6fb4e8290a3639ccfa53bd096a6c5d0b3e9dd94a918a3cf33ff7"
+    },
+    {
+      "id": "resource-d9c27eb584aaecf7acc1adbb",
+      "title": "One decision for picture 12",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-resolution-desk.png",
+      "kind": "image",
+      "sha256": "b839940f9cc55d080841245cf692550bcd4b6ddcd9d636016e4a387591456e10"
+    },
+    {
+      "id": "resource-cad266973b701d83d0ccc313",
+      "title": "What happens to the other notes?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-resolution-result.png",
+      "kind": "image",
+      "sha256": "a095f98069bb387a23578016e7453155ed9af4b8e320d0e8e4fe4928ebd1d143"
+    },
+    {
+      "id": "resource-d3e38f1e7c4871f6fb4111e0",
+      "title": "Six questions on paper",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-review-cases-desk.png",
+      "kind": "image",
+      "sha256": "a0890df23a64dd2e18d1d472fe47371262cbb93b4384971174c68253bedec5d5"
+    },
+    {
+      "id": "resource-8358a479ff6683cc1df4eb30",
+      "title": "Give the checker one wrong answer",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-review-cases-result.png",
+      "kind": "image",
+      "sha256": "e167244633c24a1c2693296f439ccdb058398ac290f157d9fcdd25c7c4aafe11"
+    },
+    {
+      "id": "resource-a6cf9b9079adbbbcab8e548f",
+      "title": "Check the whole order",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-final-proof-desk.png",
+      "kind": "image",
+      "sha256": "b54427e962abb410943c7e7181fa022d86d720cefccd0147febeae7cbc22a635"
+    },
+    {
+      "id": "resource-221d1953a8c91ff53387d02a",
+      "title": "A second proof is enough",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-final-proof-result.png",
+      "kind": "image",
+      "sha256": "23042ab0a76ea2ba23fe4216f9d21dbe183df0b845fdeab9d21dc28a4a8e2179"
+    },
+    {
+      "id": "resource-36b40e850d5a43f68d77683d",
+      "title": "review.h — Define the six outcomes of comparing a caption request with two editions.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/review.h",
+      "kind": "example",
+      "sha256": "3a98737f98e7a5ddfe99b4c65b70dd3fab147cca6b0204e84f716fd33f2020da"
+    },
+    {
+      "id": "resource-bf0d6ac8ff8317521a5a10aa",
+      "title": "review.c — Review each note against both editions and apply agreed changes to the latest sheet.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/review.c",
+      "kind": "example",
+      "sha256": "4d92f096b6c05e39a0a140c76ed009a50e6175ac12c7ae5ea770fd9b56e2c060"
+    },
+    {
+      "id": "resource-9b5e3b680a42b683130294f6",
+      "title": "later.csv — Compare the disputed door caption with the original and keep a new fourth picture.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/later.csv",
+      "kind": "example",
+      "sha256": "6ffa4f8d4a7ed3edfb6abd9caac6fa317152fe9ea84df22097936cbb44b8f039"
+    },
+    {
+      "id": "resource-91c181751f8a59d69925ce48",
+      "title": "agreed.csv — Rehearse the approved West door decision before correcting picture eight.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/agreed.csv",
+      "kind": "example",
+      "sha256": "942cdc8fbd26a0361daec1f22fa0d7ce5066bfcde7b8572b15d9c08a661647cf"
+    },
+    {
+      "id": "resource-9f82436dae2413c492942709",
+      "title": "smaller.csv — Exercise the report for a photograph that no longer appears in the latest sheet.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/smaller.csv",
+      "kind": "example",
+      "sha256": "2d04ebd00df3a7e68c18b738033dad71a6bdbe8e6a5ceae49bc9be3eed89a32d"
+    },
+    {
+      "id": "resource-be56c22367342d47a8c49c8e",
+      "title": "review-notes.txt — Ask for three corrections in a different order from the original list.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/review-notes.txt",
+      "kind": "example",
+      "sha256": "25a8ff3588adf46e062d1dc0a5d8f8f95bd689aa389e9b9e1cec5f4fd80d2cc7"
+    },
+    {
+      "id": "resource-dee257039e215e14c7537913",
+      "title": "three-copies.c — Use the earlier catalogue to decide which of two words has changed.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/three-copies.c",
+      "kind": "example",
+      "sha256": "1f6aca274dbe37a692aa10428e1f1e0f42de56fcbe4d3cc406057db99fbebeca"
+    },
+    {
+      "id": "resource-c072660b6f2df62519828028",
+      "title": "agreement.c — Compare two independent changes with each other before raising a conflict.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/agreement.c",
+      "kind": "example",
+      "sha256": "8e60f6b48a2489c24fed3c00664a11265a6caa7aab6111aa401d88c38ad80144"
+    },
+    {
+      "id": "resource-161c747d2d691002afe1cdce",
+      "title": "old-note.c — Distinguish an unchanged note from a deliberate request to reverse a later edit.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/old-note.c",
+      "kind": "example",
+      "sha256": "1a042210c979bf1d04d6958183d65d5d0f884b98f327c23bfdd1964a1a1fa99e"
+    },
+    {
+      "id": "resource-6bd4e62f214c9e3c39f5c23b",
+      "title": "missing-id.c — Use the original list to separate a missing current photo from an unknown number.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/missing-id.c",
+      "kind": "example",
+      "sha256": "f5e40bd17ea8ac6a2de1cdde60259a3382766df53f919659f8c4e062be698b81"
+    },
+    {
+      "id": "resource-6d29e0a3f82c0b45e9955c25",
+      "title": "verdict.c — Read all the requests and give a separate reason for each outcome.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/verdict.c",
+      "kind": "example",
+      "sha256": "906ec9c0f7ea01094dee6ced2108100aa93dd2a6478bd56c998895f291ecd04b"
+    },
+    {
+      "id": "resource-7380f9747a59cec3067cac0c",
+      "title": "combine.c — Apply agreed notes to a copy of the latest edition in its current order.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/combine.c",
+      "kind": "example",
+      "sha256": "11682d87504b35fb42c021e84cbac438dfa9b7b51720abc1c3ab2aa8ee00f53e"
+    },
+    {
+      "id": "resource-1af3927bcb8ef4b62fd5ec26",
+      "title": "resolution.c — Resolve one disputed title while keeping the other requests open for checking.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/resolution.c",
+      "kind": "example",
+      "sha256": "b80deeb218d860af23d3f7cc779270326551bfcd52fd69e1742b5c17124661ff"
+    },
+    {
+      "id": "resource-a91bc533ff7d8292c06ff6ff",
+      "title": "review-cases.c — Exercise all six review outcomes with a table of expected replies.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/review-cases.c",
+      "kind": "example",
+      "sha256": "be74e8fed5f160432a74a5d7a44b11d62b76f6ffc093b4243dcb6a88ab15b418"
+    },
+    {
+      "id": "resource-bfcc3004636f97ba22718427",
+      "title": "final-proof.c — Reconcile two editions, show the complete print order and verify the newly created file.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/final-proof.c",
+      "kind": "example",
+      "sha256": "4a2729fffd0a69f201835f60acf2d5546adc3d2665761048a5a212713f0be347"
+    },
+    {
+      "id": "resource-d62f94964a5e5c4e171eee5d",
+      "title": "Prepare a visitor guide from the exhibition photographs",
+      "topic": "computer-to-c-editing",
+      "path": "content/simple-steps/prepare-a-visitor-guide.md",
+      "kind": "guide",
+      "sha256": "7926f94d454a653d13ac381d21718d8ce09c6dc9fda9493786b3b1cb9aa2f0b3"
+    },
+    {
+      "id": "resource-cbbe67cacbc995e6ee41f1d9",
+      "title": "Office conversation 194 — Which photograph is on page four?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/194-page-number.md",
+      "kind": "guide",
+      "sha256": "c266526970b048d36edadeb7b41b4f46bbac09d04328a7a32bb78704d5e74fef"
+    },
+    {
+      "id": "resource-809a45e3650348f6d3ca84fb",
+      "title": "Office conversation 195 — Is swapping two pictures the same as moving a page?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/195-swap-pages.md",
+      "kind": "guide",
+      "sha256": "6af3f296915d433b956f4d92bbd6bd0f502a58b82410924529de1b0819edfa02"
+    },
+    {
+      "id": "resource-163502c9d5de0125878c672e",
+      "title": "Office conversation 196 — Which picture do we move first?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/196-move-cover.md",
+      "kind": "guide",
+      "sha256": "ad05e920b67abd883ffd4fb6b3164b40fbb775bf018f8b3b2136a8d33f66bf60"
+    },
+    {
+      "id": "resource-f7c66d240e39763dabe03e20",
+      "title": "Office conversation 197 — Can we move three pictures together?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/197-move-back.md",
+      "kind": "guide",
+      "sha256": "f639bb1edcb1d635a6682869a974024000d116249683eca5213e2886a8505d6c"
+    },
+    {
+      "id": "resource-002139d69b7abf35b1f116bc",
+      "title": "Office conversation 198 — Can you put the lift on page two?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/198-place-photo.md",
+      "kind": "guide",
+      "sha256": "ad6021c806042f6d3d286dab81c0d0bc6d0358f9981959071bc68cfb26012a0e"
+    },
+    {
+      "id": "resource-c8251a650ed6866e2d99aa1b",
+      "title": "Office conversation 199 — Would moving it back prove we got it right?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/199-page-cases.md",
+      "kind": "guide",
+      "sha256": "51b972c0f9e011aab241ce9617c60865c1ca88c1cdf52121d2fa1105b3120c63"
+    },
+    {
+      "id": "resource-57c63d78cfa2abbe3d195403",
+      "title": "Office conversation 200 — Which copy did the printer open?",
+      "topic": "computer-to-c-editing",
+      "path": "content/videos/scripts/meet-umicom/200-visitor-proof.md",
+      "kind": "guide",
+      "sha256": "13edfb075829e437ba82220200283459bc2a624bbb996b91ceecb54aa10adceb"
+    },
+    {
+      "id": "resource-8fe00dd04380a644a5d55ad2",
+      "title": "A second booklet for reception",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-page-number-desk.png",
+      "kind": "image",
+      "sha256": "3edfd1a7a6a7f313ad7aea0dbfbf27ea78630cc31d272b09150a75dc4f266aa4"
+    },
+    {
+      "id": "resource-25339401fccb0568b7c2567b",
+      "title": "How far from the first picture?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-page-number-result.png",
+      "kind": "image",
+      "sha256": "13bd43cb1bcaea0d32be7c67b65b708d7eed44102abd6ec75735e66e46d2744f"
+    },
+    {
+      "id": "resource-d75149893ceb2a9624cf506e",
+      "title": "Both covers say Lift",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-swap-pages-desk.png",
+      "kind": "image",
+      "sha256": "81803f21a2fd1237d665cf5179f4f42e1d694a281969a35687216f28ae84c17f"
+    },
+    {
+      "id": "resource-f052e58b7f37eccc1076e26d",
+      "title": "Keep one picture aside",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-swap-pages-result.png",
+      "kind": "image",
+      "sha256": "399fca1f5a7dbcf53b8f6d98feddc01146b900c5dcaa03fae62bfe4e9d741df1"
+    },
+    {
+      "id": "resource-c715db311dc813c44eac3b46",
+      "title": "Start beside the free place",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-move-cover-desk.png",
+      "kind": "image",
+      "sha256": "a3ce34a58d20d7e89c52296d5bc0e1f3ffe9004289eaee26e31dc36f28763a7c"
+    },
+    {
+      "id": "resource-e6efdac14d73a7697d853d22",
+      "title": "Check all four positions",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-move-cover-result.png",
+      "kind": "image",
+      "sha256": "758c7350fb996badfb492f9646535b75fd0f02c5be1c016d8b8fb71826ea19ca"
+    },
+    {
+      "id": "resource-3da4713930f59005a89605de",
+      "title": "The two ranges overlap",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-move-back-desk.png",
+      "kind": "image",
+      "sha256": "c05ed355b6cbe5ce3398a7eaef1cc7c460c0ef711718ff69a9365ad9360696bd"
+    },
+    {
+      "id": "resource-4389b2b8a32d9a39ffc016fe",
+      "title": "How much do we move?",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-move-back-result.png",
+      "kind": "image",
+      "sha256": "253347b1f2a8572830638b6723798da81d16c4a25395f3c62ccc06cb53d5090d"
+    },
+    {
+      "id": "resource-e2f5131fba320339f9d40239",
+      "title": "Only two neighbours move",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-place-photo-desk.png",
+      "kind": "image",
+      "sha256": "1f7f5f52ef742e9ffad974f30ef5618d856dd425156ab7da9bf3168358b4f003"
+    },
+    {
+      "id": "resource-c69c495f6781388e59035a39",
+      "title": "Translate the request",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-place-photo-result.png",
+      "kind": "image",
+      "sha256": "71b2480daf5f2cc90b462b79e9ae2f4eb53a0fcf54055c6e40a5e59e51ae5e71"
+    },
+    {
+      "id": "resource-c7d80b2b20765916d3dbb2b9",
+      "title": "Put Lift in the empty frame",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-page-cases-desk.png",
+      "kind": "image",
+      "sha256": "8b2c9854f0c8e6911ffe68cf54769e6ad1bf6f71e20137a52fc1a9c9430aac02"
+    },
+    {
+      "id": "resource-3cf8f3a7569c8811af6bb206",
+      "title": "Sixteen requests",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-page-cases-result.png",
+      "kind": "image",
+      "sha256": "ce2028cd121c3638af55763920b3de3db095b559148d04fef87624f60dd9457d"
+    },
+    {
+      "id": "resource-7f93979a504917ce7286d522",
+      "title": "Check the name above the list",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-visitor-proof-desk.png",
+      "kind": "image",
+      "sha256": "37c818d5056269cc6292fe79441ae776d3c243e3469db68c5312d481d07cb840"
+    },
+    {
+      "id": "resource-fd63368069c5141ba9d9e978",
+      "title": "Open the saved copy again",
+      "topic": "computer-to-c-editing",
+      "path": "content/assets/illustrations/office-video/caption-visitor-proof-result.png",
+      "kind": "image",
+      "sha256": "a90789b861075c22ff0fb0aad8173281e411d819e1b0079347705f88e8295ed5"
+    },
+    {
+      "id": "resource-7dc0ecd611fcc483c69572bd",
+      "title": "placement.h — Describe a request to place a photograph on a numbered page.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/placement.h",
+      "kind": "example",
+      "sha256": "0262fa976eafaba9a818d546bd3b802ad91da10011a5165b27e6a3ec6ee36ff0"
+    },
+    {
+      "id": "resource-787aaa1ef9cca5a56fae276a",
+      "title": "placement.c — Move a picture while keeping the other records in their previous order.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/placement.c",
+      "kind": "example",
+      "sha256": "939b2335013ee9434eded4d6b585fb8444f1c383234cf054bd790f1e1220cb35"
+    },
+    {
+      "id": "resource-822e7d3198985cfaeefbc6bb",
+      "title": "walk.csv — Keep the approved captions and order available for the separate visitor booklet.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/walk.csv",
+      "kind": "example",
+      "sha256": "b817e9930201150ed89179241b20dff4215c1b9d1e4894128e1ee38554905551"
+    },
+    {
+      "id": "resource-c1fa940fdb9f7a48be4a8f0a",
+      "title": "page-number.c — Distinguish a printed page number, a C array index and a permanent picture ID.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/page-number.c",
+      "kind": "example",
+      "sha256": "ab653ff2c2fa9da296b48be3a8fa6ba5ed5f7235f14ce64371e7375f04a1479d"
+    },
+    {
+      "id": "resource-6ac86ed24a9df972860733d0",
+      "title": "swap-pages.c — Exchange two complete records with temporary storage and compare the result with the requested order.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/swap-pages.c",
+      "kind": "example",
+      "sha256": "289f5f16afbc4fda0516780b98d29c4f3ae2a9b1c9678f2c77840e1b480cad47"
+    },
+    {
+      "id": "resource-7d11c5a3f56fe9b1c549eba3",
+      "title": "move-cover.c — Save the last picture and work backwards to make room at the front of a full array.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/move-cover.c",
+      "kind": "example",
+      "sha256": "e51a6417f40502a6ac176db3717330a8cd75528abdd747b959649e9084ad9923"
+    },
+    {
+      "id": "resource-5236f6b7d390aa223d3fe65d",
+      "title": "move-back.c — Count the bytes in a run of complete picture records and move them safely across overlapping storage.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/move-back.c",
+      "kind": "example",
+      "sha256": "374b3df6c15063604ed937f600b6e891c5de64031f0c310e03c4b4324ceee00b"
+    },
+    {
+      "id": "resource-6c477dc96f66f76c2390781c",
+      "title": "place-photo.c — Choose a photograph by ID and move only the records between its current page and its destination.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/place-photo.c",
+      "kind": "example",
+      "sha256": "8ecc0e4b605fc17c6162408edf38245d8f54b2eac4daee8e7f8a9107ea67b3ed"
+    },
+    {
+      "id": "resource-a235f511935342b314d1f8ad",
+      "title": "page-cases.c — Check all sixteen source and destination pairs against an independently constructed order.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/page-cases.c",
+      "kind": "example",
+      "sha256": "d99bb177bbb77ecae080daac16ca73ba4030fe2404cfd963d79e494d650d2c29"
+    },
+    {
+      "id": "resource-a999a11039d4d120883a8a0c",
+      "title": "visitor-proof.c — Review the chosen cover, create a separate CSV and compare the order and captions after reopening it.",
+      "topic": "computer-to-c-editing",
+      "path": "labs/native/picture-records/visitor-proof.c",
+      "kind": "example",
+      "sha256": "c34592bff1b30745bfccde745da01fdb75ab780f17026eb63c3be50e7fa234ed"
+    }
+  ]
+}

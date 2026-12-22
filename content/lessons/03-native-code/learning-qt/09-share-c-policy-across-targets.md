@@ -40,7 +40,7 @@ ctest --test-dir build-native-source --output-on-failure
 
 ## Check the boundary
 
-Replace the example Qt prefix with your actual matching kit before running. Inspect the link inputs: this source route builds profile_name.c and the view, without account database or credential code. Run Alice_7, a 49-byte name and a non-ASCII name through the form. Expect lowercase acceptance, refusal and refusal. A successful name result proves no account exists.
+Replace the example Qt prefix with your actual matching kit before running. Inspect the link inputs: this source route builds profile_name.c and the view, without account database or credential code. Run Field_7, a 49-byte name and a non-ASCII name through the form. Expect lowercase acceptance, refusal and refusal. A successful name result proves no account exists.
 
 ## Exercise and worked answer
 
@@ -53,3 +53,7 @@ Why is a Windows .a file unsuitable for the browser even when both use C? The ar
 ## Continue learning
 
 [Course contents](../../../courses/learning-qt/index.html) · [Previous: Extend the view while keeping Framework authoritative](08-extend-the-view-without-duplicating-policy.md) · [Next: Build the Qt form for a browser](10-build-the-browser-application.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+Replace the example Qt prefix with your actual matching kit before running. Inspect the link inputs: this source route builds profile_name.c and the view, without account database or credential code. Run Alice_7, a 49-byte name and a non-ASCII name through the form. Expect lowercase acceptance, refusal and refusal. A successful name result proves no account exists.
+-->

@@ -31,7 +31,7 @@ MIT
 <li>For UI failures, write the exact input and action sequence.</li>
 <li>Record the expected result and the actual result separately.</li>
 </ol>
-<p>For example: 'Type Alice_7, press Enter, expected Accepted name: alice_7, result label unchanged' is actionable. 'Qt is broken' is not a reproducible observation.</p>
+<p>For example: 'Type Field_7, press Enter, expected Accepted name: field_7, result label unchanged' is actionable. 'Qt is broken' is not a reproducible observation.</p>
 <h2>Compare like with like</h2>
 <p>A new header with an old library is not a valid comparison of source changes. A test launched from one build directory may use a different executable from the desktop shortcut. Inspect the actual executable path and dependency environment before repeatedly editing the callback.</p>
 <p>If a test passes offscreen but a real window fails, retain both observations. Investigate host input, focus, modal windows, event filters and toolkit versions. Do not report the offscreen test as proof that the user's native workflow works.</p>
@@ -46,3 +46,7 @@ MIT
 </nav><p><a href="../../../lessons/03-native-code/learning-qt/07-troubleshoot-with-evidence.md">Markdown manuscript</a></p></article></main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>
 
 <!-- The earlier setup required an installed Umicom Framework SDK containing the security component and UmiLocalProfileNameBytes. The profile_name component now supplies the same policy without account-storage dependencies; the previous requirement is retained here for review. -->
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+<p>For example: 'Type Alice_7, press Enter, expected Accepted name: alice_7, result label unchanged' is actionable. 'Qt is broken' is not a reproducible observation.</p>
+-->

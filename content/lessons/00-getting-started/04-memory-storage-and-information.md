@@ -3,6 +3,43 @@ hide:
   - footer
 ---
 
+# What changes when you save?
+
+Introduction to Computers · Lesson 4 of 8
+
+The document is open and `letters.txt` contains `ABC`. The editor can hold a change that hasn’t yet reached the saved file. Some editors save changes automatically, so we’ll use two separate files to make the difference visible.
+
+## 1. Make a separate copy
+
+1. Open `letters.txt`. Before editing it, choose File → Save As. In TextEdit you can choose File → Duplicate and save the duplicate.
+2. Save the copy as `letter.txt` in the same folder. Look carefully at the final s. If the destination already exists, cancel and select an unused name.
+3. Confirm that the active document is the new file, `letter.txt`.
+
+![The original and the new copy both contain ABC.](../../assets/illustrations/computer-basics/file-saved-1.png)
+
+*The names differ by one letter. Both files still contain the same text.*
+
+## 2. Change only the copy
+
+Select the last two characters, B and C. Press Backspace or Delete. Leave A in place. Save the document, then open the original `letters.txt` as well.
+
+![The original contains ABC. The saved copy contains A.](../../assets/illustrations/computer-basics/file-saved-2.png)
+
+*Reopen both files to check the contents independently.*
+
+Editing changes the text the application is working with. Saving asks the operating system to write that version to storage. A saved file can be opened again when the application is no longer running. An editor’s recovery feature may also remember an unsaved draft, so a restored tab by itself tells you very little about what was saved.
+
+## Check your understanding
+
+Which file contains three letters? `letters.txt`. Which contains just one? `letter.txt`. If both files contain A, check the exact paths you opened. If you changed the original by mistake, recreate the three-letter example in a fresh folder and repeat the steps.
+
+[Course contents](index.md) · [Previous · Save a file and find it again](03-files-folders-and-saving.md) · [Next · Follow instructions and check the result](05-instructions-and-checking.md) · [Video script 8](../../videos/scripts/meet-umicom/08-keep-the-original-and-work-on-a-copy.md)
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/04-memory-storage-and-information.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<span id="working-space-and-a-saved-record"></span><span id="saving-connects-the-two"></span><span id="two-choices-can-represent-information"></span><span id="numbers-need-an-interpretation"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
 # Keep an original and edit a copy
 
 Introduction to Computers · Lesson 4 of 8
@@ -30,12 +67,20 @@ The two files show different last lines. Saving commits the edit to the selected
 
 [Previous · Save and reopen a file](03-files-folders-and-saving.md) · [Course contents](index.md) · [Next · Apply a decision](05-instructions-and-checking.md)
 
+
+-->
 <!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+
+
 <!-- markdownlint-disable-next-line MD033 -->
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+
 <span id="working-space-and-a-saved-record"></span><span id="saving-connects-the-two"></span><span id="two-choices-can-represent-information"></span><span id="numbers-need-an-interpretation"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
 
 [Original reading and activities](../../courses/computing-from-the-beginning/lessons/04-memory-storage-and-information.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
 
+
+-->
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # What the computer keeps while it works
 

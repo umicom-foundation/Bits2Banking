@@ -30,6 +30,34 @@ gdb --version
 
 PATH is a list of folders searched for commands. This assignment changes the current process environment, not your saved source or permanent system settings.
 
+### When PowerShell cannot find GCC
+
+If `gcc --version` gives you this message, check which window you are using. PowerShell and the MSYS2 UCRT64 terminal each have their own search path.
+
+![Before the repair, the first red line says that PowerShell does not recognise gcc.](../../assets/screenshots/windows-gcc-not-found.png)
+
+**1. Check for the file.** Use the folder you chose when you installed MSYS2.
+
+```powershell
+Test-Path -LiteralPath 'C:\msys64\ucrt64\bin\gcc.exe' -PathType Leaf
+```
+
+**2. Follow the result.** If it says `True`, the compiler file is already there. If it says `False`, check the folder first. If the compiler is missing, [install GCC in MSYS2 UCRT64](../../start/first-workspace/03-install-gcc.md) and repeat the file check. For this lab you also need the other tools listed in step 3 above.
+
+**3. Once the answer is `True`, use the same PowerShell window.** Add the folder once and check which program the name `gcc` selects.
+
+```powershell
+$env:Path = 'C:\msys64\ucrt64\bin;' + $env:Path
+Get-Command gcc -CommandType Application
+gcc --version
+```
+
+![After the repair, Source points to the UCRT64 compiler and gcc --version reports 16.2.0.](../../assets/screenshots/windows-gcc-found.png)
+
+Read the **Source** column to find the program. Use the line printed by `gcc --version` to find its version. In this screenshot the compiler reports **16.2.0**. The `0.0.0.0` above it belongs to the Windows file information. Your compiler may have a different version.
+
+Opening another PowerShell window starts a new session. If the error returns there, repeat the folder assignment in that window. [See the full walkthrough](../../start/first-workspace/02-find-gcc.md) if the filename or version still looks wrong.
+
 ### Linux with apt
 
 On a supported Debian/Ubuntu system, use its package manager:

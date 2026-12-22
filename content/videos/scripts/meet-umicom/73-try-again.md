@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/73-try-again.md
 
 PURPOSE:
-Stage the office demonstration for “Why does my next attempt start with the last digit?”
+Demonstrate the worked example in 15d-reject-the-whole-line.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can we reject a line without losing the next score?
+
+**Episode 73** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Start the next attempt on a fresh line
+
+*Islam and Sammy face the office display. Keep the text large enough to read.*
+
+**Islam** “Sammy, I typed seven, then the letter x by mistake, then two. The program asked me to try again and immediately accepted two. I hadn’t typed anything else.”
+
+**Sammy** “Let’s write down exactly what was waiting to be read. Here’s the seven, here’s the x, and just after it we’ve still got the two and the newline. Where did the first attempt stop?”
+
+## 0:25–1:15 · Reject the complete first line
+
+*Show [Reject the complete first line](../../../assets/illustrations/c-workshop/score-series/15d-trace.svg) on @image1. Move past the invalid character without changing the saved value.*
+
+**Islam** “As soon as it saw the x. Ah, the next call started with that two. How do we keep it from doing that?”
+
+**Sammy** “Watch this version. We mark the entry as invalid when we see the x. Now I carry on reading, but I leave the number alone. Look at the highlighted row. We’ve read the two without adding it to anything.”
+
+**Islam** “And when we get to the newline we can finally say the attempt failed. So the next call starts cleanly.”
+
+## 1:15–2:20 · The second attempt starts cleanly
+
+*Show [The second attempt starts cleanly](../../../assets/illustrations/c-workshop/score-series/15d-result.svg) on @image1. Wait for the prompt to retry before entering 72.*
+
+**Sammy** “Let’s try it. Type the same three characters and press Enter. There’s our message. See how the program is waiting for you this time?”
+
+**Islam** “I’ve typed seventy-two. It’s taken the whole number. Could I use zero to tell it the first attempt failed?”
+
+**Sammy** “We’ve already agreed zero is a valid score. That’s why we gave the other outcomes their own names and used negative values for them. The caller can tell them apart.”
+
+[Follow the written steps](../../../start/computer-to-c/15d-reject-the-whole-line.md) · [Previous episode](72-place-value.md) · [Next episode](74-picture-desk.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Why does my next attempt start with the last digit?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why does my next attempt start with the last digit?
 
 **Episode 73** · Target 2:40 · Umicom office
@@ -90,3 +133,5 @@ Load [input-reset.png](../../../assets/illustrations/office-video/input-reset.pn
 **Islam.** Please. Then I can go straight back to that picture and check the size.
 
 [Work through the example](../../../start/computer-to-c/15d-reject-the-whole-line.md) · [Previous episode](72-place-value.md) · [Next episode](74-picture-desk.md) · [Opening series](index.md)
+
+-->

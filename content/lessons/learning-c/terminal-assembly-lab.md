@@ -6,6 +6,8 @@ A processor executes machine instructions. Assembly gives readable names to thos
 
 This lab uses the existing Umicom x86-64 addition example. It requires an x86-64 Windows or Linux computer and GCC. You do not need an IDE. Install GCC, CMake, Ninja and GDB using [the terminal setup lab](terminal-lab.md), confirm `gcc --version`, and obtain a local Bits2Banking checkout or downloaded source archive. Choose your own practice folder.
 
+If PowerShell says it cannot recognise `gcc`, [check for the compiler file and compare both screens](../../start/first-workspace/02-find-gcc.md). When GCC reports its version, return to this window to work on the C and Assembly files.
+
 ## 1. Create working files from the real example
 
 These commands assume the checkout is `C:\umicom\Umicom-Bits2Banking` on Windows or `$HOME/umicom/Umicom-Bits2Banking` on Linux. Change that source path if yours differs. Use a new practice folder; do not overwrite work there.

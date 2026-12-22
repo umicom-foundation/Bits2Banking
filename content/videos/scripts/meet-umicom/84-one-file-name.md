@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/84-one-file-name.md
 
 PURPOSE:
-Film the caption demonstration “Why did one file name become two arguments?”
+Demonstrate the worked example in 17c-pass-a-file-name.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did one file name become two arguments?
+
+**Episode 84** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Pass a file name containing spaces
+
+*Adam and Sammy face the office display. Keep the text large enough to read.*
+
+**Adam** “Sammy, I only gave the program one file name. It’s telling me there are three arguments. Where did the other two come from?”
+
+**Sammy** “Let’s read the command from the very beginning. Which word tells the shell what program to start?”
+
+## 0:25–1:15 · One path containing a space
+
+*Show [One path containing a space](../../../assets/illustrations/c-workshop/score-series/17c-trace.svg) on @image1. Select the complete quoted argument as one unit.*
+
+**Adam** “Path. Then I typed first, a space and line dot txt. I meant those two words to be one name.”
+
+**Sammy** “I know. In this command the shell sees the space and separates the words. When main starts, the first item it receives identifies the program. Here are the next two items. Read them separately.”
+
+**Adam** “First is on its own. Line dot txt is on its own as well. That accounts for all three. How do I keep the space?”
+
+## 1:15–2:20 · Try the same command without quotes
+
+*Show [Try the same command without quotes](../../../assets/illustrations/c-workshop/score-series/17c-result.svg) on @image1. Read the two words separately, then point to the count.*
+
+**Sammy** “Put double quotes around the full file name. Now read the second item. The space is still there and the quotation marks have done their job. How many arguments do we have this time?”
+
+**Adam** “Two, including the program. It’s printed the right name. But I haven’t created that file yet. Why hasn’t it complained?”
+
+**Sammy** “Because all we’ve done so far is display a piece of text. We haven’t asked the operating system to open anything. Let’s keep this command and use the same name when we actually read a file.”
+
+[Follow the written steps](../../../start/computer-to-c/17c-pass-a-file-name.md) · [Previous episode](83-spaces-in-a-title.md) · [Next episode](85-open-the-list.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film the caption demonstration “Why did one file name become two arguments?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did one file name become two arguments?
 
 **Episode 84** · Target 2:39 · Umicom office
@@ -92,3 +135,5 @@ Load [label-quote.png](../../../assets/illustrations/office-video/label-quote.pn
 **Sammy.** Perfect. Keep that one for the next exercise.
 
 [Work through the example](../../../start/computer-to-c/17c-pass-a-file-name.md) · [Previous episode](83-spaces-in-a-title.md) · [Next episode](85-open-the-list.md) · [Opening series](index.md)
+
+-->

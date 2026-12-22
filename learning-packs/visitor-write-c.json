@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-write-c",
+  "title": "Copy a stream one byte at a time",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-61db544320845f94a0fd9b11",
+      "title": "Copy a stream one byte at a time",
+      "topic": "visitor-write-c",
+      "path": "content/start/visitor-write-c/index.md",
+      "kind": "guide",
+      "sha256": "722030ba707223c137d029c10eb0a8a39c67e0597c4d33387573ccef4ae83138"
+    },
+    {
+      "id": "resource-04c87e76e6910fab7f19db6d",
+      "title": "Prepare copy_bytes.c",
+      "topic": "visitor-write-c",
+      "path": "content/start/visitor-write-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "55f872b98c598a6fa4010cdf5e39a241ea6bd6477eac9f625dc5253aaf1bc573"
+    },
+    {
+      "id": "resource-c705dd18a36536adfb6414e9",
+      "title": "Why open two streams?",
+      "topic": "visitor-write-c",
+      "path": "content/start/visitor-write-c/01-slip-lines.md",
+      "kind": "lesson",
+      "sha256": "62711d12d70bda54e0dd0242a3b193b57404d930334b21420c2e6d4b7f331119"
+    },
+    {
+      "id": "resource-b6e3035d65e5cc1f763edcaf",
+      "title": "Does the string terminator get copied?",
+      "topic": "visitor-write-c",
+      "path": "content/start/visitor-write-c/02-slip-boundary.md",
+      "kind": "lesson",
+      "sha256": "c59a40948c2410888478d4f3d476f1f75821318f6d03bec0eef5d59eca679b77"
+    },
+    {
+      "id": "resource-3cf6d7b111319f4dfa31d428",
+      "title": "Why position the source before copying?",
+      "topic": "visitor-write-c",
+      "path": "content/start/visitor-write-c/03-one-slip-copy.md",
+      "kind": "lesson",
+      "sha256": "e57788bb8e97e2569c505cead0eb934d2d0e637a2fb073526ac831c08073f4bf"
+    },
+    {
+      "id": "resource-2ac39391b258151f19cc8ea1",
+      "title": "Why store a byte in an int?",
+      "topic": "visitor-write-c",
+      "path": "content/start/visitor-write-c/04-copy-whole-list.md",
+      "kind": "lesson",
+      "sha256": "5979d3fd6899bca21ca4067e74eb799528a3c9169969419b3a2363a3cd09ac2a"
+    },
+    {
+      "id": "resource-305fd66971daee6451bcbff4",
+      "title": "What happens after a successful read?",
+      "topic": "visitor-write-c",
+      "path": "content/start/visitor-write-c/05-open-written.md",
+      "kind": "lesson",
+      "sha256": "5c4aadb15247c12c0cc70c972f6b0f8f89c260d88b7b48b2b8f49935f9af35a7"
+    },
+    {
+      "id": "resource-b90fb94d229b75c776010f50",
+      "title": "Can EOF mean a failed read?",
+      "topic": "visitor-write-c",
+      "path": "content/start/visitor-write-c/06-copy-order.md",
+      "kind": "lesson",
+      "sha256": "10575f1f467e96f14d73662299bcc6acdaa9a0e8a5ad2dff8995fe9fc1a168be"
+    },
+    {
+      "id": "resource-4dbb35b3af784253cd48018e",
+      "title": "Which stream do we display?",
+      "topic": "visitor-write-c",
+      "path": "content/start/visitor-write-c/07-copy-of-draft.md",
+      "kind": "lesson",
+      "sha256": "ebdeb373407e8c3a798ab793f962dff84303974e6f043a1e98b878020b54b54a"
+    },
+    {
+      "id": "resource-2a82df07cd424db2b4a39eb9",
+      "title": "Why check both closes?",
+      "topic": "visitor-write-c",
+      "path": "content/start/visitor-write-c/08-checked-copy.md",
+      "kind": "lesson",
+      "sha256": "e735cedcc2186350428a633101982144e7d90c3a4f0fadf9255305f0a98a621c"
+    },
+    {
+      "id": "resource-6109bfd2f841d8e1336d3482",
+      "title": "Episode 757 · Why open two streams?",
+      "topic": "visitor-write-c",
+      "path": "content/videos/scripts/meet-umicom/757-slip-lines.md",
+      "kind": "guide",
+      "sha256": "8d67a65d10cbc88a1fa4306a7e82a85d0f877086b7fb769fcbdf49e227b8a85c"
+    },
+    {
+      "id": "resource-e9a2ec914773667741ed2e7d",
+      "title": "Episode 758 · Does the string terminator get copied?",
+      "topic": "visitor-write-c",
+      "path": "content/videos/scripts/meet-umicom/758-slip-boundary.md",
+      "kind": "guide",
+      "sha256": "8fe68a651d4fb844802bacc74b3fc778770637e5e491658438309f5fc5b05823"
+    },
+    {
+      "id": "resource-1e97c933c08a6bdfe7820dfd",
+      "title": "Episode 759 · Why position the source before copying?",
+      "topic": "visitor-write-c",
+      "path": "content/videos/scripts/meet-umicom/759-one-slip-copy.md",
+      "kind": "guide",
+      "sha256": "57b07bfc6d3a77e31e0ad1ec894e436e8c84bd57839db4477b940d6e2ba07b84"
+    },
+    {
+      "id": "resource-0ee2ce0d5943d634362beddb",
+      "title": "Episode 760 · Why store a byte in an int?",
+      "topic": "visitor-write-c",
+      "path": "content/videos/scripts/meet-umicom/760-copy-whole-list.md",
+      "kind": "guide",
+      "sha256": "3acf6c17415b741ea2d762110144249bc8b68411abf61efba2a5d0f43015b21c"
+    },
+    {
+      "id": "resource-f971336ce6b8221858e88b83",
+      "title": "Episode 761 · What happens after a successful read?",
+      "topic": "visitor-write-c",
+      "path": "content/videos/scripts/meet-umicom/761-open-written.md",
+      "kind": "guide",
+      "sha256": "a80f69bbc8768ee55d3e9f18d19f13614da3bd84a0423d5b61d947f43013747a"
+    },
+    {
+      "id": "resource-57f2e28e57704fa0984fb867",
+      "title": "Episode 762 · Can EOF mean a failed read?",
+      "topic": "visitor-write-c",
+      "path": "content/videos/scripts/meet-umicom/762-copy-order.md",
+      "kind": "guide",
+      "sha256": "10fc0f8986101b1b483fcef142e0e342aa4b0c7fc266d01527cb49b4a56fcbf1"
+    },
+    {
+      "id": "resource-3358fbffd1e255a902420e6d",
+      "title": "Episode 763 · Which stream do we display?",
+      "topic": "visitor-write-c",
+      "path": "content/videos/scripts/meet-umicom/763-copy-of-draft.md",
+      "kind": "guide",
+      "sha256": "50610311b37f51196eaf2a862108f1da74ee5f549b5b2c6eafa323d06c1bb725"
+    },
+    {
+      "id": "resource-6501ee296355e3dd50d35c3c",
+      "title": "Episode 764 · Why check both closes?",
+      "topic": "visitor-write-c",
+      "path": "content/videos/scripts/meet-umicom/764-checked-copy.md",
+      "kind": "guide",
+      "sha256": "ec6ea698c21da7870894d10b922d32fd68a47b91a472e158a644fee21fe7bcfb"
+    },
+    {
+      "id": "resource-0a4f59548c9841398265eafe",
+      "title": "copy_bytes.c",
+      "topic": "visitor-write-c",
+      "path": "content/labs/native/c-workshop/copy_bytes.c",
+      "kind": "example",
+      "sha256": "87e959215e65259e68abf2b3471076783daaa88d57e8a6b847da0d434f7427a5"
+    },
+    {
+      "id": "resource-161f105efaf5a65a6611a4a1",
+      "title": "Copy a stream one byte at a time · expected display",
+      "topic": "visitor-write-c",
+      "path": "content/assets/illustrations/c-workshop/copy_bytes/output.svg",
+      "kind": "image",
+      "sha256": "90c2779d88801e5acfbc7a390de41d669a34a4d99be4208c4d6088d43ac127d4"
+    },
+    {
+      "id": "resource-a34ae25fba2d5d51c1409c27",
+      "title": "Why open two streams? · source",
+      "topic": "visitor-write-c",
+      "path": "content/assets/illustrations/c-workshop/copy_bytes/step-1.svg",
+      "kind": "image",
+      "sha256": "8e256927bcd2db41bc16b36f0634ac03116e143481f280b0def24ec1da7429f9"
+    },
+    {
+      "id": "resource-61e7c66a07ad66e834a4e528",
+      "title": "Does the string terminator get copied? · source",
+      "topic": "visitor-write-c",
+      "path": "content/assets/illustrations/c-workshop/copy_bytes/step-2.svg",
+      "kind": "image",
+      "sha256": "1b6dd04d6078f9a0ca3347c449eb9c988d93b04653ca06292d29910abf8278b7"
+    },
+    {
+      "id": "resource-78cacf16a8be68bbbf89a9b7",
+      "title": "Why position the source before copying? · source",
+      "topic": "visitor-write-c",
+      "path": "content/assets/illustrations/c-workshop/copy_bytes/step-3.svg",
+      "kind": "image",
+      "sha256": "74ca8ef4969227e32df338951ca4b8873507b35b0d7dc0adc56c160cf70b2c33"
+    },
+    {
+      "id": "resource-c07c22ba9fb4cbe79b6ef5cb",
+      "title": "Why store a byte in an int? · source",
+      "topic": "visitor-write-c",
+      "path": "content/assets/illustrations/c-workshop/copy_bytes/step-4.svg",
+      "kind": "image",
+      "sha256": "c252686f4420bf338f9a1443fc1c7c017a41040b80b505087614fe4204f7caa2"
+    },
+    {
+      "id": "resource-3b23048191492b04ba0c80ff",
+      "title": "What happens after a successful read? · source",
+      "topic": "visitor-write-c",
+      "path": "content/assets/illustrations/c-workshop/copy_bytes/step-5.svg",
+      "kind": "image",
+      "sha256": "c6c8cb6056ee9f485f740d9463741dbe8f9607764f94523707763bd3ad3b6a2c"
+    },
+    {
+      "id": "resource-0bc7fe267cf2bdf8d72c791f",
+      "title": "Can EOF mean a failed read? · source",
+      "topic": "visitor-write-c",
+      "path": "content/assets/illustrations/c-workshop/copy_bytes/step-6.svg",
+      "kind": "image",
+      "sha256": "6c708e0a3b5c2b77e595e8f2fd75bd5e18df15ee06c4da8896e0bafe5efd33b8"
+    },
+    {
+      "id": "resource-9994e7c85e658a369cdaff27",
+      "title": "Which stream do we display? · source",
+      "topic": "visitor-write-c",
+      "path": "content/assets/illustrations/c-workshop/copy_bytes/step-7.svg",
+      "kind": "image",
+      "sha256": "fefa2fba8da6e095011d0fc186194324060f3f1634048e5006c5fc5add89b6ea"
+    },
+    {
+      "id": "resource-bc03f9f3ae9cea76107565ab",
+      "title": "Why check both closes? · source",
+      "topic": "visitor-write-c",
+      "path": "content/assets/illustrations/c-workshop/copy_bytes/step-8.svg",
+      "kind": "image",
+      "sha256": "80e3faacb167c7250994b0d30b8c21fa462d728796a4d5b6f714282ac82dcf04"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-prefix-c",
+  "title": "Find the first value at least as large as a key",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-ae7466bedc67231f9ee1a863",
+      "title": "Find the first value at least as large as a key",
+      "topic": "visitor-prefix-c",
+      "path": "content/start/visitor-prefix-c/index.md",
+      "kind": "guide",
+      "sha256": "da237959cc39fc413f195be7ec555108c1a010b1b74775fddd7060e09a30bbaa"
+    },
+    {
+      "id": "resource-79965854c1b36615ecebba9f",
+      "title": "Prepare lower_bound.c",
+      "topic": "visitor-prefix-c",
+      "path": "content/start/visitor-prefix-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "3104c3bc24d1275741801426057eda151d086d5dc1cac140eb430003c55a3f1a"
+    },
+    {
+      "id": "resource-fceaaf0e55b7900af47326ae",
+      "title": "What makes an equal range?",
+      "topic": "visitor-prefix-c",
+      "path": "content/start/visitor-prefix-c/01-start-of-name.md",
+      "kind": "lesson",
+      "sha256": "7f89062a9371aec4ae3d6dcd785c4cebcebe9483b45706a53d03d6aec8d80d53"
+    },
+    {
+      "id": "resource-17d623ff2d724219efaf9d2e",
+      "title": "Is the first match we inspect the leftmost one?",
+      "topic": "visitor-prefix-c",
+      "path": "content/start/visitor-prefix-c/02-prefix-width.md",
+      "kind": "lesson",
+      "sha256": "ddc86c659eb77d7322fbd9719ccddc738bfe2328aa316739d804abe979030571"
+    },
+    {
+      "id": "resource-a91b0aca2f331178f2703e39",
+      "title": "Why continue after seeing an equal value?",
+      "topic": "visitor-prefix-c",
+      "path": "content/start/visitor-prefix-c/03-scan-prefix.md",
+      "kind": "lesson",
+      "sha256": "1ecca3250dfe1638d669240842f3c183b0936a2af551f753b7af3a1cb82bee48"
+    },
+    {
+      "id": "resource-5f76d50667a9c4e3b804cc20",
+      "title": "How far left do we go?",
+      "topic": "visitor-prefix-c",
+      "path": "content/start/visitor-prefix-c/04-first-prefix.md",
+      "kind": "lesson",
+      "sha256": "1783ce8878f630e58234684d1fe0f746d0f6fd5ce9b729eb20d26a9ba61cca35"
+    },
+    {
+      "id": "resource-0ff28e7ea4b5f736864418a6",
+      "title": "What eliminates a smaller value?",
+      "topic": "visitor-prefix-c",
+      "path": "content/start/visitor-prefix-c/05-end-prefix.md",
+      "kind": "lesson",
+      "sha256": "865b7bca8b9776c88549d48a43a1ee45c3bdacd93d7e94bfe391a1a074d970c3"
+    },
+    {
+      "id": "resource-b2b2192dc5d4ce648eb3625a",
+      "title": "Can a position exist without a match?",
+      "topic": "visitor-prefix-c",
+      "path": "content/start/visitor-prefix-c/06-prefix-tickets.md",
+      "kind": "lesson",
+      "sha256": "966ff3c4e5ffb1fd3cdfacc6e5c09d5a723f40b21b3c1264b514a8eace2c490b"
+    },
+    {
+      "id": "resource-27a24729808699a6bacbee90",
+      "title": "What if every value is smaller?",
+      "topic": "visitor-prefix-c",
+      "path": "content/start/visitor-prefix-c/07-verify-prefix.md",
+      "kind": "lesson",
+      "sha256": "a7fb77a258d3449f0ca533b3e60981e5605163d24ffddcbcc6ca54eefe91190c"
+    },
+    {
+      "id": "resource-1ead9b42af17789ec8d276bf",
+      "title": "What if the key comes before every value?",
+      "topic": "visitor-prefix-c",
+      "path": "content/start/visitor-prefix-c/08-ask-prefix.md",
+      "kind": "lesson",
+      "sha256": "9151934159d7f940733ce3c6251687f7693eb0eb492534c9e82b4f3842194177"
+    },
+    {
+      "id": "resource-ccd03a199cdb642b17f64a3c",
+      "title": "Episode 645 · What makes an equal range?",
+      "topic": "visitor-prefix-c",
+      "path": "content/videos/scripts/meet-umicom/645-start-of-name.md",
+      "kind": "guide",
+      "sha256": "a94b32be8c75b70f2c6247a29a0dac8949cc5fa08df907e42ad42cd39207f3ca"
+    },
+    {
+      "id": "resource-cd40202edf59afdea74d7503",
+      "title": "Episode 646 · Is the first match we inspect the leftmost one?",
+      "topic": "visitor-prefix-c",
+      "path": "content/videos/scripts/meet-umicom/646-prefix-width.md",
+      "kind": "guide",
+      "sha256": "ced46f7e7b877bc95d388472dd334cefbd153501b04b3c305a452e69cb150381"
+    },
+    {
+      "id": "resource-5d4a0a0f5e58ae334ee37d50",
+      "title": "Episode 647 · Why continue after seeing an equal value?",
+      "topic": "visitor-prefix-c",
+      "path": "content/videos/scripts/meet-umicom/647-scan-prefix.md",
+      "kind": "guide",
+      "sha256": "8e5d7462e5d99a0c6716cca806498b2cbca0623f44219326ba7823e66cfcd155"
+    },
+    {
+      "id": "resource-913db3e7a2bdfa140b295f8e",
+      "title": "Episode 648 · How far left do we go?",
+      "topic": "visitor-prefix-c",
+      "path": "content/videos/scripts/meet-umicom/648-first-prefix.md",
+      "kind": "guide",
+      "sha256": "cfe2bbba7ddb2ff354092324059f8adb7768b0cafa89f0d1f113e461956af377"
+    },
+    {
+      "id": "resource-bbd3103db959afe6c392dcf7",
+      "title": "Episode 649 · What eliminates a smaller value?",
+      "topic": "visitor-prefix-c",
+      "path": "content/videos/scripts/meet-umicom/649-end-prefix.md",
+      "kind": "guide",
+      "sha256": "44471c103bb14d65981f4d263f2bae04f093ed1b77d9ebd2e6ec70071a74c5b9"
+    },
+    {
+      "id": "resource-8f818644e96a4bd737f8fd7d",
+      "title": "Episode 650 · Can a position exist without a match?",
+      "topic": "visitor-prefix-c",
+      "path": "content/videos/scripts/meet-umicom/650-prefix-tickets.md",
+      "kind": "guide",
+      "sha256": "460814ac51634e36b1b473ef823c5b893ffa45ffb0cb98f8afbc2eb3a67dd98e"
+    },
+    {
+      "id": "resource-79541e0688e5d971c43d8f6f",
+      "title": "Episode 651 · What if every value is smaller?",
+      "topic": "visitor-prefix-c",
+      "path": "content/videos/scripts/meet-umicom/651-verify-prefix.md",
+      "kind": "guide",
+      "sha256": "e5759587c494bd24241637d2c6c06dceec8274748eed0b2190ce5b2e38d58da6"
+    },
+    {
+      "id": "resource-b43f6d022699c65e09b5dcf7",
+      "title": "Episode 652 · What if the key comes before every value?",
+      "topic": "visitor-prefix-c",
+      "path": "content/videos/scripts/meet-umicom/652-ask-prefix.md",
+      "kind": "guide",
+      "sha256": "0d1acf12d0f384dca470f1c3fc62fc1e70d5555302ce5db645578d64fca89fe5"
+    },
+    {
+      "id": "resource-85fe9cf80cad138f7d51151a",
+      "title": "lower_bound.c",
+      "topic": "visitor-prefix-c",
+      "path": "content/labs/native/c-workshop/lower_bound.c",
+      "kind": "example",
+      "sha256": "e1cb7f11b8fb76c1a9fcfdd48c87e2a82758c52498827004e70c04a3b3afc29c"
+    },
+    {
+      "id": "resource-d1cf0407209101ee53593e53",
+      "title": "Find the first value at least as large as a key · expected display",
+      "topic": "visitor-prefix-c",
+      "path": "content/assets/illustrations/c-workshop/lower_bound/output.svg",
+      "kind": "image",
+      "sha256": "fa54aef8760f65c7f233562aa2a1eeba190c88bbdc6fe6e20bdc05b1869e38ad"
+    },
+    {
+      "id": "resource-23c212fcd94289562682a93e",
+      "title": "What makes an equal range? · source",
+      "topic": "visitor-prefix-c",
+      "path": "content/assets/illustrations/c-workshop/lower_bound/step-1.svg",
+      "kind": "image",
+      "sha256": "c47b7023af803c966463271ebdaa38d372f7cba4de5ffb71818981f8f27b93a8"
+    },
+    {
+      "id": "resource-41114ef5d47e4b618328f01b",
+      "title": "Is the first match we inspect the leftmost one? · source",
+      "topic": "visitor-prefix-c",
+      "path": "content/assets/illustrations/c-workshop/lower_bound/step-2.svg",
+      "kind": "image",
+      "sha256": "f4c107e75e417020459f2291cfc920270d5e9491f13c7aba7f89d962a098cdd1"
+    },
+    {
+      "id": "resource-aed8b1b972064a0caf158daa",
+      "title": "Why continue after seeing an equal value? · source",
+      "topic": "visitor-prefix-c",
+      "path": "content/assets/illustrations/c-workshop/lower_bound/step-3.svg",
+      "kind": "image",
+      "sha256": "e1f09da5a4e13c23d15d59297a88d2503d6d27358ffe1067cfa1cdad3fd7608e"
+    },
+    {
+      "id": "resource-aa16b691bdbdc7d14e361f26",
+      "title": "How far left do we go? · source",
+      "topic": "visitor-prefix-c",
+      "path": "content/assets/illustrations/c-workshop/lower_bound/step-4.svg",
+      "kind": "image",
+      "sha256": "c995fd7e9d85ffe151d32197d7fad36fca0450846f22929f407c808b062fca01"
+    },
+    {
+      "id": "resource-5e2da97d569e87ea0acf6cb1",
+      "title": "What eliminates a smaller value? · source",
+      "topic": "visitor-prefix-c",
+      "path": "content/assets/illustrations/c-workshop/lower_bound/step-5.svg",
+      "kind": "image",
+      "sha256": "0e1a645d5644f27d175786799b0a9735804bd2160c429ad41a9c9328ae5028c6"
+    },
+    {
+      "id": "resource-57afdcff5311886a2d5ee751",
+      "title": "Can a position exist without a match? · source",
+      "topic": "visitor-prefix-c",
+      "path": "content/assets/illustrations/c-workshop/lower_bound/step-6.svg",
+      "kind": "image",
+      "sha256": "9242edfcb7e289b1932f18ad980bf9412e66e69a19c726426197b01354a14168"
+    },
+    {
+      "id": "resource-c3bb7e8531a06fc178d3e224",
+      "title": "What if every value is smaller? · source",
+      "topic": "visitor-prefix-c",
+      "path": "content/assets/illustrations/c-workshop/lower_bound/step-7.svg",
+      "kind": "image",
+      "sha256": "b6ee68ce7a0ab495615f2f274aba56a60955839f7cf1367d5685693b71d77460"
+    },
+    {
+      "id": "resource-9bcdc6c5755934b421eedbe7",
+      "title": "What if the key comes before every value? · source",
+      "topic": "visitor-prefix-c",
+      "path": "content/assets/illustrations/c-workshop/lower_bound/step-8.svg",
+      "kind": "image",
+      "sha256": "302ef6abc4cf38a2a6fd9d3c2d63bdb9b5b52b18decf4dc0398d362d5e9ec4d2"
+    }
+  ]
+}

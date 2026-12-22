@@ -1,0 +1,84 @@
+<!--
+Umicom Bits2Banking
+File: content/videos/scripts/meet-umicom/271-save-an-index.md
+
+PURPOSE:
+Stage the office conversation “What happens if I run it twice?”
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+# What happens if I run it twice?
+
+**Episode 271** · Target 2:13 · Umicom office
+
+**Cast** Sammy (@image2) · Sara (@image5)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Write a fresh index file and leave a previous copy alone.
+
+## 0:00–0:37 · The marked copy
+
+*Sara (@image5) has pencilled a question beside the word Lift. Sammy (@image2) reaches for the keyboard.*
+
+**Sara.** Just a minute. Are you going to write over the copy I’ve been working on?
+
+**Sammy.** No. Where have you saved your notes?
+
+**Sara.** In the same folder. I’ve been caught out before. You told me to run a program again and I lost the changes I’d made.
+
+**Sammy.** Fair enough. Let me show you how to check this one without touching your copy. We’ll use a new folder.
+
+## 0:37–1:13 · Three letters
+
+**Screen shot · Office display**
+
+Load [print-save-an-index-desk.png](../../../assets/illustrations/office-video/print-save-an-index-desk.png) as @image1.
+
+![Exclusive creation asks for a new destination.](../../../assets/illustrations/office-video/print-save-an-index-desk.png)
+
+*Show @image1 on the office monitor. Trace the three letters in order and stop on x.*
+
+*Sammy (@image2) opens the source file. Sara (@image5) points to the letters beside the new filename.*
+
+**Sara.** I recognise the w for writing. I’ve seen the b before. What’s the x doing on the end?
+
+**Sammy.** That’s the one you’re interested in. I’m asking for a new file. If there’s one there with the same name, I want the computer to tell me it couldn’t create it.
+
+**Sara.** Let’s try it. We’ve got an empty space for it here.
+
+## 1:13–1:48 · A second run
+
+**Screen shot · Full-screen insert**
+
+Load [print-save-an-index-result.png](../../../assets/illustrations/office-video/print-save-an-index-result.png) as @image1.
+
+![The second run leaves the existing index alone.](../../../assets/illustrations/office-video/print-save-an-index-result.png)
+
+*Cut to @image1 full screen. Return to the file after the second message.*
+
+*Sara (@image5) opens the new index. Sammy (@image2) asks her to run the program again.*
+
+**Sara.** First time, saved. Second time, could not create a new index. Have I broken it?
+
+**Sammy.** Have a look in the folder. Can you still open that first file?
+
+**Sara.** Yes. There are six lines. There’s the little gap after page two we talked about.
+
+**Sammy.** Good. That second message is exactly what I expected in this folder.
+
+## 1:48–2:13 · Before sending
+
+*Sara (@image5) puts her marked copy alongside the new print.*
+
+**Sara.** If I see that message somewhere else, can I assume there’s already a copy there?
+
+**Sammy.** No. You might not have permission to write there. Have a look before you decide. We still need to check what went into the first file.
+
+[Work through the example](../../../start/computer-to-c/lookup/32-save-an-index.md) · [Previous episode](270-consecutive-pages.md) · [Next episode](272-check-an-index.md) · [Opening series](index.md)

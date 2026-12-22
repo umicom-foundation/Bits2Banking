@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-debug-c",
+  "title": "Inspect a running total in GDB",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-ba276f917dd019831c491100",
+      "title": "Inspect a running total in GDB",
+      "topic": "visitor-debug-c",
+      "path": "content/start/visitor-debug-c/index.md",
+      "kind": "guide",
+      "sha256": "199f3b5861b25dcb1858d0a5586ce9e8bd09eef6eb53320e4a6e632b65a3d5c4"
+    },
+    {
+      "id": "resource-a6b7717f7bcc93ff5644f116",
+      "title": "Prepare trace_sum.c",
+      "topic": "visitor-debug-c",
+      "path": "content/start/visitor-debug-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "63b3f73ef1e32d0d4bb43213cc6c1b51cbd99784c501538845ddd3acc445f66b"
+    },
+    {
+      "id": "resource-3814787cb25378a9d8904492",
+      "title": "How do I pause inside a function?",
+      "topic": "visitor-debug-c",
+      "path": "content/start/visitor-debug-c/01-queue-count.md",
+      "kind": "lesson",
+      "sha256": "0d3ea84429a37fe14bf99c22dbd0a9d8c1dde5373faef85601de735d98e07902"
+    },
+    {
+      "id": "resource-c4fb1a6736faee457bfe99c6",
+      "title": "How many elements did the caller pass?",
+      "topic": "visitor-debug-c",
+      "path": "content/start/visitor-debug-c/02-queue-arguments.md",
+      "kind": "lesson",
+      "sha256": "8ab52c174cbf6e2b9a96745263e661984ea96ae48b26dadae671cf0b76122acd"
+    },
+    {
+      "id": "resource-8dad79f4bfce02463a56c7a2",
+      "title": "When is the initial value valid?",
+      "topic": "visitor-debug-c",
+      "path": "content/start/visitor-debug-c/03-queue-next.md",
+      "kind": "lesson",
+      "sha256": "d2f28fded56d1d80011a43edd4a94ef1dbf9c8ff8c48f86bf8d908f1e071faee"
+    },
+    {
+      "id": "resource-8f17bb5154fd6a0b997407f7",
+      "title": "Which integer is about to be added?",
+      "topic": "visitor-debug-c",
+      "path": "content/start/visitor-debug-c/04-queue-step.md",
+      "kind": "lesson",
+      "sha256": "cccfd9a8d9cdee9b72903d64e6cffc3343173192e4113c44b947a52a1b0d2f83"
+    },
+    {
+      "id": "resource-3c777188c8800eb049a63d6a",
+      "title": "What changes after a single step?",
+      "topic": "visitor-debug-c",
+      "path": "content/start/visitor-debug-c/05-queue-caller.md",
+      "kind": "lesson",
+      "sha256": "e2f25e7639a9dde840c3f2ff2e112d0568d5dc08f23d62e30401c70e8ee6464f"
+    },
+    {
+      "id": "resource-c19a8d15cdb40313ead3e548",
+      "title": "How can I watch the index move?",
+      "topic": "visitor-debug-c",
+      "path": "content/start/visitor-debug-c/06-queue-condition.md",
+      "kind": "lesson",
+      "sha256": "7eb7b61f4f269dd668064089c369891dc2a65f81afda654dd06e0eace4aebbe5"
+    },
+    {
+      "id": "resource-73acca9c8b12857bff96a3ce",
+      "title": "How do I check the value before the function returns?",
+      "topic": "visitor-debug-c",
+      "path": "content/start/visitor-debug-c/07-queue-watch.md",
+      "kind": "lesson",
+      "sha256": "60ff6cad056578f988efe1cdeef5a7accc9bfc27cdb943872665ea7e31b290f3"
+    },
+    {
+      "id": "resource-565d3da87ed467e0019885cc",
+      "title": "How do I finish the run?",
+      "topic": "visitor-debug-c",
+      "path": "content/start/visitor-debug-c/08-queue-recheck.md",
+      "kind": "lesson",
+      "sha256": "ffec5b4cec9c13cfc8580019e04d349a23706a2632475554ddb28e9ef1a63b1b"
+    },
+    {
+      "id": "resource-9d2a41828b8c49decd2e930a",
+      "title": "Episode 805 · How do I pause inside a function?",
+      "topic": "visitor-debug-c",
+      "path": "content/videos/scripts/meet-umicom/805-queue-count.md",
+      "kind": "guide",
+      "sha256": "750875e5b29855bfe21976d317e1a63793d9e1f84809be612ee240b7c43efe63"
+    },
+    {
+      "id": "resource-96f10efbf39154fe88d403f7",
+      "title": "Episode 806 · How many elements did the caller pass?",
+      "topic": "visitor-debug-c",
+      "path": "content/videos/scripts/meet-umicom/806-queue-arguments.md",
+      "kind": "guide",
+      "sha256": "83084b9851a30a28d67c6b6f896311ae39c5d6dbb0df3647891d1080c4d24bec"
+    },
+    {
+      "id": "resource-d1fd2bf3639da64465eeb12b",
+      "title": "Episode 807 · When is the initial value valid?",
+      "topic": "visitor-debug-c",
+      "path": "content/videos/scripts/meet-umicom/807-queue-next.md",
+      "kind": "guide",
+      "sha256": "5302aa8265ceadc05e3833714b2b3c702ea61436c2f15b0da33c2e80f4cba18f"
+    },
+    {
+      "id": "resource-632c3144b8a30fc4ba884f4c",
+      "title": "Episode 808 · Which integer is about to be added?",
+      "topic": "visitor-debug-c",
+      "path": "content/videos/scripts/meet-umicom/808-queue-step.md",
+      "kind": "guide",
+      "sha256": "2de130d7b2976f6450673a19e842ee7ef51d4ffaca3e99bc02ea7177a18acb88"
+    },
+    {
+      "id": "resource-020c451161560bb9e125a591",
+      "title": "Episode 809 · What changes after a single step?",
+      "topic": "visitor-debug-c",
+      "path": "content/videos/scripts/meet-umicom/809-queue-caller.md",
+      "kind": "guide",
+      "sha256": "80b8a6341a0360c7cc3ab79cd01614c7930b33e89faddf1622ade95b6593b06f"
+    },
+    {
+      "id": "resource-14a9867971fe15c4784d2790",
+      "title": "Episode 810 · How can I watch the index move?",
+      "topic": "visitor-debug-c",
+      "path": "content/videos/scripts/meet-umicom/810-queue-condition.md",
+      "kind": "guide",
+      "sha256": "051199ffae72f25dbeea76527135fc63c93e1a549739514879892ba59b969286"
+    },
+    {
+      "id": "resource-d2ecfd8ace1c3f7a24458fba",
+      "title": "Episode 811 · How do I check the value before the function returns?",
+      "topic": "visitor-debug-c",
+      "path": "content/videos/scripts/meet-umicom/811-queue-watch.md",
+      "kind": "guide",
+      "sha256": "acbe557b90dc2990fbb2a198e8f7ae44fa12d46d2dd9551285915387d9c6f60c"
+    },
+    {
+      "id": "resource-1500dc35b032fa9ddef81b4f",
+      "title": "Episode 812 · How do I finish the run?",
+      "topic": "visitor-debug-c",
+      "path": "content/videos/scripts/meet-umicom/812-queue-recheck.md",
+      "kind": "guide",
+      "sha256": "1fd0aa482592215d7bd966129ac5667b97557f96122a3e0dee8b8eb56851be71"
+    },
+    {
+      "id": "resource-a5f1225a074bf2cb40b1aef1",
+      "title": "trace_sum.c",
+      "topic": "visitor-debug-c",
+      "path": "content/labs/native/c-workshop/trace_sum.c",
+      "kind": "example",
+      "sha256": "706294e27dcd6fa0380967394b5250675f8c72d2676fbcd758317636fcd491a5"
+    },
+    {
+      "id": "resource-37ddc320090323cf9d81a0a7",
+      "title": "Inspect a running total in GDB · expected display",
+      "topic": "visitor-debug-c",
+      "path": "content/assets/illustrations/c-workshop/trace_sum/output.svg",
+      "kind": "image",
+      "sha256": "c6e4f79b20e9238799f0f4ca8b8bb7a32dcde79214a11b2312a5e3b70c2db262"
+    },
+    {
+      "id": "resource-d512665af5cb08a7dcc2167d",
+      "title": "How do I pause inside a function? · source",
+      "topic": "visitor-debug-c",
+      "path": "content/assets/illustrations/c-workshop/trace_sum/step-1.svg",
+      "kind": "image",
+      "sha256": "36699eb7ba34f8dd16a6ad51c993668872f10df0deeba14c0cded54aa0b80653"
+    },
+    {
+      "id": "resource-f11cc264ebb9dc9cf808d858",
+      "title": "How many elements did the caller pass? · source",
+      "topic": "visitor-debug-c",
+      "path": "content/assets/illustrations/c-workshop/trace_sum/step-2.svg",
+      "kind": "image",
+      "sha256": "1984684cb725912e49d13dceaeee1afba8f0767035308784891528adbb9691bd"
+    },
+    {
+      "id": "resource-5bacc07bf74e98d83b25bbdd",
+      "title": "When is the initial value valid? · source",
+      "topic": "visitor-debug-c",
+      "path": "content/assets/illustrations/c-workshop/trace_sum/step-3.svg",
+      "kind": "image",
+      "sha256": "1b6539f7b886936fb12141561f46bc48480f60cbcec6f689f8e0e6a4119f9fa5"
+    },
+    {
+      "id": "resource-71a1ab129173a565a5524e2c",
+      "title": "Which integer is about to be added? · source",
+      "topic": "visitor-debug-c",
+      "path": "content/assets/illustrations/c-workshop/trace_sum/step-4.svg",
+      "kind": "image",
+      "sha256": "1e48f8668064a59655588ff36252e13767774583435c865434d32d95147c6bcd"
+    },
+    {
+      "id": "resource-a61dcb7def873eba6ea032c4",
+      "title": "What changes after a single step? · source",
+      "topic": "visitor-debug-c",
+      "path": "content/assets/illustrations/c-workshop/trace_sum/step-5.svg",
+      "kind": "image",
+      "sha256": "534a8bef1aaf2dd1856779408d57f2b468aed7ddc17c9ed7bc9867b391507b59"
+    },
+    {
+      "id": "resource-15e952b9b29ba6a77fd6b44b",
+      "title": "How can I watch the index move? · source",
+      "topic": "visitor-debug-c",
+      "path": "content/assets/illustrations/c-workshop/trace_sum/step-6.svg",
+      "kind": "image",
+      "sha256": "9ecda589128477980d2834b8176a641f3532cebf1878703defaebeb483797a2d"
+    },
+    {
+      "id": "resource-883db55b936867bcd6a67317",
+      "title": "How do I check the value before the function returns? · source",
+      "topic": "visitor-debug-c",
+      "path": "content/assets/illustrations/c-workshop/trace_sum/step-7.svg",
+      "kind": "image",
+      "sha256": "5d037b2479c4ace7d78e56e6421389259541978419dde25528ab3a8a8bb93504"
+    },
+    {
+      "id": "resource-82de5274871eb471fac2b668",
+      "title": "How do I finish the run? · source",
+      "topic": "visitor-debug-c",
+      "path": "content/assets/illustrations/c-workshop/trace_sum/step-8.svg",
+      "kind": "image",
+      "sha256": "74771aebbfebab10d0036f306bc50c2f199c9791cb472ac7c6eb5e2f44c63b7c"
+    }
+  ]
+}

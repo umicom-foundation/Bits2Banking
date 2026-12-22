@@ -1,0 +1,255 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-receipts-c",
+  "title": "Stop a traversal when a callback reports a match",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 4,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-1cb29dc0c3b98ea8ec707afa",
+      "title": "Stop a traversal when a callback reports a match",
+      "topic": "visitor-receipts-c",
+      "path": "content/start/visitor-receipts-c/index.md",
+      "kind": "guide",
+      "sha256": "a6ed7c445e7082081f69861eda6536901c08df8e9e1223137d1de4880ca05f42"
+    },
+    {
+      "id": "resource-75b8c4c9fff6ef32af28b8b6",
+      "title": "Prepare stop_visit.c",
+      "topic": "visitor-receipts-c",
+      "path": "content/start/visitor-receipts-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "509b8ada0f185c4d51f7e0a7df5a02f734da736a43acc19d5df1bc2d3f8fe05b"
+    },
+    {
+      "id": "resource-922600b678d80d1a1b8517e3",
+      "title": "What is a predicate?",
+      "topic": "visitor-receipts-c",
+      "path": "content/start/visitor-receipts-c/01-reply-silence.md",
+      "kind": "lesson",
+      "sha256": "db2dc0d61845dcea69bdd065924a82034ba869dca06d04e83a83d505530bcf7c"
+    },
+    {
+      "id": "resource-adeaa29af73ed11b2fde60bf",
+      "title": "Which score satisfies equality?",
+      "topic": "visitor-receipts-c",
+      "path": "content/start/visitor-receipts-c/02-reply-number.md",
+      "kind": "lesson",
+      "sha256": "77cd804aa8d112f49e235ff61ebbe978e3250a7af5d1417fb99e3d2490987b4f"
+    },
+    {
+      "id": "resource-71bb465590bea7dff826628c",
+      "title": "Does the boundary count?",
+      "topic": "visitor-receipts-c",
+      "path": "content/start/visitor-receipts-c/03-reply-lookup.md",
+      "kind": "lesson",
+      "sha256": "5046dd575b249714e1d0a7f71cb0ae29b95a34660514d1c8a268be163df55ae7"
+    },
+    {
+      "id": "resource-4bb09df4e515257ddbcd13e9",
+      "title": "What changes when the function changes?",
+      "topic": "visitor-receipts-c",
+      "path": "content/start/visitor-receipts-c/04-reply-repeat.md",
+      "kind": "lesson",
+      "sha256": "2a8bf8faf8a1d145a7c1fa78f69718f0e55a2e2927a59c05d59f1414625d02cb"
+    },
+    {
+      "id": "resource-6bd0479764ff7e36528369b4",
+      "title": "How many matches are returned?",
+      "topic": "visitor-receipts-c",
+      "path": "content/start/visitor-receipts-c/05-reply-conflict.md",
+      "kind": "lesson",
+      "sha256": "0caed3744210d5a766de7d10348682ad026275f531b2c1269b377c1cf2b03f97"
+    },
+    {
+      "id": "resource-b1f3b5dc674ee8681f881060",
+      "title": "How is a missing result represented?",
+      "topic": "visitor-receipts-c",
+      "path": "content/start/visitor-receipts-c/06-reply-full.md",
+      "kind": "lesson",
+      "sha256": "fcf712e3e9580384023c40f1319012f9a71bb20b7ac47b268c43f4a4fb03bbbe"
+    },
+    {
+      "id": "resource-0e46caa426fb9ba3148befe0",
+      "title": "Why check the position before using it?",
+      "topic": "visitor-receipts-c",
+      "path": "content/start/visitor-receipts-c/07-reply-late.md",
+      "kind": "lesson",
+      "sha256": "f37cff708adbc1ff567511d77aa09c96973768a3a0af896495df6ddfa6a54965"
+    },
+    {
+      "id": "resource-1b66587c0d38cba4c935bdfc",
+      "title": "When will neither search succeed?",
+      "topic": "visitor-receipts-c",
+      "path": "content/start/visitor-receipts-c/08-reply-restart.md",
+      "kind": "lesson",
+      "sha256": "4f2871a3bf2a7210d7dfb8b8f08f5366f438dedccd5e30fe46aaa747c0605f67"
+    },
+    {
+      "id": "resource-b87b78e5902fd6f2cf7d7e3d",
+      "title": "Check the stopping position",
+      "topic": "visitor-receipts-c",
+      "path": "content/start/visitor-receipts-c/check-receipts.md",
+      "kind": "lesson",
+      "sha256": "a7e66e40c6985315080f482ab0199e14796e5a514f39b1868f04f674d6db6dd0"
+    },
+    {
+      "id": "resource-7e2615947f44e69b636d4fda",
+      "title": "Episode 837 · What is a predicate?",
+      "topic": "visitor-receipts-c",
+      "path": "content/videos/scripts/meet-umicom/837-reply-silence.md",
+      "kind": "guide",
+      "sha256": "914cdbf10f65d4d50027124c7059d9d93232c04851afca07e160f7b6284f4997"
+    },
+    {
+      "id": "resource-3f61fecee2c2343204972b64",
+      "title": "Episode 838 · Which score satisfies equality?",
+      "topic": "visitor-receipts-c",
+      "path": "content/videos/scripts/meet-umicom/838-reply-number.md",
+      "kind": "guide",
+      "sha256": "e78f59e21ee7d1c2e932c8a1f63a2bc4ecad1f8d800058fab71b4074f7b6fa0c"
+    },
+    {
+      "id": "resource-d0fd71d91d45570d851f61a2",
+      "title": "Episode 839 · Does the boundary count?",
+      "topic": "visitor-receipts-c",
+      "path": "content/videos/scripts/meet-umicom/839-reply-lookup.md",
+      "kind": "guide",
+      "sha256": "027e1b109133aa557effec43b18fa303afa09a7164be4a57000ea4b36d952fdf"
+    },
+    {
+      "id": "resource-019584161cd5fb872ecddcf9",
+      "title": "Episode 840 · What changes when the function changes?",
+      "topic": "visitor-receipts-c",
+      "path": "content/videos/scripts/meet-umicom/840-reply-repeat.md",
+      "kind": "guide",
+      "sha256": "0ea198cd2ffc0fbb11d08d88e1031bd7c10649f52bef991f153b0063a2b7d38d"
+    },
+    {
+      "id": "resource-f112c742257dd7892d6a92a1",
+      "title": "Episode 841 · How many matches are returned?",
+      "topic": "visitor-receipts-c",
+      "path": "content/videos/scripts/meet-umicom/841-reply-conflict.md",
+      "kind": "guide",
+      "sha256": "32b3d973d28a1dcc71f28bdb356757322f0991021c1747bc665bc00df3de5c2f"
+    },
+    {
+      "id": "resource-ad0e4d1aa273f67e35337002",
+      "title": "Episode 842 · How is a missing result represented?",
+      "topic": "visitor-receipts-c",
+      "path": "content/videos/scripts/meet-umicom/842-reply-full.md",
+      "kind": "guide",
+      "sha256": "8b974be72f3511bfa654cc25fb653692d734d3ca36ee32475107ec45d33ce695"
+    },
+    {
+      "id": "resource-87bf234df920e977aab10056",
+      "title": "Episode 843 · Why check the position before using it?",
+      "topic": "visitor-receipts-c",
+      "path": "content/videos/scripts/meet-umicom/843-reply-late.md",
+      "kind": "guide",
+      "sha256": "38e64215a0da7c3645f21fea9164e211120187dd45f156ebfea314e6fd12701e"
+    },
+    {
+      "id": "resource-f43ab2c3cd958fafe43d13ee",
+      "title": "Episode 844 · When will neither search succeed?",
+      "topic": "visitor-receipts-c",
+      "path": "content/videos/scripts/meet-umicom/844-reply-restart.md",
+      "kind": "guide",
+      "sha256": "88e3998dade0499ec6d6ef0eeba7a939b6200a1fe87eda2fec8080645d78ff15"
+    },
+    {
+      "id": "resource-c3184db7c0bf9aa90e895389",
+      "title": "stop_visit.c",
+      "topic": "visitor-receipts-c",
+      "path": "content/labs/native/c-workshop/stop_visit.c",
+      "kind": "example",
+      "sha256": "6d7cc939b3ea6bc317c9e4153622bf85516647feebccbc5f716bf06cc013cf7c"
+    },
+    {
+      "id": "resource-934af60fe30a4f7c725e426a",
+      "title": "Stop a traversal when a callback reports a match · expected display",
+      "topic": "visitor-receipts-c",
+      "path": "content/assets/illustrations/c-workshop/stop_visit/output.svg",
+      "kind": "image",
+      "sha256": "55127e65fb04a642285cad64e1f86a7185a26d17ff69938498de43d6fe008204"
+    },
+    {
+      "id": "resource-dd9741e430484f4eeb9945c3",
+      "title": "What is a predicate? · source",
+      "topic": "visitor-receipts-c",
+      "path": "content/assets/illustrations/c-workshop/stop_visit/step-1.svg",
+      "kind": "image",
+      "sha256": "14ed11e63e9093a18b28fd2c78e88cef8b9e5898fd96c37eb60128c824e3f0d6"
+    },
+    {
+      "id": "resource-98ae18a6b825c0cf71b63f5f",
+      "title": "Which score satisfies equality? · source",
+      "topic": "visitor-receipts-c",
+      "path": "content/assets/illustrations/c-workshop/stop_visit/step-2.svg",
+      "kind": "image",
+      "sha256": "99cbca53421f6a6ef7357bff3d852048160e3ee27fd564fbf9122a75c89f80e1"
+    },
+    {
+      "id": "resource-e33ef83b5f760e195f2bcbad",
+      "title": "Does the boundary count? · source",
+      "topic": "visitor-receipts-c",
+      "path": "content/assets/illustrations/c-workshop/stop_visit/step-3.svg",
+      "kind": "image",
+      "sha256": "db9b2eb3b33e8ec981b23b27075a991000134d2e8201a8e0540f76b298b11bc5"
+    },
+    {
+      "id": "resource-e5a0b6673bc28c2b9727ffa8",
+      "title": "What changes when the function changes? · source",
+      "topic": "visitor-receipts-c",
+      "path": "content/assets/illustrations/c-workshop/stop_visit/step-4.svg",
+      "kind": "image",
+      "sha256": "0d0e23d586541e8abe4ebfd17ed80ac1d9c86996d3a12feb43ecbf74b458d6ad"
+    },
+    {
+      "id": "resource-1bbbbc8e7b4a90bf5a3c57ac",
+      "title": "How many matches are returned? · source",
+      "topic": "visitor-receipts-c",
+      "path": "content/assets/illustrations/c-workshop/stop_visit/step-5.svg",
+      "kind": "image",
+      "sha256": "544fb8b6cf1133718b7b1dd3d95376b761b2f23a9e4f023a51a27c9284466630"
+    },
+    {
+      "id": "resource-1aa70731bb261478c3f75ce9",
+      "title": "How is a missing result represented? · source",
+      "topic": "visitor-receipts-c",
+      "path": "content/assets/illustrations/c-workshop/stop_visit/step-6.svg",
+      "kind": "image",
+      "sha256": "9bdd791d4154c27d37fd03d1764e9818d00b2f4fc83176baafc853cf529e943d"
+    },
+    {
+      "id": "resource-fe4d3bd3c995f3b341eed502",
+      "title": "Why check the position before using it? · source",
+      "topic": "visitor-receipts-c",
+      "path": "content/assets/illustrations/c-workshop/stop_visit/step-7.svg",
+      "kind": "image",
+      "sha256": "a9ff68408186c8ff667e4c4bee69636e5bb1d2888640a7f23f8705bf9a44a39c"
+    },
+    {
+      "id": "resource-7865a751d8800b537b3d515a",
+      "title": "When will neither search succeed? · source",
+      "topic": "visitor-receipts-c",
+      "path": "content/assets/illustrations/c-workshop/stop_visit/step-8.svg",
+      "kind": "image",
+      "sha256": "43d40bba9b665eb3e9788b754cbe2006bb90ef91acd2e736613a722ada480f71"
+    }
+  ]
+}

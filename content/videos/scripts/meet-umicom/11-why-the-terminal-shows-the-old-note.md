@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/11-why-the-terminal-shows-the-old-note.md
 
 PURPOSE:
-Stage a short beginner lesson in the Umicom office.
+Distinguish an editor, the operating system and the kernel when opening a file.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,73 @@ LICENCE:
 MIT
 -->
 
+# How can two programs read the same file?
+
+**Episode 11** · Target 2:19 · Umicom office
+
+**Cast** Sammy (@image2) · Sara (@image5)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Distinguish an editor, the operating system and the kernel when opening a file.
+
+## 0:00–0:34 · Compare applications
+
+*Sara (@image5) brings the editor alongside the terminal. Sammy (@image2) points to the two copies of the text.*
+
+**Sara.** Sammy, we’ve opened the same file in the editor and read it from the terminal. Does every program have to know how my drive works?
+
+**Sammy.** Fortunately, no. What did you give each program so it could find your text?
+
+**Sara.** The folder and the filename.
+
+**Sammy.** Exactly. You supplied a path. Now let’s follow the request.
+
+## 0:34–1:14 · Read the result
+
+*Show @image1. Sara points to the first line in each window.*
+
+![The editor and terminal both show ABC from letters.txt.](../../../assets/illustrations/computer-basics/file-system-1.png)
+
+**Sara.** Both windows say ABC.
+
+**Sammy.** Yes. The programs do different jobs, but they can both ask the operating system to open and read the file. The operating system provides that service.
+
+**Sara.** And where does the kernel fit in?
+
+**Sammy.** It’s the part of the operating system that manages access to resources, including files and devices.
+
+## 1:14–1:52 · Trace the read
+
+*Switch @image1 to the request diagram and pause in the middle.*
+
+![The application requests a file. The operating system checks access and supplies the bytes.](../../../assets/illustrations/computer-basics/file-system-2.png)
+
+**Sara.** Does that mean we have to read the drive every time?
+
+**Sammy.** The data might already be in memory. If the system needs to get it from the device, a driver helps it communicate with that device.
+
+**Sara.** Then the application gets the data back and displays it as text.
+
+**Sammy.** That’s right.
+
+## 1:52–2:19 · Diagnose a missing file
+
+*Sammy points back to the path.*
+
+**Sara.** If the terminal tells me it can’t find my file, where should I look first?
+
+**Sammy.** Check the folder and the spelling of the name. You can have a perfectly good file and still be asking for it in the wrong place.
+
+[Work through the example](../../../lessons/00-getting-started/07-applications-os-and-kernel.md) · [Previous episode](10-read-the-note-in-a-terminal.md) · [Next episode](12-find-the-right-answer-in-the-handover.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage a short beginner lesson in the Umicom office.
+
+
+-->
+<!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
 # Why is the terminal showing the old note?
 
 **Episode 11** · Target 2:51 · Umicom office  
@@ -22,7 +89,7 @@ MIT
 
 *Keep the terminal from the previous scene open. Islam (`@image2`) asks Sara (`@image4`) to add the collection location. Sammy (`@image1`) moves the editor next to the terminal so both fit in the shot.*
 
-**Screen shot · Monitor:**
+**Screen shot · Monitor**
 
 Load [return-note-at-front-desk.png](../../../assets/illustrations/office-video/return-note-at-front-desk.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -40,7 +107,7 @@ Load [return-note-at-front-desk.png](../../../assets/illustrations/office-video/
 
 ![Two terminal reads with Location: front desk visible only after the command runs again](../../../assets/illustrations/office-video/terminal-reread-return.png)
 
-**Screen shot · Full screen:**
+**Screen shot · Full screen**
 
 Load [terminal-reread-return.png](../../../assets/illustrations/office-video/terminal-reread-return.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -71,3 +138,5 @@ Load [terminal-reread-return.png](../../../assets/illustrations/office-video/ter
 **Continue reading** [Follow a file request through the operating system](../../../lessons/00-getting-started/07-applications-os-and-kernel.md)
 
 [Previous episode](10-read-the-note-in-a-terminal.md) · [Opening series](index.md) · [Next episode](12-find-the-right-answer-in-the-handover.md)
+
+-->

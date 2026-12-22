@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/14b-find-main-in-assembly.md
 
 PURPOSE:
-Locate the entry to main and trace a call in an Assembly listing.
+Follow variable.c through GCC and inspect the result of step 2 in the build.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,54 @@ LICENCE:
 MIT
 -->
 
+# Find main in the Assembly listing
+
+An Assembly listing describes instructions in text. The processor determines which instructions are available. The compiler decides which ones to use for this particular program.
+
+## 1. Check what you’re compiling
+
+You need the [prepared file from the previous step](14a-open-the-preprocessed-file.md). Open `variable.i` near the end and check for `int score = 72;`. If you see 73, correct the original C file and repeat the preprocessing step.
+
+In PowerShell or Bash, run each command separately.
+
+~~~text
+gcc -dumpmachine
+gcc -std=c17 -O0 -S variable.i -o variable.s
+~~~
+
+The first command identifies the compiler’s target. A name starting with `x86_64` means this compiler targets 64-bit x86. The second uses a capital O followed by zero to disable most optimisation. The capital `-S` asks for Assembly text.
+
+![Compile to Assembly text. Point out the input and output filenames.](../../assets/illustrations/c-workshop/build/compile.svg)
+
+## 2. Find the start of main
+
+Open `variable.s` in your editor. Search for `main:`. Some targets add a leading underscore. A line ending with a colon is a **label**. It names a location in the listing.
+
+![Find main in variable.s. Start at main and highlight the immediate value in the example.](../../assets/illustrations/c-workshop/build/label.svg)
+
+Here is how to read the highlighted x86-64 instruction in the illustration.
+
+1. `movl` moves a 32-bit value in this form of x86 Assembly.
+2. `$72` means the number 72 itself. The dollar sign is part of the Assembly notation.
+3. `-4(%rbp)` describes a location in memory relative to a register. In this example that is where the function stores the value.
+
+A register holds a small amount of data inside the processor. Your compiler may choose another location, another register or a different sequence of instructions.
+
+## 3. Test your search
+
+Search for the name `score`, then for a call instruction below the `main` label. The spelling of the variable can disappear even when its value is still used. On Windows you may see additional calls. On another architecture, the instruction names can be different. Use your own listing for the next command.
+
+If you see C declarations in the editor, check the last letter of the filename. The prepared C text ends in `.i` and the Assembly listing ends in `.s`.
+
+[Previous](14a-open-the-preprocessed-file.md) · [Episode 58](../../videos/scripts/meet-umicom/58-find-main.md) · [All four commands](../../simple-steps/picture-frame-build.md) · [Next](14c-read-an-object.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Locate the entry to main and trace a call in an Assembly listing.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Find main in the Assembly listing
 
 You can still read `int width = 901;` in [margin.i](14a-open-the-preprocessed-file.md). What would you look for if the name `width` disappeared?
@@ -57,3 +105,5 @@ If `width` never appears, look for `901`. A compiler can use the number directly
 [Previous](14a-open-the-preprocessed-file.md) · [Next · Why won’t the editor show me the instructions?](14c-read-an-object.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 58](../../videos/scripts/meet-umicom/58-find-main.md) · [Compare the width check in five languages](14m-compare-width-checks.md)
+
+-->

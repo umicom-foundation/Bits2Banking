@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/01-welcome-to-bits2banking.md
 
 PURPOSE:
-Stage an opening lesson in the Umicom office.
+Find the first computer lesson and use its illustrations to check your work.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,69 @@ LICENCE:
 MIT
 -->
 
+# Welcome to Bits2Banking
+
+**Episode 1** · Target 2:25 · Umicom office
+
+**Cast** Sammy, Islam, Adam and Sara
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Find the first computer lesson and use its illustrations to check your work.
+
+[Watch the opening clip](watch/index.md) · [Office reference frame](watch/hey-sammy-poster.jpg)
+
+## 0:00–0:44 · Welcome
+
+*Sammy walks over to the computer and turns the screen towards the camera.*
+
+**Sammy.** Hello, welcome to the Umicom Foundation. I’m Sammy Hegab. If you’re joining us for the first time, let me show you what we do here at Bits2Banking. We share what we learn about computers and programming, and we make the source code available so you can study how the programs work. Let me introduce you to my friends.
+
+**Islam.** Hello, I’m Islam. I’ll be working through the lessons with you. Sammy, can we show everyone where to begin?
+
+**Adam.** I’m Adam. I’d like to know what happens inside the computer when I press a key.
+
+**Sara.** And I’m Sara. Can we see what the computer actually stores when we save a file?
+
+## 0:44–1:34 · Where do I start?
+
+*Open the first lesson on the projector. Pause on the keyboard.*
+
+![Follow the keyboard input into a file and then read the character codes.](../../../assets/illustrations/computer-basics/opening-course.png)
+
+[Open the full screen](../../../assets/illustrations/computer-basics/opening-course.png) · @image1
+
+**Sammy.** Yes, Sara. Let’s start with Adam’s question. Here on the screen is Introduction to Computers. Open the first lesson. You’ll see a picture of the keyboard and the screen. We’ll open a text editor, press a key and look at the result.
+
+**Islam.** Some people will have a different computer from the one you’re using. Will the instructions be the same?
+
+**Sammy.** The names of the programs may be different. Look for the steps for your operating system. If you’re watching on a phone, follow the pictures for now. When you get to a computer, open the same lesson and try it yourself.
+
+## 1:34–2:25 · How to work through a lesson
+
+*Show the instructions first. Reveal the result beside each one as Islam reads it.*
+
+![Match each instruction in the lesson with a result you can check.](../../../assets/illustrations/computer-basics/opening-study.png)
+
+[Open the full screen](../../../assets/illustrations/computer-basics/opening-study.png) · @image1
+
+**Sara.** Where does the repository come into this?
+
+**Sammy.** A repository keeps the project files and a record of the changes we make. You’ll find the written lessons there, along with examples you can open on your own computer. Later we’ll look at the code behind Umicom applications.
+
+**Adam.** So if I’ve followed the steps correctly, I should be able to open my file and see the same letter again?
+
+**Sammy.** Exactly. And if the file opens and the letter is missing, we’ll go back to the last step that gave us the result we expected. That’s a good way to learn how a computer works. Let’s begin.
+
+[Introduction to Computers](../../../lessons/00-getting-started/index.md) · [Next episode](02-open-source-and-closed-source.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage an opening lesson in the Umicom office.
+
+
+-->
+<!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
 # Welcome to Bits2Banking
 
 **Episode 1** · Target 2:50 · Umicom office  
@@ -52,7 +115,7 @@ MIT
 
 *Sammy turns the monitor so everyone can see. Show the Bits2Banking course page beside a project example. Hold long enough to recognise a lesson, an example and its instructions.*
 
-**Screen shot · Projector:**
+**Screen shot · Projector**
 
 Load [bits2banking-start-page.png](../../../assets/illustrations/office-video/bits2banking-start-page.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -79,3 +142,5 @@ Load [bits2banking-start-page.png](../../../assets/illustrations/office-video/bi
 **Continue reading** [Explore Bits2Banking](../../../start/index.md) · [Meet Umicom Applications](../../../library/projects/applications.md)
 
 [Opening series](index.md) · [Next episode](02-open-source-and-closed-source.md)
+
+-->

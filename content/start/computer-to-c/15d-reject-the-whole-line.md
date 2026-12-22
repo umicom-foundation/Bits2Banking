@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/15d-reject-the-whole-line.md
 
 PURPOSE:
-Finish reading a rejected line before asking for another width.
+Guide the reader through the worked example for lesson 15d and show how to check the result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,139 @@ LICENCE:
 MIT
 -->
 
+
+# Start the next attempt on a fresh line
+
+The last program stopped at the first error. This one stays open and lets you try again. Once a line is rejected, its remaining characters must never become part of the next attempt.
+
+## 1. Keep each attempt separate
+
+Keep `score.c` and `score.h`. Save the three new files below. The `enum` gives names to three negative results. Any number from 0 through 100 is a score. A negative result describes what happened during the read.
+
+Keep these files beside the new program or save them again using the links below.
+
+[score.h](../../labs/native/score-series/score.h) · [score.c](../../labs/native/score-series/score.c)
+
+### reader.h
+
+[Save reader.h](../../labs/native/score-series/reader.h)
+
+```c
+#ifndef READER_H
+#define READER_H
+
+enum { SCORE_END = -1, SCORE_INVALID = -2, SCORE_ERROR = -3 };
+
+int read_score(void);
+
+#endif
+```
+
+### reader.c
+
+[Save reader.c](../../labs/native/score-series/reader.c)
+
+```c
+#include <stdio.h>
+#include "reader.h"
+#include "score.h"
+
+int read_score(void)
+{
+    int value = 0;
+    int digits = 0;
+    int invalid = 0;
+    int ch;
+    while ((ch = getchar()) != EOF && ch != '\n') {
+        /* Finish the rejected line before the next call starts reading. */
+        if (ch < '0' || ch > '9' || digits == 3) {
+            invalid = 1;
+        } else if (!invalid) {
+            value = value * 10 + (ch - '0');
+            ++digits;
+        }
+    }
+    if (ferror(stdin))
+        return SCORE_ERROR;
+    if (ch == EOF && digits == 0 && !invalid)
+        return SCORE_END;
+    if (invalid || digits == 0 || !valid_score(value))
+        return SCORE_INVALID;
+    return value;
+}
+```
+
+### retry.c
+
+[Save retry.c](../../labs/native/score-series/retry.c)
+
+```c
+#include <stdio.h>
+#include "reader.h"
+
+int main(void)
+{
+    for (;;) {
+        int value = read_score();
+        if (value == SCORE_END) {
+            puts("No score received");
+            return 1;
+        }
+        if (value == SCORE_ERROR) {
+            fputs("Input error\n", stderr);
+            return 2;
+        }
+        if (value == SCORE_INVALID) {
+            puts("Try again");
+            continue;
+        }
+        printf("Score: %d\n", value);
+        return 0;
+    }
+}
+```
+
+## 2. Finish the rejected line
+
+Type `7x2` and press Enter. When `x` arrives, `invalid` becomes 1. The loop continues to read the remaining 2 but skips the arithmetic. Only after reaching the newline does it report `SCORE_INVALID`.
+
+![Reject the complete first line. Setting the flag prevents later digits from changing the value.](../../assets/illustrations/c-workshop/score-series/15d-trace.svg)
+
+The caller uses `continue` to start another attempt. The function creates fresh local variables on each call. If input ends before a new character arrives, `SCORE_END` stops the retry loop. A final unterminated group of digits can still supply a score.
+
+## 3. Build and check the result
+
+Run one command at a time in the folder containing the source. Stop if a build fails.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra retry.c reader.c score.c -o retry.exe
+.\retry.exe
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra retry.c reader.c score.c -o retry
+./retry
+```
+
+![The second attempt starts cleanly. Press Enter after each input line.](../../assets/illustrations/c-workshop/score-series/15d-result.svg)
+
+Expect one `Try again`. Type 72 on the next line and expect `Score: 72`. If the second line is accepted as 2, look for a return inside the loop that leaves part of the bad line unread.
+
+[Follow the digits of 100 in five languages](15f-compare-place-value.md) · [Source file guide](../../wiki/picture-frame-files.md)
+
+[Previous](15c-build-a-width.md) · [Episode 73](../../videos/scripts/meet-umicom/73-try-again.md) · [Next](15e-print-the-layout.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Finish reading a rejected line before asking for another width.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Start the next attempt on a fresh line
 
 You typed `9x1` by mistake. If the program stops reading at the x and immediately asks again, the next character waiting for it is `1`. It could accept that as a new width before you’ve even touched the keyboard.
@@ -135,3 +268,5 @@ Try `1281`. The reader can recognise that number. The [frame rule](14f-share-a-d
 [Previous](15c-build-a-width.md) · [Next · Can we check a whole set of pictures in one go?](15e-print-the-layout.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 73](../../videos/scripts/meet-umicom/73-try-again.md) · [Compare the decimal calculation in five languages](15f-compare-place-value.md)
+
+-->

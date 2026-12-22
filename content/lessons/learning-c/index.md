@@ -36,6 +36,8 @@ After the introductory journey, start with First programs. Leave the systems-pro
 
 [Beginner sequence](../../start/learning-sequence.md) · [Browser course](../../courses/learning-c/index.html)
 
+[Read the first listing with Sammy](../../start/visitor-recovery-c/index.md). Follow `average.c` through the editor, keyboard input, calculation and compiler. Each step includes a short video script and its screen images.
+
 ## First programs
 
 <!-- The earlier summary is retained. The route below names the skills learners will practise.
@@ -54,6 +56,18 @@ Start here to practise printing, variables, keyboard input, decisions, `for` and
 8. [Type and save a C file in your editor](type-and-save-your-first-check.md)
 9. [Build, run and test your first C check](build-run-and-test-your-first-check.md)
 
+## Practise with a project
+
+1. [Calculate the average of three numbers](../../start/visitor-recovery-c/index.md). Check each variable against the listing.
+2. [Compare integer and floating-point division](../../start/visitor-revision-c/01-revise-orders.md). Work through the decisions, loops and arrays in order.
+3. [Save the scores and read them back](../../start/visitor-revision-c/07-revise-reopen.md). Check the count, the order and the mean independently.
+4. [Supply values on the command line](../../start/visitor-snapshot-c/index.md). Compare a missing argument with a file that has too few scores.
+
+## C practice: build, read input and check results
+
+Follow the compiler stages and then practise the individual operations.
+
+<!-- The two C chapters now use one calculation from input to file handling. Previous links are retained for comparison.
 ## Begin with one small project
 
 Prepare the tools for C, then use the same journey to learn two things in order. Windows 10 or 11 on an x64 PC is the setup used here.
@@ -74,6 +88,9 @@ exercise starts at the editor and ends with a small report in the terminal.
 After the response-time exercise, work through these lessons to see how a
 C program is built, reads input, makes decisions and reports its results.
 
+
+-->
+
 1. [Follow one C file through the compiler](follow-one-file-through-the-compiler.md)
 2. [Read and write one character in C](read-and-write-one-character.md)
 3. [Divide work into batches](divide-work-into-batches.md)
@@ -85,6 +102,12 @@ C program is built, reads input, makes decisions and reports its results.
 ## Characters and operators
 
 [Practise with characters and operators](characters-and-operators.md) after the single-character exercise. Format a report, count check codes, calculate a signed adjustment and read fields from a report byte.
+
+<!-- Keep the original numbering here. The table and sorting lessons now precede the last three entries.
+2. [Group related values in a structure](12-structures-and-complete-results.md)
+3. [Let a function read memory you still own](10-pointers-and-borrowing.md)
+4. [Connect declarations, source files and the linker](15-headers-objects-and-linking.md)
+-->
 
 ## Working with more information
 
@@ -205,7 +228,11 @@ The small examples are in `labs/native/first-c-programs`. Begin with `hello.c`. 
 
 ## Course outline: later topics
 
+[Compare a value with its address](../../start/visitor-recovery-c/06-recover-pick.md). Look at what the input function receives and what it changes.
+
+<!-- The two C chapters now use one calculation from input to file handling. Previous links are retained for comparison.
 Practise text input, ownership and error handling in [Count classroom supplies in C](../../start/computer-to-c/classroom-stock/index.md). Each step includes its complete source.
+-->
 
 <!-- The earlier outline listed these topics. The active link above leads to their worked console project.
 Text parsing, ownership, error handling and a complete console project.

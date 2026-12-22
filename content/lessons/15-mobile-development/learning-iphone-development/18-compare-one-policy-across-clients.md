@@ -22,7 +22,7 @@ Use a Mac with Xcode, an iOS Simulator runtime and a C23-capable toolchain. Crea
 
 ## Build a common value table
 
-List Sam_007, ABC, 48 letters, 49 letters, a leading digit, embedded NUL and a non-ASCII name. Predict canonical output or refusal from the Framework contract. Map each row to the Android instrumented test and the Swift XCTest method; include the Qt or Wt event case when one exists.
+List ABC_007, ABC, 48 letters, 49 letters, a leading digit, embedded NUL and a non-ASCII name. Predict canonical output or refusal from the Framework contract. Map each row to the Android instrumented test and the Swift XCTest method; include the Qt or Wt event case when one exists.
 
 ## Compare meaning rather than UI labels
 
@@ -54,3 +54,7 @@ Use Xcode/xcodebuild for this generated Apple project. Native Umicom CLI CMake/C
 [Lesson source](https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/mobile/iphone-framework-profile/NativeProfileTests.swift) · [Swift temporary-pointer guidance](https://docs.swift.org/latest/documentation/diagnostics/temporary-pointers/)
 
 [Course contents](index.md) · [Previous lesson](17-keep-simulator-and-device-evidence-separate.md)
+
+<!-- The comparison uses the same identifiers as the input checks. The original wording remains for review.
+List Sam_007, ABC, 48 letters, 49 letters, a leading digit, embedded NUL and a non-ASCII name. Predict canonical output or refusal from the Framework contract. Map each row to the Android instrumented test and the Swift XCTest method; include the Qt or Wt event case when one exists.
+-->

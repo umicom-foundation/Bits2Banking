@@ -50,7 +50,7 @@ The frontend does not repeat the lower-casing rule or length check. If the Frame
 
 ## Verify two event routes
 
-Enter Alice_7 and click the button. Expect Accepted name: alice_7. Enter ../../other and press Enter. Expect a rejection message. Repeat with an empty input. The result must reflect the new input, not an earlier accepted value.
+Enter Field_7 and click the button. Expect Accepted name: field_7. Enter ../../other and press Enter. Expect a rejection message. Repeat with an empty input. The result must reflect the new input, not an earlier accepted value.
 
 If one route works and the other does not, inspect the relevant signal connection. If both reach the callback but report unexpected results, inspect the Framework status and SDK revision. If the callback is slow because future work adds network requests, investigate the operation's scheduling and cancellation model instead of hiding the delay with a misleading success message.
 
@@ -70,3 +70,7 @@ Why are two signals connected to one callback? To keep equivalent actions consis
 ## Continue learning
 
 [Course contents](../../../courses/learning-wt/index.html) · [Previous: Keep each session’s widgets and state separate](03-session-owned-widget-trees.md) · [Next: Validate input boundaries and display plain text](05-input-boundaries-and-plain-text-output.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+Enter Alice_7 and click the button. Expect Accepted name: alice_7. Enter ../../other and press Enter. Expect a rejection message. Repeat with an empty input. The result must reflect the new input, not an earlier accepted value.
+-->

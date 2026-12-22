@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-restore-c",
+  "title": "Validate complete lines before storing scores",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 4,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-ce28351fc0863a101913194d",
+      "title": "Validate complete lines before storing scores",
+      "topic": "visitor-restore-c",
+      "path": "content/start/visitor-restore-c/index.md",
+      "kind": "guide",
+      "sha256": "b235d027265e501d0f3dcbb74abc9a96cf09bb0d6484248134bd00c20694f14e"
+    },
+    {
+      "id": "resource-7e35763be65280f3930c9f86",
+      "title": "Prepare check_lines.c",
+      "topic": "visitor-restore-c",
+      "path": "content/start/visitor-restore-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "555915faca25e8c1eba820c2cdaaa5ac28a5ee07ab04642a9a6b0c2582e6b4b7"
+    },
+    {
+      "id": "resource-69f6d03dccd24621f67bafd4",
+      "title": "What should remain after a failed read?",
+      "topic": "visitor-restore-c",
+      "path": "content/start/visitor-restore-c/01-restore-empty.md",
+      "kind": "lesson",
+      "sha256": "6f3ea0c0e67c8f24f4bf1b56ccf9003c499d16b3b5f1f74a1ae92c755f5b7883"
+    },
+    {
+      "id": "resource-04fa4ed62382bfe72e199d1e",
+      "title": "Where are the first two values held?",
+      "topic": "visitor-restore-c",
+      "path": "content/start/visitor-restore-c/02-restore-heading.md",
+      "kind": "lesson",
+      "sha256": "ef9bb7f5ea59ff70a7047aff18415b90ed14ff2cecc21694545cab00d7837ccb"
+    },
+    {
+      "id": "resource-747460d5e477524db5324979",
+      "title": "Why reserve four bytes for two digits?",
+      "topic": "visitor-restore-c",
+      "path": "content/start/visitor-restore-c/03-restore-cut.md",
+      "kind": "lesson",
+      "sha256": "8065ba8f43e4d4a0ec08b0032b2b4ee709566d278b0c8f11c703442418245447"
+    },
+    {
+      "id": "resource-f7908a8ff75125b34f94cab7",
+      "title": "When should we inspect the buffer?",
+      "topic": "visitor-restore-c",
+      "path": "content/start/visitor-restore-c/04-restore-twice.md",
+      "kind": "lesson",
+      "sha256": "664b30eddd859596a649971d12cd69fc27aae9dfaa7f9c61a6bae576e20ade8e"
+    },
+    {
+      "id": "resource-1224cef14a6a82383c42c4f5",
+      "title": "How does a one-digit line fail?",
+      "topic": "visitor-restore-c",
+      "path": "content/start/visitor-restore-c/05-restore-name.md",
+      "kind": "lesson",
+      "sha256": "0a2d5ddf98fa88ea2be2e162b57448876c5323732983139d5b567a8958bff37a"
+    },
+    {
+      "id": "resource-f674d42a32828737da4dd5dc",
+      "title": "Why require a newline at the end?",
+      "topic": "visitor-restore-c",
+      "path": "content/start/visitor-restore-c/06-restore-lines.md",
+      "kind": "lesson",
+      "sha256": "b7194802c4961f062e22098d35bb461a3964966a03df61ba2cd60d5a4ca22258"
+    },
+    {
+      "id": "resource-e439ccd4eed4b0592dbac42a",
+      "title": "How do two characters become an integer?",
+      "topic": "visitor-restore-c",
+      "path": "content/start/visitor-restore-c/07-restore-end.md",
+      "kind": "lesson",
+      "sha256": "05dd0a98a2b5cd1c7f97750b877d10a1595db56ad58e22b948bcf0e5df82e51d"
+    },
+    {
+      "id": "resource-691fbb33c2c57b3c8985d2bf",
+      "title": "Can a fourth line slip through?",
+      "topic": "visitor-restore-c",
+      "path": "content/start/visitor-restore-c/08-restore-again.md",
+      "kind": "lesson",
+      "sha256": "53453c7b7ae26bdf15312e42efb9f5b14c476e0a338b2d28d4c83ceba3dfdee4"
+    },
+    {
+      "id": "resource-1ffdf0295586d97fb158a34e",
+      "title": "Episode 861 · What should remain after a failed read?",
+      "topic": "visitor-restore-c",
+      "path": "content/videos/scripts/meet-umicom/861-restore-empty.md",
+      "kind": "guide",
+      "sha256": "ac93af31b6e140e61b041ea191225aa267f9f83c5941b409b7a41ff5a466e78a"
+    },
+    {
+      "id": "resource-6d0f5d07ff0ab2ce483fb5f9",
+      "title": "Episode 862 · Where are the first two values held?",
+      "topic": "visitor-restore-c",
+      "path": "content/videos/scripts/meet-umicom/862-restore-heading.md",
+      "kind": "guide",
+      "sha256": "ff11222aab867a5835777fdbc5189be71d41651c65994150760db8ffeeb731b9"
+    },
+    {
+      "id": "resource-ebcbfedba7e098e11192cc90",
+      "title": "Episode 863 · Why reserve four bytes for two digits?",
+      "topic": "visitor-restore-c",
+      "path": "content/videos/scripts/meet-umicom/863-restore-cut.md",
+      "kind": "guide",
+      "sha256": "aeb01827d1cad0b472d66773a3ad7801414d5a9f93d3c6da43f02619cced23be"
+    },
+    {
+      "id": "resource-6184b74ae45faf15029f2f89",
+      "title": "Episode 864 · When should we inspect the buffer?",
+      "topic": "visitor-restore-c",
+      "path": "content/videos/scripts/meet-umicom/864-restore-twice.md",
+      "kind": "guide",
+      "sha256": "2fff8bd69c3a091080128b50bac3bb3273cee31738f4a6c48ec0a78e9db22261"
+    },
+    {
+      "id": "resource-5636809d16f8ebd8320c901b",
+      "title": "Episode 865 · How does a one-digit line fail?",
+      "topic": "visitor-restore-c",
+      "path": "content/videos/scripts/meet-umicom/865-restore-name.md",
+      "kind": "guide",
+      "sha256": "cbc40bf449fdade01fdff5ba2c16fdd0661f8eaea2ae4b097e5737c36cb07c32"
+    },
+    {
+      "id": "resource-126a6f6c83933ae38510df28",
+      "title": "Episode 866 · Why require a newline at the end?",
+      "topic": "visitor-restore-c",
+      "path": "content/videos/scripts/meet-umicom/866-restore-lines.md",
+      "kind": "guide",
+      "sha256": "f1b448eecd06fabb7f08350a55c21e78bc74337f023f7be39b67b9cd20b91b3e"
+    },
+    {
+      "id": "resource-435b444ea45fcd3787746301",
+      "title": "Episode 867 · How do two characters become an integer?",
+      "topic": "visitor-restore-c",
+      "path": "content/videos/scripts/meet-umicom/867-restore-end.md",
+      "kind": "guide",
+      "sha256": "2fc209c0f2019c7fe0680987745c6b9c5ac5a7ba865194a955b569af92d63b7a"
+    },
+    {
+      "id": "resource-7c310a7c99a3a052624bb979",
+      "title": "Episode 868 · Can a fourth line slip through?",
+      "topic": "visitor-restore-c",
+      "path": "content/videos/scripts/meet-umicom/868-restore-again.md",
+      "kind": "guide",
+      "sha256": "4d13d7eb9ec5671d8ce0c8ff4ecf5848c58e7f6fcb8a2c201cd3ec0d2b0be8d7"
+    },
+    {
+      "id": "resource-0c19246f4985afe6960c1eaf",
+      "title": "check_lines.c",
+      "topic": "visitor-restore-c",
+      "path": "content/labs/native/c-workshop/check_lines.c",
+      "kind": "example",
+      "sha256": "a2c6c476b5804706e17ab3bc86a78ec5cd592f61a5807b643fdadf83e901f15a"
+    },
+    {
+      "id": "resource-369b6c9255e003e20b146376",
+      "title": "Validate complete lines before storing scores · expected display",
+      "topic": "visitor-restore-c",
+      "path": "content/assets/illustrations/c-workshop/check_lines/output.svg",
+      "kind": "image",
+      "sha256": "0c1bfdcc333ece8a60058b08f8d21d42bd9cad7602f09f5e0770bc6a3b257152"
+    },
+    {
+      "id": "resource-4cf0ba651add32d57730b513",
+      "title": "What should remain after a failed read? · source",
+      "topic": "visitor-restore-c",
+      "path": "content/assets/illustrations/c-workshop/check_lines/step-1.svg",
+      "kind": "image",
+      "sha256": "1d93644c2e5a2cf93398cf651ee6fa424416cdd3cc1ba9f14f2bf633a55ab50d"
+    },
+    {
+      "id": "resource-46998312178595e53911959a",
+      "title": "Where are the first two values held? · source",
+      "topic": "visitor-restore-c",
+      "path": "content/assets/illustrations/c-workshop/check_lines/step-2.svg",
+      "kind": "image",
+      "sha256": "9c7a0a2e58c82966a01b25c183c3a299e881be46e920af34810a7a2704d1dcb7"
+    },
+    {
+      "id": "resource-47648ae6601aaa07e64bd8b1",
+      "title": "Why reserve four bytes for two digits? · source",
+      "topic": "visitor-restore-c",
+      "path": "content/assets/illustrations/c-workshop/check_lines/step-3.svg",
+      "kind": "image",
+      "sha256": "0ead338b3e92a7206c616aa05383c46147ab02d2ef57589a95e012e924404b8b"
+    },
+    {
+      "id": "resource-e1eb98f6b9f5d0d71dd63c3e",
+      "title": "When should we inspect the buffer? · source",
+      "topic": "visitor-restore-c",
+      "path": "content/assets/illustrations/c-workshop/check_lines/step-4.svg",
+      "kind": "image",
+      "sha256": "0d2ff4b50afe0815ead6f8832f4e61d5f752af0ce79252606fcddfd8f391fa21"
+    },
+    {
+      "id": "resource-37ec2fa8c40b4f4f2291987d",
+      "title": "How does a one-digit line fail? · source",
+      "topic": "visitor-restore-c",
+      "path": "content/assets/illustrations/c-workshop/check_lines/step-5.svg",
+      "kind": "image",
+      "sha256": "e0d16677f9d845ae5a62e0dcd1223dd183ac74249908c49f8631a4118c44d618"
+    },
+    {
+      "id": "resource-1701a291a6949a997e70594c",
+      "title": "Why require a newline at the end? · source",
+      "topic": "visitor-restore-c",
+      "path": "content/assets/illustrations/c-workshop/check_lines/step-6.svg",
+      "kind": "image",
+      "sha256": "58a27a6f4ec00cff09c805e3e9c59012846bd381bc69576d217bcfc90e0baff0"
+    },
+    {
+      "id": "resource-07e4423127e037c459340c0c",
+      "title": "How do two characters become an integer? · source",
+      "topic": "visitor-restore-c",
+      "path": "content/assets/illustrations/c-workshop/check_lines/step-7.svg",
+      "kind": "image",
+      "sha256": "6c6ccf5aee24a219be591ffe4bb4e59495e29d88363b28e79c098c7dee516321"
+    },
+    {
+      "id": "resource-bee160378b851ffbb0b96a8a",
+      "title": "Can a fourth line slip through? · source",
+      "topic": "visitor-restore-c",
+      "path": "content/assets/illustrations/c-workshop/check_lines/step-8.svg",
+      "kind": "image",
+      "sha256": "cd2de99551bdd7d4ce7805cbcaceb618d81a5af3f1ff9532a38b295764a5931b"
+    }
+  ]
+}

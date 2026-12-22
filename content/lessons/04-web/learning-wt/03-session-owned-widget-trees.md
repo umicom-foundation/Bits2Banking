@@ -50,7 +50,7 @@ The C validator accepts input bytes and produces an output name. It does not nee
 
 ## Two-session experiment
 
-Start the lab server. Open the page in a normal browser window and in a private browser window. Enter Alice_7 in the first and Bob_8 in the second. Check both. The first should still show alice_7 and the second bob_8. Refresh one and observe how the application starts a fresh interaction under the current session behaviour.
+Start the lab server. Open the page in a normal browser window and in a private browser window. Enter Field_7 in the first and Key_8 in the second. Check both. The first should still show field_7 and the second key_8. Refresh one and observe how the application starts a fresh interaction under the current session behaviour.
 
 Different browser contexts are useful here because ordinary tabs can share cookies and authentication state. This exercise is an observation of the lab, not a general guarantee about all session configurations.
 
@@ -70,3 +70,7 @@ Draw the object tree for two active sessions. Mark which objects are owned by a 
 ## Continue learning
 
 [Course contents](../../../courses/learning-wt/index.html) · [Previous: Build and launch the Wt server](02-build-and-launch-the-server.md) · [Next: Connect web controls to the shared C service](04-events-and-shared-c-services.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+Start the lab server. Open the page in a normal browser window and in a private browser window. Enter Alice_7 in the first and Bob_8 in the second. Check both. The first should still show alice_7 and the second bob_8. Refresh one and observe how the application starts a fresh interaction under the current session behaviour.
+-->

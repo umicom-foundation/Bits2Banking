@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/70-digit-or-number.md
 
 PURPOSE:
-Stage the office demonstration for “Why did I get 57 when I typed 9?”
+Demonstrate the worked example in 15a-recognise-a-digit.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does the character 7 have the value 55?
+
+**Episode 70** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Turn a digit into a number
+
+*Islam and Sammy face the office display. Keep the text large enough to read.*
+
+**Islam** “Sammy, I changed the letter c in the format to a d. I typed seven and the program printed fifty-five. I only changed one letter.”
+
+**Sammy** “Let’s put both lines in the same program and do it again. That way we know they’re looking at exactly the same input. What does the first line show?”
+
+## 0:25–1:15 · Three ways to read a digit
+
+*Show [Three ways to read a digit](../../../assets/illustrations/c-workshop/score-series/15a-trace.svg) on @image1. Cover the value row until Islam has read both character codes.*
+
+**Islam** “Seven. The next one says fifty-five. So it’s got something to do with how we’re displaying it.”
+
+**Sammy** “Exactly. On this computer the character you recognise as seven has the code fifty-five. Now look up the character zero in the same table. What number have we got there?”
+
+**Islam** “Forty-eight. There are seven places between them. Is that why you’re taking away the zero in single quotes?”
+
+## 1:15–2:20 · Inspect the same input
+
+*Show [Inspect the same input](../../../assets/illustrations/c-workshop/score-series/15a-result.svg) on @image1. Compare the three representations, then try the letter x.*
+
+**Sammy** “Yes. We’re finding how far along the row of digits we’ve moved. If I’d taken away the integer zero, I’d still have fifty-five. Those single quotes make a difference.”
+
+**Islam** “What if I type a letter? It has a code as well. I could still subtract forty-eight from it.”
+
+**Sammy** “That’s exactly why we check the character first. Try it. There’s the message asking for a digit. Now try the digit zero. Its code is forty-eight on this machine and the value we can use for arithmetic is zero.”
+
+[Follow the written steps](../../../start/computer-to-c/15a-recognise-a-digit.md) · [Previous episode](69-first-key.md) · [Next episode](71-where-to-stop.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Why did I get 57 when I typed 9?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did I get 57 when I typed 9?
 
 **Episode 70** · Target 2:38 · Umicom office
@@ -92,3 +135,5 @@ Load [input-digit.png](../../../assets/illustrations/office-video/input-digit.pn
 **Islam.** I think we're going to need that fourth row from yesterday.
 
 [Work through the example](../../../start/computer-to-c/15a-recognise-a-digit.md) · [Previous episode](69-first-key.md) · [Next episode](71-where-to-stop.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/78-find-a-problem.md
 
 PURPOSE:
-Film the picture review question “Which picture needs my attention first?”
+Demonstrate the worked example in 16c-find-the-first-problem.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens when the search finds no error?
+
+**Episode 78** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Find the first invalid score
+
+*Adam and Sammy face the office display. Keep the text large enough to read.*
+
+**Adam** “Sammy, I’ve found the first score that’s too high. My program works when the mistake is in the middle. What worries me is what happens if every score is right.”
+
+**Sammy** “Good. Let’s follow the search twice. In this first run the middle entry is a hundred and one. What do we do with the seventy-two at the beginning?”
+
+## 0:25–1:15 · Stop on the first failure
+
+*Show [Stop on the first failure](../../../assets/illustrations/c-workshop/score-series/16c-trace.svg) on @image1. Stop the cursor on index one. Leave the final entry unread.*
+
+**Adam** “It’s valid, so we move on. The next score fails the check. That leaves us at index one, exactly where the error is.”
+
+**Sammy** “Now put seventy-three back and follow the same steps. After the last valid score, the index reaches three. Have a look at the two questions beside the word while. Which one do we ask first?”
+
+**Adam** “Is the index less than the count? It isn’t. So we already know we can’t carry on.”
+
+## 1:15–2:20 · When all three values pass
+
+*Show [When all three values pass](../../../assets/illustrations/c-workshop/score-series/16c-result.svg) on @image1. Cover the right-hand comparison and show why the left side suffices.*
+
+**Sammy** “Right. C stops there. With this operator, when the first part is false, the second part isn’t evaluated. That’s how we avoid trying to read an element past the end.”
+
+**Adam** “And after the loop we check the index again before printing anything from the array. If it’s three, we say they’re all valid.”
+
+**Sammy** “Exactly. Try putting a mistake at the very beginning as well. If the search is meant to find the first problem, where should it stop this time?”
+
+[Follow the written steps](../../../start/computer-to-c/16c-find-the-first-problem.md) · [Previous episode](77-last-position.md) · [Next episode](79-keep-the-label.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film the picture review question “Which picture needs my attention first?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which picture needs my attention first?
 
 **Episode 78** · Target 2:40 · Umicom office
@@ -92,3 +135,5 @@ Load [list-none.png](../../../assets/illustrations/office-video/list-none.png) a
 **Sammy.** Good point. Let's give each picture a number that stays with it wherever you put it.
 
 [Work through the example](../../../start/computer-to-c/16c-find-the-first-problem.md) · [Previous episode](77-last-position.md) · [Next episode](79-keep-the-label.md) · [Opening series](index.md)
+
+-->

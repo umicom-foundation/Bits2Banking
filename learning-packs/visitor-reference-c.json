@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-reference-c",
+  "title": "Keep the original index when sorting",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-b4365739612e40032b524cab",
+      "title": "Keep the original index when sorting",
+      "topic": "visitor-reference-c",
+      "path": "content/start/visitor-reference-c/index.md",
+      "kind": "guide",
+      "sha256": "fa0f265260724609a307c9f6193824b11e57d8cada42bb882f1d260ad6e0d396"
+    },
+    {
+      "id": "resource-1beb5b8604e7300220134e42",
+      "title": "Prepare rank_scores.c",
+      "topic": "visitor-reference-c",
+      "path": "content/start/visitor-reference-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "fbf793fedd49dce531e67b603d1b30955037593029d89f5295d4a9e7337ba25d"
+    },
+    {
+      "id": "resource-5dc734b52e238c151bb1d86a",
+      "title": "What should move with a score?",
+      "topic": "visitor-reference-c",
+      "path": "content/start/visitor-reference-c/01-moving-slip.md",
+      "kind": "lesson",
+      "sha256": "59773ff89634f797e719797ee92e1dd112562f8a1f3c1e9862196d6b446797dd"
+    },
+    {
+      "id": "resource-26bb0e8a22f95edb99e834a6",
+      "title": "Why is the first index zero?",
+      "topic": "visitor-reference-c",
+      "path": "content/start/visitor-reference-c/02-printed-ref.md",
+      "kind": "lesson",
+      "sha256": "4cd43a012994ce4010b71e3e2e8f0faffe8c9ae021b7eb53db3cae51b6c529e4"
+    },
+    {
+      "id": "resource-d77b909b090f68aa5a7bb781",
+      "title": "How many objects does qsort see?",
+      "topic": "visitor-reference-c",
+      "path": "content/start/visitor-reference-c/03-reference-shape.md",
+      "kind": "lesson",
+      "sha256": "f881ce79e8142d23bcf6b5a02a97ea2718c45451904c95f358c6d450c478f2f1"
+    },
+    {
+      "id": "resource-0feab67714a1262821a52d4a",
+      "title": "What does qsort need to know?",
+      "topic": "visitor-reference-c",
+      "path": "content/start/visitor-reference-c/04-ref-lookup.md",
+      "kind": "lesson",
+      "sha256": "54f63b12d3e5c47201e6f8f7e8638d003522f21a0f717ac07c64d6a841ebcb59"
+    },
+    {
+      "id": "resource-ec26aba6ff1e148833e89af1",
+      "title": "How can the comparison read a row?",
+      "topic": "visitor-reference-c",
+      "path": "content/start/visitor-reference-c/05-find-after-move.md",
+      "kind": "lesson",
+      "sha256": "50d344137cf8edf05af74ff5795559b88acdd7ddf20358d6d579e47b39f0ccdc"
+    },
+    {
+      "id": "resource-3e60b9caef247f087b444fd0",
+      "title": "What does a positive result mean?",
+      "topic": "visitor-reference-c",
+      "path": "content/start/visitor-reference-c/06-repeated-ref.md",
+      "kind": "lesson",
+      "sha256": "d52382037e83815fd248ca579019db6268753dcd96665f6163c29531296036e1"
+    },
+    {
+      "id": "resource-5d589d999578c86071315399",
+      "title": "What happens when scores tie?",
+      "topic": "visitor-reference-c",
+      "path": "content/start/visitor-reference-c/07-check-register.md",
+      "kind": "lesson",
+      "sha256": "4c36e048835776651d4515de28dab3473e50f3577a41aca0cd6c2efa13e74127"
+    },
+    {
+      "id": "resource-69ec5cacb56952336909e0c5",
+      "title": "Can I recover the original sequence?",
+      "topic": "visitor-reference-c",
+      "path": "content/start/visitor-reference-c/08-ask-reference.md",
+      "kind": "lesson",
+      "sha256": "005a1a433054cb34ae2d52d7ab244d4e8895f477231558870d6a88c5022b9312"
+    },
+    {
+      "id": "resource-d47e89af5c8f498b97380b26",
+      "title": "Episode 717 · What should move with a score?",
+      "topic": "visitor-reference-c",
+      "path": "content/videos/scripts/meet-umicom/717-moving-slip.md",
+      "kind": "guide",
+      "sha256": "bf4fc1e9f404b0d287d200ba223d93f52cd858e6ba168bf41c928b0d4d14f3e5"
+    },
+    {
+      "id": "resource-50c1a0c63459a3df2eece5f1",
+      "title": "Episode 718 · Why is the first index zero?",
+      "topic": "visitor-reference-c",
+      "path": "content/videos/scripts/meet-umicom/718-printed-ref.md",
+      "kind": "guide",
+      "sha256": "52cd65c57a3105dbd42b66be25ebfb6bf03aa98e34f7e7d1021f51e41ae57e72"
+    },
+    {
+      "id": "resource-6778b02f35f0502aaccbb374",
+      "title": "Episode 719 · How many objects does qsort see?",
+      "topic": "visitor-reference-c",
+      "path": "content/videos/scripts/meet-umicom/719-reference-shape.md",
+      "kind": "guide",
+      "sha256": "af768ad18e2f2ae4f2ac807914bc2161f8416a5e700ff37d82c652f2fb9c9fa1"
+    },
+    {
+      "id": "resource-ef6f2db0e7c7246202cf40b3",
+      "title": "Episode 720 · What does qsort need to know?",
+      "topic": "visitor-reference-c",
+      "path": "content/videos/scripts/meet-umicom/720-ref-lookup.md",
+      "kind": "guide",
+      "sha256": "634e45a35da8cff95fcc9a2bc47a57be25a63bb3a8b5fa40855096fff0d5af16"
+    },
+    {
+      "id": "resource-5d195b288973f0d5fba039b1",
+      "title": "Episode 721 · How can the comparison read a row?",
+      "topic": "visitor-reference-c",
+      "path": "content/videos/scripts/meet-umicom/721-find-after-move.md",
+      "kind": "guide",
+      "sha256": "32d7acc909346a9ec28daace02413a9a30462619f91f699db5666ced9dfb886f"
+    },
+    {
+      "id": "resource-ab8197d13b90fd14796d9e26",
+      "title": "Episode 722 · What does a positive result mean?",
+      "topic": "visitor-reference-c",
+      "path": "content/videos/scripts/meet-umicom/722-repeated-ref.md",
+      "kind": "guide",
+      "sha256": "c307c30b277e37fb1a514d036f4dbdaf1207895447cae2dd1224f44de3412d0d"
+    },
+    {
+      "id": "resource-06dc2a7a7ccc82e97eb04d09",
+      "title": "Episode 723 · What happens when scores tie?",
+      "topic": "visitor-reference-c",
+      "path": "content/videos/scripts/meet-umicom/723-check-register.md",
+      "kind": "guide",
+      "sha256": "23f37515e91f1b2dc98d80631f31ed35c068c1de569418e437d7eaef7e7d5bc6"
+    },
+    {
+      "id": "resource-af849ac1e18f018405f3e024",
+      "title": "Episode 724 · Can I recover the original sequence?",
+      "topic": "visitor-reference-c",
+      "path": "content/videos/scripts/meet-umicom/724-ask-reference.md",
+      "kind": "guide",
+      "sha256": "b187cdf9b42e894f83f08ed41a0b7f4a5e0b2902a37e9dc9d2e2778988eeef54"
+    },
+    {
+      "id": "resource-8d0f67474a18fb13982144f5",
+      "title": "rank_scores.c",
+      "topic": "visitor-reference-c",
+      "path": "content/labs/native/c-workshop/rank_scores.c",
+      "kind": "example",
+      "sha256": "366facdcbd4be8744a24c27d13086456af156a6933f0529fcc02e953c2e10c9b"
+    },
+    {
+      "id": "resource-c2a96ff72c325a799909f3c4",
+      "title": "Keep the original index when sorting · expected display",
+      "topic": "visitor-reference-c",
+      "path": "content/assets/illustrations/c-workshop/rank_scores/output.svg",
+      "kind": "image",
+      "sha256": "2c9c7ae3b0d3e9aa84c205bf761cb259bbdc977df175a3d5ecadb41f70a0638a"
+    },
+    {
+      "id": "resource-f91d19fed0b5a1f2330cba08",
+      "title": "What should move with a score? · source",
+      "topic": "visitor-reference-c",
+      "path": "content/assets/illustrations/c-workshop/rank_scores/step-1.svg",
+      "kind": "image",
+      "sha256": "ebeb91a74eea46ce9e4fa640e11cd94cfa17bee34929182fc0e54a4c8ba4a022"
+    },
+    {
+      "id": "resource-296e364ce585190f36977e2f",
+      "title": "Why is the first index zero? · source",
+      "topic": "visitor-reference-c",
+      "path": "content/assets/illustrations/c-workshop/rank_scores/step-2.svg",
+      "kind": "image",
+      "sha256": "9be2293577ae2ec0e9de7193c233ae3017f059e4165274b3fd689c92b4f397d8"
+    },
+    {
+      "id": "resource-ffbe04e8ff5dfb2336404680",
+      "title": "How many objects does qsort see? · source",
+      "topic": "visitor-reference-c",
+      "path": "content/assets/illustrations/c-workshop/rank_scores/step-3.svg",
+      "kind": "image",
+      "sha256": "0df3957fae7f7c933757d732e44dacd6a6c151a6a58e02e964904ccb8d1c2c62"
+    },
+    {
+      "id": "resource-c276ae61a7a59ae3d6f24881",
+      "title": "What does qsort need to know? · source",
+      "topic": "visitor-reference-c",
+      "path": "content/assets/illustrations/c-workshop/rank_scores/step-4.svg",
+      "kind": "image",
+      "sha256": "e5cd031475d82afdbda2e90c1dfd75d5f3bb0641e235b8cb02e09892bcdaf6d1"
+    },
+    {
+      "id": "resource-96ce4923c743c55273f2a45c",
+      "title": "How can the comparison read a row? · source",
+      "topic": "visitor-reference-c",
+      "path": "content/assets/illustrations/c-workshop/rank_scores/step-5.svg",
+      "kind": "image",
+      "sha256": "c0e7e22a1797166a24b2e089ef27b91f7423b0f74f203fe29dda6691fbcac0d2"
+    },
+    {
+      "id": "resource-3ef68d623eedd1f8721196d9",
+      "title": "What does a positive result mean? · source",
+      "topic": "visitor-reference-c",
+      "path": "content/assets/illustrations/c-workshop/rank_scores/step-6.svg",
+      "kind": "image",
+      "sha256": "08dbf2aa5aa384735487d7333e9918900d3a05ea88acf022359f27943c5290f8"
+    },
+    {
+      "id": "resource-315c22fc259240c15bba123a",
+      "title": "What happens when scores tie? · source",
+      "topic": "visitor-reference-c",
+      "path": "content/assets/illustrations/c-workshop/rank_scores/step-7.svg",
+      "kind": "image",
+      "sha256": "8c2a4bf760afa4efbd93600e5f244afb36879ae465dd7bfad3a9fa18868304ac"
+    },
+    {
+      "id": "resource-437f5b76e0940ce57bb0eea5",
+      "title": "Can I recover the original sequence? · source",
+      "topic": "visitor-reference-c",
+      "path": "content/assets/illustrations/c-workshop/rank_scores/step-8.svg",
+      "kind": "image",
+      "sha256": "adc0b45e8dcf1c96965ef6bce77885a32dd835322fb4ce4eb5350f4cbb996f00"
+    }
+  ]
+}

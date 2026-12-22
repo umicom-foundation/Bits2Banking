@@ -34,7 +34,7 @@ Compilation produces native code; the apk target also packages the Android appli
 
 ## Install and observe deliberately
 
-Use Qt Creator with the configured Android kit and a selected test device, or your established Android deployment process. Confirm which device receives the package before installing. Launch the lab, enter Alice_7 with the on-screen keyboard, tap Check name and record the lowercase result. Repeat invalid input, rotation and returning from the background. No password or broker connection belongs in this exercise.
+Use Qt Creator with the configured Android kit and a selected test device, or your established Android deployment process. Confirm which device receives the package before installing. Launch the lab, enter Field_7 with the on-screen keyboard, tap Check name and record the lowercase result. Repeat invalid input, rotation and returning from the background. No password or broker connection belongs in this exercise.
 
 ## Exercise and worked answer
 
@@ -55,3 +55,7 @@ Check the selected Qt kit, SDK and NDK together before changing source. For a fa
 ## Continue learning
 
 [Course contents](../../../courses/learning-qt/index.html) · [Previous: Separate browser validation from server authority](12-browser-boundaries-and-trust.md) · [Next: Build and observe the lab on iOS](14-build-and-observe-on-ios.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+Use Qt Creator with the configured Android kit and a selected test device, or your established Android deployment process. Confirm which device receives the package before installing. Launch the lab, enter Alice_7 with the on-screen keyboard, tap Check name and record the lowercase result. Repeat invalid input, rotation and returning from the background. No password or broker connection belongs in this exercise.
+-->

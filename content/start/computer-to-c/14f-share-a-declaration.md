@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/14f-share-a-declaration.md
 
 PURPOSE:
-Connect a declaration, a definition and a call in separate files.
+Guide the reader through the worked example for lesson 14f and show how to check the result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,98 @@ LICENCE:
 MIT
 -->
 
+
+# Share a function between two C files
+
+The next program checks the upper limit. Keep `decision.c` as a working reference. We want a second program to call the same check without copying its body.
+
+## 1. Prepare the three files
+
+Save the three files below in the same folder. A **declaration** gives the name, result type and parameter type. It ends with a semicolon. A **definition** supplies the statements between braces.
+
+### score.h
+
+[Save score.h](../../labs/native/score-series/score.h)
+
+```c
+#ifndef SCORE_H
+#define SCORE_H
+
+int valid_score(int score);
+
+#endif
+```
+
+### score.c
+
+[Save score.c](../../labs/native/score-series/score.c)
+
+```c
+#include "score.h"
+
+int valid_score(int score)
+{
+    return score >= 0 && score <= 100;
+}
+```
+
+### report.c
+
+[Save report.c](../../labs/native/score-series/report.c)
+
+```c
+#include <stdio.h>
+#include "score.h"
+
+int main(void)
+{
+    int score = 100;
+    printf("Valid: %d\n", valid_score(score));
+    return 0;
+}
+```
+
+## 2. Read the declaration
+
+Open `score.h`. The three lines beginning with `#` form a guard. The first inclusion defines `SCORE_H`. If the same header is included again while preparing that C file, the preprocessor skips the guarded text.
+
+![One declaration. Read the line ending with a semicolon before opening either C file.](../../assets/illustrations/c-workshop/score-series/14f-trace.svg)
+
+Both C files include the header so the compiler sees the same promise on each side. The body lives in `score.c`. The call lives in `report.c`. The quotes in `#include "score.h"` let GCC look beside the source file first.
+
+## 3. Build and check the result
+
+Run one command at a time in the folder containing the source. Stop if a build fails.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra report.c score.c -o report.exe
+.\report.exe
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra report.c score.c -o report
+./report
+```
+
+![Two files share a header. Only the file with the function body defines valid_score.](../../assets/illustrations/c-workshop/score-series/14f-result.svg)
+
+The program prints `Valid: 1` for 100. If the header cannot be found, check its spelling and folder. If you see two definitions of `main`, remove `decision.c` from the command. It belongs to the previous program.
+
+[Compare a range check in five languages](14m-compare-width-checks.md) · [Source file guide](../../wiki/picture-frame-files.md)
+
+[Previous](14e-return-a-decision.md) · [Episode 62](../../videos/scripts/meet-umicom/62-one-declaration.md) · [Next](14g-find-the-missing-object.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Connect a declaration, a definition and a call in separate files.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Share a function between two C files
 
 The report and a separate check will both need `fits_frame`. We’ll keep the rule in one place so we can change it once. Leave [decision.c](14e-return-a-decision.md) as it is. Save three new plain text files in `picture-frame`.
@@ -96,3 +188,5 @@ Notice that the header didn’t need a separate place on the command line. Both 
 [Previous](14e-return-a-decision.md) · [Next · Why did both files compile but the build failed?](14g-find-the-missing-object.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 62](../../videos/scripts/meet-umicom/62-one-declaration.md) · [Compare the width check in five languages](14m-compare-width-checks.md)
+
+-->

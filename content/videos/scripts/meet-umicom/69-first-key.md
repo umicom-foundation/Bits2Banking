@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/69-first-key.md
 
 PURPOSE:
-Stage the office demonstration for “Can I type a new width without rebuilding?”
+Demonstrate the worked example in 15-read-one-character.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did typing 72 give me only 7?
+
+**Episode 69** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Read the first character you type
+
+*Adam and Sammy face the office display. Keep the text large enough to read.*
+
+**Adam** “Hey Sammy, can we do something about having to open the editor every time I want to try a different score?”
+
+**Sammy** “Yes. Let’s get the value from the keyboard. I’ve put one call to getchar in this program. Give it a try with seventy-two.”
+
+## 0:25–1:15 · The terminal accepts a line
+
+*Show [The terminal accepts a line](../../../assets/illustrations/c-workshop/score-series/15-trace.svg) on @image1. Separate the digits from the newline.*
+
+**Adam** “Seven, two, Enter. That’s odd. It’s only given me the seven. I’m sure I typed the two. I can still see it there.”
+
+**Sammy** “You did. Let me separate what you typed from what the program asked for. At the top we’ve got the whole line you entered. Below that, point to the first character in the line.”
+
+**Adam** “Seven. So if I wanted the two I’d have to ask for another character. Does pressing Enter count as well?”
+
+## 1:15–2:20 · One call reads one character
+
+*Show [One call reads one character](../../../assets/illustrations/c-workshop/score-series/15-result.svg) on @image1. Point to the typed line and the one character printed by the program.*
+
+**Sammy** “It does. In this terminal it gives us a newline. We’ll use that to recognise the end of the entry. Now before you type anything else, look at the type I used to keep the result.”
+
+**Adam** “You’ve written int. I thought you’d put char there.”
+
+**Sammy** “The function can give us a character, but it can also tell us it couldn’t read one. We need to recognise that special result before we try to print anything. Leave it as an integer. Next, let’s find out what number is actually stored when you type seven.”
+
+[Follow the written steps](../../../start/computer-to-c/15-read-one-character.md) · [Previous episode](68-shorter-listing.md) · [Next episode](70-digit-or-number.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Can I type a new width without rebuilding?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I type a new width without rebuilding?
 
 **Episode 69** · Target 2:38 · Umicom office
@@ -92,3 +135,5 @@ Load [input-waiting.png](../../../assets/illustrations/office-video/input-waitin
 **Sammy.** Almost. First let me show you what number the computer actually read.
 
 [Work through the example](../../../start/computer-to-c/15-read-one-character.md) · [Previous episode](68-shorter-listing.md) · [Next episode](70-digit-or-number.md) · [Opening series](index.md)
+
+-->

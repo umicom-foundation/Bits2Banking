@@ -4,6 +4,8 @@
 2. [From computers to C](computer-to-c/index.md). Follow the parts of a computer, binary and processors before trying Assembly and C.
 3. [Your learning sequence](learning-sequence.md). Find tool setup and choose a project when you are ready.
 
+[Choose a subject after the basics](learning-sequence.md#where-to-go-after-the-basics) · [Study a C program line by line](visitor-recovery-c/index.md) · [Follow the calculation through a loop and an array](visitor-revision-c/index.md)
+
 Meet the team in the [Bits2Banking opening video scripts](../videos/scripts/meet-umicom/index.md).
 
 Read the [computer foundations video scripts](../videos/scripts/computer-foundations/index.md) alongside the first two courses.
@@ -61,6 +63,8 @@ A computer programme is a set of instructions that a computer can follow. You wi
 Begin with [Inside a computer](../lessons/01-computers/01-inside-a-computer.md). Learn what the processor, memory and storage do. Then explore [binary information](../lessons/01-computers/02-bits-and-logic.md) and how the [CPU executes instructions](../lessons/01-computers/03-cpu-and-memory.md).
 
 ## Learn programming
+
+[Write and run your first C program on Windows](first-workspace/index.md). If your compiler check stops with a red message, compare your screen with the two pictures in [PowerShell cannot find GCC](first-workspace/02-find-gcc.md).
 
 Follow the [programming chapters](../lessons/02-programming/index.md) to learn how to describe a task as instructions and test the result. Continue into [Assembly, C, C++ and Java](../lessons/03-native-code/index.md), or explore [web development](../lessons/04-web/index.md).
 

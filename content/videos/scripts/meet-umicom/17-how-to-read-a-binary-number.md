@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/17-how-to-read-a-binary-number.md
 
 PURPOSE:
-Stage and illustrate an office video that teaches one beginner concept.
+Read the value of each binary position and convert 65 in both directions.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,73 @@ LICENCE:
 MIT
 -->
 
+# How do you read a binary number?
+
+**Episode 17** · Target 2:16 · Umicom office
+
+**Cast** Sammy (@image2) · Adam (@image4)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Read the value of each binary position and convert 65 in both directions.
+
+## 0:00–0:38 · Read the positions
+
+*Sammy (@image2) writes 01000001 on the monitor. Adam (@image4) reads it aloud.*
+
+**Adam.** Sammy, those two ones look exactly the same. Why are you saying one of them is worth sixty-four?
+
+**Sammy.** Let me ask you something first. When you write eleven in decimal, are both ones worth the same?
+
+**Adam.** No. The one on the left is worth ten.
+
+**Sammy.** Right. The position gives it that value. Let’s see what the positions mean in binary.
+
+## 0:38–1:17 · Double each place
+
+*Show @image1. Start with 1 in the place value table. Read right to left, moving to the top row after 8.*
+
+![The eight places, from the left, are 128, 64, 32, 16, 8, 4, 2 and 1.](../../../assets/illustrations/digital-logic/logic-places-1.png)
+
+**Sammy.** Begin with one on the right. Each time you move one place to the left, double the value. What comes next?
+
+**Adam.** Two, four, eight, sixteen, thirty-two, sixty-four, a hundred and twenty-eight.
+
+**Sammy.** Good. Now keep those positions where they are. We’re going to use the digits to tell us which values to include.
+
+## 1:17–1:52 · Read the two ones
+
+*Switch @image1 to the stored bits. Point to the rightmost bit first.*
+
+![In 01000001 the two ones stand for 64 and 1. Their sum is 65.](../../../assets/illustrations/digital-logic/logic-places-2.png)
+
+**Adam.** The one on the right gives me one. The next few are all zero.
+
+**Sammy.** Keep moving one place at a time.
+
+**Adam.** There’s the other one, in the sixty-four position. That gives me sixty-five.
+
+**Sammy.** Exactly. That’s how you read that pattern as an unsigned number.
+
+## 1:52–2:16 · Work backwards
+
+*Cover the bits and leave 65 on screen.*
+
+**Sammy.** Now start with sixty-five. What’s the largest place that fits?
+
+**Adam.** Sixty-four. That leaves one.
+
+**Sammy.** Put a one in those two places and fill the others with zeroes. You should have exactly the pattern we started with.
+
+[Work through the example](../../../start/computer-to-c/04-number-systems.md) · [Previous episode](16-one-bit-two-answers.md) · [Next episode](18-what-is-in-a-byte.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage and illustrate an office video that teaches one beginner concept.
+
+
+-->
+<!-- This explanation now follows the same bit patterns as the circuit demonstrations. The previous edition remains in source for comparison.
 # How do you read a binary number?
 
 **Episode 17** · Target 2:42 · Umicom office
@@ -37,7 +104,7 @@ MIT
 
 ## 0:33–1:18 · Give each place a value
 
-**Screen shot · Monitor:**
+**Screen shot · Monitor**
 
 Load [binary-four-places.png](../../../assets/illustrations/office-video/binary-four-places.png) as @image1.
 
@@ -57,7 +124,7 @@ Load [binary-four-places.png](../../../assets/illustrations/office-video/binary-
 
 ## 1:18–2:11 · Build six from the same places
 
-**Screen shot · Projector:**
+**Screen shot · Projector**
 
 Load [binary-build-six.png](../../../assets/illustrations/office-video/binary-build-six.png) as @image1.
 
@@ -86,3 +153,5 @@ Load [binary-build-six.png](../../../assets/illustrations/office-video/binary-bu
 **Continue reading** [Read a number in decimal, binary and hexadecimal](../../../start/computer-to-c/04-number-systems.md)
 
 [Previous episode](16-one-bit-two-answers.md) · [Next episode](18-what-is-in-a-byte.md) · [Opening series](index.md)
+
+-->

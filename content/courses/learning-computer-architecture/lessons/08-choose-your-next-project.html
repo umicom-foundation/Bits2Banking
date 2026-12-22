@@ -1,8 +1,27 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Retrieve the finished handover and carry it forward | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How does a computer store a letter? | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
 </head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom"> Introduction to Computers</a></div></header>
-<main id="main" class="simple-page"><article>
+<main id="main" class="simple-page"><article><h1>How does a computer store a letter?</h1>
+<p class="lesson-intro">Introduction to Computers · Lesson 8 of 8</p>
+<p>You can open the same file in different applications. Some show letters. Others show numbers. We’ll use the three letters in <code>letters.txt</code> to understand why both displays can be correct.</p>
+<h2>1. Read the text first</h2>
+<p>Open <code>letters.txt</code>. Read just the three letters on the first line. Ignore any line ending for this exercise. Keep the text in front of you.</p>
+<figure><img src="../../../assets/illustrations/computer-basics/file-code-1.png" alt="The saved text consists of A, B and C on one line." width="1280" style="max-width:100%;height:auto"></figure>
+<p><em>Read the text from left to right. We are counting just the three visible letters.</em></p>
+<h2>2. Find each letter in a character table</h2>
+<p>An <strong>encoding</strong> is an agreement about how to represent characters. ASCII assigns numbers to characters. In that table A has code 65, B has code 66 and C has code 67. The same three characters use the same codes in UTF-8.</p>
+<ol><li>Write the three letters in order.</li><li>Write the matching code underneath each letter.</li><li>Cover the letters. Use the codes to work back to the original text.</li></ol>
+<figure><img src="../../../assets/illustrations/computer-basics/file-code-2.png" alt="A corresponds to 65, B to 66 and C to 67." width="1280" style="max-width:100%;height:auto"></figure>
+<p><em>Read across to find the letter represented by 66.</em></p>
+<h2>3. Check the shorter file</h2>
+<p>Open <code>letter.txt</code>. Its one character is A. The code you need is 65. If you typed the digits <code>65</code> into the editor instead, you would have entered two characters. That’s a different text file.</p>
+<h2>Check your understanding</h2>
+<p>What does a code of 66 represent in ASCII? Find 66 in the table and read across to B. The table gives meaning to the number. Next you’ll see how a computer represents that number using only 0 and 1.</p>
+<nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a rel="prev" href="07-applications-os-and-kernel.html">Previous · Follow a file request through the operating system</a> · <a href="../../../start/computer-to-c/index.md">Computer hardware, binary and processors</a></p></nav>
+<p><a href="../../computing-from-the-beginning/lessons/08-choose-your-next-project.html">Original reading and activities</a> · <a href="../glossary.html">Words explained</a></p></article>
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+<article>
 <h1>Retrieve the finished handover and carry it forward</h1>
 <p class="lesson-intro">Introduction to Computers · Lesson 8 of 8</p>
 <p>A colleague asks two questions: what came with the laptop, and where was it returned? Answer each from the file that records it.</p>
@@ -17,7 +36,9 @@ Location: front desk</code></pre>
 <details><summary>If you get a different result</summary><p>If you have only the original note, resume at lesson 4 to create the return copy. There is no need to repeat the first three lessons.</p></details>
 <nav aria-label="Lesson navigation"><p><a rel="prev" href="07-applications-os-and-kernel.html">Previous · See how two applications read one file</a> · <a href="../index.html">Course contents</a> · <a href="../../../start/computer-to-c/01-parts-of-a-computer.md">Continue with hardware and processors</a> · <a href="../../../index.md#languages-az">Choose a programming language</a></p></nav>
 <p><a href="../../computing-from-the-beginning/lessons/08-choose-your-next-project.html">Original reading and activities</a> · <a href="../glossary.html">Words explained</a></p>
-</article></main>
+</article>
+-->
+</main>
 <footer><div class="container"><p>Sammy Hegab · Umicom Foundation · MIT. Original learning material.</p></div></footer>
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 <header class="site"><div class="topbar"><a class="logo" href="../index.html">Umicom · Bits2Banking</a><nav class="site-nav" aria-label="Learning navigation"><a href="../index.html">Course contents</a><a href="../glossary.html">Words explained</a><a rel="prev" href="07-applications-os-and-kernel.html">Previous: How applications, an OS and a kernel fit together</a><a href="../../learning-paths.html">Choose a route</a></nav></div></header><main id="main" class="simple-page"><article><h1>Choose your next learning route</h1><p class="lesson-intro">Choose an achievable next step and recognise which knowledge a practical lab expects.</p><p>Before you begin: read <a href="07-applications-os-and-kernel.html">How applications, an OS and a kernel fit together</a>, or use it for a refresher.</p><section><h2>There is more than one good route</h2><p>You can explore how a computer works, learn to write programs, study an operating system, or investigate how software helps people in a particular domain. A domain is an area of activity, such as education, music or accounting. You do not need to learn every subject before doing something useful.</p><p>A prerequisite is knowledge or equipment that an activity expects you to have first. It is a signpost, not an exclusion. When a lesson lists C arrays as a prerequisite, it should point you to an explanation. An array is an ordered group of values; learning how a C program stores and accesses one takes more work than just knowing that definition.</p></section>

@@ -324,3 +324,9 @@ if(BUILD_TESTING)
             -P "${CMAKE_CURRENT_LIST_DIR}/check_native_language_course.cmake")
     set_tests_properties(btb.education.native_language_course PROPERTIES TIMEOUT 30 LABELS "education;native;interop;identity")
 endif()
+
+# Build the published examples directly so the lessons and automated checks
+# use the same reader and the same decision functions.
+if(BUILD_TESTING)
+    add_subdirectory("${_btb_repo_root}/labs/native/visitor-checks" "visitor-checks")
+endif()

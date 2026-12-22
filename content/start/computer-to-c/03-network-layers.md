@@ -37,5 +37,19 @@ The **OSI model** groups these jobs into seven layers. It is a way to talk about
 
 
 
-[Previous: Ports, USB and networks](02-ports-and-networks.md) · [Next: Decimal, binary and hexadecimal](04-number-systems.md) · [Course contents](index.md)
+## Read a browser request
 
+![The browser sends a GET request for the root path and the server answers with status 200.](../../assets/illustrations/computer-basics/browser-get.png)
+
+Read the selected fields from left to right. This is a diagram of a web request. You do not need to type a command or open another site.
+
+1. Find `GET`. It is the HTTP method the browser uses here to request a resource.
+2. Find the forward slash, `/`. This path asks for the root of the site.
+3. Read the other column. The server replied with `200 OK`. This status tells the browser the request succeeded. The page data follows in the response.
+4. Go back to the seven layers. Which row describes the GET request? Which rows explain how an Ethernet frame crosses a copper cable?
+
+HTTP belongs to the application layer. The data link layer deals with frames, and the physical layer carries signals. A browser can make the same HTTP request using Wi-Fi. The local link changes while the meaning of GET stays the same.
+
+[Follow the demonstration in script 15](../../videos/scripts/meet-umicom/15-follow-the-browsers-request.md).
+
+[Previous: Ports, USB and networks](02-ports-and-networks.md) · [Next: Decimal, binary and hexadecimal](04-number-systems.md) · [Course contents](index.md)

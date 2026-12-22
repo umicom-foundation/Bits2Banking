@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/81-last-character.md
 
 PURPOSE:
-Film the caption demonstration “How does C know where a caption ends?”
+Demonstrate the worked example in 17-end-of-a-string.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What comes after the last letter?
+
+**Episode 81** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Find the end of a C string
+
+*Islam and Sammy face the office display. Keep the text large enough to read.*
+
+**Islam** “Sammy, in the last program we knew how many scores we had. When you print a line of text, you don’t seem to tell printf how many letters to print. How does it know where to stop?”
+
+**Sammy** “Let’s go back to the greeting we used in our first C program. Would you count the characters with me? Remember to include the comma and the space.”
+
+## 0:25–1:15 · Look one byte past the d
+
+*Show [Look one byte past the d](../../../assets/illustrations/c-workshop/score-series/17-trace.svg) on @image1. Follow the letters through the space and then to the zero byte.*
+
+**Islam** “Five in hello, the comma makes six, the space makes seven and world brings us to twelve.”
+
+**Sammy** “Right. The first letter is at index zero. Point to the d at the end. That’s index eleven. Now look at the next place. The compiler has put something else there for us.”
+
+**Islam** “I can see a backslash and a zero in the diagram. Is that one character or two?”
+
+## 1:15–2:20 · Display the value of the terminator
+
+*Show [Display the value of the terminator](../../../assets/illustrations/c-workshop/score-series/17-result.svg) on @image1. Read the final letter before showing the numeric zero.*
+
+**Sammy** “That’s how we write a single character with the value zero in C. Let’s display the last letter as a character and the next byte as a number. There’s the d and there’s the zero.”
+
+**Islam** “So the zero tells printf it’s reached the end of the string. What if I actually want to print the digit zero?”
+
+**Sammy** “Then put the digit inside the quotation marks. It has its own character code, just as we saw when we read seven from the keyboard. The terminating zero follows the text.”
+
+[Follow the written steps](../../../start/computer-to-c/17-end-of-a-string.md) · [Previous episode](80-print-a-review.md) · [Next episode](82-room-for-text.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film the caption demonstration “How does C know where a caption ends?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How does C know where a caption ends?
 
 **Episode 81** · Target 2:38 · Umicom office
@@ -92,3 +135,5 @@ Load [label-zero.png](../../../assets/illustrations/office-video/label-zero.png)
 **Sammy.** Yes. Let's ask the computer to work out what's left.
 
 [Work through the example](../../../start/computer-to-c/17-end-of-a-string.md) · [Previous episode](80-print-a-review.md) · [Next episode](82-room-for-text.md) · [Opening series](index.md)
+
+-->

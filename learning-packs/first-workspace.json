@@ -1,0 +1,359 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.first-workspace",
+  "title": "Your first C program on Windows",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 7,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-483855202da3ed0cec8d7c11",
+      "title": "Your first C program on Windows",
+      "topic": "first-workspace",
+      "path": "content/start/first-workspace/index.md",
+      "kind": "guide",
+      "sha256": "77839c2b6d9f55f65b3d71cb1e091c40c95fb06e5471434fdb5611e6a9f565e8"
+    },
+    {
+      "id": "resource-2ec8c61284d2921e61cc8074",
+      "title": "Open PowerShell and read the prompt",
+      "topic": "first-workspace",
+      "path": "content/start/first-workspace/01-open-powershell.md",
+      "kind": "lesson",
+      "sha256": "934544b7f235f2d0c5d7d68d2de74c2fceda1229728f8dd7a06a8296f7cfb7d3"
+    },
+    {
+      "id": "resource-8b26e4c29da193107cf833d8",
+      "title": "PowerShell cannot find GCC",
+      "topic": "first-workspace",
+      "path": "content/start/first-workspace/02-find-gcc.md",
+      "kind": "lesson",
+      "sha256": "f26b4324459e999cf0921063bdd4902c9a1250e84596f97d6a33e31fb51a9098"
+    },
+    {
+      "id": "resource-a854fabcfc7683a5693e09ef",
+      "title": "Install GCC with MSYS2 on Windows",
+      "topic": "first-workspace",
+      "path": "content/start/first-workspace/03-install-gcc.md",
+      "kind": "lesson",
+      "sha256": "8e826e71c9dbfc7c89acb9b230c2a37bb60d8bc77fa4219c51d34109ed912c3a"
+    },
+    {
+      "id": "resource-83940aec7e1baf56ea83cda7",
+      "title": "Save your first C file",
+      "topic": "first-workspace",
+      "path": "content/start/first-workspace/04-save-hello.md",
+      "kind": "lesson",
+      "sha256": "18a16f8ad7e63415986d0a587ab705c1f239c71cea4137c76df68f1103bd4d65"
+    },
+    {
+      "id": "resource-b725fd2ca32f72717a9d8900",
+      "title": "Compile and run Hello, World!",
+      "topic": "first-workspace",
+      "path": "content/start/first-workspace/05-build-run.md",
+      "kind": "lesson",
+      "sha256": "07e51b6c91088535b17091b7f123185f92c23b9c51c2998b5f5506f6336aa4cc"
+    },
+    {
+      "id": "resource-d1d2a0979f66464d20364233",
+      "title": "Read the first error",
+      "topic": "first-workspace",
+      "path": "content/start/first-workspace/06-compiler-messages.md",
+      "kind": "lesson",
+      "sha256": "27ea8a6897b799a541c6e51ac8402b566334fdae1b82f8c507b6016bc007dd82"
+    },
+    {
+      "id": "resource-cfd8a9e21446b2027f7db303",
+      "title": "Prepare GTK 4 for a window",
+      "topic": "first-workspace",
+      "path": "content/start/first-workspace/07-prepare-gtk.md",
+      "kind": "lesson",
+      "sha256": "fed4ddd9785b9f6433ff44ca9067fe70a4ffa1d503ace531586fcb7e836a001d"
+    },
+    {
+      "id": "resource-87493ea73765083031d673db",
+      "title": "Build a welcome window in C",
+      "topic": "first-workspace",
+      "path": "content/start/first-workspace/08-visitor-window.md",
+      "kind": "lesson",
+      "sha256": "ea8b81a4d91c3f23924015ca2489c581cb1c0bba84dac52206ada97059eb6ed5"
+    },
+    {
+      "id": "resource-c7ac0be00aacdcdee9b5be64",
+      "title": "Office conversation 549 — Which PowerShell do I open?",
+      "topic": "first-workspace",
+      "path": "content/videos/scripts/meet-umicom/549-open-powershell.md",
+      "kind": "guide",
+      "sha256": "6e0f408106ed8a0b078c2bd96c83cbde6e29ff08c95f9a0f34f7ba280edfd37f"
+    },
+    {
+      "id": "resource-f1adff56fce885a86cc62b79",
+      "title": "Office conversation 550 — I installed GCC yesterday. Where has it gone?",
+      "topic": "first-workspace",
+      "path": "content/videos/scripts/meet-umicom/550-find-gcc.md",
+      "kind": "guide",
+      "sha256": "2945cd18a81c1a89932c2df2d574ee6e038739ddd40617af4c26192cefd706e5"
+    },
+    {
+      "id": "resource-0c2bb7cca47aae6d0ef47f02",
+      "title": "Office conversation 551 — Why does the command work in only one window?",
+      "topic": "first-workspace",
+      "path": "content/videos/scripts/meet-umicom/551-install-gcc.md",
+      "kind": "guide",
+      "sha256": "097d4f025ea074b56d95f2c88f079485933e71066fca88df4ccef037d5307c5b"
+    },
+    {
+      "id": "resource-9abd5c942618bed431617b7c",
+      "title": "Office conversation 552 — Why can’t the compiler see what I just typed?",
+      "topic": "first-workspace",
+      "path": "content/videos/scripts/meet-umicom/552-save-hello.md",
+      "kind": "guide",
+      "sha256": "dbe7ba4cbd8dd15f8b8fe30da2e6c93100018f86261ad15ef71cc4e97a4c2d3c"
+    },
+    {
+      "id": "resource-3c1c62f7f851ba13310e95b7",
+      "title": "Office conversation 553 — I saved the new greeting. Why am I seeing the old one?",
+      "topic": "first-workspace",
+      "path": "content/videos/scripts/meet-umicom/553-build-run.md",
+      "kind": "guide",
+      "sha256": "f0bbcce2e7576e7c159d0464fc70eb8481c62a659c158d999590c6eaac8720e1"
+    },
+    {
+      "id": "resource-21a0eba71c88e45100f463fe",
+      "title": "Office conversation 554 — Why is GCC pointing at a line that looks right?",
+      "topic": "first-workspace",
+      "path": "content/videos/scripts/meet-umicom/554-compiler-messages.md",
+      "kind": "guide",
+      "sha256": "e3c79bda0b5b3a6ac8def2e37b474c371b974b666492988c56f551ee86ea5be5"
+    },
+    {
+      "id": "resource-5814b07b5c292576f3257f7a",
+      "title": "Office conversation 555 — If GCC already works, why do we need another tool?",
+      "topic": "first-workspace",
+      "path": "content/videos/scripts/meet-umicom/555-prepare-gtk.md",
+      "kind": "guide",
+      "sha256": "c041b3e916a05402247ebffe53660c389cc77ccac03d6f4c370ee7b740d9cd9f"
+    },
+    {
+      "id": "resource-958bcf96631dfeeaff9901f0",
+      "title": "Who calls the function when I click Continue?",
+      "topic": "first-workspace",
+      "path": "content/videos/scripts/meet-umicom/556-visitor-window.md",
+      "kind": "guide",
+      "sha256": "0258389c8c6ccbb13c7bf54c4719df60c55161fdbc6696478ff49afa72e8c351"
+    },
+    {
+      "id": "resource-fa6a377340dbd45f3d8890c2",
+      "title": "Where do I type?",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/read-prompt.png",
+      "kind": "image",
+      "sha256": "d053edc85058c3853718fe7aad07feb334c5de8b28c146d9f6ac8ee7c417bb5c"
+    },
+    {
+      "id": "resource-c5e9f8bfd4e1fdffd950d693",
+      "title": "Is the compiler already installed?",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/check-gcc-file.png",
+      "kind": "image",
+      "sha256": "f2eab4558f311ed9185583bd82e5221dfb3c8a8c6cf42a977a81edc1022c62ca"
+    },
+    {
+      "id": "resource-796fb7180a59299b5fe77ab2",
+      "title": "Which window should I use?",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/two-shells.png",
+      "kind": "image",
+      "sha256": "e7ac02d8376d7f04ca3997a192300fa441cec75af3fb1800364494aa33a37278"
+    },
+    {
+      "id": "resource-bbc296fc3716472dfc4627b8",
+      "title": "Which copy will GCC read?",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/saved-source.png",
+      "kind": "image",
+      "sha256": "edc807b7dea7990d71e696681600e832e1fffff4ad3981a2ad991af4f602a34d"
+    },
+    {
+      "id": "resource-b867d89278928c56149647d6",
+      "title": "From source file to program",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/compiled-hello.png",
+      "kind": "image",
+      "sha256": "5b461c619854cbe6b9fd69c89613ca4824b3cc48a13f9ed7037d21788189bd86"
+    },
+    {
+      "id": "resource-460aa8e6230b415a67641d76",
+      "title": "When the compiler points to the next line",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/syntax-error.png",
+      "kind": "image",
+      "sha256": "322a57af94b8afc5b8c16af6dbb1d6bd01b49c4ab08b78e8d79fd4b6bd846c8c"
+    },
+    {
+      "id": "resource-3f1d1696b728ce4a5e78c45c",
+      "title": "Do both tools use the same folder?",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/tools-together.png",
+      "kind": "image",
+      "sha256": "728c1b918431393f02952fea62455a2382db6b68418856017eb8fedf049b7aab"
+    },
+    {
+      "id": "resource-7ddbb2a986d2192924de6863",
+      "title": "From the first prompt to a window",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/first-workspace-map.png",
+      "kind": "image",
+      "sha256": "0c1063be3f6770817d93b1df813e71f2ecc8072429765f6c286d58c03c524d68"
+    },
+    {
+      "id": "resource-dc2dbd7345860b5af9b0262f",
+      "title": "Identify the compiler by its location and its reported version.",
+      "topic": "first-workspace",
+      "path": "content/assets/screenshots/windows-gcc-found.png",
+      "kind": "image",
+      "sha256": "3be0bc5d06cf12e55119074d40604d853b005ae20bb0948c085c0d444788466a"
+    },
+    {
+      "id": "resource-5825d6b3776dcfe3e6376f97",
+      "title": "Recognise the command lookup error in PowerShell.",
+      "topic": "first-workspace",
+      "path": "content/assets/screenshots/windows-gcc-not-found.png",
+      "kind": "image",
+      "sha256": "d0869826b84b0b8557294be07a05a5576bab6aba7c45a51ec066c8a9d92fa2e6"
+    },
+    {
+      "id": "resource-1e4dc04d141453f0441db068",
+      "title": "Read the three PowerShell version columns.",
+      "topic": "first-workspace",
+      "path": "content/assets/screenshots/windows-powershell-version.png",
+      "kind": "image",
+      "sha256": "44c8e89aa4db10dece8eeb0a6c0eb52f9fd587f700cde29b0c024116dec4776b"
+    },
+    {
+      "id": "resource-17459558dcfa321dde224365",
+      "title": "Empty file in Visual Studio Code",
+      "topic": "first-workspace",
+      "path": "content/assets/screenshots/c-average-empty-editor.png",
+      "kind": "image",
+      "sha256": "76a74af533c379de64f29a2236ec524a21f7bd2c37d092e7a0c1f7e5ec5e35e0"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058ccbe",
+      "title": "PowerShell in the Start menu",
+      "topic": "first-workspace",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "resource-a1382d1d2e86da56966fdf2d",
+      "title": "hello.c — Print a greeting and return a successful exit status.",
+      "topic": "first-workspace",
+      "path": "content/labs/native/first-workspace/hello.c",
+      "kind": "example",
+      "sha256": "4ff2c3659927ead982030b4ac88b1083984b208bac7a0bf53d485165ea7c8cdd"
+    },
+    {
+      "id": "resource-cf26751b90f53e2d717c28d0",
+      "title": "Check the folder when the compiler is missing",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/missing-compiler.png",
+      "kind": "image",
+      "sha256": "618f5e71504320c006067777207329cbc3597faf3bb34a32190426e9923b8dce"
+    },
+    {
+      "id": "resource-16b916e00d4ac3f47d6148ce",
+      "title": "Read a line in PowerShell",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/prompt-or-command.png",
+      "kind": "image",
+      "sha256": "7090237f92b680118c5a3fcddb3a0b478cd3c54bb13087b2c4f9e37fd6743b1a"
+    },
+    {
+      "id": "resource-7783d85cc21bf630af6b6d83",
+      "title": "Keep track of the window you changed",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/two-terminals.png",
+      "kind": "image",
+      "sha256": "f8d61afd7be32a81ba7e08ab3175cac5aca9f1ff2787f1297b7988e80750ae93"
+    },
+    {
+      "id": "resource-4aa879fed67d3dc52aa548f6",
+      "title": "Read the compiler location and target",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/gcc-target.png",
+      "kind": "image",
+      "sha256": "a2e736eb941a585e3dbcd6e44c4c6789ced2efd362ea1e8423c3ec90bf90096f"
+    },
+    {
+      "id": "resource-abcb260b9eab177d3d4f2100",
+      "title": "Check the complete filename",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/hello-extension.png",
+      "kind": "image",
+      "sha256": "6009bde48495b6a8352cd5bfeffe3a6396c27419ef353ae680dad936261810a9"
+    },
+    {
+      "id": "resource-8527e7a1ec4d3f4471fcc395",
+      "title": "Compare two greetings in the same folder",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/hello-two-builds.png",
+      "kind": "image",
+      "sha256": "3a6eca1bf0d9e3e89a8bb6c12705eb0c14a11f75935496db007f6f0e17ad2767"
+    },
+    {
+      "id": "resource-db613681da9d4da9e495bca9",
+      "title": "A syntax check can succeed without an executable",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/syntax-or-build.png",
+      "kind": "image",
+      "sha256": "6366779ab43bd4ab1fa52337f17572cb511d964739f006fffa7d126a4ae8256f"
+    },
+    {
+      "id": "resource-e1b9848b4ecd7ae4ab7d68c0",
+      "title": "Separate the compiler, the helper and the library",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/first-programs/gtk-which-tool.png",
+      "kind": "image",
+      "sha256": "30db0f8f818fe1453e67994c9e30449c76b2d473579c2c25ee0a59df89db3fe4"
+    },
+    {
+      "id": "resource-9ddfc7962881a7b4ba0579e0",
+      "title": "Before clicking the button",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/c-arguments/hello-wait.png",
+      "kind": "image",
+      "sha256": "e6b1aa4c112a5704c40b5a10b910f6966a90e7b5153b7fdff046543c15293fa4"
+    },
+    {
+      "id": "resource-f46bf35fb5e1403060c48b38",
+      "title": "After the click",
+      "topic": "first-workspace",
+      "path": "content/assets/illustrations/c-arguments/hello-click.png",
+      "kind": "image",
+      "sha256": "149d894bfde1e96eec58013bf1fa5d70cf238f7e6c44092b688c2b7a64f34c99"
+    },
+    {
+      "id": "resource-5b5e9e8bb0ecfd303213f1da",
+      "title": "hello_window.c",
+      "topic": "first-workspace",
+      "path": "content/labs/native/arguments/hello_window.c",
+      "kind": "example",
+      "sha256": "e0f480949d42f7053510826eb672763eab6dc86358c6324847cce4d61cea9fd6"
+    }
+  ]
+}

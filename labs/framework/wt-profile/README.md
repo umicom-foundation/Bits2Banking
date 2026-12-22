@@ -44,10 +44,10 @@ Continue only when Test-Path reports True for the real resources directory. For 
 ## Observe the browser
 
 1. Expect an empty input and the instruction to enter a name.
-2. Enter Alice_7 and select Check name. Expect Accepted name: alice_7.
+2. Enter Field_7 and select Check name. Expect Accepted name: field_7.
 3. Enter ../../other and press Enter. Expect refusal to replace the previous accepted result.
 4. Repeat with empty input, a non-ASCII name and 49 ASCII letters. Each is rejected.
-5. Open a separate private browser context, enter Bob and confirm the first context's result remains unchanged. Two ordinary tabs can share browser state; record how you created independent contexts.
+5. Open a separate private browser context, enter Key and confirm the first context's result remains unchanged. Two ordinary tabs can share browser state; record how you created independent contexts.
 6. Use Tab, Shift+Tab and Enter. Check the input label with your assistive technology, resize and zoom, and record any inaccessible control or clipped message.
 7. Inspect browser Network and Console for missing resources. Stop the server and record the visible connection-loss behaviour.
 
@@ -101,4 +101,9 @@ If CMake cannot find Wt::HTTP, install the Wt HTTP connector using the same tool
 
 [Learning Wt](../../../content/courses/learning-wt/index.html)
 
+-->
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+2. Enter Alice_7 and select Check name. Expect Accepted name: alice_7.
+5. Open a separate private browser context, enter Bob and confirm the first context's result remains unchanged. Two ordinary tabs can share browser state; record how you created independent contexts.
 -->

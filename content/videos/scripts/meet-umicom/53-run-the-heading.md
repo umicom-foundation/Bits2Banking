@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/53-run-the-heading.md
 
 PURPOSE:
-Film a discussion of the question “How do I get my message on the screen?”
+Introduce the C build process in episode 53 using the accompanying source and terminal views.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,55 @@ LICENCE:
 MIT
 -->
 
+# How do I build and run the program?
+
+**Episode 53** · Target 2:30 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · The question
+
+*Show the office monitor. Sara points to the problem while Sammy follows the question on screen.*
+
+**Sara** “I typed the first command and nothing happened. The prompt just came back. Have I done something wrong?”
+
+**Sammy** “Let’s read the command before we decide. The first word is gcc. That’s the program we asked to do the building. What file did we give it?”
+
+## 0:25–1:15 · PowerShell on Windows
+
+*Use [the first screen](../../../assets/illustrations/c-workshop/first_build/windows.svg) as @image1. Type the PowerShell commands one at a time. Leave the greeting visible.*
+
+**Sara** “hello.c. Then I typed dash o and hello.exe.”
+
+**Sammy** “That little o stands for output. You’ve given GCC the name you want for the file it creates. Have a look in the folder now. Do you see a second file?”
+
+**Sara** “Yes, hello.exe. So the first command worked. Why didn’t it print the greeting?”
+
+**Sammy** “Because we haven’t run our program yet. In PowerShell, type a dot, a backslash and hello.exe. The dot means the folder you’re in now. Go ahead and press Enter.”
+
+## 1:15–2:10 · Bash on Linux
+
+*Switch @image1 to [the second screen](../../../assets/illustrations/c-workshop/first_build/bash.svg). Place the Bash example alongside it. Point out the slash before hello and the zero after the status command.*
+
+**Sara** “There it is. And the next prompt is on its own line. Is the command the same in Bash?”
+
+**Sammy** “Let’s put the two terminals side by side. On Linux we asked GCC to name the program hello. We start it with a dot and a forward slash followed by hello. The source is exactly the same.”
+
+**Sara** “Can I see the zero that main returned?”
+
+## 2:10–2:30 · Review
+
+**Sammy** “Yes. Before you type anything else, use the last command on your screen. Read the greeting and the status separately. If your compiler reported an error earlier, stop there. We’ll look at a message together and work out which line needs attention.”
+
+[Follow the written steps](../../../start/computer-to-c/13c-save-build-run.md) · [Recording index](index.md) · [Next episode](54-line-above.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film a discussion of the question “How do I get my message on the screen?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I get my message on the screen?
 
 **Episode 53** · Target 2:36 · Umicom office
@@ -100,3 +149,5 @@ Load [heading-bash.png](../../../assets/illustrations/office-video/heading-bash.
 **Islam.** One mark? Let's see if I can find it before the compiler does.
 
 [Work through the example](../../../start/computer-to-c/13c-save-build-run.md) · [Previous episode](52-where-to-begin.md) · [Next episode](54-line-above.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/14-network-without-the-internet.md
 
 PURPOSE:
-Stage a short beginner lesson in the Umicom office.
+Trace a JPEG file across one local Ethernet link.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,75 @@ LICENCE:
 MIT
 -->
 
+# Can two computers communicate without the internet?
+
+**Episode 14** · Target 2:18 · Umicom office
+
+**Cast** Sammy, Adam and Sara
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Trace a JPEG file across one local Ethernet link.
+
+## 0:00–0:37 · Trace the connection
+
+*Sammy displays a diagram of two computers.*
+
+**Adam.** Sammy, are these computers connected to the internet?
+
+**Sammy.** No. There’s an Ethernet cable between them. Both computers have their network settings in place, and the receiving program is ready. Could we send a file from one to the other?
+
+**Adam.** I thought we’d need the internet to do that.
+
+**Sammy.** Follow the line on the diagram with your finger. Start at computer A. Where do you end up?
+
+**Adam.** At computer B. There’s nothing else in between.
+
+## 0:37–1:24 · One local network link
+
+*Keep the two computers in view. Trace the link once from A to B.*
+
+![Two computers exchange a 50 KB JPEG file over one Ethernet link.](../../../assets/illustrations/computer-basics/local-link.png)
+
+[Open the full screen](../../../assets/illustrations/computer-basics/local-link.png) · @image1
+
+**Sammy.** Exactly. We’ve got a local connection. A collection of devices connected within a limited area is called a local area network, or LAN. Here we’re looking at the simplest case, two computers on one link.
+
+**Sara.** What’s the fifty KB beside the first computer?
+
+**Sammy.** It’s the size of the JPEG file we want to send. JPEG is a format for pictures. KB stands for kilobytes.
+
+**Adam.** Does the whole picture go across the cable in one go?
+
+**Sammy.** On a normal Ethernet network, a file of that size travels in smaller parts. Let’s look more closely at what the network interface sends.
+
+## 1:24–2:18 · What travels over the link?
+
+*Follow the first and last parts. Keep the note about omitted frames visible.*
+
+![The file travels in parts. The drawing omits the intervening frames.](../../../assets/illustrations/computer-basics/local-frames.png)
+
+[Open the full screen](../../../assets/illustrations/computer-basics/local-frames.png) · @image1
+
+**Sammy.** Ethernet carries data in units called frames. Each frame has information for delivery over the local link and room for some data. I’ve shown the beginning, the middle and the end here. We’ve left out the frames in between.
+
+**Sara.** So the receiving computer has to put the data back together before I’ve got the complete file?
+
+**Sammy.** Yes. The networking software and the program receiving the file handle that. Here’s a question for you. If we disconnect the internet connection elsewhere in the building, which part of our diagram have we removed?
+
+**Adam.** None of it. Both computers and the cable are still there.
+
+**Sammy.** That’s why this local transfer can still work.
+
+[A local network](../../../start/computer-to-c/02-ports-and-networks.md) · [Previous episode](13-usb-cables-that-look-the-same.md) · [Next episode](15-follow-the-browsers-request.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage a short beginner lesson in the Umicom office.
+
+
+-->
+<!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
 # Can two computers talk without the internet?
 
 **Episode 14** · Target 3:02 · Umicom office  
@@ -44,7 +113,7 @@ MIT
 
 ![Diagram showing Sara's browser request travelling through a local Ethernet switch to Adam's computer](../../../assets/illustrations/office-video/network-local-path.png)
 
-**Screen shot · Monitor:**
+**Screen shot · Monitor**
 
 Load [robot-drawing-practice-page.png](../../../assets/illustrations/office-video/robot-drawing-practice-page.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -60,7 +129,7 @@ Load [robot-drawing-practice-page.png](../../../assets/illustrations/office-vide
 
 *Hold the lab diagram beside the result. Give the viewer a moment to trace the route before adding the arrows.*
 
-**Screen shot · Projector:**
+**Screen shot · Projector**
 
 Load [network-local-path.png](../../../assets/illustrations/office-video/network-local-path.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -77,3 +146,5 @@ Load [network-local-path.png](../../../assets/illustrations/office-video/network
 **Continue reading** [Ports, USB and networks](../../../start/computer-to-c/02-ports-and-networks.md)
 
 [Previous episode](13-usb-cables-that-look-the-same.md) · [Opening series](index.md) · [Next episode](15-follow-the-browsers-request.md)
+
+-->

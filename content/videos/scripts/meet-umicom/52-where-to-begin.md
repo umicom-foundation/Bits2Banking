@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/52-where-to-begin.md
 
 PURPOSE:
-Film a discussion of the question “Where does a C program begin?”
+Introduce the C build process in episode 52 using the accompanying source and terminal views.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,55 @@ LICENCE:
 MIT
 -->
 
+# Where does a C program begin?
+
+**Episode 52** · Target 2:30 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · The question
+
+*Show the office monitor. Adam points to the problem while Sammy follows the question on screen.*
+
+**Adam** “Sammy, I’m trying to read this program from the top. Does the computer run that include line first?”
+
+**Sammy** “Look at the word include. It tells the preprocessor to bring in information from a header before we run the program. Do you see the name of the header?”
+
+## 0:25–1:15 · hello.c in a text editor
+
+*Use [the first screen](../../../assets/illustrations/c-workshop/first_build/hello.svg) as @image1. Underline the include line. Move to the first brace inside main.*
+
+**Adam** “It’s stdio.h. Is that where printf comes from?”
+
+**Sammy** “The header tells the compiler how we can call printf. The C library supplies the function. Now come down to the line that says int main, and look at the opening brace underneath it.”
+
+**Adam** “So the first thing we’ve asked our program to do is print the greeting?”
+
+**Sammy** “Yes. In this program, once the runtime calls main, that’s our first statement. Follow my finger from the opening quotation mark to the closing one. Which part do you expect to see on the screen?”
+
+## 1:15–2:10 · Follow the two statements in main
+
+*Switch @image1 to [the second screen](../../../assets/illustrations/c-workshop/first_build/main.svg). Trace the output call and return separately. Pause while the viewer predicts whether zero will appear.*
+
+**Adam** “The words and the comma. What about the backslash and the letter n?”
+
+**Sammy** “Together they stand for a newline. You’ll see the next prompt start on another line. Now there’s one more statement before the closing brace. It says return zero. Where do you think that zero goes?”
+
+**Adam** “I thought it was going to print underneath the message. There’s only one printf, though.”
+
+## 2:10–2:30 · Review
+
+**Sammy** “Good observation. The zero goes back to the environment that started our program. We can ask the terminal to show it. When we do that, notice which line came from our program and which came from the shell.”
+
+[Follow the written steps](../../../start/computer-to-c/13b-read-a-c-heading.md) · [Recording index](index.md) · [Next episode](53-run-the-heading.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film a discussion of the question “Where does a C program begin?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where does a C program begin?
 
 **Episode 52** · Target 2:36 · Umicom office
@@ -98,3 +147,5 @@ Load [heading-flow.png](../../../assets/illustrations/office-video/heading-flow.
 **Sammy.** In a minute. Let's save this one exactly as it is first. That way we'll have something to compare it with.
 
 [Work through the example](../../../start/computer-to-c/13b-read-a-c-heading.md) · [Previous episode](51-which-file.md) · [Next episode](53-run-the-heading.md) · [Opening series](index.md)
+
+-->

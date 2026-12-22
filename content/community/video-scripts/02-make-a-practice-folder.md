@@ -8,11 +8,11 @@
 
 ## Opening words
 
-Next, we will take this topic one step at a time: make a folder for your practice work. Follow one step at a time. Pause the video whenever you need a little more time.
+**Sammy (@image2)** “Where will PowerShell create a new folder? Let’s check before we type the command. Look at the path on the screen. We’ll move into a folder, check that path again and then move back.”
 
 ## Scene 1
 
-Draw three nested boxes labelled user folder, Umicom-Practice and notes-practice. Explain that a path describes this route.
+On @image1 draw three nested boxes labelled user folder, Umicom-Practice and notes-practice. Explain that a path describes this route.
 
 ## Scene 2
 
@@ -28,7 +28,7 @@ Move up once and return. Pause for the learner to create docs/drawings and expla
 
 **Say:** We will keep the exercises in a folder called Umicom-Practice inside your user folder. Your user folder holds files belonging to your Windows account. The example uses its location from Windows, so you do not have to copy someone else’s user name.
 
-**Say:** A path is an address for a file or folder. An absolute path starts from a drive, such as C:\Users\Alex. A relative path starts from your current folder. . means the current folder; .. means its parent.
+**Say:** A path tells PowerShell where to find a file or folder. On Windows, C:\Windows is an absolute path. A relative path starts in your current folder. One dot means this folder. Two dots mean its parent. Use Get-Location before and after each move to see the difference.
 
 ### 1. Create your practice folder
 
@@ -98,3 +98,9 @@ Pause. Read the result before continuing.
 ## Closing words
 
 Before moving on, try the exercise once more in your own practice folder. If the result is different, compare the command and current location with the lesson. You can come back to this step at any time.
+
+<!-- Use a device-independent folder example and show how to read the current PowerShell location. The earlier wording is retained for comparison.
+Next, we will take this topic one step at a time: make a folder for your practice work. Follow one step at a time. Pause the video whenever you need a little more time.
+Draw three nested boxes labelled user folder, Umicom-Practice and notes-practice. Explain that a path describes this route.
+**Say:** A path is an address for a file or folder. An absolute path starts from a drive, such as C:\Users\Alex. A relative path starts from your current folder. . means the current folder; .. means its parent.
+-->

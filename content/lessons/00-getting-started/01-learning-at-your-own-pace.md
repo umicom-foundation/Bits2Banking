@@ -7,6 +7,53 @@ hide:
 
 Introduction to Computers · Lesson 1 of 8
 
+A computer follows instructions. When you press a key, a program can use that input to display a letter. What happens between your finger touching the keyboard and the letter appearing on the screen?
+
+## 1. Find the parts you can see
+
+1. Find the keyboard. It’s an input device. You use it to enter information.
+2. Find the screen. It’s an output device. You can see the result there.
+3. Look at the mouse or touchpad. Moving the pointer and selecting an item are other ways of giving input.
+
+![A keyboard supplies input, the processor follows instructions and the screen shows A.](../../assets/illustrations/computer-basics/file-editor-1.png)
+
+*The editor runs on the computer. The screen displays the result.*
+
+The processor, also called the CPU, carries out instructions. Working memory, called RAM, holds instructions and data the computer is using. Storage keeps saved files for later. You can follow this lesson without opening the computer case.
+
+## 2. Open a text editor
+
+A program that helps you do a particular job is an application. A text editor is an application for entering and changing plain text. Choose the instructions for your computer.
+
+1. On Windows, open Start. Type `Notepad` and choose Notepad.
+2. On Ubuntu, open Show Apps and look for Text Editor.
+3. On macOS, open TextEdit. Choose File → New. If Format → Make Plain Text is available, choose it.
+
+Open a new blank document. Click in the writing area. Look for a blinking line called the insertion point. Hold Shift, press A once and release both keys.
+
+![An untitled document contains only the capital letter A.](../../assets/illustrations/computer-basics/file-editor-2.png)
+
+*The text editor shows one letter on the first line. Your editor may use another colour scheme.*
+
+## What to check
+
+Can you see a capital A? If you see a small a, check Caps Lock and try again. If the letter appears in the search box, open the editor first and click inside the document. Leave this document open.
+
+## Check your understanding
+
+Which part provided the input? The keyboard. Which application used it? The editor. Which device displayed the result? The screen. You haven’t had to give the document a filename yet.
+
+[Course contents](index.md) · [Next · Edit a line of text](02-input-instructions-and-results.md) · [Video script 5](../../videos/scripts/meet-umicom/05-start-a-handover-note.md)
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/01-learning-at-your-own-pace.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<span id="what-this-course-asks-of-you"></span><span id="how-to-use-a-page"></span><span id="a-small-learning-record"></span><span id="choose-a-comfortable-way-to-learn"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+# Introduction to Computers and Applications
+
+Introduction to Computers · Lesson 1 of 8
+
 A computer accepts input, follows instructions and produces output. When you press a key, the keyboard supplies input. A program tells the processor how to handle it, and the screen displays the result.
 
 | Part | What it does |
@@ -38,12 +85,20 @@ You should see two lines. The editor window holds your draft. You have yet to gi
 
 [Course contents](index.md) · [Next · Edit the note](02-input-instructions-and-results.md)
 
+
+-->
 <!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+
+
 <!-- markdownlint-disable-next-line MD033 -->
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+
 <span id="what-this-course-asks-of-you"></span><span id="how-to-use-a-page"></span><span id="a-small-learning-record"></span><span id="choose-a-comfortable-way-to-learn"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
 
 [Original reading and activities](../../courses/computing-from-the-beginning/lessons/01-learning-at-your-own-pace.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
 
+
+-->
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # Start with curiosity, not experience
 
@@ -94,9 +149,13 @@ You are ready to continue when you can find the course contents and name one que
 
 [Course contents](index.md) · [Words explained](../../courses/learning-computer-architecture/glossary.html) · [Connected learning routes](../../start/systems-learning.md)
 -->
+
+
 <!-- The linked title already ends with a question mark. The active navigation uses that punctuation.
 **Next:** [What does a computer do?](02-input-instructions-and-results.md).
 -->
+
+
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 
 

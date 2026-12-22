@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/19-how-a-byte-becomes-text.md
 
 PURPOSE:
-Stage and illustrate an office video that teaches one beginner concept.
+Interpret the same byte as an unsigned number and as an ASCII character.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,75 @@ LICENCE:
 MIT
 -->
 
+# How can one byte represent a letter?
+
+**Episode 19** · Target 2:12 · Umicom office
+
+**Cast** Sammy (@image2) · Islam (@image3)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Interpret the same byte as an unsigned number and as an ASCII character.
+
+## 0:00–0:29 · Read the byte
+
+*Islam (@image3) writes the letter A next to the eight bits. Sammy (@image2) points to the two ones.*
+
+**Islam.** Sammy, you’ve just explained that this is sixty-five. Now you’re telling me it’s the letter A. Did you change anything?
+
+**Sammy.** Have a look at the bits.
+
+**Islam.** They’re exactly the same.
+
+**Sammy.** Good. Now ask a different question. What are we trying to read from those bits?
+
+## 0:29–1:09 · Choose an interpretation
+
+*Show @image1. Cover the last line until Islam has identified the numeric value.*
+
+![The byte with unsigned value 65 represents uppercase A when interpreted using ASCII.](../../../assets/illustrations/digital-logic/logic-ascii-1.png)
+
+**Islam.** If it’s an unsigned number, sixty-four plus one gives me sixty-five.
+
+**Sammy.** Right. If we’re reading text, we need an agreement about which number represents which character. One of those agreements is called ASCII.
+
+**Islam.** So somebody had to decide which number would mean capital A?
+
+**Sammy.** Exactly. Let’s look at a few entries in the table.
+
+## 1:09–1:42 · Look up the code
+
+*Switch @image1 to the three adjacent codes. Move across a row before moving down.*
+
+![ASCII assigns 65 to A, 66 to B and 67 to C.](../../../assets/illustrations/digital-logic/logic-ascii-2.png)
+
+**Islam.** Sixty-five is A. Sixty-six is B. Sixty-seven is C.
+
+**Sammy.** Yes. I’ll cover the letters. If I give you sixty-six, which character will you write?
+
+**Islam.** Capital B. But only because we’ve agreed to read it as text.
+
+**Sammy.** That’s the important part.
+
+## 1:42–2:12 · A byte or two digits
+
+*Sammy writes A on one line and the digits 65 on another.*
+
+**Sammy.** Now compare a file containing just the capital letter A with one containing the two digits six and five. In ASCII, how many characters are in each?
+
+**Islam.** One in the first. Two in the second.
+
+**Sammy.** Exactly. Think about that when you read numbers from a text file.
+
+[Work through the example](../../../start/computer-to-c/06-bits-in-memory.md) · [Previous episode](18-what-is-in-a-byte.md) · [Next episode](20-when-does-and-say-yes.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage and illustrate an office video that teaches one beginner concept.
+
+
+-->
+<!-- This explanation now follows the same bit patterns as the circuit demonstrations. The previous edition remains in source for comparison.
 # How does a byte become a letter?
 
 **Episode 19** · Target 2:53 · Umicom office
@@ -35,7 +104,7 @@ MIT
 
 ## 0:34–1:19 · Read one pattern two ways
 
-**Screen shot · Monitor:**
+**Screen shot · Monitor**
 
 Load [utf8-byte-two-readings.png](../../../assets/illustrations/office-video/utf8-byte-two-readings.png) as @image1.
 
@@ -53,7 +122,7 @@ Load [utf8-byte-two-readings.png](../../../assets/illustrations/office-video/utf
 
 ## 1:19–2:17 · One letter can take more than one byte
 
-**Screen shot · Full-screen insert:**
+**Screen shot · Full-screen insert**
 
 Load [utf8-a-and-e-acute.png](../../../assets/illustrations/office-video/utf8-a-and-e-acute.png) as @image1.
 
@@ -86,3 +155,5 @@ Load [utf8-a-and-e-acute.png](../../../assets/illustrations/office-video/utf8-a-
 **Continue reading** [Store numbers, text and addresses](../../../start/computer-to-c/06-bits-in-memory.md) · [Inspect a text file byte by byte](../../../start/computer-to-c/inspect-a-text-file-byte-by-byte.md)
 
 [Previous episode](18-what-is-in-a-byte.md) · [Next episode](20-when-does-and-say-yes.md) · [Opening series](index.md)
+
+-->

@@ -1,0 +1,96 @@
+<!--
+Umicom Bits2Banking
+File: content/start/computer-to-c/compare-lines/04-half-a-heading.md
+
+PURPOSE:
+Distinguish an input buffer from a whole line.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+# Spot a line split across two reads
+
+Imagine judging two captions after reading just their first five characters. You could miss the very word you were looking for. A short input buffer can cause exactly that mistake.
+
+## 1. Make room for five characters
+
+A buffer is an area of memory where a function puts the characters it reads. We will deliberately use only six bytes. `fgets` reserves one for the zero that ends the string. Work out how far five characters take you through `id,title`.
+
+![Read one stores id,ti. The second stores tle and a line feed.](../../../assets/illustrations/office-video/line-half-a-heading-desk.png)
+
+## 2. Save `half-a-heading.c`
+
+Open the [practice folder](00-files.md). Only the standard library is needed.
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    FILE *file = fopen("approved-prints.csv", "rb");
+    if (!file) {
+        puts("Cannot open the list");
+        return 1;
+    }
+    char part[6];
+    int bad = 0;
+    for (int call = 1; call <= 2; ++call) {
+        if (!fgets(part, sizeof part, file)) {
+            puts(ferror(file) ? "Read error" : "No more input");
+            bad = 1;
+            break;
+        }
+        int ended = strchr(part, '\n') != NULL;
+        part[strcspn(part, "\r\n")] = '\0';
+        printf("Read %d  [%s]  LF %s\n", call, part, ended ? "yes" : "no");
+    }
+    if (fclose(file) != 0) {
+        puts("Close error");
+        bad = 1;
+    }
+    return bad;
+}
+```
+
+## 3. Compile and run
+
+Choose the commands for your system. If the compiler reports an error, stop before running an older copy.
+
+**PowerShell 7**
+
+```powershell
+gcc -std=c17 -Wall -Wextra half-a-heading.c -o half-a-heading.exe
+.\half-a-heading.exe
+```
+
+**Ubuntu Bash**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra half-a-heading.c -o half-a-heading
+./half-a-heading
+```
+
+## 4. Check the result
+
+Compare your terminal with this example.
+
+```text
+Read 1  [id,ti]  LF no
+Read 2  [tle]  LF yes
+```
+
+The first five characters fill the available space. The second read picks up where the first left off. `strchr` searches for the line feed before `strcspn` finds the first CR or LF for display. A missing LF alone cannot tell you if a line continues. The last line in a file may have no ending.
+
+![Only the second read reached the end of the heading.](../../../assets/illustrations/office-video/line-half-a-heading-result.png)
+
+## 5. Try one change
+
+Set the buffer size to 4. Predict the first two pieces. Why would comparing the second piece with the first photograph in another file give you a false difference?
+
+[Previous](03-read-the-heading.md) · [Next](05-count-whole-lines.md) · [Course contents](index.md) · [Office conversation 504](../../../videos/scripts/meet-umicom/504-half-a-heading.md)

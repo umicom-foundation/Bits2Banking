@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/82-room-for-text.md
 
 PURPOSE:
-Film the caption demonstration “How much room is left for the caption?”
+Demonstrate the worked example in 17a-length-and-capacity.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can four more letters fit in this array?
+
+**Episode 82** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Measure length and spare capacity
+
+*Adam and Sammy face the office display. Keep the text large enough to read.*
+
+**Adam** “Sammy, I’ve left sixteen places for the greeting. We’ve only used twelve letters and spaces. Can I fit four more characters in there?”
+
+**Sammy** “Let’s check before we try it. Tell me what you’re counting when you say twelve. Does that include the zero we found at the end?”
+
+## 0:25–1:15 · Account for every byte
+
+*Show [Account for every byte](../../../assets/illustrations/c-workshop/score-series/17a-trace.svg) on @image1. Count the terminator separately from the free places.*
+
+**Adam** “No. I counted up to the d. Ah, one of the four places is already taken. That leaves three.”
+
+**Sammy** “Exactly. Now let’s get the program to give us both numbers. We’ve used sizeof before. Here it tells us the size of the whole array. The next line uses a function called strlen. What do you think it will give us?”
+
+**Adam** “Twelve, if it stops at the zero. And then we take one more away to leave room for that zero.”
+
+## 1:15–2:20 · Change the text, keep the array
+
+*Show [Change the text, keep the array](../../../assets/illustrations/c-workshop/score-series/17a-result.svg) on @image1. Keep the array size visible when the new length appears.*
+
+**Sammy** “That’s it. Try adding an exclamation mark to the greeting in the editor. Save it and build again. Keep your eye on the capacity and the spare space.”
+
+**Adam** “Capacity is still sixteen. The text length has gone up to thirteen. I’ve only got two places left. Would that always mean I could add two letters?”
+
+**Sammy** “For the single-byte characters we’re using here, yes. Some characters take more than one byte. When you’re checking how much storage you have, keep the unit in mind. We’ve counted bytes.”
+
+[Follow the written steps](../../../start/computer-to-c/17a-length-and-capacity.md) · [Previous episode](81-last-character.md) · [Next episode](83-spaces-in-a-title.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film the caption demonstration “How much room is left for the caption?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How much room is left for the caption?
 
 **Episode 82** · Target 2:38 · Umicom office
@@ -92,3 +135,5 @@ Load [label-spare.png](../../../assets/illustrations/office-video/label-spare.pn
 **Sammy.** It can. Let me show you what happened to my closing bracket when I tried it.
 
 [Work through the example](../../../start/computer-to-c/17a-length-and-capacity.md) · [Previous episode](81-last-character.md) · [Next episode](83-spaces-in-a-title.md) · [Opening series](index.md)
+
+-->

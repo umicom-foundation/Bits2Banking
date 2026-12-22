@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-recheck-c",
+  "title": "Pass values and addresses to a function",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-cac4ae5aa9e5f88ae7508454",
+      "title": "Pass values and addresses to a function",
+      "topic": "visitor-recheck-c",
+      "path": "content/start/visitor-recheck-c/index.md",
+      "kind": "guide",
+      "sha256": "e2c5be36e3362034250a4bced7ff9b45ddea1acaa2c78a2665f0e68b411a6d5e"
+    },
+    {
+      "id": "resource-3a328a357619bf05f1ca4505",
+      "title": "Prepare swap_values.c",
+      "topic": "visitor-recheck-c",
+      "path": "content/start/visitor-recheck-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "5e6e6f7662a59e7c5473913780af1313577e16742b336e4bf3fc85423ea70ccf"
+    },
+    {
+      "id": "resource-c42e6c8287c7494d3e75064a",
+      "title": "Which variables belong to main?",
+      "topic": "visitor-recheck-c",
+      "path": "content/start/visitor-recheck-c/01-note-three.md",
+      "kind": "lesson",
+      "sha256": "26c0c80495f9f0c0beaf8ca997f59fdb7165e789a6a8d52ddd6c88438a46fe4c"
+    },
+    {
+      "id": "resource-effb243ee33965fcef2f1ff3",
+      "title": "Does a stand for x?",
+      "topic": "visitor-recheck-c",
+      "path": "content/start/visitor-recheck-c/02-note-now.md",
+      "kind": "lesson",
+      "sha256": "77543c2851f07bff62bfff0ef7325473dc0a36bea40fa80e0d2701f04f60c17c"
+    },
+    {
+      "id": "resource-83f52b8e44d2112dba4b85d2",
+      "title": "Why keep a temporary value?",
+      "topic": "visitor-recheck-c",
+      "path": "content/start/visitor-recheck-c/03-note-value.md",
+      "kind": "lesson",
+      "sha256": "d1d384f84452c0d705257e68f582cca3f5fa6210e0ec8e3e6b5a3888277c6537"
+    },
+    {
+      "id": "resource-49e54ec80e4a6c5ef0d418ee",
+      "title": "Where did the exchange go?",
+      "topic": "visitor-recheck-c",
+      "path": "content/start/visitor-recheck-c/04-note-position.md",
+      "kind": "lesson",
+      "sha256": "f03fdcdcd0e880e607d27a5e5b38913f27fb8778bf789751bdc5685426a1ecb0"
+    },
+    {
+      "id": "resource-38a84778918b677221f1d39c",
+      "title": "What does the ampersand pass?",
+      "topic": "visitor-recheck-c",
+      "path": "content/start/visitor-recheck-c/05-note-spelling.md",
+      "kind": "lesson",
+      "sha256": "a977efe35e8585f89536f4b352fb187630da7e77c96fdf8948b7f52d1a1872ea"
+    },
+    {
+      "id": "resource-65e2b6a2f0942ebb053943cf",
+      "title": "Why is tmp an integer here?",
+      "topic": "visitor-recheck-c",
+      "path": "content/start/visitor-recheck-c/06-note-lost.md",
+      "kind": "lesson",
+      "sha256": "11b8e9ddc757dd03256c31a744045463a1fa012c51d390c42a2878d6508ae01b"
+    },
+    {
+      "id": "resource-f0b86dddbb86e1dd513488ab",
+      "title": "Which box changes first?",
+      "topic": "visitor-recheck-c",
+      "path": "content/start/visitor-recheck-c/07-note-outcomes.md",
+      "kind": "lesson",
+      "sha256": "e632847184414f8edc5f887fe9d0ee884d18f43815060a3d5c2dba826d4e4422"
+    },
+    {
+      "id": "resource-8746f2644cc4637b5e5c008c",
+      "title": "Can we undo the exchange?",
+      "topic": "visitor-recheck-c",
+      "path": "content/start/visitor-recheck-c/08-note-draft.md",
+      "kind": "lesson",
+      "sha256": "3145db6fde2517ee0ad9ad47f1103e60f8e1ed6b52abdeb9bfda12b6cc1e072f"
+    },
+    {
+      "id": "resource-e045bab3e15dc5e518d5afbc",
+      "title": "Episode 741 · Which variables belong to main?",
+      "topic": "visitor-recheck-c",
+      "path": "content/videos/scripts/meet-umicom/741-note-three.md",
+      "kind": "guide",
+      "sha256": "2f02005d227f4de826f7e670dbe94a34e09fb0adf46c77b54681be143f2a8cc0"
+    },
+    {
+      "id": "resource-c5634dbf4e9aa09566b64363",
+      "title": "Episode 742 · Does a stand for x?",
+      "topic": "visitor-recheck-c",
+      "path": "content/videos/scripts/meet-umicom/742-note-now.md",
+      "kind": "guide",
+      "sha256": "52a17c1bcbc62076d8eaee81af5211c9f4b96d41967151e93f682c37fa6cc0b6"
+    },
+    {
+      "id": "resource-e784eea044ad2c636a12c60a",
+      "title": "Episode 743 · Why keep a temporary value?",
+      "topic": "visitor-recheck-c",
+      "path": "content/videos/scripts/meet-umicom/743-note-value.md",
+      "kind": "guide",
+      "sha256": "0f50521336b913cc10f59924cf525fa9e8c545f6d8007310a1b9db7ec06d243a"
+    },
+    {
+      "id": "resource-791cb47b22167c667983ee76",
+      "title": "Episode 744 · Where did the exchange go?",
+      "topic": "visitor-recheck-c",
+      "path": "content/videos/scripts/meet-umicom/744-note-position.md",
+      "kind": "guide",
+      "sha256": "5f854d460589749c39287c3d5b209a95fc0117892f048ce341630d5a22180154"
+    },
+    {
+      "id": "resource-25cf291d1d7dbc973a58fbc6",
+      "title": "Episode 745 · What does the ampersand pass?",
+      "topic": "visitor-recheck-c",
+      "path": "content/videos/scripts/meet-umicom/745-note-spelling.md",
+      "kind": "guide",
+      "sha256": "be9b7ee79475dd752eb3b5720c466f3b41a9be24331bc8e731b7b41473f5a984"
+    },
+    {
+      "id": "resource-7a35aa55585863ea0662465d",
+      "title": "Episode 746 · Why is tmp an integer here?",
+      "topic": "visitor-recheck-c",
+      "path": "content/videos/scripts/meet-umicom/746-note-lost.md",
+      "kind": "guide",
+      "sha256": "979e32c28b6ffd973787d955c385f82cd2ccddc59dd7612759c42325081927bd"
+    },
+    {
+      "id": "resource-fb1c9a94cfd469633821ca72",
+      "title": "Episode 747 · Which box changes first?",
+      "topic": "visitor-recheck-c",
+      "path": "content/videos/scripts/meet-umicom/747-note-outcomes.md",
+      "kind": "guide",
+      "sha256": "8b07a74883bc7f44bd3270776b2ea082a16608f04b0761be18a5c08121363bd2"
+    },
+    {
+      "id": "resource-9ae2d87ba7519ad40c1473d1",
+      "title": "Episode 748 · Can we undo the exchange?",
+      "topic": "visitor-recheck-c",
+      "path": "content/videos/scripts/meet-umicom/748-note-draft.md",
+      "kind": "guide",
+      "sha256": "52a666ec51f0a6e7c4e6465521be08e50ca0919546fecc277a7f390c79e44275"
+    },
+    {
+      "id": "resource-04a72745b05bcdea4544dd6d",
+      "title": "swap_values.c",
+      "topic": "visitor-recheck-c",
+      "path": "content/labs/native/c-workshop/swap_values.c",
+      "kind": "example",
+      "sha256": "2d5f4a96a8ee6dec5b0f6eee8352a777bc1f5c93e5b4a7723be12f960020b862"
+    },
+    {
+      "id": "resource-b8b89394a33d12798dd9f460",
+      "title": "Pass values and addresses to a function · expected display",
+      "topic": "visitor-recheck-c",
+      "path": "content/assets/illustrations/c-workshop/swap_values/output.svg",
+      "kind": "image",
+      "sha256": "1cf8cf651cb4c9199a160dd69c10ee39043c227fcc191e4941d3e9389a2f5340"
+    },
+    {
+      "id": "resource-0d5d51b32f3cba8d4fb3b968",
+      "title": "Which variables belong to main? · source",
+      "topic": "visitor-recheck-c",
+      "path": "content/assets/illustrations/c-workshop/swap_values/step-1.svg",
+      "kind": "image",
+      "sha256": "353ea9b37f9d8ed33a37e26fffd6d79c571256c63e067221881a547542f4c34f"
+    },
+    {
+      "id": "resource-3fee1cf930d1e4d71d1d4370",
+      "title": "Does a stand for x? · source",
+      "topic": "visitor-recheck-c",
+      "path": "content/assets/illustrations/c-workshop/swap_values/step-2.svg",
+      "kind": "image",
+      "sha256": "cd07a5e1edfbb03acb989f07ce729a7a2bdc4e9f14972f1ac292b4c9463e78dc"
+    },
+    {
+      "id": "resource-6f0fea63ee8fbb13840c3660",
+      "title": "Why keep a temporary value? · source",
+      "topic": "visitor-recheck-c",
+      "path": "content/assets/illustrations/c-workshop/swap_values/step-3.svg",
+      "kind": "image",
+      "sha256": "5224fb6de644f8b5f89f570acea9336f5e9fa3d01421d382b700c525bf37e5c9"
+    },
+    {
+      "id": "resource-efc38c0bebb4a10e72827d3d",
+      "title": "Where did the exchange go? · source",
+      "topic": "visitor-recheck-c",
+      "path": "content/assets/illustrations/c-workshop/swap_values/step-4.svg",
+      "kind": "image",
+      "sha256": "7513b8632f9fe01eec5b22140527605e65e1d02b05b3254ea7abe03a85c990a1"
+    },
+    {
+      "id": "resource-760ccd65b140a904fcc4ecb2",
+      "title": "What does the ampersand pass? · source",
+      "topic": "visitor-recheck-c",
+      "path": "content/assets/illustrations/c-workshop/swap_values/step-5.svg",
+      "kind": "image",
+      "sha256": "6d7ed182c3b2656d6d55a829e90201e0f7d11364ff6a2d464c81173c77eef1ba"
+    },
+    {
+      "id": "resource-a58040e3c5b9dd2e78643112",
+      "title": "Why is tmp an integer here? · source",
+      "topic": "visitor-recheck-c",
+      "path": "content/assets/illustrations/c-workshop/swap_values/step-6.svg",
+      "kind": "image",
+      "sha256": "3125816d50a51f3808da2330d85ea7b55bd018b7f520c91a65deae9457a284ee"
+    },
+    {
+      "id": "resource-c8df421cdc2582901966cf0c",
+      "title": "Which box changes first? · source",
+      "topic": "visitor-recheck-c",
+      "path": "content/assets/illustrations/c-workshop/swap_values/step-7.svg",
+      "kind": "image",
+      "sha256": "147ab2a2cbe4d150032b2b55b3ffc76e36e793bcb71193a95876c245ec78bb2a"
+    },
+    {
+      "id": "resource-48556c7352b615f5049a0390",
+      "title": "Can we undo the exchange? · source",
+      "topic": "visitor-recheck-c",
+      "path": "content/assets/illustrations/c-workshop/swap_values/step-8.svg",
+      "kind": "image",
+      "sha256": "82239e6d6748e288626c2819974fb80f92d8eec37f2268f055c24937d7e1ee81"
+    }
+  ]
+}

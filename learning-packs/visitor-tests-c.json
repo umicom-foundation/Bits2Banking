@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-tests-c",
+  "title": "Test a mean with known answers",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 4,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-f05b6dcee1c764cee3f45010",
+      "title": "Test a mean with known answers",
+      "topic": "visitor-tests-c",
+      "path": "content/start/visitor-tests-c/index.md",
+      "kind": "guide",
+      "sha256": "ae2a9ca0a5e1b99587088d4d900ca7e0b6869011756b1636051b0efbc8a4e7c1"
+    },
+    {
+      "id": "resource-0c6bf847335e14efad33e17b",
+      "title": "Prepare check_mean.c",
+      "topic": "visitor-tests-c",
+      "path": "content/start/visitor-tests-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "211c70290fd2119d369542b7e2a8131efffeb3fad81e6835efff1e1482ab2c93"
+    },
+    {
+      "id": "resource-504be4ad517f0b521b661aea",
+      "title": "How can one function return a status and a value?",
+      "topic": "visitor-tests-c",
+      "path": "content/start/visitor-tests-c/01-check-ready.md",
+      "kind": "lesson",
+      "sha256": "b6d9f37648c29d4938e7d1004c5e8dbb0458af18c2b8c8d0f16995428a0cbf80"
+    },
+    {
+      "id": "resource-7d08c044f3c78d09f3fe48e1",
+      "title": "What does an empty input mean?",
+      "topic": "visitor-tests-c",
+      "path": "content/start/visitor-tests-c/02-check-failure.md",
+      "kind": "lesson",
+      "sha256": "20043a0ff94bb0b2d0cb7366f6c56015aa020881feed5a20107e3d6cbdf7302a"
+    },
+    {
+      "id": "resource-b470a83e75e7c5052606c79b",
+      "title": "Where does the expected result come from?",
+      "topic": "visitor-tests-c",
+      "path": "content/start/visitor-tests-c/03-check-draft.md",
+      "kind": "lesson",
+      "sha256": "d4f987136d45d6b7d95ab27657f7be6ee2eb07ad3d18a69588068c1a8d93299d"
+    },
+    {
+      "id": "resource-782d600bf5ed3d07b8358019",
+      "title": "Why compare the size of the difference?",
+      "topic": "visitor-tests-c",
+      "path": "content/start/visitor-tests-c/04-check-untouched.md",
+      "kind": "lesson",
+      "sha256": "fa17eed05161302b7559b067280d8fc7209a737cfd769d12e1f965fb648b58c9"
+    },
+    {
+      "id": "resource-025749f5da8739a08a87a4e7",
+      "title": "What does a single input tell us?",
+      "topic": "visitor-tests-c",
+      "path": "content/start/visitor-tests-c/05-check-limits.md",
+      "kind": "lesson",
+      "sha256": "e39d57ebcc098ae6e968edf445950066ad55026e0861b3920c683a4d07cfb72d"
+    },
+    {
+      "id": "resource-f2d322c4132e97c4ef151b72",
+      "title": "Why check x after a rejected request?",
+      "topic": "visitor-tests-c",
+      "path": "content/start/visitor-tests-c/06-check-spelling-first.md",
+      "kind": "lesson",
+      "sha256": "eb9bf3feb3d6ac4e104ecc52f1b19441d15f5abb5bd0415decbfcd9cf9d3ef6a"
+    },
+    {
+      "id": "resource-7248f39ad514c515b705c71d",
+      "title": "Can I see every failure in one run?",
+      "topic": "visitor-tests-c",
+      "path": "content/start/visitor-tests-c/07-check-key.md",
+      "kind": "lesson",
+      "sha256": "033761aeec467e11fd3cb60d578d8beefa8e40fcfd57d87d358e7d6cf705ca4d"
+    },
+    {
+      "id": "resource-f8c296782b94bc22ee669240",
+      "title": "Why return zero when the checks print ones?",
+      "topic": "visitor-tests-c",
+      "path": "content/start/visitor-tests-c/08-check-suite.md",
+      "kind": "lesson",
+      "sha256": "2d3cc3e28c9376030c7f944c62c8cdcc1f9434067d1779f47a2702b5a630bbfb"
+    },
+    {
+      "id": "resource-7b00fbb2c3fb743e593323a2",
+      "title": "Episode 773 · How can one function return a status and a value?",
+      "topic": "visitor-tests-c",
+      "path": "content/videos/scripts/meet-umicom/773-check-ready.md",
+      "kind": "guide",
+      "sha256": "f0faf22c4161dc80dd2cbc836dea1ede4b0be50e26563e5629a150b1bb47b638"
+    },
+    {
+      "id": "resource-8adc95225897d6cf54c20367",
+      "title": "Episode 774 · What does an empty input mean?",
+      "topic": "visitor-tests-c",
+      "path": "content/videos/scripts/meet-umicom/774-check-failure.md",
+      "kind": "guide",
+      "sha256": "b5c3b8d21a8fc0a4209e197e9b23c72f4c7be9cfcc74c691c790b42ce2a72668"
+    },
+    {
+      "id": "resource-f21a65d7f28ba4d95991b8d4",
+      "title": "Episode 775 · Where does the expected result come from?",
+      "topic": "visitor-tests-c",
+      "path": "content/videos/scripts/meet-umicom/775-check-draft.md",
+      "kind": "guide",
+      "sha256": "bba52f96337dd7a7627909669f7f882120ced9246d6f94386cebff98f093699d"
+    },
+    {
+      "id": "resource-d9eadfdc99240faf3821a226",
+      "title": "Episode 776 · Why compare the size of the difference?",
+      "topic": "visitor-tests-c",
+      "path": "content/videos/scripts/meet-umicom/776-check-untouched.md",
+      "kind": "guide",
+      "sha256": "5512484a50a5cb447af577358ca0b93fbbf6f22752e7eee9489a122a9b6aa489"
+    },
+    {
+      "id": "resource-13c213f6afce0353a808d4ea",
+      "title": "Episode 777 · What does a single input tell us?",
+      "topic": "visitor-tests-c",
+      "path": "content/videos/scripts/meet-umicom/777-check-limits.md",
+      "kind": "guide",
+      "sha256": "b6e29339f7fa90b2b41b0f60326a0a03656b4860626c81b6b853f6c8c5da043a"
+    },
+    {
+      "id": "resource-54f7ad8701ca4622e49e13fd",
+      "title": "Episode 778 · Why check x after a rejected request?",
+      "topic": "visitor-tests-c",
+      "path": "content/videos/scripts/meet-umicom/778-check-spelling-first.md",
+      "kind": "guide",
+      "sha256": "fd0a63b8635ca5bb8b8a68f585343b526dfb9c8bf551c8409be03d01ae5d0eeb"
+    },
+    {
+      "id": "resource-cb8acd734438e58dbe592975",
+      "title": "Episode 779 · Can I see every failure in one run?",
+      "topic": "visitor-tests-c",
+      "path": "content/videos/scripts/meet-umicom/779-check-key.md",
+      "kind": "guide",
+      "sha256": "c981444b1df3699d88ebd9cd59e7278c7cb4c21268129ef2c040b8f40dee84db"
+    },
+    {
+      "id": "resource-85c4543d5e803a2b5e7a8bf4",
+      "title": "Episode 780 · Why return zero when the checks print ones?",
+      "topic": "visitor-tests-c",
+      "path": "content/videos/scripts/meet-umicom/780-check-suite.md",
+      "kind": "guide",
+      "sha256": "54f8f4c21cf2b66fae4a8b48e9da2f6130aa7f46bbf2898ee3e617a9c59163ff"
+    },
+    {
+      "id": "resource-c6048a2f88ea85b8a8d0eef6",
+      "title": "check_mean.c",
+      "topic": "visitor-tests-c",
+      "path": "content/labs/native/c-workshop/check_mean.c",
+      "kind": "example",
+      "sha256": "3a360a5ddb2f9fd1edb5fa0fb87dbfd0db165dc4c9af3f38a73259e5d59726bb"
+    },
+    {
+      "id": "resource-886e072757ff577eb57dc729",
+      "title": "Test a mean with known answers · expected display",
+      "topic": "visitor-tests-c",
+      "path": "content/assets/illustrations/c-workshop/check_mean/output.svg",
+      "kind": "image",
+      "sha256": "defe0b5c02cf3fcabc23a540d9954c97169178cbf958b6e39e583a169b9e3277"
+    },
+    {
+      "id": "resource-c0e0196ba148d3463f1b2651",
+      "title": "How can one function return a status and a value? · source",
+      "topic": "visitor-tests-c",
+      "path": "content/assets/illustrations/c-workshop/check_mean/step-1.svg",
+      "kind": "image",
+      "sha256": "569514aab088a5da254048cb8cbbf741bd44e94b04c94f1faf8d321f4a9a3626"
+    },
+    {
+      "id": "resource-b6dd0da533a0886269596e65",
+      "title": "What does an empty input mean? · source",
+      "topic": "visitor-tests-c",
+      "path": "content/assets/illustrations/c-workshop/check_mean/step-2.svg",
+      "kind": "image",
+      "sha256": "1a9256af87f8f4db15a4c74d29272b54a4f4513ac65851e7784baeaf9b7e5317"
+    },
+    {
+      "id": "resource-c731f4f47b2a2972b4fe8901",
+      "title": "Where does the expected result come from? · source",
+      "topic": "visitor-tests-c",
+      "path": "content/assets/illustrations/c-workshop/check_mean/step-3.svg",
+      "kind": "image",
+      "sha256": "852c030919a2dbdc7f7366cd90cd2ef73381eab9db00aac68da936285a867398"
+    },
+    {
+      "id": "resource-e6c0550659bfff73dd597949",
+      "title": "Why compare the size of the difference? · source",
+      "topic": "visitor-tests-c",
+      "path": "content/assets/illustrations/c-workshop/check_mean/step-4.svg",
+      "kind": "image",
+      "sha256": "8c55d1ff47dd4fce043cdab12f21aff022aab2e22be8a679105b472d2983954f"
+    },
+    {
+      "id": "resource-79f9c66dac0d67dc958d9ce3",
+      "title": "What does a single input tell us? · source",
+      "topic": "visitor-tests-c",
+      "path": "content/assets/illustrations/c-workshop/check_mean/step-5.svg",
+      "kind": "image",
+      "sha256": "087a89b104cc249969afdecbe2b616d90830d95f76193ce05ff927e21d3be949"
+    },
+    {
+      "id": "resource-eb495f7106ed05f9e8d0e540",
+      "title": "Why check x after a rejected request? · source",
+      "topic": "visitor-tests-c",
+      "path": "content/assets/illustrations/c-workshop/check_mean/step-6.svg",
+      "kind": "image",
+      "sha256": "daf95eef6d01e22bcae1531bfad523e599559969e531b001baacef5ef406040a"
+    },
+    {
+      "id": "resource-0486dc06f040ad7317f65957",
+      "title": "Can I see every failure in one run? · source",
+      "topic": "visitor-tests-c",
+      "path": "content/assets/illustrations/c-workshop/check_mean/step-7.svg",
+      "kind": "image",
+      "sha256": "695598a41778b9d6169c545d9c425585d1a223860a5690682f250721b0b306dd"
+    },
+    {
+      "id": "resource-27882b8645932cd95da9940d",
+      "title": "Why return zero when the checks print ones? · source",
+      "topic": "visitor-tests-c",
+      "path": "content/assets/illustrations/c-workshop/check_mean/step-8.svg",
+      "kind": "image",
+      "sha256": "a0f0b1a4dacac2c572d021866712c0d2bffb23fa53d7d3a247d13611ff26ea83"
+    }
+  ]
+}

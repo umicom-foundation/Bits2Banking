@@ -46,12 +46,12 @@ Plain-text rendering treats the result as text. It does not ask Wt to interpret 
 
 | Input | Expected result |
 | --- | --- |
-| Alice_7 | Accepted as alice_7 |
+| Field_7 | Accepted as field_7 |
 | Ab | Rejected: too short |
 | 48 ASCII letters | Accepted |
 | 49 ASCII letters | Rejected |
-| 7Alice | Rejected: first character |
-| ../Alice | Rejected: punctuation |
+| 7Field | Rejected: first character |
+| ../Field | Rejected: punctuation |
 | A name with a space | Rejected |
 
 Try these cases through the running page. Add an accented character and record the rejection under this contract. Do not paste passwords or personal account details into the exercise.
@@ -72,3 +72,9 @@ What protects against reading beyond this input? The exact readable byte span an
 ## Continue learning
 
 [Course contents](../../../courses/learning-wt/index.html) · [Previous: Connect web controls to the shared C service](04-events-and-shared-c-services.md) · [Next: Test a local web workflow and record outcomes](06-test-a-local-web-workflow.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+| Alice_7 | Accepted as alice_7 |
+| 7Alice | Rejected: first character |
+| ../Alice | Rejected: punctuation |
+-->

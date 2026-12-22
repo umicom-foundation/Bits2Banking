@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/21-when-does-or-say-yes.md
 
 PURPOSE:
-Stage and illustrate an office video that teaches one beginner concept.
+Compare the outputs of OR and AND for the same four input pairs.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,79 @@ LICENCE:
 MIT
 -->
 
+# Does OR include both inputs?
+
+**Episode 21** · Target 2:12 · Umicom office
+
+**Cast** Sammy (@image2) · Sara (@image5)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Compare the outputs of OR and AND for the same four input pairs.
+
+## 0:00–0:35 · The last row
+
+*Sara (@image5) points to the row where both inputs are one. Sammy (@image2) brings up the empty output column.*
+
+**Sara.** Sammy, if you say A or B, I’d normally choose one. What happens when both of them are one?
+
+**Sammy.** That’s exactly the row we need to look at. The OR gate we’re using asks whether at least one of the inputs is one.
+
+**Sara.** At least one. So that could include both.
+
+**Sammy.** Let’s check every row.
+
+## 0:35–1:13 · Read OR
+
+*Show @image1. Cover the outputs and reveal them from top to bottom.*
+
+![OR produces zero, one, one, one for the four input pairs.](../../../assets/illustrations/digital-logic/logic-or-1.png)
+
+**Sammy.** Start with zero zero.
+
+**Sara.** Neither input is one. That gives me zero.
+
+**Sammy.** Next?
+
+**Sara.** Zero one. The second input is enough. Then one zero. The first input is enough.
+
+**Sammy.** And now the row you asked about.
+
+**Sara.** One one. I’ve still got at least one. So the output is one as well.
+
+## 1:13–1:48 · Compare the middle rows
+
+*Switch @image1 to the AND and OR columns. Sara points to the two middle rows.*
+
+![With one high input, AND gives zero and OR gives one.](../../../assets/illustrations/digital-logic/logic-or-2.png)
+
+**Sammy.** Where do AND and OR disagree?
+
+**Sara.** Right here. When only one input is one.
+
+**Sammy.** Exactly. If you wanted to check which gate was connected, would you try two ones first?
+
+**Sara.** No. They’d both give me one. I’d learn more by trying one and zero.
+
+## 1:48–2:12 · Check the question
+
+*Sammy circles the word both above the table.*
+
+**Sammy.** What if we wanted a one only when the two inputs were different?
+
+**Sara.** Then I’d have to change the last row.
+
+**Sammy.** Yes. That’s another gate. We’ll use it for the low bit of a sum.
+
+[Work through the example](../../../start/computer-to-c/logic-gates-and-a-backup.md#or) · [Previous episode](20-when-does-and-say-yes.md) · [Next episode](22-what-does-not-flip.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage and illustrate an office video that teaches one beginner concept.
+
+
+-->
+<!-- This explanation now follows the same bit patterns as the circuit demonstrations. The previous edition remains in source for comparison.
 # When should a backup report an error?
 
 **Episode 21** · Target 2:37 · Umicom office
@@ -35,7 +108,7 @@ MIT
 
 ## 0:31–1:14 · Turn either error into an alert
 
-**Screen shot · Monitor:**
+**Screen shot · Monitor**
 
 Load [backup-or-error-alert.png](../../../assets/illustrations/office-video/backup-or-error-alert.png) as @image1.
 
@@ -53,7 +126,7 @@ Load [backup-or-error-alert.png](../../../assets/illustrations/office-video/back
 
 ## 1:14–2:03 · Count alerts separately from error reasons
 
-**Screen shot · Full-screen insert:**
+**Screen shot · Full-screen insert**
 
 Load [backup-or-error-table.png](../../../assets/illustrations/office-video/backup-or-error-table.png) as @image1.
 
@@ -85,6 +158,8 @@ Load [backup-or-error-table.png](../../../assets/illustrations/office-video/back
 
 [Previous episode](20-when-does-and-say-yes.md) · [Next episode](22-what-does-not-flip.md) · [Opening series](index.md)
 
+
+-->
 <!-- Earlier application example retained for source comparison. This beginner lesson uses the computing example above.
 # What sends a statement line to the exception queue?
 
@@ -154,6 +229,8 @@ Load [tms-or-exception-table.png](../../../assets/illustrations/office-video/tms
 
 [Previous episode](20-when-does-and-say-yes.md) · [Next episode](22-what-does-not-flip.md) · [Opening series](index.md)
 -->
+
+
 
 <!-- Earlier teaching scene kept for source comparison. The active scene above uses a worked treasury example for the same gate.
 # When does OR say yes?

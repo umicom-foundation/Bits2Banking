@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/56-change-the-width.md
 
 PURPOSE:
-Film a discussion of the question “Can I change the width in just one place?”
+Introduce the C build process in episode 56 using the accompanying source and terminal views.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,55 @@ LICENCE:
 MIT
 -->
 
+# How does printf get a number from a variable?
+
+**Episode 56** · Target 2:30 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · The question
+
+*Show the office monitor. Sara points to the problem while Sammy follows the question on screen.*
+
+**Sara** “Where did the number 72 come from? I can see it on the screen, but it’s nowhere inside the quotation marks.”
+
+**Sammy** “Let’s go up one line. You’ll see the word int, followed by score. In C, int is a type we use for whole numbers. What value have we given score?”
+
+## 0:25–1:15 · variable.c in a text editor
+
+*Use [the first screen](../../../assets/illustrations/c-workshop/first_build/integer.svg) as @image1. Select the declaration. Move from %d across the comma to the argument.*
+
+**Sara** “Seventy-two. So score is the name of the variable. What does the little percent sign do?”
+
+**Sammy** “Read it together with the letter d. Those two characters tell printf where to display a decimal integer. Now follow the line past the closing quotation mark. What comes after the comma?”
+
+**Sara** “The word score again. That’s the value I want to print.”
+
+**Sammy** “Exactly. If I’d put the word score inside the quotation marks, you’d see the word itself. Here the program reads the number stored in the variable. Let’s change that number and keep the printing instruction exactly as it is.”
+
+## 1:15–2:10 · Print 72 in PowerShell
+
+*Switch @image1 to [the second screen](../../../assets/illustrations/c-workshop/variable/output.svg). Show the first run, change 72 to 73 in the source and build again. Keep both results visible.*
+
+**Sara** “I’ll change 72 to 73. I need to save the file, build it again and run the new program.”
+
+**Sammy** “Before you do that, point to the line that will produce the output. Check that the percent d and its argument are both still there.”
+
+**Sara** “It prints 73. So I can change the number in the declaration and leave printf alone.”
+
+## 2:10–2:30 · Review
+
+**Sammy** “Yes. That’s the advantage of giving a value a name. When we look at the code again, the declaration tells us what kind of value we’re working with, and the next line tells us how we’re using it.”
+
+[Follow the written steps](../../../start/computer-to-c/13f-name-the-margin.md) · [Recording index](index.md) · [Next episode](57-before-the-compiler.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film a discussion of the question “Can I change the width in just one place?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I change the width in just one place?
 
 **Episode 56** · Target 2:39 · Umicom office
@@ -96,3 +145,5 @@ Load [heading-margins.png](../../../assets/illustrations/office-video/heading-ma
 [Work through the example](../../../start/computer-to-c/13f-name-the-margin.md) · [Previous episode](55-old-heading.md) · [Follow C into machine code](../../../start/computer-to-c/14-c-to-machine-code.md) · [Opening series](index.md)
 
 [Next episode · Where did the extra lines come from?](57-before-the-compiler.md)
+
+-->

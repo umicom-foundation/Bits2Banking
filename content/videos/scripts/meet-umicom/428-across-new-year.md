@@ -1,0 +1,90 @@
+<!--
+Umicom Bits2Banking
+File: content/videos/scripts/meet-umicom/428-across-new-year.md
+
+PURPOSE:
+Stage the office conversation “How far is New Year’s Day from the night before?”
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+# How far is New Year’s Day from the night before?
+
+**Episode 428** · Target 2:08 · Umicom office
+
+**Cast** Sammy (@image2) · Adam (@image4)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Count completed years once so the day numbers continue across January.
+
+## 0:00–0:32 · Two diaries
+
+*Adam (@image4) walks in carrying the old diary and a new one still wrapped in paper. Sammy (@image2) clears the last corner of the desk.*
+
+**Adam.** I’ve found a problem. This says today’s day one, and yesterday was day three hundred and sixty six.
+
+**Sammy.** Quite a long walk backwards for somebody who’s just gone to bed and got up again.
+
+**Adam.** Can we keep numbering the days without starting again?
+
+**Sammy.** We can. We’ll have to agree on a day to start counting from.
+
+## 0:32–1:15 · One place to start
+
+**Screen shot · Office display**
+
+Load [date-across-new-year-desk.png](../../../assets/illustrations/office-video/date-across-new-year-desk.png) as @image1.
+
+![The number within a year starts over. The calendar count continues.](../../../assets/illustrations/office-video/date-across-new-year-desk.png)
+
+*Show @image1 on the office monitor. Move from 31 December to the next morning.*
+
+*Sammy (@image2) lays the two diaries end to end.*
+
+**Sammy.** Let’s start with one for the first of January in year one. By the time I open this new diary, how many complete years am I putting behind me?
+
+**Adam.** The new diary says twenty twenty five. So I’ve finished twenty twenty four years.
+
+**Sammy.** Good. Give me three hundred and sixty five days for each of those. What have I missed?
+
+**Adam.** Every extra day in February. Including the one in the diary you’ve just closed.
+
+## 1:15–1:50 · One step across
+
+**Screen shot · Full-screen insert**
+
+Load [date-across-new-year-result.png](../../../assets/illustrations/office-video/date-across-new-year-result.png) as @image1.
+
+![The continuing count increases by one.](../../../assets/illustrations/office-video/date-across-new-year-result.png)
+
+*Cut to @image1 full screen. Cover the matching digits on the right.*
+
+*Sammy (@image2) shows the two totals. Adam (@image4) covers the matching figures at the front.*
+
+**Adam.** Those numbers are enormous.
+
+**Sammy.** Cover up the bit that’s the same. What’s happened at the end?
+
+**Adam.** Fifty one has become fifty two. One step. That’s better.
+
+**Sammy.** Do I need to count the extra day in the new year before I’ve even reached February?
+
+**Adam.** No. Just add the part of the new year we’ve actually used.
+
+## 1:50–2:08 · Put away the diaries
+
+*Adam (@image4) leaves one diary on the desk.*
+
+**Adam.** Can I take the old one back now?
+
+**Sammy.** Yes. Leave me a copy of those two dates. They’ll make a very good check.
+
+**Adam.** I’ll mark the pages.
+
+[Work through the example](../../../start/computer-to-c/photo-dates/28-across-new-year.md) · [Previous episode](427-days-since-january.md) · [Next episode](429-check-the-gap.md) · [Opening series](index.md)

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/74-picture-desk.md
 
 PURPOSE:
-Stage the office demonstration for “Can we check a whole set of pictures in one go?”
+Demonstrate the worked example in 15e-print-the-layout.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# When should we divide by three?
+
+**Episode 74** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Calculate the mean of three accepted scores
+
+*Sara and Sammy face the office display. Keep the text large enough to read.*
+
+**Sara** “Sammy, I got the same total as you. A hundred and seventy-eight. But my average is fifty-nine and yours has another two digits after the decimal point.”
+
+**Sammy** “Let’s check the inputs first. We’ll enter seventy-two, seventy-three and thirty-three. Would you keep an eye on the count while I follow the total?”
+
+## 0:25–1:15 · Track the accepted values
+
+*Show [Track the accepted values](../../../assets/illustrations/c-workshop/score-series/15e-trace.svg) on @image1. Stop at the rejected entry and compare both counters.*
+
+**Sara** “One score gives us seventy-two. Two gives us a hundred and forty-five. Three gives us a hundred and seventy-eight. We’re still together.”
+
+**Sammy** “Good. Now look at the division. On your line both numbers are integers. When we divide a hundred and seventy-eight by three, we get fifty-nine with one left over. Integer division gives us the fifty-nine.”
+
+**Sara** “You’ve put a decimal point and a zero after the three. Is that what keeps the fraction?”
+
+## 1:15–2:20 · Calculate the mean
+
+*Show [Calculate the mean](../../../assets/illustrations/c-workshop/score-series/15e-result.svg) on @image1. Reveal the total first. Ask which divisor to use before showing the mean.*
+
+**Sammy** “Yes. We get a floating-point result. Then this part of printf asks for two places after the decimal point. Now I’d like you to try something. Put a hundred and one on the second line.”
+
+**Sara** “It’s asked me to try again. I’ll put seventy-three and then thirty-three. Same answer. We typed four lines, though.”
+
+**Sammy** “We did. Only three of them were accepted. When you calculate the average, the number you divide by has to match the values that actually went into the total.”
+
+[Follow the written steps](../../../start/computer-to-c/15e-print-the-layout.md) · [Previous episode](73-try-again.md) · [Next episode](75-second-picture.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Can we check a whole set of pictures in one go?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we check a whole set of pictures in one go?
 
 **Episode 74** · Target 2:43 · Umicom office
@@ -98,3 +141,5 @@ Load [input-replay.png](../../../assets/illustrations/office-video/input-replay.
 [Work through the example](../../../start/computer-to-c/15e-print-the-layout.md) · [Previous episode](73-try-again.md) · [Check a saved set of widths](../../../simple-steps/check-picture-input.md) · [Opening series](index.md)
 
 [Next episode · Why is picture two at position one?](75-second-picture.md)
+
+-->

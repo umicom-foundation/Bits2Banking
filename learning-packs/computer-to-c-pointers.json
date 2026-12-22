@@ -1,0 +1,1471 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.computer-to-c-pointers",
+  "title": "Memory addresses and pointers in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 6,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-f7983eb5c2b8d534568dd9b5",
+      "title": "Memory addresses and pointers in C",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/index.md",
+      "kind": "guide",
+      "sha256": "5dd356c94a47468b840478585272e41dafee7bfd427a536083389421a46eef45"
+    },
+    {
+      "id": "resource-9b541039f3fd2f14339b919e",
+      "title": "Read a value and its address",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/01-value-and-address.md",
+      "kind": "lesson",
+      "sha256": "fa8fd8351e39e5f851a525d3bf0ccce1ba521ef19acb024a873b67a396b78c0e"
+    },
+    {
+      "id": "resource-b6c76d7bafccaa887ddb8fbd",
+      "title": "Store an address in a pointer",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/02-keep-an-address.md",
+      "kind": "lesson",
+      "sha256": "8c2ba160caa4a7d55a40435bbcf59e9ef9f546577d6914cab1d4514423971315"
+    },
+    {
+      "id": "resource-52aafab760382de061d97fb3",
+      "title": "Read and write through a pointer",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/03-follow-a-pointer.md",
+      "kind": "lesson",
+      "sha256": "e6c2738d893a3e549ddebf564b3e06c7238e04f3651e05d4a6812b64ba7ae8ac"
+    },
+    {
+      "id": "resource-fa3c9f2ff34910444e539e7d",
+      "title": "Compare a copy with a shared value",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/04-copy-or-share.md",
+      "kind": "lesson",
+      "sha256": "eb3dd2375481befcf250fa12e61615b8f961f83e15f5706bf3ffd9cec1cebfbe"
+    },
+    {
+      "id": "resource-fbc9975cf62fe76126caa1d1",
+      "title": "Swap two integers in a function",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/05-pass-a-pointer.md",
+      "kind": "lesson",
+      "sha256": "ace3c883b58feeaac3d16605d2ab359f866ac91279c31d9ef3baa12669a2e674"
+    },
+    {
+      "id": "resource-4fad71398adc01b75b04360e",
+      "title": "Handle a missing pointer",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/06-no-selection.md",
+      "kind": "lesson",
+      "sha256": "29442a02adeb9bb3217ff5b5911a57394f1036cefefa524854926bc2225b729f"
+    },
+    {
+      "id": "resource-f0a5483aca15767bb7f5f355",
+      "title": "Pass an array and its length",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/07-first-element.md",
+      "kind": "lesson",
+      "sha256": "66ccede67cd3602e1a243a6c6ef2872bc438e5b8ef705d80d4635f071f31278e"
+    },
+    {
+      "id": "resource-8d40f672688c9e104e508f52",
+      "title": "Move to the next array element",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/08-step-through-an-array.md",
+      "kind": "lesson",
+      "sha256": "ca6b7227b9d7be055a9863b2e7499f52a36b64e8dae2e0324bcd6095881d99a0"
+    },
+    {
+      "id": "resource-b9781098f42e713f3fe5b269",
+      "title": "Stop at the end of an array",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/09-stop-at-the-end.md",
+      "kind": "lesson",
+      "sha256": "6145a52dd63469fff633f77223f7433d983d91b33eb9e1815798d63d0d4c3e11"
+    },
+    {
+      "id": "resource-a5a74309635524a95c313d43",
+      "title": "Find the text after a space",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/10-find-a-space.md",
+      "kind": "lesson",
+      "sha256": "bcdd761bf7304b8b070dee85701ccae1e134939b00feeccdefeffe81bc2ce265"
+    },
+    {
+      "id": "resource-a40ac2a8a82a5f666066bf31",
+      "title": "Copy text into independent storage",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/11-own-a-copy.md",
+      "kind": "lesson",
+      "sha256": "f7af05072d375c7fcca4648c0d9fac80f9d310e30d8217fe05ab04ff766ceae7"
+    },
+    {
+      "id": "resource-3dd9d15557b95b4335effd3c",
+      "title": "Keep the result after a function returns",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/12-keep-storage-alive.md",
+      "kind": "lesson",
+      "sha256": "717495524cea1ec1d4b01a18157cdeb6d5c376a7dc90608e59c5f275deb6b47c"
+    },
+    {
+      "id": "resource-36eb44a9fb3dad4f9077d65a",
+      "title": "Access a field through a pointer",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/13-point-to-a-record.md",
+      "kind": "lesson",
+      "sha256": "72e5f58172814022f3167bd71c9ced62b59205598e4aee5d32b0de2ee0075969"
+    },
+    {
+      "id": "resource-4e71c392478008ad1cad0789",
+      "title": "Find a record after the rows move",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/14-find-a-picture.md",
+      "kind": "lesson",
+      "sha256": "949c076e8cb8e0a52bf1ebe9ebff628817a32a8d1d3f8c701204d69b2f78fb00"
+    },
+    {
+      "id": "resource-40bd5dfa3720ef04c6076866",
+      "title": "Check capacity before changing a string",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/15-check-before-copying.md",
+      "kind": "lesson",
+      "sha256": "68a885f8f9ffca9a564d5123975c0d936202002dfbe6c9eceb792c46a8511989"
+    },
+    {
+      "id": "resource-35cc9b6347c72f3a5e1df9c8",
+      "title": "Move text inside the same array",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/16-move-overlapping-text.md",
+      "kind": "lesson",
+      "sha256": "5ff03fa281d47016bc9efe5589373262c9cf857b812ca66137953c142bed40e3"
+    },
+    {
+      "id": "resource-95c7e13145c123077acd2c33",
+      "title": "Test a successful edit and a refusal",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/17-test-the-editor.md",
+      "kind": "lesson",
+      "sha256": "51d872fd442e5ef4a53b17ade152958b3f99879604d1aa93d9d251707a9c7106"
+    },
+    {
+      "id": "resource-af96ead0d197a63fd3f19e6e",
+      "title": "Preview an edit in a separate array",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/18-preview-an-edit.md",
+      "kind": "lesson",
+      "sha256": "20d790dc649224c83b61bdae189c69516c382d2d508de0cd75426c82c45a037f"
+    },
+    {
+      "id": "resource-e4e4d233dfdd8c5f7c8f6e2c",
+      "title": "Keep a copy of 72 and change the score to 73",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/19-compare-selection.md",
+      "kind": "lesson",
+      "sha256": "0095533d5fd401a209f4aa22fe2fceef1294a70985077540bd8f0d1e0201b4ba"
+    },
+    {
+      "id": "resource-9e382fbf97d409a553c7c81c",
+      "title": "Find the first matching score in five languages",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/20-compare-search.md",
+      "kind": "lesson",
+      "sha256": "b6006dde41d5a835013de224fe30f348135e7e9ebfd7e5173369de8f90658a2c"
+    },
+    {
+      "id": "resource-96b0a127ee947517545add7d",
+      "title": "Allocate enough space for a string",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/21-allocate-a-draft.md",
+      "kind": "lesson",
+      "sha256": "27070bab5ed2c23e346fd630a81a96a5cffcb35ba81e5ffe0d03713c7c4f2547"
+    },
+    {
+      "id": "resource-7ca4c878745823a83f4c9823",
+      "title": "Return an allocated copy to the caller",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/22-return-a-copy.md",
+      "kind": "lesson",
+      "sha256": "7bcff7420bbcfa707032a772483ab55ebf55d93436fb4237d2d2ed1cbeeaa421"
+    },
+    {
+      "id": "resource-f2d8d2e7e875b2bc4bec9db7",
+      "title": "Count repeated scores with calloc",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/23-start-with-zero.md",
+      "kind": "lesson",
+      "sha256": "e39825522e2e0997586bd67e68894bc7ce085597034f440c33b57238766b6de2"
+    },
+    {
+      "id": "resource-740aa0411a1304be0f467852",
+      "title": "Grow an allocation without losing the original",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/24-grow-the-review.md",
+      "kind": "lesson",
+      "sha256": "0ad9f8f1b52ad7af803efd72498f9cda0297ac569f9beaa4111f2475b949081e"
+    },
+    {
+      "id": "resource-4cc562ceb77f52bbe2f55c12",
+      "title": "Find an element again after a resize",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/25-keep-the-selection.md",
+      "kind": "lesson",
+      "sha256": "6b2779f8f230f4482f4f455a7e2e1328e2524d02cc663b464294adbc79ec67ce"
+    },
+    {
+      "id": "resource-cd3ba8b9c2265b9c664629d3",
+      "title": "Release each completed allocation",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/26-release-every-draft.md",
+      "kind": "lesson",
+      "sha256": "4a8ca1db26dad56f8570bc2db35ca51842f88140015391a76a34c2d8f29bc538"
+    },
+    {
+      "id": "resource-f9fe02747bad4301d44b3f22",
+      "title": "Change a pointer in the calling function",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/27-change-the-selection.md",
+      "kind": "lesson",
+      "sha256": "1076a671c61083c6b094ece045ed9411475b391cfae70d01a3d5887ebcda093f"
+    },
+    {
+      "id": "resource-5bc02ee34389dc878ece76bf",
+      "title": "Swap pointers to two strings",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/28-swap-two-views.md",
+      "kind": "lesson",
+      "sha256": "c383dd841923b9f79c0d1e00254e2a9405f7e00f3425d281602fcfa47e7ffadc"
+    },
+    {
+      "id": "resource-399e5f73c2699cbb8bf4db28",
+      "title": "Store and call a function pointer",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/29-select-a-function.md",
+      "kind": "lesson",
+      "sha256": "dbcaa78ad0a9b552a09744a725524f55a424d375674a84794da4f1b10572c563"
+    },
+    {
+      "id": "resource-2c87a3b7926a6b42bc1812ae",
+      "title": "Pass a callback into a loop",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/30-pass-a-callback.md",
+      "kind": "lesson",
+      "sha256": "9da77c5c57e41ebb35bd8a92a8764a1ba8cba662c8ba64b34fc72c48ce7449b5"
+    },
+    {
+      "id": "resource-a1758ee9cbde180141d9bd94",
+      "title": "Give a callback a running total",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/31-check-a-callback.md",
+      "kind": "lesson",
+      "sha256": "d3f4f0fe353dcf3678c8752ad12858e5766af2e41f99a4bdfa17212b3d5430dc"
+    },
+    {
+      "id": "resource-98a216d96c11d50c6a7119c2",
+      "title": "Sort records using a comparison function",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/32-sort-the-sheet.md",
+      "kind": "lesson",
+      "sha256": "6aef8ff31545f2f219a98b0ba10cecb14cbaadeba3b8f46a312be748bb10bc43"
+    },
+    {
+      "id": "resource-bb34d4e39f6a6101db1a9819",
+      "title": "Compare two scores in five languages",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/33-compare-order.md",
+      "kind": "lesson",
+      "sha256": "77c8f0644bafe9e73ff8915cbdee9ce232023c744b129920d442b791442ac6e5"
+    },
+    {
+      "id": "resource-36f828545056c8b259bcafe5",
+      "title": "Create a file without replacing an earlier result",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/34-write-a-new-sheet.md",
+      "kind": "lesson",
+      "sha256": "f8319fda84c0e63e73c94223754aec574441fbd64565da39c694abe6642d5ce5"
+    },
+    {
+      "id": "resource-8812a779eafcc5ee71475605",
+      "title": "Let a function write all three scores",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/35-write-the-records.md",
+      "kind": "lesson",
+      "sha256": "215898b951f11a6f7ab24428599f3ca06a92356de8eddbc9e0e3d1eb2fec06cf"
+    },
+    {
+      "id": "resource-d4b0b2d05989f5765c1afe97",
+      "title": "Read the saved scores through a stream",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/36-read-the-sheet.md",
+      "kind": "lesson",
+      "sha256": "e9d1a50e7708c5d298fd635da800b32d0a1de3b6189ffb45a3804cab03a012df"
+    },
+    {
+      "id": "resource-49679fcf19124e53719132de",
+      "title": "Check the complete saved text",
+      "topic": "computer-to-c-pointers",
+      "path": "content/start/computer-to-c/pointers/37-check-the-sheet.md",
+      "kind": "lesson",
+      "sha256": "7b5c60a71967d1df41a17aaafda7999849c26c58473fcfa4bf86a125d1deb4b7"
+    },
+    {
+      "id": "resource-2c8ff45840bc43e75daf7671",
+      "title": "One object, two questions",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-01-trace.svg",
+      "kind": "image",
+      "sha256": "1c83bea83e21b0ed993364fc6870088a90fb6934cef4e0fb3104bd4d9cf42ce8"
+    },
+    {
+      "id": "resource-c13e0ebbda7f256a0ecb969d",
+      "title": "Display an address",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-01-result.svg",
+      "kind": "image",
+      "sha256": "6285c8809759712b18ce0314b167f30e8500298bd7ad41554fa846e775228c94"
+    },
+    {
+      "id": "resource-b6a3d5bf0b07199f97de66f8",
+      "title": "Put the address into p",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-02-trace.svg",
+      "kind": "image",
+      "sha256": "a4d36cc7fbffd5fb91e425e041805c8dd9266ed87917a02924cb7862ea83e4cb"
+    },
+    {
+      "id": "resource-11884c0c8bd625aaebbf8854",
+      "title": "Compare in one run",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-02-result.svg",
+      "kind": "image",
+      "sha256": "678a84a5525bc115fd84e4174e44a2e059bc3ea3134512b7d655defac8597d3e"
+    },
+    {
+      "id": "resource-02ff3ed0304b40888770072f",
+      "title": "Read the asterisk in context",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-03-trace.svg",
+      "kind": "image",
+      "sha256": "b604e71e2204f1e5e8edeb94b95ad47684f10d2198d02fe09431cd13fc0b2332"
+    },
+    {
+      "id": "resource-7dae9cfcfef4ddc7c93bf40b",
+      "title": "Read by the original name",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-03-result.svg",
+      "kind": "image",
+      "sha256": "662fd5ee7a97c8a8ecf71c13e72e640272ad4fa9fd4b82db527be0e597529e63"
+    },
+    {
+      "id": "resource-021bd1874f4c4f235d27f162",
+      "title": "Two integers and one pointer",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-04-trace.svg",
+      "kind": "image",
+      "sha256": "e2938b102da7284972ba22bca90054dc661297d85bc37c566ea8573abf1fed69"
+    },
+    {
+      "id": "resource-1915a31224af518afe0e4bb4",
+      "title": "Follow the two writes",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-04-result.svg",
+      "kind": "image",
+      "sha256": "71a11112a722b0c81ce4f896a49732c320fa4f1640092caef7bdf50713b4769f"
+    },
+    {
+      "id": "resource-e5b3b7474c9038e916af0dd8",
+      "title": "Save before overwriting",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-05-trace.svg",
+      "kind": "image",
+      "sha256": "3e1ef71c85efd87d89cf1ed36a563d19d8e1bb93ae6aa4ca2a567b377cd28543"
+    },
+    {
+      "id": "resource-1c42b0b7c32297aaf924eaab",
+      "title": "Check the caller after return",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-05-result.svg",
+      "kind": "image",
+      "sha256": "ff5e889691245c5f09468cef830d8c48c641e27088ba7767ab694d368ee51fcd"
+    },
+    {
+      "id": "resource-df6f16f29ce1cd386d49b342",
+      "title": "Two possible calls",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-06-trace.svg",
+      "kind": "image",
+      "sha256": "776155134580091f20b16bedf8db951882a56d61d998fcfe1bb1721c9c77d180"
+    },
+    {
+      "id": "resource-94c9182bd1ee5a53c1cd648e",
+      "title": "An absent value and a valid zero",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-06-result.svg",
+      "kind": "image",
+      "sha256": "2b4ccdea3e938622816d89a8e6952054a500e541bc5d23fdb54495c44a1e7497"
+    },
+    {
+      "id": "resource-696ba83555bc02b3cfba8b51",
+      "title": "What crosses the function boundary?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-07-trace.svg",
+      "kind": "image",
+      "sha256": "075f5a2b7ded0209701afa512d672cf495c7c2de684e32e0c6a0a00fa8443f15"
+    },
+    {
+      "id": "resource-8b1487bf187ac91f983a3b38",
+      "title": "Change the array length",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-07-result.svg",
+      "kind": "image",
+      "sha256": "a47b6d42acfb0d88bb96ca004a4e6813b2c5fc2965a188b1f6ffb77159123599"
+    },
+    {
+      "id": "resource-85e64f76ab9573c2d255c281",
+      "title": "One integer step",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-08-trace.svg",
+      "kind": "image",
+      "sha256": "84ea37fbe9ea1c64e7f7eea92860df6acc08f19d24e85b9c7523981b12777cb0"
+    },
+    {
+      "id": "resource-19350f4108a6975f1b678a5e",
+      "title": "Read the units carefully",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-08-result.svg",
+      "kind": "image",
+      "sha256": "a67df5f1536bcb6cbbc021ed25c2f942003b6e9b06683ad2c2fc3b3db590bb0a"
+    },
+    {
+      "id": "resource-25e1603d1b10b4bfd5ab80f2",
+      "title": "The last value and the stopping point",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-09-trace.svg",
+      "kind": "image",
+      "sha256": "5846b2e7f3fbf2b73094698e4f3df4d1e78d197c35db55a4e2fb607cdc512dc8"
+    },
+    {
+      "id": "resource-d334c98fbdd6b516fbffa037",
+      "title": "Stop before the fourth read",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-09-result.svg",
+      "kind": "image",
+      "sha256": "0fa3867d2254185820cd9b1544bfac09cf27a862c7b5d22cc748192460d4339a"
+    },
+    {
+      "id": "resource-ed25dd5c4792d6977ad8d370",
+      "title": "Locate the separator",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-10-trace.svg",
+      "kind": "image",
+      "sha256": "af7eeaa375073a4f150566725144c8da6d981aa23da5d99d91c89098bcab8f4f"
+    },
+    {
+      "id": "resource-c0c0ca7e81648b9a91019dd0",
+      "title": "Start printing inside the string",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-10-result.svg",
+      "kind": "image",
+      "sha256": "56fb3d016441616caf98eed02db53fdfd4fa0a41dd106b60d1411195ef15ad9f"
+    },
+    {
+      "id": "resource-1c330b8b49163dc5f00518e2",
+      "title": "Compare two kinds of copy",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-11-trace.svg",
+      "kind": "image",
+      "sha256": "9ad382e3c8de41bca787ee9380098bdf54fb2cf3a7d326eeb265d1d306fc5ff5"
+    },
+    {
+      "id": "resource-e0bcf05e97d38cca538b2c7a",
+      "title": "Change the first letter",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-11-result.svg",
+      "kind": "image",
+      "sha256": "7217e433ec9b40a416aa5f4c80e059911a437b9b14b018fbd9f5d5dcf4f8f7da"
+    },
+    {
+      "id": "resource-c082edd1811fbf7963c48e31",
+      "title": "Who owns the storage?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-12-trace.svg",
+      "kind": "image",
+      "sha256": "676c7fe5eaed15e31d2dade2cab94989c6ad5dc72d3d2b28bb95862136f14f1a"
+    },
+    {
+      "id": "resource-69c61ee6777e8133b0f8fce1",
+      "title": "Space for the final zero",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-12-result.svg",
+      "kind": "image",
+      "sha256": "c3c56e79d69987b6ff6e539edb8d2e3a1f55056105e6661be02dba365b635c22"
+    },
+    {
+      "id": "resource-14c2226c357236845473ce09",
+      "title": "Two routes to one field",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-13-trace.svg",
+      "kind": "image",
+      "sha256": "d6daa9586dd838c26c5f987688c84f574722c7e9ae1d2fa5b29810a276680a2a"
+    },
+    {
+      "id": "resource-1bec6bc90289a51fa1907734",
+      "title": "Read the record again",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-13-result.svg",
+      "kind": "image",
+      "sha256": "dec83ef3936e31b09d8ac4fbb05e3ef0de4ed238eb1dd00311a8478c4ad092cc"
+    },
+    {
+      "id": "resource-763de9987cb24c22b274b4ef",
+      "title": "Search by the field you kept",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-14-trace.svg",
+      "kind": "image",
+      "sha256": "26e402f397fc3e8d99749cd03f1e541f6db98097449d10597ab47a1314badf06"
+    },
+    {
+      "id": "resource-ccc444a51bc96324ab7b6423",
+      "title": "Check before following the pointer",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-14-result.svg",
+      "kind": "image",
+      "sha256": "f6a2fac066fdd986ffce4c0a581f96281eb2811f6c525a1ec143d99ffad29a7b"
+    },
+    {
+      "id": "resource-c5ab17d38155e37c287f3575",
+      "title": "Measure the proposed edit",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-15-trace.svg",
+      "kind": "image",
+      "sha256": "7a2af588706ad78ce19fcc4e0c7ee7aed358e381a1cfeac4afba143e87c746d0"
+    },
+    {
+      "id": "resource-f0d440fbcadbabf9a349e1a3",
+      "title": "Try both capacities",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-15-result.svg",
+      "kind": "image",
+      "sha256": "695f0ef8c9129aa5ba3b4b1a062b8f9d9afdc59a791dc005897a420c10ecbd6c"
+    },
+    {
+      "id": "resource-af3766f16d0f4abc33b512e9",
+      "title": "Move the suffix one place left",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-16-trace.svg",
+      "kind": "image",
+      "sha256": "5f5730c7d2d78cb31f16d7644c2971549beb5d61f7afbdb989243c3d2ca10ae4"
+    },
+    {
+      "id": "resource-c230e48908bda4578756b20a",
+      "title": "Check where the new string starts",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-16-result.svg",
+      "kind": "image",
+      "sha256": "b9ab84e80d2c26675642bade1734c9017d80bf33c317f3c8956ff1b6fd54b404"
+    },
+    {
+      "id": "resource-1c8ea8679a7dd5d1687bedab",
+      "title": "Check status and content",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-17-trace.svg",
+      "kind": "image",
+      "sha256": "086f22751a752096a2cf6f915d14d34096f2aa70dc503fddfdc839431b14e9d9"
+    },
+    {
+      "id": "resource-0a108700305915deb8da4a50",
+      "title": "Verify the two expectations",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-17-result.svg",
+      "kind": "image",
+      "sha256": "e4ee1159b26f9c431a52e712f1bbf37a6ef604710d387e6fed08561a5a3987a9"
+    },
+    {
+      "id": "resource-527c6798145901ae756da6ad",
+      "title": "Keep the original separate",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-18-trace.svg",
+      "kind": "image",
+      "sha256": "b554f812edf24fd56cc9345e94d3aa5e1b339d0751d1454531afe4ba9e0959b3"
+    },
+    {
+      "id": "resource-53dfa7c14f754d254b3807d8",
+      "title": "Try one more byte",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-18-result.svg",
+      "kind": "image",
+      "sha256": "4114ead87d1506958a84fb09c091c82c99bd4664cb2853f3865bb7bece96e723"
+    },
+    {
+      "id": "resource-1c0cebf3bdf6bcb7837f89d6",
+      "title": "What does the address of a variable tell me?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/87-where-is-two.md",
+      "kind": "guide",
+      "sha256": "86d5e58934653a95e372d828470b0fe802cc30d4e4ba8af18cfbb9a6695da12e"
+    },
+    {
+      "id": "resource-c3e3397ddd54210a9271f89f",
+      "title": "Does the pointer contain another copy of 72?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/88-save-an-address.md",
+      "kind": "guide",
+      "sha256": "8411959c2db6131d0a08a666e3ae8ee8c4587fadf6128cd1a79271c75f013018"
+    },
+    {
+      "id": "resource-15d4e2ad28a463ebb807a6ec",
+      "title": "Why did score change when I assigned to *p?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/89-follow-the-star.md",
+      "kind": "guide",
+      "sha256": "becbbb99b5e07063be0b52d57b201c85cf2a18e5faafefebc1d6fa006b823596"
+    },
+    {
+      "id": "resource-43e0f74bc702bfc13ed6b102",
+      "title": "Which assignment leaves the original alone?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/90-two-proofs.md",
+      "kind": "guide",
+      "sha256": "f495dc2247aac77e8cdc47ac618ed936e9d34ce4b426564115f4948e65482348"
+    },
+    {
+      "id": "resource-2c203e4c7ba8284eba82ddd9",
+      "title": "Why pass the addresses to swap?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/91-change-that-stays.md",
+      "kind": "guide",
+      "sha256": "aeb5496614103fc3ad9afa34391a578a3bc4c8602348e58a9250333c291f22e7"
+    },
+    {
+      "id": "resource-5af2f4c38643dcbb58c023a7",
+      "title": "How do we distinguish no score from a score of zero?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/92-nothing-selected.md",
+      "kind": "guide",
+      "sha256": "c760c010ac850a4c3848e7eb04e740128ab727f9feb8eeec2fbf5a0c876b7fe1"
+    },
+    {
+      "id": "resource-e6cb4d17216db6c809acbb5e",
+      "title": "Does the function know how many scores there are?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/93-first-width.md",
+      "kind": "guide",
+      "sha256": "2f8550949e78178530b51a465c43bb49bf4784321e4fc31b704540bdd302b478"
+    },
+    {
+      "id": "resource-188306fc05f878f43524b401",
+      "title": "Does adding one always move one byte?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/94-one-step.md",
+      "kind": "guide",
+      "sha256": "003d8ced28c7b5bb805b741748a8e1a6d35f22f5524358e02c942445815b01ac"
+    },
+    {
+      "id": "resource-e76e0c6d320bcce3bb4d753b",
+      "title": "Can we point past the last element?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/95-last-read.md",
+      "kind": "guide",
+      "sha256": "d1282ef643cdae1f8f9223aac4d3400f6be031387edcaead97c1fd8414df69d6"
+    },
+    {
+      "id": "resource-3277f9c67cebb00cd9f5e389",
+      "title": "Can we display just the second word without copying it?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/96-after-the-space.md",
+      "kind": "guide",
+      "sha256": "d279dda650e756772f989dc7c7ad477ba4218f16ce164ee2bb52fec925b7e938"
+    },
+    {
+      "id": "resource-eaf1a157a8629b060dd99e6c",
+      "title": "Why did editing one string change the other one?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/97-independent-caption.md",
+      "kind": "guide",
+      "sha256": "bd411e859aa7af85acc02468bfc92ad66caabfec6a170ccec77e795726cd5332"
+    },
+    {
+      "id": "resource-85f2253216a6f96024abb792",
+      "title": "Whose array holds the formatted score?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/98-who-keeps-it.md",
+      "kind": "guide",
+      "sha256": "c4df36eb4bfc0df8884ed0b275681a9db8729e69f197d1ddf86987463ca99aa8"
+    },
+    {
+      "id": "resource-3c077bda58b129f228cbe537",
+      "title": "What does the arrow in p->score mean?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/99-which-record.md",
+      "kind": "guide",
+      "sha256": "a3c467a0c1637685a113315e29c8b0a579f7ce57d8b1b70c6b8932458a288057"
+    },
+    {
+      "id": "resource-fbcc995a1fa02e436682344f",
+      "title": "Can we find the original first score after a swap?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/100-original-number.md",
+      "kind": "guide",
+      "sha256": "27c68472463b3009bb153064d267712b1664cff828a163e3eeb2f90eb05c4789"
+    },
+    {
+      "id": "resource-ee01c770faa31adf304391f8",
+      "title": "Can we refuse an edit and keep the original text?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/101-caption-too-long.md",
+      "kind": "guide",
+      "sha256": "7cc487aefa42248d5f19a54d2107860e807871a6d917926ff0d7f4a329476d63"
+    },
+    {
+      "id": "resource-7cd4d0ead578f96469db2ce3",
+      "title": "What if the source and destination overlap?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/102-remove-prefix.md",
+      "kind": "guide",
+      "sha256": "8a0474ac5bdfb13000090ed155b5766a975677032794d4722112744eeae167db"
+    },
+    {
+      "id": "resource-51028db8184e00897637e441",
+      "title": "How do we know a failed edit left the text alone?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/103-second-edit.md",
+      "kind": "guide",
+      "sha256": "b6f6045a5a5bdea30cb4aeb29f49aafe5c038205c88e5863c5ddb698ecac6603"
+    },
+    {
+      "id": "resource-064bec4d57964e67f9e57eb1",
+      "title": "Can I see the new text before changing the original?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/104-preview-a-caption.md",
+      "kind": "guide",
+      "sha256": "f6fc7e7fa1410eabb550f97439a4eea8d7feaef89813f4096c3cbc75736e1687"
+    },
+    {
+      "id": "resource-8c31223221f56810f461e351",
+      "title": "Preview a string and verify the original",
+      "topic": "computer-to-c-pointers",
+      "path": "content/simple-steps/preview-one-caption.md",
+      "kind": "guide",
+      "sha256": "2f3d9a12cd476bac009caab50e42753befbb9b741b7ae08c83168a31892acb37"
+    },
+    {
+      "id": "resource-ff914cb0e975b2e1c36c83ee",
+      "title": "Reading pointer expressions in C",
+      "topic": "computer-to-c-pointers",
+      "path": "content/wiki/reading-pointer-code.md",
+      "kind": "guide",
+      "sha256": "0349e34012e82e8dfe2471bd1462cf3fcd8caff6e918a5d2bd468e264b659ef1"
+    },
+    {
+      "id": "resource-328c90ce63e0f7764ec26340",
+      "title": "address.c — Display a score and the address of the integer storing it.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/address.c",
+      "kind": "example",
+      "sha256": "6c9a1ab06be6bdfb65fb99de68316ae273969a42c57d6b18cce54af3b247cb68"
+    },
+    {
+      "id": "resource-6fda0cc161c213fbd4b816e7",
+      "title": "selection.c — Show that the pointer stores the address of the original score.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/selection.c",
+      "kind": "example",
+      "sha256": "7f6d120a72ce452d8c3f97fee5779a3554dad5657f8cda3754bc48f1295163a7"
+    },
+    {
+      "id": "resource-fc60aafd3d60cc82f13a006d",
+      "title": "follow.c — Change a score through a pointer and read it by its original name.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/follow.c",
+      "kind": "example",
+      "sha256": "e073abeeea900159f829e33cf144db9091edf286f57d3815971fcfc8d4a8f891"
+    },
+    {
+      "id": "resource-6e61233a41d24989f38945fa",
+      "title": "copy.c — Separate an independent integer copy from access through a pointer.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/copy.c",
+      "kind": "example",
+      "sha256": "d8ae644b4a20b00ca0fa90b93385d998e3898e43178a2845f8e47dc61a94048e"
+    },
+    {
+      "id": "resource-81f49482b39b77c371609d9e",
+      "title": "swap.c — Exchange two caller-owned integers by passing their addresses.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/swap.c",
+      "kind": "example",
+      "sha256": "5cfe3ed9d4d799989af3a0dffbfb0ddbfb3e04a1faf733cccef48c0588d04c7f"
+    },
+    {
+      "id": "resource-6a95a36f84bc9f1d83cd79f4",
+      "title": "optional.c — Distinguish a missing pointer from the address of a valid zero.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/optional.c",
+      "kind": "example",
+      "sha256": "6dd75cceab8e8e67f5d2e0f8aea8645f197cbfffddc94486e92a21cd9f00931f"
+    },
+    {
+      "id": "resource-a477c767a23c05132f56377b",
+      "title": "first-score.c — Use the first element address without losing the array length.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/first-score.c",
+      "kind": "example",
+      "sha256": "0be5d660798aa4d786db531f9635b01722396b1f9e429b47655bda6db26e9b37"
+    },
+    {
+      "id": "resource-02f889563e679b47832e163c",
+      "title": "stride.c — Compare a step measured in array elements with the size in bytes.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/stride.c",
+      "kind": "example",
+      "sha256": "0429be329658ead0a9b0c327c1ab45d27d960f774092df978fbf3b6514157c30"
+    },
+    {
+      "id": "resource-d8135b95eb833646931a0fe8",
+      "title": "range.c — Use a one-past pointer as the stopping position for the three scores.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/range.c",
+      "kind": "example",
+      "sha256": "95ca659ad361c1065d39a0c7dc25ab3a29b0961cc19604a517d69f8db0c381e5"
+    },
+    {
+      "id": "resource-a7d8c866413f6d232f2bd318",
+      "title": "suffix.c — Locate a space and print the portion of a greeting after it.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/suffix.c",
+      "kind": "example",
+      "sha256": "f9db32dd0202f070554c83da0358ded0dfdced446a844c92cd368fde0385ad23"
+    },
+    {
+      "id": "resource-091577f00fd5d6f91cb29050",
+      "title": "duplicate.c — Demonstrate the difference between copying an address and copying a string.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/duplicate.c",
+      "kind": "example",
+      "sha256": "bb267af454194259e997d8cbedcf7f3a6d93b23a6f9f184dc9e070f152c7e769"
+    },
+    {
+      "id": "resource-75a8c67053b1b0de8f336369",
+      "title": "format.c — Format a score into an array that belongs to the calling function.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/format.c",
+      "kind": "example",
+      "sha256": "1a75f656b0527c66cec9dd9dc4298820c020cc6fc0672b97da6736f67fb0d5aa"
+    },
+    {
+      "id": "resource-fede8635c2c268a49d106488",
+      "title": "field.c — Access a member directly and through a pointer to a record.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/field.c",
+      "kind": "example",
+      "sha256": "791e398c93fb189f3302b3780f290dcc70c2876ef6bf707c3a04c5df1d55fddb"
+    },
+    {
+      "id": "resource-a3073619f7cdfad847b5f68e",
+      "title": "lookup.c — Return the address of the matching array element or a null pointer.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/lookup.c",
+      "kind": "example",
+      "sha256": "089675c31de1383b7596326060bb5f621fbb2a6e4c43acca9c06421940b1b221"
+    },
+    {
+      "id": "resource-d927a0a0db0e5cdf79a1d828",
+      "title": "replace.c — Keep the destination unchanged if the complete greeting cannot fit.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/replace.c",
+      "kind": "example",
+      "sha256": "f3dd5f487aadce07c47652c64e2ebd212aa1ded4ec37010afe98f09c8ff838c0"
+    },
+    {
+      "id": "resource-d9a5c4ab1c6b686b3f6c7816",
+      "title": "prefix.c — Move the suffix of a greeting to the start of the same array.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/prefix.c",
+      "kind": "example",
+      "sha256": "3311a30d038404014462e4f659d694f88d26c1a72deb503e29c9e672088389bc"
+    },
+    {
+      "id": "resource-441e17a382c16bb9208851b3",
+      "title": "check-edits.c — Verify exact fit, rejection and preservation of the original text.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/check-edits.c",
+      "kind": "example",
+      "sha256": "8ffdb67825870d1805ead327d6f1cf13861cd45ca5c83c93c56749b6716711d8"
+    },
+    {
+      "id": "resource-97f2a815eaf7526284fdd0e8",
+      "title": "preview.c — Preview the command-line text in a separate array before any change to the original.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/preview.c",
+      "kind": "example",
+      "sha256": "54f57490494fdf61a9b8b2f14bb8995ea0fac964b8dbce4ef6b9fb3d6175ce99"
+    },
+    {
+      "id": "resource-a09f0338ca57c0f950bb00c1",
+      "title": "edit.h — Declare the bounded string replacement shared by the tests and preview.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/edit.h",
+      "kind": "example",
+      "sha256": "2da0909c251455b80f29790ca0791420783f837d0a2529ff3e5f02ad95309727"
+    },
+    {
+      "id": "resource-b508e2c80ab1c8a1c1e9fd53",
+      "title": "edit.c — Check capacity before changing any byte of the destination.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/edit.c",
+      "kind": "example",
+      "sha256": "5f41412349d272a1c617130ad5ac3e6f4eab0f512f1c9e130183b4522c1def59"
+    },
+    {
+      "id": "resource-67a47f7ddd7ca9d890793672",
+      "title": "Count the final byte",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-21-trace.svg",
+      "kind": "image",
+      "sha256": "92000b1d3d0b8779ca1787c7565fdd170a7926dd9b3bcf08c034981e06f4c973"
+    },
+    {
+      "id": "resource-f810388a032fae092aecec92",
+      "title": "Check the allocated copy",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-21-result.svg",
+      "kind": "image",
+      "sha256": "87169635f9ee9714ded56546a1e3763cbec1b37f79d06968130475663ed8d900"
+    },
+    {
+      "id": "resource-c9bc076815a50c7bff7c4e8d",
+      "title": "Separate the pointer from the storage",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-22-trace.svg",
+      "kind": "image",
+      "sha256": "475780f4ba2b928e5cea55eb9e287c6fa1aba4d7bdd8b5dba30b60372334f8bb"
+    },
+    {
+      "id": "resource-8f334ec9c21b6d305dcdca88",
+      "title": "Release the copy in the caller",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-22-result.svg",
+      "kind": "image",
+      "sha256": "82e9ce76d3d9f02eba0915e4cacbf0c4448cacb07623631ff2fc5d843b153316"
+    },
+    {
+      "id": "resource-d866c52fe2796866994a5375",
+      "title": "Use the value as an index",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-23-trace.svg",
+      "kind": "image",
+      "sha256": "f0751d29ef15c170e4ea9e0a907d00362299953cb28230fe3cd3832b573ecd24"
+    },
+    {
+      "id": "resource-f4a3ef1dd5cf437af2198d8e",
+      "title": "Read only the counters of interest",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-23-result.svg",
+      "kind": "image",
+      "sha256": "4ad5f00941fae4fc2ac51c92806c51879ccd79e0a3f52e0a09a3a347cb9e15fe"
+    },
+    {
+      "id": "resource-f429398111fb9dd44d1ef65a",
+      "title": "Request the whole new size",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-24-trace.svg",
+      "kind": "image",
+      "sha256": "21920eb7383e7aa8b96ece681426769cccd0d991007617f86f300e9e8e4b97a8"
+    },
+    {
+      "id": "resource-cf1407894ac15423f8748a10",
+      "title": "Keep the first three scores",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-24-result.svg",
+      "kind": "image",
+      "sha256": "e6fc08965519855bc35eb6e2226dac1ea5c06f05e61d487cbf29052d69d77840"
+    },
+    {
+      "id": "resource-e8e135b1a5134008c606645b",
+      "title": "Preserve the index",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-25-trace.svg",
+      "kind": "image",
+      "sha256": "dad3b2c82762da17bc56144461815c2da09ebbac7b86541577f8a2d8a27d63e1"
+    },
+    {
+      "id": "resource-62f3c2f13671d472fdec4645",
+      "title": "Read through the new address",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-25-result.svg",
+      "kind": "image",
+      "sha256": "9f7fd323d6f8d57e503329069de567e78354435e205f12e0bc33e18bd56d42de"
+    },
+    {
+      "id": "resource-0cbf91e92b41b0baba128c0b",
+      "title": "Keep track of ownership",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-26-trace.svg",
+      "kind": "image",
+      "sha256": "840c959073ce7346157e92dc9e80086665a09d58ba49d37d76276acbe7ebe554"
+    },
+    {
+      "id": "resource-b3d2346535679f65d99fa198",
+      "title": "Trace the partial stop",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-26-result.svg",
+      "kind": "image",
+      "sha256": "774c4ecf4fbc7c09f19363cef69e95b364fda1a96eec076a98da137d3dba9a27"
+    },
+    {
+      "id": "resource-ef1a74020cfbbf8c478fa9c6",
+      "title": "How much memory does the longer greeting need?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/105-space-for-a-draft.md",
+      "kind": "guide",
+      "sha256": "40db1a3fa9993fb8c739bc60fcc2ae457f2a48d7d14785d2ea9adf100540544a"
+    },
+    {
+      "id": "resource-6d29a5e305972db11a80da89",
+      "title": "Can we use the copy after the function returns?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/106-keep-the-draft.md",
+      "kind": "guide",
+      "sha256": "67418b304eeae03d84c1295ce7c9034fa75d6a925063f3dd83318d097a59d9aa"
+    },
+    {
+      "id": "resource-12e5d0993e56ff06f29c3a2d",
+      "title": "How many times did the same score occur?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/107-review-counts.md",
+      "kind": "guide",
+      "sha256": "9988439908b0d418c66c4fc84116bfbf4dde1ff4e38e459245c94ec2652f35a4"
+    },
+    {
+      "id": "resource-98dd59148628a8f15cd1baf9",
+      "title": "What if the request for more space fails?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/108-one-more-picture.md",
+      "kind": "guide",
+      "sha256": "4f4bd7b6de21a937d5ee5cd3bdde2f98e45f0bf99be4356aa65ba20485ea841e"
+    },
+    {
+      "id": "resource-727a9626c00571044ae64ac0",
+      "title": "Can I keep a pointer into the old array?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/109-after-a-resize.md",
+      "kind": "guide",
+      "sha256": "8bd7a9eff1b0e238e43bf145c1307e4c3c383d031fde47313902af22e7b73346"
+    },
+    {
+      "id": "resource-513f0b679eb79a4ef4fb4ff6",
+      "title": "What if we stop after the second copy?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/110-close-the-review.md",
+      "kind": "guide",
+      "sha256": "49e69c893497b65b9aa450343511e27ce16898a812aa38acc880c3ef70a38795"
+    },
+    {
+      "id": "resource-04b1d6744b410a8710f4575f",
+      "title": "Trace the lifetime of an allocated copy",
+      "topic": "computer-to-c-pointers",
+      "path": "content/simple-steps/review-drafts.md",
+      "kind": "guide",
+      "sha256": "a07d5942296346aeb9d921f0aa2f42d7b72bfbc5c03a6f2c4fd122f44a4a5812"
+    },
+    {
+      "id": "resource-72676cca25bd8e005b3e09b5",
+      "title": "draft.c — Reserve the exact number of bytes needed for a terminated command-line string.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/draft.c",
+      "kind": "example",
+      "sha256": "c56b9d8de62b27d637db40f8eef66219e56b9ccfca5b0d38fd38f82b2c518003"
+    },
+    {
+      "id": "resource-02fdec25e981938a75132fd7",
+      "title": "keep.c — Transfer ownership of an independent string copy to the caller.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/keep.c",
+      "kind": "example",
+      "sha256": "37a45320c00855b36f782688b2bc1f8beecc2063d3db66e4f23ed29fa4bc3cf7"
+    },
+    {
+      "id": "resource-d03cdf60c58ffff568e7b76d",
+      "title": "counts.c — Initialise integer counters with calloc and count repeated scores.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/counts.c",
+      "kind": "example",
+      "sha256": "11a78c615acb8b871763e3d648ea789849a051beee1b90ee4c8bbfd896a7c909"
+    },
+    {
+      "id": "resource-366c86560947aa6afbad5ddf",
+      "title": "grow.c — Grow a three-element allocation without losing the original on failure.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/grow.c",
+      "kind": "example",
+      "sha256": "4154cb156ec45be590ca6a6065898743f6da15cfa3272a8bafe1f4770e639fe5"
+    },
+    {
+      "id": "resource-cf304ca06e2cc9216ea52906",
+      "title": "reselect.c — Retain an index across a resize and form a fresh pointer afterwards.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/reselect.c",
+      "kind": "example",
+      "sha256": "5c0f8a9a4cade82b63b8c2fc4acf66253471e852e0163499b338668181ddbc4a"
+    },
+    {
+      "id": "resource-d340d70bd146f1d469ddacc5",
+      "title": "copies.c — Release only the allocations that succeeded before a complete or partial stop.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/copies.c",
+      "kind": "example",
+      "sha256": "e786d6ac612610e2783a69a184a25d506fb87670b4478facc1b89fc4c94f4b68"
+    },
+    {
+      "id": "resource-5251c4c632f862641ce2da03",
+      "title": "Follow one level at a time",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-27-trace.svg",
+      "kind": "image",
+      "sha256": "379aa984da5d008d40734e8fd2315d5dcb0df4e8634fbcfbbff09ee58c8124ad"
+    },
+    {
+      "id": "resource-e89304cd90746010eddb69a9",
+      "title": "Check the original element",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-27-result.svg",
+      "kind": "image",
+      "sha256": "8f3f872479199be14031a08b7921a0d2e2597cd3aac38dda9a5c1aa45a4e88e1"
+    },
+    {
+      "id": "resource-368879dda26b169ffb5e5ed4",
+      "title": "Save the address",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-28-trace.svg",
+      "kind": "image",
+      "sha256": "a74e368ccf62c88d004d8e99c230ffa18d2c093efdc6b5963081e9a434aeafb9"
+    },
+    {
+      "id": "resource-156c9a10c40afffedbb0929e",
+      "title": "Read the same variables twice",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-28-result.svg",
+      "kind": "image",
+      "sha256": "0b5b51c0290355ecd05d2f866d5b68a68f2076369f01a6856946385f9fb66226"
+    },
+    {
+      "id": "resource-445055ce6524ee92db95d177",
+      "title": "Select a function by name",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-29-trace.svg",
+      "kind": "image",
+      "sha256": "d37d50a2e4bbc5e7982e7e66ac361c7863eac7fdc68eda9be225f9cef0e25c58"
+    },
+    {
+      "id": "resource-b37de5e5d5b85aaac2753258",
+      "title": "One argument and two displays",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-29-result.svg",
+      "kind": "image",
+      "sha256": "587fec827e8be913e4c3efa09f54abb6dfd53f696badfe60d36d35e602b08a01"
+    },
+    {
+      "id": "resource-2c5844cb7dbec3c04ef2d557",
+      "title": "Pass the function to the loop",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-30-trace.svg",
+      "kind": "image",
+      "sha256": "b4f5efe708121fb1e5a296954127ad2921ad7df05e6f01221ad80d431fe24503"
+    },
+    {
+      "id": "resource-8557c7aca94d421a32561f2b",
+      "title": "Read the order of the calls",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-30-result.svg",
+      "kind": "image",
+      "sha256": "39632b261c89cfd4f9b26182e38aafceda9c8e8bd96d6ce8e36d8273a13545ea"
+    },
+    {
+      "id": "resource-eed6b22047966696feae0217",
+      "title": "Keep the summary in the caller",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-31-trace.svg",
+      "kind": "image",
+      "sha256": "a746151a7366403b95b6c16d4158f6102a5ad8a1de30dbfffabce4482997e09c"
+    },
+    {
+      "id": "resource-248d3ebf59651450947c308b",
+      "title": "Use the completed summary",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-31-result.svg",
+      "kind": "image",
+      "sha256": "3d1aab6e05df3c439ddae44bf44b1a9dfb66634d3a440387d50c41d713c90372"
+    },
+    {
+      "id": "resource-144775ffb1929f0aefb69367",
+      "title": "Compare two scores",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-32-trace.svg",
+      "kind": "image",
+      "sha256": "fd404c6867201cdc3202f3ceb12eaccc6b2703727952460b639ff2f4290b890a"
+    },
+    {
+      "id": "resource-9223e75ae2017484cacf22ce",
+      "title": "Sort complete records",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-32-result.svg",
+      "kind": "image",
+      "sha256": "49f722cef5fb033afae41a4acccd20608340a42e2ec422f2cf55d031d8411e86"
+    },
+    {
+      "id": "resource-0f989bf184a12fed33b33aa7",
+      "title": "How do we select another score without changing either value?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/111-pass-the-selection.md",
+      "kind": "guide",
+      "sha256": "fce65ccc73d9becfbcb7f4635725a8345e9a10c747d28ca2305c6252090967b0"
+    },
+    {
+      "id": "resource-57886d9437f313ae354c905f",
+      "title": "Can we change the order without copying any letters?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/112-swap-views.md",
+      "kind": "guide",
+      "sha256": "bdd6e99c709404f6811841a9a1db0edb9a07355af0e4d1891bc39f53739f774e"
+    },
+    {
+      "id": "resource-06d193cc1ca5fcbe661aa385",
+      "title": "How can one call print two different formats?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/113-choose-a-view.md",
+      "kind": "guide",
+      "sha256": "4fd13f6b66f14ce303b22b5841a798feda31fafb07e064897f31d038b57800a1"
+    },
+    {
+      "id": "resource-62896320405e530dc213c29c",
+      "title": "Who calls the function we passed to visit?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/114-one-loop.md",
+      "kind": "guide",
+      "sha256": "c55f85f305aaef5333deba0fb68f2c54191396d1cde6a4f540fde484e6c75ca9"
+    },
+    {
+      "id": "resource-f6d6b30446fd3609174e488b",
+      "title": "How can the callback remember earlier scores?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/115-count-visits.md",
+      "kind": "guide",
+      "sha256": "99b8e058d0938917c5ba21ca1dbcfe179d3f4556a5ed2f74b7c9d460e37109b2"
+    },
+    {
+      "id": "resource-c9f0f5c466386dcd28cbfc2f",
+      "title": "How does qsort know which score comes first?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/116-sort-by-id.md",
+      "kind": "guide",
+      "sha256": "d07f32d925afefefd925cfb33d722bf407f3bd47d35d78d58ab4c1bd827b782c"
+    },
+    {
+      "id": "resource-aa505b906bafae1f9e4e7b7f",
+      "title": "Verify how qsort handles a tie",
+      "topic": "computer-to-c-pointers",
+      "path": "content/simple-steps/check-picture-order.md",
+      "kind": "guide",
+      "sha256": "8169ad8420375ee9f7ba877f158565cebfc4281791605c50806586c9bd3bcba1"
+    },
+    {
+      "id": "resource-b808815955dcd0bc94cf3696",
+      "title": "choose.c — Change a caller’s pointer to select the second score without editing its value.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/choose.c",
+      "kind": "example",
+      "sha256": "c566f3601da7bfd002ef1df741254389db6113f925843d3ddae6bc2bebb552d4"
+    },
+    {
+      "id": "resource-f08eef7f5a28159529f707fb",
+      "title": "swap-views.c — Exchange two pointers while leaving the underlying strings unchanged.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/swap-views.c",
+      "kind": "example",
+      "sha256": "3056f9b1501c199e5306e98fc7e180b564e4bbc06803f9a3ff7ac28230e3d7bb"
+    },
+    {
+      "id": "resource-038ceb0019c4455e4be9e217",
+      "title": "display.c — Store a compatible function pointer and call two displays with the same score.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/display.c",
+      "kind": "example",
+      "sha256": "3f9743a5fa5b8c2d12472b2d58c7ed7511bd5bc40e62445493dcbc9124c94ed1"
+    },
+    {
+      "id": "resource-09168d6386772606a6c428f2",
+      "title": "visit-scores.c — Pass a callback to the loop that visits each score.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/visit-scores.c",
+      "kind": "example",
+      "sha256": "624d41be44f66ae922dfeb9f046832e304d4cce621c33e943dabb6b219175141"
+    },
+    {
+      "id": "resource-ecde07d3f2182b5e18a01346",
+      "title": "accumulate.c — Give a callback a caller-owned total and count.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/accumulate.c",
+      "kind": "example",
+      "sha256": "7b4588422ec353834a7251b61f31e0211a690e6332ad6ec7f0f89e6cfbd174d3"
+    },
+    {
+      "id": "resource-1daec759050b993902d3ad29",
+      "title": "order.c — Sort records by score and use the original position to break ties.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/order.c",
+      "kind": "example",
+      "sha256": "eb671d2f689abe5ec00e7f09940a992a4c4b7ac6cf42700c4fe631dc95e7e238"
+    },
+    {
+      "id": "resource-b2bb61fab6900d52d8a39564",
+      "title": "Check each operation",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-34-trace.svg",
+      "kind": "image",
+      "sha256": "6c0088e8f5d82268b1752def78a994ebd24fa3ea2ff6ddbb6a475d000a7a4a26"
+    },
+    {
+      "id": "resource-09190fab815abf423aa7c036",
+      "title": "Run twice in the same folder",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-34-result.svg",
+      "kind": "image",
+      "sha256": "0927d88d64b1e326fc3a07bb45034c9696d8949a4ee0f894804c3035bd2a6c17"
+    },
+    {
+      "id": "resource-78a1a3da0f12c79f5ae3767b",
+      "title": "Follow the stream",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-35-trace.svg",
+      "kind": "image",
+      "sha256": "62e663928e565c4cf3a0ad8eebbb13634598f11e260667695d733c09198465f3"
+    },
+    {
+      "id": "resource-1a07bfd29bb0fdf586046ddd",
+      "title": "Read the saved text",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-35-result.svg",
+      "kind": "image",
+      "sha256": "1fcf30cf04b465f436b6667e73328069958388f3358756c78b504e61f817381e"
+    },
+    {
+      "id": "resource-c185cac6be07246c7d00073b",
+      "title": "Read before printing",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-36-trace.svg",
+      "kind": "image",
+      "sha256": "832707f67c36b62c46b29bc00e071d93857c496d64fc4f8b4f2824d40c5c1f7e"
+    },
+    {
+      "id": "resource-fcc3ce5bd6c84b7f58c2fea7",
+      "title": "Check what was read",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-36-result.svg",
+      "kind": "image",
+      "sha256": "112075484c70a4de83f5fce5dbf967c5c4ab0240f9eb432aecc0314532cd3a4d"
+    },
+    {
+      "id": "resource-8c5e0d5f478dc56aac9fd599",
+      "title": "Count the newline characters",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-37-trace.svg",
+      "kind": "image",
+      "sha256": "974a9b6aae861e5121378e95887c954f14e146a7fdf17158c966cbd2865868f5"
+    },
+    {
+      "id": "resource-20762c88f7426bab126768b7",
+      "title": "Compare the endings",
+      "topic": "computer-to-c-pointers",
+      "path": "content/assets/illustrations/c-workshop/score-series/pointer-37-result.svg",
+      "kind": "image",
+      "sha256": "ea4208b4c198b18bd39f6a5d8a3d9ec562231b4c31d85713fc0e26ab58a00302"
+    },
+    {
+      "id": "resource-00e483c1b477222275ee2c22",
+      "title": "What happens if the file already exists?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/117-save-one-line.md",
+      "kind": "guide",
+      "sha256": "a87bd16e51e7f153aa15adb4759290eb750efc1b624d8addc67d172726dad565"
+    },
+    {
+      "id": "resource-2f643be8de7a264f359fffe0",
+      "title": "Who closes a file that two functions use?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/118-save-three-pairs.md",
+      "kind": "guide",
+      "sha256": "8baf535ff60a19be85ca82c46f1ccad3108d48da782abf7bac2a346e6fd4abc8"
+    },
+    {
+      "id": "resource-a579a3b8f50f55aec568c901",
+      "title": "When should a file-reading loop stop?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/119-read-each-line.md",
+      "kind": "guide",
+      "sha256": "c0b46df55bf16ab944f3295031c7c309100dad64e33ccbeb865d7aaaa4bc5ad6"
+    },
+    {
+      "id": "resource-0668f4cdb78152ac7950e0f9",
+      "title": "What if the file starts correctly but has an extra line?",
+      "topic": "computer-to-c-pointers",
+      "path": "content/videos/scripts/meet-umicom/120-one-wrong-caption.md",
+      "kind": "guide",
+      "sha256": "b82a2d35e96ef65e36d02c926ee5c67b2996fe6ca6fca9baa17f0eba3721b5c5"
+    },
+    {
+      "id": "resource-09c457cce749f3ebd4af6e0e",
+      "title": "Check every character in a saved text file",
+      "topic": "computer-to-c-pointers",
+      "path": "content/simple-steps/verify-saved-sheet.md",
+      "kind": "guide",
+      "sha256": "5cc0e131d170df0aabad94fe1751e5bac4feac3e53f907507dc30316d662bae2"
+    },
+    {
+      "id": "resource-4096f048d89d633ed9376b9c",
+      "title": "one-line.c — Create a new file without replacing an earlier result and check the close.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/one-line.c",
+      "kind": "example",
+      "sha256": "46e5ecbbcd5f7ef27a3239567a98bf538d9f3a044f6b06fb30e96d861969f5d1"
+    },
+    {
+      "id": "resource-0df3eeb1182c909ed77e5cd8",
+      "title": "write-scores.c — Write one decimal score per line and check the stream at close.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/write-scores.c",
+      "kind": "example",
+      "sha256": "7de3d53a12dea736821efeb5651f2183a942616d1aabd758c83a6c5e85488548"
+    },
+    {
+      "id": "resource-67f9cb605393a0668bd9f564",
+      "title": "read-scores.c — Read text characters from the saved score file and distinguish EOF from a failed read.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/read-scores.c",
+      "kind": "example",
+      "sha256": "d18e0aca9121b0b6bed4c20e50c80c05c595f38031bc0ecd0812a63e7d73b892"
+    },
+    {
+      "id": "resource-2356ebbb78ad6b15abfb0d39",
+      "title": "verify.c — Compare every character of a text stream including the final newline and the end position.",
+      "topic": "computer-to-c-pointers",
+      "path": "content/labs/native/score-series/verify.c",
+      "kind": "example",
+      "sha256": "1332e38642307986ad11f3e7b3a7bf97861ea700fbff11245fc16c1e52b00aa1"
+    }
+  ]
+}

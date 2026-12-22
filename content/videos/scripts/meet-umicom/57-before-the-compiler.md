@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/57-before-the-compiler.md
 
 PURPOSE:
-Stage the office demonstration for “Where did the extra lines come from?”
+Demonstrate the preprocessor with the program saved in episode 56.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,63 @@ LICENCE:
 MIT
 -->
 
+# Where did the extra lines come from?
+
+**Episode 57** · Target 2:30 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Find one line
+
+*Sammy opens the saved program in the editor and increases the text size.*
+
+**Adam** “Sammy, can I ask you something? How does the compiler know what printf means? We haven’t told it what to do with the number.”
+
+**Sammy** “Good question. Have a look at the first line. You know the one we’ve been typing at the top of our programs? Let me show you what happens to it.”
+
+## 0:25–1:15 · Read the original
+
+*Show [Start with variable.c](../../../assets/illustrations/c-workshop/build/score.svg) on @image1. Trace the include line, then point to the score.*
+
+**Sammy** “There’s our score. If you changed it to seventy-three in the last lesson, change it back to seventy-two and save it. Adam, which file are we working on?”
+
+**Adam** “Variable dot c.”
+
+**Sammy** “Right. I’m going to ask GCC to do just the first part of the build. That’s a capital E after the dash. The little o tells it where to save the result.”
+
+**Adam** “You’ve put an i on the end.”
+
+**Sammy** “Yes. That gives us a second file. We’ll open them side by side.”
+
+## 1:15–2:10 · Locate the declaration
+
+*Show [Find your code in variable.i](../../../assets/illustrations/c-workshop/build/preprocess.svg) on @image1. Find the assignment near the end and locate the declaration in the editor.*
+
+**Adam** “Hang on. Where did all that come from?”
+
+**Sammy** “The preprocessor read the header we asked for. That header can include others. Let’s find the line we recognise. Search for int score.”
+
+**Adam** “There it is. And there’s my call to printf.”
+
+**Sammy** “Now search backwards for printf. Look for its name followed by the types of its arguments. That’s a declaration. It gives the compiler information it can use to check our call.”
+
+**Adam** “Where’s the part that actually prints the number?”
+
+## 2:10–2:30 · Keep the original
+
+**Sammy** “That comes from the C library. Leave both files open. If I change the score again, which file do I edit?”
+
+**Adam** “The c file. Otherwise the next time we do this, my change will disappear.”
+
+[Work through the example](../../../start/computer-to-c/14a-open-the-preprocessed-file.md) · [Previous episode](56-change-the-width.md) · [Next episode](58-find-main.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Where did the extra lines come from?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where did the extra lines come from?
 
 **Episode 57** · Target 2:36 · Umicom office
@@ -88,3 +145,5 @@ Load [margin-preprocessed.png](../../../assets/illustrations/office-video/margin
 **Islam.** Good. I was about to go and find another pack of paper.
 
 [Work through the example](../../../start/computer-to-c/14a-open-the-preprocessed-file.md) · [Previous episode](56-change-the-width.md) · [Next episode](58-find-main.md) · [Opening series](index.md)
+
+-->

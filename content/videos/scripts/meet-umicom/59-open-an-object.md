@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/59-open-an-object.md
 
 PURPOSE:
-Stage the office demonstration for “Why won’t the editor show me the instructions?”
+Demonstrate the object file with the program saved in episode 56.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,61 @@ LICENCE:
 MIT
 -->
 
+# Why won’t the editor show me the instructions?
+
+**Episode 59** · Target 2:30 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Choose a reader
+
+*Islam has the Assembly listing in the editor. Sammy points to the file beside it in the folder.*
+
+**Islam** “Sammy, I can read this one. When I open the next file, my editor asks about the encoding. Which one do I choose?”
+
+**Sammy** “Close that tab without saving. You’ve found the point where our program stops being a page of text. Let’s see how you got there.”
+
+## 0:25–1:15 · Assemble one file
+
+*Show [Assemble variable.s](../../../assets/illustrations/c-workshop/build/assemble.svg) on @image1. Keep the command visible while selecting the object file.*
+
+**Islam** “I used the file ending in s. The command finished and I got the prompt back.”
+
+**Sammy** “That’s fine. We gave the assembler a list of instructions and asked for an object file. See the lowercase c after the dash? It tells GCC to stop before linking.”
+
+**Islam** “So this file contains the actual instructions?”
+
+**Sammy** “Yes, along with information about how the pieces fit together. We need something that understands the way an object file is organised. Type objdump, a space, dash d and the name of the object.”
+
+## 1:15–2:10 · Read a single row
+
+*Show [Read a short disassembly](../../../assets/illustrations/c-workshop/build/object.svg) on @image1. Cover the instruction column and count the bytes before revealing it.*
+
+**Sammy** “Find main. Let’s take just one line from this x86 example. Cover the right side for a moment. What can you see in the middle?”
+
+**Islam** “Five, five. Is that the line number?”
+
+**Sammy** “That pair of hexadecimal digits represents one byte. Now uncover the instruction on the right. The tool has read that byte and written the instruction in a form we can recognise.”
+
+**Islam** “Do all instructions take one byte?”
+
+**Sammy** “Look at the very next row. Count the pairs.”
+
+**Islam** “Three this time.”
+
+## 2:10–2:30 · Check the file
+
+**Sammy** “Exactly. Your instructions may look different. Pick one row under main and count its bytes. Keep the object file. We’ll need it for the final command.”
+
+[Work through the example](../../../start/computer-to-c/14c-read-an-object.md) · [Previous episode](58-find-main.md) · [Next episode](60-last-step.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Why won’t the editor show me the instructions?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why won’t the editor show me the instructions?
 
 **Episode 59** · Target 2:37 · Umicom office
@@ -94,3 +149,5 @@ Load [margin-bytes.png](../../../assets/illustrations/office-video/margin-bytes.
 **Islam.** Good. I want to see that picture report again.
 
 [Work through the example](../../../start/computer-to-c/14c-read-an-object.md) · [Previous episode](58-find-main.md) · [Next episode](60-last-step.md) · [Opening series](index.md)
+
+-->

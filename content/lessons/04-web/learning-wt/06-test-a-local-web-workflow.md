@@ -34,7 +34,7 @@ A useful test names its starting state, action and expected result. 'The server 
 
 1. Start the lab on loopback using the README command.
 2. Open the page in a new browser context. Expect the initial instruction and empty input.
-3. Type Alice_7 and click Check name. Expect Accepted name: alice_7.
+3. Type Field_7 and click Check name. Expect Accepted name: field_7.
 4. Replace it with ../../other and press Enter. Expect the fixed rejection explanation.
 5. Clear the input and submit again. Expect rejection rather than the previous accepted name.
 6. Try the 48- and 49-byte boundaries from the preceding lesson.
@@ -77,3 +77,7 @@ Write a small table containing three cases: valid input by click, invalid input 
 ## Continue learning
 
 [Course contents](../../../courses/learning-wt/index.html) · [Previous: Validate input boundaries and display plain text](05-input-boundaries-and-plain-text-output.md) · [Next: Plan registration and login beyond a name checker](07-from-name-check-to-registration.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+3. Type Alice_7 and click Check name. Expect Accepted name: alice_7.
+-->

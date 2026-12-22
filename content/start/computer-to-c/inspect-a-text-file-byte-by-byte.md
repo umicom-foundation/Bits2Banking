@@ -18,6 +18,44 @@ LICENCE:
 MIT
 -->
 
+# Inspect the bytes of a text file
+
+Your editor shows `ABC`. A hexadecimal display lets you see the numbers that represent the same characters. The following commands only read your file.
+
+## 1. Find the file
+
+Open [the Letters folder in a terminal](../../lessons/00-getting-started/06-commands-without-mystery.md). Check that `letters.txt` contains ABC in uppercase. If you have not created the file, follow [Save a file and find it again](../../lessons/00-getting-started/03-files-folders-and-saving.md).
+
+## 2. Read the bytes
+
+**PowerShell**
+
+```powershell
+Format-Hex -LiteralPath .\letters.txt
+```
+
+**Bash on Linux or macOS**
+
+```bash
+od -An -tx1 -N 16 letters.txt
+```
+
+PowerShell shows a starting offset at the left of each row. Read the byte pairs to the right of that offset. The command in Bash hides the offset and displays up to sixteen bytes.
+
+## 3. Compare the output
+
+| Text | A | B | C |
+| --- | --- | --- | --- |
+| Hexadecimal | `41` | `42` | `43` |
+| Decimal | 65 | 66 | 67 |
+
+Look for the three adjacent bytes `41 42 43`. Four sixteens plus one unit makes decimal 65. Read the remaining pairs the same way.
+
+A UTF-8 file may begin with `EF BB BF`, a byte order mark. A final line ending may add `0A` or `0D 0A`. If you see a zero byte between each of the letters, check the encoding in the editor. Save a separate copy as UTF-8 and compare the two files.
+
+[Read the character table](06-bits-in-memory.md) · [Course contents](index.md)
+
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
 # See how a saved word is stored
 
 An editor displays **Equipment**. A file viewer can show the numbers used to store those same letters. You can look at both views without changing the note.
@@ -56,3 +94,5 @@ If the first three bytes are `EF BB BF`, start comparing at the fourth byte. Tho
 
 [Return to lesson 6 · Store numbers, text and addresses](06-bits-in-memory.md) · [From computers to C · Course contents](index.md)
 
+
+-->

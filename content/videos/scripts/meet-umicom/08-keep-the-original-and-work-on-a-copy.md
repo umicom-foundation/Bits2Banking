@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/08-keep-the-original-and-work-on-a-copy.md
 
 PURPOSE:
-Stage a short beginner lesson in the Umicom office.
+Compare an edit in working memory with the contents of a saved text file.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,77 @@ LICENCE:
 MIT
 -->
 
+# Am I editing the original or the copy?
+
+**Episode 8** · Target 2:15 · Umicom office
+
+**Cast** Sammy (@image2) · Sara (@image5)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Compare an edit in working memory with the contents of a saved text file.
+
+## 0:00–0:36 · Keep the original
+
+*Sammy (@image2) and Sara (@image5) check the filename before touching the keyboard.*
+
+**Sara.** Sammy, can I keep this file with all three letters and have another one with just A?
+
+**Sammy.** Yes. Let’s make the copy before we change anything. Read the name of the original.
+
+**Sara.** Letters dot t x t.
+
+**Sammy.** Good. Use Save As and leave off the final s in letters. Check there isn’t already a file with that name.
+
+## 0:36–1:16 · Check both names
+
+*Show @image1. Underline the s on the left.*
+
+![The original and the new copy both contain ABC.](../../../assets/illustrations/computer-basics/file-saved-1.png)
+
+**Sara.** I’ve got two names, but both files still say ABC.
+
+**Sammy.** Right. What’s the name above the text you’re about to change?
+
+**Sara.** Letter, without the s.
+
+**Sammy.** That’s the copy. Select just B and C. Press Backspace. What do you see?
+
+**Sara.** Just A. Does the original still have all three?
+
+**Sammy.** Save this one and let’s check.
+
+## 1:16–1:48 · Read the saved versions
+
+*Switch @image1 to the comparison. Sara reopens both documents.*
+
+![The original contains ABC. The saved copy contains A.](../../../assets/illustrations/computer-basics/file-saved-2.png)
+
+**Sara.** The original still says ABC.
+
+**Sammy.** Yes. As you edit, the application works with data in memory. Saving writes a version to storage. Some editors also save automatically.
+
+**Sara.** That’s why we made the second file before I changed the line.
+
+## 1:48–2:15 · Explain the check
+
+*Sara points to the two filenames in order.*
+
+**Sammy.** Exactly. If you open the editor tomorrow and see one tab, will that tell you what’s in both files?
+
+**Sara.** No. I’ll open each file and check the name as well as the text.
+
+**Sammy.** That’s a reliable way to find out.
+
+[Work through the example](../../../lessons/00-getting-started/04-memory-storage-and-information.md) · [Previous episode](07-save-the-note-where-you-can-find-it.md) · [Next episode](09-a-rule-for-the-equipment-return.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage a short beginner lesson in the Umicom office.
+
+
+-->
+<!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
 # Can we record the return and keep the original?
 
 **Episode 8** · Target 2:46 · Umicom office  
@@ -44,7 +115,7 @@ MIT
 
 ![Two text editor mock-ups, one showing the original and one showing Returned: pending in the copy](../../../assets/illustrations/office-video/handover-and-return.png)
 
-**Screen shot · Monitor:**
+**Screen shot · Monitor**
 
 Load [handover-and-return.png](../../../assets/illustrations/office-video/handover-and-return.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -69,3 +140,5 @@ Load [handover-and-return.png](../../../assets/illustrations/office-video/handov
 **Continue reading** [Keep an original and edit a copy](../../../lessons/00-getting-started/04-memory-storage-and-information.md)
 
 [Previous episode](07-save-the-note-where-you-can-find-it.md) · [Opening series](index.md) · [Next episode](09-a-rule-for-the-equipment-return.md)
+
+-->

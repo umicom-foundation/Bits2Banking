@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/62-one-declaration.md
 
 PURPOSE:
-Stage the office demonstration for “Why put a function name in a header?”
+Demonstrate the worked example in 14f-share-a-declaration.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What belongs in a header file?
+
+**Episode 62** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Share a function between two C files
+
+*Sara and Sammy face the office display. Keep the text large enough to read.*
+
+**Sara** “Sammy, I want to use that check in the next program. Shall I just copy the function across?”
+
+**Sammy** “You could. Now suppose you found a mistake in it this afternoon. How many copies would you have to remember to correct?”
+
+## 0:25–1:15 · One declaration
+
+*Show [One declaration](../../../assets/illustrations/c-workshop/score-series/14f-trace.svg) on @image1. Stop at the semicolon. Ask where the body went.*
+
+**Sara** “Both. I’d much rather go to one place. Is that what the header is for?”
+
+**Sammy** “Let me show you what goes in it. Here’s the function name. Here’s the type of the number we give it. Over on the left is the type of the answer. Where I’d usually open the braces, I’ve put a semicolon. What’s missing?”
+
+**Sara** “The actual comparisons. Where have you put those?”
+
+## 1:15–2:20 · Two files share a header
+
+*Show [Two files share a header](../../../assets/illustrations/c-workshop/score-series/14f-result.svg) on @image1. Trace both includes and then the call from left to right.*
+
+**Sammy** “In score dot c. Have a look at the top of both files. They include the same header. That way, when the compiler reads the function and when it reads the call, it can compare each with the declaration.”
+
+**Sara** “I noticed you’ve used a hundred in the new program. I’m expecting a one. Which files do I give GCC?”
+
+**Sammy** “The two C files. Leave the header in the folder beside them. There’s the one you expected. Now open the header again. See the lines around the declaration? They stop the compiler seeing that section twice if the same header is included again in one source file.”
+
+[Follow the written steps](../../../start/computer-to-c/14f-share-a-declaration.md) · [Previous episode](61-two-returns.md) · [Next episode](63-missing-object.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Why put a function name in a header?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why put a function name in a header?
 
 **Episode 62** · Target 2:39 · Umicom office
@@ -96,3 +139,5 @@ Load [frame-header.png](../../../assets/illustrations/office-video/frame-header.
 **Sammy.** Exactly. Now let's see what happens if one of those files gets left out.
 
 [Work through the example](../../../start/computer-to-c/14f-share-a-declaration.md) · [Previous episode](61-two-returns.md) · [Next episode](63-missing-object.md) · [Opening series](index.md)
+
+-->

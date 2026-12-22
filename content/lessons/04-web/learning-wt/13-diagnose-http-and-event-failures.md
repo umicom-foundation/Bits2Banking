@@ -24,7 +24,7 @@ An executable that cannot load a required library has not started its listener. 
 
 ## Perform a controlled stop
 
-Submit Alice_7 successfully if the lab runs, then stop your server with Ctrl+C. Repeat a browser action and record what changes in the page, Network panel and Console. Restart with the same explicit command, reload in a fresh context and repeat the form workflow. Label expected interruptions separately from unexpected failures.
+Submit Field_7 successfully if the lab runs, then stop your server with Ctrl+C. Repeat a browser action and record what changes in the page, Network panel and Console. Restart with the same explicit command, reload in a fresh context and repeat the form workflow. Label expected interruptions separately from unexpected failures.
 
 ## Inspect the first relevant evidence
 
@@ -53,3 +53,7 @@ The CTest event suite passes but a browser page is blank with a missing script r
 ## Continue learning
 
 [Course contents](../../../courses/learning-wt/index.html) · [Previous: Observe independent browser sessions](12-observe-independent-browser-sessions.md) · [Next: Plan bounded work across a session lifetime](14-plan-bounded-work-and-session-lifetime.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+Submit Alice_7 successfully if the lab runs, then stop your server with Ctrl+C. Repeat a browser action and record what changes in the page, Network panel and Console. Restart with the same explicit command, reload in a fresh context and repeat the form workflow. Label expected interruptions separately from unexpected failures.
+-->

@@ -1,0 +1,535 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.computer-to-c-caption-tests",
+  "title": "Testing the caption checker in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 2,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-fbc1c9fa40da5b920274d8bb",
+      "title": "Testing the caption checker in C",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/start/computer-to-c/caption-tests/index.md",
+      "kind": "guide",
+      "sha256": "0954dbd5036521d8b4e62b3f5e9572c48807ccf017662ba96b58582ee9cae84d"
+    },
+    {
+      "id": "resource-62016e1f58c0e4a04252be24",
+      "title": "Open a C file in the editor",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/screenshots/c-average-open-command.png",
+      "kind": "image",
+      "sha256": "552096a67ffaf24b2441d0fcd29d9376564bdbc829a60948ed5f32ffde8ef7c0"
+    },
+    {
+      "id": "resource-17459558dcfa321dde224365",
+      "title": "Visual Studio Code showing an empty C file",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/screenshots/c-average-empty-editor.png",
+      "kind": "image",
+      "sha256": "76a74af533c379de64f29a2236ec524a21f7bd2c37d092e7a0c1f7e5ec5e35e0"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058ccbe",
+      "title": "PowerShell choices in Windows Search",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "resource-8939ba05a955b03387c737b0",
+      "title": "Set up the caption tests",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/start/computer-to-c/caption-tests/00-files.md",
+      "kind": "lesson",
+      "sha256": "86a7f6fe07f3cb1003b609ba3dcbc912871711b80f1ef65a509c753163c8759f"
+    },
+    {
+      "id": "resource-3f517aba732ce0ff5199204d",
+      "title": "Write a test for one decision",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/start/computer-to-c/caption-tests/01-one-decision.md",
+      "kind": "lesson",
+      "sha256": "7d38d98114a2f71d2e19ca09ad0b98fa464047797938c629fc32ad7c37327964"
+    },
+    {
+      "id": "resource-87b0eeb214f4e58447d0a206",
+      "title": "Check that a missing photograph causes a refusal",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/start/computer-to-c/caption-tests/02-a-good-refusal.md",
+      "kind": "lesson",
+      "sha256": "4f173bd4bb47249f6a5516d8ea532a50716a15e027eb2218707736bda6a5385a"
+    },
+    {
+      "id": "resource-5ed29f732cbf1506fcd19c7b",
+      "title": "Run a table of small test cases",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/start/computer-to-c/caption-tests/03-decision-cases.md",
+      "kind": "lesson",
+      "sha256": "7477d027e620e04c0ec3d59bff4da3ed9d1281abe00256f9089e40eddf5ae3c1"
+    },
+    {
+      "id": "resource-20f1a776717b2b71fb1a287f",
+      "title": "Test the comparison with two small albums",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/start/computer-to-c/caption-tests/04-one-word-change.md",
+      "kind": "lesson",
+      "sha256": "6713ab23e261bc2151bd41df52b1e0f3ee9bad1ea4d2c4b4de6536efdebc0600"
+    },
+    {
+      "id": "resource-79dc5615b48516db11047512",
+      "title": "Test a replacement without changing the words",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/start/computer-to-c/caption-tests/05-two-entrance-test.md",
+      "kind": "lesson",
+      "sha256": "aa5625cd98711d6efff54b1fb3314b3287621cacdd0909a863bfff6cb82ead22"
+    },
+    {
+      "id": "resource-fafb5d35010b31d05f434cdb",
+      "title": "Test a change of order",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/start/computer-to-c/caption-tests/06-turn-the-pair.md",
+      "kind": "lesson",
+      "sha256": "1f4dedfe3e88b35f9a249894943f2cde77dbf93766edf405c0c923b7ffddc88a"
+    },
+    {
+      "id": "resource-3dc238d1a856ab0bf53a0dd8",
+      "title": "Test a failed replacement against a separate copy",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/start/computer-to-c/caption-tests/07-refuse-and-keep.md",
+      "kind": "lesson",
+      "sha256": "f4be6663682758ae38a1152cc8204589e8f41d40ab20c94cece013be3f1660bc"
+    },
+    {
+      "id": "resource-073bbcbb4d100f46faebcb17",
+      "title": "Run a set of caption checks from one program",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/start/computer-to-c/caption-tests/08-caption-checks.md",
+      "kind": "lesson",
+      "sha256": "743b54a68d72fd2d09b1600e625863c261044822d99f2b5f1537dae86824eac2"
+    },
+    {
+      "id": "resource-e954f77eacce912c9f6e52a2",
+      "title": "Add another test case for a missing print",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/simple-steps/test-the-caption-checker.md",
+      "kind": "guide",
+      "sha256": "8b87cb2074fa518d3cc27465f20f3bece7ebbb8658bfd6ad6e9f5057ea3545a1"
+    },
+    {
+      "id": "resource-b70903cefcc6b0e50d37b6d1",
+      "title": "Read a caption test result",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/wiki/caption-tests.md",
+      "kind": "guide",
+      "sha256": "136a23fe767bac0b2d990e8bb43bc5a5e3edf63d9767887d181a6bc2df8e432e"
+    },
+    {
+      "id": "resource-f10e4acc25a59a322e2922d8",
+      "title": "Office conversation 493 — How do I test a C function on its own?",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/videos/scripts/meet-umicom/493-one-decision.md",
+      "kind": "guide",
+      "sha256": "d9f5233c2f84e3623ccd14f1192adf27780ddd22b3f018bffb63d7ad8194ba22"
+    },
+    {
+      "id": "resource-718aa2087370239734edb992",
+      "title": "Office conversation 494 — How can saying no be a pass?",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/videos/scripts/meet-umicom/494-a-good-refusal.md",
+      "kind": "guide",
+      "sha256": "6018322f5be32c8e50bc660190d2d9166938044175f08d951086d35fa9d683ab"
+    },
+    {
+      "id": "resource-094f63214e857dabaf8de077",
+      "title": "Office conversation 495 — Which of the three counts did we forget to check?",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/videos/scripts/meet-umicom/495-decision-cases.md",
+      "kind": "guide",
+      "sha256": "29355fbab07ed1b8f838ca48b4d12a40a6f49b9fade826b5e461bfd2c0858f06"
+    },
+    {
+      "id": "resource-15bf1671765e2fde03b5531b",
+      "title": "Office conversation 496 — Would one short caption count as two mistakes?",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/videos/scripts/meet-umicom/496-one-word-change.md",
+      "kind": "guide",
+      "sha256": "00ae71484108a4c554fb0a6a2e4ab9af92ee89230c996e29251db22f402dfeae"
+    },
+    {
+      "id": "resource-d94b74e8f71fdee45b3164f3",
+      "title": "Office conversation 497 — Can I test two different photos with the same caption?",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/videos/scripts/meet-umicom/497-two-entrance-test.md",
+      "kind": "guide",
+      "sha256": "15961066e635d1f7ace6fcdb7e892d085c570077f88d7fcfc1272a4824469f6f"
+    },
+    {
+      "id": "resource-9561b07355c04bfc362543b1",
+      "title": "Office conversation 498 — What should stay the same when two photographs change places?",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/videos/scripts/meet-umicom/498-turn-the-pair.md",
+      "kind": "guide",
+      "sha256": "400f1c69b840f2403e6e6dff38ab7cd0fa4dd9aedc9ca1c82c0e083638242a66"
+    },
+    {
+      "id": "resource-5132004b2855d61b66212ca6",
+      "title": "Office conversation 499 — Did the reader keep the old list when it refused the new one?",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/videos/scripts/meet-umicom/499-refuse-and-keep.md",
+      "kind": "guide",
+      "sha256": "9c9f1491b6e188d1686bc3aff356355a4f0c9e2cdbf8e2a45a8a55047429da33"
+    },
+    {
+      "id": "resource-95b2ea539fa7b81c912780f8",
+      "title": "Office conversation 500 — Can I check all the printer’s replies with one command?",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/videos/scripts/meet-umicom/500-caption-checks.md",
+      "kind": "guide",
+      "sha256": "729f72d706ad820a1d42adcbb8f7a829c4ec5e006b1fd7e28e284bb4ca48c397"
+    },
+    {
+      "id": "resource-8815edf7f3a31618be713712",
+      "title": "One question for the function",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-one-decision-desk.png",
+      "kind": "image",
+      "sha256": "4fd29fe96a1678a52540c777ae78c43e75e42f7e859ef47ca3fa1384ace07133"
+    },
+    {
+      "id": "resource-14d927966de0f4b7ec1849c5",
+      "title": "Who supplied each answer?",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-one-decision-result.png",
+      "kind": "image",
+      "sha256": "09fadf7cc109e36bb70255902600d204f3555cc6ee6238739efbfb6b2753b8a9"
+    },
+    {
+      "id": "resource-f2822846c8eb5a14f581ecbc",
+      "title": "One picture is missing",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-a-good-refusal-desk.png",
+      "kind": "image",
+      "sha256": "38753f76e9141405abfecd40e71582739ac27397819c89ae5995e0ce4f37f78f"
+    },
+    {
+      "id": "resource-df026aacdbe4808ef395d139",
+      "title": "Change just the prediction",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-a-good-refusal-result.png",
+      "kind": "image",
+      "sha256": "adfb23fcbdf20e16f0f56853fd411568692ae7e9612e677c1d6800fe7b8e0a51"
+    },
+    {
+      "id": "resource-9bfee650bb0c37cd79c63df7",
+      "title": "Change one count at a time",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-decision-cases-desk.png",
+      "kind": "image",
+      "sha256": "34b356fe23dd6e8e988e063be2b88ae7a0594b744479512bacfdbcd51f7f7678"
+    },
+    {
+      "id": "resource-b27638e85809937c996ad8d9",
+      "title": "Keep the name beside the result",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-decision-cases-result.png",
+      "kind": "image",
+      "sha256": "ff0180d55066c93a0795dbb5bb5dba8e5ac91c747754a1cafd4f78619c855af7"
+    },
+    {
+      "id": "resource-1c0346174541f6d75b919574",
+      "title": "Two copies of photo 44",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-one-word-change-desk.png",
+      "kind": "image",
+      "sha256": "11f308ef7b41550eda5dabec208d63363b776f1f49e624b03b0f01b379e39245"
+    },
+    {
+      "id": "resource-7424b9f76f8f54eab11954e4",
+      "title": "Check the counts as well as the decision",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-one-word-change-result.png",
+      "kind": "image",
+      "sha256": "c33e04c49e25f17034a6cb5a24aeaf20d286d828e3453a83740a85193b1b9239"
+    },
+    {
+      "id": "resource-06567c4835d04aa2973b3878",
+      "title": "Use the same words for both photographs",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-two-entrance-test-desk.png",
+      "kind": "image",
+      "sha256": "ed38d60232483bd4d9c4f5d62d74552bbb396224436e12364368e389aa1d0b0a"
+    },
+    {
+      "id": "resource-6e7205e0b9d16f0da4004190",
+      "title": "Keep the three counts in order",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-two-entrance-test-result.png",
+      "kind": "image",
+      "sha256": "c9fbc36aa1ca361a232bccd0f003245be754af468e6f3f6aa379e768de8662be"
+    },
+    {
+      "id": "resource-080590d3ecf5da83030f13b0",
+      "title": "Keep each caption with its photograph",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-turn-the-pair-desk.png",
+      "kind": "image",
+      "sha256": "839560c427460f6f8d5d6230215f0ab27ee40b005ae2c7492ec1436fd459824c"
+    },
+    {
+      "id": "resource-4db003e9f07d5bc206c3d9c7",
+      "title": "One change, two predictions",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-turn-the-pair-result.png",
+      "kind": "image",
+      "sha256": "a37410bd974e2855aff731e5ea07fd06ffd11139155589999db52b354e703744"
+    },
+    {
+      "id": "resource-7760b6e1a157a584148a63e0",
+      "title": "Keep two independent copies",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-refuse-and-keep-desk.png",
+      "kind": "image",
+      "sha256": "ff6efcfa5f7b1153311599c11eb8f7430edbf8c95b11033854dde69adfc887b3"
+    },
+    {
+      "id": "resource-c10f4b99ee0269bcb6454a5c",
+      "title": "A refusal needs a reason",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-refuse-and-keep-result.png",
+      "kind": "image",
+      "sha256": "5b6015ec359298d89c4ad3ebdb714ae1ba6fe480c307438a3efd307143a0c006"
+    },
+    {
+      "id": "resource-8d2cd798ab1b6b751fe509d8",
+      "title": "Predict the result for each readable file",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-caption-checks-desk.png",
+      "kind": "image",
+      "sha256": "d15f1ebfc5510a9f47b61f5179742473a801ea3d0c52ac49394d6032f22e551a"
+    },
+    {
+      "id": "resource-1bc3f64d3f8e87179e94c2a6",
+      "title": "A passing test can find a bad reply",
+      "topic": "computer-to-c-caption-tests",
+      "path": "content/assets/illustrations/office-video/test-caption-checks-result.png",
+      "kind": "image",
+      "sha256": "1f98a3f0a114cf302aadb3b49c79bb181578d9f4d2e55c26b1ba1178dc5e49a6"
+    },
+    {
+      "id": "resource-addcae2d556f4ffcbf4bd3e9",
+      "title": "missing-lobby.csv — The lobby photograph is missing. Everything else stays in its original order.",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/missing-lobby.csv",
+      "kind": "example",
+      "sha256": "9a6acbb0115af719484dd01f649c4e8a7b62251cd36d6b98899098dcc5f23de3"
+    },
+    {
+      "id": "resource-f87b73f3ffd8667596ebbc58",
+      "title": "short-lobby.csv — Only the caption for 44 has been shortened. All four numbers are still present.",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/short-lobby.csv",
+      "kind": "example",
+      "sha256": "f4a75cb7466c58865cf719acd6568b68fbfa264d2a10a66050057b8b4dcecb64"
+    },
+    {
+      "id": "resource-455eef710be9a8bf22b190ff",
+      "title": "one-decision.c — Compare a prediction with the value returned by a C function.",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/one-decision.c",
+      "kind": "example",
+      "sha256": "c5da3eec0eb15846b28c7c5d1b4cb55f4a00e5890408221c5c7b70dac8102ceb"
+    },
+    {
+      "id": "resource-1760551d1cb39055574083ee",
+      "title": "a-good-refusal.c — Distinguish the answer being checked from the result of the test.",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/a-good-refusal.c",
+      "kind": "example",
+      "sha256": "542edfdafe377e023b7f18e67f42ba03ee34b61612b22fae7c506b81741d9ec7"
+    },
+    {
+      "id": "resource-acd049a09e9938cf389e2cf0",
+      "title": "decision-cases.c — Give each set of inputs a name and its own expected answer.",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/decision-cases.c",
+      "kind": "example",
+      "sha256": "41fa3ce9ed36a7a6c329347d0eb21f6517ab4694f04d2d6c6ef4ecff6af17963"
+    },
+    {
+      "id": "resource-b058fc49610426d768c87fec",
+      "title": "one-word-change.c — Create two records in memory and check the three counts returned by the comparison.",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/one-word-change.c",
+      "kind": "example",
+      "sha256": "6c4b6d5c4200852c78388d3b15fd9d010809c2facdb78bae428bb8863d2c36fb"
+    },
+    {
+      "id": "resource-a48b7391828630d634ee579a",
+      "title": "two-entrance-test.c — Confirm that matching captions never replace a number comparison.",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/two-entrance-test.c",
+      "kind": "example",
+      "sha256": "dff915e1d9acf85345ea75fc83831d7dc4f98f0813243cf0271a1b7892e68049"
+    },
+    {
+      "id": "resource-7dac5cacbc9f65c5b21db3de",
+      "title": "turn-the-pair.c — Check that reordering affects the ordered comparison alone.",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/turn-the-pair.c",
+      "kind": "example",
+      "sha256": "4db14b7a6bf88dec4f5de3f686c872372aaf2fa4a7c9cc4651443d35b9b7fbad"
+    },
+    {
+      "id": "resource-ddefcc9d70f87e19b60969ef",
+      "title": "refuse-and-keep.c — Check the reason, file line and preserved records in a single exercise.",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/refuse-and-keep.c",
+      "kind": "example",
+      "sha256": "5bc86c30cfd274b0f3a4f690dc7f855618896b4191d8d0c907563dc6c16526ee"
+    },
+    {
+      "id": "resource-d3969d6b5d641bd3c2467c2b",
+      "title": "caption-checks.c — Compare file results with independent predictions and report each mistake by name.",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/caption-checks.c",
+      "kind": "example",
+      "sha256": "d950fc2e0f62c89c6b4e50177c86fc3ac717d0cca17f1d97dca31dc82a68ba0c"
+    },
+    {
+      "id": "resource-ff75fade83b39dc02a580650",
+      "title": "repeated-photo.csv — Photo catalogue",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/repeated-photo.csv",
+      "kind": "example",
+      "sha256": "76637f96ec3efaad4ffee7f9615e8bc8c14ea509c3528a37579e4cf1b9e7e9d5"
+    },
+    {
+      "id": "resource-e50cbe7ec7a67c81f49afd34",
+      "title": "approved-prints.csv — Photo catalogue",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/approved-prints.csv",
+      "kind": "example",
+      "sha256": "7e8f09828334f7517c372825ad6c77022c956ff8a457c108f3fc7268b344b1df"
+    },
+    {
+      "id": "resource-696d3d46f405db52aca20335",
+      "title": "printer-order.csv — Photo catalogue",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/printer-order.csv",
+      "kind": "example",
+      "sha256": "c6e64497363a25f0629f890316610bfe8b27ce0d0c3b90270c490d2c4b56af68"
+    },
+    {
+      "id": "resource-0b82218624f0a887a33e6a72",
+      "title": "returned-labels.csv — Photo catalogue",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/returned-labels.csv",
+      "kind": "example",
+      "sha256": "6e1c2662b433feb91d043c4ec8151395fc18b2f867bacae55417040951fbe982"
+    },
+    {
+      "id": "resource-5e2fb609c897f34ef056a527",
+      "title": "extra-label.csv — Photo catalogue",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/extra-label.csv",
+      "kind": "example",
+      "sha256": "6a9e279d5c79eb48edf44382c28a73868168b71e5f2862788065f73541ad4880"
+    },
+    {
+      "id": "resource-f3ad1dddf8d11369c939f9c9",
+      "title": "check-labels.h — Photo guide support",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/check-labels.h",
+      "kind": "example",
+      "sha256": "bf7a8029a6c0a61ab58a56abcc3454a95bf1e53b32be617c3194979930cc21cd"
+    },
+    {
+      "id": "resource-9840e2045b0002136e827174",
+      "title": "check-labels.c — Photo guide support",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/check-labels.c",
+      "kind": "example",
+      "sha256": "5fcd3cd320effba9eaba8a2a92ba975402be778bda880732f09977f52e3cc898"
+    },
+    {
+      "id": "resource-65fddf3613a8450dc52e00b7",
+      "title": "album.h — Photo guide support",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/album.h",
+      "kind": "example",
+      "sha256": "57ea8f163756e5939413173720fa0a1037d9bb7e68ce268de7c8fcd7367a9709"
+    },
+    {
+      "id": "resource-6a55b6a7b16aa23f79962880",
+      "title": "album.c — Photo guide support",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/album.c",
+      "kind": "example",
+      "sha256": "19331554d8e514d61b1eeb0d84d4b9b81b714378f7a0f68f0bffc0caeb6c334c"
+    },
+    {
+      "id": "resource-5ea785f97bf844b8a6750ec2",
+      "title": "album-file.h — Photo guide support",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/album-file.h",
+      "kind": "example",
+      "sha256": "bcf01c48b0cd572d96167ee7b0a42461f968047d1a4c290fd6508738a1668aab"
+    },
+    {
+      "id": "resource-48798e4cd44988f1a61ebb57",
+      "title": "album-file.c — Photo guide support",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/album-file.c",
+      "kind": "example",
+      "sha256": "bcf7980c9664c4a39dc3daec95e913e6e638dbd8b3d10f0aa8e4c08e2b17fd44"
+    },
+    {
+      "id": "resource-da50e153aac459d411d84628",
+      "title": "record.h — Photo guide support",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/record.h",
+      "kind": "example",
+      "sha256": "58ae72c8847130d38b59ef21a677dd69131884c46243fdf32cd6b1df3f96a8fb"
+    },
+    {
+      "id": "resource-7212ac9e589f1829ef4b3785",
+      "title": "record.c — Photo guide support",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/record.c",
+      "kind": "example",
+      "sha256": "4cad8baeba3618c24614b2ca466939333f7afdf7d0a3c867941e4a098b4daa4f"
+    },
+    {
+      "id": "resource-6eb73527e5b4df9cf49da6da",
+      "title": "csv-picture.h — Photo guide support",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/csv-picture.h",
+      "kind": "example",
+      "sha256": "18ab0fa0fd7bcc5db19d05d2c8eef5ed8eba3c8577afdeabb901e82638446d4e"
+    },
+    {
+      "id": "resource-495cc51087c8af0e25877243",
+      "title": "csv-picture.c — Photo guide support",
+      "topic": "computer-to-c-caption-tests",
+      "path": "labs/native/picture-records/csv-picture.c",
+      "kind": "example",
+      "sha256": "a53f1989c57b69f1d60f1d38fbfaa80b0edc450e809952f04e7f8ac4518e16a4"
+    }
+  ]
+}

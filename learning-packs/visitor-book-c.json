@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-book-c",
+  "title": "Read back an array of scores",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-3bcd139dc7fe1e009265830d",
+      "title": "Read back an array of scores",
+      "topic": "visitor-book-c",
+      "path": "content/start/visitor-book-c/index.md",
+      "kind": "guide",
+      "sha256": "9098a0493d095d7efa6eee242cd3507a75f34aca2baf09552ab55456f1d8fbcd"
+    },
+    {
+      "id": "resource-b86a83bea6c4bc0f21155dd5",
+      "title": "Prepare save_array.c",
+      "topic": "visitor-book-c",
+      "path": "content/start/visitor-book-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "c7bd5c668cb4161963af7380bb55241e5b8caf0224f6d0e8da8a973a4ab19b87"
+    },
+    {
+      "id": "resource-4db30da59b658fa8346dcfee",
+      "title": "What does the verifier expect?",
+      "topic": "visitor-book-c",
+      "path": "content/start/visitor-book-c/01-book-plan.md",
+      "kind": "lesson",
+      "sha256": "6953c2b73aaaf2c7af29ee80410285dbfbdf1625ae76a8afcca1d4b27173df50"
+    },
+    {
+      "id": "resource-b193f7975e9537176eb5d85a",
+      "title": "Where is the number of fields stored?",
+      "topic": "visitor-book-c",
+      "path": "content/start/visitor-book-c/02-book-save.md",
+      "kind": "lesson",
+      "sha256": "c95a4b0b09960677a51341404803afccdd5ccc4667bb8c1445a553b9a98fdf64"
+    },
+    {
+      "id": "resource-4070e8451e2e454233350bc6",
+      "title": "Why write a newline for every value?",
+      "topic": "visitor-book-c",
+      "path": "content/start/visitor-book-c/03-book-heading.md",
+      "kind": "lesson",
+      "sha256": "788b2d9b9e7a2e07d563759a892a88768a6d6cc0108a103c0da32ec6ce708f1d"
+    },
+    {
+      "id": "resource-315147886110dc3174829760",
+      "title": "Does a failed write skip the close?",
+      "topic": "visitor-book-c",
+      "path": "content/start/visitor-book-c/04-book-step.md",
+      "kind": "lesson",
+      "sha256": "bdf451c86942c43df6520e885c9ff4c5055c3120da35f9880d38a6ba30d82b7b"
+    },
+    {
+      "id": "resource-310897b01298f0569ee3dcc6",
+      "title": "When is the local variable safe to use?",
+      "topic": "visitor-book-c",
+      "path": "content/start/visitor-book-c/05-book-load.md",
+      "kind": "lesson",
+      "sha256": "2eb2c60b4f3dc8de2d55549f6e8bb58a46c91960abcde5b50b6f8b150f9a7cea"
+    },
+    {
+      "id": "resource-23586022288d45baebe00e74",
+      "title": "Can the same values appear in reverse order?",
+      "topic": "visitor-book-c",
+      "path": "content/start/visitor-book-c/06-book-check.md",
+      "kind": "lesson",
+      "sha256": "71d35b9a7031bec757ab13908219068414e511399f7b7acc29017f3263704a71"
+    },
+    {
+      "id": "resource-42a41f3391b956fc0e99b8f0",
+      "title": "How do we detect surplus text?",
+      "topic": "visitor-book-c",
+      "path": "content/start/visitor-book-c/07-book-add.md",
+      "kind": "lesson",
+      "sha256": "dbf199d49b4874f86d930c30176b75dfe08b293db33beb454cd8aa052b17a44c"
+    },
+    {
+      "id": "resource-cac181ba677a521ea746772a",
+      "title": "Does reaching the end prove success?",
+      "topic": "visitor-book-c",
+      "path": "content/start/visitor-book-c/08-book-two.md",
+      "kind": "lesson",
+      "sha256": "066b9bc7a2a14b2119ca684ab341532eee71db4e02fe2ad81172b0d4333b7b38"
+    },
+    {
+      "id": "resource-409748b0676426b6a61f72b9",
+      "title": "Episode 853 · What does the verifier expect?",
+      "topic": "visitor-book-c",
+      "path": "content/videos/scripts/meet-umicom/853-book-plan.md",
+      "kind": "guide",
+      "sha256": "ff3d0b2de9d00f1143f7448a92fb4d98701db5b0ec8fc98b8dadecf9d96017cb"
+    },
+    {
+      "id": "resource-3badd11498a417d5d8bf3032",
+      "title": "Episode 854 · Where is the number of fields stored?",
+      "topic": "visitor-book-c",
+      "path": "content/videos/scripts/meet-umicom/854-book-save.md",
+      "kind": "guide",
+      "sha256": "af111dec99655659390f3e5a3c8845b69d6e0b5d6e3a33bafe68f58522d5743e"
+    },
+    {
+      "id": "resource-f578cb24c0e0e424c882ed17",
+      "title": "Episode 855 · Why write a newline for every value?",
+      "topic": "visitor-book-c",
+      "path": "content/videos/scripts/meet-umicom/855-book-heading.md",
+      "kind": "guide",
+      "sha256": "f0f0416bfdc2261f46c91bea6df9940f376c5ae890a5b298081cc7171861b56b"
+    },
+    {
+      "id": "resource-429f72142c6010becdd86d0f",
+      "title": "Episode 856 · Does a failed write skip the close?",
+      "topic": "visitor-book-c",
+      "path": "content/videos/scripts/meet-umicom/856-book-step.md",
+      "kind": "guide",
+      "sha256": "20d587d5243484450b12b87473d1cb5cdff2d8902a97446724bd8961d9e5371d"
+    },
+    {
+      "id": "resource-d2d8319b337c47fc4d12b9d9",
+      "title": "Episode 857 · When is the local variable safe to use?",
+      "topic": "visitor-book-c",
+      "path": "content/videos/scripts/meet-umicom/857-book-load.md",
+      "kind": "guide",
+      "sha256": "d789da05f46bd779842c16f2e39d878656cabdafce73c3b8b8a09321908eb10b"
+    },
+    {
+      "id": "resource-677d53c41907f142d7a565c4",
+      "title": "Episode 858 · Can the same values appear in reverse order?",
+      "topic": "visitor-book-c",
+      "path": "content/videos/scripts/meet-umicom/858-book-check.md",
+      "kind": "guide",
+      "sha256": "2fbc06542a4f2992a943e66c37a2e8429c6fe938e670c6b4dbeb9f1755509eb9"
+    },
+    {
+      "id": "resource-fb30c4f273135709fef210e5",
+      "title": "Episode 859 · How do we detect surplus text?",
+      "topic": "visitor-book-c",
+      "path": "content/videos/scripts/meet-umicom/859-book-add.md",
+      "kind": "guide",
+      "sha256": "f1ce1641b5b17320ccf72ec0b5df685b64dea111c85392166542a2f8dd4ce18c"
+    },
+    {
+      "id": "resource-c561f15001b1a4fc48be62de",
+      "title": "Episode 860 · Does reaching the end prove success?",
+      "topic": "visitor-book-c",
+      "path": "content/videos/scripts/meet-umicom/860-book-two.md",
+      "kind": "guide",
+      "sha256": "44edae57c38f25ed9eb3e157ac1b0e4b676fcb8b96fd3b7091652afef0cde941"
+    },
+    {
+      "id": "resource-89fbf36b13e6c85f41898a83",
+      "title": "save_array.c",
+      "topic": "visitor-book-c",
+      "path": "content/labs/native/c-workshop/save_array.c",
+      "kind": "example",
+      "sha256": "31f5b55bd584e57f3e98535e1d4d9c43e5f76e229a8ae7905a2608ed9ee997f8"
+    },
+    {
+      "id": "resource-2816de01b4b38419b46d38c3",
+      "title": "Read back an array of scores · expected display",
+      "topic": "visitor-book-c",
+      "path": "content/assets/illustrations/c-workshop/save_array/output.svg",
+      "kind": "image",
+      "sha256": "2faa3cfe754b28ca199d53dd3411ebebc92d4fcfe14f38c265421cb8dbc2795f"
+    },
+    {
+      "id": "resource-f1bc0677f33446697df57907",
+      "title": "What does the verifier expect? · source",
+      "topic": "visitor-book-c",
+      "path": "content/assets/illustrations/c-workshop/save_array/step-1.svg",
+      "kind": "image",
+      "sha256": "4a49fb974828ceda22ba104ddeeda3efe3783007dba8bbf1427e551526cb9b25"
+    },
+    {
+      "id": "resource-634d60532f525be7dce5fc61",
+      "title": "Where is the number of fields stored? · source",
+      "topic": "visitor-book-c",
+      "path": "content/assets/illustrations/c-workshop/save_array/step-2.svg",
+      "kind": "image",
+      "sha256": "e1586bfa0738fd9122996347c3a48796936d447d6148a7ae48d7c910efc29d48"
+    },
+    {
+      "id": "resource-ad8aefaa445928a1b9e6c1cf",
+      "title": "Why write a newline for every value? · source",
+      "topic": "visitor-book-c",
+      "path": "content/assets/illustrations/c-workshop/save_array/step-3.svg",
+      "kind": "image",
+      "sha256": "02a4237e654fd7025319d52c32bb5ab7e862fb9492ab65c7b767f87afd847f63"
+    },
+    {
+      "id": "resource-52c6eb9db28a57c6aa3a8f85",
+      "title": "Does a failed write skip the close? · source",
+      "topic": "visitor-book-c",
+      "path": "content/assets/illustrations/c-workshop/save_array/step-4.svg",
+      "kind": "image",
+      "sha256": "3d54f6e6473ed69483163779fb9b5c57cc78661fa76b8eb70f2230304d364d55"
+    },
+    {
+      "id": "resource-ec85cf14f0d5b312c683c89f",
+      "title": "When is the local variable safe to use? · source",
+      "topic": "visitor-book-c",
+      "path": "content/assets/illustrations/c-workshop/save_array/step-5.svg",
+      "kind": "image",
+      "sha256": "4626b0c16bae5862d455415f18e1255bb94b60b057146859b142ff9a58949918"
+    },
+    {
+      "id": "resource-145c73a1df99ab5beb8744eb",
+      "title": "Can the same values appear in reverse order? · source",
+      "topic": "visitor-book-c",
+      "path": "content/assets/illustrations/c-workshop/save_array/step-6.svg",
+      "kind": "image",
+      "sha256": "74cdc3f6caf55bd66f56190705bf496e73f1fe10d144295d31ea4011780a157b"
+    },
+    {
+      "id": "resource-26d65c078bd1568bc3ac71d2",
+      "title": "How do we detect surplus text? · source",
+      "topic": "visitor-book-c",
+      "path": "content/assets/illustrations/c-workshop/save_array/step-7.svg",
+      "kind": "image",
+      "sha256": "4f55852f5900ca34e0cc268c2708091acd6ff5775102e3789384b874e8f8f453"
+    },
+    {
+      "id": "resource-78c896caec9923fb3f982036",
+      "title": "Does reaching the end prove success? · source",
+      "topic": "visitor-book-c",
+      "path": "content/assets/illustrations/c-workshop/save_array/step-8.svg",
+      "kind": "image",
+      "sha256": "f8b63b4160de0c2d72732208d0d8abe0fef4c7d0708caf2d529aedf292b37202"
+    }
+  ]
+}

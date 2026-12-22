@@ -14,11 +14,11 @@ A UTXO model tracks discrete unspent outputs; an account-based model tracks bala
 
 ## Step-by-step worked example
 
-Alice owns two unspent outputs worth 4 and 6 units. A proposed 7-unit payment spends the 4+6 outputs, creates 7 for the recipient and 3 as change, ignoring fees. The state is updated only after validity/consensus policy.
+Two unspent outputs have values of 4 and 6 units. Trace a transaction that uses both as inputs and creates two new outputs, 7 for the recipient and 3 as change. For this example the fee is zero. Check the totals first. Both sides add to 10. Then check that the referenced outputs are still unspent and that each spending condition is satisfied.
 
 ## Practical task
 
-Explain why a history Merkle root alone cannot tell whether Alice’s balance is spendable.
+Explain why a history Merkle root alone cannot tell whether a particular output is still unspent.
 
 ### Worked answer and reasoning
 
@@ -44,3 +44,8 @@ The reusable C23 implementation is owned by Umicom Framework. Its existing SHA-2
 - [Next lesson](018-compare-replication-and-consensus-after-network-partition.md)
 
 *Service to Many Leads to Greatness.*
+
+<!-- Distinguish the unspent output from the evidence needed to spend it. The earlier wording is retained for comparison.
+Alice owns two unspent outputs worth 4 and 6 units. A proposed 7-unit payment spends the 4+6 outputs, creates 7 for the recipient and 3 as change, ignoring fees. The state is updated only after validity/consensus policy.
+Explain why a history Merkle root alone cannot tell whether Alice’s balance is spendable.
+-->

@@ -5,14 +5,35 @@ hide:
 
 # Introduction to Computers
 
-The course is for absolute beginners, so we are starting from the very basics
-If you already know what a keyboard, mouse,  monitor, processor, memory and storage like hard disks, USB, and SSD drives are, and you know what is meant by input and output devices, then you can skip the introduction to computers step and move to using a text editor like Notepad or progress to IDE's (Integrated Development Environments). We highly recommend you follow the courses, lessons and steps in order, and if anything is not clear, please reach out with feedback so we can make improvements to our courses.
-
-To follow the steps, use a Windows, Ubuntu or Mac computer with its built-in text editor and create a folder where you can save files.
+Open a text editor, type a letter and find out how the computer stores it. The eight lessons take you from the first keypress to reading the saved characters as numbers. You can follow the screen illustrations or use the text editor on your own computer.
 
 ## Lessons in order
 
-1. [Introduction to Computers and Applications](01-learning-at-your-own-pace.md)
+1. [Introduction to Computers and Applications](01-learning-at-your-own-pace.md) · [Video script 5](../../videos/scripts/meet-umicom/05-start-a-handover-note.md)
+2. [Edit a line of text](02-input-instructions-and-results.md) · [Video script 6](../../videos/scripts/meet-umicom/06-edit-one-word.md)
+3. [Save a file and find it again](03-files-folders-and-saving.md) · [Video script 7](../../videos/scripts/meet-umicom/07-save-the-note-where-you-can-find-it.md)
+4. [What changes when you save?](04-memory-storage-and-information.md) · [Video script 8](../../videos/scripts/meet-umicom/08-keep-the-original-and-work-on-a-copy.md)
+5. [Follow instructions and check the result](05-instructions-and-checking.md) · [Video script 9](../../videos/scripts/meet-umicom/09-a-rule-for-the-equipment-return.md)
+6. [Read a file in a terminal](06-commands-without-mystery.md) · [Video script 10](../../videos/scripts/meet-umicom/10-read-the-note-in-a-terminal.md)
+7. [Follow a file request through the operating system](07-applications-os-and-kernel.md) · [Video script 11](../../videos/scripts/meet-umicom/11-why-the-terminal-shows-the-old-note.md)
+8. [How does a computer store a letter?](08-choose-your-next-project.md) · [Video script 12](../../videos/scripts/meet-umicom/12-find-the-right-answer-in-the-handover.md)
+
+## After lesson 8
+
+[From computers to C](../../start/computer-to-c/index.md) follows the processor, memory, storage and input devices. Keep your text file for the [byte inspection exercise](../../start/computer-to-c/inspect-a-text-file-byte-by-byte.md).
+
+[Standalone course](../../courses/learning-computer-architecture/index.html) · [Earlier reading and paper activities](../../courses/computing-from-the-beginning/lessons/01-learning-at-your-own-pace.html)
+
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+# Introduction to Computers
+
+Start with the keyboard, screen, processor, memory and storage. Then use a text editor to make a handover note, save it, update it and find it again.
+
+To follow the steps, use a Windows, Ubuntu or Mac computer with its built-in text editor and a folder where you can save files. If you are reading on a phone, the examples show what should appear at each step.
+
+## Lessons in order
+
+1. [Meet your computer and open an application](01-learning-at-your-own-pace.md)
 2. [Edit a line and add the charger](02-input-instructions-and-results.md)
 3. [Save the note and find it again](03-files-folders-and-saving.md)
 4. [Keep an original and edit a copy](04-memory-storage-and-information.md)
@@ -23,10 +44,12 @@ To follow the steps, use a Windows, Ubuntu or Mac computer with its built-in tex
 
 ## After lesson 8
 
-Continue with [From computers to C](../../start/computer-to-c/index.md). Its first lesson identifies the parts that hold and process your note.
+Continue with [From computers to C](../../start/computer-to-c/index.md). Its first lesson identifies the parts that held and processed your note.
 
 [Standalone course](../../courses/learning-computer-architecture/index.html) · [Earlier reading and paper activities](../../courses/computing-from-the-beginning/lessons/01-learning-at-your-own-pace.html)
 
+
+-->
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # Introduction to Computers
 
@@ -49,8 +72,8 @@ Keep a private note of your place; this course does not track progress automatic
 
 Continue with [From computers to C](../../start/computer-to-c/index.md). Begin with the parts of a computer, networking and binary. Learn how processors follow instructions before trying Assembly and C.
 -->
+
+
 <!-- The earlier link jumped directly to C. The ordered course teaches the computer, binary and Assembly foundations before reaching the C lessons.
 [Learning C: For beginners](../learning-c/index.md) follows this foundation with small worked programs. Every new concept is introduced before the OS and Kernel source exercises use it.
 -->
-
-

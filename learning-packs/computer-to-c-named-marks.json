@@ -1,0 +1,2055 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.computer-to-c-named-marks",
+  "title": "Managing named bookmarks in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-86466eaf858fadc1f4d91aa6",
+      "title": "Managing named bookmarks in C",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/index.md",
+      "kind": "guide",
+      "sha256": "05971f633705107301647bff54d96c996726fcbb94a87cc1d7eb25bdc5673a12"
+    },
+    {
+      "id": "resource-62016e1f58c0e4a04252be24",
+      "title": "Open a C file in the editor",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/screenshots/c-average-open-command.png",
+      "kind": "image",
+      "sha256": "552096a67ffaf24b2441d0fcd29d9376564bdbc829a60948ed5f32ffde8ef7c0"
+    },
+    {
+      "id": "resource-17459558dcfa321dde224365",
+      "title": "Visual Studio Code showing an empty C file",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/screenshots/c-average-empty-editor.png",
+      "kind": "image",
+      "sha256": "76a74af533c379de64f29a2236ec524a21f7bd2c37d092e7a0c1f7e5ec5e35e0"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058ccbe",
+      "title": "PowerShell choices in Windows Search",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "resource-d699e17ec36917266f81e37c",
+      "title": "Set up the bookmark examples",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/00-files.md",
+      "kind": "lesson",
+      "sha256": "f4fc0c7983ad1964a314916023cddd2eb6579065b2e05dbf0eb9a187ee68a2bd"
+    },
+    {
+      "id": "resource-30a721e142a5b55f271dcdc8",
+      "title": "Give two bookmarks different names",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/01-two-names.md",
+      "kind": "lesson",
+      "sha256": "d8752cae1f404741fe57f3a0f6014007df60a98db0135cbc57530552eb50da3f"
+    },
+    {
+      "id": "resource-7d65dcdfe90655cd24d7f158",
+      "title": "List the occupied places in order",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/02-read-the-list.md",
+      "kind": "lesson",
+      "sha256": "b1be52b33e3c0ecda2d8f4496da3e1be23f7edd4e32de57db49f15cb3702b2fd"
+    },
+    {
+      "id": "resource-edbcd40919f86dfe3fefad88",
+      "title": "Compare the whole bookmark name",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/03-match-a-name.md",
+      "kind": "lesson",
+      "sha256": "459ed5714f87fa10c6fac70c6929fe0455eb93b7636475e777d32af11f9c4b5e"
+    },
+    {
+      "id": "resource-a8bbef724039506a8bc57fb8",
+      "title": "Handle a name that nobody saved",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/04-missing-name.md",
+      "kind": "lesson",
+      "sha256": "12cecf7553ed99ec05b582b6ad045e4531b1928180e33d14fd8f4b038be9a970"
+    },
+    {
+      "id": "resource-a0c836b788489d0dc9d87df4",
+      "title": "Copy a label before typing another one",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/05-keep-a-copy.md",
+      "kind": "lesson",
+      "sha256": "9e434b24b66fd6e138fe800251cd5362ef94ff55736b16c83144d65f00a1cdda"
+    },
+    {
+      "id": "resource-491ea4947b58551b4e16862b",
+      "title": "Leave space for the end of a name",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/06-name-space.md",
+      "kind": "lesson",
+      "sha256": "0eb3fe5f2d750f987270e02964995d95c824f86023eb7d2509634daefc8dc14d"
+    },
+    {
+      "id": "resource-a2d9ae5db55f74cb1941819d",
+      "title": "Check spaces and letters in a name",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/07-name-rules.md",
+      "kind": "lesson",
+      "sha256": "140df1e3caa2102ef7a5593eccdc54368f5d002acba3d856e095b3b61e8e97a2"
+    },
+    {
+      "id": "resource-b67778ac21704e67e37b5140",
+      "title": "Put a new name in the next free place",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/08-add-a-card.md",
+      "kind": "lesson",
+      "sha256": "97b165ac1d27cbd59e40a6dd153d2b237d98f11813ceeecf141fbd612606b60e"
+    },
+    {
+      "id": "resource-2e9b584b7d5c341c63928fb8",
+      "title": "Keep an existing name when another request arrives",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/09-same-name.md",
+      "kind": "lesson",
+      "sha256": "5d64c69615e78590e84da3b955eefb5e2919cabd80859f79fbb5022a13ec2170"
+    },
+    {
+      "id": "resource-cb611bedb179e2797627da6a",
+      "title": "Find all names for one photograph",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/10-one-photo.md",
+      "kind": "lesson",
+      "sha256": "a690544c766b9db8abd61e83c545e71b38462dcfd44f4284a21c523ec38ec0dd"
+    },
+    {
+      "id": "resource-eeb06358677cdd090447813a",
+      "title": "Check the limit before adding a card",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/11-full-shelf.md",
+      "kind": "lesson",
+      "sha256": "d680697db5a015ab2cde894ee4dbb20afeef152d609d10f9a3f8c5dcf063c227"
+    },
+    {
+      "id": "resource-c194142cecec9414279b2ff7",
+      "title": "Open a named photograph in the current guide",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/12-find-by-label.md",
+      "kind": "lesson",
+      "sha256": "e1a27dd41edc1ba0c423d437b93a3c61a1f39334c2b1b52f0330daf6550c169d"
+    },
+    {
+      "id": "resource-a2ce202deef9ddbf5c1791ea",
+      "title": "Rename one bookmark in place",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/13-new-label.md",
+      "kind": "lesson",
+      "sha256": "d10a72b851a5f6741181edfb2b0a26b2e82d91dd4e80b816424885d4d562cf9b"
+    },
+    {
+      "id": "resource-a2dffa89e11e9b2d66ebc154",
+      "title": "Distinguish an unchanged name from a clash",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/14-rename-decisions.md",
+      "kind": "lesson",
+      "sha256": "1ef3432cc00cb967807b37ac32d3cf4defba36f900fb57f6d10947f1aaf57f86"
+    },
+    {
+      "id": "resource-97a571a4745645040d76eb1b",
+      "title": "Point one name at another photograph",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/15-move-one-mark.md",
+      "kind": "lesson",
+      "sha256": "928666d4b1597c46ad67ef146d427f2fdfd69621ebf3578e725dc921c94d62b6"
+    },
+    {
+      "id": "resource-fa08da7203e6e39679680134",
+      "title": "Close a gap without losing the order",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/16-close-the-gap.md",
+      "kind": "lesson",
+      "sha256": "5ce0692e27e660af459011eec19806b6d937480784f8b849e2b221fdfe800f7d"
+    },
+    {
+      "id": "resource-22e229f043bd4d1135cbcfb5",
+      "title": "Find the name again after an edit",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/17-look-again.md",
+      "kind": "lesson",
+      "sha256": "b94cafe295e6d7e94e200f77f5ff0b538c130053ea513b1dd450b75be738fea2"
+    },
+    {
+      "id": "resource-eb0f254bc7da3110c9fbff2d",
+      "title": "Keep one previous list for Undo",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/18-undo-one-edit.md",
+      "kind": "lesson",
+      "sha256": "dae5842cdba8ff4ac95df90ffb1d5b62f24d4ceffb13408abd37bbb13dbc6851"
+    },
+    {
+      "id": "resource-32ac12651c473224c952484e",
+      "title": "Read a complete name at the keyboard",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/19-type-a-name.md",
+      "kind": "lesson",
+      "sha256": "7f6613b1f778e2150a668e2f0f1b67b7a1e68d15a1049f9743d71ead0fddde4c"
+    },
+    {
+      "id": "resource-3281459c308653363f78efec",
+      "title": "Separate a name from a number",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/20-find-an-equals.md",
+      "kind": "lesson",
+      "sha256": "b83001e8495cdcb169254bf2ab1d00a7330b1f11f8005b993cb1eac277fb85b0"
+    },
+    {
+      "id": "resource-b21aac9ff5ad56acab2756dd",
+      "title": "Accept a complete name and number together",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/21-type-one-card.md",
+      "kind": "lesson",
+      "sha256": "bcd0122a17f0c5f9cc8155f8afc1a3e2b09407a8c05e99bde64e3c1a7017c81c"
+    },
+    {
+      "id": "resource-c293715d1b89f7d29b15bea2",
+      "title": "Save the current visit under a typed name",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/22-name-the-view.md",
+      "kind": "lesson",
+      "sha256": "5736bf68dfdec52eba006d094a395cbce2ff8298e46605c98a06c23ee99e4622"
+    },
+    {
+      "id": "resource-67a140b0ba6a6400d9d7ca2b",
+      "title": "Reopen a label and return to the previous picture",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/23-ask-by-name.md",
+      "kind": "lesson",
+      "sha256": "67adce963c5891bdf0e79cb4f6866a30e37b93f867dbe9b8c175916d26c0d63d"
+    },
+    {
+      "id": "resource-47d61215916914b82eabe939",
+      "title": "List the names before asking for one",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/24-two-requests.md",
+      "kind": "lesson",
+      "sha256": "148abafe15c3e4e7f607b2da99ac0ce330408d1d74bdf438b60c2309b09d1b7b"
+    },
+    {
+      "id": "resource-d96ea6979c2205ce02b85716",
+      "title": "Read the collection name before the first card",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/25-read-the-header.md",
+      "kind": "lesson",
+      "sha256": "9e51eb9658281a3d2e044c2dc50cba8c5d086c29aedd93e19bf633f411670979"
+    },
+    {
+      "id": "resource-a933842672f591fc7870430b",
+      "title": "Report the first card that needs attention",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/26-problem-line.md",
+      "kind": "lesson",
+      "sha256": "ccaa8e9847edf1da24cd4279b49adce4c0d17ad206131a7bc7e405d4c753e71f"
+    },
+    {
+      "id": "resource-6c712d0e7bb476ad0780c8b4",
+      "title": "Keep the working list when a file fails",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/27-keep-my-list.md",
+      "kind": "lesson",
+      "sha256": "5f6814d6d8e429554f09fea90aeddb2049d45785f8681db4b7c2924088e136a1"
+    },
+    {
+      "id": "resource-89953a67e3d4d060006290fe",
+      "title": "Check the longest bookmark line",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/28-longest-line.md",
+      "kind": "lesson",
+      "sha256": "3d03c89a55732fefccb18d31555c538de72c10de759e8bf7d85327f6a7d33a14"
+    },
+    {
+      "id": "resource-51814477a283f7e524610430",
+      "title": "Create a new bookmark file",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/29-write-a-list.md",
+      "kind": "lesson",
+      "sha256": "086b7782982b0e3ef1156d8e65ad262d9466f6ace664d786d6c535f918b837b2"
+    },
+    {
+      "id": "resource-ddf755e59f10ce9fb5d4aafd",
+      "title": "Check every saved name and number",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/30-read-it-back.md",
+      "kind": "lesson",
+      "sha256": "4cc4f2ff3234dce121dc9276094c7ed81a5542891361a093e68300360abe420d"
+    },
+    {
+      "id": "resource-4599cefa5d467d84a4a1d167",
+      "title": "Tell an empty list from an unreadable one",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/31-blank-list.md",
+      "kind": "lesson",
+      "sha256": "37a2da351232adc8cef0542b6ade4ec6c60be02ea39e7215b1ec7119dcf1e54a"
+    },
+    {
+      "id": "resource-ff3bc66d5dd30d08053aa2fe",
+      "title": "Check all the names against a shorter guide",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/32-check-the-edition.md",
+      "kind": "lesson",
+      "sha256": "34816034e8dc1479ef088a8cae463c5509b6cf9aa943a9e4e904420fc970a462"
+    },
+    {
+      "id": "resource-f4d8027a67e872872291dd4d",
+      "title": "Separate a name from a command",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/33-open-by-prefix.md",
+      "kind": "lesson",
+      "sha256": "bf993cbe07e8eccff0068e21b57114ed18671537f90523f3bd817c9587ca5222"
+    },
+    {
+      "id": "resource-98e844c35a8ad6a63410b854",
+      "title": "Put a name on the current picture",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/34-name-on-screen.md",
+      "kind": "lesson",
+      "sha256": "a419989e2bed2c19d401836723344423f2ec1effa0a71d927460c446af56ec65"
+    },
+    {
+      "id": "resource-17bcc0be15c0f56f0e82fda9",
+      "title": "Browse, name and reopen photos at the keyboard",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/35-desk-requests.md",
+      "kind": "lesson",
+      "sha256": "9c8fb078b755c3e91459b661eec06054cf861300f2a2e147cf196956f4e8e941"
+    },
+    {
+      "id": "resource-61436ef8722cda1c91322cfc",
+      "title": "Save a list and use it in a second session",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/36-named-viewer.md",
+      "kind": "lesson",
+      "sha256": "5d7868b3bbbf2e30dc1c0831c99d386128fc0f6c9c4025f386e47d01217b2235"
+    },
+    {
+      "id": "resource-1f745b1b222df636b4495c31",
+      "title": "Compare two bookmarks before combining lists",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/37-compare-a-pair.md",
+      "kind": "lesson",
+      "sha256": "f2a7b8293cfd62cbc762b9b0bd9c36de400804194ae29bcefd08b0e961d5db03"
+    },
+    {
+      "id": "resource-3368d5636f8a57dfcaede6cc",
+      "title": "Combine lists that share a bookmark",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/38-combine-two-lists.md",
+      "kind": "lesson",
+      "sha256": "ad5a53895630e3388baa6744a2e2c80cc6b8c7eafcd3ea523b55de492927679a"
+    },
+    {
+      "id": "resource-27ad75026ed104974e5edf9c",
+      "title": "Keep both lists when the last name clashes",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/39-stop-at-a-clash.md",
+      "kind": "lesson",
+      "sha256": "b12bb88ba55d890338e8d8bed7d3bf6f2dcc01c5aeb493cccb8a1ec6376ee027"
+    },
+    {
+      "id": "resource-e6742c0dd00e4e75303a4b24",
+      "title": "Save the combined list and read it back",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/start/computer-to-c/named-marks/40-third-copy.md",
+      "kind": "lesson",
+      "sha256": "0933e3ccfaf5bd87352cf3046acecd8c704550c420a58ffc667f60fa7623ff71"
+    },
+    {
+      "id": "resource-21d690b1b33ff0fd05737e4c",
+      "title": "Leave a photo list for the next person",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/simple-steps/share-a-list.md",
+      "kind": "guide",
+      "sha256": "ccbb9846973d852fb29222c8978f2be8d4a3c6469c87a1fc2f4534e6fee8a690"
+    },
+    {
+      "id": "resource-de43d7c6e8d7700718151804",
+      "title": "Photo viewer commands and messages",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/wiki/named-marks.md",
+      "kind": "guide",
+      "sha256": "bdb038960ffe7fd5435f1ca505f17bf35bcad7df315d627fe5914ecc07f6fbad"
+    },
+    {
+      "id": "resource-d717fcd81332d69c3fd2c7f2",
+      "title": "Office conversation 313 — Sammy, whose bookmark am I opening?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/313-two-names.md",
+      "kind": "guide",
+      "sha256": "326871a144af99a0a998fc6aaa1345b8c80932a79ce377885391a48c235a0c82"
+    },
+    {
+      "id": "resource-1e6200f469766c1a8a2d4c15",
+      "title": "Office conversation 314 — Do I need a new print statement for every bookmark?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/314-read-the-list.md",
+      "kind": "guide",
+      "sha256": "4043ba0a6e6fd3e48575e0c5db622846d6694bcb5eba048833828f45c1e0cb7e"
+    },
+    {
+      "id": "resource-0ac3671990712f9d3f609fb5",
+      "title": "Office conversation 315 — Why did lift open the lift lobby?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/315-match-a-name.md",
+      "kind": "guide",
+      "sha256": "bd3b0ee9a6f0ec8b154a040f761e2c6ac9049d087aeb11ee1740e45fca51c32d"
+    },
+    {
+      "id": "resource-95792959913e3e28ae6655a3",
+      "title": "Office conversation 316 — Why do I keep getting the first photo?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/316-missing-name.md",
+      "kind": "guide",
+      "sha256": "643a1c02d8972cff8936c2a5f423f60b974481756bedd50dc6e0afa691778ef2"
+    },
+    {
+      "id": "resource-e68a925d11baf0e304ae4379",
+      "title": "Office conversation 317 — How did both labels change at once?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/317-keep-a-copy.md",
+      "kind": "guide",
+      "sha256": "0283aa997f8b110953173df4d57db5a324d4510e4ca80f1f83b96f7a9a04fceb"
+    },
+    {
+      "id": "resource-3a873e6439bb55031b976a6d",
+      "title": "Office conversation 318 — Will twelve letters fit in twelve spaces?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/318-name-space.md",
+      "kind": "guide",
+      "sha256": "14ecf690926853224db811e745b57050d177426eef8c4f6ecb8abf73bd722060"
+    },
+    {
+      "id": "resource-c4bd06605c303d5207cd2daf",
+      "title": "Office conversation 319 — Why can I see two names that look exactly alike?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/319-name-rules.md",
+      "kind": "guide",
+      "sha256": "229959e0b52b10ea594e1ae0d91320f35064ed18a0af9d118801012aa051f115"
+    },
+    {
+      "id": "resource-405d896beccbbd75f4f0d1b5",
+      "title": "Office conversation 320 — Can I reuse the same box for the next name?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/320-add-a-card.md",
+      "kind": "guide",
+      "sha256": "17e13b1cd582f5c0a3fe80227b8e6b072827f6c54a0c46f946e92d1f1446d7af"
+    },
+    {
+      "id": "resource-d1833aa3de4b0d9cc20c4a61",
+      "title": "Office conversation 321 — Which photograph wins if we both call it entrance?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/321-same-name.md",
+      "kind": "guide",
+      "sha256": "dbba13f625a7d94a1d79e5412ebe6f2cfbff2736d4c4a20eefa761c7afc3d5ef"
+    },
+    {
+      "id": "resource-3042947119eed26770d78b53",
+      "title": "Office conversation 322 — Can I call the same photograph something else?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/322-one-photo.md",
+      "kind": "guide",
+      "sha256": "074a04f0ce8936f92074dba826e991dd766aac8c0be55412aaac14ba2c195c0d"
+    },
+    {
+      "id": "resource-cee84269e390c5c73eaedeab",
+      "title": "Office conversation 323 — What should I do when all four places are taken?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/323-full-shelf.md",
+      "kind": "guide",
+      "sha256": "d33bf54ddf11b4143f8a9590f1e1882f5481e24da8b9c0bad33efc76183d6592"
+    },
+    {
+      "id": "resource-29c7dc495e2f81835cdfbb44",
+      "title": "Office conversation 324 — What page is my bookmark on today?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/324-find-by-label.md",
+      "kind": "guide",
+      "sha256": "0d1b80a222f768c082b4f5058dd49d20f87c7bf20345e35286ed21268baf95b0"
+    },
+    {
+      "id": "resource-ff3650dd93188a1b0502613d",
+      "title": "Office conversation 325 — Can I change entrance to west door without losing the picture?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/325-new-label.md",
+      "kind": "guide",
+      "sha256": "206cb644c1e2d7c4901feba23d1bd3e9d910a844f3475c2acc1c81d981c87a2b"
+    },
+    {
+      "id": "resource-d21469a611a9eee7cc68edd0",
+      "title": "Office conversation 326 — Why is the same name sometimes all right?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/326-rename-decisions.md",
+      "kind": "guide",
+      "sha256": "066226a92c33c6e0eedcb4deda8260db04f8cbd5f6ed222b2f3e91fa5de3c34a"
+    },
+    {
+      "id": "resource-8d38220eec6a57eb087ed080",
+      "title": "Office conversation 327 — If the meeting point moves, do the drivers move too?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/327-move-one-mark.md",
+      "kind": "guide",
+      "sha256": "ae30ecd78ec436a6331bc064da88e088d9bb90e3e59689f33fe1473c13d6c19a"
+    },
+    {
+      "id": "resource-abf55fafb5eb1bbba3931a0b",
+      "title": "Office conversation 328 — If I take out the middle card, where does the next one go?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/328-close-the-gap.md",
+      "kind": "guide",
+      "sha256": "0795dbe1c9dbfa19e3d12f425950f98a37fb4865c8cc36dc9fa97398c2a76981"
+    },
+    {
+      "id": "resource-b03c6afcd1545316b5647b1e",
+      "title": "Office conversation 329 — Why did the same position open another photograph?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/329-look-again.md",
+      "kind": "guide",
+      "sha256": "9914edcb446ddbec23cd8bc2c016ad3b32607334d7e8947fb55ac5a2f61379c0"
+    },
+    {
+      "id": "resource-be2f8e81ff501e5b3658abd0",
+      "title": "Office conversation 330 — Can you put the list back the way it was?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/330-undo-one-edit.md",
+      "kind": "guide",
+      "sha256": "bd201b949e18d6e49392cc12be348b2ea1392b70018615ab55d4640f5f8272e9"
+    },
+    {
+      "id": "resource-4c9acd5fdfe98e8b024f5eea",
+      "title": "Office conversation 331 — Can I type west door with a space in the middle?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/331-type-a-name.md",
+      "kind": "guide",
+      "sha256": "32c73b96a126b0c240aea735e7931ddc21e2cc8c4f86ce809da1e3d62c4f8d82"
+    },
+    {
+      "id": "resource-ad4b79c7ae349e527bb55f47",
+      "title": "Office conversation 332 — How does it know where the name finishes?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/332-find-an-equals.md",
+      "kind": "guide",
+      "sha256": "89eb75b9a869759c9d97827f4929328e8037ffa01ed88ab8d283c0c197b43e20"
+    },
+    {
+      "id": "resource-6df9f6948656ce6933473dfb",
+      "title": "Office conversation 333 — Is the number seventeen or seventeen B?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/333-type-one-card.md",
+      "kind": "guide",
+      "sha256": "6f1bdb15cf9776421f7e4c0f9fc6e66b342323be5daaa3618d0149a6a3fc252c"
+    },
+    {
+      "id": "resource-0ca7eedaf504ae0c0de0153e",
+      "title": "Office conversation 334 — Do I have to type the photo number again?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/334-name-the-view.md",
+      "kind": "guide",
+      "sha256": "dc9657e7a2aa9ef99cc6c0c6cec6c14e7a59e6ec9f75f19d421d523674c189e4"
+    },
+    {
+      "id": "resource-89994fbeeca9d0cbfbb48da0",
+      "title": "Office conversation 335 — Can I go back after opening a bookmark?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/335-ask-by-name.md",
+      "kind": "guide",
+      "sha256": "706b0a95d73ebd0ff89a64352628c38da56ae45e3840e1fd283df6f2014c7784"
+    },
+    {
+      "id": "resource-b1c54cffb940e7d8861b8eff",
+      "title": "Office conversation 336 — How do I know which bookmarks are still available?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/336-two-requests.md",
+      "kind": "guide",
+      "sha256": "c8284bc94c7782e8146a0ea01b9490e60ec63cb9c933857a97695e32abf3d25b"
+    },
+    {
+      "id": "resource-1d31d0aba10c9230638d5709",
+      "title": "Office conversation 337 — Which desk sent me this list?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/337-read-the-header.md",
+      "kind": "guide",
+      "sha256": "e0c7c2b11faae3491e4168c17307b38188cb0308531f6f285c47bbec59e3ee5f"
+    },
+    {
+      "id": "resource-a8dd4e7cefef8e4d29c70393",
+      "title": "Office conversation 338 — Which line do you want me to correct?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/338-problem-line.md",
+      "kind": "guide",
+      "sha256": "024e76c6f2eb014b872d97b6e2dd16b757f9129c0b1877821b00f4af2e0aa02c"
+    },
+    {
+      "id": "resource-3b392884cf48093b29214e41",
+      "title": "Office conversation 339 — Did you just replace my good list with half a file?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/339-keep-my-list.md",
+      "kind": "guide",
+      "sha256": "ab9e2bf68c270c969ebd3b9218d131258eb376de094fbc87c669d53f58d60335"
+    },
+    {
+      "id": "resource-4e3f2c0a093545fe3cad5558",
+      "title": "Office conversation 340 — Will the last digit fit?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/340-longest-line.md",
+      "kind": "guide",
+      "sha256": "df04070a49f18498da74ce35d9af74f5629970cd8d1d9f77469ac255d4cc9503"
+    },
+    {
+      "id": "resource-99dff5a127e3c7139eec333c",
+      "title": "Office conversation 341 — Can I save this list without losing yesterday’s?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/341-write-a-list.md",
+      "kind": "guide",
+      "sha256": "c5176706ae83c5557c5ecdca0b80d742ffdff2b83ca85f89a20f0c105ee49c2c"
+    },
+    {
+      "id": "resource-22ff4ca12dc43bdfb94237b3",
+      "title": "Office conversation 342 — How do I know both names came back?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/342-read-it-back.md",
+      "kind": "guide",
+      "sha256": "dbc376d11e04172b8c8289dd51198a28ba4db541fc07b389c10e997ad6d089d7"
+    },
+    {
+      "id": "resource-f24e2674a49192f1917f720e",
+      "title": "Office conversation 343 — Why is the first line still there?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/343-blank-list.md",
+      "kind": "guide",
+      "sha256": "889c7bb80ea85035a8ce4a7f7fc6d1643b8237ceadbd6fc7c175926cac5eb4f2"
+    },
+    {
+      "id": "resource-79458cc5cccc23bff88d968e",
+      "title": "Office conversation 344 — Will my bookmarks work in the pocket guide?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/344-check-the-edition.md",
+      "kind": "guide",
+      "sha256": "cfc89187117f99ffdea8be3449e5e687533fa0faa8eba90b2544ae75ef7e1156"
+    },
+    {
+      "id": "resource-ad192a209e4154e7f0c5dc79",
+      "title": "Office conversation 345 — What if I call a bookmark b?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/345-open-by-prefix.md",
+      "kind": "guide",
+      "sha256": "f5a365ea832405ef45794785046cfdbd974b0975ab690c5fcb4a92089778dff1"
+    },
+    {
+      "id": "resource-4f480ff9aa15028d1a4098b5",
+      "title": "Office conversation 346 — Can I save the picture I’m looking at?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/346-name-on-screen.md",
+      "kind": "guide",
+      "sha256": "7a246d127f7705dce9b47c6f55bd039d7ff7e3a2c02d1143aca81167de0015d1"
+    },
+    {
+      "id": "resource-aab22170c6c9fd1b4371df30",
+      "title": "Office conversation 347 — Can I still go forward after a typing mistake?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/347-desk-requests.md",
+      "kind": "guide",
+      "sha256": "4d209425e0f6ec5d56ed905c20e1aa008303c83ed79bef75b292a37e8d52aacf"
+    },
+    {
+      "id": "resource-bd91f87803151776f176e4cc",
+      "title": "Office conversation 348 — Will both names be there in the morning?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/348-named-viewer.md",
+      "kind": "guide",
+      "sha256": "ccfd90ae9a403d90cae9ada6e56a04f4d271e5e8f8c41c05536cb45cfcb5d468"
+    },
+    {
+      "id": "resource-4205e378d38470d49f0a5779",
+      "title": "Two jobs, two bookmarks",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-two-names-desk.png",
+      "kind": "image",
+      "sha256": "d1f9cd23aa182649c8dd55839a39b043bb5f0452374410be9cf304dd77225b84"
+    },
+    {
+      "id": "resource-2a4437851bb731eed9c7ee36",
+      "title": "Read a member with a dot",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-two-names-result.png",
+      "kind": "image",
+      "sha256": "969af71a0dc78644042668a4b684322c520212cf502f36182310f11550e84b9b"
+    },
+    {
+      "id": "resource-1d7f3fc447b18a02ea26828d",
+      "title": "Read the occupied places",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-read-the-list-desk.png",
+      "kind": "image",
+      "sha256": "cce27024f1ad82783ad4df95a4ddaa98d14a9720a8ce50652942723924ad3987"
+    },
+    {
+      "id": "resource-d318b026e53b3fa593dadc0e",
+      "title": "The third pass through the loop",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-read-the-list-result.png",
+      "kind": "image",
+      "sha256": "db33d903be92e80e178c82f6932e22f31a82f443ee656640104aa84d97e43c9d"
+    },
+    {
+      "id": "resource-c172cc064677df382fdb5179",
+      "title": "Look after the fourth letter",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-match-a-name-desk.png",
+      "kind": "image",
+      "sha256": "32eaebd24f66c1a7300300bc44bc048105237d08a542b36d4c9fdc511d097670"
+    },
+    {
+      "id": "resource-84a8dfc4d2c81a57c79d0be1",
+      "title": "Three comparisons",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-match-a-name-result.png",
+      "kind": "image",
+      "sha256": "b738b6ea0a605c2c764f8751cfeaa24c275bad368ce290416a7a8aa0d15f31c2"
+    },
+    {
+      "id": "resource-880d1d2ec3d930bce84d5f24",
+      "title": "Three names and a stopping point",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-missing-name-desk.png",
+      "kind": "image",
+      "sha256": "c869d8f1b7e82b1036f2340b9ba82243e5af0679c09f561613dd7df7ed8fe23d"
+    },
+    {
+      "id": "resource-b3faa0840078774ecc3691a3",
+      "title": "Check a missing name",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-missing-name-result.png",
+      "kind": "image",
+      "sha256": "a370fccbfff588714b8e3b99173f4014eaa64507be8aa8c00f17bed5245b4ef5"
+    },
+    {
+      "id": "resource-b10d51fc0974b038af629670",
+      "title": "The address and the copy",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-keep-a-copy-desk.png",
+      "kind": "image",
+      "sha256": "dd1f62a0b7bf218c6ac51136f93817dfebb0d8c6afbe17953e91c0d773e4512c"
+    },
+    {
+      "id": "resource-d5b8da01e6209d49c6c24750",
+      "title": "Read before and after",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-keep-a-copy-result.png",
+      "kind": "image",
+      "sha256": "851578c984c2b2c8943674e1bd8ae58b807a833a3ca27dce022d1dc8151369d5"
+    },
+    {
+      "id": "resource-9381be5063b269d813732326",
+      "title": "A place for the end marker",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-name-space-desk.png",
+      "kind": "image",
+      "sha256": "b8ec02c722b74670cdbb2256f4643075cefeb2b458f32433d650e04dbabb9a6f"
+    },
+    {
+      "id": "resource-ce7f9d097e2b5a31de63b045",
+      "title": "One extra letter",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-name-space-result.png",
+      "kind": "image",
+      "sha256": "543570a15752292c275853e10a3cc7db97cb01930ba668c3faadfd2ade001d88"
+    },
+    {
+      "id": "resource-49190d6012630202b4ac37bc",
+      "title": "Find the extra space",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-name-rules-desk.png",
+      "kind": "image",
+      "sha256": "9c10f4659d207eae15da6cf7d05d7c53f41d5ecbdc9443d2876a55600b742e73"
+    },
+    {
+      "id": "resource-a872ed77f9b9959b97ad2292",
+      "title": "Choose a spelling",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-name-rules-result.png",
+      "kind": "image",
+      "sha256": "1e2b0db44c9ede86eee44c50eae6f4a66fafdbf19f92e62bd8d7f08755b63985"
+    },
+    {
+      "id": "resource-6a87c4cb75e8f8c44726b4ac",
+      "title": "Fill from the left",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-add-a-card-desk.png",
+      "kind": "image",
+      "sha256": "b6f97147ecfd52fbdbdf2ec9c047bf3460461bbcdf9bb2de4a32107c69b75fc9"
+    },
+    {
+      "id": "resource-3fff121c7066defdf07db95c",
+      "title": "Follow the count",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-add-a-card-result.png",
+      "kind": "image",
+      "sha256": "a1a79825c62f7b7b44e14e0777fcf9e7f565ba664ae4d38875a4ca37401e1517"
+    },
+    {
+      "id": "resource-4893ddd60c6049b2654a5df4",
+      "title": "One name requested twice",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-same-name-desk.png",
+      "kind": "image",
+      "sha256": "f7eb8555fb8d002db3837804bd0dfbb14f8340d41293a4be2ed5da0c0017c8df"
+    },
+    {
+      "id": "resource-35146f7b5dab6d4836ab5282",
+      "title": "Check the original after a refusal",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-same-name-result.png",
+      "kind": "image",
+      "sha256": "7be69adc7a3b0bd3d836397a29e0db8ab6be1f898b5c33e298a225a7e59058ca"
+    },
+    {
+      "id": "resource-43022cb2d87b32beb86b0200",
+      "title": "Read by picture number",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-one-photo-desk.png",
+      "kind": "image",
+      "sha256": "2cbfc25aba2691f15625a1eb41a16a6c9c0f53203ffff03197ecf7abac5f6e89"
+    },
+    {
+      "id": "resource-0dd30e3e66b7a2bc6c40aa9b",
+      "title": "Keep searching after a match",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-one-photo-result.png",
+      "kind": "image",
+      "sha256": "5c6054a4dff226881d736fcdbb01b9356de76c653e4ec4d8f128feafdae29125"
+    },
+    {
+      "id": "resource-f1d59ab0f70c70f2108ccf3f",
+      "title": "The last available place",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-full-shelf-desk.png",
+      "kind": "image",
+      "sha256": "bdef3642ee4324d39f47745e0cfdf950e0946d8f6bcb514fc43058ba2be24c82"
+    },
+    {
+      "id": "resource-24ca18ceecb2da599b09a07b",
+      "title": "Two reasons for saying no",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-full-shelf-result.png",
+      "kind": "image",
+      "sha256": "e90978a6cd5da864e186be90c3961578923e84ce95bf71dad5d6982992d009b2"
+    },
+    {
+      "id": "resource-b62280c43e6725cc2d9e407f",
+      "title": "Follow the label to a page",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-find-by-label-desk.png",
+      "kind": "image",
+      "sha256": "e1a62c870e5e82fad07983a725c045c3b7ae1f63ba3fdcb77ddf4ea59803c75f"
+    },
+    {
+      "id": "resource-0e11faa01e89b82d8d121d40",
+      "title": "Check both copies",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-find-by-label-result.png",
+      "kind": "image",
+      "sha256": "77aca7c9d7d0165211a86dc64cf4a402e237d5ab35541b7bb9cf94f373ef4b41"
+    },
+    {
+      "id": "resource-b096db90e5297a8bbe2c3da1",
+      "title": "Change the label, keep the photo",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-new-label-desk.png",
+      "kind": "image",
+      "sha256": "d5c895c0b7c31d09a654d1f4919b78ae1290ff6beb49a52bf8039762a9f449b4"
+    },
+    {
+      "id": "resource-4ae10bd4b06c02969dd3d064",
+      "title": "After the rename",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-new-label-result.png",
+      "kind": "image",
+      "sha256": "f2a5c0cb0311b3c180ee834a4efea37b39af210d17dd92e7de6ed27b582fe547"
+    },
+    {
+      "id": "resource-963e325438d6e4b77854a749",
+      "title": "Which card owns the name?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-rename-decisions-desk.png",
+      "kind": "image",
+      "sha256": "e9264e0bf5befa9134a5a5a731c0157948ce2aa5c40f05f1674b87fcffcde0f5"
+    },
+    {
+      "id": "resource-cfedfdc9093bbfa500ba1749",
+      "title": "Four attempts to rename west",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-rename-decisions-result.png",
+      "kind": "image",
+      "sha256": "7726ef8dfa4ea6508100918ec0367bfaa11e0bf8c3f6b2e489bc729412a9c01e"
+    },
+    {
+      "id": "resource-9586aeee9aaabf71b1b48066",
+      "title": "One photograph, two uses",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-move-one-mark-desk.png",
+      "kind": "image",
+      "sha256": "8f2ee698266faeda01b08540eac9a8627afb6696e6d49e81f239f33d0e4c8153"
+    },
+    {
+      "id": "resource-a76a621d3a1daaa251bd1659",
+      "title": "Move just one bookmark",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-move-one-mark-result.png",
+      "kind": "image",
+      "sha256": "7f30376fb190408d26ffd5b6cf1be74df7afbdadd5995c8ee5bcebd71163b6ec"
+    },
+    {
+      "id": "resource-0d5019039ad4005690d3883e",
+      "title": "The gap is at position 1",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-close-the-gap-desk.png",
+      "kind": "image",
+      "sha256": "d0b0a5cf485d90978f58e393086c8b1aa8206948cbba8232e918b7076fced2cd"
+    },
+    {
+      "id": "resource-502fac3e395f908e816bc340",
+      "title": "After sliding two cards left",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-close-the-gap-result.png",
+      "kind": "image",
+      "sha256": "ba7b3bc27523378f429f713cb74b8367772c903e25184baa26e9c10567f7759f"
+    },
+    {
+      "id": "resource-2ecddfc1997c1a37cef64e49",
+      "title": "Watch position 1",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-look-again-desk.png",
+      "kind": "image",
+      "sha256": "b54c4c74d2ebc3fd4517872072fc5c4d004d6acfef04252479ad1bf4488dc52e"
+    },
+    {
+      "id": "resource-3931644d92b6c096ec6d5736",
+      "title": "Ask for ramp again",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-look-again-result.png",
+      "kind": "image",
+      "sha256": "1fb6f6154488ff2e8597e66520f8fcdf3d7ea44a4adbb13d84eb8e28da09186b"
+    },
+    {
+      "id": "resource-0fa817f07b78684090dc45ae",
+      "title": "Before the second request",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-undo-one-edit-desk.png",
+      "kind": "image",
+      "sha256": "4bc69a2653ce75df75f6f758b094763af493cbf5b89cae417686cc3601240f53"
+    },
+    {
+      "id": "resource-d5435db0f117457fd6df295d",
+      "title": "One step back",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-undo-one-edit-result.png",
+      "kind": "image",
+      "sha256": "6974712bdae3d6a914084cb9c4a327cbc168d17aa8c2b7b508a1d8d249b95de4"
+    },
+    {
+      "id": "resource-cc0a2428b1942e7be4c57554",
+      "title": "Wait for Enter",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-type-a-name-desk.png",
+      "kind": "image",
+      "sha256": "a5deb8bb313422b1d947f2fc03f5c966ab94be90f7b8dc8f039ad7dbbe5b1838"
+    },
+    {
+      "id": "resource-c8cbdb57f316f56578027121",
+      "title": "Two limits on the same text",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-type-a-name-result.png",
+      "kind": "image",
+      "sha256": "e519ce929e96b436885698d7d0f9655480dc9c4b7296b29cf0142328fbb1e004"
+    },
+    {
+      "id": "resource-7c646e9ed87fa6d0aee73456",
+      "title": "Where does the name finish?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-find-an-equals-desk.png",
+      "kind": "image",
+      "sha256": "20e065bfcbaf9aae119c8a2ce665d34d9edd847b18068f88adb30283d68d8b90"
+    },
+    {
+      "id": "resource-4ba431c2628066ff87eec23d",
+      "title": "What follows the first separator?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-find-an-equals-result.png",
+      "kind": "image",
+      "sha256": "715aa7c31f6ac3cb2c2bb2ac1ff2079686b5bf9cbd1b0619b4c4851f232c9459"
+    },
+    {
+      "id": "resource-2fe49cba3ba1bb7bd8d0fd23",
+      "title": "Check both parts",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-type-one-card-desk.png",
+      "kind": "image",
+      "sha256": "c7eefcfac34a4822cca469c7251b7c6aa5c6e0f47cea91a5029eb6f3f3b151f1"
+    },
+    {
+      "id": "resource-49a4bb05403040e7fe801f6c",
+      "title": "Try window again",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-type-one-card-result.png",
+      "kind": "image",
+      "sha256": "bd3db0848cafae1c8f2f0042f47a11c8d1313528d443a957c748400d6f000717"
+    },
+    {
+      "id": "resource-2d64737e70f0e6ece7202592",
+      "title": "Choose the visible photograph",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-name-the-view-desk.png",
+      "kind": "image",
+      "sha256": "7d0da412215fc7ee886659c03dd0c7e62f9fc37cfa8247cd63e88ee8a7ddad17"
+    },
+    {
+      "id": "resource-8be12936ba9c743f80a3ee2d",
+      "title": "A name from the keyboard",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-name-the-view-result.png",
+      "kind": "image",
+      "sha256": "da9b11d22c91e05e8e1473bd749380c5f20b86437e1f576bc3c6de9ef8774d35"
+    },
+    {
+      "id": "resource-0a1ffc61db20eda5578cd424",
+      "title": "A name and a history",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-ask-by-name-desk.png",
+      "kind": "image",
+      "sha256": "5e3bc8f474d7d882547ea0e64f2e4c27b6ed9463ef0bf60089f9fcac5fb531f8"
+    },
+    {
+      "id": "resource-94cd9a0f6d59a213dd3f0d8a",
+      "title": "One press of Back",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-ask-by-name-result.png",
+      "kind": "image",
+      "sha256": "2e66bafcf94f9198b61993be796c2079834271f9c0644d66489471e5bbc5787c"
+    },
+    {
+      "id": "resource-bd206630948f5eddfd6cb269",
+      "title": "List the choices",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-two-requests-desk.png",
+      "kind": "image",
+      "sha256": "4c8475dafc8d912d15d1699034f9f39b7062f333c4f61ca45469bd354d9ef6f6"
+    },
+    {
+      "id": "resource-73ed63f0c7a25f75eca23160",
+      "title": "Ask for help and try again",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-two-requests-result.png",
+      "kind": "image",
+      "sha256": "e169698ea5f49ffd6d9fc9663bddf46a464561a8c81f80c538a1208005af3979"
+    },
+    {
+      "id": "resource-1d35520c42c095949faa08fe",
+      "title": "Look above the number",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-read-the-header-desk.png",
+      "kind": "image",
+      "sha256": "5415c4bce3639b7705b4c5b2f406cd739fba489250167be2dfbed923b1b7a139"
+    },
+    {
+      "id": "resource-38c09db939058d40174b00b4",
+      "title": "The first line decides which guide",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-read-the-header-result.png",
+      "kind": "image",
+      "sha256": "fc62c5bda3cfb0b579a8020d9b9383e92a13a175e94b7d414d964e70e30d4a72"
+    },
+    {
+      "id": "resource-f1974ad22ed9a157dab3709c",
+      "title": "A heading above the cards",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-problem-line-desk.png",
+      "kind": "image",
+      "sha256": "cadd452c11af59245fd876361e059012705995751cbcb24be3395c38428a4644"
+    },
+    {
+      "id": "resource-37d2571eee81556176b90c07",
+      "title": "What needs correcting?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-problem-line-result.png",
+      "kind": "image",
+      "sha256": "718823e16915fd0097802377ba6fcc877ee7c37db599e4525124ba37335a61ed"
+    },
+    {
+      "id": "resource-b5fc8e4426c87992ab105b9b",
+      "title": "Do the work on another sheet",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-keep-my-list-desk.png",
+      "kind": "image",
+      "sha256": "81db86a46f298532dff190cc9929fd9340a7aff5579ac21d3ab3947eac25404a"
+    },
+    {
+      "id": "resource-7790bb9804cb8c076a2770d5",
+      "title": "Which list survives?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-keep-my-list-result.png",
+      "kind": "image",
+      "sha256": "bcb434091fef79478b08662d55125381d26749fb52c8c5add96fedb1afd36df3"
+    },
+    {
+      "id": "resource-d553c33e6b76fd7eca4d7701",
+      "title": "How much fits on one line?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-longest-line-desk.png",
+      "kind": "image",
+      "sha256": "9ff8e2c2f947b5e8e799b0ee1e40b5a9c5134265d779f536dccdd8a5290d172e"
+    },
+    {
+      "id": "resource-09a24051ab8398707e96a8bf",
+      "title": "One letter too many",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-longest-line-result.png",
+      "kind": "image",
+      "sha256": "a5bcc8bdc89aa96bccd685ea86ed1866411f910c498aa1cfddc7959188f664a5"
+    },
+    {
+      "id": "resource-0142be400c0224548080c15a",
+      "title": "A new file for the two names",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-write-a-list-desk.png",
+      "kind": "image",
+      "sha256": "117fbe170446266c75ebc63cac0d16cf07e2034a4cd7bafaf3b2b9b924a0815e"
+    },
+    {
+      "id": "resource-cec57248543fb0a6c8f24726",
+      "title": "A second request for the same file",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-write-a-list-result.png",
+      "kind": "image",
+      "sha256": "e866e29f3ef8a0bc8dac4e566dfb502f5c7081d69ab1958aff5d01cb7701e93a"
+    },
+    {
+      "id": "resource-708bc96b72b9257ca133eb77",
+      "title": "Could you spot the swap?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-read-it-back-desk.png",
+      "kind": "image",
+      "sha256": "89d8aaeac8d048eee54243ff8a28368c6b12f77c2269d04bea606c5fe54cd590"
+    },
+    {
+      "id": "resource-5de2a305ee145f4353a0ec9b",
+      "title": "Change one expectation",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-read-it-back-result.png",
+      "kind": "image",
+      "sha256": "39e0bc6cf17dfaea0c46af5c96dfa80f693be808e2c9ff92effca10a29bf2451"
+    },
+    {
+      "id": "resource-c92718d7b37ed1e239eed0f4",
+      "title": "Which list can replace ours?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-blank-list-desk.png",
+      "kind": "image",
+      "sha256": "d0cfa073a66c1e56466efbb3732968afecd71c8392ecb304de3e98423fa579d6"
+    },
+    {
+      "id": "resource-d82e8cdca915470ce458fa43",
+      "title": "Start with one bookmark",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-blank-list-result.png",
+      "kind": "image",
+      "sha256": "e3276a140b11f48f9e175adf3977d5b3527278f40bcfc0d6af8e13f4c70291ba"
+    },
+    {
+      "id": "resource-88fb55d9a4845c32fdc80c38",
+      "title": "Match the photograph numbers",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-check-the-edition-desk.png",
+      "kind": "image",
+      "sha256": "d1277de80b80e496bcb441611606dd9a63462799c550b24c98e804f1d231a4e8"
+    },
+    {
+      "id": "resource-d5ee262f65e721bd5b128ad2",
+      "title": "Check all three names",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-check-the-edition-result.png",
+      "kind": "image",
+      "sha256": "03af167cbec73303920ccdbc34c6800ec9599204465ad90296926016be53be2f"
+    },
+    {
+      "id": "resource-c6163f89e9ed0c33567e8cf5",
+      "title": "Two ways to use b",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-open-by-prefix-desk.png",
+      "kind": "image",
+      "sha256": "5cb4040d28b84a1a7063c27a7dc226347d9c68a42786496f002bfe37dcf90b23"
+    },
+    {
+      "id": "resource-a02c99c5080dadb693167301",
+      "title": "Start at the west door",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-open-by-prefix-result.png",
+      "kind": "image",
+      "sha256": "88507bf64aa805a1e14f591f6d1c1b82376f867c1b4e2111ff6a59048b4551cf"
+    },
+    {
+      "id": "resource-54451d06108806494d9631e4",
+      "title": "Save the current photo",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-name-on-screen-desk.png",
+      "kind": "image",
+      "sha256": "a47cdeecfd41763047a311e5f1fa3b59d13c2be236e63358e3f5bf4446e96f2a"
+    },
+    {
+      "id": "resource-ea91a1d07d9521fd48810c72",
+      "title": "Can the ramp use the same name?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-name-on-screen-result.png",
+      "kind": "image",
+      "sha256": "d12d47ee09c26f1c96dd9cd4d1c56c549ea8278598ff685c855e58f04ed3f8b2"
+    },
+    {
+      "id": "resource-c73af0f3313fb1f8a7b9726c",
+      "title": "A letter is missing",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-desk-requests-desk.png",
+      "kind": "image",
+      "sha256": "8b650bd2fed276dd830e07a6204b0faa8c34706e18e15543d3136e100feb4f46"
+    },
+    {
+      "id": "resource-8108e6ff478e7d8bc3323f98",
+      "title": "Which way can we go?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-desk-requests-result.png",
+      "kind": "image",
+      "sha256": "a6b55c23025f0b12c3b4397b87c5b0e80e0cc25b0316cf6eee9637888920412f"
+    },
+    {
+      "id": "resource-e6468eebd21cced158c23808",
+      "title": "Before you leave",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-named-viewer-desk.png",
+      "kind": "image",
+      "sha256": "66057ed270eeb137bae2480b5b628e9b713afda218e13a71f6e687bbec33b0ac"
+    },
+    {
+      "id": "resource-65890ddff17a5d545f3366f6",
+      "title": "A fresh start",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-named-viewer-result.png",
+      "kind": "image",
+      "sha256": "e1cf8a0d14dfa2cd2786b91dbdc460539e9d37e1a7da1466062672fe5773ac32"
+    },
+    {
+      "id": "resource-ef458e86a58e624daf0f6378",
+      "title": "named-marks.h — Describe a small set of labelled bookmarks for a single photograph collection.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/named-marks.h",
+      "kind": "example",
+      "sha256": "00c9c381e376dd91af4bbaaf64a8d05aabe1f59251fae9a3c77496a70b80944e"
+    },
+    {
+      "id": "resource-2d228b68bed8548d228b7dc8",
+      "title": "named-marks.c — Check the complete name before copying it into the next available card.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/named-marks.c",
+      "kind": "example",
+      "sha256": "526461e199cb9e96d67f0dd1ab04b5369e7702213fe2ada0b37f779a39d17f11"
+    },
+    {
+      "id": "resource-eba2832f3bc53217d1ba98cb",
+      "title": "edit-marks.h — Offer distinct operations for changing a name, moving a bookmark and taking a card out.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/edit-marks.h",
+      "kind": "example",
+      "sha256": "0d8fcddfd04291c52f50a8eaac7dc0e238124ee9c78557250a003b6071d0e689"
+    },
+    {
+      "id": "resource-ebb0269ee453fd27894f3bfc",
+      "title": "edit-marks.c — Change a single bookmark without disturbing the names or order of the others.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/edit-marks.c",
+      "kind": "example",
+      "sha256": "ebdfb7064c7a96960a7013464a647e0cc4a27e8e54b9cd2a1bd54c8dd9bf3586"
+    },
+    {
+      "id": "resource-6eeee6c491c79558ef7c1878",
+      "title": "card-text.h — Define the single line shared by a keyboard entry and a saved bookmark.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/card-text.h",
+      "kind": "example",
+      "sha256": "18e06ef64ba846b50fe802fa3a6133434b5d094728550dc921fc29a52d97c579"
+    },
+    {
+      "id": "resource-d9cab3bd1c143e6bf6758f92",
+      "title": "card-text.c — Read the name and complete decimal number before changing a bookmark list.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/card-text.c",
+      "kind": "example",
+      "sha256": "e95286c51bbfc5d748e45b46f66668bc0a0aba48710410847cf4bc7fafdac818"
+    },
+    {
+      "id": "resource-e132a1b4fcad9443a40004bf",
+      "title": "shelf-view.h — Show the names on a shelf and reopen a chosen picture in the current guide.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/shelf-view.h",
+      "kind": "example",
+      "sha256": "5fd1206860dcaa4f0015040c655acce0531df37c56b55b72e2086b59b4408855"
+    },
+    {
+      "id": "resource-6edc138a3dd467aa2ebdef37",
+      "title": "shelf-view.c — Add to recent visits only after resolving both the label and its photograph.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/shelf-view.c",
+      "kind": "example",
+      "sha256": "95ca6af0932137e0daea8caa3322d2987374092f92c815a052eddb652fbc565b"
+    },
+    {
+      "id": "resource-d7a0a623d57c991d87474979",
+      "title": "shelf-file.h — Report the outcome and first problem line when exchanging a reception bookmark list.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/shelf-file.h",
+      "kind": "example",
+      "sha256": "1e3459f309373a5d8552653d060dcd83e67c9a8069275d716584da29c3cd1966"
+    },
+    {
+      "id": "resource-71b8cde2f3185c23cf1dbf5d",
+      "title": "shelf-file.c — Validate a whole reception list before replacing the caller’s cards and create a separate copy on disk.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/shelf-file.c",
+      "kind": "example",
+      "sha256": "9783d550e7c3bfe2e1875f234889852862381ab2f452b759dee9ff5d30e1a35b"
+    },
+    {
+      "id": "resource-3122cc15ca950ffa7ce64323",
+      "title": "desk-command.h — Handle a single request in a reception photograph viewer without owning the guide.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-command.h",
+      "kind": "example",
+      "sha256": "abd9150f5ca6de3790c8c81c737535f23a7b76e5e858cb96e1119c8b8bfa5810"
+    },
+    {
+      "id": "resource-d263fe2dd6d339a0acfa664d",
+      "title": "desk-command.c — Keep typed names apart from Back, Forward and direct photograph requests.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-command.c",
+      "kind": "example",
+      "sha256": "c8e3864856cf60127bee0bc99d2de73b25656b4c9fdc7698de4804a159cd2567"
+    },
+    {
+      "id": "resource-9fc8815c1d3ff0f839956271",
+      "title": "front-desk.txt — Reopen three reception bookmarks in the order saved.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/front-desk.txt",
+      "kind": "example",
+      "sha256": "df4d76ad0b5d932dcaaf4315fdb5eda29385460334eed92a46dba6a1b626d7c7"
+    },
+    {
+      "id": "resource-b61eee27564b943df7218086",
+      "title": "desk-clash.txt — Spot the second request for an occupied name on the fourth line.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-clash.txt",
+      "kind": "example",
+      "sha256": "8ed8fbf5a3308c4d46da9c39f468cc8503b5c5f954da0b028de5375fea3aa4ec"
+    },
+    {
+      "id": "resource-ff6b21794cc7eb759523bed6",
+      "title": "desk-letter.txt — Catch a partially typed number after a valid first card.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-letter.txt",
+      "kind": "example",
+      "sha256": "576cfac7326dc617eab859567bf40c8876ab484e32fc1104cf8f24d442998120"
+    },
+    {
+      "id": "resource-770b762e85fcf94bbc7d5031",
+      "title": "desk-studio.txt — Refuse a list for another collection before copying its names.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-studio.txt",
+      "kind": "example",
+      "sha256": "a4e09bd3bc3df7b30163f37d038ff08859cf7de79cc13708ade6b5d11f4396da"
+    },
+    {
+      "id": "resource-526183867aeaf988cd3771f7",
+      "title": "desk-empty.txt — Detect a blank record before a complete card.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-empty.txt",
+      "kind": "example",
+      "sha256": "65a379b1918e3a7b8685b8d64ded4f25a0c2a211add5fa896165b59b3a2b0e77"
+    },
+    {
+      "id": "resource-41739f708d0817c1a9dcd1e3",
+      "title": "desk-fifth.txt — Show which line asks for a fifth place.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-fifth.txt",
+      "kind": "example",
+      "sha256": "e9c2dff6982429161ec1ae32854f016bfbb426ddc1f69d0f026905996f584870"
+    },
+    {
+      "id": "resource-f7d55b34160ae75e385d9d27",
+      "title": "desk-edges.txt — Use the longest permitted line and two names pointing to a single photo.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-edges.txt",
+      "kind": "example",
+      "sha256": "0d690f0cf982e6ee23dd34c280bce4b8ac90b3c0e8ad5ae8189597b8f6ed39f6"
+    },
+    {
+      "id": "resource-84defcdec4614edb2ed1b644",
+      "title": "desk-wide.txt — Reject a seventeen-byte line without accepting a shortened request.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-wide.txt",
+      "kind": "example",
+      "sha256": "3cce263c8d8159e763cf7fcbd236e6c0b646375aa523e65e4237741dc30db644"
+    },
+    {
+      "id": "resource-4a7a0394e733fbbbd82bc20c",
+      "title": "two-names.c — Keep a short name and a photograph number together in one C structure.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/two-names.c",
+      "kind": "example",
+      "sha256": "4d0920f8ba2b35095e8507f9450349bbb4e2076e904a9ae91f43f848800ea55b"
+    },
+    {
+      "id": "resource-7bea037b6a6122c89639a1c4",
+      "title": "read-the-list.c — Use an array of structures and stop at the number of names in use.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/read-the-list.c",
+      "kind": "example",
+      "sha256": "75c351e98829bb42813e1c4ea992872c5b06af9a80962063c38b5231aeb68a01"
+    },
+    {
+      "id": "resource-2b1585a9227752bfa51e9741",
+      "title": "match-a-name.c — Use strcmp to tell a complete name from the beginning of a longer one.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/match-a-name.c",
+      "kind": "example",
+      "sha256": "22824ce1d74af51517e7463cd0d61215344b63667a108cd3503790d0f5c1b03e"
+    },
+    {
+      "id": "resource-111e828d415ebc313a6084b7",
+      "title": "missing-name.c — Use the number of entries as a search result that means no match.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/missing-name.c",
+      "kind": "example",
+      "sha256": "cf89d82829a70b3545b7993613fa410feb4dad10480405570ea18a77ebb90f96"
+    },
+    {
+      "id": "resource-abcc8223a5a17bfe90264189",
+      "title": "keep-a-copy.c — Compare a borrowed pointer to a separate array holding a copy of the text.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/keep-a-copy.c",
+      "kind": "example",
+      "sha256": "cc8cba3ea80c6c589d2e4d33ed9e8ab9885f4c9289fa2064cd8a2942782eb7ca"
+    },
+    {
+      "id": "resource-bc4d51eee56fada229eecd63",
+      "title": "name-space.c — Check a length before copying a name and its terminating zero byte.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/name-space.c",
+      "kind": "example",
+      "sha256": "158535ee93513b7a4de1a65e1c8069064170289e99cd6045793228c68037f356"
+    },
+    {
+      "id": "resource-9a9548a70ce4119527fbc48c",
+      "title": "name-rules.c — Choose a predictable spelling for the labels on a shared list.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/name-rules.c",
+      "kind": "example",
+      "sha256": "530f13b41e17b809953b5470df5e08893f23257469d1f304e00a0a50c73ce64a"
+    },
+    {
+      "id": "resource-bcfd3a574574a427e682c135",
+      "title": "add-a-card.c — Use the count as the position for the next card and increase it after copying.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/add-a-card.c",
+      "kind": "example",
+      "sha256": "cedcfa65989fed66a7be9fa1fe07f863a183d9395bd7c7a336575d5627d5f9b8"
+    },
+    {
+      "id": "resource-9f914e2c18e798746bd754e8",
+      "title": "same-name.c — Distinguish an occupied name from a second photograph with a similar caption.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/same-name.c",
+      "kind": "example",
+      "sha256": "3969baeaa5713e5d1547810c7e5ecf491ab94cc17d819f95a3498497e41f7e67"
+    },
+    {
+      "id": "resource-d9bcf6694f580134bdfd836a",
+      "title": "one-photo.c — Search by number and continue after the first match.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/one-photo.c",
+      "kind": "example",
+      "sha256": "4852872b3427a7f25444109f6b89c5cee529e1d86734a491c38024720f511121"
+    },
+    {
+      "id": "resource-382e076cfc9d9d8051868cb2",
+      "title": "full-shelf.c — Show that the fourth card fits and the fifth leaves the list intact.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/full-shelf.c",
+      "kind": "example",
+      "sha256": "e984c3a42900a1c9e4401537e3b72c78cfcfdb1b1ca225e93a07681250071e83"
+    },
+    {
+      "id": "resource-fc318a94161ff026568b15d7",
+      "title": "find-by-label.c — Join a bookmark search to a separate lookup in a photograph collection.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/find-by-label.c",
+      "kind": "example",
+      "sha256": "bd58213d856b8857a5efecdb6ccbc509ccbbe35859291cebde3a379500dec8a1"
+    },
+    {
+      "id": "resource-ca67867e415b70398ccca716",
+      "title": "new-label.c — Change the name on an existing card and verify that its photograph number stays the same.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/new-label.c",
+      "kind": "example",
+      "sha256": "8202860e883564774c4cc112dd738904c79b5da513191084bf14f50e85f7a262"
+    },
+    {
+      "id": "resource-d88dc49d4f0f106641d50789",
+      "title": "rename-decisions.c — Check that a refused rename leaves both cards intact.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/rename-decisions.c",
+      "kind": "example",
+      "sha256": "2b7bf81459e9f570dfcd9f1b3a8cbdfb5824cb70315587f3b7b14a6db1c8df52"
+    },
+    {
+      "id": "resource-18609c23640395a49269aef2",
+      "title": "move-one-mark.c — Change a single photo reference after checking that the new picture exists.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/move-one-mark.c",
+      "kind": "example",
+      "sha256": "43ea1d38f5d689c122b02a8981abec21ce26963a059a40271c4a5f10428bd58b"
+    },
+    {
+      "id": "resource-b50df49c72042780ecd1dbd6",
+      "title": "close-the-gap.c — Remove one bookmark from a practice list and move only the cards that follow it.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/close-the-gap.c",
+      "kind": "example",
+      "sha256": "df0f1483c4dab23159470ce348c1ac48128dcd71095962f737f77b9d08b8e6a2"
+    },
+    {
+      "id": "resource-389d2aa3b6646247ac742162",
+      "title": "look-again.c — Show why a previously saved array position cannot identify a bookmark after a shift.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/look-again.c",
+      "kind": "example",
+      "sha256": "44ec90ed26c89ad6ca05499cbee09319d3ac81829a4f6ba4bed49fdb843c1c79"
+    },
+    {
+      "id": "resource-e32ff0e22eae5ff5246762c5",
+      "title": "undo-one-edit.c — Keep a copy before editing and offer Undo only after a successful change.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/undo-one-edit.c",
+      "kind": "example",
+      "sha256": "59e4f2acebf00740ef2d033038321c73ddfa808826aa0c1078ce4ad76ff5c42f"
+    },
+    {
+      "id": "resource-87aa99cc4e75cbc9abe1d6b9",
+      "title": "type-a-name.c — Distinguish the end of an input line from a space inside a name.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/type-a-name.c",
+      "kind": "example",
+      "sha256": "e97fbbeadff5c426c7484b69a532ca45f6bcd5dd20231c7ac8a62e4c75d9bf3b"
+    },
+    {
+      "id": "resource-64cf09274d2105b2c1df5632",
+      "title": "find-an-equals.c — Use strchr to locate a separator without changing the original text.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/find-an-equals.c",
+      "kind": "example",
+      "sha256": "4da86b6c9b2f4b050e4fe36a2573ffe2a75f1c3c37c09608db59c09168a059c6"
+    },
+    {
+      "id": "resource-97fdeb56ab5a88ca1bbc1b6c",
+      "title": "type-one-card.c — Reject an invalid entry before it can occupy a place in the list.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/type-one-card.c",
+      "kind": "example",
+      "sha256": "da5f49a40d2992166c7ba9277723b9bfc91d4aa5ca3182406d5ea7b3e02becd2"
+    },
+    {
+      "id": "resource-7df9a4c5de6ea799bcc32607",
+      "title": "name-the-view.c — Read the selected ID after Back and pair it with the label from the keyboard.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/name-the-view.c",
+      "kind": "example",
+      "sha256": "49ec8b51838517f8f930d94ae4c8ad0e30d160794549b14d4116e857e2b57a5d"
+    },
+    {
+      "id": "resource-797135c990aede98671e02aa",
+      "title": "ask-by-name.c — Record a visit only after a successful name and photo lookup.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/ask-by-name.c",
+      "kind": "example",
+      "sha256": "8513f2768f451702ca3524cc9ae8a502d78e8fd3ad913d855f1ccb9b16740a9c"
+    },
+    {
+      "id": "resource-889d513d98aa9ad3794106cf",
+      "title": "two-requests.c — Read several requests in one session and show the saved choices without changing them.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/two-requests.c",
+      "kind": "example",
+      "sha256": "8f305d1eea9666ed37b67e2185d7a17ab6dc98f170c53cb166604e04e8c426a6"
+    },
+    {
+      "id": "resource-2e543b117349184c15450fe2",
+      "title": "read-the-header.c — Check one file heading and distinguish two guides with the same photograph number.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/read-the-header.c",
+      "kind": "example",
+      "sha256": "cc174b6d6fb6275257aa331f2a3da3f4b2e076048bda2a0c3f99f6b87fea89f7"
+    },
+    {
+      "id": "resource-ee8b2e0a1b37fa9e5037d7aa",
+      "title": "problem-line.c — Keep a file line number separate from the number of accepted cards.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/problem-line.c",
+      "kind": "example",
+      "sha256": "b0b7db427c6053f979c394f29498878d08e919c57b2e1757f21da98558609a1d"
+    },
+    {
+      "id": "resource-04967fcb1cbf08b732852a04",
+      "title": "keep-my-list.c — Read into a temporary shelf and replace the current one only on success.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/keep-my-list.c",
+      "kind": "example",
+      "sha256": "27b072a2755831752b67beb2b84a4d7399419c91c2565e8862dba759c7f4a264"
+    },
+    {
+      "id": "resource-a9a0d2f9400c936f6aa6b7ff",
+      "title": "longest-line.c — Count a name, a separator and three digits before accepting a complete row.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/longest-line.c",
+      "kind": "example",
+      "sha256": "9b3293991d4e16f9f12308e2eec8caeb939d57a302c2125b6f7e89ee50f74e03"
+    },
+    {
+      "id": "resource-b160a7652c4d4ca996835e70",
+      "title": "write-a-list.c — Write a separate list and check what happens if the filename is taken.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/write-a-list.c",
+      "kind": "example",
+      "sha256": "16d1532c9fe959175a6396200f8f53928e9a5444bd22d1c75453a9e10c9bfac6"
+    },
+    {
+      "id": "resource-81295219fdaa4fe3fa3a1752",
+      "title": "read-it-back.c — Compare the contents of a reopened list with what you intended to save.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/read-it-back.c",
+      "kind": "example",
+      "sha256": "044c362009270f2a57e1d48a62b4313b9f654aa941efec3255804676eae4d30b"
+    },
+    {
+      "id": "resource-73ef58bcb9dfa13914c70546",
+      "title": "blank-list.c — Distinguish a saved list with zero names from a list that could not be loaded.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/blank-list.c",
+      "kind": "example",
+      "sha256": "8dcacf954bad43aa620526a5d742da9eab89beeefbd8dbdbee97bd9fa44da950"
+    },
+    {
+      "id": "resource-820d172b7959b02f6a333230",
+      "title": "check-the-edition.c — Find missing photographs without adding visits or changing the saved list.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/check-the-edition.c",
+      "kind": "example",
+      "sha256": "6dd517f02b03a8f3c99a88d92b0d7839ec9fa2560a40f222705169811af0e350"
+    },
+    {
+      "id": "resource-9943d790025e271862ccfc0c",
+      "title": "open-by-prefix.c — Use a prefix to distinguish a bookmark request from a navigation command.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/open-by-prefix.c",
+      "kind": "example",
+      "sha256": "423be461e08e54b2bff2c4ec165ee3047f6aba6a72b37f9a2bd45a41fe24a7c7"
+    },
+    {
+      "id": "resource-2464c950c51920c83d6bf4cb",
+      "title": "name-on-screen.c — Use the current visit to supply the photo number for a new name.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/name-on-screen.c",
+      "kind": "example",
+      "sha256": "be87e4e3f81178aeec742402aae3f2a11dfa0b1dd9d5245256b18cc6638e8285"
+    },
+    {
+      "id": "resource-132dfcf8e053dce4fe7c7728",
+      "title": "desk-requests.c — Handle complete commands in a loop while preserving the last successful visit.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-requests.c",
+      "kind": "example",
+      "sha256": "bca623c58fc53b9cd8c79c7dca6534112f9ccc01c7b15377a47677530ba50a17"
+    },
+    {
+      "id": "resource-39460cb3b230dcf66d0ae3f6",
+      "title": "named-viewer.c — Combine browsing, naming and saving in a viewer you can close and reopen.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/named-viewer.c",
+      "kind": "example",
+      "sha256": "ef69cd04046ee55574dcaea6dffcbe4121fe1d518138e6384fdee88aaf335564"
+    },
+    {
+      "id": "resource-da50e153aac459d411d84628",
+      "title": "record.h — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/record.h",
+      "kind": "example",
+      "sha256": "58ae72c8847130d38b59ef21a677dd69131884c46243fdf32cd6b1df3f96a8fb"
+    },
+    {
+      "id": "resource-7212ac9e589f1829ef4b3785",
+      "title": "record.c — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/record.c",
+      "kind": "example",
+      "sha256": "4cad8baeba3618c24614b2ca466939333f7afdf7d0a3c867941e4a098b4daa4f"
+    },
+    {
+      "id": "resource-6eb73527e5b4df9cf49da6da",
+      "title": "csv-picture.h — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/csv-picture.h",
+      "kind": "example",
+      "sha256": "18ab0fa0fd7bcc5db19d05d2c8eef5ed8eba3c8577afdeabb901e82638446d4e"
+    },
+    {
+      "id": "resource-495cc51087c8af0e25877243",
+      "title": "csv-picture.c — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/csv-picture.c",
+      "kind": "example",
+      "sha256": "a53f1989c57b69f1d60f1d38fbfaa80b0edc450e809952f04e7f8ac4518e16a4"
+    },
+    {
+      "id": "resource-65fddf3613a8450dc52e00b7",
+      "title": "album.h — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/album.h",
+      "kind": "example",
+      "sha256": "57ea8f163756e5939413173720fa0a1037d9bb7e68ce268de7c8fcd7367a9709"
+    },
+    {
+      "id": "resource-6a55b6a7b16aa23f79962880",
+      "title": "album.c — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/album.c",
+      "kind": "example",
+      "sha256": "19331554d8e514d61b1eeb0d84d4b9b81b714378f7a0f68f0bffc0caeb6c334c"
+    },
+    {
+      "id": "resource-5ea785f97bf844b8a6750ec2",
+      "title": "album-file.h — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/album-file.h",
+      "kind": "example",
+      "sha256": "bcf01c48b0cd572d96167ee7b0a42461f968047d1a4c290fd6508738a1668aab"
+    },
+    {
+      "id": "resource-48798e4cd44988f1a61ebb57",
+      "title": "album-file.c — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/album-file.c",
+      "kind": "example",
+      "sha256": "bcf7980c9664c4a39dc3daec95e913e6e638dbd8b3d10f0aa8e4c08e2b17fd44"
+    },
+    {
+      "id": "resource-9735461105580c9e7c1b53ad",
+      "title": "row.h — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/row.h",
+      "kind": "example",
+      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+    },
+    {
+      "id": "resource-36235d0a672f6d9d019d0f7a",
+      "title": "row.c — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/row.c",
+      "kind": "example",
+      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+    },
+    {
+      "id": "resource-0eb9625b16aee6e7a28a6b2c",
+      "title": "reception.csv — Original photograph list",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/reception.csv",
+      "kind": "example",
+      "sha256": "8ee21ccaeb277b13239392ac188fed85680415f6bd97ff779f5c7b2681ec45e5"
+    },
+    {
+      "id": "resource-b1c63cf69276be7d0a81b8f3",
+      "title": "revised.csv — Original photograph list",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/revised.csv",
+      "kind": "example",
+      "sha256": "6aa34d02566ad672586272003bbf0ca01334cd3c12d4c68557754ba89f668a7a"
+    },
+    {
+      "id": "resource-52449ec72408d038c5e02385",
+      "title": "pocket-guide.csv — Original photograph list",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/pocket-guide.csv",
+      "kind": "example",
+      "sha256": "fcb92a8d7da72789fc954a5e61dc756dce8a4f1783c0579ae6727c38f26937fd"
+    },
+    {
+      "id": "resource-ec830f151551471431169dc9",
+      "title": "photo-mark.c — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/photo-mark.c",
+      "kind": "example",
+      "sha256": "28f1dd78052b2231706cec9b024fbfd4203c7e140a30ee0dc343926eed8d9bf4"
+    },
+    {
+      "id": "resource-eb4df3a42b9b3bcd47c570a1",
+      "title": "photo-mark.h — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/photo-mark.h",
+      "kind": "example",
+      "sha256": "07abe0d92127c7b373832c15f6b649cd033153d8d0c5439cb8008838217da086"
+    },
+    {
+      "id": "resource-f6f309a60fee55b3f8622a44",
+      "title": "mark-number.c — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/mark-number.c",
+      "kind": "example",
+      "sha256": "0266d80ba8a4b2ca81f76d5673c7c06e02ef5f07f41f6055c41fea056fe867ec"
+    },
+    {
+      "id": "resource-dd810d8527b1c1edfa51bc0c",
+      "title": "mark-number.h — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/mark-number.h",
+      "kind": "example",
+      "sha256": "4e7b2c602b2dedbb9d5ec47640270887b1f8fb863b1af9d1a1e1f34154a88429"
+    },
+    {
+      "id": "resource-63871b5bc0f8027dc985d0aa",
+      "title": "photo-trail.c — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/photo-trail.c",
+      "kind": "example",
+      "sha256": "e80a83cd21b1453ed6e4d3b8558312a13e733615595aee4e8e49d52fc0af851f"
+    },
+    {
+      "id": "resource-7f7396a40da5ce65ceb1ce4a",
+      "title": "photo-trail.h — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/photo-trail.h",
+      "kind": "example",
+      "sha256": "2b356bc1f2bebaf129fe6a6255da49525b4b610a845a82178010fac3442f1f14"
+    },
+    {
+      "id": "resource-1420a7d79295ea985ac6c62c",
+      "title": "browse-photo.h — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/browse-photo.h",
+      "kind": "example",
+      "sha256": "f29406f60395ca0e389822122ac94c56f910eeaea7174bd5b07a7d9c309e790e"
+    },
+    {
+      "id": "resource-264a69d51f8a5f228e6cb580",
+      "title": "browse-photo.c — Picture record reader",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/browse-photo.c",
+      "kind": "example",
+      "sha256": "57fd05228c9e872ba24ea75cabc589f2c579130de3ce3d26684c1e6913b15c83"
+    },
+    {
+      "id": "resource-74f7b5ea120e66208bd8bbd9",
+      "title": "no-stops.txt — Read a heading with no cards.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/no-stops.txt",
+      "kind": "example",
+      "sha256": "fd7c72a3389e65158c1226204a8c470ffe83d0f324c9c68d503e953c57d351c5"
+    },
+    {
+      "id": "resource-0cbd7effe7835355ed7d9583",
+      "title": "Bring two bookmark lists together",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/simple-steps/combine-photo-lists.md",
+      "kind": "guide",
+      "sha256": "d92b9978e869ea3f4d1195aac4e7fe6a23ff67ea0f3d9d61a43cc9606aa1f4f4"
+    },
+    {
+      "id": "resource-c8b51df4b8bf6cb2fcc9ce8f",
+      "title": "Office conversation 349 — Did we both save the same thing?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/349-compare-a-pair.md",
+      "kind": "guide",
+      "sha256": "b4891f33d63b8d6acee447386fe82aedce462969ae46b248e6b31cbfb79aaa4c"
+    },
+    {
+      "id": "resource-ecab44abe37431d8415a6296",
+      "title": "Office conversation 350 — Can two more names fit in one space?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/350-combine-two-lists.md",
+      "kind": "guide",
+      "sha256": "2f30851cb94248b011be028819fe6874b8aabd9109c4a2e9768c4692c4d779e5"
+    },
+    {
+      "id": "resource-02b71fc6a5b2df48b6fec09e",
+      "title": "Office conversation 351 — What happened to the first card?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/351-stop-at-a-clash.md",
+      "kind": "guide",
+      "sha256": "d0507fc3ab7ba01873519e32e1438301475ccf44d1ac48e268f11d6f63549efc"
+    },
+    {
+      "id": "resource-3a0337231c66399645f841f9",
+      "title": "Office conversation 352 — Which copy should I take with me?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/videos/scripts/meet-umicom/352-third-copy.md",
+      "kind": "guide",
+      "sha256": "b811d541be8d2def274dc45bedd3a5424ac5eaf13ced0ccb054a4b230b4d3bb5"
+    },
+    {
+      "id": "resource-d4546e86a95f84ad5f92aced",
+      "title": "Two details to compare",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-compare-a-pair-desk.png",
+      "kind": "image",
+      "sha256": "9798d749a2976a5ca4f58d03633a8042f48cca901e29c1c29562adcbf85fea90"
+    },
+    {
+      "id": "resource-aec7d3382f340aad3b1d51a1",
+      "title": "What would you do?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-compare-a-pair-result.png",
+      "kind": "image",
+      "sha256": "d43dd31b238189337e5f35ca5c6cec6700cd765e0dbe196e1adf2fbd7571bfda"
+    },
+    {
+      "id": "resource-3e00a611a66e72f8b4c9c60d",
+      "title": "Three saved and two incoming",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-combine-two-lists-desk.png",
+      "kind": "image",
+      "sha256": "530e301bb8faaf56f40297e58c639ed6a3c59017b642bfbaddd6cf9c335b3c05"
+    },
+    {
+      "id": "resource-49f036880ec0ac70ec2c1ffe",
+      "title": "Offer the same list twice",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-combine-two-lists-result.png",
+      "kind": "image",
+      "sha256": "c26f84245b29372c1fa7e0c67c17b55480ec77c014026fb70f36368535bbd6d5"
+    },
+    {
+      "id": "resource-06dd3fa953d0bea86ba0b27d",
+      "title": "Compare both lists before accepting them",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-stop-at-a-clash-desk.png",
+      "kind": "image",
+      "sha256": "08a51a83a4186c2ebb33f0596ea8c09d2a02bfed97a73eef6cacf971c7e4c3e5"
+    },
+    {
+      "id": "resource-25b5df2616cc5014f20b23ae",
+      "title": "Where is east now?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-stop-at-a-clash-result.png",
+      "kind": "image",
+      "sha256": "95bdecfdfd2b184f28501d620d3ea4182a4efa371fdf6ec2566a5a31c38bbcbc"
+    },
+    {
+      "id": "resource-b0797031418940a07b325df1",
+      "title": "Which file travels?",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-third-copy-desk.png",
+      "kind": "image",
+      "sha256": "f106f39b89caebf76f16a3d12586f528301c70f9eb7e7801e9d63e8be6875925"
+    },
+    {
+      "id": "resource-bcc1820e38e7ed470f5e9796",
+      "title": "Read the new file again",
+      "topic": "computer-to-c-named-marks",
+      "path": "content/assets/illustrations/office-video/names-third-copy-result.png",
+      "kind": "image",
+      "sha256": "2f3f23c6a44df3a1616ef7c3ede2f6866b2ea310ffedc1c679789a9264b8c40c"
+    },
+    {
+      "id": "resource-b925cfc975ee117fc6471ab0",
+      "title": "combine-marks.h — Describe how a bookmark compares with a list and identify the first request that cannot be combined.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/combine-marks.h",
+      "kind": "example",
+      "sha256": "c317b9fc683ea6cd56cd10a66deca8f1b5ee78007f42c279c5bc2105065eb8ba"
+    },
+    {
+      "id": "resource-9145fc01e9c812b71184d02f",
+      "title": "combine-marks.c — Keep existing names in order and accept all new cards together only when each request fits.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/combine-marks.c",
+      "kind": "example",
+      "sha256": "08354143ca1c4d36f20fffe9975804c868510548c1da213f1658aafd86014309"
+    },
+    {
+      "id": "resource-88017f93bd5f11f7d2ce2f41",
+      "title": "desk-visit.txt — Compare a shared door and one new meeting point with the front desk list.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-visit.txt",
+      "kind": "example",
+      "sha256": "75ca1ff47ba96015f2b1795d64f67f460c827d35e804e768d6d40aaf97bc24f1"
+    },
+    {
+      "id": "resource-d459083703c4f06d377bd1f5",
+      "title": "desk-switch.txt — Try a new meeting point before encountering a different photo under an existing name.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/desk-switch.txt",
+      "kind": "example",
+      "sha256": "034354bc0282f6a2be76da170ed3e866912e63e3351588de94d4bde062776c6b"
+    },
+    {
+      "id": "resource-e05cc6e0d5cc2b2ee575e3af",
+      "title": "compare-a-pair.c — Distinguish a new label, an identical pair and a name that points elsewhere.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/compare-a-pair.c",
+      "kind": "example",
+      "sha256": "fd7324fd9887b7ef5d0f0d44a9a628758959c2389cb22de26e4189ca28b20e8c"
+    },
+    {
+      "id": "resource-4125b62e5308da8a3f603150",
+      "title": "combine-two-lists.c — Skip an exact match before checking whether another card fits.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/combine-two-lists.c",
+      "kind": "example",
+      "sha256": "3e1683b2ed26b48682cab1454767dd8a8c31571b671fc3b581778c53377dd3f0"
+    },
+    {
+      "id": "resource-aa040187b8b848974426565a",
+      "title": "stop-at-a-clash.c — Follow an attempted change that reaches the last card before it fails.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/stop-at-a-clash.c",
+      "kind": "example",
+      "sha256": "4942f348c321b6c60378286e65fb90712e699a2dd6ea551adf4ddec08d02f8ae"
+    },
+    {
+      "id": "resource-b76f8550fa36529afafa7909",
+      "title": "third-copy.c — Create a separate file for the agreed names and check every entry after reopening it.",
+      "topic": "computer-to-c-named-marks",
+      "path": "labs/native/picture-records/third-copy.c",
+      "kind": "example",
+      "sha256": "16edb7c742e2acdf16acaccd71827d9b45547aedff551e9f5e658326aa5659f1"
+    }
+  ]
+}

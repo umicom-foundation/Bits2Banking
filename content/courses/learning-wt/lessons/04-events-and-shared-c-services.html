@@ -39,7 +39,7 @@ Enter key -----+</code></pre>
 </ol>
 <p>The frontend does not repeat the lower-casing rule or length check. If the Framework contract changes, all consumers must use the updated contract and tests rather than maintaining divergent copies.</p>
 <h2>Verify two event routes</h2>
-<p>Enter Alice_7 and click the button. Expect Accepted name: alice_7. Enter ../../other and press Enter. Expect a rejection message. Repeat with an empty input. The result must reflect the new input, not an earlier accepted value.</p>
+<p>Enter Field_7 and click the button. Expect Accepted name: field_7. Enter ../../other and press Enter. Expect a rejection message. Repeat with an empty input. The result must reflect the new input, not an earlier accepted value.</p>
 <p>If one route works and the other does not, inspect the relevant signal connection. If both reach the callback but report unexpected results, inspect the Framework status and SDK revision. If the callback is slow because future work adds network requests, investigate the operation's scheduling and cancellation model instead of hiding the delay with a misleading success message.</p>
 <h2>Add a view-only feature</h2>
 <p>In a practice copy, add a Clear button. It should empty the input and reset the result text. It must not create or delete a profile. Keep this presentation behaviour in the Wt adapter. Keep any reusable account or storage policy in Framework.</p>
@@ -50,3 +50,7 @@ Enter key -----+</code></pre>
 <a href="https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/framework/wt-profile/profile_application.cpp">Open the example source</a>.</p>
 <nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="03-session-owned-widget-trees.html">Previous: Keep each session’s widgets and state separate</a> · <a href="05-input-boundaries-and-plain-text-output.html">Next: Validate input boundaries and display plain text</a></p>
 </nav><p><a href="../../../lessons/04-web/learning-wt/04-events-and-shared-c-services.md">Markdown manuscript</a></p></article></main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+<p>Enter Alice_7 and click the button. Expect Accepted name: alice_7. Enter ../../other and press Enter. Expect a rejection message. Repeat with an empty input. The result must reflect the new input, not an earlier accepted value.</p>
+-->

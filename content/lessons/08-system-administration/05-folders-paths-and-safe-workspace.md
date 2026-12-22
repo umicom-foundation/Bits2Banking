@@ -14,7 +14,7 @@ Create a private training directory and understand absolute and relative paths.
 ![A safe training folder is separate from real projects](../../assets/diagrams/sysadmin-safe-workspace-update38.svg)
 
 
-A folder groups files and other folders. The **working directory** is the location where relative paths are interpreted. An absolute Windows path such as `C:\Users\Alex\UmicomLearning` identifies a location without depending on where you started. A relative path such as `notes\README.md` begins inside the current directory. You can get unexpected results if you change files while standing in the wrong location.
+A folder groups files and other folders. The **working directory** is the location where relative paths are interpreted. An absolute Windows path such as `C:\Windows\System32` identifies a location without depending on where you started. A relative path such as `notes\README.md` begins inside the current directory. You can get unexpected results if you change files while standing in the wrong location.
 
 We deliberately use `$HOME\UmicomLearning` for examples. `$HOME` is your account’s personal home folder, so the exercise does not touch your real `C:\umicom\Umicom-Applications` workspace or require administrator privileges. `$HOME` expands to a path that can contain spaces; the quotation marks keep that path together.
 
@@ -144,3 +144,7 @@ Use a personal sandbox for all practice. Open real Umicom repositories only when
 ## Where to go next
 
 Continue with [Chapter 06 — Create, open and read text files without scripting](06-create-open-and-read-text-files.md).
+
+<!-- Use a device-independent folder example and show how to read the current PowerShell location. The earlier wording is retained for comparison.
+A folder groups files and other folders. The **working directory** is the location where relative paths are interpreted. An absolute Windows path such as `C:\Users\Alex\UmicomLearning` identifies a location without depending on where you started. A relative path such as `notes\README.md` begins inside the current directory. You can get unexpected results if you change files while standing in the wrong location.
+-->

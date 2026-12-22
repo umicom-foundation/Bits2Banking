@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/64-yesterdays-rule.md
 
 PURPOSE:
-Stage the office demonstration for “Why is it still using yesterday’s width limit?”
+Demonstrate the worked example in 14h-rebuild-the-right-file.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did my correction make no difference?
+
+**Episode 64** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Rebuild the object that changed
+
+*Islam and Sammy face the office display. Keep the text large enough to read.*
+
+**Islam** “Sammy, I’ve changed the comparison, saved the file, built the program again and it still accepts a hundred. What have I missed?”
+
+**Sammy** “Before we look at the command, show me your change. Good. You’ve kept the original. Let’s put the two versions next to each other. Which one would accept exactly a hundred?”
+
+## 0:25–1:15 · Which rule includes 100?
+
+*Show [Which rule includes 100?](../../../assets/illustrations/c-workshop/score-series/14h-trace.svg) on @image1. Move between the two upper limits. Keep 100 visible.*
+
+**Islam** “The one with the equals sign. In my copy a hundred is too high. I’ve called that file strict dot c.”
+
+**Sammy** “Now have a look at the line you used to make the executable. It starts with the object for the caller. What’s the name of the second object?”
+
+**Islam** “Score dot o. Oh, that came from the original. I’ve been looking at the copy in the editor and linking the original every time.”
+
+## 1:15–2:20 · One caller and two executables
+
+*Show [One caller and two executables](../../../assets/illustrations/c-workshop/score-series/14h-result.svg) on @image1. Underline the one object name that changes between the two links.*
+
+**Sammy** “Let’s compile your copy and give its object a different name. We’ll keep the caller exactly as it is. This time we can run the two programs one after the other.”
+
+**Islam** “One for the original, zero for the copy. If I’d tried seventy-two, I wouldn’t have noticed any difference.”
+
+**Sammy** “Quite right. A hundred tells us something that seventy-two can’t. Keep both versions for a moment. I’d like you to see how we can make the computer point out that particular mistake for us.”
+
+[Follow the written steps](../../../start/computer-to-c/14h-rebuild-the-right-file.md) · [Previous episode](63-missing-object.md) · [Next episode](65-one-pixel-out.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Why is it still using yesterday’s width limit?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is it still using yesterday’s width limit?
 
 **Episode 64** · Target 2:38 · Umicom office
@@ -90,3 +133,5 @@ Load [frame-relink.png](../../../assets/illustrations/office-video/frame-relink.
 **Islam.** It should fit. Right up to the edge.
 
 [Work through the example](../../../start/computer-to-c/14h-rebuild-the-right-file.md) · [Previous episode](63-missing-object.md) · [Next episode](65-one-pixel-out.md) · [Opening series](index.md)
+
+-->

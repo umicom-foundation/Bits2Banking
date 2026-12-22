@@ -32,7 +32,7 @@ Open http://127.0.0.1:8000/ in the browser, then choose the generated applicatio
 
 ## Repeat the same workflow
 
-Enter Alice_7 and activate Check name. Record whether the result is Accepted name: alice_7. Replace the field with ../../other, activate Check name again and confirm the old success is replaced by a refusal. Try keyboard Enter, paste, browser zoom and a narrow window. Record the actual browser, kit and source revision. A screenshot helps explain a layout problem but cannot establish which C library was linked.
+Enter Field_7 and activate Check name. Record whether the result is Accepted name: field_7. Replace the field with ../../other, activate Check name again and confirm the old success is replaced by a refusal. Try keyboard Enter, paste, browser zoom and a narrow window. Record the actual browser, kit and source revision. A screenshot helps explain a layout problem but cannot establish which C library was linked.
 
 ## Diagnose and recover
 
@@ -53,3 +53,7 @@ A learner copies only the HTML file to a new folder and receives 404 responses. 
 ## Continue learning
 
 [Course contents](../../../courses/learning-qt/index.html) · [Previous: Build the Qt form for a browser](10-build-the-browser-application.md) · [Next: Separate browser validation from server authority](12-browser-boundaries-and-trust.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+Enter Alice_7 and activate Check name. Record whether the result is Accepted name: alice_7. Replace the field with ../../other, activate Check name again and confirm the old success is replaced by a refusal. Try keyboard Enter, paste, browser zoom and a narrow window. Record the actual browser, kit and source revision. A screenshot helps explain a layout problem but cannot establish which C library was linked.
+-->

@@ -1,0 +1,487 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.computer-to-c-align-lines",
+  "title": "Finding an extra line in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 2,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-7189d5851afd495dec6906d7",
+      "title": "Finding an extra line in C",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/start/computer-to-c/align-lines/index.md",
+      "kind": "guide",
+      "sha256": "d449e3c030d28896bda1f71136111ef944f130caa6b6b0ea9d5aac7fdb0b5502"
+    },
+    {
+      "id": "resource-62016e1f58c0e4a04252be24",
+      "title": "Open a C file in the editor",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/screenshots/c-average-open-command.png",
+      "kind": "image",
+      "sha256": "552096a67ffaf24b2441d0fcd29d9376564bdbc829a60948ed5f32ffde8ef7c0"
+    },
+    {
+      "id": "resource-17459558dcfa321dde224365",
+      "title": "Visual Studio Code showing an empty C file",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/screenshots/c-average-empty-editor.png",
+      "kind": "image",
+      "sha256": "76a74af533c379de64f29a2236ec524a21f7bd2c37d092e7a0c1f7e5ec5e35e0"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058ccbe",
+      "title": "PowerShell choices in Windows Search",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "resource-1298df1fb821e3b4ea05ad99",
+      "title": "Set up the visitor lists",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/start/computer-to-c/align-lines/00-files.md",
+      "kind": "lesson",
+      "sha256": "2ce32a7065f9249a7e99ff8719cda993449fd669d998ffcd66da9960b2d2c760"
+    },
+    {
+      "id": "resource-10f08dc84ea5c7d708db06d8",
+      "title": "Compare an edit with its effect on line numbers",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/start/computer-to-c/align-lines/01-one-extra-stop.md",
+      "kind": "lesson",
+      "sha256": "8c5cdd33f5d9299fd9e6ac88496f8eda5378c1ef1580d59eab0b00d8f2c0307d"
+    },
+    {
+      "id": "resource-0001aa1c653cb2794e8b270b",
+      "title": "Find the common prefix of two lists",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/start/computer-to-c/align-lines/02-front-agreement.md",
+      "kind": "lesson",
+      "sha256": "a67b8a09e95f45cee6dbc8df0948bf0b4490fa47ea4108dab1679f422a2455fa"
+    },
+    {
+      "id": "resource-cd03304037f96b613a052f75",
+      "title": "Compare from the end of each list",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/start/computer-to-c/align-lines/03-back-agreement.md",
+      "kind": "lesson",
+      "sha256": "8d0371e7edce941f7fade61f6dd4afdd599f526e14522842e4bb1415db13f6f8"
+    },
+    {
+      "id": "resource-182634416e8e43c8bc2f2107",
+      "title": "Find the gap between the matching ends",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/start/computer-to-c/align-lines/04-between-the-matches.md",
+      "kind": "lesson",
+      "sha256": "38601e68b953763f321e20160217eaf6a70bd2b9d70b72e7d2155dff787c27f7"
+    },
+    {
+      "id": "resource-b456786ad4f69842750e9075",
+      "title": "Report every position that fits",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/start/computer-to-c/align-lines/05-which-lift.md",
+      "kind": "lesson",
+      "sha256": "a085d840c58d7226f5137baf2fbca88834056b622c71e727968043f861256b8b"
+    },
+    {
+      "id": "resource-bb5e6b29f1bc49aa95099426",
+      "title": "Load two short lists and keep their headings",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/start/computer-to-c/align-lines/06-load-the-walk.md",
+      "kind": "lesson",
+      "sha256": "ec15a9ff2e49b3546a00a9d203bfda415e4ac0d666d96d48e961669b37f116bd"
+    },
+    {
+      "id": "resource-76054e697898765f7b17de42",
+      "title": "Check the first gap, the last gap and a repeated line",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/start/computer-to-c/align-lines/07-check-gap-positions.md",
+      "kind": "lesson",
+      "sha256": "8c5707383a287706c09a4ff07eaf99a78e1f56063a1cb276b1a3fc3702fa13c4"
+    },
+    {
+      "id": "resource-1254bd84ec052963eab47c3b",
+      "title": "Find a single extra line in two files",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/start/computer-to-c/align-lines/08-locate-gap.md",
+      "kind": "lesson",
+      "sha256": "b70423b7758ed44b8a7f82303210dc06a28ec0b7b5cb19f6c9ab8812428f42c4"
+    },
+    {
+      "id": "resource-ebc967febd238b62629e0e32",
+      "title": "Check the visitor list before ordering a new sign",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/simple-steps/check-a-visitor-list.md",
+      "kind": "guide",
+      "sha256": "09768fe0dc093ac6c29bdb8a8e6f7a03599febbbae15f0fd2fad8893a1722080"
+    },
+    {
+      "id": "resource-2122652b415bab6d85f08592",
+      "title": "When does one extra line explain a change?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/wiki/align-lines.md",
+      "kind": "guide",
+      "sha256": "fbffe0c69d8eecf3622d4bb32a9043346674c90bd6ff7bd0705e45e575b10f21"
+    },
+    {
+      "id": "resource-a396ed627e08539f448b0317",
+      "title": "Office conversation 541 — Why are three lines marked when I added only one?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/videos/scripts/meet-umicom/541-one-extra-stop.md",
+      "kind": "guide",
+      "sha256": "3300d96572d6275327114646ffd70e7cb5ccf74f9da8b27fa157578e007c4c40"
+    },
+    {
+      "id": "resource-7e99fcd794a8c5dd2aa97292",
+      "title": "Office conversation 542 — How much of the old walk can we keep at the start?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/videos/scripts/meet-umicom/542-front-agreement.md",
+      "kind": "guide",
+      "sha256": "a8e33389f645ef9b2780ca5842fb1b70ebb1d82104f507015f7a4b37932550a2"
+    },
+    {
+      "id": "resource-2fc0fa95825fa21ff425921c",
+      "title": "Office conversation 543 — Do the last two signs still belong together?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/videos/scripts/meet-umicom/543-back-agreement.md",
+      "kind": "guide",
+      "sha256": "e92a830bb602519c46084b8c06ea2a7207165209e87e4eb62fa8c898f1d8b038"
+    },
+    {
+      "id": "resource-ef92c8f13d72bc7630860f17",
+      "title": "Office conversation 544 — Can one extra stop explain the whole report?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/videos/scripts/meet-umicom/544-between-the-matches.md",
+      "kind": "guide",
+      "sha256": "080b030c47373820b0c7e7c9823c2428bde0dc31b39cff7e13996b4090633b86"
+    },
+    {
+      "id": "resource-2908a76c9f076dc5102f3fd6",
+      "title": "Office conversation 545 — Which of the two Lift lines was added?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/videos/scripts/meet-umicom/545-which-lift.md",
+      "kind": "guide",
+      "sha256": "bf5c7dea1b705196f62c60818d051c37fcbec89ea98142139b98da4709bfd829"
+    },
+    {
+      "id": "resource-036bfa10b29c8ec8975b6da8",
+      "title": "Office conversation 546 — Why has the answer moved down a line?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/videos/scripts/meet-umicom/546-load-the-walk.md",
+      "kind": "guide",
+      "sha256": "2b98ec8fc507d219b0bbd7656c39412ca6844e11359f4171584a0e5550de8265"
+    },
+    {
+      "id": "resource-577c6a61c4cc1ee60175efc8",
+      "title": "Office conversation 547 — How do we test a gap at the very beginning?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/videos/scripts/meet-umicom/547-check-gap-positions.md",
+      "kind": "guide",
+      "sha256": "6a6689ad7650fbb695fdf3b246e60b735c0f85ad502dcb9ebdebff2c00dc3456"
+    },
+    {
+      "id": "resource-49042847a1a32cd0dd56ad4b",
+      "title": "Office conversation 548 — Can I give the printer just one line to check?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/videos/scripts/meet-umicom/548-locate-gap.md",
+      "kind": "guide",
+      "sha256": "a7b6fd64296f295cf17e7bb7f245dddc9422e9bbff99029a9d0fe2bc1805b39c"
+    },
+    {
+      "id": "resource-963079b503ecaf480aea1061",
+      "title": "Compare without moving either sheet",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-one-extra-stop-desk.png",
+      "kind": "image",
+      "sha256": "40f0bf90ea7170bbaf165e313c5abed3faa5a70c5f16b04f99278f8865d20b97"
+    },
+    {
+      "id": "resource-59f4ebb05a2362bb73aa39ac",
+      "title": "What do the three marks mean?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-one-extra-stop-result.png",
+      "kind": "image",
+      "sha256": "b174f6c331acc75a8ad94132267f82254d627367dbc9625a84782d53dfc9c67c"
+    },
+    {
+      "id": "resource-3c468dc4f8035c52ccd11ae1",
+      "title": "Read down from the top",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-front-agreement-desk.png",
+      "kind": "image",
+      "sha256": "1ff06bba42416dbff1c9c5daab0dc1b6446cbf759bb6c80dc41bda7ac8827a5e"
+    },
+    {
+      "id": "resource-e809a38366f3b4bbe23a7f54",
+      "title": "One count, two ways to read it",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-front-agreement-result.png",
+      "kind": "image",
+      "sha256": "af7ba048eff7d8aa426ef5b74906611f979814e370ef2342ec97c4e3d539a90c"
+    },
+    {
+      "id": "resource-0b34f2ea499afbf060c918c5",
+      "title": "Line up the bottom edges",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-back-agreement-desk.png",
+      "kind": "image",
+      "sha256": "9ab9b4ff0213af0f660994513ce722449abe14d7b7268e52a695564dd261519e"
+    },
+    {
+      "id": "resource-e9768a641d9b4e1fa9d8fd2f",
+      "title": "Keep the printed positions",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-back-agreement-result.png",
+      "kind": "image",
+      "sha256": "840e96c7a818c8f47a66d6747bfa40deddc6dbca88a50013d11ccd6bccfb5478"
+    },
+    {
+      "id": "resource-988d1f31d4a6e8e224c259a0",
+      "title": "Leave a gap on the old sheet",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-between-the-matches-desk.png",
+      "kind": "image",
+      "sha256": "4dabfb88a2fc0b860ab1ed2abd816d00b5da8cbccab0c7c8b512600dd594ec40"
+    },
+    {
+      "id": "resource-f24c19f87a6401909df97233",
+      "title": "How many stops can come first?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-between-the-matches-result.png",
+      "kind": "image",
+      "sha256": "991568cc14ce5305571f783e6c1753af55681c1f495df37f544dac3754ee0d21"
+    },
+    {
+      "id": "resource-39fe580d6a12c7332f509549",
+      "title": "Cover either occurrence",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-which-lift-desk.png",
+      "kind": "image",
+      "sha256": "1e9369922c55b1e2e014657df7cce1415b919dc9b8597bd9e12ae0a47d7770f8"
+    },
+    {
+      "id": "resource-d4bbf50338e9f4c00ac407ee",
+      "title": "One extra stop, two explanations",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-which-lift-result.png",
+      "kind": "image",
+      "sha256": "545a70fafe06315c16230430f414df90a86c42542d424e95ac8091d6120fc50b"
+    },
+    {
+      "id": "resource-8bce8f8348e88b16dd5ca2ff",
+      "title": "Count from the heading",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-load-the-walk-desk.png",
+      "kind": "image",
+      "sha256": "fd825aa89a7f97016f5ef20701e01d219d39678fc8e4e366c092503659214ed9"
+    },
+    {
+      "id": "resource-699727255a545455ec742265",
+      "title": "A complete short list",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-load-the-walk-result.png",
+      "kind": "image",
+      "sha256": "34997d44b554841aa8ab638b45b04692d7f626a6425fc95110301d293bfbb669"
+    },
+    {
+      "id": "resource-c5632a5b773e44c25c3224c7",
+      "title": "No entries on the first sheet",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-check-gap-positions-desk.png",
+      "kind": "image",
+      "sha256": "df27c7344eea4c0b29ec0184d168ffd24c2866e3fcc6989ff4b683d4d060dc66"
+    },
+    {
+      "id": "resource-9a863bc67717c9b94a11f214",
+      "title": "Test both ends of the range",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-check-gap-positions-result.png",
+      "kind": "image",
+      "sha256": "bbae6e4893b0091e56474d41cdfe3022091a1c790ebd16b71cd69a732e3581d4"
+    },
+    {
+      "id": "resource-9c353583f84f778552584cd4",
+      "title": "Read the filename and the line",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-locate-gap-desk.png",
+      "kind": "image",
+      "sha256": "19ae3dc4fce893b13bce63a07740fc9db0b2c3b679dc37a280bdb07c01edd6da"
+    },
+    {
+      "id": "resource-74aefaccff7161e264870117",
+      "title": "Which reply should you send?",
+      "topic": "computer-to-c-align-lines",
+      "path": "content/assets/illustrations/office-video/walk-locate-gap-result.png",
+      "kind": "image",
+      "sha256": "831fd092a52f1524dbc25ed182e0840990e84f3f356a7053aa5a62ffaf161fab"
+    },
+    {
+      "id": "resource-813ab1bb1284addfb46a089d",
+      "title": "walk-lines.h — Keep short proof lines in order for forward and backward comparison.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/walk-lines.h",
+      "kind": "example",
+      "sha256": "b617cc87b6049dab9d84bf6f33666a85263cd9fa7710470c0906f01daec69a7e"
+    },
+    {
+      "id": "resource-e48c6dc00fe869f5a6b96734",
+      "title": "walk-lines.c — Load a bounded proof without presenting a truncated list as complete.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/walk-lines.c",
+      "kind": "example",
+      "sha256": "f913fb7c58d23c6447b8a6f2379806ff37cddeab1e035935aef45f35ed286a15"
+    },
+    {
+      "id": "resource-1e9c199b3f917175aa036a6b",
+      "title": "one-gap.h — Describe the possible positions of a single extra line in either list.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/one-gap.h",
+      "kind": "example",
+      "sha256": "5201883801eb2b3a7f6d93e66f294262bf080b673e943f2f6a074c0b60bedf7a"
+    },
+    {
+      "id": "resource-e0e83ee34f021e46cde8a4c9",
+      "title": "one-gap.c — Find every possible position where skipping one line would align both lists.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/one-gap.c",
+      "kind": "example",
+      "sha256": "8d1af2560b76811d6ab46121d48ca571d6ba6f4ba1aa160e0694a5f11aa04aa2"
+    },
+    {
+      "id": "resource-191c2dbf35a7630ca35a68e9",
+      "title": "walk-original.txt — The approved order for the entrance walk. Include the heading in the count.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/walk-original.txt",
+      "kind": "example",
+      "sha256": "6cdea1918d54debecc43524224e635989fcf854af74c3d67820c4b64a7611d00"
+    },
+    {
+      "id": "resource-13f4bbd6c452972f34e12fb7",
+      "title": "walk-with-desk.txt — A reception desk has been added between the entrance and lift.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/walk-with-desk.txt",
+      "kind": "example",
+      "sha256": "819c01438f74b269c0a7990e6bb6ee70cf6c12a1d946c340923ef2529181fa92"
+    },
+    {
+      "id": "resource-169ff574746d44bb40d6ae88",
+      "title": "walk-with-repeat.txt — Two consecutive copies of the lift caption give two possible locations.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/walk-with-repeat.txt",
+      "kind": "example",
+      "sha256": "62db2fd61e1b7d320351dcfb21dd3e4c86e258cabe7250ff922dd768a98e6c93"
+    },
+    {
+      "id": "resource-213d8da9c74da38172a4b150",
+      "title": "walk-with-revision.txt — The desk was added and the last caption changed. One insertion cannot explain both.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/walk-with-revision.txt",
+      "kind": "example",
+      "sha256": "f553ce6fd30408b4d8cb572327080c9b44351c5c4062a68681e6d4280b616d34"
+    },
+    {
+      "id": "resource-1a0af65ae3929da6a2f82f91",
+      "title": "walk-reordered.txt — The same number of rows in a new order. One inserted line on its own cannot explain this.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/walk-reordered.txt",
+      "kind": "example",
+      "sha256": "e162f56bd02d5352a25d09d597cc94f8b94ce8484f253bbbf381e60c85c0087a"
+    },
+    {
+      "id": "resource-4d1228a18bde8c53b3495c16",
+      "title": "one-extra-stop.c — Explain how one insertion can change several positions in a report.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/one-extra-stop.c",
+      "kind": "example",
+      "sha256": "93119f06b890d52491dfb16f4009199d3d34e78ff44e6e0be0e14d025e4a3fae"
+    },
+    {
+      "id": "resource-f56ed7468d6c0bb3a704e4a6",
+      "title": "front-agreement.c — Stop at the first pair of lines that do not match.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/front-agreement.c",
+      "kind": "example",
+      "sha256": "906d47645bea082f15cc4247e7500dad730a3e219db5b7f39a6a45c7c0585014"
+    },
+    {
+      "id": "resource-7ad4737b741ba4b50303e04b",
+      "title": "back-agreement.c — Use the length of each array to find its own last entry safely.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/back-agreement.c",
+      "kind": "example",
+      "sha256": "1e50e2ead0a03e397043830b0af56dec6fce0828e2a2a69e8f8ddfec6b81c387"
+    },
+    {
+      "id": "resource-e0be1c7af3b909fb65002d81",
+      "title": "between-the-matches.c — Use the matching prefix and suffix to check whether one extra line explains a change.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/between-the-matches.c",
+      "kind": "example",
+      "sha256": "674ff67e3cea165758169db21931283d28a0f36650a8a8d7063caeff16b519d0"
+    },
+    {
+      "id": "resource-da6c48651c2e1e9cf47216b7",
+      "title": "which-lift.c — Explain why identical neighbouring captions can leave more than one answer.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/which-lift.c",
+      "kind": "example",
+      "sha256": "e64a6b3e7cc1d4477d9171a18e5deff3d6428ddc94d18fff15f4da0b232bc7a5"
+    },
+    {
+      "id": "resource-7cb79fe8099def0d6119b6f3",
+      "title": "load-the-walk.c — Read complete lines into a bounded array before comparing in either direction.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/load-the-walk.c",
+      "kind": "example",
+      "sha256": "4b971e940b576e08edc460c0208f54f52c952f1689d7603aa071c5423254e714"
+    },
+    {
+      "id": "resource-5f1d08c1ae41d3c6d41fcf74",
+      "title": "check-gap-positions.c — Test both ends, both directions and cases that a single gap cannot explain.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/check-gap-positions.c",
+      "kind": "example",
+      "sha256": "976144d75981c3499d74a25608539fd0d125449b781d91b6fd8df4c5601b6a3b"
+    },
+    {
+      "id": "resource-1b642d0723600fcba5b6ccc1",
+      "title": "locate-gap.c — Report one position, several possible positions or a change that needs a closer look.",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/locate-gap.c",
+      "kind": "example",
+      "sha256": "3ed5207c7c5d04e9ec934e66dcc9333a9a07c2b0aeb5f37dfd39952e1783a0b3"
+    },
+    {
+      "id": "resource-36235d0a672f6d9d019d0f7a",
+      "title": "row.c — Line reader",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/row.c",
+      "kind": "example",
+      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+    },
+    {
+      "id": "resource-9735461105580c9e7c1b53ad",
+      "title": "row.h — Line reader",
+      "topic": "computer-to-c-align-lines",
+      "path": "labs/native/picture-records/row.h",
+      "kind": "example",
+      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+    }
+  ]
+}

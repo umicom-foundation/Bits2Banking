@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-rows-c",
+  "title": "Store scores in an array of structures",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-fef52d47e1701dae43a8be14",
+      "title": "Store scores in an array of structures",
+      "topic": "visitor-rows-c",
+      "path": "content/start/visitor-rows-c/index.md",
+      "kind": "guide",
+      "sha256": "f246e84ef94af94894b9ca21649110fb51e5722b20b67eea993eec616920e977"
+    },
+    {
+      "id": "resource-083a59d482b272841f8a7780",
+      "title": "Prepare score_rows.c",
+      "topic": "visitor-rows-c",
+      "path": "content/start/visitor-rows-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "5d280460dcbadb61c4624b2b507c1dd71a0357498c3e58cd65afa51772bc36c9"
+    },
+    {
+      "id": "resource-c149b96301e937ca0cb44adc",
+      "title": "What makes two numbers one record?",
+      "topic": "visitor-rows-c",
+      "path": "content/start/visitor-rows-c/01-shared-line.md",
+      "kind": "lesson",
+      "sha256": "5e48b1e9d8a58d0753472cf7e3f51e68042b2e4a9004c6d2281562b9ad37af20"
+    },
+    {
+      "id": "resource-825b8d20dd6eb540dae5bb94",
+      "title": "Which number labels the score?",
+      "topic": "visitor-rows-c",
+      "path": "content/start/visitor-rows-c/02-separate-names.md",
+      "kind": "lesson",
+      "sha256": "d6472fad693f52e159a4fc4b805b55369e3e071b64caa803304c03e0b42bc2f3"
+    },
+    {
+      "id": "resource-d6b3656de14338fbb6327104",
+      "title": "What do the inner braces mean?",
+      "topic": "visitor-rows-c",
+      "path": "content/start/visitor-rows-c/03-badge-fields.md",
+      "kind": "lesson",
+      "sha256": "f95c9d690d2328180a59a1f22a711d93ac813063f9a04c14415d4a836e9b61f0"
+    },
+    {
+      "id": "resource-86e84a3ba74de92fd52b9b33",
+      "title": "How do we count records?",
+      "topic": "visitor-rows-c",
+      "path": "content/start/visitor-rows-c/04-replace-request.md",
+      "kind": "lesson",
+      "sha256": "118f764dbf0d70ecb756c8e5109c266110c32159debd57aabe6d65bc67288722"
+    },
+    {
+      "id": "resource-ef0069a26aca6ce6dcc12759",
+      "title": "Does a saved structure change later?",
+      "topic": "visitor-rows-c",
+      "path": "content/start/visitor-rows-c/05-two-requests.md",
+      "kind": "lesson",
+      "sha256": "0eb4d3a50b5f864c3cfeae323df0072aa17ddebc31d3a81ff8e16653cbedeacf"
+    },
+    {
+      "id": "resource-894f2e23a2192953227906db",
+      "title": "Which field changes?",
+      "topic": "visitor-rows-c",
+      "path": "content/start/visitor-rows-c/06-matching-names.md",
+      "kind": "lesson",
+      "sha256": "720a804e1385375250e0846387e5621793e85776a2606520dfa352781df3afc5"
+    },
+    {
+      "id": "resource-86bfa26bfb1cc8d402361869",
+      "title": "Can two rows now show the same score?",
+      "topic": "visitor-rows-c",
+      "path": "content/start/visitor-rows-c/07-ticket-edit.md",
+      "kind": "lesson",
+      "sha256": "1751fd8dbf5eb108fcd23dfb84f90da0f874b21df0e8193227fdb36f8300b140"
+    },
+    {
+      "id": "resource-b21018836235d1688c1e9195",
+      "title": "Can we restore the previous score?",
+      "topic": "visitor-rows-c",
+      "path": "content/start/visitor-rows-c/08-broken-pair.md",
+      "kind": "lesson",
+      "sha256": "b7752733ef4194ddbaeb25eb25e1b645c1da24164975ff3f4c84bd1fc318fb01"
+    },
+    {
+      "id": "resource-a9856fda9b5cdb470874dbd7",
+      "title": "Episode 573 · What makes two numbers one record?",
+      "topic": "visitor-rows-c",
+      "path": "content/videos/scripts/meet-umicom/573-shared-line.md",
+      "kind": "guide",
+      "sha256": "1c267fbfe66781f04efde22c7b36c9aebd23f763dbcad3e882e9828fe0c55f6f"
+    },
+    {
+      "id": "resource-f40abaa938971c9dc4214dc1",
+      "title": "Episode 574 · Which number labels the score?",
+      "topic": "visitor-rows-c",
+      "path": "content/videos/scripts/meet-umicom/574-separate-names.md",
+      "kind": "guide",
+      "sha256": "2e5575dcf1e0bdafe133157583eecc7785a0e6c1c8c070516d8a5e1940484885"
+    },
+    {
+      "id": "resource-188def08f93ea9b6c992a4b5",
+      "title": "Episode 575 · What do the inner braces mean?",
+      "topic": "visitor-rows-c",
+      "path": "content/videos/scripts/meet-umicom/575-badge-fields.md",
+      "kind": "guide",
+      "sha256": "540a895614d7c2be8562a84b0b8c48d459e2bb2512c54d3d2e2bf5267ceea0f0"
+    },
+    {
+      "id": "resource-e9228b7342fc5a185bca11c8",
+      "title": "Episode 576 · How do we count records?",
+      "topic": "visitor-rows-c",
+      "path": "content/videos/scripts/meet-umicom/576-replace-request.md",
+      "kind": "guide",
+      "sha256": "620c4f175d71e605ec018bea6c25cacf717787faeb613a2d2a8a1664f780013b"
+    },
+    {
+      "id": "resource-c91b295d0958af865c6318f6",
+      "title": "Episode 577 · Does a saved structure change later?",
+      "topic": "visitor-rows-c",
+      "path": "content/videos/scripts/meet-umicom/577-two-requests.md",
+      "kind": "guide",
+      "sha256": "4377713c4f213ab55672fca00e7129c8e351ef89a259a0613eec867f3c52ed8b"
+    },
+    {
+      "id": "resource-05140d344a91118e8d86eef7",
+      "title": "Episode 578 · Which field changes?",
+      "topic": "visitor-rows-c",
+      "path": "content/videos/scripts/meet-umicom/578-matching-names.md",
+      "kind": "guide",
+      "sha256": "bc4597ab5b48a3ab88a02370ff99d5b352d2ff8c8e0ce3c1160c78c515437f9e"
+    },
+    {
+      "id": "resource-fc75245b404f7adbb902c6dc",
+      "title": "Episode 579 · Can two rows now show the same score?",
+      "topic": "visitor-rows-c",
+      "path": "content/videos/scripts/meet-umicom/579-ticket-edit.md",
+      "kind": "guide",
+      "sha256": "e19d530c808bb579e3f338296fdba04807eefc80c2add7ac59d2b9f04e5f3147"
+    },
+    {
+      "id": "resource-06dab45235a66d562a0dbcb8",
+      "title": "Episode 580 · Can we restore the previous score?",
+      "topic": "visitor-rows-c",
+      "path": "content/videos/scripts/meet-umicom/580-broken-pair.md",
+      "kind": "guide",
+      "sha256": "086b1451dd3a16c704aec13a62f2c23f8be74005dade341d17e71b53158dd802"
+    },
+    {
+      "id": "resource-c3f8869327570faf613e11ad",
+      "title": "score_rows.c",
+      "topic": "visitor-rows-c",
+      "path": "content/labs/native/c-workshop/score_rows.c",
+      "kind": "example",
+      "sha256": "21a99e671466dfcd5d299a74ffa855db97a65f184becf6159a91e546fa41b69e"
+    },
+    {
+      "id": "resource-c6cc8935a3b419e3472370a6",
+      "title": "Store scores in an array of structures · expected display",
+      "topic": "visitor-rows-c",
+      "path": "content/assets/illustrations/c-workshop/score_rows/output.svg",
+      "kind": "image",
+      "sha256": "49317ba2cdfa5da067836616d4586cc20617c7d4016344f658a5052ee379facc"
+    },
+    {
+      "id": "resource-04d3fe363d5f011c891bc203",
+      "title": "What makes two numbers one record? · source",
+      "topic": "visitor-rows-c",
+      "path": "content/assets/illustrations/c-workshop/score_rows/step-1.svg",
+      "kind": "image",
+      "sha256": "57cf0936a0e891ce8ec88bee5025338df35dfb7154d3a101f42640707bd37550"
+    },
+    {
+      "id": "resource-785e7ddf7d81cc8d8b1a8c23",
+      "title": "Which number labels the score? · source",
+      "topic": "visitor-rows-c",
+      "path": "content/assets/illustrations/c-workshop/score_rows/step-2.svg",
+      "kind": "image",
+      "sha256": "8c8fa0c21c1084cf8d08f83daf6d98e379b3dba3dd09f5cd6f8b2149f7497b67"
+    },
+    {
+      "id": "resource-7a4b07a6348cda2a951c166e",
+      "title": "What do the inner braces mean? · source",
+      "topic": "visitor-rows-c",
+      "path": "content/assets/illustrations/c-workshop/score_rows/step-3.svg",
+      "kind": "image",
+      "sha256": "18e700b322f2b6a4bda8694fba494967c03fdb3c07ecc9f11ae7a5d982c95f51"
+    },
+    {
+      "id": "resource-54b9e57c631e17b00bdbb6dd",
+      "title": "How do we count records? · source",
+      "topic": "visitor-rows-c",
+      "path": "content/assets/illustrations/c-workshop/score_rows/step-4.svg",
+      "kind": "image",
+      "sha256": "66f708fdd2b5c7e2d061b9eed92a92f862bb9bd7450a1ac8e2e05571759d8e73"
+    },
+    {
+      "id": "resource-cc1f7f7a9dc29784d12a6b7e",
+      "title": "Does a saved structure change later? · source",
+      "topic": "visitor-rows-c",
+      "path": "content/assets/illustrations/c-workshop/score_rows/step-5.svg",
+      "kind": "image",
+      "sha256": "4e01ca965afe441e51cac662ee9b0de7c2ed636577917a506ef4aaa587d031d3"
+    },
+    {
+      "id": "resource-493907ef614db719d443aefc",
+      "title": "Which field changes? · source",
+      "topic": "visitor-rows-c",
+      "path": "content/assets/illustrations/c-workshop/score_rows/step-6.svg",
+      "kind": "image",
+      "sha256": "2a8694fee7e932cd603e8ffb3a8d98f0f6ec0130b8871d32fece04df9c177c46"
+    },
+    {
+      "id": "resource-0989282139eaf32f7c4201c8",
+      "title": "Can two rows now show the same score? · source",
+      "topic": "visitor-rows-c",
+      "path": "content/assets/illustrations/c-workshop/score_rows/step-7.svg",
+      "kind": "image",
+      "sha256": "fee75b38e4aac5c6a61d23191b00bd332fb181d128887d0fb2fac7019ba7fdc1"
+    },
+    {
+      "id": "resource-b8b3b6e714004738b8997b30",
+      "title": "Can we restore the previous score? · source",
+      "topic": "visitor-rows-c",
+      "path": "content/assets/illustrations/c-workshop/score_rows/step-8.svg",
+      "kind": "image",
+      "sha256": "5ca79831708bbe3193c6c025fc16079c3022b6b728216cf1bb4c6412d1c0e57d"
+    }
+  ]
+}

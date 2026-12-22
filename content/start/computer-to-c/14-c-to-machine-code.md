@@ -29,11 +29,13 @@ C source → compiler → Assembly text → assembler → object file
                                  processor fetches instructions
 ```
 
-If you’re unsure which file you run after a build, [compare the two versions of a heading](13e-check-or-build.md). To practise following a calculation in C, [read the picture width example](13f-name-the-margin.md) first.
+Start with [the integer variable](13f-name-the-margin.md). Keep the saved `variable.c` in your practice folder. If you have an older executable, [check which file you are running](13e-check-or-build.md).
 
-## Follow the picture report
+## Follow one value through the build
 
-To follow the picture from the previous exercise, [find your code after preprocessing](14a-open-the-preprocessed-file.md). You’ll keep each intermediate file and use it in the next step. For a shorter example on x86-64 Linux, follow the function below.
+[Find the score in the prepared file](14a-open-the-preprocessed-file.md). You’ll save each result and use it in the next step. After linking, compare the number the program prints with the exit status reported by the shell. The [four commands](../../simple-steps/picture-frame-build.md) are also available on one page.
+
+For a separate x86-64 Linux example, follow the function below.
 
 ## Read one function
 
@@ -88,3 +90,12 @@ Continue with [preprocessed source](../../lessons/learning-c/27-inspect-preproce
 
 [Previous: Start learning C](13-start-learning-c.md) · [Course contents](index.md)
 
+<!-- The sequence now follows the saved variable.c through all four build steps. Retain the former instructions for comparison.
+If you’re unsure which file you run after a build, [compare the two versions of a heading](13e-check-or-build.md). To practise following a calculation in C, [read the picture width example](13f-name-the-margin.md) first.
+
+## Follow the picture report
+
+To follow the picture from the previous exercise, [find your code after preprocessing](14a-open-the-preprocessed-file.md). You’ll keep each intermediate file and use it in the next step. For a shorter example on x86-64 Linux, follow the function below.
+
+
+-->

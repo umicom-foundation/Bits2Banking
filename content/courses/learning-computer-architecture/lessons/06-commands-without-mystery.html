@@ -1,8 +1,39 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Read the saved note from a terminal | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Read a file in a terminal | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
 </head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom"> Introduction to Computers</a></div></header>
-<main id="main" class="simple-page"><article>
+<main id="main" class="simple-page"><article><h1>Read a file in a terminal</h1>
+<p class="lesson-intro">Introduction to Computers · Lesson 6 of 8</p>
+<p>A terminal gives you a place to type commands and see the results. The <strong>shell</strong> is the program that reads those commands. We’ll ask it to open the folder you created and display one saved file.</p>
+<h2>1. Open a terminal</h2>
+<p>On Windows open Start, type <code>PowerShell</code> and open it. On Ubuntu open Terminal. On a Mac use Spotlight to find Terminal. Look for the <strong>prompt</strong>, where the shell is waiting for a command. The prompt may show your username or current folder. You don’t type that part.</p>
+<h2>2. Open the Letters folder</h2>
+<p>Enter one line at a time for your system. Stop if a command reports an error. If you chose a different folder in lesson 3, use its actual name here.</p>
+<p><strong>PowerShell</strong></p>
+<pre><code>Set-Location -LiteralPath "$HOME\Letters"
+Get-Location
+Get-ChildItem -Name
+Get-Content -LiteralPath .\letters.txt
+</code></pre>
+<p><strong>Bash or zsh</strong></p>
+<pre><code>cd "$HOME/Letters"
+pwd
+ls
+cat letters.txt
+</code></pre>
+<figure><img src="../../../assets/illustrations/computer-basics/file-terminal-1.png" alt="The shell lists two files called letter.txt and letters.txt." width="1280" style="max-width:100%;height:auto"></figure>
+<p><em>Only the commands and file list matter here. Your own prompt will show your working folder.</em></p>
+<p>The first command changes the current folder. The second shows its path. The third lists the names there. The last reads the contents of the file. The order of the filenames can differ.</p>
+<figure><img src="../../../assets/illustrations/computer-basics/file-terminal-2.png" alt="PowerShell displays ABC from letters.txt and A from letter.txt." width="1280" style="max-width:100%;height:auto"></figure>
+<p><em>A small difference in the filename selects a different file.</em></p>
+<h2>3. Identify the argument</h2>
+<p>In <code>cat letters.txt</code>, <code>cat</code> is the command and <code>letters.txt</code> is an argument that tells it which file to read. In PowerShell, <code>-LiteralPath</code> tells <code>Get-Content</code> to use the filename exactly as written. The prefix <code>.\</code> means the current folder.</p>
+<h2>Check your understanding</h2>
+<p>Which line came from the file? <code>ABC</code>. If you see A by itself, check whether you opened <code>letter.txt</code>. If the file isn’t listed at all, compare the current folder with the one in the editor’s Open window.</p>
+<nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a rel="prev" href="05-instructions-and-checking.html">Previous · Follow instructions and check the result</a> · <a rel="next" href="07-applications-os-and-kernel.html">Next · Follow a file request through the operating system</a></p></nav>
+<p><a href="../../computing-from-the-beginning/lessons/06-commands-without-mystery.html">Original reading and activities</a> · <a href="../glossary.html">Words explained</a></p></article>
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+<article>
 <h1>Read the saved note from a terminal</h1>
 <p class="lesson-intro">Introduction to Computers · Lesson 6 of 8</p>
 <p>You have been opening the note by double-clicking. Now read the same saved file by typing a command. A terminal is the window where you type. A shell such as PowerShell or Bash reads what you type.</p>
@@ -24,7 +55,9 @@ Returned: complete</code></pre>
 <details><summary>If you get a different result</summary><p>If the shell cannot find return.txt, use the second command to see the names in this folder. Check the spelling and the folder printed by the first command. On a Mac with no folder service, open Terminal, type <code>cd</code>, press Space, drag the practice folder into the window, then press Return.</p></details>
 <nav aria-label="Lesson navigation"><p><a rel="prev" href="05-instructions-and-checking.html">Previous · Apply a decision</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="07-applications-os-and-kernel.html">Next · See how two applications read one file</a></p></nav>
 <p><a href="../../computing-from-the-beginning/lessons/06-commands-without-mystery.html">Original reading and activities</a> · <a href="../glossary.html">Words explained</a></p>
-</article></main>
+</article>
+-->
+</main>
 <footer><div class="container"><p>Sammy Hegab · Umicom Foundation · MIT. Original learning material.</p></div></footer>
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 <header class="site"><div class="topbar"><a class="logo" href="../index.html">Umicom · Bits2Banking</a><nav class="site-nav" aria-label="Learning navigation"><a href="../index.html">Course contents</a><a href="../glossary.html">Words explained</a><a rel="prev" href="05-instructions-and-checking.html">Previous: Give instructions and check what happens</a><a rel="next" href="07-applications-os-and-kernel.html">Next: How applications, an OS and a kernel fit together</a></nav></div></header><main id="main" class="simple-page"><article><h1>Read a command before running it</h1><p class="lesson-intro">Recognise a command name, an argument, a prompt and a working folder.</p><p>Before you begin: read <a href="05-instructions-and-checking.html">Give instructions and check what happens</a>, or use it for a refresher.</p><section><h2>Another way to give an instruction</h2><p>A graphical interface lets you choose visible controls such as buttons. A command-line interface accepts typed instructions. Neither is automatically more intelligent or more correct. A terminal is a window or device for text interaction. A shell is the program interpreting commands in that interaction. PowerShell and Bash are different shells, with different rules.</p><p>A prompt is text indicating that the shell is ready for input. A Windows example is PS C:\Learning&gt;. Do not type the example prompt as part of the command. The location displayed often indicates the working directory: the folder from which relative paths are interpreted.</p></section>

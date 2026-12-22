@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/04-a-look-inside-the-computer.md
 
 PURPOSE:
-Stage an opening lesson in the Umicom office.
+Identify input, processing, output and storage in a text editor.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -15,6 +15,75 @@ MIT
 
 # What happens when you press a key?
 
+**Episode 4** · Target 2:22 · Umicom office
+
+**Cast** Sammy, Islam, Adam and Sara
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Identify input, processing, output and storage in a text editor.
+
+## 0:00–0:35 · Press a key
+
+*Sammy opens a blank text document. Adam sits at the keyboard.*
+
+**Sammy.** Adam, hold down Shift and press A once. Now let go of both keys. What changed?
+
+**Adam.** A capital A appeared. The little line beside it moved to the right.
+
+**Sammy.** Good. That line shows where the next character will go. You gave the computer input through the keyboard. The letter you see on the display is output.
+
+**Sara.** I can see those two parts. What happened in between?
+
+## 0:35–1:25 · What does the processor do?
+
+*Follow the key event across the screen. Pause on the editor before revealing A.*
+
+![The editor responds to keyboard input and asks the system to display a letter.](../../../assets/illustrations/computer-basics/key-cpu.png)
+
+[Open the full screen](../../../assets/illustrations/computer-basics/key-cpu.png) · @image1
+
+**Sammy.** The keyboard reported the key presses. The operating system worked out which program should receive them. The text editor updated the document and asked for the screen to be redrawn.
+
+**Islam.** Is that the job of the CPU?
+
+**Sammy.** The CPU is the central processing unit. It carries out instructions for programs like the editor. One part of it, the arithmetic logic unit, does jobs such as adding and comparing numbers.
+
+**Sara.** And the GPU?
+
+**Sammy.** The graphics processing unit can help draw the image you see on the screen. Changing the text in the document and drawing the letter are different jobs.
+
+**Adam.** If I can see the letter, have I saved it?
+
+## 1:25–2:22 · Where does the text go?
+
+*Compare the open copy with the saved copy. End on the storage column.*
+
+![RAM holds the current text while a saved version remains on storage.](../../../assets/illustrations/computer-basics/key-ram.png)
+
+[Open the full screen](../../../assets/illustrations/computer-basics/key-ram.png) · @image1
+
+**Sammy.** Look at the title of the document. We haven’t given the file a name yet. The editor keeps a working copy in memory, or RAM. To keep the document for later, choose Save, select a folder and give the file a name.
+
+**Islam.** If I want to check what I’ve saved, I can close the document and open the file again.
+
+**Sammy.** Exactly. Some editors also recover unfinished work. Opening the saved file from its folder lets you check the actual copy you meant to keep.
+
+**Sara.** So I should check two things. Where did I save it, and what’s in it?
+
+**Sammy.** Yes. We’ll go through that together, starting with opening the editor.
+
+[Parts of a computer](../../../start/computer-to-c/01-parts-of-a-computer.md) · [Previous episode](03-why-bits2banking.md) · [Next episode](05-start-a-handover-note.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage an opening lesson in the Umicom office.
+
+
+-->
+<!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
+# What happens when you press a key?
+
 **Episode 4** · Target 3:47 · Umicom office  
 **Cast** Sammy, Islam, Adam and Sara
 
@@ -24,13 +93,13 @@ MIT
 
 ![Diagram tracing the Enter key through the computer to the result 8 on the monitor](../../../assets/illustrations/office-video/calculator-input-output.png)
 
-**Screen shot · Monitor:**
+**Screen shot · Monitor**
 
 Load [calculator-answer.png](../../../assets/illustrations/office-video/calculator-answer.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
 *Begin with Adam’s hand pressing Enter. Then push in on `@image1` on the office monitor. `@image2` points to the 8 as he says, “See the eight on the monitor?” Hold long enough to read the calculation and the result.*
 
-**Screen shot · Full screen:**
+**Screen shot · Full screen**
 
 Load [calculator-input-output.png](../../../assets/illustrations/office-video/calculator-input-output.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -50,7 +119,7 @@ Load [calculator-input-output.png](../../../assets/illustrations/office-video/ca
 
 ![Existing computer hardware diagram for the tower walkthrough](../../../assets/diagrams/computer-hardware.svg)
 
-**Screen shot · Projector:**
+**Screen shot · Projector**
 
 Load [tower-components.png](../../../assets/illustrations/office-video/tower-components.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -70,7 +139,7 @@ Load [tower-components.png](../../../assets/illustrations/office-video/tower-com
 
 *Open a note in the editor and type a short line. Show “Working text in RAM”. Only after saving, show the file icon in the folder. Then bring in a separate startup chip label.*
 
-**Screen shot · Projector:**
+**Screen shot · Projector**
 
 Load [working-memory-and-startup.png](../../../assets/illustrations/office-video/working-memory-and-startup.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -88,7 +157,7 @@ Load [working-memory-and-startup.png](../../../assets/illustrations/office-video
 
 *Sara points to the GPU in the diagram. Show a simple side-by-side picture of system RAM and dedicated GPU memory. An arrow shows a move across the connection.*
 
-**Screen shot · Projector:**
+**Screen shot · Projector**
 
 Load [gpu-dedicated-memory.png](../../../assets/illustrations/office-video/gpu-dedicated-memory.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -115,3 +184,5 @@ Load [gpu-dedicated-memory.png](../../../assets/illustrations/office-video/gpu-d
 [Next episode](05-start-a-handover-note.md)
 
 [Previous episode](03-why-bits2banking.md) · [Opening series](index.md) · [Continue with computer foundations](../computer-foundations/index.md)
+
+-->

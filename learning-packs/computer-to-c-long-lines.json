@@ -1,0 +1,655 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.computer-to-c-long-lines",
+  "title": "Comparing long lines in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 2,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-2e007a259ed720f35c2b2e83",
+      "title": "Comparing long lines in C",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/index.md",
+      "kind": "guide",
+      "sha256": "bcd6c467de761d1bfc5aec89a1ca4d28d3c909ec57acde9e869feb4a498c56e9"
+    },
+    {
+      "id": "resource-62016e1f58c0e4a04252be24",
+      "title": "Open a C file in the editor",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/screenshots/c-average-open-command.png",
+      "kind": "image",
+      "sha256": "552096a67ffaf24b2441d0fcd29d9376564bdbc829a60948ed5f32ffde8ef7c0"
+    },
+    {
+      "id": "resource-17459558dcfa321dde224365",
+      "title": "Visual Studio Code showing an empty C file",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/screenshots/c-average-empty-editor.png",
+      "kind": "image",
+      "sha256": "76a74af533c379de64f29a2236ec524a21f7bd2c37d092e7a0c1f7e5ec5e35e0"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058ccbe",
+      "title": "PowerShell choices in Windows Search",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "resource-e6de0a7cca69006d3040dfae",
+      "title": "Set up the long caption examples",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/00-files.md",
+      "kind": "lesson",
+      "sha256": "6fa4c940e233517779127891db174937ff0c4e36e0626cecb4666b651a388e98"
+    },
+    {
+      "id": "resource-a5521e9456d61a664ca00509",
+      "title": "Find a change beyond the first sixteen characters",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/01-beyond-sixteen.md",
+      "kind": "lesson",
+      "sha256": "f5f0b0e7f26b1c35337cfd836352049d0338b0c22968ee969f589fa255ca9705"
+    },
+    {
+      "id": "resource-a32c7c79ddf5b9d075afc0cb",
+      "title": "Read one byte at a time with fgetc",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/02-one-byte-forward.md",
+      "kind": "lesson",
+      "sha256": "6f657ba1f81a9e9e7d68631a9bebd7e83bffe05f27cdb445fd58a3e0862f3352"
+    },
+    {
+      "id": "resource-83abf5638f2dbab72b87acad",
+      "title": "Count the width of each line",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/03-count-the-caption.md",
+      "kind": "lesson",
+      "sha256": "8d2c60dd88219b6e3416b31244e8dbc2b9c4c9fff054389c38ce783cfb2dc91e"
+    },
+    {
+      "id": "resource-6234fac67c3d3b8b8adde1ae",
+      "title": "Remember the longest line",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/04-widest-print.md",
+      "kind": "lesson",
+      "sha256": "06958e21186b00c1d61d618e1378861f95a09060b8d4475cf8a32f4f2cd739c5"
+    },
+    {
+      "id": "resource-9c2b74391f9cf9b737cdfe10",
+      "title": "Stop at a chosen line and column",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/05-column-on-demand.md",
+      "kind": "lesson",
+      "sha256": "6e5d77059b9b97ea0b5219c5fa1df8cbd8efd7dfd68fd4620f4f512af6eceeeb"
+    },
+    {
+      "id": "resource-827d382fa9c9f8353b276221",
+      "title": "Compare long lines without keeping a copy",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/06-two-long-captions.md",
+      "kind": "lesson",
+      "sha256": "cab444923efc6b41da38c17f89b7093a1304efb0c2376fa8fbc76313bde3989f"
+    },
+    {
+      "id": "resource-7d8e9e453e52f3417f61e95e",
+      "title": "Keep a shorter line in step with a longer one",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/07-hold-the-short-side.md",
+      "kind": "lesson",
+      "sha256": "c186848e6a0e1e3783d184616d78e9c6b4eef36f114e4660dbdd7aefef9d2339"
+    },
+    {
+      "id": "resource-2f1dc6155873c035edf15626",
+      "title": "Report every extra line at the end",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/08-two-more-prints.md",
+      "kind": "lesson",
+      "sha256": "67543f83121d153bfa1cfc4e0f4950fa86376d8d9e8296f510d8c4e6486d4fb9"
+    },
+    {
+      "id": "resource-efe068ce1bac5013e063522d",
+      "title": "Recognise text at the end of a file",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/09-last-letter.md",
+      "kind": "lesson",
+      "sha256": "751b94affdd4bd92925750923a9c101cc71e9ad426dc36b3d0e109ebcb20de53"
+    },
+    {
+      "id": "resource-658da7fc8857b48bca7cc317",
+      "title": "Compare two kinds of line endings",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/10-ending-policy.md",
+      "kind": "lesson",
+      "sha256": "dbd29ee466fc5d14db657d9435c6da967b52ed876d54a586912e70901157a582"
+    },
+    {
+      "id": "resource-13e672c06aca958c99ded313",
+      "title": "Count each changed line once",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/11-all-corrections.md",
+      "kind": "lesson",
+      "sha256": "ca6df55aa51a63af330906d3fb346e95feaaad7ffeb2ee8a45ad6ac505f1acbc"
+    },
+    {
+      "id": "resource-d7b29bac3ca4f080bcb4ae18",
+      "title": "Run a complete comparison from the terminal",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/start/computer-to-c/long-lines/12-review-lines.md",
+      "kind": "lesson",
+      "sha256": "8c59ca06392298848ffbd83c2dfac97a032801d188026e749dc7e27e80407891"
+    },
+    {
+      "id": "resource-12d96b3f1bd075c883d6aeb3",
+      "title": "Check a proof with long captions",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/simple-steps/check-a-long-proof.md",
+      "kind": "guide",
+      "sha256": "cf5e1d426f84e38635d81bfadc49c21a8097fd1939ad8c91950b99d68f33c8ca"
+    },
+    {
+      "id": "resource-5c9f604639c5d5f1d1ed6a86",
+      "title": "What a line report tells you",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/wiki/long-lines.md",
+      "kind": "guide",
+      "sha256": "5275472ae7cf1ee23508d2cca1342551914a3862b3fb4270ea286e665290248c"
+    },
+    {
+      "id": "resource-d6ff1c5763eef66994bee972",
+      "title": "Office conversation 517 — Why did the comparison stop at the entrance?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/517-beyond-sixteen.md",
+      "kind": "guide",
+      "sha256": "191e5494ca8c00cb9ff62f6f06f38702d12d6a3cc1549fb1f6a61a43b7620f63"
+    },
+    {
+      "id": "resource-daa9e67689c49e7c0d791753",
+      "title": "Office conversation 518 — How can I read a line that won’t fit?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/518-one-byte-forward.md",
+      "kind": "guide",
+      "sha256": "0ec612c40631c3f91113169907992e37e51695fa0cf5c3b5ddb5b7ac94b81056"
+    },
+    {
+      "id": "resource-0cbfc800915d802197e92391",
+      "title": "Office conversation 519 — Where do I start counting again?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/519-count-the-caption.md",
+      "kind": "guide",
+      "sha256": "2123de8ef28f6e9fa570c31c991718b30e2e50bac0259bbef8c33e0333ce651d"
+    },
+    {
+      "id": "resource-20be40b272dd3a071613908c",
+      "title": "Office conversation 520 — Which caption needs the most room?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/520-widest-print.md",
+      "kind": "guide",
+      "sha256": "baac8812cdb87b3959421bb5a51dc7757b59692ddf62cf1180d264e3b22fda6b"
+    },
+    {
+      "id": "resource-10816fe8dc9874d6a510ccf0",
+      "title": "Office conversation 521 — Can you show me just column seventeen?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/521-column-on-demand.md",
+      "kind": "guide",
+      "sha256": "dd153fa80e0f9c3b57a83a650f81c5e41234da2eb0645d44bc875f5117c5cbf3"
+    },
+    {
+      "id": "resource-e6146db015d0ca17572720e9",
+      "title": "Office conversation 522 — Did the printer use the same letter?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/522-two-long-captions.md",
+      "kind": "guide",
+      "sha256": "9da8b906eb741fb6c07e06c49e7ac9a3e825dcdd05e0d9160be2cef66e264ef8"
+    },
+    {
+      "id": "resource-3a9444a260454ab90a732e1f",
+      "title": "Office conversation 523 — What happened to the start of the next line?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/523-hold-the-short-side.md",
+      "kind": "guide",
+      "sha256": "452e1975757757215760f84725fa1a57143c56f96dab9e997d90fc83485b0019"
+    },
+    {
+      "id": "resource-3b5b2426718eddcd0f0489e4",
+      "title": "Office conversation 524 — Are there any more pictures on the second sheet?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/524-two-more-prints.md",
+      "kind": "guide",
+      "sha256": "39dd7c56dfc72cdc22c2f4042b7f3b32051c7f1b03858c7f4a020e1ee474dc1e"
+    },
+    {
+      "id": "resource-7fd57f141db2b9156b1e00c9",
+      "title": "Office conversation 525 — Can a line finish without a newline?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/525-last-letter.md",
+      "kind": "guide",
+      "sha256": "c3c3f9762c9984e7c89a784aa641dec6c5075d327ba6552ba5aa8cbef57e56be"
+    },
+    {
+      "id": "resource-bd66fa7c2261943e101451bf",
+      "title": "Office conversation 526 — Should I report a missing newline?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/526-ending-policy.md",
+      "kind": "guide",
+      "sha256": "e545898cef6caba5b3520ada9d70eeabe42f40bc68ed33c2eded54a76eed580c"
+    },
+    {
+      "id": "resource-f8d63cd99ef6f135099db35e",
+      "title": "Office conversation 527 — How many lines shall I ask them to check?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/527-all-corrections.md",
+      "kind": "guide",
+      "sha256": "d14afa4ae3c1f1580d3c9a9dcc2462a500963a1ec95b387c76aae9fb959ffc4c"
+    },
+    {
+      "id": "resource-3a5d0585f9c3e990dcd7e79d",
+      "title": "Office conversation 528 — Can I take a list of corrections to the printer?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/videos/scripts/meet-umicom/528-review-lines.md",
+      "kind": "guide",
+      "sha256": "319499d5c85bf6e15125c7863f3d694ae6f210e84959b64659bd24a2c22795c7"
+    },
+    {
+      "id": "resource-46ed4dff29938d046d70462b",
+      "title": "Where is the first change?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-beyond-sixteen-desk.png",
+      "kind": "image",
+      "sha256": "2cd0cdbebe9cdc901e1eb95152f81aa3fbb61a5373528bbaead4fb0839458ca9"
+    },
+    {
+      "id": "resource-a20b0eac03c727ec219af812",
+      "title": "Three answers about one line",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-beyond-sixteen-result.png",
+      "kind": "image",
+      "sha256": "811244f44ea05c0619783200c73f656f076fa7366c72d380eb82dd429e1bdd8f"
+    },
+    {
+      "id": "resource-a1985b5777772967863bb4f9",
+      "title": "Read past the final e",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-one-byte-forward-desk.png",
+      "kind": "image",
+      "sha256": "91d364eec33d0fb4eed3fbec55e557750d9dfa6b1638445c9e1d2df444896e07"
+    },
+    {
+      "id": "resource-c731e342ed39af8a04231b5d",
+      "title": "What comes after the line feed?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-one-byte-forward-result.png",
+      "kind": "image",
+      "sha256": "2bffe3cd3b3dcc7ef35bb1758129d6ea475cc7d35daeda8d3778d5b183113ba4"
+    },
+    {
+      "id": "resource-6a7120f1ce1d75640a69569c",
+      "title": "Finish the line once",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-count-the-caption-desk.png",
+      "kind": "image",
+      "sha256": "73764b326530e278baff0d900302381e0fefda6453467882e3ac8700290fae63"
+    },
+    {
+      "id": "resource-ef5e42fb973b11a12e025c42",
+      "title": "Read the widths from top to bottom",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-count-the-caption-result.png",
+      "kind": "image",
+      "sha256": "783f6278a57ef5f3132be0a35a431ac98e858fd3e7d3c9f49ea44cd08fa1321d"
+    },
+    {
+      "id": "resource-137f7ebbb4adf2be207984ad",
+      "title": "Two corridors, one width",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-widest-print-desk.png",
+      "kind": "image",
+      "sha256": "cc6904ddd9505f6e2d3e1a7052ee0ba33687ce556d1b38cd74e2d6099311780a"
+    },
+    {
+      "id": "resource-d692de623fe2bcdfd4f46629",
+      "title": "Which line survives the tie?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-widest-print-result.png",
+      "kind": "image",
+      "sha256": "4c3ecd2e4fe97ead5f1e6da5ab308b907493d080c811032a1a15dc2a3c018270"
+    },
+    {
+      "id": "resource-5afa4b1d1f0aad65041dfb2d",
+      "title": "Give both numbers",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-column-on-demand-desk.png",
+      "kind": "image",
+      "sha256": "d41067053a31c42fe8a29722621f43ea8fe44febd394f752a91369f027b82a99"
+    },
+    {
+      "id": "resource-68ab5bea32f92efdd8d42016",
+      "title": "A space has a position",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-column-on-demand-result.png",
+      "kind": "image",
+      "sha256": "ead020865fdec915473b9b0555f340ffa34f5335edd1b8729f5ed2e8098d1b6a"
+    },
+    {
+      "id": "resource-c784cca76f54fc90acb3b57f",
+      "title": "A difference you cannot hear",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-two-long-captions-desk.png",
+      "kind": "image",
+      "sha256": "8d40c64faac9bb5481c46336db11dc9b5bcace9a3dde629aee612cfad4e57897"
+    },
+    {
+      "id": "resource-1f691c868ceef6b99a5dcd1d",
+      "title": "Keep the first unequal pair",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-two-long-captions-result.png",
+      "kind": "image",
+      "sha256": "c0066da3b057f19f68dbc33a5bc11813d1a62530ee20f6af7f2c40fa15ec8575"
+    },
+    {
+      "id": "resource-1c595954056e27b409f05886",
+      "title": "Wait at the end of the shorter line",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-hold-the-short-side-desk.png",
+      "kind": "image",
+      "sha256": "a132871e1a52d6bf9e25ab730156f951ddcfe3f8ba0bf6f2fe40f31be6f26248"
+    },
+    {
+      "id": "resource-68e56373d1a828f0a780dffe",
+      "title": "Does line three still agree?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-hold-the-short-side-result.png",
+      "kind": "image",
+      "sha256": "8e14efcadbe444e3da5057f91d44c9674a4a6228954ad2096e94a9234ede71e0"
+    },
+    {
+      "id": "resource-a037571f0794449ba51b74e8",
+      "title": "Carry on past the ramp",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-two-more-prints-desk.png",
+      "kind": "image",
+      "sha256": "2d6811bf9f5e43718b560dbd51e7f407223d202584a6fac43996a88a401d60e8"
+    },
+    {
+      "id": "resource-d5a332674f8634bab772651f",
+      "title": "When can we stop?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-two-more-prints-result.png",
+      "kind": "image",
+      "sha256": "ad5af2c77d4be83e0c591ae94cec33ef09849df81b7618ea10d5513021777ffc"
+    },
+    {
+      "id": "resource-4356e51ce5946259cf0da637",
+      "title": "After the last letter",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-last-letter-desk.png",
+      "kind": "image",
+      "sha256": "6852cdd0eb2e9133e9cc5ba04b64172ab1e1563003881ffb08ff39377736252d"
+    },
+    {
+      "id": "resource-9a9e9eb5c7eabd556afa56ab",
+      "title": "Finish the line exactly once",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-last-letter-result.png",
+      "kind": "image",
+      "sha256": "cb7d1451abe09e925b210bdaeba7cc286dd1e2897f490d3b4db343eb35a73e53"
+    },
+    {
+      "id": "resource-96a61583197435da027a72d4",
+      "title": "What happens if another caption follows?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-ending-policy-desk.png",
+      "kind": "image",
+      "sha256": "30d55fc5fa1f75b3af76752e5b0f81482f7714224b7ba1fd614539f64883023d"
+    },
+    {
+      "id": "resource-7236eba4f1527497eab8f1e8",
+      "title": "The rule for this job",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-ending-policy-result.png",
+      "kind": "image",
+      "sha256": "be12db0ce6af925b79ba2f12fe50a5a324ade573e5117112970da3285f1eb8a8"
+    },
+    {
+      "id": "resource-250e542983a2054fd0dd9780",
+      "title": "Mark the margin once per line",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-all-corrections-desk.png",
+      "kind": "image",
+      "sha256": "f99b1264e2e717faecafeaa80803db2a6458a11eaf749a71daa2a81028bee6c7"
+    },
+    {
+      "id": "resource-8990e9d633d4876f877f2acf",
+      "title": "Which number goes on the phone slip?",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-all-corrections-result.png",
+      "kind": "image",
+      "sha256": "24d1b6d4cf800a54487e0f39ef887880ed3cd1aa1fd451f0172b761b2e60069a"
+    },
+    {
+      "id": "resource-4ede4b44fc3d36813413d894",
+      "title": "Keep the order of the two files",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-review-lines-desk.png",
+      "kind": "image",
+      "sha256": "b3a2478e1bee4bc4deb02bf89b47bb524a7676b021e02433ee399bed9f56f5e6"
+    },
+    {
+      "id": "resource-613fed02c41682238354c7da",
+      "title": "Read all the way across",
+      "topic": "computer-to-c-long-lines",
+      "path": "content/assets/illustrations/office-video/proofs-review-lines-result.png",
+      "kind": "image",
+      "sha256": "ab1af80e3f179800056b0321dd64e44690330ad911d269742b74726944d2196c"
+    },
+    {
+      "id": "resource-3f8470a68c028de6bb2febec",
+      "title": "line-cells.h — Distinguish text, a line ending, an unterminated last line and a stream failure.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/line-cells.h",
+      "kind": "example",
+      "sha256": "25977c388d831f22e4501154f02241a23c03bcb463689f047dc7152ecbd6f80b"
+    },
+    {
+      "id": "resource-20e3d526bc6812d7030ce267",
+      "title": "line-cells.c — Read one printable ASCII byte or one complete line ending at a time.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/line-cells.c",
+      "kind": "example",
+      "sha256": "45e4159292662ecab32fc193d5b8d2cd2ac67c3fdbfdfeb7520dc5a27d030b30"
+    },
+    {
+      "id": "resource-6f74a83cd457b64d83d543c2",
+      "title": "line-review.h — Report one result per pair of lines without copying either line into memory.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/line-review.h",
+      "kind": "example",
+      "sha256": "cc6a337b589b1e465d5acce563edb5b5ab29b0b1951944e065d3cb8c798ac10a"
+    },
+    {
+      "id": "resource-c584b7c03bcc7fdd15dc863c",
+      "title": "line-review.c — Remember the first difference, then finish both lines before comparing the next pair.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/line-review.c",
+      "kind": "example",
+      "sha256": "c591537522500f935222ef94ddc25182c25ce4f45d0f73c165eb6cde515a9328"
+    },
+    {
+      "id": "resource-244645ef85ce4a72254c28bd",
+      "title": "sample-lines.h — Supply an exact byte sequence for the line-ending exercises.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/sample-lines.h",
+      "kind": "example",
+      "sha256": "5149619a80dfb140d9a8c4e7df492e3218de4dbeea76a87daf54f8ae54ef1223"
+    },
+    {
+      "id": "resource-c89ab1a89b92eed023f5c532",
+      "title": "sample-lines.c — Keep the editor and checkout settings from altering the endings in a small sample.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/sample-lines.c",
+      "kind": "example",
+      "sha256": "352870149ab13f3f262d320f079175fa07fb520435b3427b1725823792a9c9bd"
+    },
+    {
+      "id": "resource-59d323c781886bad953ff060",
+      "title": "entrance-proof.txt — The printer changed lobby to Lobby. The change lies beyond the first sixteen characters.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/entrance-proof.txt",
+      "kind": "example",
+      "sha256": "a933fa3e2c8b0849d7a9bbb76830cc5f974055178ac2372392294e3e4dd0eaf9"
+    },
+    {
+      "id": "resource-5e8d02bc86572559d89a9951",
+      "title": "short-proof.txt — A short second line is followed by a matching third line. Only one line needs attention.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/short-proof.txt",
+      "kind": "example",
+      "sha256": "212900209ce999787f9f8c5f5fa2601d3866cabd7d1a8b2281fb7a0d649e07f1"
+    },
+    {
+      "id": "resource-071b0f2b51f9ae138fde7860",
+      "title": "late-proof.txt — The last two captions have no partners in the approved list.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/late-proof.txt",
+      "kind": "example",
+      "sha256": "d9a138eb1c693eb0c9cd592f5ee8c7badd95ecd43570aa31a285fece6f5db1d9"
+    },
+    {
+      "id": "resource-5fc34c1a0c6396f9a6480c59",
+      "title": "night-proof.txt — Three separate changes include a capital letter, a shortened caption and an additional line.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/night-proof.txt",
+      "kind": "example",
+      "sha256": "5c4b45dbca48d931554dbd81c682e8887999821b98000fd4ead0621cd54a74d6"
+    },
+    {
+      "id": "resource-82134c1e9c894aa57a26cbb9",
+      "title": "corridor-list.txt — Two corridors share the greatest width. Keep the first one when looking for the widest line.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/corridor-list.txt",
+      "kind": "example",
+      "sha256": "669bde8710e7f1befaeec852f7c140c0e91b3977db3a494d2223aaec85725866"
+    },
+    {
+      "id": "resource-7f4b30ceeceaeeec6e3ba49c",
+      "title": "beyond-sixteen.c — Measure a whole line before deciding how much of it to compare.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/beyond-sixteen.c",
+      "kind": "example",
+      "sha256": "4d3be872b8dbacfa896fec24d432c05f856466870b2c1d43f6fc21afc215c94c"
+    },
+    {
+      "id": "resource-1e01118ac38506c8ebddab49",
+      "title": "one-byte-forward.c — Follow the file position across the heading without storing a string.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/one-byte-forward.c",
+      "kind": "example",
+      "sha256": "94a66fff1d72737e21e9988ef7c0f8f4ad6cf44a5ea79cfdfae0d9f71b0fd7e9"
+    },
+    {
+      "id": "resource-f7e028be06c3f3397819642d",
+      "title": "count-the-caption.c — Translate LF and CRLF into one instruction to finish the current line.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/count-the-caption.c",
+      "kind": "example",
+      "sha256": "8a2931a91b5347fe3087ebbfcff80fc69f1bc4d7c0dd81567a051da4c3d6ad2c"
+    },
+    {
+      "id": "resource-f65be668ed80605c172bc8e0",
+      "title": "widest-print.c — Keep the first line number when two widths are equal.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/widest-print.c",
+      "kind": "example",
+      "sha256": "5c79b071f3932fee5cc2759bf582ef1bb02e625d7b885a0a4ec3a34405b79d79"
+    },
+    {
+      "id": "resource-28fc78170d7fe02a470af95f",
+      "title": "column-on-demand.c — Track a position with two counters while reading a file.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/column-on-demand.c",
+      "kind": "example",
+      "sha256": "24cd37947999d16b895608058dd6b95dcf4d26847ea5de7eef7ce234b213544c"
+    },
+    {
+      "id": "resource-beb3d3c8319d219de1175405",
+      "title": "two-long-captions.c — Read one position from each stream and save the first unequal pair.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/two-long-captions.c",
+      "kind": "example",
+      "sha256": "bb54925410bed2eff0ea65550a43d5e4fb554ad0972ec6338530ed7d047c7e72"
+    },
+    {
+      "id": "resource-e8eefffa2dcc4769ad67786b",
+      "title": "hold-the-short-side.c — Wait at one line ending while the other reader finishes.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/hold-the-short-side.c",
+      "kind": "example",
+      "sha256": "297792e0206cafa35fd291ad00852c3a0527304ac23df452832607c8ede78f8b"
+    },
+    {
+      "id": "resource-c656f8d91c02d90ab4eb7ab3",
+      "title": "two-more-prints.c — Continue reading the longer file until both streams are finished.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/two-more-prints.c",
+      "kind": "example",
+      "sha256": "6574ccf8b54c78ff302bc37da9a4548bb71739f73ac1747e2d525d3319388089"
+    },
+    {
+      "id": "resource-f32eb3aaa90dfb6ae0606a60",
+      "title": "last-letter.c — Return the last piece of text once when the final newline is missing.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/last-letter.c",
+      "kind": "example",
+      "sha256": "b39da829b2ddf63ffbc1bc03ad24acf35228f93e5d88dd708fe49532a643b53e"
+    },
+    {
+      "id": "resource-fab139e1ca9eeef1b9b6c501",
+      "title": "ending-policy.c — Distinguish a different way to end a line from a missing ending.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/ending-policy.c",
+      "kind": "example",
+      "sha256": "5c19248dbf74c691ce8df51731bd6c7ca74f615a96b9d8232a266498f585b4c4"
+    },
+    {
+      "id": "resource-e0ca7b007fca60e68e2ca81d",
+      "title": "all-corrections.c — Separate the number of affected lines from the number of differing characters.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/all-corrections.c",
+      "kind": "example",
+      "sha256": "5c169002d42c915e7564884cc54e5ff4d390d031cb392af4186902f54ffa635e"
+    },
+    {
+      "id": "resource-06b8e555aa66504aa5d36d66",
+      "title": "review-lines.c — Report every affected line, its first different column and the outcome of the comparison.",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/review-lines.c",
+      "kind": "example",
+      "sha256": "720692901b6232950cbb87a04c0ba30f767e07229e397b0ed2079147d171cfd4"
+    },
+    {
+      "id": "resource-b637e79158e188d7c306c568",
+      "title": "long-entrance.txt — Text samples",
+      "topic": "computer-to-c-long-lines",
+      "path": "labs/native/picture-records/long-entrance.txt",
+      "kind": "example",
+      "sha256": "5201647c7baead6b31fd61f0088f0bb5ab8f447607db75d515a240d80b801789"
+    }
+  ]
+}

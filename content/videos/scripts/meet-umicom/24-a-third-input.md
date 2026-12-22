@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/24-a-third-input.md
 
 PURPOSE:
-Use a conversation and two screen inserts to teach the following step. Two folders of three files make six. Trace the carry into a full adder.
+Trace a carry into a full adder and check its two outputs.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,81 @@ LICENCE:
 MIT
 -->
 
+# Where does the third input come from?
+
+**Episode 24** · Target 2:22 · Umicom office
+
+**Cast** Sammy (@image2) · Islam (@image3)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Trace a carry into a full adder and check its two outputs.
+
+## 0:00–0:34 · A carry arrives
+
+*Islam (@image3) and Sammy (@image2) look at the second column of an addition.*
+
+**Islam.** Sammy, we started with two numbers. Why have I suddenly got three bits to add?
+
+**Sammy.** Cover the column on the right. How many bits can you see in the next column?
+
+**Islam.** One from each number.
+
+**Sammy.** Now uncover the column you’ve just added. Did it produce a carry?
+
+**Islam.** Yes. So that’s my third bit.
+
+## 0:34–1:11 · Add the column
+
+*Show @image1. Point to the incoming carry last.*
+
+![With all three inputs high, both the carry out and the sum bit are one.](../../../assets/illustrations/digital-logic/logic-full-1.png)
+
+**Sammy.** Let’s try the row where all three inputs are one. What do they add up to?
+
+**Islam.** Three.
+
+**Sammy.** How do you write three in binary?
+
+**Islam.** One one. I keep the one on the right and carry the other one.
+
+**Sammy.** Exactly. That’s what we want our full adder to do.
+
+## 1:11–1:55 · Use two half adders
+
+*Switch @image1 to the two stages. Trace the first sum into the second stage.*
+
+![The first stage generates a carry. The second includes the incoming bit. The final result is 11.](../../../assets/illustrations/digital-logic/logic-full-2.png)
+
+**Islam.** Can we use the gates we already know?
+
+**Sammy.** Yes. The first half adder adds the two original bits. One and one give us a sum bit of zero and a carry of one. What’s left to add?
+
+**Islam.** Take that zero and add the incoming one. That gives one, with no new carry.
+
+**Sammy.** Correct. Now combine the two carry outputs with OR.
+
+## 1:55–2:22 · Check another row
+
+*Sammy covers the incoming bit and changes it to zero.*
+
+**Islam.** So we write one and carry one.
+
+**Sammy.** Right. Change just the incoming bit to zero. Do we still carry?
+
+**Islam.** Yes. The first half adder hasn’t changed. But the sum bit is now zero.
+
+**Sammy.** Exactly. Check those two rows in the table.
+
+[Work through the example](../../../start/computer-to-c/05a-full-adder.md) · [Previous episode](23-how-do-gates-add-two-bits.md) · [Next episode](25-two-carries.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Use a conversation and two screen inserts to teach the following step. Two folders of three files make six. Trace the carry into a full adder.
+
+
+-->
+<!-- This explanation now follows the same bit patterns as the circuit demonstrations. The previous edition remains in source for comparison.
 # Where did the third one come from?
 
 **Episode 24** · Target 2:30 · Umicom office
@@ -92,3 +167,5 @@ Load [full-adder-cases.png](../../../assets/illustrations/office-video/full-adde
 **Sammy.** Keep those headings. We're going to need one more column.
 
 [Work through the example](../../../start/computer-to-c/05a-full-adder.md) · [Previous episode](23-how-do-gates-add-two-bits.md) · [Next episode](25-two-carries.md) · [Opening series](index.md)
+
+-->

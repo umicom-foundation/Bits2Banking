@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/simple-steps/check-picture-input.md
 
 PURPOSE:
-Repeat a keyboard session from a saved text file, then compare its output.
+Repeat the three-score mean exercise with controlled inputs and compare the results.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,55 @@ LICENCE:
 MIT
 -->
 
+# Repeat the mean calculation from a file
+
+A saved file gives you exactly the same input each time. This makes it easier to tell whether a change came from the data or from the program.
+
+## 1. Prepare the program
+
+Use [average.c and its supporting files](../start/computer-to-c/15e-print-the-layout.md). Keep them in a fresh folder. Build once. Each command below should be entered separately. Choose new file names if you already have files with these names.
+
+## 2. Supply one score per line
+
+**PowerShell 7**
+
+```powershell
+gcc -std=c17 -Wall -Wextra average.c reader.c score.c -o average.exe
+'72','73','33' | Set-Content -Encoding ascii scores.txt
+Get-Content scores.txt | .\average.exe
+$LASTEXITCODE
+```
+
+**Bash**
+
+```bash
+gcc -std=c17 -Wall -Wextra average.c reader.c score.c -o average
+printf '72\n73\n33\n' > scores.txt
+./average < scores.txt
+echo $?
+```
+
+Expect the total 178, the mean 59.33 and status 0. PowerShell supplies the lines through a pipeline. Bash connects the file to the program’s standard input.
+
+![Calculate the mean. Read the three accepted scores before checking the mean.](../assets/illustrations/c-workshop/score-series/15e-result.svg)
+
+## 3. Check what counts
+
+1. Open `scores.txt` and insert a line containing `101` after 72. Leave 73 and 33 in place. Save the file.
+2. Repeat the last two commands. Expect `Try again`, the same total and the same mean. The rejected line did not occupy a place.
+3. Save just 72 and 73 on separate lines. Repeat the run. Expect `Need three scores` and status 1. There is no mean for the incomplete set.
+
+If the program waits after two values typed by hand, it has no indication that the input has ended. Run from the saved file so it can observe the end.
+
+[Compare a fixed set of three lines](review-picture-list.md) · [File guide](../wiki/picture-frame-files.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Repeat a keyboard session from a saved text file, then compare its output.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Repeat a picture layout check from a file
 
 A typed example can be difficult to repeat exactly. Give [the picture program](../start/computer-to-c/15e-print-the-layout.md) five lines of text and keep them for the next change. This guide uses PowerShell 7 or Ubuntu Bash.
@@ -100,3 +149,5 @@ echo $?
 Row three should be `1   Left 639   Right 640`. Row five should be `1279   Left 0   Right 1`. Expect status 0. If every line fails on Linux, look for a Windows carriage return left at the end of each row. Save a local copy with LF endings. If just the first line fails, check the file encoding and any spaces before the digits.
 
 [How the reader recovers](../start/computer-to-c/15d-reject-the-whole-line.md) · [Compare the decimal calculation](../start/computer-to-c/15f-compare-place-value.md)
+
+-->

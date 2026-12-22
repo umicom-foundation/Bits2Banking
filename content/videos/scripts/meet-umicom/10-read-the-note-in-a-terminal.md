@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/10-read-the-note-in-a-terminal.md
 
 PURPOSE:
-Stage a short beginner lesson in the Umicom office.
+Distinguish a prompt, a command, a filename argument and the output from a saved file.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,73 @@ LICENCE:
 MIT
 -->
 
+# Which part of a terminal line do I type?
+
+**Episode 10** · Target 2:14 · Umicom office
+
+**Cast** Sammy (@image2) · Islam (@image3)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Distinguish a prompt, a command, a filename argument and the output from a saved file.
+
+## 0:00–0:37 · Recognise the prompt
+
+*Islam (@image3) opens PowerShell alongside Sammy (@image2).*
+
+**Islam.** Sammy, I’m looking at your screen. Do I have to type everything on that first line, including the letters on the left?
+
+**Sammy.** No. Open PowerShell on your computer. What can you see before you’ve typed anything?
+
+**Islam.** There’s already a line there, and the cursor is flashing at the end.
+
+**Sammy.** That’s the prompt. The shell is ready for your command.
+
+## 0:37–1:18 · Find the folder
+
+*Show @image1 after opening the Letters folder using the lesson instructions.*
+
+![The shell lists two files called letter.txt and letters.txt.](../../../assets/illustrations/computer-basics/file-terminal-1.png)
+
+**Sammy.** Follow the first command in the lesson to open our Letters folder. Check the location. Now type the command you see here to list the names.
+
+**Islam.** There they are. Letter and letters. What if my prompt doesn’t look like yours?
+
+**Sammy.** That’s quite normal. Check the folder and the filenames. Those are the parts we need.
+
+## 1:18–1:51 · Read a saved file
+
+*Switch @image1 to the two read commands. Underline the filenames separately.*
+
+![PowerShell displays ABC from letters.txt and A from letter.txt.](../../../assets/illustrations/computer-basics/file-terminal-2.png)
+
+**Sammy.** Now type Get-Content, followed by the path as shown. Press Enter.
+
+**Islam.** There’s ABC. And now I’ve got another prompt.
+
+**Sammy.** Exactly. That line in between came from your file. Change the filename to the shorter one.
+
+**Islam.** This time I’ve just got A.
+
+## 1:51–2:14 · Read the command aloud
+
+*Islam points to the command and then its argument.*
+
+**Sammy.** We’ve asked for the same operation twice. Which part changed?
+
+**Islam.** The filename. That’s how I told it which one I wanted.
+
+**Sammy.** Right. That information you supply to the command is called an argument.
+
+[Work through the example](../../../lessons/00-getting-started/06-commands-without-mystery.md) · [Previous episode](09-a-rule-for-the-equipment-return.md) · [Next episode](11-why-the-terminal-shows-the-old-note.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage a short beginner lesson in the Umicom office.
+
+
+-->
+<!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
 # Can you read the note without opening the editor?
 
 **Episode 10** · Target 3:16 · Umicom office  
@@ -64,13 +131,13 @@ ls
 cat 'return.txt'
 ~~~
 
-**Screen shot · Monitor · PowerShell:**
+**Screen shot · Monitor · PowerShell**
 
 Load [powershell-read-return.png](../../../assets/illustrations/office-video/powershell-read-return.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
 *For the Windows take, show `@image1` on a desk monitor. `@image2` points at Get-Content after the folder and filename checks. Zoom in on that command and keep the prompt distinct from the words to type.*
 
-**Screen shot · Monitor · Bash alternative:**
+**Screen shot · Monitor · Bash alternative**
 
 Load [bash-read-return.png](../../../assets/illustrations/office-video/bash-read-return.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -95,3 +162,5 @@ Load [bash-read-return.png](../../../assets/illustrations/office-video/bash-read
 **Continue reading** [Read the saved note from a terminal](../../../lessons/00-getting-started/06-commands-without-mystery.md)
 
 [Previous episode](09-a-rule-for-the-equipment-return.md) · [Opening series](index.md) · [Next episode](11-why-the-terminal-shows-the-old-note.md)
+
+-->

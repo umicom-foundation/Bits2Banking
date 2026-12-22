@@ -1,0 +1,255 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-lines-c",
+  "title": "Recognise the end of an input line",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 4,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-604a364a5325f453273fda6d",
+      "title": "Recognise the end of an input line",
+      "topic": "visitor-lines-c",
+      "path": "content/start/visitor-lines-c/index.md",
+      "kind": "guide",
+      "sha256": "45142305100229ef475e66d3add375e8815c40dfa527540cc0ca668fa34e9e42"
+    },
+    {
+      "id": "resource-d171efa847bfa889eec8c0d0",
+      "title": "Prepare line_end.c",
+      "topic": "visitor-lines-c",
+      "path": "content/start/visitor-lines-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "4393736bf8fee7c234a45f0d66c29c0b10165b1f18a3f6e8cb79295cf2dccfe0"
+    },
+    {
+      "id": "resource-641e5e79b6baca761711d9dc",
+      "title": "Where does the first line end?",
+      "topic": "visitor-lines-c",
+      "path": "content/start/visitor-lines-c/01-line-first.md",
+      "kind": "lesson",
+      "sha256": "81cc9dedb95514726532316a9d97d2eaf4adbc78d5ad5a9c2ba8992529b58fa8"
+    },
+    {
+      "id": "resource-2c230cb8cb7508148dadd6e7",
+      "title": "Why can five bytes hold only four input bytes?",
+      "topic": "visitor-lines-c",
+      "path": "content/start/visitor-lines-c/02-line-blank.md",
+      "kind": "lesson",
+      "sha256": "6c8c018f924aa463268bdcf8deb5adcd71d25a0d1ef6d2dcd2a935d93116c5a8"
+    },
+    {
+      "id": "resource-8f0aaa1574ec82c7c2c7ae68",
+      "title": "How do we find a newline?",
+      "topic": "visitor-lines-c",
+      "path": "content/start/visitor-lines-c/03-line-last.md",
+      "kind": "lesson",
+      "sha256": "230dbed420b15fa212f4b4c9ed0b95f3f354d3cb025fa1b7d7b0568c0617f363"
+    },
+    {
+      "id": "resource-825c084b0d283ea27a7c35d7",
+      "title": "Why replace the newline?",
+      "topic": "visitor-lines-c",
+      "path": "content/start/visitor-lines-c/04-line-capacity.md",
+      "kind": "lesson",
+      "sha256": "c19f8e1b5175b82ca14e471ab5429fc0bcd204693eca6bd5a85ffe065b19d8a0"
+    },
+    {
+      "id": "resource-69fddd592359f4c8cace8d5a",
+      "title": "Does a full buffer mean the line is too long?",
+      "topic": "visitor-lines-c",
+      "path": "content/start/visitor-lines-c/05-line-resume.md",
+      "kind": "lesson",
+      "sha256": "a7baa6a1f2f286ec070f8d6c73002a8ff7f00c40ac5d7ce474d49a0056fc9d9c"
+    },
+    {
+      "id": "resource-b05fccdfb0b239f2bb57add7",
+      "title": "What happens without a final newline?",
+      "topic": "visitor-lines-c",
+      "path": "content/start/visitor-lines-c/06-line-zero.md",
+      "kind": "lesson",
+      "sha256": "85fd0f6f2b3201e22316325096c9d80981bdda6df5747ec58c96920ec0f37958"
+    },
+    {
+      "id": "resource-02ab47cbba5dc76c9dd69a8d",
+      "title": "What is the first length that cannot fit?",
+      "topic": "visitor-lines-c",
+      "path": "content/start/visitor-lines-c/07-line-priority.md",
+      "kind": "lesson",
+      "sha256": "24589f081ef6bb95eaf33ae8415cd67dcf9c17cb70fca928057c4cf994a7f9cf"
+    },
+    {
+      "id": "resource-ba769873befa578d183e0cf5",
+      "title": "How is an empty file different from an empty line?",
+      "topic": "visitor-lines-c",
+      "path": "content/start/visitor-lines-c/08-line-desk.md",
+      "kind": "lesson",
+      "sha256": "f8b44c3da25dcdf14f14ab1928a7c00c8fcacf752825883d7eac57f9ee434977"
+    },
+    {
+      "id": "resource-84184199105e98587dcc1a5e",
+      "title": "Check the line boundary",
+      "topic": "visitor-lines-c",
+      "path": "content/start/visitor-lines-c/repeat-repairs.md",
+      "kind": "lesson",
+      "sha256": "fa68dbcba98c2af5e07120083de9d201ed05b59b608194eac5ab4fc1fdd81d08"
+    },
+    {
+      "id": "resource-b54390042dd1676c1598b8d4",
+      "title": "Episode 821 · Where does the first line end?",
+      "topic": "visitor-lines-c",
+      "path": "content/videos/scripts/meet-umicom/821-line-first.md",
+      "kind": "guide",
+      "sha256": "b93bfbf0feb652767c75f4a917d1a543c61bd74254366cd5b188878ad2d938be"
+    },
+    {
+      "id": "resource-19532b5c1274646f9b2ab310",
+      "title": "Episode 822 · Why can five bytes hold only four input bytes?",
+      "topic": "visitor-lines-c",
+      "path": "content/videos/scripts/meet-umicom/822-line-blank.md",
+      "kind": "guide",
+      "sha256": "81874ab3b6ba35d7aa2a21d79e84d9e6856db3659e1db0e94958651a795fc4fd"
+    },
+    {
+      "id": "resource-89cf124522cb88ccb6c856d5",
+      "title": "Episode 823 · How do we find a newline?",
+      "topic": "visitor-lines-c",
+      "path": "content/videos/scripts/meet-umicom/823-line-last.md",
+      "kind": "guide",
+      "sha256": "19df85081378725de869d4436b5e56f0fd1598f0350e6d0bc318fe87f616b07f"
+    },
+    {
+      "id": "resource-6e8a1e651abf243e8bb2e0ca",
+      "title": "Episode 824 · Why replace the newline?",
+      "topic": "visitor-lines-c",
+      "path": "content/videos/scripts/meet-umicom/824-line-capacity.md",
+      "kind": "guide",
+      "sha256": "05affce430f85aa235724efa19889659b9429c8d1a96d466bf494688f61f9fb2"
+    },
+    {
+      "id": "resource-762a50a9740eeb19094910d2",
+      "title": "Episode 825 · Does a full buffer mean the line is too long?",
+      "topic": "visitor-lines-c",
+      "path": "content/videos/scripts/meet-umicom/825-line-resume.md",
+      "kind": "guide",
+      "sha256": "161292b59fbee2f4c46687054a8dc73be0d242f668c5ed8782f84432f6c5cc3b"
+    },
+    {
+      "id": "resource-5280c89dc2a08e2cd5a983d3",
+      "title": "Episode 826 · What happens without a final newline?",
+      "topic": "visitor-lines-c",
+      "path": "content/videos/scripts/meet-umicom/826-line-zero.md",
+      "kind": "guide",
+      "sha256": "95647ae6dd53c8bee0d5f1e7dc6186c080acb388b7ef8726887d87cd2bcdb563"
+    },
+    {
+      "id": "resource-e39737941d1e76d9671c2b1a",
+      "title": "Episode 827 · What is the first length that cannot fit?",
+      "topic": "visitor-lines-c",
+      "path": "content/videos/scripts/meet-umicom/827-line-priority.md",
+      "kind": "guide",
+      "sha256": "1278843e5bb61c059efb30a7ed7aa25bd464cbe363a29ff7d9f33c4b27c3b30b"
+    },
+    {
+      "id": "resource-2f85ed19f13139ecb754a43f",
+      "title": "Episode 828 · How is an empty file different from an empty line?",
+      "topic": "visitor-lines-c",
+      "path": "content/videos/scripts/meet-umicom/828-line-desk.md",
+      "kind": "guide",
+      "sha256": "aba7632ebdb98286525c9e3368815e5fdf091f2bfb51a07cb1377ca212a58b17"
+    },
+    {
+      "id": "resource-cebc61de9397adc5177c9334",
+      "title": "line_end.c",
+      "topic": "visitor-lines-c",
+      "path": "content/labs/native/c-workshop/line_end.c",
+      "kind": "example",
+      "sha256": "45444ce2e4aa84b1add9b5e258a6f222672e51d8f557a591beb5a2dc6f1d39e7"
+    },
+    {
+      "id": "resource-dcba2a0e9a7b27d7fd873fc0",
+      "title": "Recognise the end of an input line · expected display",
+      "topic": "visitor-lines-c",
+      "path": "content/assets/illustrations/c-workshop/line_end/output.svg",
+      "kind": "image",
+      "sha256": "fd32771cef67741049581f7fb4d33f499fd212beb3d8e1b57138deaa548eef5a"
+    },
+    {
+      "id": "resource-7db6b55cee8f704259b4b1cc",
+      "title": "Where does the first line end? · source",
+      "topic": "visitor-lines-c",
+      "path": "content/assets/illustrations/c-workshop/line_end/step-1.svg",
+      "kind": "image",
+      "sha256": "096536bdfe6127200f37d3a65af8f54af2229d380352a48d56b5afd7eb4a3d56"
+    },
+    {
+      "id": "resource-c95225642021ad4df0cc618c",
+      "title": "Why can five bytes hold only four input bytes? · source",
+      "topic": "visitor-lines-c",
+      "path": "content/assets/illustrations/c-workshop/line_end/step-2.svg",
+      "kind": "image",
+      "sha256": "3e4911781cd46978de09b53598626dc0f361d901acca26fe5c053c39bb859c5b"
+    },
+    {
+      "id": "resource-b92a55e5adeab4f2f6008242",
+      "title": "How do we find a newline? · source",
+      "topic": "visitor-lines-c",
+      "path": "content/assets/illustrations/c-workshop/line_end/step-3.svg",
+      "kind": "image",
+      "sha256": "2654c5d6b0b343c45338907560ccbd8be31e9b4d4669831453934a5353839413"
+    },
+    {
+      "id": "resource-7b71589ba8db9e8846959d77",
+      "title": "Why replace the newline? · source",
+      "topic": "visitor-lines-c",
+      "path": "content/assets/illustrations/c-workshop/line_end/step-4.svg",
+      "kind": "image",
+      "sha256": "b7fed274e15d133fc2a38d3ff8a54e3d90400540f6296937057491aa0517cbf8"
+    },
+    {
+      "id": "resource-3a752dd6be2885ff57dc7f6e",
+      "title": "Does a full buffer mean the line is too long? · source",
+      "topic": "visitor-lines-c",
+      "path": "content/assets/illustrations/c-workshop/line_end/step-5.svg",
+      "kind": "image",
+      "sha256": "819ef86a1606cbad2173423e61f6383f49812e99dd7bee7f7d1e1ceaa99ed1ee"
+    },
+    {
+      "id": "resource-0d3f3ebfbc373eda38b24997",
+      "title": "What happens without a final newline? · source",
+      "topic": "visitor-lines-c",
+      "path": "content/assets/illustrations/c-workshop/line_end/step-6.svg",
+      "kind": "image",
+      "sha256": "f86662eec25ba4abfa5fd845dbe2aa8a95f9fba6673df777ceb83e72f91b9b3e"
+    },
+    {
+      "id": "resource-48205a9b5e938587fa06aae9",
+      "title": "What is the first length that cannot fit? · source",
+      "topic": "visitor-lines-c",
+      "path": "content/assets/illustrations/c-workshop/line_end/step-7.svg",
+      "kind": "image",
+      "sha256": "e9a85f010e27aceb5c68263e485e259353731f3e20b033f2e7dd585ebe0b117d"
+    },
+    {
+      "id": "resource-9e38127d30ac34d9e4ef800d",
+      "title": "How is an empty file different from an empty line? · source",
+      "topic": "visitor-lines-c",
+      "path": "content/assets/illustrations/c-workshop/line_end/step-8.svg",
+      "kind": "image",
+      "sha256": "5c7e2e5f9d1961cb995a79fbb886acf8ea866b7df226646453ad83d3bcea0714"
+    }
+  ]
+}

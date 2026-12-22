@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/58-find-main.md
 
 PURPOSE:
-Stage the office demonstration for “How do I recognise my program in Assembly?”
+Demonstrate the Assembly listing with the program saved in episode 56.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,65 @@ LICENCE:
 MIT
 -->
 
+# How do I recognise my program in Assembly?
+
+**Episode 58** · Target 2:30 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Which word survives?
+
+*Sara places the cursor on the declaration of score. Sammy brings the terminal alongside it.*
+
+**Sara** “Hey Sammy, when we turn this into Assembly, will I still be able to find my variable?”
+
+**Sammy** “Let’s try it. Which word would you look for first?”
+
+**Sara** “Score. That’s what we called it.”
+
+**Sammy** “All right. Keep that search open. We’ll try a second word as well.”
+
+## 0:25–1:15 · Make the listing
+
+*Show [Compile to Assembly text](../../../assets/illustrations/c-workshop/build/compile.svg) on @image1. Point out the input and output filenames.*
+
+**Sammy** “Have a look at the end of the input file. That’s the i file we saved after preprocessing. We’re going to use it exactly as it is.”
+
+**Sara** “What’s the capital S for?”
+
+**Sammy** “It tells GCC to stop when it’s written the Assembly instructions. The other option is a capital O followed by the number zero. We’re asking it to leave most of the optimisation work for another day.”
+
+**Sara** “So I open variable dot s in the editor?”
+
+**Sammy** “Yes. Now try that search.”
+
+## 1:15–2:10 · Find the entry to the function
+
+*Show [Find main in variable.s](../../../assets/illustrations/c-workshop/build/label.svg) on @image1. Start at main and highlight the immediate value in the example.*
+
+**Sara** “It can’t find score. Did we lose the number?”
+
+**Sammy** “Let’s find out. Search for main. Look for the line with the colon after the name. That’s a label. Now follow my finger down to this instruction.”
+
+**Sara** “There’s seventy-two.”
+
+**Sammy** “Exactly. On this computer the instruction stores that value in a place the function can use. The processor can find the value without knowing the name we gave it in C.”
+
+**Sara** “And there’s a call a little further down.”
+
+## 2:10–2:30 · Read your own result
+
+**Sammy** “Yes. You might see a different spelling on your computer. See if you can find where main begins and the instruction that makes a call. Next we’ll look at the bytes the assembler makes.”
+
+[Work through the example](../../../start/computer-to-c/14b-find-main-in-assembly.md) · [Previous episode](57-before-the-compiler.md) · [Next episode](59-open-an-object.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “How do I recognise my program in Assembly?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I recognise my program in Assembly?
 
 **Episode 58** · Target 2:37 · Umicom office
@@ -90,3 +149,5 @@ Load [margin-call.png](../../../assets/illustrations/office-video/margin-call.pn
 **Sammy.** Then we'll follow the calculation.
 
 [Work through the example](../../../start/computer-to-c/14b-find-main-in-assembly.md) · [Previous episode](57-before-the-compiler.md) · [Next episode](59-open-an-object.md) · [Opening series](index.md)
+
+-->

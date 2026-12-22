@@ -21,9 +21,9 @@ MIT
 <p>Exercise creates WTestEnvironment first and then the application. On return, the application and its widgets are destroyed before the environment. The input, button and result pointers are borrowed from that widget tree. They must never escape the application lifetime. The factory assigns stable object names so the fixture can find the controls without relying on layout coordinates.</p>
 <h2>Send an event through the real connection</h2>
 <p>Setting input text alone does not activate the validation handler. The click case emits the production button signal, while the Enter case emits the input signal. Both should reach the existing lambda and the real C policy. These are in-memory signal calls; no browser sends a request.</p>
-<pre><code class="language-cpp">input-&gt;setText(&quot;Bob-8&quot;);
+<pre><code class="language-cpp">input-&gt;setText(&quot;Key-8&quot;);
 input-&gt;enterPressed().emit();
-CHECK(result-&gt;text().toUTF8() == &quot;Accepted name: bob-8&quot;);</code></pre>
+CHECK(result-&gt;text().toUTF8() == &quot;Accepted name: key-8&quot;);</code></pre>
 <h2>Run the focused checks</h2>
 <p>Run the focused command after a successful test-enabled build. Record the number of cases discovered as well as their outcomes. A zero-test result cannot establish that the fixture worked.</p>
 <pre><code class="language-powershell">ctest --test-dir build-source --output-on-failure -R &#39;^btb\.wt_profile\.&#39;</code></pre>
@@ -34,3 +34,8 @@ CHECK(result-&gt;text().toUTF8() == &quot;Accepted name: bob-8&quot;);</code></p
 <h2>Reference</h2><p><a href="https://www.webtoolkit.eu/wt/doc/reference/html/classWt_1_1Test_1_1WTestEnvironment.html">Wt test environment reference</a>. Consult the version matching your installation.</p>
 <h2>Read the source</h2><p><a href="https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/framework/wt-profile/test_application.cpp">labs/framework/wt-profile/test_application.cpp</a>. Use the matching local revision when working offline.</p>
 <nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="09-build-a-shared-c-policy-target.html">Previous: Build one shared C policy for the web adapter</a> · <a href="11-separate-public-assets-from-source.html">Next: Separate public assets from application source</a></p></nav><p><a href="../../../lessons/04-web/learning-wt/10-exercise-server-events-without-http.md">Markdown manuscript</a></p></article></main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+<pre><code class="language-cpp">input-&gt;setText(&quot;Bob-8&quot;);
+CHECK(result-&gt;text().toUTF8() == &quot;Accepted name: bob-8&quot;);</code></pre>
+-->

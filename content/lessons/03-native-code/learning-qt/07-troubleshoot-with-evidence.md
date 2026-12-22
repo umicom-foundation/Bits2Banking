@@ -44,7 +44,7 @@ Different stages need different evidence. A package lookup failure occurs before
 5. For UI failures, write the exact input and action sequence.
 6. Record the expected result and the actual result separately.
 
-For example: 'Type Alice_7, press Enter, expected Accepted name: alice_7, result label unchanged' is actionable. 'Qt is broken' is not a reproducible observation.
+For example: 'Type Field_7, press Enter, expected Accepted name: field_7, result label unchanged' is actionable. 'Qt is broken' is not a reproducible observation.
 
 ## Compare like with like
 
@@ -73,3 +73,7 @@ Write a defect report for a deliberately removed click connection in a practice 
 <!-- The original out-of-docs lab routes are retained for review: (../../../../labs/framework/qt-profile/README.md). Published manuscripts use repository source links because the site does not copy the labs directory. -->
 
 <!-- The earlier setup required an installed Umicom Framework SDK containing the security component and UmiLocalProfileNameBytes. The profile_name component now supplies the same policy without account-storage dependencies; the previous requirement is retained here for review. -->
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+For example: 'Type Alice_7, press Enter, expected Accepted name: alice_7, result label unchanged' is actionable. 'Qt is broken' is not a reproducible observation.
+-->

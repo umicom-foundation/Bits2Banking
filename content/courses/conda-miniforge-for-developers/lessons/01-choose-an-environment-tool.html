@@ -52,7 +52,7 @@ MIT for original material; cited sources retain their own terms.
 </tr>
 </tbody></table>
 <h2>Worked decision</h2>
-<p>Maya has a native C editor and a separate Python document-analysis experiment. The editor already builds with UCRT64. The experiment requests Python 3.12. She leaves the editor&#39;s build instructions alone and creates one Python environment for the experiment. She does not install a second GCC into that environment merely because GCC is available as a package.</p>
+<p>Compare the requirements of two projects. A C editor already builds with the UCRT64 compiler. A document analysis program requires Python 3.12. Keep the existing compiler for the editor. Create a separate environment for the Python program and check its interpreter version there. Install a compiler in that environment only if the build instructions for a dependency require one.</p>
 <p>Umicom keeps reusable product behaviour in native Framework services. The Python commands in this course inspect Python itself and exercise an external environment manager. They do not replace native product services or establish that a Python AI package is Umicom&#39;s own model.</p>
 <h2>Exercise and explained answer</h2>
 <p>A colleague proposes putting every project&#39;s packages into Conda&#39;s base environment. What goes wrong when one experiment needs a dependency version that another rejects?</p>
@@ -61,3 +61,7 @@ MIT for original material; cited sources retain their own terms.
 <p>Write three sentences: the project you are studying, the toolchain it already supports, and why an extra environment is or is not needed. A defensible answer can be “keep the existing native workflow.” Continue to installation only if Conda serves your chosen exercise.</p>
 
 <nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="../../../lessons/05-engineering/conda-miniforge-for-developers/01-choose-an-environment-tool.md">Markdown manuscript</a> · <a href="02-install-miniforge-and-verify.html" rel="next">Next lesson</a></p></nav></article></main><footer><div class="container">Sammy Hegab · Umicom Foundation · Original learning material. Practical commands require execution and review on your own system.</div></footer></body></html>
+
+<!-- Separate compiler selection from interpreter dependencies in the setup exercise. The previous text remains for comparison.
+Maya has a native C editor and a separate Python document-analysis experiment. The editor already builds with UCRT64. The experiment requests Python 3.12. She leaves the editor&#39;s build instructions alone and creates one Python environment for the experiment. She does not install a second GCC into that environment merely because GCC is available as a package.
+-->

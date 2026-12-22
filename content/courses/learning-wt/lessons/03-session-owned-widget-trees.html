@@ -39,7 +39,7 @@ shared code            -&gt; stateless C name validator</code></pre>
 </ol>
 <p>The C validator accepts input bytes and produces an output name. It does not need a global current-user variable. This makes it easier to call from independent interfaces.</p>
 <h2>Two-session experiment</h2>
-<p>Start the lab server. Open the page in a normal browser window and in a private browser window. Enter Alice_7 in the first and Bob_8 in the second. Check both. The first should still show alice_7 and the second bob_8. Refresh one and observe how the application starts a fresh interaction under the current session behaviour.</p>
+<p>Start the lab server. Open the page in a normal browser window and in a private browser window. Enter Field_7 in the first and Key_8 in the second. Check both. The first should still show field_7 and the second key_8. Refresh one and observe how the application starts a fresh interaction under the current session behaviour.</p>
 <p>Different browser contexts are useful here because ordinary tabs can share cookies and authentication state. This exercise is an observation of the lab, not a general guarantee about all session configurations.</p>
 <h2>A dangerous shortcut</h2>
 <p>Moving a mutable result string to a process-wide variable may seem convenient for a demonstration. It can cause one user's request to overwrite another user's result. Protecting that variable with a mutex would prevent some simultaneous access problems, but it would not fix the incorrect ownership model.</p>
@@ -50,3 +50,7 @@ shared code            -&gt; stateless C name validator</code></pre>
 <a href="https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/framework/wt-profile/profile_application.cpp">Open the example source</a>.</p>
 <nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="02-build-and-launch-the-server.html">Previous: Build and launch the Wt server</a> · <a href="04-events-and-shared-c-services.html">Next: Connect web controls to the shared C service</a></p>
 </nav><p><a href="../../../lessons/04-web/learning-wt/03-session-owned-widget-trees.md">Markdown manuscript</a></p></article></main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+<p>Start the lab server. Open the page in a normal browser window and in a private browser window. Enter Alice_7 in the first and Bob_8 in the second. Check both. The first should still show alice_7 and the second bob_8. Refresh one and observe how the application starts a fresh interaction under the current session behaviour.</p>
+-->

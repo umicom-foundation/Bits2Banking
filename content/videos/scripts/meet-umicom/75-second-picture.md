@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/75-second-picture.md
 
 PURPOSE:
-Film the picture review question “Why is picture two at position one?”
+Demonstrate the worked example in 16-find-a-picture.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why is the second score at index 1?
+
+**Episode 75** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Read and update the second array element
+
+*Adam and Sammy face the office display. Keep the text large enough to read.*
+
+**Adam** “Sammy, I’ve got the total from the last program. How do I go back and change just the second score?”
+
+**Sammy** “If I tell you the three numbers added up to a hundred and seventy-eight, could you tell me what the second number was?”
+
+## 0:25–1:15 · Count from the first element
+
+*Show [Count from the first element](../../../assets/illustrations/c-workshop/score-series/16-trace.svg) on @image1. Start at index zero and move one place to the right.*
+
+**Adam** “Only because I remember typing it. The total on its own wouldn’t tell me.”
+
+**Sammy** “Exactly. This time we’ll keep the numbers. Look at the three values inside the braces. Together they make an array. Now put your finger on the first one and tell me how many places you’ve moved from the start.”
+
+**Adam** “None. That’s zero. To reach the second one I move one place. So when I write one inside the square brackets, I get seventy-three.”
+
+## 1:15–2:20 · Change one element
+
+*Show [Change one element](../../../assets/illustrations/c-workshop/score-series/16-result.svg) on @image1. Cover the centre value, then reveal the changed row.*
+
+**Sammy** “That’s right. Let’s use that same expression on the left of the equals sign. I’ll put a hundred on the right. Before I run it, which numbers should stay the same?”
+
+**Adam** “Seventy-two and thirty-three. There we go. The middle one’s changed. Can I use three inside the brackets to get the third number?”
+
+**Sammy** “Count the steps again. Zero, one, two. Three would take us past the last element. C expects us to stay inside the array. Let’s see how we can work out the number of elements from the declaration itself.”
+
+[Follow the written steps](../../../start/computer-to-c/16-find-a-picture.md) · [Previous episode](74-picture-desk.md) · [Next episode](76-bytes-or-pictures.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film the picture review question “Why is picture two at position one?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is picture two at position one?
 
 **Episode 75** · Target 2:38 · Umicom office
@@ -92,3 +135,5 @@ Load [list-correct.png](../../../assets/illustrations/office-video/list-correct.
 **Sammy.** Let's measure them.
 
 [Work through the example](../../../start/computer-to-c/16-find-a-picture.md) · [Previous episode](74-picture-desk.md) · [Next episode](76-bytes-or-pictures.md) · [Opening series](index.md)
+
+-->

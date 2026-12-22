@@ -10,7 +10,7 @@ Create a practice folder and move into it without touching product source.
 
 We will keep the exercises in a folder called Umicom-Practice inside your user folder. Your user folder holds files belonging to your Windows account. The example uses its location from Windows, so you do not have to copy someone else’s user name.
 
-A path is an address for a file or folder. An absolute path starts from a drive, such as C:\Users\Alex. A relative path starts from your current folder. . means the current folder; .. means its parent.
+A path tells PowerShell where to find a file or folder. On Windows, C:\Windows is an absolute path. A relative path starts in your current folder. One dot means this folder. Two dots mean its parent. Use Get-Location before and after each move to see the difference.
 
 ## 1. Create your practice folder
 
@@ -68,3 +68,7 @@ Create a folder called drawings inside docs. Return to the project folder and li
 [Explore the related course](../../courses/introduction-to-version-control/index.html). You can finish this exercise without leaving this page.
 
 [Video teaching script](../video-scripts/02-make-a-practice-folder.md) · [Short community message](../messages/02-make-a-practice-folder.md)
+
+<!-- Use a device-independent folder example and show how to read the current PowerShell location. The earlier wording is retained for comparison.
+A path is an address for a file or folder. An absolute path starts from a drive, such as C:\Users\Alex. A relative path starts from your current folder. . means the current folder; .. means its parent.
+-->

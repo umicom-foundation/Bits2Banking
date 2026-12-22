@@ -3,6 +3,47 @@ hide:
   - footer
 ---
 
+# Edit a line of text
+
+Introduction to Computers · Lesson 2 of 8
+
+The document from lesson 1 contains the letter `A`. You’re going to make it read `ABC`. We’ll deliberately leave out the middle letter so you can see how the position of the cursor affects an edit.
+
+## 1. Type the first and last letters
+
+1. Click immediately after A. Hold Shift, press C and release both keys.
+2. You should see `AC` with no space between the letters. If you see `CA`, the insertion point was before A. Use Edit → Undo, then click after A and try again.
+3. Press the left arrow once. The insertion point should now be between A and C.
+
+![The editor shows A followed immediately by C.](../../assets/illustrations/computer-basics/file-insert-1.png)
+
+*Press the left arrow once if the insertion point is just after C.*
+
+## 2. Insert the missing letter
+
+Hold Shift and press B. Look at C. It has moved to the right. You’ve inserted one character without having to type the rest of the line again.
+
+![The editor now reads ABC.](../../assets/illustrations/computer-basics/file-insert-2.png)
+
+*The original C has moved one place to the right.*
+
+## 3. Compare a cursor with a selection
+
+1. Choose Edit → Select All. The letters should be highlighted.
+2. With the letters selected, type a capital A. In an ordinary text editor the selected text is replaced.
+3. Choose Edit → Undo once. Check that `ABC` is back. Leave the line in that state.
+
+## Check your understanding
+
+A thin line marks where the next character will go. A highlighted block identifies the text that typing will replace. Before making an edit, check which of the two you can see.
+
+[Course contents](index.md) · [Previous · Introduction to Computers and Applications](01-learning-at-your-own-pace.md) · [Next · Save a file and find it again](03-files-folders-and-saving.md) · [Video script 6](../../videos/scripts/meet-umicom/06-edit-one-word.md)
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/02-input-instructions-and-results.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<span id="information-travels-through-a-task"></span><span id="the-parts-you-can-touch"></span><span id="a-worked-example-a-greeting"></span><span id="useful-limits-of-the-model"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
 # Edit a line and add the charger
 
 Introduction to Computers · Lesson 2 of 8
@@ -29,12 +70,20 @@ The third line now says exactly which accessory goes with the laptop. You have c
 
 [Previous · Open a text editor](01-learning-at-your-own-pace.md) · [Course contents](index.md) · [Next · Save and reopen a file](03-files-folders-and-saving.md)
 
+
+-->
 <!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+
+
 <!-- markdownlint-disable-next-line MD033 -->
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+
 <span id="information-travels-through-a-task"></span><span id="the-parts-you-can-touch"></span><span id="a-worked-example-a-greeting"></span><span id="useful-limits-of-the-model"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
 
 [Original reading and activities](../../courses/computing-from-the-beginning/lessons/02-input-instructions-and-results.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
 
+
+-->
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # What does a computer do?
 

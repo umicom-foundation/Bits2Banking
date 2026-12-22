@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/14m-compare-width-checks.md
 
 PURPOSE:
-Compare signed range checks in five languages.
+Compare the same range test with five implementations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,137 @@ LICENCE:
 MIT
 -->
 
+# Compare a range check in five languages
+
+Use the upper limit of 100 to check that equality is accepted. Change the input to 101 for a second run. The two results should be 1 and 0.
+
+Use a separate practice folder. Try one implementation first. Keep the others open for comparison.
+
+## Pseudocode
+
+```text
+Read the score 100
+If the score is at least 0 and at most 100
+    display 1
+Otherwise
+    display 0
+```
+
+## C
+
+Save `check.c`.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    int score = 100;
+    printf("%d\n", score >= 0 && score <= 100);
+    return 0;
+}
+```
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra check.c -o check.exe
+.\check.exe
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra check.c -o check
+./check
+```
+
+## Java
+
+Save `Limit.java` with the same capital letter as the class. In PowerShell or Bash, run `javac Limit.java` followed by `java Limit`.
+
+```java
+public class Limit {
+    public static void main(String[] args) {
+        int score = 100;
+        System.out.println(score >= 0 && score <= 100 ? 1 : 0);
+    }
+}
+```
+
+## Umicom C
+
+Use [the introductory workshop](../../lessons/03-native-code/developing-with-umicom-c/index.md) to locate the compiler. Save `check.uc` and run `& $Uc run .\check.uc` in the workshop PowerShell session.
+
+```c
+int main(void)
+{
+    int score = 100;
+    if (score >= 0 && score <= 100) {
+        print(1);
+    } else {
+        print(0);
+    }
+    return 0;
+}
+```
+
+## Python
+
+Save `check.py`. In PowerShell use `py -3 check.py`. In Bash use `python3 check.py`.
+
+```python
+score = 100
+print(int(0 <= score <= 100))
+```
+
+## Assembly on x86-64 Linux
+
+Save `check.S` using a capital S. Copy [score-linux-x64.S](../../labs/native/score-series/score-linux-x64.S) to the same folder. The jump transfers control to that implementation, which returns directly to the C caller.
+
+```asm
+.text
+    .globl example_result
+    .type example_result, @function
+example_result:
+    movl $100, %edi
+    jmp valid_score
+    .size example_result, .-example_result
+    .section .note.GNU-stack,"",@progbits
+```
+
+Save the following caller as `show-check.c`. Use Bash on x86-64 Linux.
+
+```c
+#include <stdio.h>
+
+int example_result(void);
+
+int main(void)
+{
+    printf("%d\n", example_result());
+    return 0;
+}
+```
+
+```bash
+gcc -std=c17 -Wall -Wextra show-check.c check.S score-linux-x64.S -o show-check
+./show-check
+```
+
+## Compare the results
+
+The C expression produces an integer. Java chooses which integer to display. Python can chain comparisons. The Umicom C branch prints the result explicitly. The Assembly wrapper passes 100 to the same function as the earlier five checks.
+
+[Return to the worked example](14e-return-a-decision.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare signed range checks in five languages.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Does a picture fit the frame?
 
 A picture needs at least one pixel across. It can fill all 1280 columns. The examples below use a whole number and display **1** for a fit and **0** otherwise. Start with 901. Then try 0, 1, 1280 and 1281. Expect 0, 1, 1 and 0 for those four changes.
@@ -134,3 +265,5 @@ gcc-14 -std=c17 -Wall -Wextra show-fit.c frame-linux-x64.S -o show-fit
 The caller prints the number. The Assembly routine supplies it. Trace the two jumps in [the register exercise](14j-follow-an-argument.md) when you change 901 to 1281.
 
 [Use a keyboard instead](15-read-one-character.md) · [Course contents](index.md)
+
+-->

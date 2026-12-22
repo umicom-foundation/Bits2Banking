@@ -1,0 +1,2031 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.computer-to-c-partial-names",
+  "title": "Finding bookmarks by part of a name in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 2,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-5cd91177712b7cc6ffde98c5",
+      "title": "Finding bookmarks by part of a name in C",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/index.md",
+      "kind": "guide",
+      "sha256": "792f41bc6d68066da6ce0908a0d45da327b33f652e36ae4279392118813bb811"
+    },
+    {
+      "id": "resource-62016e1f58c0e4a04252be24",
+      "title": "Open a C file in the editor",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/screenshots/c-average-open-command.png",
+      "kind": "image",
+      "sha256": "552096a67ffaf24b2441d0fcd29d9376564bdbc829a60948ed5f32ffde8ef7c0"
+    },
+    {
+      "id": "resource-17459558dcfa321dde224365",
+      "title": "Visual Studio Code showing an empty C file",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/screenshots/c-average-empty-editor.png",
+      "kind": "image",
+      "sha256": "76a74af533c379de64f29a2236ec524a21f7bd2c37d092e7a0c1f7e5ec5e35e0"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058ccbe",
+      "title": "PowerShell choices in Windows Search",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "resource-c8f38d0a3274cc11bd6c5713",
+      "title": "Set up the partial name search examples",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/00-files.md",
+      "kind": "lesson",
+      "sha256": "9470326313dbfcb6e416117e7f673b52980876582a426d2921786ea441b73e60"
+    },
+    {
+      "id": "resource-1019099d92f4cc3306cee5cc",
+      "title": "Find a bookmark from the first few letters",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/01-remember-east.md",
+      "kind": "lesson",
+      "sha256": "4bead451aa824d62b8f7ad8bb8ff598150244d2e322029e39fd325fdfdfd60ce"
+    },
+    {
+      "id": "resource-1cdf3efef260ba6a56a7d8f9",
+      "title": "Let the search word set the length",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/02-use-typed-length.md",
+      "kind": "lesson",
+      "sha256": "db582e2c43e2bd991aa551b7946e436fba6e39625694bda9b7f28fa176c79d7b"
+    },
+    {
+      "id": "resource-74525a15b65601e138549ae8",
+      "title": "Recognise the end of a shorter name",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/03-shorter-label.md",
+      "kind": "lesson",
+      "sha256": "41466e3d7685277c7c786f1e748f7df0af469dca26dd8e86cda57683fa7ed6a3"
+    },
+    {
+      "id": "resource-b83304b8558ff5a6629a915a",
+      "title": "Handle an empty search deliberately",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/04-nothing-typed.md",
+      "kind": "lesson",
+      "sha256": "66edc0b7bb05b5c4fd84c641c8889dc91bd8e703f4c78363fbbe4814da68299f"
+    },
+    {
+      "id": "resource-48c39755230bf9d391f5701b",
+      "title": "Continue after the first match",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/05-keep-looking.md",
+      "kind": "lesson",
+      "sha256": "b5442b22822937c4a914ef9c2885325c4dce4c0c3088ad956cc375ff18b8f16e"
+    },
+    {
+      "id": "resource-219cb64ea984053d38cf4bde",
+      "title": "Use the result number to find the original card",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/06-which-card.md",
+      "kind": "lesson",
+      "sha256": "9087b834bf036e1086e6f1a3e1c856800d1b259e77fc921ed9b8cabf1d3972be"
+    },
+    {
+      "id": "resource-dca28073578bce02192f1c01",
+      "title": "Find a piece of text anywhere in a label",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/07-lift-anywhere.md",
+      "kind": "lesson",
+      "sha256": "1c7f7535e0fb4d6e1f13c2ff0c2300d51630d977004fd3924b7835d06277f0c1"
+    },
+    {
+      "id": "resource-43dc6f4adf2ab2080b94b6f4",
+      "title": "Locate the start of the match",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/08-where-it-starts.md",
+      "kind": "lesson",
+      "sha256": "690e58d06ce8683a4fcd8ea5cc35e525fa8b4ecfd789ee1b7fa977e2e55996a0"
+    },
+    {
+      "id": "resource-08406325ccfb254616958d72",
+      "title": "Print only the letters that matched",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/09-print-the-hit.md",
+      "kind": "lesson",
+      "sha256": "1ae4594f4d2c819759ea70ddbef276640eeb0d54c1eadda216a83023acf10027"
+    },
+    {
+      "id": "resource-27a4896971ea75de7c5648c6",
+      "title": "Mark the match without changing the name",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/10-frame-the-match.md",
+      "kind": "lesson",
+      "sha256": "ce7a72a8fb6a252d83957262bcfaa7ac7e6f0156205d40e21d651d022d0c9361"
+    },
+    {
+      "id": "resource-1516d8e41bbf96e77b471ad2",
+      "title": "Look for a whole word in a label",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/11-little-word.md",
+      "kind": "lesson",
+      "sha256": "1f99a5a2006d288884d74488fdf88ef3f827c6f6f2c58f460dfc55f17f745195"
+    },
+    {
+      "id": "resource-67a2972569d678aebe1d7e2c",
+      "title": "Count matching names separately from occurrences",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/12-one-row-per-name.md",
+      "kind": "lesson",
+      "sha256": "e727680cfffea080f8d5d158c184612ca38f5ef230f18f370a40985c57b44458"
+    },
+    {
+      "id": "resource-b4c6e6b02766bc88ba845e50",
+      "title": "Make a lowercase copy of the search text",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/13-cases-on-paper.md",
+      "kind": "lesson",
+      "sha256": "e11facf2321c7569c781fcdc6fa5040e346079e4de748274e2dbd9897d5690ad"
+    },
+    {
+      "id": "resource-6559a07c3a321e5bbcce1629",
+      "title": "Keep a gap between words",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/14-space-pending.md",
+      "kind": "lesson",
+      "sha256": "8b0d9d26f0b629fcf3632945ed2d57f68c54e7ea827ff0fd61b4b678ca73f91b"
+    },
+    {
+      "id": "resource-66cf09bfe28c875f768f8466",
+      "title": "Check the request before searching",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/15-search-spelling.md",
+      "kind": "lesson",
+      "sha256": "6b6f5349c9efaa1161ba51a920597f60132092227f3b09f964d6dd369f01dccf"
+    },
+    {
+      "id": "resource-c253f820fce2e707f069dcc7",
+      "title": "Read the original list and find the matches",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/16-saved-starts.md",
+      "kind": "lesson",
+      "sha256": "8f0d3cb3fa7e04a74df55244e82479efd8766db45b59877dc9f2a9d125f613d4"
+    },
+    {
+      "id": "resource-886742d097af518b73ae26df",
+      "title": "Choose a start, a fragment or a word",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/17-three-modes.md",
+      "kind": "lesson",
+      "sha256": "4ba4f7d4fdc14534e8674013b320a54a6a8ffc13a615fcb5780bfae9086af90d"
+    },
+    {
+      "id": "resource-83ef3948245f330a7d9bd02c",
+      "title": "Separate matching names from distinct photos",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/18-two-labels-one-photo.md",
+      "kind": "lesson",
+      "sha256": "87f20e05fd3906329038b018cf4ec14dabd9ab546309428d1abd5b84b883f1ab"
+    },
+    {
+      "id": "resource-e05b068aaebb600c7ed2e0a7",
+      "title": "Read a new search at the keyboard",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/19-ask-the-list.md",
+      "kind": "lesson",
+      "sha256": "7f6fc0c5dd0204e631da80d136cd488cf9240c38c842add3e65b20eab1e47b47"
+    },
+    {
+      "id": "resource-3f69cf80555f1f3ac3690142",
+      "title": "Read a choice as a complete number",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/20-choose-a-line.md",
+      "kind": "lesson",
+      "sha256": "dfbdb9bae706ff908b03d02b9fbaa6b1223f505dc506e868f16b8c9339a48a96"
+    },
+    {
+      "id": "resource-8d429de9d9d40382bed1832d",
+      "title": "Turn a choice into a name and number",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/21-read-my-choice.md",
+      "kind": "lesson",
+      "sha256": "55563259fcde6af101b995f1ba02f7894e89c00dd327496a054edc19a47d3ab0"
+    },
+    {
+      "id": "resource-ada0e3178d20e41b200e677b",
+      "title": "Find the same pair after the list moves",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/22-card-moved.md",
+      "kind": "lesson",
+      "sha256": "e9c6629d2cc676089ceaefbbf92e3d73483abf51dc54a5964944a347b3d6c697"
+    },
+    {
+      "id": "resource-ccfff94bbea5938b8df40157",
+      "title": "Detect a changed name or photograph",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/23-different-pair.md",
+      "kind": "lesson",
+      "sha256": "7fad7489518688de96da14cc7e98cefa1eabeb999b1861cc36ed78c1ad3a4db5"
+    },
+    {
+      "id": "resource-c75c3215e48dd596465e7026",
+      "title": "Open the chosen photo in the guide",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/24-open-the-answer.md",
+      "kind": "lesson",
+      "sha256": "81633846ac735fce1753b9ea68e7f327278cb7c842fc2a20d70de2f70a4e7471"
+    },
+    {
+      "id": "resource-4429822e16c2129740817199",
+      "title": "Keep your place when an edition omits the photo",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/25-missing-from-pocket.md",
+      "kind": "lesson",
+      "sha256": "64ee4e3b5977795f108c02bfa9df23c17c1fcdb43916872e2b660357f2d2a586"
+    },
+    {
+      "id": "resource-e0724b8c557eac2b72f6f20b",
+      "title": "Keep searches out of the visit history",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/26-search-and-back.md",
+      "kind": "lesson",
+      "sha256": "6444e11758e90a6bc9ffb870e4381e25a85182a14a0757cefc5af45a0dafe951"
+    },
+    {
+      "id": "resource-b61163d663bba0b892a32a14",
+      "title": "Clear old choices when a new request fails",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/27-clear-old-answers.md",
+      "kind": "lesson",
+      "sha256": "2566e0ea8ea5dd222506fc1865d1d32e5b4940fe1cdf5f6d3fe30c8071e5487a"
+    },
+    {
+      "id": "resource-432b0fddf3c0f17852f68871",
+      "title": "Refine a search and broaden it again",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/28-one-more-letter.md",
+      "kind": "lesson",
+      "sha256": "9094fab61cd1f31deaa2a9bb46b8f467b8b8a2da3ee4f55b565322d39f7f4e47"
+    },
+    {
+      "id": "resource-58e6d4f3e44ec6ca20d3c8f7",
+      "title": "Find the beginning shared by every result",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/29-finish-the-start.md",
+      "kind": "lesson",
+      "sha256": "9fc59355536220c1895cd4e42b3949b9ac33b710584f368a36214d922f6d3255"
+    },
+    {
+      "id": "resource-7bc63b29e50663047ce7f613",
+      "title": "Sort the results and keep the guide in its original order",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/30-sort-the-menu.md",
+      "kind": "lesson",
+      "sha256": "7262738803f527282c8929726edf9ec036d433db7844e1e76b36be7e3cde1bf6"
+    },
+    {
+      "id": "resource-9ef90a281b6f20a6d2199524",
+      "title": "Put a complete match first",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/31-exact-on-top.md",
+      "kind": "lesson",
+      "sha256": "8078ac30d74c8834d63e2638297cbf55663be0a9a532659988a737956ef0f6a2"
+    },
+    {
+      "id": "resource-63cc54b7e317a25fb3e21115",
+      "title": "Keep results available in the current edition",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/32-only-this-guide.md",
+      "kind": "lesson",
+      "sha256": "e33801c22c4fcf4d1d92ab05a755991c24d7bf2918762f2ae95bda237c891967"
+    },
+    {
+      "id": "resource-399b50279f4f317bc9f6d52a",
+      "title": "Check a short list before opening a photo",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/33-one-candidate.md",
+      "kind": "lesson",
+      "sha256": "f682afbb98e92f9dfbf99b435dcde989cd221fea8431961f425047fe9bd76a67"
+    },
+    {
+      "id": "resource-821550520acefc31d952daa6",
+      "title": "Read the first character of a request",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/34-request-mark.md",
+      "kind": "lesson",
+      "sha256": "4e0a17a1ba263921cf52b4ff5c388a7b38e3478b448d7fc8dea739c4c090a141"
+    },
+    {
+      "id": "resource-7071da1bc23f0135fbe89968",
+      "title": "Keep a row number separate from a photo number",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/35-number-or-row.md",
+      "kind": "lesson",
+      "sha256": "dfed89d460a8c9da02b77c163782757969ff992793ce9b59ca34a2683600a394"
+    },
+    {
+      "id": "resource-607553a0f5042f73c9a1f968",
+      "title": "Recover after a long line of input",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/36-unfinished-line.md",
+      "kind": "lesson",
+      "sha256": "74348188d1146960ee2007fc12e5f4578a33a2adcee7f09ad79a990467155345"
+    },
+    {
+      "id": "resource-89dbf1e436fa73f2e78766aa",
+      "title": "Turn a sheet of predictions into a C check",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/37-count-the-replies.md",
+      "kind": "lesson",
+      "sha256": "3d0882d4b86ff5d8b22a05191f1b0013c3d8c7a226f36f4c215d36ba4c59fd72"
+    },
+    {
+      "id": "resource-08223a1876460ef374dbbc48",
+      "title": "Check the photo and the highlight after sorting",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/38-verify-highlights.md",
+      "kind": "lesson",
+      "sha256": "a094bb0bfa0c553111aebb33137e670c5dc8fcce921882193bcb1081dbd4fd16"
+    },
+    {
+      "id": "resource-579c8de1013911253c2830bc",
+      "title": "Keep two readers’ search results separate",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/39-two-readers.md",
+      "kind": "lesson",
+      "sha256": "74b60c016747422a6f28207fbf3ffdb5c158973e003427d705494ebf96727883"
+    },
+    {
+      "id": "resource-3376f56ab73e35d293b966d2",
+      "title": "Use the photo viewer from the keyboard",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/start/computer-to-c/partial-names/40-search-the-guide.md",
+      "kind": "lesson",
+      "sha256": "0964016cc4ab36d08ae7f069894fe8f710a7e8e261d3e7a48be6f8bb7ec51ab6"
+    },
+    {
+      "id": "resource-2c9f7b130ee02318d4bd3220",
+      "title": "Compare two photographs from the keyboard",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/simple-steps/choose-a-bookmark.md",
+      "kind": "guide",
+      "sha256": "60be35e811f7e79376ce461e181743f7757f53f3ef8b8fc3a18d3f3c66c6f42d"
+    },
+    {
+      "id": "resource-03542bd451f32298ae0935e3",
+      "title": "Photo viewer commands",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/wiki/partial-names.md",
+      "kind": "guide",
+      "sha256": "e65b97a9c8e0baed4da7d3a4da00f38441f64280bba6132d11f41ef5866cff3e"
+    },
+    {
+      "id": "resource-2529a3f4302b80abbcd1c713",
+      "title": "Office conversation 353 — Sammy, what did I call that entrance?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/353-remember-east.md",
+      "kind": "guide",
+      "sha256": "99558980b577a80dc2a2c429287707a40e8314ea7a17323fb68ab3cf70bd5cfe"
+    },
+    {
+      "id": "resource-6ab1e35de688db690be0ea03",
+      "title": "Office conversation 354 — Do I have to count the letters myself?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/354-use-typed-length.md",
+      "kind": "guide",
+      "sha256": "1bc1d1c6f6934ae989514cb89f8473f074f848404e5ee5298cac1436109edbbd"
+    },
+    {
+      "id": "resource-886746e48bea4f1d74f8138a",
+      "title": "Office conversation 355 — What if the name ends first?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/355-shorter-label.md",
+      "kind": "guide",
+      "sha256": "dec94549a8f3b314a2efbc7750c814fa29c98bf35231e3eb28545078f98082f0"
+    },
+    {
+      "id": "resource-e378315133b51383ece1318d",
+      "title": "Office conversation 356 — Why did every name come up?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/356-nothing-typed.md",
+      "kind": "guide",
+      "sha256": "e2501ea8b45d883f1503c069b620bbedddf3f3a59ce0bdf442a47b8a518a267a"
+    },
+    {
+      "id": "resource-71c63cad753e36f152475460",
+      "title": "Office conversation 357 — Why did the lobby disappear?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/357-keep-looking.md",
+      "kind": "guide",
+      "sha256": "862ced4f9db5fe4f24672c028c9beea80172ddf6b39ffc9ee97329f939ec5cdc"
+    },
+    {
+      "id": "resource-00dbbf403785ca1fa482b052",
+      "title": "Office conversation 358 — I pressed two. Why am I looking at a lift?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/358-which-card.md",
+      "kind": "guide",
+      "sha256": "ed25372f0bac196eb92bec6814319a0f287c017305246d2193840b8b3ce6c7f0"
+    },
+    {
+      "id": "resource-2f1c70cd49e4dc75ddea11f2",
+      "title": "Office conversation 359 — What if I remember the last word?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/359-lift-anywhere.md",
+      "kind": "guide",
+      "sha256": "35c089ad8293c7ce3ca734bbde2daafe2ea9b814f164fc1ce9955f181c2e8405"
+    },
+    {
+      "id": "resource-8b711f776033fffb062f33f6",
+      "title": "Office conversation 360 — Why does the screen say six when I count seven?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/360-where-it-starts.md",
+      "kind": "guide",
+      "sha256": "041c904382d12f21e04ae5f2ca10a290dd54c76ac88733e9fbf27ca43dd1bc69"
+    },
+    {
+      "id": "resource-8ca96f35bc441032255ff1d4",
+      "title": "Office conversation 361 — I asked for lift. Why did I get the lobby as well?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/361-print-the-hit.md",
+      "kind": "guide",
+      "sha256": "e82914e050039152593683762df32e2816e8bc5eb09fd44d72ca1d5b5eda69b8"
+    },
+    {
+      "id": "resource-86c7ddbd8850060dc6be4230",
+      "title": "Office conversation 362 — Can you show me where you found it?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/362-frame-the-match.md",
+      "kind": "guide",
+      "sha256": "fd128a8443787db0821ec8b43cd7edc37a157b07f54e944ba98964a4fd32dfae"
+    },
+    {
+      "id": "resource-304dca0ba541581dc4e4d3a6",
+      "title": "Office conversation 363 — Does a lift in forklift count?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/363-little-word.md",
+      "kind": "guide",
+      "sha256": "690c8255b5a4b7303f1ba9f66e1961e567b5ec87826fbb92436fa85483ac6165"
+    },
+    {
+      "id": "resource-6a679c9f535d5a091fc0029c",
+      "title": "Office conversation 364 — Did we save that photograph twice?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/364-one-row-per-name.md",
+      "kind": "guide",
+      "sha256": "e103ebcbf936f661047c79cce060ab8549612039809b29a680020c2af63d3419"
+    },
+    {
+      "id": "resource-307affeb81dd2c6dfbe6e902",
+      "title": "Office conversation 365 — Does the capital letter make a difference?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/365-cases-on-paper.md",
+      "kind": "guide",
+      "sha256": "47224d9c022c17fd90300c67913ca951b0041790b26a3cf9df66bcd7a83908ac"
+    },
+    {
+      "id": "resource-f837d3c5d9c2faf6796c0ea3",
+      "title": "Office conversation 366 — How did two spaces get in there?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/366-space-pending.md",
+      "kind": "guide",
+      "sha256": "6dfefb447420560a222540af0bbe2c3ab3cc13ef8d6409a00c17cd8db91798bf"
+    },
+    {
+      "id": "resource-196f0a289fed2d45b1c317e7",
+      "title": "Office conversation 367 — What will the computer actually look for?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/367-search-spelling.md",
+      "kind": "guide",
+      "sha256": "d31352c50251ad0a6a6790fdabc424b3e1ad599289080a176d68d6b6a4229a28"
+    },
+    {
+      "id": "resource-fe392fcb3526411e4557af53",
+      "title": "Office conversation 368 — Do I have to type the names in again?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/368-saved-starts.md",
+      "kind": "guide",
+      "sha256": "afefa09bbbe4ba147f9c98d41e75ae217b0efc6bb58a65e1bb8fba6d602b6fcf"
+    },
+    {
+      "id": "resource-378868c5b49cd7c6ca9d7189",
+      "title": "Office conversation 369 — Which search should I use?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/369-three-modes.md",
+      "kind": "guide",
+      "sha256": "71b0a4673171bc15e6ce2ae574c6f053163800bb381d0bada2f0237ad8428f12"
+    },
+    {
+      "id": "resource-554a50bf3ba54d93dc995171",
+      "title": "Office conversation 370 — Why do both answers say seventeen?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/370-two-labels-one-photo.md",
+      "kind": "guide",
+      "sha256": "8e571fd38ef2d054bf487f142ad68505734e0b3fe56cc18114eea87ecb806a81"
+    },
+    {
+      "id": "resource-6a0a596e92ebc52d381471a0",
+      "title": "Office conversation 371 — Can I type the next search myself?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/371-ask-the-list.md",
+      "kind": "guide",
+      "sha256": "4e9ee0e2882d1e62c11154448955f30ea0227f4b084af1febfd4b655add930c1"
+    },
+    {
+      "id": "resource-3cfac6f2bb633a553f5dee34",
+      "title": "Office conversation 372 — Can I put two and a question mark?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/372-choose-a-line.md",
+      "kind": "guide",
+      "sha256": "0edd3c3987dc377b46e72ce4746c88a1e23cdcc6dfbf38cf616919e539b8e2ed"
+    },
+    {
+      "id": "resource-3312d3414fd0b5b588ececa0",
+      "title": "Office conversation 373 — How did you know I meant the lobby?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/373-read-my-choice.md",
+      "kind": "guide",
+      "sha256": "31c33cdd1e9814dda922f685bddc58121155ce74cc0de170d74d11a3965df9e8"
+    },
+    {
+      "id": "resource-a7f826ff1c024025b73ee5b3",
+      "title": "Office conversation 374 — Did you move my bookmark?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/374-card-moved.md",
+      "kind": "guide",
+      "sha256": "260a9f379dd2a324e837774f0917b5f275cf6adaa764db0f8f703709e0c00af7"
+    },
+    {
+      "id": "resource-fb9bd8684500df58429f9fea",
+      "title": "Office conversation 375 — What if somebody changed the photo?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/375-different-pair.md",
+      "kind": "guide",
+      "sha256": "daa77a56fbc277c964f2344d160a5967c7c21d992424f993440edb48dd5d26ac"
+    },
+    {
+      "id": "resource-a6ab8e7973c4e8b9f9aaec08",
+      "title": "Office conversation 376 — Can we put the lobby on the screen now?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/376-open-the-answer.md",
+      "kind": "guide",
+      "sha256": "b65762c833dee7a36447509c4387a14f3abda900f1506c1e1ed8ecb6be3bd565"
+    },
+    {
+      "id": "resource-9a40f984e05c7be2dc164ba7",
+      "title": "Office conversation 377 — How can you find a name and still have no picture?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/377-missing-from-pocket.md",
+      "kind": "guide",
+      "sha256": "85de9cbc6e7b49a8ed1818a749714eb6af7d3104994828b1730581a639a974d6"
+    },
+    {
+      "id": "resource-e7a4ad64ba3369c4faa8a5a7",
+      "title": "Office conversation 378 — Can I look something up without losing my way forward?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/378-search-and-back.md",
+      "kind": "guide",
+      "sha256": "df2641b0f01c2ffe14c59e6c323b9c93ad4f051b430e9e53ed574acc3a040896"
+    },
+    {
+      "id": "resource-4158581374d90d673930176e",
+      "title": "Office conversation 379 — Can the second answer still open after a failed search?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/379-clear-old-answers.md",
+      "kind": "guide",
+      "sha256": "9fa4900a0d4d07058f0f0e752cb5585196b0ad0126de910487582d83e2e8c663"
+    },
+    {
+      "id": "resource-a26f2639a87686830c6c7e6c",
+      "title": "Office conversation 380 — Can I narrow it down as I type?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/380-one-more-letter.md",
+      "kind": "guide",
+      "sha256": "cf6648da42c3af1dc665dd6f86a15ca832c8bb55a39a20053890ea02b5ba5208"
+    },
+    {
+      "id": "resource-f7ccd42ec2f1d25de95101d4",
+      "title": "Office conversation 381 — How much of the name can you finish for me?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/381-finish-the-start.md",
+      "kind": "guide",
+      "sha256": "fbe20c536d4d12ca096efb6e75e9deeda12f4ff836a110c4c4281d0cc1fa3d22"
+    },
+    {
+      "id": "resource-e34a30b2477478da3f9b245f",
+      "title": "Office conversation 382 — Can we put the names in alphabetical order?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/382-sort-the-menu.md",
+      "kind": "guide",
+      "sha256": "50850f39decc22a75e7dad7e538abdc1fdf30572fe85eec81c7c704b265a4467"
+    },
+    {
+      "id": "resource-d45c7e1500baebfe8dbf8811",
+      "title": "Office conversation 383 — I typed the whole name. Can it come up first?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/383-exact-on-top.md",
+      "kind": "guide",
+      "sha256": "1a0d9a8502522d10a1ccfb46d58d3a6c8b646816a979e3d480f2be7df8b93947"
+    },
+    {
+      "id": "resource-9bc2f40f153104f8e6116d2a",
+      "title": "Office conversation 384 — Which pictures can I show with this guide?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/384-only-this-guide.md",
+      "kind": "guide",
+      "sha256": "8b16160f127daa30d0fbea94447cc34d71282129bfc5efeac832b8a42c7386bf"
+    },
+    {
+      "id": "resource-e5d98f271367339090288441",
+      "title": "Office conversation 385 — There’s only one answer. Shall I open it?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/385-one-candidate.md",
+      "kind": "guide",
+      "sha256": "a0853acc3628f2411dec3bdeabc378fd45e61d399ee7131fa26db5023567c0ce"
+    },
+    {
+      "id": "resource-1cdeb8bff7dfd2fe5e1c8650",
+      "title": "Office conversation 386 — Can I tell it where to look?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/386-request-mark.md",
+      "kind": "guide",
+      "sha256": "03c587cc505d129d493dfe99a6f43e44a5dc9c4c0f6b3ca90685775a185044c3"
+    },
+    {
+      "id": "resource-e92c922908acd4c92e451c49",
+      "title": "Office conversation 387 — Do you mean picture two or the second picture?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/387-number-or-row.md",
+      "kind": "guide",
+      "sha256": "4bcef9edcb92c1f1b28dbf93a024c1e99b9429126d196c23e0459fbcae7b92ca"
+    },
+    {
+      "id": "resource-da299633293096e2fafde3f2",
+      "title": "Office conversation 388 — What if I paste too much into the search box?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/388-unfinished-line.md",
+      "kind": "guide",
+      "sha256": "3a9c0d29ed34bbe25c7da39128e0608f18bdcb6ded064c3af80e303541e9a308"
+    },
+    {
+      "id": "resource-88f93ddae827b071073aaf8c",
+      "title": "Office conversation 389 — How do we know the search still works tomorrow?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/389-count-the-replies.md",
+      "kind": "guide",
+      "sha256": "f4789d088169edd4b6923f83a7e014311946c653996a13b9ea05c1566cd3c21b"
+    },
+    {
+      "id": "resource-14063175296a9997e1fec1ed",
+      "title": "Office conversation 390 — Are the brackets around the right word?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/390-verify-highlights.md",
+      "kind": "guide",
+      "sha256": "61578754e3b49398841b4201f3fed6e63ec5a857209723c357dab827fae44248"
+    },
+    {
+      "id": "resource-01bb3065e3c99c2f2e8587fa",
+      "title": "Office conversation 391 — Why did my choice open your picture?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/391-two-readers.md",
+      "kind": "guide",
+      "sha256": "28403d5b919bdae591108efcbe8a92bd3fb7480a56f758958eab9c54dfa23c95"
+    },
+    {
+      "id": "resource-5dae001581d35750c7076a35",
+      "title": "Office conversation 392 — Can I find the sign again without knowing its name?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/videos/scripts/meet-umicom/392-search-the-guide.md",
+      "kind": "guide",
+      "sha256": "b860d598a95cb03f384b6d370d03ea48a09483957822bd14637737c29c9aa26d"
+    },
+    {
+      "id": "resource-ad5af6adf2c1778736d3fbd9",
+      "title": "Which east did you mean?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-remember-east-desk.png",
+      "kind": "image",
+      "sha256": "06dfb5e017d07ebda2d562d1dd528558843479b4d87fd98eac3084fd075dd42f"
+    },
+    {
+      "id": "resource-c9a177dd2e7c7be0b9b259f6",
+      "title": "Two questions about one name",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-remember-east-result.png",
+      "kind": "image",
+      "sha256": "2be4b4f38770fbee6229ffef63712550bd781e67ba4833dec5a2e56ed4953bca"
+    },
+    {
+      "id": "resource-62a4c00bb58d997eee19685c",
+      "title": "How long is ea?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-use-typed-length-desk.png",
+      "kind": "image",
+      "sha256": "e9885fd9b88d0a6efb9592aa4911631844b09ff193410dafbdf8fbff741d3ca1"
+    },
+    {
+      "id": "resource-589de4fecf78bc5e928749da",
+      "title": "Compare with east entry",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-use-typed-length-result.png",
+      "kind": "image",
+      "sha256": "cc5a5381b1fde93fe6338724aebfef1eef9e130bbe098089dbcd194a7bf215b1"
+    },
+    {
+      "id": "resource-850edcc75efdd04163fb83ce",
+      "title": "The short name ends here",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-shorter-label-desk.png",
+      "kind": "image",
+      "sha256": "c4e97c3c22483d7970b9b005fced324ea7b90bb93eed9881d4175a05d8433365"
+    },
+    {
+      "id": "resource-c71ec8c41e4df5e8ca77d974",
+      "title": "Which names begin with east e?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-shorter-label-result.png",
+      "kind": "image",
+      "sha256": "269ee27aff888920f3e38db8fdfb83f039d26604cb0c022d58baf1742270a331"
+    },
+    {
+      "id": "resource-ec3df8d2ca68e4927d73fdaf",
+      "title": "Nothing to compare",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-nothing-typed-desk.png",
+      "kind": "image",
+      "sha256": "db05eba6c187119c016a5e57f0ec62d549bc9ea8ad788e3b11bbb630eb1f2eca"
+    },
+    {
+      "id": "resource-3ed2d280de06f485dcc8451d",
+      "title": "Two ways to ask",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-nothing-typed-result.png",
+      "kind": "image",
+      "sha256": "ba9ba3f8e595714b5627a5a6c2d20c8fd4f62476cedd90e46ce99c80f57bc1c3"
+    },
+    {
+      "id": "resource-fa2b16053548da66d5a3d50f",
+      "title": "Keep going past the lift",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-keep-looking-desk.png",
+      "kind": "image",
+      "sha256": "75bc8b09754c6fd23dc29e7c9dd86182ab9ff2cf5a9b47a387718a52838a005c"
+    },
+    {
+      "id": "resource-3c8856ba83d0f3b01f7f54ac",
+      "title": "Four names read, two printed",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-keep-looking-result.png",
+      "kind": "image",
+      "sha256": "0a5136cf4975ebaad546c667718ea41faa82391c8d15fec899bf96c8e7483466"
+    },
+    {
+      "id": "resource-bc3a71c22b8476f115df1ccc",
+      "title": "Where did the answers come from?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-which-card-desk.png",
+      "kind": "image",
+      "sha256": "5a1b7e1d96b623dd519eda50f65dc51087f488963b8c858361d15822689ca05f"
+    },
+    {
+      "id": "resource-1f4cfe08705437190f35f418",
+      "title": "Move the lobby and search again",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-which-card-result.png",
+      "kind": "image",
+      "sha256": "01cf6d5d3f3a42bde78a6f9cee549a885944fb934904b2da7f3fed799dbfeba4"
+    },
+    {
+      "id": "resource-73d00d1d90780ee8e02c7bed",
+      "title": "Look beyond the first word",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-lift-anywhere-desk.png",
+      "kind": "image",
+      "sha256": "4a61735c77694410aadc4166f56b6e2df7ebfb57299975f62ea793f84e6ed71a"
+    },
+    {
+      "id": "resource-0b2c307803e96c0d4bacf9f5",
+      "title": "Where the two searches differ",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-lift-anywhere-result.png",
+      "kind": "image",
+      "sha256": "1e5537ed74ad06de4c2594713dd69717340c62251e1551d44d9dd53fe789ab56"
+    },
+    {
+      "id": "resource-c4288eeb103d890d65ef9697",
+      "title": "Count moves from the first letter",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-where-it-starts-desk.png",
+      "kind": "image",
+      "sha256": "e6376b818326458987bdf73a3589f316ae7f50a6dca202c5bb261e9d9a2b58eb"
+    },
+    {
+      "id": "resource-45cb0e0e433ecab590e40370",
+      "title": "One letter, two ways to count",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-where-it-starts-result.png",
+      "kind": "image",
+      "sha256": "f8c534a3b189ac14eb8c9810fae19b1d7996d61936f3aab032d9340103326e37"
+    },
+    {
+      "id": "resource-9c2a72e50b9c91870e50febe",
+      "title": "The saved text continues",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-print-the-hit-desk.png",
+      "kind": "image",
+      "sha256": "20a387f1c006100924551abb2ad89dd4e5e06cc057e8d27c4a8f1fd12113d79d"
+    },
+    {
+      "id": "resource-abc7f4c56a57b5a2cc81c2cf",
+      "title": "One pointer, two print requests",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-print-the-hit-result.png",
+      "kind": "image",
+      "sha256": "d13513c40bdb6f6951667264fe728b45e65d5410d195b7ae547f689b25a0132e"
+    },
+    {
+      "id": "resource-c398c8e42ad0fa6fdfb1ba95",
+      "title": "Which b goes inside?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-frame-the-match-desk.png",
+      "kind": "image",
+      "sha256": "c49a1f97447b50cd998a06701e0788d6d39a3a8e75f78b9cb872f3f377d4d28f"
+    },
+    {
+      "id": "resource-8e50ccba14c4a09b4c791095",
+      "title": "Add brackets as you print",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-frame-the-match-result.png",
+      "kind": "image",
+      "sha256": "29da4af85037ace9a38a20f3cef86f95fee0168bf285b21429ba8777571df3f6"
+    },
+    {
+      "id": "resource-c85e44eb33d1249289510931",
+      "title": "The same four letters",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-little-word-desk.png",
+      "kind": "image",
+      "sha256": "f98002ddfc2198eba542b7e5a2f6ace45c5dcec68c1912e5efe511a9f5e2f4e8"
+    },
+    {
+      "id": "resource-92f382945c7b8f203ffa3e62",
+      "title": "Look after the first occurrence",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-little-word-result.png",
+      "kind": "image",
+      "sha256": "78665f69889770b19fb96b0b235055524637616c5bbd0922b8ab1fc3d6dde740"
+    },
+    {
+      "id": "resource-0f2ebcee1b25aaa3052e161e",
+      "title": "Count the highlighted groups",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-one-row-per-name-desk.png",
+      "kind": "image",
+      "sha256": "1a451cfc10498c0895cfef0e0a5302e5aff79ead6204bbc0b0f13b205712639d"
+    },
+    {
+      "id": "resource-32ec36f89c4022c88238b4ac",
+      "title": "Two useful totals",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-one-row-per-name-result.png",
+      "kind": "image",
+      "sha256": "54f1e31986e4f437227edaa4842d2dda38426797617f527a85fd441ba25bf3cd"
+    },
+    {
+      "id": "resource-79c2cfc9c5ad1f0524886e30",
+      "title": "The same distance in both rows",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-cases-on-paper-desk.png",
+      "kind": "image",
+      "sha256": "a62d76fd697da543691ea3ab4e80ffbadba0b10b832c165f9471a51c72f537fe"
+    },
+    {
+      "id": "resource-b26eb3052f0a8191902faa13",
+      "title": "What did we search for?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-cases-on-paper-result.png",
+      "kind": "image",
+      "sha256": "3dca3a4215805e722edeb42265108bf9c72cf391b3a1c93ef0996a01259738f6"
+    },
+    {
+      "id": "resource-c77a74348cc454bd0ffeb8a7",
+      "title": "Should we write a space yet?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-space-pending-desk.png",
+      "kind": "image",
+      "sha256": "2ee1195b1c93b63422a60f70c7f124a1c6828eca45884926c38befb108950748"
+    },
+    {
+      "id": "resource-f4bacd04780738f33678a31d",
+      "title": "Read between the brackets",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-space-pending-result.png",
+      "kind": "image",
+      "sha256": "89797ac6b908269d9dfc01dcdf906a8d624cddb41cde02c8bc6f080a6a78601e"
+    },
+    {
+      "id": "resource-080e8187aab0c7c83078e369",
+      "title": "Prepare the search text",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-search-spelling-desk.png",
+      "kind": "image",
+      "sha256": "e74916dbfd595bbd3b3524987006b329a051b41020405d2b721bc90889905f03"
+    },
+    {
+      "id": "resource-522d6e49bc9c1d39fd88a3ed",
+      "title": "Which requests need attention?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-search-spelling-result.png",
+      "kind": "image",
+      "sha256": "fbec38068c7c4b229b272bd3deeb956b836d697c3b080d9ac8189d58277cda28"
+    },
+    {
+      "id": "resource-67f3ce722c6c0de347e1a706",
+      "title": "Read the list from disk",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-saved-starts-desk.png",
+      "kind": "image",
+      "sha256": "5c1c8e01151dd3ccd3ec999ef23c377f3b80d78e64fcd753e9ac4fe1ac1c4a9e"
+    },
+    {
+      "id": "resource-33dc438df6e7b83bd54460db",
+      "title": "Search for the first word",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-saved-starts-result.png",
+      "kind": "image",
+      "sha256": "ddc29072efcb8392e6a39b5cd6365e17f7dc3e17a1797ddf38e16cea70359f40"
+    },
+    {
+      "id": "resource-d573790838a1137ff534da1d",
+      "title": "Ask about the same four labels",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-three-modes-desk.png",
+      "kind": "image",
+      "sha256": "56818cc2033d23e077f632e346688e217f4446eb67fd49321c246874e007a6b4"
+    },
+    {
+      "id": "resource-ff94cbab40455c6ad79c7847",
+      "title": "Three different questions",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-three-modes-result.png",
+      "kind": "image",
+      "sha256": "168304eb2b2c3c862ad0b5e7370c684f152d5e4f99d51d42fcee62b204dd1778"
+    },
+    {
+      "id": "resource-e846a0184d502b470fad84c2",
+      "title": "Three names in the guide",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-two-labels-one-photo-desk.png",
+      "kind": "image",
+      "sha256": "2a5e90ef1a860486d289f4096811ee46c8a9abf7884dd0448f7882b9cefea525"
+    },
+    {
+      "id": "resource-58d4d2a0a92ee6ef80e53df8",
+      "title": "Count a photograph once",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-two-labels-one-photo-result.png",
+      "kind": "image",
+      "sha256": "4c21b682f920b09cead4215025e04d1fc2b3b56dde628ad9c9a794840b5161b7"
+    },
+    {
+      "id": "resource-f8f384c8a8707b8fc3ba8455",
+      "title": "Wait until the line is complete",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-ask-the-list-desk.png",
+      "kind": "image",
+      "sha256": "a0db6d7f26d481ba616ca9f91a2ecbceab9fa9de2f28897432586fa3bfa99556"
+    },
+    {
+      "id": "resource-c5170a3fbb23172656a6ea24",
+      "title": "Try four requests",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-ask-the-list-result.png",
+      "kind": "image",
+      "sha256": "39fdd17decbb013af8289a98ab58c0c31dbc7e290bdf0e60d146d8558ec6c8e4"
+    },
+    {
+      "id": "resource-09820c094a41a06313d87a7c",
+      "title": "Read the entire request",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-choose-a-line-desk.png",
+      "kind": "image",
+      "sha256": "6173b0712e6f99ea8fb1159efc1969b0d841979848defa96944167f9cd8dd272"
+    },
+    {
+      "id": "resource-f95d3bdac8bb9ccbae934d89",
+      "title": "Numbers on each side",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-choose-a-line-result.png",
+      "kind": "image",
+      "sha256": "68681992f4bbdb3bee118d0f2f03bcc5cc97d6c377451f9e30abe9e90e9583bf"
+    },
+    {
+      "id": "resource-0b6cc58d04d52cd40b63e166",
+      "title": "A copy of the two choices",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-read-my-choice-desk.png",
+      "kind": "image",
+      "sha256": "a8472cf75e3abf0e9b119ff35b924580ac38556cec0c0641e552bc99bf85e20d"
+    },
+    {
+      "id": "resource-a346233899fe51417c8a295e",
+      "title": "Check before projecting",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-read-my-choice-result.png",
+      "kind": "image",
+      "sha256": "0138bf7c8d3527ce23adb2f7ef38795b201575de04a700fedf3d2d64c304e19e"
+    },
+    {
+      "id": "resource-7439f52180f25a91b2405913",
+      "title": "Close the gap on the desk",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-card-moved-desk.png",
+      "kind": "image",
+      "sha256": "2e9a450c88b54fb83f1399fc3e76e0fce460ccbbc6b9b94d71a44bfec6dba797"
+    },
+    {
+      "id": "resource-58800fd58057c9f75f16d93f",
+      "title": "Follow choice two",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-card-moved-result.png",
+      "kind": "image",
+      "sha256": "ebb7b5bd4b448fed5bc7e6222f95bec6a9dc045570b57d8489bd163df551f009"
+    },
+    {
+      "id": "resource-ffeff34f4574fbec030dfc40",
+      "title": "Keep the old choice in view",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-different-pair-desk.png",
+      "kind": "image",
+      "sha256": "e058670b42966d9d1c4252d3e56f999c60aebebe6cf70fc52813bece3665aa6d"
+    },
+    {
+      "id": "resource-386c41b2a40b0e89756d3486",
+      "title": "Three independent desks",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-different-pair-result.png",
+      "kind": "image",
+      "sha256": "d6b65854998db55cfc17af0e9a12167b241b8b59c47dbf49094ee0f304c68632"
+    },
+    {
+      "id": "resource-f9d6c9fe0d91f1584c9fd4cf",
+      "title": "Choose a name, then find the number",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-open-the-answer-desk.png",
+      "kind": "image",
+      "sha256": "bc92df34b9a466ca0387318fa1e030c52785687ab5acafed57e289aa255076a3"
+    },
+    {
+      "id": "resource-80a751e34be9c49576a6c56e",
+      "title": "Three numbers for one photograph",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-open-the-answer-result.png",
+      "kind": "image",
+      "sha256": "9afba6dc3756110b23879408036f348af937a299052d3c8b947f053ab6a7fedc"
+    },
+    {
+      "id": "resource-1bae159d5c9ef103cd01e4be",
+      "title": "The name is on one list",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-missing-from-pocket-desk.png",
+      "kind": "image",
+      "sha256": "2e50b4aebd448e1f9b71bd5f2a73d808802cd6761b85f6f2bd15b4aa22e8d039"
+    },
+    {
+      "id": "resource-0fee80ac6a7f9a6409585ebc",
+      "title": "What stays on screen?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-missing-from-pocket-result.png",
+      "kind": "image",
+      "sha256": "0eb7938be0ae52ad5c1cd14259ac8cb14279485ea45c006d60e6862f795640cf"
+    },
+    {
+      "id": "resource-b1953ffc4de2764ca7948353",
+      "title": "Look up east after Back",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-search-and-back-desk.png",
+      "kind": "image",
+      "sha256": "a47b0050c5ef79b4db1f83994f801bd0e821370c09aee273eefab298ebe15bf3"
+    },
+    {
+      "id": "resource-3544c5d8d94e2895f27a2d10",
+      "title": "Choose a different next photo",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-search-and-back-result.png",
+      "kind": "image",
+      "sha256": "515361a4772d274f6d3ad9a0a0b8bc4fe7e02764b29540e944ec7f8456860fdd"
+    },
+    {
+      "id": "resource-517cd040e4f9d536e2c5879e",
+      "title": "Whose second choice is it?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-clear-old-answers-desk.png",
+      "kind": "image",
+      "sha256": "5a64fbda03f8f27783313a9ed801d036dfb9a87fbb19139f8d1f5b17d007d3e3"
+    },
+    {
+      "id": "resource-7d5e19b1f4c983a6ed2a147c",
+      "title": "Different jobs, different counts",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-clear-old-answers-result.png",
+      "kind": "image",
+      "sha256": "8ee7ea8b1325b33bdbe54f126eef196fc65bba2c7e748ebd2668283eb36f7182"
+    },
+    {
+      "id": "resource-a11c5847917d9565c1fc6e00",
+      "title": "Where can you see an e?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-one-more-letter-desk.png",
+      "kind": "image",
+      "sha256": "53e823ec5bd25ed12d39f6aa162428073b146b53286c43e878e2bdbef3b880fd"
+    },
+    {
+      "id": "resource-248109c23be41e50de864a62",
+      "title": "Longer, then shorter",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-one-more-letter-result.png",
+      "kind": "image",
+      "sha256": "999bde05a539f9d1fda42f3d14f8766e8ce78752889cac993627417b08be993d"
+    },
+    {
+      "id": "resource-5cb07687f8520a53cc48f04f",
+      "title": "Stop before guessing",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-finish-the-start-desk.png",
+      "kind": "image",
+      "sha256": "2b87cd18eec4c4fa70bbc5e608fcb4c21e978a6f0231070e65ea41e08de86a4c"
+    },
+    {
+      "id": "resource-7abd10ea1df4e2204a9d0ceb",
+      "title": "What could we offer?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-finish-the-start-result.png",
+      "kind": "image",
+      "sha256": "ce37be569572933652c102ae8742e0375a58094e2cb570cddafa7349a712f4c3"
+    },
+    {
+      "id": "resource-7d27de88b3171461dd83c48c",
+      "title": "Insert the next label",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-sort-the-menu-desk.png",
+      "kind": "image",
+      "sha256": "f9089097723d809e18658b0a1be938d89b85e96a212e8bfe506519d33adbf86d"
+    },
+    {
+      "id": "resource-e7ffa3ef05a6745693dd24df",
+      "title": "Keep the number with the name",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-sort-the-menu-result.png",
+      "kind": "image",
+      "sha256": "38d9d53671893e21a2ce60b6a095a6346619f356b6fcd740e8a94c0905c002af"
+    },
+    {
+      "id": "resource-865486dbea1a3fd9b95fbc65",
+      "title": "Start with the sorted menu",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-exact-on-top-desk.png",
+      "kind": "image",
+      "sha256": "8122589e800e2d732a95691219837b6e438cc8176749fe11122245c83e55d322"
+    },
+    {
+      "id": "resource-981812be6a892e7723097814",
+      "title": "What did the reader type?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-exact-on-top-result.png",
+      "kind": "image",
+      "sha256": "411026b4a16bb0b4305137c9cc0753cbeba138c04b04ff6ebf406237597fbc12"
+    },
+    {
+      "id": "resource-1198ce4cbbfacdf9a9cdd7e6",
+      "title": "Check the guide by number",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-only-this-guide-desk.png",
+      "kind": "image",
+      "sha256": "4362b7e14284a08058f3d08670bd635210fdb250faef2fb9bd27288780b5fba0"
+    },
+    {
+      "id": "resource-7da9146107df4ed16c675e23",
+      "title": "What remains on the desk?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-only-this-guide-result.png",
+      "kind": "image",
+      "sha256": "5506e5cc4e09ca71f70abc24609e9ba1098aa75a6bf0be6c915649f293c0f879"
+    },
+    {
+      "id": "resource-74cbbc7760851da97ebe0658",
+      "title": "One name in the borrowed list",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-one-candidate-desk.png",
+      "kind": "image",
+      "sha256": "a5e35cdcb92c2d70ee2a357f6e0277ba6cf20218dd7d0a463b62e34232ea1479"
+    },
+    {
+      "id": "resource-8a2595cbff00357034665a2e",
+      "title": "Who changed the picture?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-one-candidate-result.png",
+      "kind": "image",
+      "sha256": "90c13ec58291c205a4b14ed054629e3ae4c4d85e1d4892729f20d0769ce2a0e7"
+    },
+    {
+      "id": "resource-3c26d5fe0f11c9e6a0316baa",
+      "title": "Read a request in two parts",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-request-mark-desk.png",
+      "kind": "image",
+      "sha256": "f3f97916bfa7dd49da04f72f70593163b290cb338bdd36f18d16f7afd7afc521"
+    },
+    {
+      "id": "resource-a852eb34d27a98bedc917876",
+      "title": "How many names contain li?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-request-mark-result.png",
+      "kind": "image",
+      "sha256": "2924160c0e19089591f748c066f203ee04a3caf912a05eb0bd3582856fbd2462"
+    },
+    {
+      "id": "resource-75468564bdbc3c204b8e047b",
+      "title": "What did reception circle?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-number-or-row-desk.png",
+      "kind": "image",
+      "sha256": "243e68e1e751217ffdf5f848f1136970b94f9a821eb0cddf22325671b005f87e"
+    },
+    {
+      "id": "resource-f80e4198d30445d1cf295db0",
+      "title": "Try all three requests",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-number-or-row-result.png",
+      "kind": "image",
+      "sha256": "6cc9b9ff31445b9adb240dcac5b8afff86e4edad557c7956cf06f48de330d5f8"
+    },
+    {
+      "id": "resource-6ca3488ebbfbc7e5197cc959",
+      "title": "The line that did not fit",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-unfinished-line-desk.png",
+      "kind": "image",
+      "sha256": "f972aaf6ce38277ad4bff70583185d391a3012fc88750937197f997ade38d108"
+    },
+    {
+      "id": "resource-1adcac7ebc634406d66478b7",
+      "title": "Start a fresh list",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-unfinished-line-result.png",
+      "kind": "image",
+      "sha256": "5b720183bc5bbe7d04fafb0ca484c395f7b1a66287b5f68278268fdd52d96dd0"
+    },
+    {
+      "id": "resource-dc2c056b536062f5427a6065",
+      "title": "Two ways to get zero",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-count-the-replies-desk.png",
+      "kind": "image",
+      "sha256": "f26683de75e767be061257cb973f1318f92c94d9dfdfad8451edc387207215e3"
+    },
+    {
+      "id": "resource-894c4ef27e1537e0d8caa7af",
+      "title": "Try a deliberately wrong prediction",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-count-the-replies-result.png",
+      "kind": "image",
+      "sha256": "ed58e644756a2daa4cf83c53d96bb6ceea8c91bedb16fafc4930604c027d711f"
+    },
+    {
+      "id": "resource-fe05d8cd4d34b708d3285bcb",
+      "title": "Include the space after bay",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-verify-highlights-desk.png",
+      "kind": "image",
+      "sha256": "ef150dab30edc2cbeb5f40b0cc85faa6d0f8dfaa2809651b8d07e5ddf653486e"
+    },
+    {
+      "id": "resource-0cad21a78f276def7f39e83d",
+      "title": "Which highlight moves with photo 9?",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-verify-highlights-result.png",
+      "kind": "image",
+      "sha256": "e2219a2442cd94538c39fa366d4228d556f76fb5b7d8938e4b680254c082949d"
+    },
+    {
+      "id": "resource-fd4e97519fe719869077d0d0",
+      "title": "Two people, two lists",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-two-readers-desk.png",
+      "kind": "image",
+      "sha256": "69a75c9a266dcd0bf4448707e38293a027c0830d8e499d2a27327f6f64acb629"
+    },
+    {
+      "id": "resource-f450c5b2047f38a53e2d59c2",
+      "title": "One guide on the desk",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-two-readers-result.png",
+      "kind": "image",
+      "sha256": "9a1064c3772fd406765069964570798286d5fe7890423dae690cfd49eb820933"
+    },
+    {
+      "id": "resource-63484df9c159af46fff9993f",
+      "title": "Start outside",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-search-the-guide-desk.png",
+      "kind": "image",
+      "sha256": "cd6ac727efa849e42099934f4913b91d18b79be17686975e3337c2dfcc5b493a"
+    },
+    {
+      "id": "resource-b52a46e4738219ca4a8b4cb3",
+      "title": "Return to the entrance",
+      "topic": "computer-to-c-partial-names",
+      "path": "content/assets/illustrations/office-video/find-search-the-guide-result.png",
+      "kind": "image",
+      "sha256": "7080ff2cdad336dfc13954120a4e92efd7cb65760efafcd8a021e38455321b48"
+    },
+    {
+      "id": "resource-e2e570928ef131d12a550067",
+      "title": "partial.h — Describe a short search request and take a copy of each matching name and photo.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/partial.h",
+      "kind": "example",
+      "sha256": "abff74a4c9d1a03d310d05c6e65f04b787147e8983b6b849a222add2fc89c1e1"
+    },
+    {
+      "id": "resource-9e90e7d0933fab12b9af3108",
+      "title": "partial.c — Match a prefix, a fragment or a space-delimited word and print each matching label once.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/partial.c",
+      "kind": "example",
+      "sha256": "cb0bd085ea6dd0653e22f63b04694ab4e7ec90034b48962c1b710b7cb63388b9"
+    },
+    {
+      "id": "resource-0c54ae286e1ad4d5a010f10d",
+      "title": "pick-result.h — Describe decisions made when someone opens a numbered search result.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/pick-result.h",
+      "kind": "example",
+      "sha256": "220cebf8d0415c588a2a7f44c09ac83b2080796750b1ff45b60445bc32dde750"
+    },
+    {
+      "id": "resource-048d0019bd5304540a742f30",
+      "title": "pick-result.c — Find the displayed name again before opening its photograph in the current guide.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/pick-result.c",
+      "kind": "example",
+      "sha256": "0fb56b04d34fc8bcab6cdb3f94a97102ce309054204f6065740d4090eaf7da29"
+    },
+    {
+      "id": "resource-9e751f43e248f8390aae18b7",
+      "title": "result-order.h — Rearrange or reduce a menu of partial-name results while leaving saved bookmarks alone.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/result-order.h",
+      "kind": "example",
+      "sha256": "7af6f4016b899f6eed1e3ea26d386ba9bfb1fc4e39cb76c65995ecbaf8ccff9a"
+    },
+    {
+      "id": "resource-2adbdea0244048bc5222c55c",
+      "title": "result-order.c — Keep each name, photo number and highlight together while changing the menu.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/result-order.c",
+      "kind": "example",
+      "sha256": "1f89254d2e28dc2db8455e9e1d8c3f0e7cf211f0829da84f08c8b5f78e4355b2"
+    },
+    {
+      "id": "resource-d0020bf9b500637c64afb26e",
+      "title": "finder-session.h — Keep the last search and the pages visited by one reader together.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/finder-session.h",
+      "kind": "example",
+      "sha256": "8c2897a32dd783db00507946fc1a468eb8a4ba5754c3f20b31c027c9685a4995"
+    },
+    {
+      "id": "resource-3f54c00b10cd0a1660fd3e0a",
+      "title": "finder-session.c — Separate photo numbers from numbered choices while preserving the earlier desk commands.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/finder-session.c",
+      "kind": "example",
+      "sha256": "5389548b1b786d9f90ccb1e72ce2035fca0ae8c4534aa6e74edc551102cd79ba"
+    },
+    {
+      "id": "resource-24c8812a43fcbb3a757b7c7a",
+      "title": "visit-names.txt — Find two labels starting with east on opposite sides of a lift bookmark.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/visit-names.txt",
+      "kind": "example",
+      "sha256": "68f4961572c1562689256d05ddec73803f4f6f1479bd919a10e0c5a81d2b6957"
+    },
+    {
+      "id": "resource-8fb20be3019950accee84818",
+      "title": "lift-names.txt — Tell the position of a word from the beginning of a name.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/lift-names.txt",
+      "kind": "example",
+      "sha256": "5402f77289fd56c0f91b830472c9df3d9c9e21ecb4df10c276e05d828b95fe49"
+    },
+    {
+      "id": "resource-21ae10883b53e7a29b441eb2",
+      "title": "lift-aliases.txt — Check two names for one picture and a separate photograph of a different lift.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/lift-aliases.txt",
+      "kind": "example",
+      "sha256": "78af5b20dc1a7e05b4a48f8289bb9f5d8e647026ce010c7d71e6c3ecd32efc4c"
+    },
+    {
+      "id": "resource-8c281202e61ba0f259d44ee6",
+      "title": "one-entrance.txt — Use a single matching card to inspect an out-of-date list of choices.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/one-entrance.txt",
+      "kind": "example",
+      "sha256": "5633285e78ad99d0e9ceb133be45aaf71c2b0dae4950c88923195a370cf4cd2b"
+    },
+    {
+      "id": "resource-2e17072b948f8bd7d3a85584",
+      "title": "remember-east.c — Compare a full name with the part someone remembers.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/remember-east.c",
+      "kind": "example",
+      "sha256": "3d1148378da69b55583b8784ec4eeea66aa4f161bb7067c5374dd0830b0a5d4b"
+    },
+    {
+      "id": "resource-0e3f3ed36424f7525595b9ba",
+      "title": "use-typed-length.c — Use strlen to choose the limit for strncmp.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/use-typed-length.c",
+      "kind": "example",
+      "sha256": "d3757fef8088c51bc1f4a9a335911565f20edf7e7df08c24859f70caa341a87e"
+    },
+    {
+      "id": "resource-7852f21cedfcd96a2cf56bec",
+      "title": "shorter-label.c — Check the direction of a prefix comparison.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/shorter-label.c",
+      "kind": "example",
+      "sha256": "35f9c2002b406091ac51d0d870d15819b17baaee7da977768d5d3acf4aa2bc82"
+    },
+    {
+      "id": "resource-211f4cdc15012ebeffbf2308",
+      "title": "nothing-typed.c — Explain what comparing zero characters means before choosing the behaviour of a search box.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/nothing-typed.c",
+      "kind": "example",
+      "sha256": "fef42983c234d439be507e4ee51c277cf255a46084a5c44aa14150ecc899e85e"
+    },
+    {
+      "id": "resource-3877090bfe63db9420d64d91",
+      "title": "keep-looking.c — Scan each occupied card and count every name with the requested prefix.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/keep-looking.c",
+      "kind": "example",
+      "sha256": "01dc29546ef55f577dd35926d23dd78244c023bd449f82a7476497a1b18cf1c6"
+    },
+    {
+      "id": "resource-9dee055a0f7792ed404496c0",
+      "title": "which-card.c — Remember the position of each match before showing a numbered choice.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/which-card.c",
+      "kind": "example",
+      "sha256": "7f918a6ed4e89285a7bdbcc6ecb7c6ef6b64b3473337cf83466fe3066a913bea"
+    },
+    {
+      "id": "resource-33614b369943d73d0c2d9956",
+      "title": "lift-anywhere.c — Use strstr to find a sequence of letters away from the start of a name.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/lift-anywhere.c",
+      "kind": "example",
+      "sha256": "e7e74f04dfc66dac1c00097855bec56cc5fde8a8b085dc8f8008ba1291763075"
+    },
+    {
+      "id": "resource-92a25d087d615ec713da5904",
+      "title": "where-it-starts.c — Subtract pointers into the same string to find the distance to the match.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/where-it-starts.c",
+      "kind": "example",
+      "sha256": "9b6aeb531ca2270b61523b22037f2ccf0aa768771ac388eee4d0755a3ae2da27"
+    },
+    {
+      "id": "resource-58d8acf6aadd042f7d9e9888",
+      "title": "print-the-hit.c — Use the precision in a string conversion to stop printing at the end of a match.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/print-the-hit.c",
+      "kind": "example",
+      "sha256": "87c23936fe9011b7eca118c2d914d68b96ef994e1b4b089e3e9d5a0c94b0dc29"
+    },
+    {
+      "id": "resource-037d0bda8796d86d97cca05f",
+      "title": "frame-the-match.c — Print the text before, inside and after a match in three parts.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/frame-the-match.c",
+      "kind": "example",
+      "sha256": "b5c746684b7ee2738cf1781b195dba50ec0b9af2139faed8995413908470f516"
+    },
+    {
+      "id": "resource-adb4f6619cd11f1ec69e320b",
+      "title": "little-word.c — Check the characters on either side of a match and continue after a false start.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/little-word.c",
+      "kind": "example",
+      "sha256": "ee8273fd1e3d2fc958e749b4027acdc882895cccbbbc209099db86d4306b5e6d"
+    },
+    {
+      "id": "resource-1f31753452196604107b0c79",
+      "title": "one-row-per-name.c — Distinguish the number of matching labels from the number of times text occurs.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/one-row-per-name.c",
+      "kind": "example",
+      "sha256": "fbb460470230f2efc67598ee2182d6395ab4cfb7b734d951b16fbd4084b73dfd"
+    },
+    {
+      "id": "resource-08de2322a937ea182a270fce",
+      "title": "cases-on-paper.c — Change English capitals in a copy and keep the original request visible.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/cases-on-paper.c",
+      "kind": "example",
+      "sha256": "970d93dedfdc9c7101d2226a7395e5da61aa0b7f33bf61c3df99d694d14e6b9e"
+    },
+    {
+      "id": "resource-01310c42563f59db045b3581",
+      "title": "space-pending.c — Delay copying a space until another word begins.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/space-pending.c",
+      "kind": "example",
+      "sha256": "a121e68a17e6a8009d4fa07a2f326259e36582286ad644c99499452bc34e9021"
+    },
+    {
+      "id": "resource-e2522a32be7f77197f0dae06",
+      "title": "search-spelling.c — Use one function to prepare a short English search request.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/search-spelling.c",
+      "kind": "example",
+      "sha256": "1b73cfd6547cb9786b441230e058e7be25153cd0111976a9cce35d781dcfac2d"
+    },
+    {
+      "id": "resource-cb9d1cf7a6b98312e89d05d0",
+      "title": "saved-starts.c — Read saved bookmarks and look up a prepared prefix.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/saved-starts.c",
+      "kind": "example",
+      "sha256": "8af71b615f5506a980e6eb481ebbaaec27c0fb9ba37bfb50409f868b19d905a4"
+    },
+    {
+      "id": "resource-ec797f37ecdd9f3542c5c493",
+      "title": "three-modes.c — Compare three search rules on the same saved labels.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/three-modes.c",
+      "kind": "example",
+      "sha256": "eaaca9ebfd0219e52fe8a96ca691dc716ae06b233c57b323b3348b067680c824"
+    },
+    {
+      "id": "resource-257b61bac142ff1518873626",
+      "title": "two-labels-one-photo.c — Count different photo numbers without discarding useful names.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/two-labels-one-photo.c",
+      "kind": "example",
+      "sha256": "ae9b65f417a74deacb2c1b1ad2c06809f3aff3b6440b6ede56be15a919c1d13f"
+    },
+    {
+      "id": "resource-011c508ef5ac81c30c0b6685",
+      "title": "ask-the-list.c — Read complete lines and keep an invalid request separate from a search with no results.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/ask-the-list.c",
+      "kind": "example",
+      "sha256": "a106e99851ef172d0bb582eddcfeaa8b4448a60968d39e4f69c201f6c301fd29"
+    },
+    {
+      "id": "resource-376a1c49dfb87e359e310ae4",
+      "title": "choose-a-line.c — Check the spelling of a choice and then its position on the menu.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/choose-a-line.c",
+      "kind": "example",
+      "sha256": "44239e902486195b1b3ab4b1653ec65954bd3afe9d364bc57151fd4c4f486ad2"
+    },
+    {
+      "id": "resource-72eb7131cb811256d68d8f0f",
+      "title": "read-my-choice.c — Recover the exact bookmark from a menu without opening the picture.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/read-my-choice.c",
+      "kind": "example",
+      "sha256": "68d9dc722b7cbaf0b0060d96439d8de91a6eab3601d5e2ea48227c799479ba0b"
+    },
+    {
+      "id": "resource-9cb47cf35853e7267d310bc4",
+      "title": "card-moved.c — Choose the correct result after removing an earlier card.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/card-moved.c",
+      "kind": "example",
+      "sha256": "08703acf50b2cef789665acb1c80e1282ab575318f1aa1f02694b56b72c6fc19"
+    },
+    {
+      "id": "resource-b3a441e205e0a53a95628d8c",
+      "title": "different-pair.c — Refuse an old choice when its name or number no longer agrees with the current card.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/different-pair.c",
+      "kind": "example",
+      "sha256": "6b0b3d92fc40e539fd90b4d340c0a7cdfa12c38ca7af17613ab77e62bfcdca33"
+    },
+    {
+      "id": "resource-fe027ac43b69073c7e48e132",
+      "title": "open-the-answer.c — Follow a choice through its bookmark to the current page.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/open-the-answer.c",
+      "kind": "example",
+      "sha256": "ca3ec7a1b01c2b80dd1541736142e16b7e52d9d42e1b8e7b63fd91c93a4baa98"
+    },
+    {
+      "id": "resource-3f0d61846bf1432f1d6d88e9",
+      "title": "missing-from-pocket.c — Distinguish a missing photograph from a missing search result.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/missing-from-pocket.c",
+      "kind": "example",
+      "sha256": "e2a802896406d0aa1b032c163f52ca05f067a3ad6c4674008e75a015726eac5c"
+    },
+    {
+      "id": "resource-d0afd3db931021670f58ded4",
+      "title": "search-and-back.c — Show why viewing suggestions and visiting a photograph are separate actions.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/search-and-back.c",
+      "kind": "example",
+      "sha256": "1d9b844e42efeba56b024cf9847b0473713fdb202bd53a67fab400502a8af4ac"
+    },
+    {
+      "id": "resource-0d5c168b42f32fa31851f9fb",
+      "title": "clear-old-answers.c — Check that a previous result cannot be selected after an empty, invalid or unsuccessful request.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/clear-old-answers.c",
+      "kind": "example",
+      "sha256": "fb3e618d82ce0710d97b9f014ae077d1dff02ca3d06f11e4118d356daaf96230"
+    },
+    {
+      "id": "resource-bd4e6a40aed6be8cfada17f9",
+      "title": "one-more-letter.c — Repeat a search against the original list when letters are added or taken away.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/one-more-letter.c",
+      "kind": "example",
+      "sha256": "bfabd635818296bff0a82a6019aae24b276b6ad159e00b83bd7fa503a7bb1d3e"
+    },
+    {
+      "id": "resource-372a34cddd4dcac26204b9a9",
+      "title": "finish-the-start.c — Offer only the letters common to all matching names.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/finish-the-start.c",
+      "kind": "example",
+      "sha256": "3a7a981ae913752045c32c1caa4cd457102b75365cf4b2e7622b066a33e2472e"
+    },
+    {
+      "id": "resource-127fcd0e8ac968f01dd5e546",
+      "title": "sort-the-menu.c — Move a complete result row so its highlight stays beside the correct photo.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/sort-the-menu.c",
+      "kind": "example",
+      "sha256": "296a01c115983cab826efa700ffb6afd07b0662b2f8e35427f7c884832b7f987"
+    },
+    {
+      "id": "resource-70c351aec9a82c5504c01235",
+      "title": "exact-on-top.c — Promote an exact label without hiding other possible matches.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/exact-on-top.c",
+      "kind": "example",
+      "sha256": "29f27ded3b4e021cdfbfc246f3f1867b9bc21cd5eca641578bff7b97ac4c7f82"
+    },
+    {
+      "id": "resource-3e41a97274204803ba68820f",
+      "title": "only-this-guide.c — Filter the menu in place while keeping the original list intact.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/only-this-guide.c",
+      "kind": "example",
+      "sha256": "3ddd0a942ed9c9dd1beda486502e1e2b9b1ac51bc30d2a3b3aaaee066b19cef0"
+    },
+    {
+      "id": "resource-07ce31ab4571f1e98c3a4598",
+      "title": "one-candidate.c — Decide when a result may change the current photograph.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/one-candidate.c",
+      "kind": "example",
+      "sha256": "eeb6d7a8e081a8da6b88b6809861bbcec6506fe73ba2d833e0c2f29e59605805"
+    },
+    {
+      "id": "resource-81ccdc089730b2c9ac40c5d6",
+      "title": "request-mark.c — Turn a typed symbol into a choice of search method.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/request-mark.c",
+      "kind": "example",
+      "sha256": "3bc9320f252b51fe76eebc1365ee147f60ae77d8465c508c6afe2325c1415646"
+    },
+    {
+      "id": "resource-7ebf0be14ef7b67aa07f3d09",
+      "title": "number-or-row.c — Use a leading hash to distinguish two kinds of number.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/number-or-row.c",
+      "kind": "example",
+      "sha256": "750b98894c183908b807aca35a620058aeffcdb1583507033941a7652689bef5"
+    },
+    {
+      "id": "resource-47d441bd8f8ccc7101e0c824",
+      "title": "unfinished-line.c — Retire the last menu if the reader rejects a new line.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/unfinished-line.c",
+      "kind": "example",
+      "sha256": "c611a4803cf8dff0b9a6c58b7b34b2c212177db42c97712ca69ded3626fea396"
+    },
+    {
+      "id": "resource-8d42b39efbe2b008036564bf",
+      "title": "count-the-replies.c — Check the reply and the number of matches together.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/count-the-replies.c",
+      "kind": "example",
+      "sha256": "fde80cfb72774993516beeca76a846dd626dce1c1cf6eaff6608e5ef57e4f799"
+    },
+    {
+      "id": "resource-db089ecf9cd4cf8b4316d587",
+      "title": "verify-highlights.c — Compare each ordered answer with a photo number and a character position.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/verify-highlights.c",
+      "kind": "example",
+      "sha256": "aa8247e272af3ad7d3617998c2e44cc742d114cce1c655f8c1d032235c49c633"
+    },
+    {
+      "id": "resource-186559ca6a94d24eb658c958",
+      "title": "two-readers.c — Give each reader a separate menu and history while sharing one photograph guide.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/two-readers.c",
+      "kind": "example",
+      "sha256": "cc72ea08fdba04cf4f3e832eb735f412cb1d4e2e5bd72509d400f78e360e2626"
+    },
+    {
+      "id": "resource-4a1f9afcf13641e2f29b5d99",
+      "title": "search-the-guide.c — Search, choose, follow a second bookmark and go back to the original photograph.",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/search-the-guide.c",
+      "kind": "example",
+      "sha256": "fdc5325ef76ebc17a1cf1e334c39975b679381706a67bf2e1c4faa5d722b922f"
+    },
+    {
+      "id": "resource-da50e153aac459d411d84628",
+      "title": "record.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/record.h",
+      "kind": "example",
+      "sha256": "58ae72c8847130d38b59ef21a677dd69131884c46243fdf32cd6b1df3f96a8fb"
+    },
+    {
+      "id": "resource-7212ac9e589f1829ef4b3785",
+      "title": "record.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/record.c",
+      "kind": "example",
+      "sha256": "4cad8baeba3618c24614b2ca466939333f7afdf7d0a3c867941e4a098b4daa4f"
+    },
+    {
+      "id": "resource-6eb73527e5b4df9cf49da6da",
+      "title": "csv-picture.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/csv-picture.h",
+      "kind": "example",
+      "sha256": "18ab0fa0fd7bcc5db19d05d2c8eef5ed8eba3c8577afdeabb901e82638446d4e"
+    },
+    {
+      "id": "resource-495cc51087c8af0e25877243",
+      "title": "csv-picture.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/csv-picture.c",
+      "kind": "example",
+      "sha256": "a53f1989c57b69f1d60f1d38fbfaa80b0edc450e809952f04e7f8ac4518e16a4"
+    },
+    {
+      "id": "resource-65fddf3613a8450dc52e00b7",
+      "title": "album.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/album.h",
+      "kind": "example",
+      "sha256": "57ea8f163756e5939413173720fa0a1037d9bb7e68ce268de7c8fcd7367a9709"
+    },
+    {
+      "id": "resource-6a55b6a7b16aa23f79962880",
+      "title": "album.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/album.c",
+      "kind": "example",
+      "sha256": "19331554d8e514d61b1eeb0d84d4b9b81b714378f7a0f68f0bffc0caeb6c334c"
+    },
+    {
+      "id": "resource-5ea785f97bf844b8a6750ec2",
+      "title": "album-file.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/album-file.h",
+      "kind": "example",
+      "sha256": "bcf01c48b0cd572d96167ee7b0a42461f968047d1a4c290fd6508738a1668aab"
+    },
+    {
+      "id": "resource-48798e4cd44988f1a61ebb57",
+      "title": "album-file.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/album-file.c",
+      "kind": "example",
+      "sha256": "bcf7980c9664c4a39dc3daec95e913e6e638dbd8b3d10f0aa8e4c08e2b17fd44"
+    },
+    {
+      "id": "resource-9735461105580c9e7c1b53ad",
+      "title": "row.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/row.h",
+      "kind": "example",
+      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+    },
+    {
+      "id": "resource-36235d0a672f6d9d019d0f7a",
+      "title": "row.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/row.c",
+      "kind": "example",
+      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+    },
+    {
+      "id": "resource-b1c63cf69276be7d0a81b8f3",
+      "title": "revised.csv — Original photograph list",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/revised.csv",
+      "kind": "example",
+      "sha256": "6aa34d02566ad672586272003bbf0ca01334cd3c12d4c68557754ba89f668a7a"
+    },
+    {
+      "id": "resource-52449ec72408d038c5e02385",
+      "title": "pocket-guide.csv — Original photograph list",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/pocket-guide.csv",
+      "kind": "example",
+      "sha256": "fcb92a8d7da72789fc954a5e61dc756dce8a4f1783c0579ae6727c38f26937fd"
+    },
+    {
+      "id": "resource-ec830f151551471431169dc9",
+      "title": "photo-mark.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/photo-mark.c",
+      "kind": "example",
+      "sha256": "28f1dd78052b2231706cec9b024fbfd4203c7e140a30ee0dc343926eed8d9bf4"
+    },
+    {
+      "id": "resource-eb4df3a42b9b3bcd47c570a1",
+      "title": "photo-mark.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/photo-mark.h",
+      "kind": "example",
+      "sha256": "07abe0d92127c7b373832c15f6b649cd033153d8d0c5439cb8008838217da086"
+    },
+    {
+      "id": "resource-f6f309a60fee55b3f8622a44",
+      "title": "mark-number.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/mark-number.c",
+      "kind": "example",
+      "sha256": "0266d80ba8a4b2ca81f76d5673c7c06e02ef5f07f41f6055c41fea056fe867ec"
+    },
+    {
+      "id": "resource-dd810d8527b1c1edfa51bc0c",
+      "title": "mark-number.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/mark-number.h",
+      "kind": "example",
+      "sha256": "4e7b2c602b2dedbb9d5ec47640270887b1f8fb863b1af9d1a1e1f34154a88429"
+    },
+    {
+      "id": "resource-63871b5bc0f8027dc985d0aa",
+      "title": "photo-trail.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/photo-trail.c",
+      "kind": "example",
+      "sha256": "e80a83cd21b1453ed6e4d3b8558312a13e733615595aee4e8e49d52fc0af851f"
+    },
+    {
+      "id": "resource-7f7396a40da5ce65ceb1ce4a",
+      "title": "photo-trail.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/photo-trail.h",
+      "kind": "example",
+      "sha256": "2b356bc1f2bebaf129fe6a6255da49525b4b610a845a82178010fac3442f1f14"
+    },
+    {
+      "id": "resource-1420a7d79295ea985ac6c62c",
+      "title": "browse-photo.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/browse-photo.h",
+      "kind": "example",
+      "sha256": "f29406f60395ca0e389822122ac94c56f910eeaea7174bd5b07a7d9c309e790e"
+    },
+    {
+      "id": "resource-264a69d51f8a5f228e6cb580",
+      "title": "browse-photo.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/browse-photo.c",
+      "kind": "example",
+      "sha256": "57fd05228c9e872ba24ea75cabc589f2c579130de3ce3d26684c1e6913b15c83"
+    },
+    {
+      "id": "resource-ef458e86a58e624daf0f6378",
+      "title": "named-marks.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/named-marks.h",
+      "kind": "example",
+      "sha256": "00c9c381e376dd91af4bbaaf64a8d05aabe1f59251fae9a3c77496a70b80944e"
+    },
+    {
+      "id": "resource-2d228b68bed8548d228b7dc8",
+      "title": "named-marks.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/named-marks.c",
+      "kind": "example",
+      "sha256": "526461e199cb9e96d67f0dd1ab04b5369e7702213fe2ada0b37f779a39d17f11"
+    },
+    {
+      "id": "resource-eba2832f3bc53217d1ba98cb",
+      "title": "edit-marks.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/edit-marks.h",
+      "kind": "example",
+      "sha256": "0d8fcddfd04291c52f50a8eaac7dc0e238124ee9c78557250a003b6071d0e689"
+    },
+    {
+      "id": "resource-ebb0269ee453fd27894f3bfc",
+      "title": "edit-marks.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/edit-marks.c",
+      "kind": "example",
+      "sha256": "ebdfb7064c7a96960a7013464a647e0cc4a27e8e54b9cd2a1bd54c8dd9bf3586"
+    },
+    {
+      "id": "resource-d7a0a623d57c991d87474979",
+      "title": "shelf-file.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/shelf-file.h",
+      "kind": "example",
+      "sha256": "1e3459f309373a5d8552653d060dcd83e67c9a8069275d716584da29c3cd1966"
+    },
+    {
+      "id": "resource-71b8cde2f3185c23cf1dbf5d",
+      "title": "shelf-file.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/shelf-file.c",
+      "kind": "example",
+      "sha256": "9783d550e7c3bfe2e1875f234889852862381ab2f452b759dee9ff5d30e1a35b"
+    },
+    {
+      "id": "resource-6eeee6c491c79558ef7c1878",
+      "title": "card-text.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/card-text.h",
+      "kind": "example",
+      "sha256": "18e06ef64ba846b50fe802fa3a6133434b5d094728550dc921fc29a52d97c579"
+    },
+    {
+      "id": "resource-d9cab3bd1c143e6bf6758f92",
+      "title": "card-text.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/card-text.c",
+      "kind": "example",
+      "sha256": "e95286c51bbfc5d748e45b46f66668bc0a0aba48710410847cf4bc7fafdac818"
+    },
+    {
+      "id": "resource-e132a1b4fcad9443a40004bf",
+      "title": "shelf-view.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/shelf-view.h",
+      "kind": "example",
+      "sha256": "5fd1206860dcaa4f0015040c655acce0531df37c56b55b72e2086b59b4408855"
+    },
+    {
+      "id": "resource-6edc138a3dd467aa2ebdef37",
+      "title": "shelf-view.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/shelf-view.c",
+      "kind": "example",
+      "sha256": "95ca6af0932137e0daea8caa3322d2987374092f92c815a052eddb652fbc565b"
+    },
+    {
+      "id": "resource-3122cc15ca950ffa7ce64323",
+      "title": "desk-command.h — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/desk-command.h",
+      "kind": "example",
+      "sha256": "abd9150f5ca6de3790c8c81c737535f23a7b76e5e858cb96e1119c8b8bfa5810"
+    },
+    {
+      "id": "resource-d263fe2dd6d339a0acfa664d",
+      "title": "desk-command.c — Picture record reader",
+      "topic": "computer-to-c-partial-names",
+      "path": "labs/native/picture-records/desk-command.c",
+      "kind": "example",
+      "sha256": "c8e3864856cf60127bee0bc99d2de73b25656b4c9fdc7698de4804a159cd2567"
+    }
+  ]
+}

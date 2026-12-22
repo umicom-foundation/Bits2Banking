@@ -20,7 +20,7 @@ Start the lab on loopback with the public-assets command. Open the source and id
 
 ## Write the expected state before acting
 
-Context A starts with an empty input. Context B should also start empty. Enter Alice_7 in A and Bob in B. The expected results are alice_7 and bob respectively. Change A to invalid input and expect only A to show refusal. Keep the two pages visible while you perform each action.
+Context A starts with an empty input. Context B should also start empty. Enter Field_7 in A and Key in B. The expected results are field_7 and key respectively. Change A to invalid input and expect only A to show refusal. Keep the two pages visible while you perform each action.
 
 ## Record the sequence
 
@@ -30,8 +30,8 @@ Use a small observation table rather than a single final screenshot. The order m
 Step | Context A action/result | Context B action/result
 1    | open / initial          | not opened
 2    | unchanged               | open / initial
-3    | submit Alice_7          | unchanged
-4    | unchanged               | submit Bob
+3    | submit Field_7          | unchanged
+4    | unchanged               | submit Key
 5    | submit ../../other      | unchanged
 ~~~
 
@@ -54,3 +54,9 @@ Two ordinary tabs show related state. Can you immediately conclude that Framewor
 ## Continue learning
 
 [Course contents](../../../courses/learning-wt/index.html) · [Previous: Separate public assets from application source](11-separate-public-assets-from-source.md) · [Next: Diagnose transport, resource and event failures](13-diagnose-http-and-event-failures.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+Context A starts with an empty input. Context B should also start empty. Enter Alice_7 in A and Bob in B. The expected results are alice_7 and bob respectively. Change A to invalid input and expect only A to show refusal. Keep the two pages visible while you perform each action.
+3    | submit Alice_7          | unchanged
+4    | unchanged               | submit Bob
+-->

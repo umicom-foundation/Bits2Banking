@@ -59,7 +59,7 @@ The CMake lab uses qt6_add_executable for target-specific application finalizati
 
 ## Observe the same contract
 
-1. Enter Alice_7 and choose Check name. Expect Accepted name: alice_7.
+1. Enter Field_7 and choose Check name. Expect Accepted name: field_7.
 2. Enter ../../other and activate the control again. Expect refusal to replace the previous success.
 3. Try 48 letters, then 49. Expect acceptance followed by refusal.
 4. Try a non-ASCII name. The naming contract rejects it even though the UI can display Unicode.
@@ -116,4 +116,8 @@ If a package is missing, locate its Config.cmake and correct the prefix rather t
 
 [Learning Qt](../../../content/courses/learning-qt/index.html)
 
+-->
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+1. Enter Alice_7 and choose Check name. Expect Accepted name: alice_7.
 -->

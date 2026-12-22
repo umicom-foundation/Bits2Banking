@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/66-where-width-goes.md
 
 PURPOSE:
-Stage the office demonstration for “Where does the processor put the width?”
+Demonstrate the worked example in 14j-follow-an-argument.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where does a function receive its argument?
+
+**Episode 66** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Follow an integer through a function call
+
+*Adam and Sammy face the office display. Keep the text large enough to read.*
+
+**Adam** “Sammy, I understand where the hundred is in my C program. Where is it when the processor actually calls the function?”
+
+**Sammy** “Let’s slow that call down. I’ll show you what to look for on this particular computer. It’s running Linux on a sixty-four-bit x86 processor. Have a look just above the call.”
+
+## 0:25–1:15 · Before the call
+
+*Show [Before the call](../../../assets/illustrations/c-workshop/score-series/14j-trace.svg) on @image1. Pause before the call and identify the first argument.*
+
+**Adam** “I can see the hundred. What’s E D I?”
+
+**Sammy** “It’s the name we use for the lower thirty-two bits of a register. A register is a small place inside the processor where it can work with a value. On this system the caller puts our first integer argument there.”
+
+**Adam** “How does the other function know which register to look in? We didn’t say anything about registers in C.”
+
+## 1:15–2:20 · After the call
+
+*Show [After the call](../../../assets/illustrations/c-workshop/score-series/14j-result.svg) on @image1. Compare the register contents immediately after each return.*
+
+**Sammy** “The two sides follow an agreement called a calling convention. It also tells the caller where to look for the answer. Here, when this function returns, we read the integer result in E A X.”
+
+**Adam** “So if we pass in a hundred I should find a one there. If I pass in a hundred and one I should find zero.”
+
+**Sammy** “Exactly. Check immediately after the call. A later call can use the same register. If you’re following along on Windows, keep the idea but check the convention for your own system. The first argument can go somewhere else.”
+
+[Follow the written steps](../../../start/computer-to-c/14j-follow-an-argument.md) · [Previous episode](65-one-pixel-out.md) · [Next episode](67-new-body.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Where does the processor put the width?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where does the processor put the width?
 
 **Episode 66** · Target 2:40 · Umicom office
@@ -94,3 +137,5 @@ Load [frame-jump.png](../../../assets/illustrations/office-video/frame-jump.png)
 **Sammy.** Yes. Keep that page. We'll use it beside the keyboard.
 
 [Work through the example](../../../start/computer-to-c/14j-follow-an-argument.md) · [Previous episode](65-one-pixel-out.md) · [Next episode](67-new-body.md) · [Opening series](index.md)
+
+-->

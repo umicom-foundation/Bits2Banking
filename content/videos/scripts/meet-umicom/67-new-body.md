@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/67-new-body.md
 
 PURPOSE:
-Stage the office demonstration for “Can the same C program call an Assembly function?”
+Demonstrate the worked example in 14k-link-an-assembly-function.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we change the implementation without editing the caller?
+
+**Episode 67** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Call an Assembly function from C
+
+*Islam and Sammy face the office display. Keep the text large enough to read.*
+
+**Islam** “Sammy, yesterday you showed us where a C function expects its first number. What happens if I write that function myself in Assembly?”
+
+**Sammy** “Let’s do it. We’ll keep the same name and the same agreement about the registers. And I’m going to leave every line of our test program alone.”
+
+## 0:25–1:15 · Trace a signed comparison
+
+*Show [Trace a signed comparison](../../../assets/illustrations/c-workshop/score-series/14k-trace.svg) on @image1. Follow the two early exits with minus one and 101. Then trace 100.*
+
+**Islam** “You’ve put zero in the answer straight away. We haven’t checked anything yet.”
+
+**Sammy** “Watch what happens when we try minus one. The first comparison checks the lower limit. Minus one is less than zero, so we jump straight down to the return. What’s still in the answer?”
+
+**Islam** “Zero. And if the score is a hundred and one, it’s the second jump that takes us there.”
+
+## 1:15–2:20 · Keep the same five checks
+
+*Show [Keep the same five checks](../../../assets/illustrations/c-workshop/score-series/14k-result.svg) on @image1. Hold on the repeated caller name before showing both failure counts.*
+
+**Sammy** “That’s right. Now go through it with a hundred. It isn’t less than zero. It isn’t greater than a hundred. We reach the line that changes the answer to one. Let’s see whether the five checks agree with us.”
+
+**Islam** “You’ve built one program with the C file and the other with the Assembly file. Both say zero failures. Why didn’t you give GCC both files together?”
+
+**Sammy** “They both provide the very same function. We want one definition in each program. The caller only needs to know how to ask the question and where to expect the answer. That’s what allows us to change the implementation.”
+
+[Follow the written steps](../../../start/computer-to-c/14k-link-an-assembly-function.md) · [Previous episode](66-where-width-goes.md) · [Next episode](68-shorter-listing.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Can the same C program call an Assembly function?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can the same C program call an Assembly function?
 
 **Episode 67** · Target 2:37 · Umicom office
@@ -96,3 +139,5 @@ Load [frame-swap.png](../../../assets/illustrations/office-video/frame-swap.png)
 **Islam.** Let's have a look at that. I want to see how it wrote the comparisons.
 
 [Work through the example](../../../start/computer-to-c/14k-link-an-assembly-function.md) · [Previous episode](66-where-width-goes.md) · [Next episode](68-shorter-listing.md) · [Opening series](index.md)
+
+-->

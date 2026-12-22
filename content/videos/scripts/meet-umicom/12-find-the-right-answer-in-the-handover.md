@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/12-find-the-right-answer-in-the-handover.md
 
 PURPOSE:
-Stage a short beginner lesson in the Umicom office.
+Use a character table to relate a typed letter to its numeric representation.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,75 @@ LICENCE:
 MIT
 -->
 
+# What number represents the letter A?
+
+**Episode 12** · Target 2:13 · Umicom office
+
+**Cast** Sammy (@image2) · Adam (@image4) · Sara (@image5)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Use a character table to relate a typed letter to its numeric representation.
+
+## 0:00–0:34 · Read the displayed text
+
+*Sammy (@image2) opens the saved document. Adam (@image4) reads it while Sara (@image5) prepares a table.*
+
+**Sammy.** Adam, when we opened this file, what did you see?
+
+**Adam.** A, B and C.
+
+**Sammy.** And if another program showed you three numbers instead, would that mean the file had changed?
+
+**Adam.** I’d probably think I’d opened the wrong file.
+
+**Sara.** Could the two programs be showing us the same thing in different ways?
+
+**Sammy.** Let’s check.
+
+## 0:34–1:15 · Look at the characters
+
+*Show @image1. Point to one character at a time.*
+
+![The saved text consists of A, B and C on one line.](../../../assets/illustrations/computer-basics/file-code-1.png)
+
+**Sammy.** We’ll look at just the three letters on this line. To store text, we need a way to represent each character. One of the tables we can use is called ASCII.
+
+**Adam.** So I can look up a letter and find its number?
+
+**Sammy.** Yes. You can also start with the number and look up the letter.
+
+## 1:15–1:50 · Read the codes
+
+*Switch @image1 to the code table. Cover the letter beside 66.*
+
+![A corresponds to 65, B to 66 and C to 67.](../../../assets/illustrations/computer-basics/file-code-2.png)
+
+**Sara.** Capital A is sixty-five. The next one is sixty-six.
+
+**Sammy.** Which character have I covered?
+
+**Adam.** B. And sixty-seven is C.
+
+**Sammy.** Good. Now imagine I type the digits six and five into the editor. Would I see a capital A?
+
+**Sara.** No. You’ve typed two separate characters.
+
+## 1:50–2:13 · Make the connection
+
+*Sammy leaves the number 65 on screen.*
+
+**Sammy.** Exactly. The program needs to know how to interpret the data. Keep that number sixty-five in mind. When we look at binary, we’ll work out how to write it using just zeroes and ones.
+
+[Work through the example](../../../lessons/00-getting-started/08-choose-your-next-project.md) · [Previous episode](11-why-the-terminal-shows-the-old-note.md) · [Next episode](13-usb-cables-that-look-the-same.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage a short beginner lesson in the Umicom office.
+
+
+-->
+<!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
 # Which note has the answer?
 
 **Episode 12** · Target 2:34 · Umicom office  
@@ -46,7 +115,7 @@ MIT
 
 ![Two file mock-ups showing where the charger, return status and front desk location are recorded](../../../assets/illustrations/office-video/handover-pickup.png)
 
-**Screen shot · Monitor:**
+**Screen shot · Monitor**
 
 Load [handover-pickup.png](../../../assets/illustrations/office-video/handover-pickup.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -71,3 +140,5 @@ Load [handover-pickup.png](../../../assets/illustrations/office-video/handover-p
 **Continue reading** [Retrieve the finished handover and carry it forward](../../../lessons/00-getting-started/08-choose-your-next-project.md)
 
 [Previous episode](11-why-the-terminal-shows-the-old-note.md) · [Opening series](index.md) · [Next episode](13-usb-cables-that-look-the-same.md)
+
+-->

@@ -49,11 +49,27 @@ static int Exercise(const char *mode)
     };
     if (!std::strcmp(mode, "initial")) return 0;
     if (!std::strcmp(mode, "click") || !std::strcmp(mode, "fresh-session")) {
+    /* Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The former fixture remains for review. */
+#if 0
         submit("Alice_7");
+#endif
+        submit("Field_7");
+    /* Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The former fixture remains for review. */
+#if 0
         CHECK(result->text().toUTF8() == "Accepted name: alice_7");
+#endif
+        CHECK(result->text().toUTF8() == "Accepted name: field_7");
     } else if (!std::strcmp(mode, "enter")) {
+    /* Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The former fixture remains for review. */
+#if 0
         input->setText("Bob-8"); input->enterPressed().emit();
+#endif
+        input->setText("Key-8"); input->enterPressed().emit();
+    /* Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The former fixture remains for review. */
+#if 0
         CHECK(result->text().toUTF8() == "Accepted name: bob-8");
+#endif
+        CHECK(result->text().toUTF8() == "Accepted name: key-8");
         input->setText("../../other"); input->enterPressed().emit();
         CHECK(rejected());
     } else if (!std::strcmp(mode, "boundaries")) {
@@ -64,7 +80,11 @@ static int Exercise(const char *mode)
         submit(std::string(49U, 'A')); CHECK(rejected());
         submit(""); CHECK(rejected());
     } else if (!std::strcmp(mode, "embedded-nul")) {
+    /* Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The former fixture remains for review. */
+#if 0
         submit(std::string("Alice\0Bob", 9U)); CHECK(rejected());
+#endif
+        submit(std::string("Field\0Key", 9U)); CHECK(rejected());
     } else if (!std::strcmp(mode, "unicode")) {
         submit(std::string("Al\xc3\xaf" "ce")); CHECK(rejected());
     } else if (!std::strcmp(mode, "plain-output")) {

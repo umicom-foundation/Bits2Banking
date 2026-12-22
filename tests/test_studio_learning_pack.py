@@ -473,6 +473,132 @@ def _course_lesson_count(manifest_name):
     computer_collections = {
         "computer-to-c.json": "computer-to-c",
         "computer-to-c-riscv64.json": "computer-to-c/riscv64",
+        # This unit has its own pack and ordered lesson inventory.
+        "computer-to-c-pointers.json": "computer-to-c/pointers",
+        # The record exercises have a separate lesson order and opening guide.
+        "computer-to-c-records.json": "computer-to-c/records",
+        # Check the separate editing unit in its own reading order.
+        "computer-to-c-editing.json": "computer-to-c/editing",
+        # Check the growing album independently so its resources stay within the native limit.
+        "computer-to-c-growing.json": "computer-to-c/growing",
+        # Keep the reception exercises in their own ordered collection after the full album.
+        "computer-to-c-lookup.json": "computer-to-c/lookup",
+        # Check every bookmark lesson against its own offline collection.
+        "computer-to-c-bookmarks.json": "computer-to-c/bookmarks",
+        # Check every named bookmark lesson against its own offline collection.
+        "computer-to-c-named-marks.json": "computer-to-c/named-marks",
+        # Check each partial name search lesson against its own offline collection.
+        "computer-to-c-partial-names.json": "computer-to-c/partial-names",
+        # Check each two-word exercise against its own offline collection.
+        "computer-to-c-two-words.json": "computer-to-c/two-words",
+        # Check each photo date lesson against its own offline collection.
+        "computer-to-c-photo-dates.json": "computer-to-c/photo-dates",
+        # Check each camera clock lesson against its own offline collection.
+        "computer-to-c-camera-clock.json": "computer-to-c/camera-clock",
+        # Check each two-camera lesson against its own offline collection.
+        "computer-to-c-two-cameras.json": "computer-to-c/two-cameras",
+        # Check each file lesson against its own offline collection.
+        "computer-to-c-print-report.json": "computer-to-c/print-report",
+        # Check each caption lookup lesson against its own offline collection.
+        "computer-to-c-match-photos.json": "computer-to-c/match-photos",
+        # Keep printer verification lessons with their sample files.
+        "computer-to-c-photo-approvals.json": "computer-to-c/photo-approvals",
+        # Include the sample inputs for the caption tests.
+        "computer-to-c-caption-tests.json": "computer-to-c/caption-tests",
+        # Keep the compare-lines practice files available in the offline lesson set.
+        "computer-to-c-compare-lines.json": "computer-to-c/compare-lines",
+        # Keep the long-lines practice files available in the offline lesson set.
+        "computer-to-c-long-lines.json": "computer-to-c/long-lines",
+        # Keep the line-tests practice files available in the offline lesson set.
+        "computer-to-c-line-tests.json": "computer-to-c/line-tests",
+        # Keep the align-lines practice files available in the offline lesson set.
+        "computer-to-c-align-lines.json": "computer-to-c/align-lines",
+        # Check the setup, repair and GTK lessons in the same order as the course.
+        "first-workspace.json": "first-workspace",
+        # Include the callback and multi-file lessons in the ordered C inventory.
+        "visitor-desk-c.json": "visitor-desk-c",
+        # Check the setup and comparison pages alongside the input exercises.
+        "reading-input-c.json": "reading-input-c",
+        # Keep the desk exercises in step with their shared reader and recording guides.
+        "visitor-rows-c.json": "visitor-rows-c",
+        # Keep the visitor file setup and exercises in teaching order.
+        "visitor-files-c.json": "visitor-files-c",
+        # Include command input and the complete menu in the ordered catalogue.
+        "visitor-menu-c.json": "visitor-menu-c",
+        # Bind the ordered visitor-search exercises to their source inventory.
+        "visitor-search-c.json": "visitor-search-c",
+        # Bind the ordered visitor-words exercises to their source inventory.
+        "visitor-words-c.json": "visitor-words-c",
+        # Bind the ordered visitor-results exercises to their source inventory.
+        "visitor-results-c.json": "visitor-results-c",
+        # Bind the ordered visitor-window exercises to their source inventory.
+        "visitor-window-c.json": "visitor-window-c",
+        # Bind the ordered visitor-refresh exercises to their source inventory.
+        "visitor-refresh-c.json": "visitor-refresh-c",
+        # Bind the ordered visitor-index exercises to their source inventory.
+        "visitor-index-c.json": "visitor-index-c",
+        # Bind the ordered visitor-prefix exercises to their source inventory.
+        "visitor-prefix-c.json": "visitor-prefix-c",
+        # Bind the ordered visitor-pages exercises to their source inventory.
+        "visitor-pages-c.json": "visitor-pages-c",
+        # Bind the ordered visitor-controls exercises to their source inventory.
+        "visitor-controls-c.json": "visitor-controls-c",
+        # Bind the ordered visitor-counts exercises to their source inventory.
+        "visitor-counts-c.json": "visitor-counts-c",
+        # Bind the ordered visitor-save exercises to their source inventory.
+        "visitor-save-c.json": "visitor-save-c",
+        # Bind the ordered visitor-review exercises to their source inventory.
+        "visitor-review-c.json": "visitor-review-c",
+        # Bind the ordered visitor-choice exercises to their source inventory.
+        "visitor-choice-c.json": "visitor-choice-c",
+        # Bind the ordered visitor-amend exercises to their source inventory.
+        "visitor-amend-c.json": "visitor-amend-c",
+        # Bind the ordered visitor-pick exercises to their source inventory.
+        "visitor-pick-c.json": "visitor-pick-c",
+        # Bind the ordered visitor-reference exercises to their source inventory.
+        "visitor-reference-c.json": "visitor-reference-c",
+        # Bind the ordered visitor-register exercises to their source inventory.
+        "visitor-register-c.json": "visitor-register-c",
+        # Bind the ordered visitor-compare exercises to their source inventory.
+        "visitor-compare-c.json": "visitor-compare-c",
+        # Bind the ordered visitor-recheck exercises to their source inventory.
+        "visitor-recheck-c.json": "visitor-recheck-c",
+        # Bind the ordered visitor-confirm exercises to their source inventory.
+        "visitor-confirm-c.json": "visitor-confirm-c",
+        # Bind the ordered visitor-write exercises to their source inventory.
+        "visitor-write-c.json": "visitor-write-c",
+        # Bind the ordered visitor-approval exercises to their source inventory.
+        "visitor-approval-c.json": "visitor-approval-c",
+        # Bind the ordered visitor-tests exercises to their source inventory.
+        "visitor-tests-c.json": "visitor-tests-c",
+        # Bind the ordered visitor-command exercises to their source inventory.
+        "visitor-command-c.json": "visitor-command-c",
+        # Bind the ordered visitor-verify exercises to their source inventory.
+        "visitor-verify-c.json": "visitor-verify-c",
+        # Bind the ordered visitor-repair exercises to their source inventory.
+        "visitor-repair-c.json": "visitor-repair-c",
+        # Bind the ordered visitor-debug exercises to their source inventory.
+        "visitor-debug-c.json": "visitor-debug-c",
+        # Bind the ordered visitor-fields exercises to their source inventory.
+        "visitor-fields-c.json": "visitor-fields-c",
+        # Bind the ordered visitor-lines exercises to their source inventory.
+        "visitor-lines-c.json": "visitor-lines-c",
+        # Bind the ordered visitor-printer exercises to their source inventory.
+        "visitor-printer-c.json": "visitor-printer-c",
+        # Bind the ordered visitor-receipts exercises to their source inventory.
+        "visitor-receipts-c.json": "visitor-receipts-c",
+        # Bind the ordered visitor-slip exercises to their source inventory.
+        "visitor-slip-c.json": "visitor-slip-c",
+        # Bind the ordered visitor-book exercises to their source inventory.
+        "visitor-book-c.json": "visitor-book-c",
+        # Bind the ordered visitor-restore exercises to their source inventory.
+        "visitor-restore-c.json": "visitor-restore-c",
+        # Bind the ordered visitor-snapshot exercises to their source inventory.
+        "visitor-snapshot-c.json": "visitor-snapshot-c",
+        # Bind the ordered visitor-recovery exercises to their source inventory.
+        "visitor-recovery-c.json": "visitor-recovery-c",
+        # Bind the ordered visitor-revision exercises to their source inventory.
+        "visitor-revision-c.json": "visitor-revision-c",
         "classroom-stock.json": "computer-to-c/classroom-stock",
         "tms-cash-forecast-c.json": "computer-to-c/tms-cash-forecast",
         "assembly-foundations.json": "computer-to-c/assembly-foundations",

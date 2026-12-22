@@ -1,0 +1,92 @@
+<!--
+Umicom Bits2Banking
+File: content/videos/scripts/meet-umicom/487-check-the-words.md
+
+PURPOSE:
+Stage the office conversation “The entrance is there, so what’s missing?”
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+# The entrance is there, so what’s missing?
+
+**Episode 487** · Target 2:08 · Umicom office
+
+**Cast** Sammy (@image2) · Sara (@image5)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Detect both a missing number and a shortened caption, regardless of order.
+
+## 0:00–0:33 · Two entrance pictures
+
+*Sara (@image5) walks over with a print. Sammy (@image2) opens the first page of the approval sheet.*
+
+**Sara.** I found your entrance picture. It was sitting on top of the pile.
+
+**Sammy.** Thank you. Can you do me a favour before you put it away? Read me the number on the back.
+
+**Sara.** Fifty five. Oh, you wanted eight. The sign’s missing above the door on this one.
+
+**Sammy.** That’s the one we took before the sign went up.
+
+## 0:33–1:05 · Start with the number
+
+**Screen shot · Office display**
+
+Load [approval-check-the-words-desk.png](../../../assets/illustrations/office-video/approval-check-the-words-desk.png) as @image1.
+
+![The approved photo is 8 with the sign. The printer supplied 55 without it.](../../../assets/illustrations/office-video/approval-check-the-words-desk.png)
+
+*Show @image1 on the office monitor. Point to the sign over the first door.*
+
+*Sammy (@image2) points at the two entrance photographs. Sara (@image5) checks the list again.*
+
+**Sammy.** If I’d asked you whether the words East entry were on that sheet, what would you have said?
+
+**Sara.** Yes, straight away. I’d have ticked it off.
+
+**Sammy.** So which question do you want to ask first?
+
+**Sara.** Is number eight anywhere in the list? Then I can check the caption that goes with it.
+
+## 1:05–1:37 · One number, two captions
+
+**Screen shot · Full-screen insert**
+
+Load [approval-check-the-words-result.png](../../../assets/illustrations/office-video/approval-check-the-words-result.png) as @image1.
+
+![The printer omitted photo 8 and shortened the caption for photo 44.](../../../assets/illustrations/office-video/approval-check-the-words-result.png)
+
+*Cut to @image1 full screen. Compare the two captions for 44.*
+
+*Sara (@image5) reads the next message. Sammy (@image2) points to the end of the shorter caption.*
+
+**Sara.** Forty four is there. But the printer’s put Lift instead of Lift lobby.
+
+**Sammy.** Which part of the program found that?
+
+**Sara.** The comparison of the words. We’d already found the right number.
+
+**Sammy.** Exactly. Two things to check with the printer. We can show them what we expected and what came back.
+
+## 1:37–2:08 · Go the other way
+
+*Sara (@image5) turns over the unwanted print again.*
+
+**Sara.** What about fifty five? Why didn’t you mention it on the screen?
+
+**Sammy.** Where did we start looking?
+
+**Sara.** Our approved list. Ah, fifty five wasn’t on there in the first place.
+
+**Sammy.** Right. Put the reply on the left this time. What happens if you start with that one?
+
+**Sara.** I’ll have to ask about fifty five.
+
+[Work through the example](../../../start/computer-to-c/photo-approvals/03-check-the-words.md) · [Previous episode](486-compare-lists.md) · [Next episode](488-extra-prints.md) · [Opening series](index.md)

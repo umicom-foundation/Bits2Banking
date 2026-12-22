@@ -1,0 +1,255 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-printer-c",
+  "title": "Pass a printing function as an argument",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 4,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-79019ff276d555467fc6c7d7",
+      "title": "Pass a printing function as an argument",
+      "topic": "visitor-printer-c",
+      "path": "content/start/visitor-printer-c/index.md",
+      "kind": "guide",
+      "sha256": "1e274a6a8c28aa871948a6f21efcc6b297b1d6fd03b612ba0f49b082cb631eac"
+    },
+    {
+      "id": "resource-cbbafd0d2cc77b367c202794",
+      "title": "Prepare visit_scores.c",
+      "topic": "visitor-printer-c",
+      "path": "content/start/visitor-printer-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "ada45c802f7d71c57e5fb141f76c0ca44ddc32c3c28029bd74d2cf0cfeeae358"
+    },
+    {
+      "id": "resource-09df49c8425188367afff53b",
+      "title": "How can one loop print two layouts?",
+      "topic": "visitor-printer-c",
+      "path": "content/start/visitor-printer-c/01-print-preview.md",
+      "kind": "lesson",
+      "sha256": "d140288d507ae63cf16806f5ea5b46d1984c6b2aa53a8f04db94ef286bb0d081"
+    },
+    {
+      "id": "resource-fc23ee7f4e54477d80514d8c",
+      "title": "How do we describe the callback?",
+      "topic": "visitor-printer-c",
+      "path": "content/start/visitor-printer-c/02-print-select.md",
+      "kind": "lesson",
+      "sha256": "b2a0a0ac46d3d3fe0758c850567c75dde206fba0d569b242fac0bdec8a834bb7"
+    },
+    {
+      "id": "resource-e3a3a902c2c54e86aa012111",
+      "title": "Why pass the name without parentheses?",
+      "topic": "visitor-printer-c",
+      "path": "content/start/visitor-printer-c/03-print-count.md",
+      "kind": "lesson",
+      "sha256": "5f2cf3a3044647e3b6d4e297244c1420945dfa2b3abe4605581f12badd6c5006"
+    },
+    {
+      "id": "resource-2c9639256fabce750ce13047",
+      "title": "Where is the callback invoked?",
+      "topic": "visitor-printer-c",
+      "path": "content/start/visitor-printer-c/04-print-callback.md",
+      "kind": "lesson",
+      "sha256": "91ebaaf60367f51991c3e923238860906f88e5ab207d07c26a25eba78fd9e4c8"
+    },
+    {
+      "id": "resource-d972c29d218b88d812b1ef15",
+      "title": "What puts each result on its own line?",
+      "topic": "visitor-printer-c",
+      "path": "content/start/visitor-printer-c/05-print-block.md",
+      "kind": "lesson",
+      "sha256": "a03c711efd460a6647b7344cee48601858dd51673c19cbff24123209a49653ee"
+    },
+    {
+      "id": "resource-966b560ce08e570ed99c5650",
+      "title": "How do we avoid a leading comma?",
+      "topic": "visitor-printer-c",
+      "path": "content/start/visitor-printer-c/06-print-decline.md",
+      "kind": "lesson",
+      "sha256": "8f2827d8b1f73b0c735e22c78d67ed30e5132968f0c9ea33db77e1bce247fcdc"
+    },
+    {
+      "id": "resource-6761163b422edf0c381073da",
+      "title": "Does the second pass remember the first index?",
+      "topic": "visitor-printer-c",
+      "path": "content/start/visitor-printer-c/07-print-snapshot.md",
+      "kind": "lesson",
+      "sha256": "c9940534925c6f853807b8c625f8916a9a25e61913c07c0687290dad348d3736"
+    },
+    {
+      "id": "resource-732d5b596f00f1133e4f9733",
+      "title": "Who finishes the line of fields?",
+      "topic": "visitor-printer-c",
+      "path": "content/start/visitor-printer-c/08-print-retry.md",
+      "kind": "lesson",
+      "sha256": "a106b98dba03bc3cb0e4869ed09bd29364f7ab464517996cad688768e8ac602e"
+    },
+    {
+      "id": "resource-b736b215b4b082abbc251e47",
+      "title": "Follow the output of each callback",
+      "topic": "visitor-printer-c",
+      "path": "content/start/visitor-printer-c/check-destination.md",
+      "kind": "lesson",
+      "sha256": "f05520600d2c0ddd9aff5ed97b9b833f79e2b55abf5951c878b6219b44e26121"
+    },
+    {
+      "id": "resource-c3ab06ae5497c3acc43c30ea",
+      "title": "Episode 829 · How can one loop print two layouts?",
+      "topic": "visitor-printer-c",
+      "path": "content/videos/scripts/meet-umicom/829-print-preview.md",
+      "kind": "guide",
+      "sha256": "86f16f453b0ef56c055b91f084b6a25c94d37c91f89823ba0ee237a3b6d4d14b"
+    },
+    {
+      "id": "resource-5a40c940336881875ed24445",
+      "title": "Episode 830 · How do we describe the callback?",
+      "topic": "visitor-printer-c",
+      "path": "content/videos/scripts/meet-umicom/830-print-select.md",
+      "kind": "guide",
+      "sha256": "a0ad195c86c96b9001ef85308ac39c57e9c591f808bac1430635c5712d0a1911"
+    },
+    {
+      "id": "resource-4275a3039d6c4ef7c4c86789",
+      "title": "Episode 831 · Why pass the name without parentheses?",
+      "topic": "visitor-printer-c",
+      "path": "content/videos/scripts/meet-umicom/831-print-count.md",
+      "kind": "guide",
+      "sha256": "91e6cecabfdd05aab09e0c472a13c223cad70ba3b70558e4b4ad7d844b52605d"
+    },
+    {
+      "id": "resource-339f6e9fade7a4750665f96e",
+      "title": "Episode 832 · Where is the callback invoked?",
+      "topic": "visitor-printer-c",
+      "path": "content/videos/scripts/meet-umicom/832-print-callback.md",
+      "kind": "guide",
+      "sha256": "93f84a6b347268d8eb16d2a4d8378baf67062ff7fb4a0d983f18b784abaf9ac5"
+    },
+    {
+      "id": "resource-cb81afe7c9f423ace99665b8",
+      "title": "Episode 833 · What puts each result on its own line?",
+      "topic": "visitor-printer-c",
+      "path": "content/videos/scripts/meet-umicom/833-print-block.md",
+      "kind": "guide",
+      "sha256": "a9de080058c7ddfd16bad074f3e8078226e364e73a19f4e8fc2b3294e21b45aa"
+    },
+    {
+      "id": "resource-2daf3e4046f23fb75f7e61a5",
+      "title": "Episode 834 · How do we avoid a leading comma?",
+      "topic": "visitor-printer-c",
+      "path": "content/videos/scripts/meet-umicom/834-print-decline.md",
+      "kind": "guide",
+      "sha256": "c68f17b373bf0db9368c84e5cd962ea6049d5b877a08c75941c7252a3133255f"
+    },
+    {
+      "id": "resource-7080e415db2aa2e9470de866",
+      "title": "Episode 835 · Does the second pass remember the first index?",
+      "topic": "visitor-printer-c",
+      "path": "content/videos/scripts/meet-umicom/835-print-snapshot.md",
+      "kind": "guide",
+      "sha256": "240bd4161978452deff512da898696305aec985b9dc8e2e9c8aeadd4910f9a1d"
+    },
+    {
+      "id": "resource-7d42dc1dcf4e56d5bc164229",
+      "title": "Episode 836 · Who finishes the line of fields?",
+      "topic": "visitor-printer-c",
+      "path": "content/videos/scripts/meet-umicom/836-print-retry.md",
+      "kind": "guide",
+      "sha256": "236b09d58797165090219763a6867479b972a4cfcb07e60b24a52d246a4eba33"
+    },
+    {
+      "id": "resource-86383f02e0acf1195f30a786",
+      "title": "visit_scores.c",
+      "topic": "visitor-printer-c",
+      "path": "content/labs/native/c-workshop/visit_scores.c",
+      "kind": "example",
+      "sha256": "33d3a43dc7243c8aaa1f03fcedc1010af7c6520f52e8bcc731d4f58e22e4b8e4"
+    },
+    {
+      "id": "resource-48c2966e02abbae50ea5396e",
+      "title": "Pass a printing function as an argument · expected display",
+      "topic": "visitor-printer-c",
+      "path": "content/assets/illustrations/c-workshop/visit_scores/output.svg",
+      "kind": "image",
+      "sha256": "1fcba2c7c2597ef03c409c46b6b830ff6c42c9472ba40f5ca43d620d5f90703a"
+    },
+    {
+      "id": "resource-8833159de9d1076a8a0651df",
+      "title": "How can one loop print two layouts? · source",
+      "topic": "visitor-printer-c",
+      "path": "content/assets/illustrations/c-workshop/visit_scores/step-1.svg",
+      "kind": "image",
+      "sha256": "262a2d13a25c3de3470479b42f331f79abd81aa3ed294c5a931f2c8db3e521e6"
+    },
+    {
+      "id": "resource-4750a0e58261928398cc10ae",
+      "title": "How do we describe the callback? · source",
+      "topic": "visitor-printer-c",
+      "path": "content/assets/illustrations/c-workshop/visit_scores/step-2.svg",
+      "kind": "image",
+      "sha256": "6e60270b9ed1ae9e235bce4ee67fa855a8d11900411100c56d0d6134db008e4c"
+    },
+    {
+      "id": "resource-286944a695268488063a261e",
+      "title": "Why pass the name without parentheses? · source",
+      "topic": "visitor-printer-c",
+      "path": "content/assets/illustrations/c-workshop/visit_scores/step-3.svg",
+      "kind": "image",
+      "sha256": "cf7351a0e2e9c8df843db04b4c1838e9e68a38a180885f65a31389499ce9a119"
+    },
+    {
+      "id": "resource-8760205f415d79f518877d84",
+      "title": "Where is the callback invoked? · source",
+      "topic": "visitor-printer-c",
+      "path": "content/assets/illustrations/c-workshop/visit_scores/step-4.svg",
+      "kind": "image",
+      "sha256": "0de8313bb2bcc0abb6ce7e58e9f3862a0cefd1ef5583bda9bb74e13426469e32"
+    },
+    {
+      "id": "resource-ccbd5df942b8f29e0131f218",
+      "title": "What puts each result on its own line? · source",
+      "topic": "visitor-printer-c",
+      "path": "content/assets/illustrations/c-workshop/visit_scores/step-5.svg",
+      "kind": "image",
+      "sha256": "65576a460ae1fbc8f3f1dda5f955421a516bc2bf7b846837a03424699877eb22"
+    },
+    {
+      "id": "resource-1b82116299ec8da65b75bc52",
+      "title": "How do we avoid a leading comma? · source",
+      "topic": "visitor-printer-c",
+      "path": "content/assets/illustrations/c-workshop/visit_scores/step-6.svg",
+      "kind": "image",
+      "sha256": "1b4f0dfae801d0cde69a82698209fee153f2bbe8fad0de54f2eec7e04e94a21d"
+    },
+    {
+      "id": "resource-6bb2ea26c544a6b6df739a56",
+      "title": "Does the second pass remember the first index? · source",
+      "topic": "visitor-printer-c",
+      "path": "content/assets/illustrations/c-workshop/visit_scores/step-7.svg",
+      "kind": "image",
+      "sha256": "39ce2979ad30f77938b080c06068c89dfcea579f4c195f746a5295e801b93183"
+    },
+    {
+      "id": "resource-c7057725d995a68c99306d27",
+      "title": "Who finishes the line of fields? · source",
+      "topic": "visitor-printer-c",
+      "path": "content/assets/illustrations/c-workshop/visit_scores/step-8.svg",
+      "kind": "image",
+      "sha256": "ef7a09ae3cf4f032136923ac44c6d4ff14e65bfa9d9719a6f50642397eff31ce"
+    }
+  ]
+}

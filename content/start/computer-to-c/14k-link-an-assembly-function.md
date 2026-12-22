@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/14k-link-an-assembly-function.md
 
 PURPOSE:
-Use the same C caller with a second implementation on x86-64 Linux.
+Guide the reader through the worked example for lesson 14k and show how to check the result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,79 @@ LICENCE:
 MIT
 -->
 
+
+# Call an Assembly function from C
+
+Keep the five checks from lesson 14i. Replace the function body with an Assembly implementation that has the same name and follows the same calling convention.
+
+## 1. Keep the C caller
+
+Use x86-64 Linux and GCC with GNU Assembly syntax. On another system, trace the instructions using the diagrams. You can still build the C implementation from the earlier lesson.
+
+Keep these files beside the new program or save them again using the links below.
+
+[edges.c](../../labs/native/score-series/edges.c) · [score.h](../../labs/native/score-series/score.h) · [score.c](../../labs/native/score-series/score.c)
+
+### score-linux-x64.S
+
+[Save score-linux-x64.S](../../labs/native/score-series/score-linux-x64.S)
+
+```asm
+.text
+    .globl valid_score
+    .type valid_score, @function
+valid_score:
+    /* Begin with a zero result so both failing branches share the return. */
+    movl $0, %eax
+    cmpl $0, %edi
+    jl .Ldone
+    cmpl $100, %edi
+    jg .Ldone
+    movl $1, %eax
+.Ldone:
+    ret
+    .size valid_score, .-valid_score
+    .section .note.GNU-stack,"",@progbits
+```
+
+## 2. Read the signed jumps
+
+The first move prepares zero in `%eax`. The signed jumps `jl` and `jg` go to the return when the score is below 0 or above 100. Equality takes neither jump. Only an accepted score reaches the move that puts 1 in `%eax`.
+
+![Trace a signed comparison. A score of minus one takes the first jump.](../../assets/illustrations/c-workshop/score-series/14k-trace.svg)
+
+The lines beginning with dots give the assembler information about the code and its name. The `.Ldone` label marks the return location. The code makes no calls and uses only the incoming argument and the result register.
+
+## 3. Build and check the result
+
+Run one command at a time in the folder containing the source. Stop if a build fails.
+
+**Bash on x86-64 Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra edges.c score.c -o check-c
+./check-c
+gcc -std=c17 -Wall -Wextra edges.c score-linux-x64.S -o check-asm
+./check-asm
+```
+
+On Windows, use the [C checks](14i-check-the-edges.md) and follow the Linux trace on this page. The source uses GNU assembler directives for ELF objects.
+
+![Keep the same five checks. Each executable contains a single definition of valid_score.](../../assets/illustrations/c-workshop/score-series/14k-result.svg)
+
+Both programs should print `Failures: 0`. If the assembler rejects register names, recheck the compiler target. If the linker reports two definitions, link exactly one of `score.c` and `score-linux-x64.S` with the checks.
+
+[Compare a range check in five languages](14m-compare-width-checks.md) · [Source file guide](../../wiki/picture-frame-files.md)
+
+[Previous](14j-follow-an-argument.md) · [Episode 67](../../videos/scripts/meet-umicom/67-new-body.md) · [Next](14l-compare-optimisation.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Use the same C caller with a second implementation on x86-64 Linux.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Call the Assembly function from C
 
 We already have six checks for a C function called `fits_frame`. We’ll keep those six checks and supply the function in Assembly.
@@ -75,3 +148,5 @@ For a closer look, try `objdump -d -Mintel frame-asm.o`. Find the jump that pass
 [Previous](14j-follow-an-argument.md) · [Next · Has the compiler missed a check?](14l-compare-optimisation.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 67](../../videos/scripts/meet-umicom/67-new-body.md) · [Compare the width check in five languages](14m-compare-width-checks.md)
+
+-->

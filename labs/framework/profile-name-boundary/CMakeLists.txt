@@ -16,5 +16,7 @@ if(BUILD_TESTING)
     target_link_libraries(btb-profile-name-test PRIVATE Umicom::security)
     add_test(NAME btb.profile_name.boundaries COMMAND btb-profile-name-test)
     add_test(NAME btb.profile_name.example COMMAND btb-profile-name)
-    set_tests_properties(btb.profile_name.example PROPERTIES PASS_REGULAR_EXPRESSION "Canonical name: alice_7")
+# Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The former fixture remains for review.
+#     set_tests_properties(btb.profile_name.example PROPERTIES PASS_REGULAR_EXPRESSION "Canonical name: alice_7")
+    set_tests_properties(btb.profile_name.example PROPERTIES PASS_REGULAR_EXPRESSION "Canonical name: field_7")
 endif()

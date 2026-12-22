@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/15b-read-a-line.md
 
 PURPOSE:
-Trace a while loop through Enter and end of input.
+Guide the reader through the worked example for lesson 15b and show how to check the result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,81 @@ LICENCE:
 MIT
 -->
 
+
+# Read until the end of a line
+
+We can read the entire entry by repeating one operation. A `while` loop checks its condition before each trip through its body.
+
+## 1. Follow the loop
+
+Find the assignment inside the parentheses. It stores the latest result of `getchar()` in `ch`. The parentheses make the program compare that result with `EOF`. The second comparison checks for the newline `'\n'`.
+
+### line.c
+
+[Save line.c](../../labs/native/score-series/line.c)
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    int ch;
+    while ((ch = getchar()) != EOF && ch != '\n') {
+        if (ch >= '0' && ch <= '9')
+            printf("Digit: %d\n", ch - '0');
+        else
+            puts("Other character");
+    }
+    if (ferror(stdin)) {
+        fputs("Input error\n", stderr);
+        return 1;
+    }
+    puts(ch == '\n' ? "End of line" : "End of input");
+    return 0;
+}
+```
+
+## 2. Check the newline
+
+Type `72` and press Enter. Follow the first path twice. Each character passes the digit test and the program prints its value. The next read receives a newline and the loop ends.
+
+![Follow three reads. A newline ends this loop before its body runs a third time.](../../assets/illustrations/c-workshop/score-series/15b-trace.svg)
+
+After the loop the program checks for an input failure. It can then identify whether a newline or the end of input stopped the loop. A file can end without a final newline.
+
+## 3. Build and check the result
+
+Run one command at a time in the folder containing the source. Stop if a build fails.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra line.c -o line.exe
+.\line.exe
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra line.c -o line
+./line
+```
+
+![Compare two lines. The second run begins with an empty line.](../../assets/illustrations/c-workshop/score-series/15b-result.svg)
+
+Expect two digit lines and `End of line`. Try pressing Enter without typing anything. The body runs zero times. Type `7 2` on a new run to see why a space also needs an input rule.
+
+[Follow the digits of 100 in five languages](15f-compare-place-value.md) · [Source file guide](../../wiki/picture-frame-files.md)
+
+[Previous](15a-recognise-a-digit.md) · [Episode 71](../../videos/scripts/meet-umicom/71-where-to-stop.md) · [Next](15c-build-a-width.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Trace a while loop through Enter and end of input.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Read until the end of a line
 
 In [the digit exercise](15a-recognise-a-digit.md), `9x` looked just like `9`. Let’s display every character that arrives before Enter.
@@ -99,3 +174,5 @@ If the first character prints repeatedly, press Ctrl+C. Look for the second `key
 [Previous](15a-recognise-a-digit.md) · [Next · How do three keystrokes become 901?](15c-build-a-width.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 71](../../videos/scripts/meet-umicom/71-where-to-stop.md) · [Compare the decimal calculation in five languages](15f-compare-place-value.md)
+
+-->

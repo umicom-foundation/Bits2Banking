@@ -1,0 +1,479 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.computer-to-c-two-cameras",
+  "title": "Comparing two cameras in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 2,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-5ccbaf37350456200659d1fc",
+      "title": "Comparing two cameras in C",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/start/computer-to-c/two-cameras/index.md",
+      "kind": "guide",
+      "sha256": "76f8278521cade8dbe337042cc0bce25402876c3244326121c795ee7c660b84b"
+    },
+    {
+      "id": "resource-62016e1f58c0e4a04252be24",
+      "title": "Open a C file in the editor",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/screenshots/c-average-open-command.png",
+      "kind": "image",
+      "sha256": "552096a67ffaf24b2441d0fcd29d9376564bdbc829a60948ed5f32ffde8ef7c0"
+    },
+    {
+      "id": "resource-17459558dcfa321dde224365",
+      "title": "Visual Studio Code showing an empty C file",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/screenshots/c-average-empty-editor.png",
+      "kind": "image",
+      "sha256": "76a74af533c379de64f29a2236ec524a21f7bd2c37d092e7a0c1f7e5ec5e35e0"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058ccbe",
+      "title": "PowerShell choices in Windows Search",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "resource-d62d7054e743c5c93465f07e",
+      "title": "Set up the two camera examples",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/start/computer-to-c/two-cameras/00-files.md",
+      "kind": "lesson",
+      "sha256": "e6d3f9d91fcc99815fb614430f5921c031b40b572e545eb984103416dfeb6c36"
+    },
+    {
+      "id": "resource-a910b7e39dd6fe64007f243f",
+      "title": "Check both cameras against one clock",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/start/computer-to-c/two-cameras/01-clock-check.md",
+      "kind": "lesson",
+      "sha256": "7b37a0cdce5a1635d13b0c5923f0de5d12631a192aabf0877ad42f4d079299a2"
+    },
+    {
+      "id": "resource-7a75c04eb236db9045d086f0",
+      "title": "Compare corrected readings from two cameras",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/start/computer-to-c/two-cameras/02-second-camera.md",
+      "kind": "lesson",
+      "sha256": "f7dcd3a7f454006791479da7977122e2df734dac4b390687ea523e3f336091d8"
+    },
+    {
+      "id": "resource-9a8bdf4f3c3d4eb48334441d",
+      "title": "Carry a correction across midnight",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/start/computer-to-c/two-cameras/03-date-edge.md",
+      "kind": "lesson",
+      "sha256": "90c3a9a3b71cf7ad5690fa2b41070f8329a1e2dd150bc67e83cf198e21a9480d"
+    },
+    {
+      "id": "resource-6c4979a70f0863c8f7a9b566",
+      "title": "Compare two checks of the same clock",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/start/computer-to-c/two-cameras/04-check-again.md",
+      "kind": "lesson",
+      "sha256": "674c4a85416d2655f6b670b4c64bae8dd9603655656579f7105de66a1c9b023e"
+    },
+    {
+      "id": "resource-be7c059875344a9ca7f5e90b",
+      "title": "Read the camera letter before applying a correction",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/start/computer-to-c/two-cameras/05-whose-camera.md",
+      "kind": "lesson",
+      "sha256": "b810b6d45a5b9705541f774f66369ae0e00cbd7feeab42c501dfc487f8ca99b1"
+    },
+    {
+      "id": "resource-6a2484e68c24fb1762ba71bf",
+      "title": "Find every print nearest to a requested minute",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/start/computer-to-c/two-cameras/06-closest-print.md",
+      "kind": "lesson",
+      "sha256": "f1ee59c26cc7ff8bc75c0125a9d22140b5327b1e2d0e3ed511a9a34b9c80f62f"
+    },
+    {
+      "id": "resource-7b58c0eb4ae8af1feea3f916",
+      "title": "Keep the original order when two readings tie",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/start/computer-to-c/two-cameras/07-tray-order.md",
+      "kind": "lesson",
+      "sha256": "b6e414d57d759df073caa1379dd61ee3126e938797401ca3794f9a37ad48eaec"
+    },
+    {
+      "id": "resource-18e83dbfe99399cf193e5c68",
+      "title": "Prepare a print list from both cameras",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/start/computer-to-c/two-cameras/08-morning-proof.md",
+      "kind": "lesson",
+      "sha256": "a5f7a3605058bea3e4ed490c9c1ee0c59c633bb541b4c7d97cdc6fa38a769703"
+    },
+    {
+      "id": "resource-6d3fc1c2a8c649a8a57ef623",
+      "title": "Check the list before you hand over the prints",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/simple-steps/prepare-the-shoot.md",
+      "kind": "guide",
+      "sha256": "1bcb79b4537d2f739fbe350f0588038c45697a75e678e20a7ec89750c177ab3e"
+    },
+    {
+      "id": "resource-760430465cda2b4a31aef24a",
+      "title": "Read a two-camera print list",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/wiki/two-cameras.md",
+      "kind": "guide",
+      "sha256": "c7725ee850ec91faab28a51aa2dd22ef49d3d2055beb044af96879afb8252916"
+    },
+    {
+      "id": "resource-994831681646fccef879b262",
+      "title": "Office conversation 445 — Why have we got three different times in one photograph?",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/videos/scripts/meet-umicom/445-clock-check.md",
+      "kind": "guide",
+      "sha256": "c245f462ba4c152df3e524b19784621b74d07f7ff9f6491aa0921e04a8931461"
+    },
+    {
+      "id": "resource-160648ab8ecffdca712daa55",
+      "title": "Office conversation 446 — Did the sign go up before it arrived?",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/videos/scripts/meet-umicom/446-second-camera.md",
+      "kind": "guide",
+      "sha256": "5d05e77621b002bd4d687e6ded2aa620c7d6e99d08983da0a5d66986aefeca96"
+    },
+    {
+      "id": "resource-6a94e7779bbbb5bd00ba5298",
+      "title": "Office conversation 447 — Why is last night’s picture in today’s folder?",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/videos/scripts/meet-umicom/447-date-edge.md",
+      "kind": "guide",
+      "sha256": "30c9f6d3e01313d20450c6813d33fc99c3bfea342b4f6b0b3695ddc3ca3ba302"
+    },
+    {
+      "id": "resource-de94e97b0c7ffe9073adcde2",
+      "title": "Office conversation 448 — Is four minutes still the right correction?",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/videos/scripts/meet-umicom/448-check-again.md",
+      "kind": "guide",
+      "sha256": "ab36e170431ce6c82b2a80ebb62abd576c345ddbc5b27377832b19943a041325"
+    },
+    {
+      "id": "resource-a93b6e394a30112c0ab0d196",
+      "title": "Office conversation 449 — What if I don’t know which camera took it?",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/videos/scripts/meet-umicom/449-whose-camera.md",
+      "kind": "guide",
+      "sha256": "10eba704fe1a807feb65cce12c97fd3802a406a08560247ef7f9d94eb45040d7"
+    },
+    {
+      "id": "resource-790c348ecb3cae289780afef",
+      "title": "Office conversation 450 — Which photograph is closest to ten o’clock?",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/videos/scripts/meet-umicom/450-closest-print.md",
+      "kind": "guide",
+      "sha256": "4092ecaf03808f3392db92940b05f3b418bc97f2b2be89a69cb34f90ffe3ce63"
+    },
+    {
+      "id": "resource-81416debd1914fbff66c7bbf",
+      "title": "Office conversation 451 — Why are these prints in the same order as before?",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/videos/scripts/meet-umicom/451-tray-order.md",
+      "kind": "guide",
+      "sha256": "7645d1145dd81ed3fad42206ad3cbb7aa9bb86586cd8009716947632c3d4f382"
+    },
+    {
+      "id": "resource-709d308380766c363a4bcccd",
+      "title": "Office conversation 452 — Can I have the whole list before I send the prints out?",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/videos/scripts/meet-umicom/452-morning-proof.md",
+      "kind": "guide",
+      "sha256": "a892f9eee4e99e5a22c4cd21f0a9b4ac297d136ed8aa8d21398df741c175fc7d"
+    },
+    {
+      "id": "resource-cad205007b2475facc6a058e",
+      "title": "One clock at reception",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-clock-check-desk.png",
+      "kind": "image",
+      "sha256": "9eb3b2e48157c249b4e82120e745ab660423af05c3efdbb43d55d5d0bf31d2fb"
+    },
+    {
+      "id": "resource-704846b0a0ab7b92e615a7e6",
+      "title": "Reference minus camera",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-clock-check-result.png",
+      "kind": "image",
+      "sha256": "fac8daad2eed5eac2a1fbe2089cc775a3ef88fd810b0580d414fe22436432121"
+    },
+    {
+      "id": "resource-001f0ef3260ded88dd938c97",
+      "title": "Check the camera letters",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-second-camera-desk.png",
+      "kind": "image",
+      "sha256": "fc83ba7849f9de0d1e489cc342c829cc0b6a43c8b92974cc6210fcdde19799e0"
+    },
+    {
+      "id": "resource-169ffa09b5b4e991da9a3d99",
+      "title": "Keep the original beside the copy",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-second-camera-result.png",
+      "kind": "image",
+      "sha256": "196299764de8fdc37217bfe51c631552e3f780b4a80d87ae7e44c39a649a3445"
+    },
+    {
+      "id": "resource-44915fb320a3288c37dfd7e0",
+      "title": "Start on Thursday",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-date-edge-desk.png",
+      "kind": "image",
+      "sha256": "82159927d0c644141309ce1de68d3f6db52bdf711c67226373f40ca35ade0434"
+    },
+    {
+      "id": "resource-c4fa2f79ba4c15b2c97fc33c",
+      "title": "Keep the day with the time",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-date-edge-result.png",
+      "kind": "image",
+      "sha256": "cecedcb9dc63cc1277029806389b964553b0a03583b744486a5f8d12768133a6"
+    },
+    {
+      "id": "resource-507e9f8643811a2f3f46e56f",
+      "title": "Cover the second reading",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-check-again-desk.png",
+      "kind": "image",
+      "sha256": "cdf0b85ac5ab115c7f76a52b9bd8b44ce67ddf477d6823e197372d1c93c4e5b1"
+    },
+    {
+      "id": "resource-3afba3b512f3ac9b2c90ca3d",
+      "title": "Compare the two checks",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-check-again-result.png",
+      "kind": "image",
+      "sha256": "a3ad9b97184772bf055bf4f6483d22527b944c11fddf8b01f216488555a285fe"
+    },
+    {
+      "id": "resource-110736fb00d84ca408126a51",
+      "title": "One morning, two checked cameras",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-whose-camera-desk.png",
+      "kind": "image",
+      "sha256": "94c66c13ea2f10230afc93646900dd5d2b9051b968611bd620369d1909e47c7b"
+    },
+    {
+      "id": "resource-9eb095b6121a908210d070d4",
+      "title": "Check the corrected minute",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-whose-camera-result.png",
+      "kind": "image",
+      "sha256": "bf8bfa7cf059f86ff9fb4534599d218dd01b82ba532b03d56f1f6b1f6511968a"
+    },
+    {
+      "id": "resource-b727646cd8bda63e149dcecd",
+      "title": "Find the distance from ten",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-closest-print-desk.png",
+      "kind": "image",
+      "sha256": "814cf1e7c3441ca8c8ee23282899649cc133079e90bb2cd229a557cd491767d2"
+    },
+    {
+      "id": "resource-d83215d6fee10b39d745a760",
+      "title": "Return the original labels",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-closest-print-result.png",
+      "kind": "image",
+      "sha256": "516cbb32a42a4ef39bc1665f53fc48934900d26ace3f9d41b05409d644c43302"
+    },
+    {
+      "id": "resource-68dc6523c4156346a159c5b0",
+      "title": "Make room for number 3",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-tray-order-desk.png",
+      "kind": "image",
+      "sha256": "9e9f05ffd1469c973bc4e8c92b0738e2583d736d1a429090348eb81d0899261e"
+    },
+    {
+      "id": "resource-a3488a4747e27decfbc1d48b",
+      "title": "Follow the sleeve numbers",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-tray-order-result.png",
+      "kind": "image",
+      "sha256": "24ef3e06ed8a928505cf760825a05bafcb9d91f7fdf062316bcf464d7439e4cd"
+    },
+    {
+      "id": "resource-bf8297ede76d5f88e1a4f456",
+      "title": "Check the morning list",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-morning-proof-desk.png",
+      "kind": "image",
+      "sha256": "22cd87b4bde4417c1ed6aa10533b9983687eccd29315e9799b55f498f838dc9d"
+    },
+    {
+      "id": "resource-013758a8a169c3a2a52b842b",
+      "title": "Find the photograph on line three",
+      "topic": "computer-to-c-two-cameras",
+      "path": "content/assets/illustrations/office-video/shoot-morning-proof-result.png",
+      "kind": "image",
+      "sha256": "7f8b4366e716034551bf654df15d45c56cfbccebe2970ee20c4707c3d718a93e"
+    },
+    {
+      "id": "resource-89d7ee6014dfadc6b05ea07a",
+      "title": "shoot.h — Keep the camera letter and original reading beside a corrected minute.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/shoot.h",
+      "kind": "example",
+      "sha256": "6e9395c01765795a030e2ef44d4af7a3426925fd44f3be6582451ab119429be5"
+    },
+    {
+      "id": "resource-1e5b43150529388f0f38e869",
+      "title": "shoot.c — Apply only the agreed corrections for the two cameras in the morning exercise.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/shoot.c",
+      "kind": "example",
+      "sha256": "fb12686b6b3d6a1ea5af70307681926af6e0514516f60d72556d91608dd53d30"
+    },
+    {
+      "id": "resource-6c2e13906ea0eeb16487e343",
+      "title": "print-order.h — Provide a small ordered tray that keeps the input line of every photograph.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/print-order.h",
+      "kind": "example",
+      "sha256": "4866c0e316f275f711a6ff9f20bc9f81a4a33cef70e5563c5b1942ff5ee83f44"
+    },
+    {
+      "id": "resource-06a9b7fd8f7f1ec57b1427eb",
+      "title": "print-order.c — Insert a print in corrected minute order and retain the input order on a tie.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/print-order.c",
+      "kind": "example",
+      "sha256": "383ae2f1f1272096aacacc096bf2d6515da24623206428175ae3458dbe0b2e51"
+    },
+    {
+      "id": "resource-385906d816698e18ee3af782",
+      "title": "morning-shoot.txt — Four labels from one morning. Keep the two records that share a corrected minute.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/morning-shoot.txt",
+      "kind": "example",
+      "sha256": "88880d18503e3e792cc8780c29940866804361c5c3d86cf06adaabdfee670b4f"
+    },
+    {
+      "id": "resource-265116c4b8016152a4ae7f48",
+      "title": "unmarked-camera.txt — A second list includes a camera that has no agreed correction. Keep the letter C for the refusal exercise.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/unmarked-camera.txt",
+      "kind": "example",
+      "sha256": "4ef6f8e49b4cc93e7297e6cd9405a1213adb1922a9afa6cbe1b4ae0fe29ac034"
+    },
+    {
+      "id": "resource-92b752728a91b0c89c43b99b",
+      "title": "clock-check.c — Calculate a signed correction for each camera from a shared reading.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/clock-check.c",
+      "kind": "example",
+      "sha256": "51a448e0e0376c4108e6aac69f81e8a202e97fe3f44584b7ddb5af6f15a31e6d"
+    },
+    {
+      "id": "resource-fa8c0c77a516b81f71629245",
+      "title": "second-camera.c — Keep the original times and compare two working copies.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/second-camera.c",
+      "kind": "example",
+      "sha256": "be9373eb4dd468ab6ac47a21dc952338240d0c548b114767f6130a3e21ba8ee8"
+    },
+    {
+      "id": "resource-4657ae8bb35dd1468dca378c",
+      "title": "date-edge.c — Keep the change of day when a corrected reading falls outside today.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/date-edge.c",
+      "kind": "example",
+      "sha256": "2e599c482012c73f80676f189c087f44c544c20d607f7bd925b942d268c09791"
+    },
+    {
+      "id": "resource-456f3d54f99e1268c9a80516",
+      "title": "check-again.c — Withhold a fixed correction when two observations disagree.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/check-again.c",
+      "kind": "example",
+      "sha256": "3c750fc05e7a6dc451f548acd31cc2574ce6442a536f6050bb88ac95185f85ee"
+    },
+    {
+      "id": "resource-f4954ee318c398db7977cae1",
+      "title": "whose-camera.c — Accept a photograph only when its camera and adjusted time fit the shoot.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/whose-camera.c",
+      "kind": "example",
+      "sha256": "12b9c3f9c49b9973174db9967475ed717d24e57cccb314ddd32e96434d06a6b2"
+    },
+    {
+      "id": "resource-1d1e49bf5e63dba894820bfa",
+      "title": "closest-print.c — Find the shortest distance and report both sides of an equal choice.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/closest-print.c",
+      "kind": "example",
+      "sha256": "41dbe4a83cb104fec297d1217a1e744a39bd27e7034eb9c0844ea8fb1eaa1dd1"
+    },
+    {
+      "id": "resource-e6fd6a42e0f24909e8905d9c",
+      "title": "tray-order.c — Insert one print at a time without separating a photograph from its source line.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/tray-order.c",
+      "kind": "example",
+      "sha256": "c4426e13885d4f43a73eed7d948de1c20c1152c34890db3e4cc2cc20d0c21ebc"
+    },
+    {
+      "id": "resource-b48cd2a924fc13dadf4b470f",
+      "title": "morning-proof.c — Read a complete file before showing the ordered print list.",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/morning-proof.c",
+      "kind": "example",
+      "sha256": "5b799bb771eb70d35d95457691c757c52015356e7da220ee065ca4fd269caf5d"
+    },
+    {
+      "id": "resource-9735461105580c9e7c1b53ad",
+      "title": "row.h — Line reader",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/row.h",
+      "kind": "example",
+      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+    },
+    {
+      "id": "resource-36235d0a672f6d9d019d0f7a",
+      "title": "row.c — Line reader",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/row.c",
+      "kind": "example",
+      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+    },
+    {
+      "id": "resource-c5538eeae3f9b7f6130d9a72",
+      "title": "camera-time.h — Clock reader",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/camera-time.h",
+      "kind": "example",
+      "sha256": "f8976eeebbf7aee09bc4a101b97991652f8a495212b7fc2f04ee4c682faf5e33"
+    },
+    {
+      "id": "resource-4bee4e2dee8f9fe54f53cf53",
+      "title": "camera-time.c — Clock reader",
+      "topic": "computer-to-c-two-cameras",
+      "path": "labs/native/picture-records/camera-time.c",
+      "kind": "example",
+      "sha256": "b329aa4632dbf57cbeda70f504e4c94e64c5ae5c355a83ed384e5531acca5f0c"
+    }
+  ]
+}

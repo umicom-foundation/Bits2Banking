@@ -30,7 +30,7 @@ BtbProfileCanonical accepts an unsigned-byte pointer, its length and caller-owne
 
 ## Predict and observe
 
-Predict the results for Sam_007, 1Sam and Sam Smith, then run the XCTest class. Expect sam_007 for the first value and nil for the others. Read NativeProfile.swift to locate the point where a successful C result becomes an owned Swift String. A canonical name is only a validated identifier; it does not create, authenticate or save an account.
+Predict the results for ABC_007, 1abc and ab c, then run the XCTest class. Expect abc_007 for the first value and nil for the others. Read NativeProfile.swift to locate the point where a successful C result becomes an owned Swift String. A canonical name is only a validated identifier; it does not create, authenticate or save an account.
 
 ## Recover from a difference
 
@@ -54,3 +54,7 @@ Use Xcode/xcodebuild for this generated Apple project. Native Umicom CLI CMake/C
 [Lesson source](https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/mobile/iphone-framework-profile/profile_bridge.c) · [Swift temporary-pointer guidance](https://docs.swift.org/latest/documentation/diagnostics/temporary-pointers/)
 
 [Course contents](index.md) · [Previous lesson](10-check-the-whole-native-path.md) · [Next lesson](12-pass-utf8-as-an-exact-span.md)
+
+<!-- The comparison uses the same identifiers as the input checks. The original wording remains for review.
+Predict the results for Sam_007, 1Sam and Sam Smith, then run the XCTest class. Expect sam_007 for the first value and nil for the others. Read NativeProfile.swift to locate the point where a successful C result becomes an owned Swift String. A canonical name is only a validated identifier; it does not create, authenticate or save an account.
+-->

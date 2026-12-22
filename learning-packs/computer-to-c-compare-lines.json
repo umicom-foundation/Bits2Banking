@@ -1,0 +1,823 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.computer-to-c-compare-lines",
+  "title": "Comparing files line by line in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 2,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-29d4314a8e9d147c3d3257dc",
+      "title": "Comparing files line by line in C",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/index.md",
+      "kind": "guide",
+      "sha256": "99649ecaecf3197e43461eee6612fc67f807a3b8832f119d77e0db8ec02e8549"
+    },
+    {
+      "id": "resource-62016e1f58c0e4a04252be24",
+      "title": "Open a C file in the editor",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/screenshots/c-average-open-command.png",
+      "kind": "image",
+      "sha256": "552096a67ffaf24b2441d0fcd29d9376564bdbc829a60948ed5f32ffde8ef7c0"
+    },
+    {
+      "id": "resource-17459558dcfa321dde224365",
+      "title": "Visual Studio Code showing an empty C file",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/screenshots/c-average-empty-editor.png",
+      "kind": "image",
+      "sha256": "76a74af533c379de64f29a2236ec524a21f7bd2c37d092e7a0c1f7e5ec5e35e0"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058ccbe",
+      "title": "PowerShell choices in Windows Search",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "resource-41b2ab22995a4025276da12e",
+      "title": "Prepare the two copies",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/00-files.md",
+      "kind": "lesson",
+      "sha256": "5f0fa2cf651c5753ae6005e025bb654669829f8af630088cb467eccd9a259e64"
+    },
+    {
+      "id": "resource-b1193258eaf62f7479bd2094",
+      "title": "Find the first line that differs",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/01-which-line.md",
+      "kind": "lesson",
+      "sha256": "341889ff4b36fcf3074d21b1dcb6ac6d9b8bb7fe30d3dabb574267274d714f4f"
+    },
+    {
+      "id": "resource-bc9b24ae429bc7f42a3335dc",
+      "title": "Open two files for reading",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/02-open-the-pair.md",
+      "kind": "lesson",
+      "sha256": "49dbacd92f62fd3528b29291e4099d640df0d97810b8b18455664564740fb2a8"
+    },
+    {
+      "id": "resource-62e9c5d4a7c491ddab269a01",
+      "title": "See what fgets keeps",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/03-read-the-heading.md",
+      "kind": "lesson",
+      "sha256": "7d7e348acaddff5e547ba77d4d6aba02b5380999662b292ecd11aba6ce00c402"
+    },
+    {
+      "id": "resource-4de3ed8048e5140185dc62d0",
+      "title": "Spot a line split across two reads",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/04-half-a-heading.md",
+      "kind": "lesson",
+      "sha256": "8b50ccc19a3ec38773eef52e6e7895ca69026353965dbf02caeab715e70041ed"
+    },
+    {
+      "id": "resource-b2c4c7dd54acc33d64b30fec",
+      "title": "Count complete lines with the course reader",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/05-count-whole-lines.md",
+      "kind": "lesson",
+      "sha256": "9b2d6f464e0243e7c0dc0e3dd0b17208aba9032f75d317c0c6083686f5997ad7"
+    },
+    {
+      "id": "resource-8bc4bd1d24e7480932218817",
+      "title": "Read a pair of lines together",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/06-read-in-pairs.md",
+      "kind": "lesson",
+      "sha256": "519e8bf742d616291a5b41fd28d2bcc8a3dec9a6dce4bf667ecaf9b7756a46a8"
+    },
+    {
+      "id": "resource-a47275ff90a0d82ee0328779",
+      "title": "Stop on the first changed line",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/07-first-changed-line.md",
+      "kind": "lesson",
+      "sha256": "3eb8f124404e5aeb86645ce3c6d8f68061f886366ec11947ae83a7f4a689ca57"
+    },
+    {
+      "id": "resource-bd76826b9af3b8c825440b83",
+      "title": "Check which file ended first",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/08-a-shorter-copy.md",
+      "kind": "lesson",
+      "sha256": "ceba6924e185af8c994403db5be7e7985cbd8f5b3ed7b93f07a38e523ba4eea2"
+    },
+    {
+      "id": "resource-c8630aa333209b85aa751063",
+      "title": "Keep a blank line in its place",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/09-an-empty-line.md",
+      "kind": "lesson",
+      "sha256": "70d378b86b3d8d5c9efcc5b9177d63b6158cd44c106a2b4b5b565c36f1a6e0be"
+    },
+    {
+      "id": "resource-5150d42ad24b5eb5719d7eb6",
+      "title": "Read the result of a paired comparison",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/10-paired-read-results.md",
+      "kind": "lesson",
+      "sha256": "b944d8dcc0ea8d2b3d89260e8ba3eca1d7ba79016ad738252699318524367067"
+    },
+    {
+      "id": "resource-34a64ff2d932f5d7ab618dca",
+      "title": "Find the first different character",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/11-point-to-the-column.md",
+      "kind": "lesson",
+      "sha256": "d665380594bd390381f3e7ade75f544e8036dcbb359ba180d4c21b42f39c875a"
+    },
+    {
+      "id": "resource-8e7a54f909b961ac7d0ea769",
+      "title": "Reveal a second space",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/12-a-space-apart.md",
+      "kind": "lesson",
+      "sha256": "3d76bfaacb75c42d6089539c168ec4597a23fdc67abb7d61d179dd5758d74dcb"
+    },
+    {
+      "id": "resource-b915ae4f977badd508d0c378",
+      "title": "Describe the end of a shorter string",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/13-a-line-ends.md",
+      "kind": "lesson",
+      "sha256": "f283683c2d1a7e4487e528bdac2d7419dc5cc57198a76361dca966f7049dc301"
+    },
+    {
+      "id": "resource-983f1052584b90ce91b89c1a",
+      "title": "Recognise when a line has been inserted",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/14-out-of-step.md",
+      "kind": "lesson",
+      "sha256": "ee65a7d791c04a0e7214bd1592804f5c5697e91a1c37fed5b43447d8238de48c"
+    },
+    {
+      "id": "resource-639290696ada40558c35f5cd",
+      "title": "Name the file that needs attention",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/15-which-input.md",
+      "kind": "lesson",
+      "sha256": "f67fc17f7c4d0a588fc43d19ea44a0e23e3af366de139efdfee2f6eeaf0e80c3"
+    },
+    {
+      "id": "resource-ca40d814d4d95340dee58972",
+      "title": "Compare two named files from the terminal",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/start/computer-to-c/compare-lines/16-compare-lines.md",
+      "kind": "lesson",
+      "sha256": "fe420db22a581363adc71936dad2058b33f69aa68c5d9b2aa30821a869eafcd4"
+    },
+    {
+      "id": "resource-e64a9dac520bde2d3cb076fa",
+      "title": "Compare two copies of a print list",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/simple-steps/compare-two-copies.md",
+      "kind": "guide",
+      "sha256": "a56c3d1842fa710329b341c2ffbcc5ace20b79ed57d4b837dd3fa56f4e6e351f"
+    },
+    {
+      "id": "resource-235085bc9b08a8d117780572",
+      "title": "Reading a line comparison",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/wiki/compare-lines.md",
+      "kind": "guide",
+      "sha256": "7b09c94d2e262699ca5e6250090b9480431ee5333dceff07ab38a14bd1f75e84"
+    },
+    {
+      "id": "resource-6bde1c27d3acd515fc443694",
+      "title": "Office conversation 501 — Which line do you want me to change?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/501-which-line.md",
+      "kind": "guide",
+      "sha256": "6e9bc7cd046b8254a15765a43f9c8e5bb2b27e37050640d3fd0b17e1db581381"
+    },
+    {
+      "id": "resource-91c95d29339adc833bd33c40",
+      "title": "Office conversation 502 — Can we read both files without touching the originals?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/502-open-the-pair.md",
+      "kind": "guide",
+      "sha256": "b4529fe137c410b57de84fd118f461e989b08b8effc843759c0130c92178b49a"
+    },
+    {
+      "id": "resource-c6e7991feaff665efdad9185",
+      "title": "Office conversation 503 — Why is there a gap after the heading?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/503-read-the-heading.md",
+      "kind": "guide",
+      "sha256": "fad0b76dbcdd90026a4bdf617b4628fe7d5ccbc963a4ae707cdff4fa85dd9b64"
+    },
+    {
+      "id": "resource-3c07622a310cebaacf9d45e4",
+      "title": "Office conversation 504 — Can one line take two reads?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/504-half-a-heading.md",
+      "kind": "guide",
+      "sha256": "bd83cc23cd8c73d9535f9b3a3f97ae21847966d777c90ef8595271a636426f3c"
+    },
+    {
+      "id": "resource-c59c81e0a908cd3beeccd0be",
+      "title": "Office conversation 505 — When is it safe to count another line?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/505-count-whole-lines.md",
+      "kind": "guide",
+      "sha256": "646a7e8d22d2628125fdb17a9742f1a815d4a82f4cd26826d9dbd13e71659678"
+    },
+    {
+      "id": "resource-58088db23a3680e7e7c4b265",
+      "title": "Office conversation 506 — How do I keep my place in both files?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/506-read-in-pairs.md",
+      "kind": "guide",
+      "sha256": "8a18c725d7b1b2ec121efe5dc2c92cdb242472be8c57f17b9ca19a49e1713a70"
+    },
+    {
+      "id": "resource-017eda5b78a040e40042a996",
+      "title": "Office conversation 507 — Which line should I read back to the printer?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/507-first-changed-line.md",
+      "kind": "guide",
+      "sha256": "bbdcc085f060f487bc28783ffe9d96bf7b9f8c9246e74aee00ec47bc6f1a4d58"
+    },
+    {
+      "id": "resource-c0621874c0f7e58acce48bc4",
+      "title": "Office conversation 508 — Why did the program miss the last photograph?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/508-a-shorter-copy.md",
+      "kind": "guide",
+      "sha256": "c9f33e0d3c65aead0dcda41580b9c837fa9e9a273fac8acf86b4b7ef50cd8f75"
+    },
+    {
+      "id": "resource-3992ce9f5d92044cbfd89d05",
+      "title": "Office conversation 509 — Is a blank line the end of the file?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/509-an-empty-line.md",
+      "kind": "guide",
+      "sha256": "d133b542da867e1f6d5c98d560346f3677fe988760dce938414b8bc1d6f520de"
+    },
+    {
+      "id": "resource-d77df6df1b7c8d7671327cb5",
+      "title": "Office conversation 510 — Can we give each outcome a name?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/510-paired-read-results.md",
+      "kind": "guide",
+      "sha256": "8e7b8c0548bf4be57789fe35441f478379b0526b9c2ff5d872214bba4ba851a3"
+    },
+    {
+      "id": "resource-04f684658077c255916e2374",
+      "title": "Office conversation 511 — Where exactly does Lift become Left?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/511-point-to-the-column.md",
+      "kind": "guide",
+      "sha256": "4b08a6688e2a24a9c85bef9cf8f962f34c3b65613e13eeb9da5da9109f8411c4"
+    },
+    {
+      "id": "resource-7302b92bb5576b0d260675e8",
+      "title": "Office conversation 512 — Why do both captions look the same?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/512-a-space-apart.md",
+      "kind": "guide",
+      "sha256": "73795729fe2f396261110b3163a1db4aed76f8afd16cefa3cb559df0afd715fb"
+    },
+    {
+      "id": "resource-a5d7e6512122d48a1eb2a0f6",
+      "title": "Office conversation 513 — What can I print when one line runs out?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/513-a-line-ends.md",
+      "kind": "guide",
+      "sha256": "ed437d9e8a594a324599317be2f3da6d161e388abd710496116c96e713a7966b"
+    },
+    {
+      "id": "resource-45e04a615178b48f72ecdbd0",
+      "title": "Office conversation 514 — Did somebody really change three captions?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/514-out-of-step.md",
+      "kind": "guide",
+      "sha256": "e527f75a3973dc62972978bdfbe24eaff9996cae0ba320697570e2261da2b55c"
+    },
+    {
+      "id": "resource-6567cb3da07d1b7f1b40bf7a",
+      "title": "Office conversation 515 — Which file couldn’t you read?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/515-which-input.md",
+      "kind": "guide",
+      "sha256": "e982b27b9485b4d0502e010b21c041683ac6dbf5a775f3f9906dda8c6bedadd0"
+    },
+    {
+      "id": "resource-4ae41106cba0ec68cb96ef54",
+      "title": "Office conversation 516 — Can I check the next copy without changing the program?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/videos/scripts/meet-umicom/516-compare-lines.md",
+      "kind": "guide",
+      "sha256": "977ae04998762b68ad93742abb8b69b50ddfc52c790667d549e1e6bc1dccb4ba"
+    },
+    {
+      "id": "resource-1da6e2c4af73b94155bc578c",
+      "title": "Read the two copies together",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-which-line-desk.png",
+      "kind": "image",
+      "sha256": "260472f38ab3e3e5713de1043c567b15259e7d0485ce20439b308a75569e575a"
+    },
+    {
+      "id": "resource-a2fdd79a7ff8fee718b5e4b3",
+      "title": "Which number should Islam give the printer?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-which-line-result.png",
+      "kind": "image",
+      "sha256": "9c35fcf48f2cbe1c68f2724dd0287cf92b31579b34257614ded3a8ae45f2de2b"
+    },
+    {
+      "id": "resource-28c0084bcb12985e4d4bdc74",
+      "title": "Two files, two places to read",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-open-the-pair-desk.png",
+      "kind": "image",
+      "sha256": "63ec5252f0b80ab61ab91fd1270a8f14afeb603d9bc0fab5d98d8a9236080515"
+    },
+    {
+      "id": "resource-e6dcf0037361a5aadae7c7e5",
+      "title": "If the second name is wrong",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-open-the-pair-result.png",
+      "kind": "image",
+      "sha256": "f12e399a1285d8f7293590bae949b8d1a5d18c74aa78f96d6fb96ea97295082f"
+    },
+    {
+      "id": "resource-942946b6d8c3c41a86e71dfe",
+      "title": "Eight visible characters",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-read-the-heading-desk.png",
+      "kind": "image",
+      "sha256": "9fd92635afcad383a2ae0e83ba5a4b9beed0eb491e29137f6a770bae96c70c8d"
+    },
+    {
+      "id": "resource-f1a686b84293d8f3472559aa",
+      "title": "Let the program show the ending",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-read-the-heading-result.png",
+      "kind": "image",
+      "sha256": "1d9a535c91ad2e27e7835a66cff5bb15873be26e3ceb17f7cd62025fec22eb7c"
+    },
+    {
+      "id": "resource-62fb78aa9b9375262a42b2b7",
+      "title": "Six places in the buffer",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-half-a-heading-desk.png",
+      "kind": "image",
+      "sha256": "83a8f55b4b0212a82b86c8d364be94347889550649290f63a9cb15a10c507b5e"
+    },
+    {
+      "id": "resource-7c7fa1fae01dc153338d1546",
+      "title": "One heading in two pieces",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-half-a-heading-result.png",
+      "kind": "image",
+      "sha256": "57562e22f2f93fc3726cedac012c43db010b31020ee9f0ce75487b1b14e8a9c0"
+    },
+    {
+      "id": "resource-f557d3e7354d9ea02e3a65f6",
+      "title": "What did the reader give us?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-count-whole-lines-desk.png",
+      "kind": "image",
+      "sha256": "b39606454618be77240611ed980dd4ce71b14571396dd489590e8b46c62189b0"
+    },
+    {
+      "id": "resource-1bfaf00877e5304ca5740da8",
+      "title": "Count each complete line once",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-count-whole-lines-result.png",
+      "kind": "image",
+      "sha256": "6e0b0771c88099ccb538f5ad50bd2d16a82026d1043b9d745c9f54a9de22f4c2"
+    },
+    {
+      "id": "resource-5e38cc83a5539a3c781fb343",
+      "title": "Keep both lines until you compare them",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-read-in-pairs-desk.png",
+      "kind": "image",
+      "sha256": "119009691debe89a34b34d980b0af2757f7c681c6349e5a8df093c9eaf1145cd"
+    },
+    {
+      "id": "resource-d64907e26f863c2a6357afdd",
+      "title": "Check the headings",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-read-in-pairs-result.png",
+      "kind": "image",
+      "sha256": "adf475b4f3861f967654b52b36736722574a3f352b6528eaa50073bb8082b4e9"
+    },
+    {
+      "id": "resource-c752f0e3a25c7ad6c5f9ea5f",
+      "title": "Move down only after a match",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-first-changed-line-desk.png",
+      "kind": "image",
+      "sha256": "f806ee88b9b1dae63688dbbdead1240a7643df60d4ed868149c39f9471b79ea2"
+    },
+    {
+      "id": "resource-7a6eca82572cf5bdff920d8d",
+      "title": "Give the printer the actual words",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-first-changed-line-result.png",
+      "kind": "image",
+      "sha256": "062571f445458224ccc35f2b1e54e71f986badeec61af7c162ff8541b8b904b4"
+    },
+    {
+      "id": "resource-d45100ca64848054df5d54aa",
+      "title": "After the fourth pair",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-a-shorter-copy-desk.png",
+      "kind": "image",
+      "sha256": "932a740fc88d96bed12c407579c15db91d948a083f40d25d3713cbfe4093f5ac"
+    },
+    {
+      "id": "resource-1f85155cfad5d3780bd85d36",
+      "title": "Which stream still has text?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-a-shorter-copy-result.png",
+      "kind": "image",
+      "sha256": "e9411fa61d251899accf40a62c2b152cf9891f8d34f75863991e0470e4118e36"
+    },
+    {
+      "id": "resource-14cd4e5e9da68faadd14ca15",
+      "title": "Can you put the cursor on line three?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-an-empty-line-desk.png",
+      "kind": "image",
+      "sha256": "5a275c03abffee1ef93133dd9e6d918a52731c9c9ab05354c697050daa644d67"
+    },
+    {
+      "id": "resource-da851beff934aa98a3f4530d",
+      "title": "Empty line or end of file?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-an-empty-line-result.png",
+      "kind": "image",
+      "sha256": "2ff60f392f02aa688d9a221ee149e278e1e8504fc661eb274e8e90c8036a890e"
+    },
+    {
+      "id": "resource-1c3d96a4fd249843152d2758",
+      "title": "Name the outcome of one pair",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-paired-read-results-desk.png",
+      "kind": "image",
+      "sha256": "c93812c080ac23971986842375bddde4a6f86732fa4d79ead88d5591293116ff"
+    },
+    {
+      "id": "resource-fa594f5dfd7a09f77b6de185",
+      "title": "The line after the change",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-paired-read-results-result.png",
+      "kind": "image",
+      "sha256": "d4294da1bc7ba2f3f4bb4b63e68a39c404f1909bffb454683e21b290278de851"
+    },
+    {
+      "id": "resource-14ceaca6f1d88750225fc385",
+      "title": "Turn left or take the lift?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-point-to-the-column-desk.png",
+      "kind": "image",
+      "sha256": "230da190a1fb7ec3ff01526b4f797594de2ad17637ba2a215e62206a97f9a937"
+    },
+    {
+      "id": "resource-2ab634395860f8beb8bc951d",
+      "title": "The editor and the array",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-point-to-the-column-result.png",
+      "kind": "image",
+      "sha256": "7d3b195e8393ddc1fb225a1ec5f5afc810125e241a786f421389823c9b633b0b"
+    },
+    {
+      "id": "resource-5a66df3c1b64ee8ef11d067f",
+      "title": "Where did the extra space go?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-a-space-apart-desk.png",
+      "kind": "image",
+      "sha256": "fce7b7198d11b087f0e85bf40a6a6e3c34a43756f8fd91c0e9333dc3e63b86f2"
+    },
+    {
+      "id": "resource-db56c9a5b3d939c86b9ca0e7",
+      "title": "Name a character you cannot see",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-a-space-apart-result.png",
+      "kind": "image",
+      "sha256": "d4a734d6d27c08127cedb77ac07640f060de86e55569ad47549bfc6ec77947b6"
+    },
+    {
+      "id": "resource-2083dd56c190366c534f010f",
+      "title": "What occupies column eight?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-a-line-ends-desk.png",
+      "kind": "image",
+      "sha256": "72102bf78f3b576387e4ec96e941697801df9e209c9be431405e8c8d4219fae6"
+    },
+    {
+      "id": "resource-60709120931971db493d8b2b",
+      "title": "The line ends but the file continues",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-a-line-ends-result.png",
+      "kind": "image",
+      "sha256": "0ba8bbb0be7bc857944687f0f6dda23bba953da6c55d6359fde48c20e7ac0067"
+    },
+    {
+      "id": "resource-349a7a6031839aa01f687301",
+      "title": "Follow the lift down one place",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-out-of-step-desk.png",
+      "kind": "image",
+      "sha256": "622ed23cdba50cab1f91b13c8ec496df05137426741df293058ab68da845ebd6"
+    },
+    {
+      "id": "resource-f3c94d70034bb92f775112e1",
+      "title": "What did we count?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-out-of-step-result.png",
+      "kind": "image",
+      "sha256": "5d07d10632bfd6d60b595f6834d6ca636c512a69004cb993ec998891ecdf7a87"
+    },
+    {
+      "id": "resource-f8a1caebf2a3404bffabc5a6",
+      "title": "Which reader had a problem?",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-which-input-desk.png",
+      "kind": "image",
+      "sha256": "af01e719152eb5b7f5a874923d0924f7510e63d0ab21b337c7682a2d3117498d"
+    },
+    {
+      "id": "resource-a77b03e9eeb3a8975874c9eb",
+      "title": "A useful message has a filename",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-which-input-result.png",
+      "kind": "image",
+      "sha256": "72c2fc43f137484d353850a012a861ece5083bd0523f2ea11333ac4a41e6c8dc"
+    },
+    {
+      "id": "resource-8af5d8aa620cb7d8b837b4f2",
+      "title": "Read the command in order",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-compare-lines-desk.png",
+      "kind": "image",
+      "sha256": "e0533b33f2598791818a2e8d270cb4905eeae07ab769062305c6cbc2b120dec2"
+    },
+    {
+      "id": "resource-0d0bc77d67c5d437b3de580f",
+      "title": "Read the first difference back",
+      "topic": "computer-to-c-compare-lines",
+      "path": "content/assets/illustrations/office-video/line-compare-lines-result.png",
+      "kind": "image",
+      "sha256": "4adb99a24862b2d091f7b98276fd328323caa934f4919bb1cc58f7b99e5c3654"
+    },
+    {
+      "id": "resource-8bb8facc880e686ea443c8cc",
+      "title": "paired-lines.h — Read two complete short lines and describe each possible result.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/paired-lines.h",
+      "kind": "example",
+      "sha256": "ada6693642713367be208861d729c668cb6893646c5e620b7fb7a03a7b295d27"
+    },
+    {
+      "id": "resource-77f255178b23d51c4ad80ecb",
+      "title": "paired-lines.c — Keep file ownership, paired reads and text positions consistent across the comparison exercises.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/paired-lines.c",
+      "kind": "example",
+      "sha256": "d52be82b53671fb1b470405f8bf3a1416a0bd09c43b31f29e3efee22d3921ed2"
+    },
+    {
+      "id": "resource-18464d9beb819f55e1432654",
+      "title": "last-caption.csv — The last photo is absent. The four earlier lines agree with the reference.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/last-caption.csv",
+      "kind": "example",
+      "sha256": "08d751b842740b0c2139a0bfbc4397dd88c2ec7ca637d86421ccf747a9a5e2ff"
+    },
+    {
+      "id": "resource-f3ab84697b9960c3ea6bc4a1",
+      "title": "spaced-lobby.csv — There are two spaces between Lift and lobby. Leave both in place.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/spaced-lobby.csv",
+      "kind": "example",
+      "sha256": "fa8812862ced26a8f4cfde5dc9d3b069383de027f65ad1b204c6b054f2d9473a"
+    },
+    {
+      "id": "resource-c6492ca1d1e2af4e899d54a2",
+      "title": "quoted-lobby.csv — The quotes mark the title field. The displayed caption remains Lift lobby.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/quoted-lobby.csv",
+      "kind": "example",
+      "sha256": "c13e2c17b7282cb33cd1735a6ef099ce4a562edeae2c481b58b6151105948d46"
+    },
+    {
+      "id": "resource-7c076d3f701f99fb522acf56",
+      "title": "pause-before-lift.txt — An empty line separates the entrance and lift. Each blank line counts.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/pause-before-lift.txt",
+      "kind": "example",
+      "sha256": "b1ec5f1b78341da05535c9351078a6161fc2cbad73c33d8f19ca0e21cd7b11cb"
+    },
+    {
+      "id": "resource-b637e79158e188d7c306c568",
+      "title": "long-entrance.txt — Line 2 is deliberately too wide for the short line reader.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/long-entrance.txt",
+      "kind": "example",
+      "sha256": "5201647c7baead6b31fd61f0088f0bb5ab8f447607db75d515a240d80b801789"
+    },
+    {
+      "id": "resource-0c80cbdc3f47156e2f2ce515",
+      "title": "lobby-note.txt — A second difference near the end lets you practise finding more than the first change.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/lobby-note.txt",
+      "kind": "example",
+      "sha256": "d0259c272ecaa6cfabde08ae40eb8fdf923300a6cc3cad90e691082ec83c8a2b"
+    },
+    {
+      "id": "resource-48a6dd177cf2c353ecb66a0f",
+      "title": "which-line.c — Compare the text at the same position in two lists.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/which-line.c",
+      "kind": "example",
+      "sha256": "af8208c0cd1b11fe45c1747861fad85041e31c282e15cb9a4889b2af7f90ce4e"
+    },
+    {
+      "id": "resource-957a805d68f302fbdffc52e7",
+      "title": "open-the-pair.c — Keep a separate position in each file and close both streams.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/open-the-pair.c",
+      "kind": "example",
+      "sha256": "d2c0bf75099c5b457608aaea3cbe82a0168dadcdd39492a9f14f7aa68231542d"
+    },
+    {
+      "id": "resource-4553284eb3756dec664404f0",
+      "title": "read-the-heading.c — Recognise the end of a line inside a C string.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/read-the-heading.c",
+      "kind": "example",
+      "sha256": "c74f4d0443bf7f45b0742224702c7234ddc3ce45750f4febde48f16bc3f5ccb6"
+    },
+    {
+      "id": "resource-0fa749f87547731455e583cc",
+      "title": "half-a-heading.c — Distinguish an input buffer from a whole line.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/half-a-heading.c",
+      "kind": "example",
+      "sha256": "4da377fe0b5af6a767e3761204bce11be8654f548d741a347d4b797028fdcd92"
+    },
+    {
+      "id": "resource-d6a548f8bdd8211ab91ded21",
+      "title": "count-whole-lines.c — Tell a complete short line from an unreadable one or the end of input.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/count-whole-lines.c",
+      "kind": "example",
+      "sha256": "3f639d7496200b9d50881a9a489737a58d0cd61acebb38d2b7968e35c34ff6bf"
+    },
+    {
+      "id": "resource-1e74e5308c64bde1831a8a29",
+      "title": "read-in-pairs.c — Advance each stream exactly once before comparing the text.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/read-in-pairs.c",
+      "kind": "example",
+      "sha256": "10c8b838dde99794b0fc7d33339c1be897e5fa171fe03206db860c23eae31d44"
+    },
+    {
+      "id": "resource-9df6368c4305926deacf56d5",
+      "title": "first-changed-line.c — Repeat a pair of reads and report the first difference.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/first-changed-line.c",
+      "kind": "example",
+      "sha256": "02105f08f8c03cbe494cf8cb8df30c974c3199ab1737dd5f4fb761624f6fe50b"
+    },
+    {
+      "id": "resource-0d536336269f4dea53282fef",
+      "title": "a-shorter-copy.c — Distinguish two matching endings from an extra line in either file.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/a-shorter-copy.c",
+      "kind": "example",
+      "sha256": "ef2e15643a83d4fbfd8e851e49e20ae3f2760ed4a00b84164d07aa98507a7859"
+    },
+    {
+      "id": "resource-f77fb6c6388ecc773a58d143",
+      "title": "an-empty-line.c — Distinguish an empty string from a stream with no more lines.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/an-empty-line.c",
+      "kind": "example",
+      "sha256": "a32e982f6a1b05be78f5f484622e2e7b1b87fbfa3997b9440ba3b8ad4ec420f1"
+    },
+    {
+      "id": "resource-0c7a6e369af2a0c304f26b3d",
+      "title": "paired-read-results.c — Use a named result to separate matching lines, changed text, endings and input problems.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/paired-read-results.c",
+      "kind": "example",
+      "sha256": "7cf5fa9dda03183ee38aa5980e16bcba4df91df7975e49035b870c746936b555"
+    },
+    {
+      "id": "resource-a0e25fb9678e985be7c5dd84",
+      "title": "point-to-the-column.c — Turn an array index into a column a reader can find.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/point-to-the-column.c",
+      "kind": "example",
+      "sha256": "69b1972fb7e84da75441952c1c0d81987a867a3af85a9d198542c114199bcbb4"
+    },
+    {
+      "id": "resource-8861b9a183d75175fe4887fb",
+      "title": "a-space-apart.c — Locate a spacing difference without stripping the original text.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/a-space-apart.c",
+      "kind": "example",
+      "sha256": "11154067b328ea2160f6c5d3601c9714b5e22fbeb1131b24d10745857a03ce07"
+    },
+    {
+      "id": "resource-6391df637f6f68416037b1f7",
+      "title": "a-line-ends.c — Distinguish the end of one line from the end of a whole file.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/a-line-ends.c",
+      "kind": "example",
+      "sha256": "25f72e3a63c933beed6020e68c33fe322baa16c5ab285b0d2a9127588a398f26"
+    },
+    {
+      "id": "resource-ddb9eb630023e66526ef28e8",
+      "title": "out-of-step.c — Report unequal positions without claiming that all later photographs changed.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/out-of-step.c",
+      "kind": "example",
+      "sha256": "ee663f077044795d4b96b88ec7fa4594b1e44802ffda349005d0f02863fc3240"
+    },
+    {
+      "id": "resource-45cacbda506e981dbb1ee189",
+      "title": "which-input.c — Report a rejected line separately from a read error on either stream.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/which-input.c",
+      "kind": "example",
+      "sha256": "6cfd7e346aa971f27bbcf697f376639b1cf96bcd1c2f1330b6f133e4d0ce807a"
+    },
+    {
+      "id": "resource-00447891cbab02be4c4c61bd",
+      "title": "compare-lines.c — Report the first difference and distinguish it from a failed comparison.",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/compare-lines.c",
+      "kind": "example",
+      "sha256": "03a11eed03714f8ddb032201ace0d34cc62b443a9b38716dca096dee628d5681"
+    },
+    {
+      "id": "resource-36235d0a672f6d9d019d0f7a",
+      "title": "row.c — Line reader",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/row.c",
+      "kind": "example",
+      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+    },
+    {
+      "id": "resource-9735461105580c9e7c1b53ad",
+      "title": "row.h — Line reader",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/row.h",
+      "kind": "example",
+      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+    },
+    {
+      "id": "resource-e50cbe7ec7a67c81f49afd34",
+      "title": "approved-prints.csv — Photo catalogue",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/approved-prints.csv",
+      "kind": "example",
+      "sha256": "7e8f09828334f7517c372825ad6c77022c956ff8a457c108f3fc7268b344b1df"
+    },
+    {
+      "id": "resource-f87b73f3ffd8667596ebbc58",
+      "title": "short-lobby.csv — Photo catalogue",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/short-lobby.csv",
+      "kind": "example",
+      "sha256": "f4a75cb7466c58865cf719acd6568b68fbfa264d2a10a66050057b8b4dcecb64"
+    },
+    {
+      "id": "resource-addcae2d556f4ffcbf4bd3e9",
+      "title": "missing-lobby.csv — Photo catalogue",
+      "topic": "computer-to-c-compare-lines",
+      "path": "labs/native/picture-records/missing-lobby.csv",
+      "kind": "example",
+      "sha256": "9a6acbb0115af719484dd01f649c4e8a7b62251cd36d6b98899098dcc5f23de3"
+    }
+  ]
+}

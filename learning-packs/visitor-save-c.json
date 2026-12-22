@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-save-c",
+  "title": "Save a table of scores as text",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-f310c9c7caf6f0e4beaad8ba",
+      "title": "Save a table of scores as text",
+      "topic": "visitor-save-c",
+      "path": "content/start/visitor-save-c/index.md",
+      "kind": "guide",
+      "sha256": "2bd5a7733d9d6bf7f1d591f909942cef7c19e40895e802f904a0ce6c703feed0"
+    },
+    {
+      "id": "resource-6c0ef042c714f5aa2d6287c6",
+      "title": "Prepare write_table.c",
+      "topic": "visitor-save-c",
+      "path": "content/start/visitor-save-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "cd01956403a0c8f528bca8e468fd72832492f923942a813541a7bd41879cd282"
+    },
+    {
+      "id": "resource-d56dc2ed6fb6e99bb3dbb953",
+      "title": "Which file will the program create?",
+      "topic": "visitor-save-c",
+      "path": "content/start/visitor-save-c/01-two-lines.md",
+      "kind": "lesson",
+      "sha256": "523c4ff97b3d5170936fc4b7b70fc6a5e7d601a646cbb6ce86472f33ba2c4965"
+    },
+    {
+      "id": "resource-d61c356a14e58f3f5fac11cb",
+      "title": "What protects an earlier result?",
+      "topic": "visitor-save-c",
+      "path": "content/start/visitor-save-c/02-new-slip.md",
+      "kind": "lesson",
+      "sha256": "38fddaa7c74c100e75d246ed955779560186389f4d03b7974bcc28e0bf70379d"
+    },
+    {
+      "id": "resource-c29e3b2f2f19f77a8cdb0ad7",
+      "title": "How is open failure detected?",
+      "topic": "visitor-save-c",
+      "path": "content/start/visitor-save-c/03-reopen-slip.md",
+      "kind": "lesson",
+      "sha256": "8fb368d7f3887fa5d4b956ec5f021bd765f66a3be3338bff8c8ca18fc5f373e3"
+    },
+    {
+      "id": "resource-63b302822c53cad090fe2c2a",
+      "title": "How many rows should appear?",
+      "topic": "visitor-save-c",
+      "path": "content/start/visitor-save-c/04-save-pair.md",
+      "kind": "lesson",
+      "sha256": "aac176488225779c5c1b3d1269d670eb17ec0ecd5fb6ea53cfc92c5a56bd80a3"
+    },
+    {
+      "id": "resource-0efdbb3acfb7b7eafc77a173",
+      "title": "Which value comes first?",
+      "topic": "visitor-save-c",
+      "path": "content/start/visitor-save-c/05-refuse-pair.md",
+      "kind": "lesson",
+      "sha256": "607aa16cdf63fc47a9e08779ee834043cfd2a8c20107e82e4ca0f3ce85990d08"
+    },
+    {
+      "id": "resource-d142794037097c507889006f",
+      "title": "What happens when a write fails?",
+      "topic": "visitor-save-c",
+      "path": "content/start/visitor-save-c/06-compare-slips.md",
+      "kind": "lesson",
+      "sha256": "687aaaf0a27060a26c54e43841df64e8888e6b1495756723384d361276bac525"
+    },
+    {
+      "id": "resource-eab2629c2844d2fe457946ac",
+      "title": "Can closing change the outcome?",
+      "topic": "visitor-save-c",
+      "path": "content/start/visitor-save-c/07-confirm-copy.md",
+      "kind": "lesson",
+      "sha256": "767c81b5e4ff19fcb821dbc22bebdc01a6d28b189a06530770348effef326bb7"
+    },
+    {
+      "id": "resource-dbacb4daf40540c6e6a7da9f",
+      "title": "Does the exit status agree with the message?",
+      "topic": "visitor-save-c",
+      "path": "content/start/visitor-save-c/08-verify-copy.md",
+      "kind": "lesson",
+      "sha256": "5ce14e9e174b826bcba84582f0da839525f6c9ef32ef432b1c6ea57b314a919a"
+    },
+    {
+      "id": "resource-cb2c762f54d30e6b7cf766e5",
+      "title": "Episode 677 · Which file will the program create?",
+      "topic": "visitor-save-c",
+      "path": "content/videos/scripts/meet-umicom/677-two-lines.md",
+      "kind": "guide",
+      "sha256": "73f8225ffc0af2a981e0db33a19c9c4b64142a4669dd62c0fb2000aebdf1fc06"
+    },
+    {
+      "id": "resource-2d164294a8ae2f5114f5c688",
+      "title": "Episode 678 · What protects an earlier result?",
+      "topic": "visitor-save-c",
+      "path": "content/videos/scripts/meet-umicom/678-new-slip.md",
+      "kind": "guide",
+      "sha256": "2a45c7340e350a886836e4acd34b9ee5ecbd92d5416322e1a2fad672c449bd1a"
+    },
+    {
+      "id": "resource-e68b0c588dd6c71c1b66ba9b",
+      "title": "Episode 679 · How is open failure detected?",
+      "topic": "visitor-save-c",
+      "path": "content/videos/scripts/meet-umicom/679-reopen-slip.md",
+      "kind": "guide",
+      "sha256": "3b7bb0661045e8d40335a924dd929eff0d356c6aad4e78efa7db8d3619bef619"
+    },
+    {
+      "id": "resource-051294d2c4ddcb56aecb50dd",
+      "title": "Episode 680 · How many rows should appear?",
+      "topic": "visitor-save-c",
+      "path": "content/videos/scripts/meet-umicom/680-save-pair.md",
+      "kind": "guide",
+      "sha256": "3666d2915a3717e864532550a8b1f4e3c33fb1c0c83482492a09333b0acbc463"
+    },
+    {
+      "id": "resource-2ac0a7ab8f678c1ab69d464b",
+      "title": "Episode 681 · Which value comes first?",
+      "topic": "visitor-save-c",
+      "path": "content/videos/scripts/meet-umicom/681-refuse-pair.md",
+      "kind": "guide",
+      "sha256": "0f682443fbf7967d7a0eb4078d2f60232cc7f1b6e670f701994b75eb5bbb4b76"
+    },
+    {
+      "id": "resource-c2fe1a66f01a1a02d1f40072",
+      "title": "Episode 682 · What happens when a write fails?",
+      "topic": "visitor-save-c",
+      "path": "content/videos/scripts/meet-umicom/682-compare-slips.md",
+      "kind": "guide",
+      "sha256": "5325bfaefc795d0b494bf4831e2f1949bd689e3b013c998a5795c27afe84cdc0"
+    },
+    {
+      "id": "resource-88b763ec56dc6d686a9d98e0",
+      "title": "Episode 683 · Can closing change the outcome?",
+      "topic": "visitor-save-c",
+      "path": "content/videos/scripts/meet-umicom/683-confirm-copy.md",
+      "kind": "guide",
+      "sha256": "b46dcbf8ea2f8b29d99db06d6eecce7513201c1a070f21a1b46928375149a9fb"
+    },
+    {
+      "id": "resource-61374dfd996f74595452b51c",
+      "title": "Episode 684 · Does the exit status agree with the message?",
+      "topic": "visitor-save-c",
+      "path": "content/videos/scripts/meet-umicom/684-verify-copy.md",
+      "kind": "guide",
+      "sha256": "0e3bbacee279a26596e7d63446fd975922ce7652e07ace26252ea5833d1d3e12"
+    },
+    {
+      "id": "resource-a5cccfc84ac77f886a02a0b3",
+      "title": "write_table.c",
+      "topic": "visitor-save-c",
+      "path": "content/labs/native/c-workshop/write_table.c",
+      "kind": "example",
+      "sha256": "d97a60e572594a3c529c1e223c443f39dc2146a4dd77ea6dfa11aaf817fa42d1"
+    },
+    {
+      "id": "resource-23412f62cc4193f32a090981",
+      "title": "Save a table of scores as text · expected display",
+      "topic": "visitor-save-c",
+      "path": "content/assets/illustrations/c-workshop/write_table/output.svg",
+      "kind": "image",
+      "sha256": "7bd7362d151b21f7dd9336d39c6b145f5ad8ca9e9d756e63ecfccbce2ebb96de"
+    },
+    {
+      "id": "resource-84147b9cf4bfa97cb33cba95",
+      "title": "Which file will the program create? · source",
+      "topic": "visitor-save-c",
+      "path": "content/assets/illustrations/c-workshop/write_table/step-1.svg",
+      "kind": "image",
+      "sha256": "f3b5eee93979b49aa49faaaf091488ff8bfc494c873cb5d770b3ea7820ec221d"
+    },
+    {
+      "id": "resource-db864b2881b0047fbbed0907",
+      "title": "What protects an earlier result? · source",
+      "topic": "visitor-save-c",
+      "path": "content/assets/illustrations/c-workshop/write_table/step-2.svg",
+      "kind": "image",
+      "sha256": "46c3fe0f9851e7c484bff32c2c8bdb396c83f3c986406d8c5dbd8e8b448e8199"
+    },
+    {
+      "id": "resource-16d8d5d48d2433464118487a",
+      "title": "How is open failure detected? · source",
+      "topic": "visitor-save-c",
+      "path": "content/assets/illustrations/c-workshop/write_table/step-3.svg",
+      "kind": "image",
+      "sha256": "0dad36ffd24e651d8f28c32ae840d0d186c05cdc6ebe31ce0ef3e826955fb6f9"
+    },
+    {
+      "id": "resource-82fa78415d66decfbba12c0b",
+      "title": "How many rows should appear? · source",
+      "topic": "visitor-save-c",
+      "path": "content/assets/illustrations/c-workshop/write_table/step-4.svg",
+      "kind": "image",
+      "sha256": "2034168bc3aa0cc39c11db0d736854efdb358b2737a30c86625de8273748db56"
+    },
+    {
+      "id": "resource-455199edba93b3f6cf068e29",
+      "title": "Which value comes first? · source",
+      "topic": "visitor-save-c",
+      "path": "content/assets/illustrations/c-workshop/write_table/step-5.svg",
+      "kind": "image",
+      "sha256": "85b34c0faaa82221053a35d9b8e64617e8e5a16812b260c698d261a39485b7e8"
+    },
+    {
+      "id": "resource-bfc3de9bc70ebf5dba564717",
+      "title": "What happens when a write fails? · source",
+      "topic": "visitor-save-c",
+      "path": "content/assets/illustrations/c-workshop/write_table/step-6.svg",
+      "kind": "image",
+      "sha256": "74f47678e935053d8b9e5295295a5cad74410b3e6ffec905a4402916fb03b9e2"
+    },
+    {
+      "id": "resource-ea979bcf9dc767807d1526e4",
+      "title": "Can closing change the outcome? · source",
+      "topic": "visitor-save-c",
+      "path": "content/assets/illustrations/c-workshop/write_table/step-7.svg",
+      "kind": "image",
+      "sha256": "434560fcf25603488a5b761ac517e0a037c37b66afa30d2c2c70eb08cb6b01af"
+    },
+    {
+      "id": "resource-7244aec8eeae6bbb01d78dc3",
+      "title": "Does the exit status agree with the message? · source",
+      "topic": "visitor-save-c",
+      "path": "content/assets/illustrations/c-workshop/write_table/step-8.svg",
+      "kind": "image",
+      "sha256": "928a442b1c662c3d0bf0a904014120a52d509f8397736907933e7b1defba3c53"
+    }
+  ]
+}

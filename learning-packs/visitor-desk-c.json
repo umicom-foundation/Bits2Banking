@@ -1,0 +1,575 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-desk-c",
+  "title": "C fundamentals and data structures",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 4,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-d5c16eeba5964e50436c84ad",
+      "title": "C fundamentals and data structures",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/index.md",
+      "kind": "guide",
+      "sha256": "e4ed5a844e6c6adfd94a93bc277e71cd4ea1e71ad80e0da6b3db3899e2444ed7"
+    },
+    {
+      "id": "resource-ee4e31f49eabbc1ebbbb3ecc",
+      "title": "Declare an integer and print its value",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/01-desk-name.md",
+      "kind": "lesson",
+      "sha256": "81fbf3946d02bc8105a947435b5eb339dce04da613cb34c585932a518e71f17b"
+    },
+    {
+      "id": "resource-87a968e7bcb0137e463e063c",
+      "title": "Read one character",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/02-desk-letter.md",
+      "kind": "lesson",
+      "sha256": "2f96460178cbb0fcba877c0c0079c5684876b3c569001867122a186155dcdb87"
+    },
+    {
+      "id": "resource-0d8f44d43b4df68c8e2321b5",
+      "title": "Test a value with if",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/03-desk-if.md",
+      "kind": "lesson",
+      "sha256": "047a9e0ac5b8999a3cba43398b17b43a954c725bb3f9b2a56cb945f1d1c70690"
+    },
+    {
+      "id": "resource-5b3df94fcf40f5c62c08083c",
+      "title": "Choose one of two results",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/04-desk-choice.md",
+      "kind": "lesson",
+      "sha256": "a377a35a03557f0fdb7e2879b8a6449d476036e0e800541daafd31b34754e421"
+    },
+    {
+      "id": "resource-df78010d838297a59dff6f58",
+      "title": "Distinguish less, equal and greater",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/05-desk-status.md",
+      "kind": "lesson",
+      "sha256": "e3f5e2cd8aa4601b001a7e1fbfbe5b899eb135bdcca9e9e45eef524fe96d4510"
+    },
+    {
+      "id": "resource-6874d5c42fd1f078c41dc6c9",
+      "title": "Follow a while loop",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/06-desk-while.md",
+      "kind": "lesson",
+      "sha256": "b6e119a90d67db556380d5ae3f8431516a94a630b3fe79aa2a3317be1f2d8099"
+    },
+    {
+      "id": "resource-02d8b65ee460ead38236280d",
+      "title": "Add three scores with a for loop",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/07-desk-for.md",
+      "kind": "lesson",
+      "sha256": "e6059d4224715f733849acbd72e0c6e2861f87e28084c0cadfc1346b6350cc6c"
+    },
+    {
+      "id": "resource-a3f407c66100946cc981f205",
+      "title": "Use switch to examine a character",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/08-desk-menu.md",
+      "kind": "lesson",
+      "sha256": "9cc43d7544ac730812e03f8f25255dc2b9821b852f78e3ca851018e2d4630c9f"
+    },
+    {
+      "id": "resource-146116117e1991cbf773dc6d",
+      "title": "Return a mean from a function",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/09-desk-function.md",
+      "kind": "lesson",
+      "sha256": "a6406f874d894787c4a205a12030b1b44de3c3353ac8f78965d1e2669b553490"
+    },
+    {
+      "id": "resource-1f157f6cbff1616d19fd9f70",
+      "title": "Keep a total and count together",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/10-desk-object.md",
+      "kind": "lesson",
+      "sha256": "281dd789505ba617ea57d02e3085dc5ab2c6d1db82802f22b7fc88e00a6c7398"
+    },
+    {
+      "id": "resource-7d040a975a3bec120844b740",
+      "title": "Count matching elements",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/11-desk-report.md",
+      "kind": "lesson",
+      "sha256": "5a1955cee9471bca09d3f52e37372fdf9c5687e3e2df32e6334ba531cb89f381"
+    },
+    {
+      "id": "resource-53ac3f6787b73bc71c48c832",
+      "title": "Read a complete line",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/12-desk-input.md",
+      "kind": "lesson",
+      "sha256": "f32f966b3a3eaf94d844a9fe987a63fb6134efc3ac805dbfbaf4244e7b3dbfc3"
+    },
+    {
+      "id": "resource-2ccca3aaeb0a6307481b6526",
+      "title": "Remove the oldest value from a queue",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/13-desk-queue.md",
+      "kind": "lesson",
+      "sha256": "0024c6aeca3e7780b3791ee460d5dd21e5e7123d2314a8c0a20794e86b24d022"
+    },
+    {
+      "id": "resource-0ba55d0c862b199585f7a54f",
+      "title": "Remove the newest value from a stack",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/14-desk-undo.md",
+      "kind": "lesson",
+      "sha256": "416843eab5a761952ae2b888089c520216495a55635d735a477e3fab441c5b90"
+    },
+    {
+      "id": "resource-92d9a77d0fb5225a438af789",
+      "title": "Sort a copy by insertion",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/15-desk-sort.md",
+      "kind": "lesson",
+      "sha256": "73ba60e7ec57f1dc1a4f9679eb448ba26a3fdf0d6d46b606764181ed7afbcffd"
+    },
+    {
+      "id": "resource-75de21e0ebb1a5718c9a1096",
+      "title": "Find the first occurrence",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/16-desk-search.md",
+      "kind": "lesson",
+      "sha256": "6284dbfafe4efd68a23d7ff9d685fc35dce92f83148616b4f93b1d0d027add14"
+    },
+    {
+      "id": "resource-f39d529f1def588e48f5a6d9",
+      "title": "Find two entries whose sum is zero",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/17-desk-pair.md",
+      "kind": "lesson",
+      "sha256": "4fafefb8d16036f56543dc5124f9a4781afe5834daf11f16cacfeeb70c9ab598"
+    },
+    {
+      "id": "resource-68780b848984ec69fbf8433f",
+      "title": "Read a text field in GTK 4",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/18-name-desk.md",
+      "kind": "lesson",
+      "sha256": "d616000023db939a255970c74b6aab7daef454d68e5d50b24d8f332b4e01e47c"
+    },
+    {
+      "id": "resource-60c4e204c18c40515b0fae32",
+      "title": "Check a decimal conversion",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/19-desk-count.md",
+      "kind": "lesson",
+      "sha256": "137a0d83ab40154aa96aec5fdd28093dcf54fde98629680bd73d8c2e30e4eac9"
+    },
+    {
+      "id": "resource-902313d978f1ff0ad156b0d8",
+      "title": "Handle an empty array before division",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/20-desk-flow.md",
+      "kind": "lesson",
+      "sha256": "8a17f4181c80a8d9d0dd2b00b87e93beef7c3f7d5ea0fbf0590dbfab89114829"
+    },
+    {
+      "id": "resource-449551df1ea93366b275643b",
+      "title": "Let the caller choose the output",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/21-desk-output.md",
+      "kind": "lesson",
+      "sha256": "f7800bc5194177209798bdedd37d2bbecbf38e985cfc044d2b76617a2229e9cd"
+    },
+    {
+      "id": "resource-695bc16ff3e2eae8ee5a3038",
+      "title": "Build one program from two C files",
+      "topic": "visitor-desk-c",
+      "path": "content/start/visitor-desk-c/22-desk-modules.md",
+      "kind": "lesson",
+      "sha256": "38816dc111af3ed45e05f43b742a18eb0108a43f701c21ebd7e5e539f6fe2175"
+    },
+    {
+      "id": "resource-cba825e1a40f8ac763f8b5a1",
+      "title": "variable.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/variable.c",
+      "kind": "example",
+      "sha256": "0f45f9238e279a544e399c75d3e828e0354f3166e9ee21ac916c7cd1c715a801"
+    },
+    {
+      "id": "resource-fe0a712b1302cd6485cfc0ba",
+      "title": "one_character.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/one_character.c",
+      "kind": "example",
+      "sha256": "cd3b994ba905f1ef52211c513fd76263cd320a3db4c33cae25a9c98ce3d1e335"
+    },
+    {
+      "id": "resource-7598ec9385b432c60b2eecce",
+      "title": "equal_value.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/equal_value.c",
+      "kind": "example",
+      "sha256": "e713e50a4cd27f9a6c1c83d766b05dd2aa6d171442ace25382e8b525fc1e4645"
+    },
+    {
+      "id": "resource-7c7baa27fe582de7f126371e",
+      "title": "two_paths.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/two_paths.c",
+      "kind": "example",
+      "sha256": "dfe3f0c054ff6613670afa7e5adb44dec00ec95bd430b7848c808b60ec690c60"
+    },
+    {
+      "id": "resource-d6430b1f8a4d6ab1aa349112",
+      "title": "three_paths.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/three_paths.c",
+      "kind": "example",
+      "sha256": "a79398ed197a99b8e259ba9bd83819ab9e149091e4c8650f9ffd144c4bd9bb0b"
+    },
+    {
+      "id": "resource-386f631751656bdd0fa8b405",
+      "title": "count_while.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/count_while.c",
+      "kind": "example",
+      "sha256": "adf98e7ace35ebbc0c104a5859d6197b6b42ef14b58bfb47e04b2a4d61deb3c9"
+    },
+    {
+      "id": "resource-203e320b001dd4ff69375c8f",
+      "title": "sum_for.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/sum_for.c",
+      "kind": "example",
+      "sha256": "46fd539d3a83f9f9d5647d0cc46a12e5ec144eaa9fa763314fd7b0ab3b843559"
+    },
+    {
+      "id": "resource-72c7af3664e363bafb817958",
+      "title": "character_case.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/character_case.c",
+      "kind": "example",
+      "sha256": "c00c84f621737b7a6280856f37b62353108884cf4b644258b00d17943c82f001"
+    },
+    {
+      "id": "resource-ab234442cd9f6df8df69a8e4",
+      "title": "mean_function.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/mean_function.c",
+      "kind": "example",
+      "sha256": "6a0a5a09bbccd2b6db4c5b077568b5b740247302e5863a8ba6e4bd47bd95a24f"
+    },
+    {
+      "id": "resource-3aba9aa88579f7cf62cd0746",
+      "title": "aggregate.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/aggregate.c",
+      "kind": "example",
+      "sha256": "75b808ee293f86b303fd4e747372cf60e5633e44661b59050eb4bc55cb1fac74"
+    },
+    {
+      "id": "resource-faf5d5b7560d92f77b87671d",
+      "title": "count_equal.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/count_equal.c",
+      "kind": "example",
+      "sha256": "1e7787b58b2815707aeeb9909f9910429d46b40782ae3f1ef5ff4db8e0f08ce5"
+    },
+    {
+      "id": "resource-0f454b8f044f7740148ae5ad",
+      "title": "read_text.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/read_text.c",
+      "kind": "example",
+      "sha256": "74c54da92c4aab5d88dfe67458eaa4a14fe6ce0bd7bbc2914cb7f9dce8eb7865"
+    },
+    {
+      "id": "resource-b41a3d48a3299cd2185b4b47",
+      "title": "first_in.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/first_in.c",
+      "kind": "example",
+      "sha256": "2a22548c50849716a8b824cd7ad69aab9227856646ef68bb349e6348d62b942b"
+    },
+    {
+      "id": "resource-319587918d3b56a30f2600d9",
+      "title": "last_in.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/last_in.c",
+      "kind": "example",
+      "sha256": "e49973c5a87212f42b95a7f40b3073841c3327036855c59f54e33be06a9d26b8"
+    },
+    {
+      "id": "resource-1e820237ec1bef306b59a3eb",
+      "title": "insert_copy.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/insert_copy.c",
+      "kind": "example",
+      "sha256": "b6a43b722725ad8b1585a009d712d9503b2ba3419c46f1c631eba8341e8e3c1c"
+    },
+    {
+      "id": "resource-ca8c6e7c5270ff5e2b742007",
+      "title": "first_equal.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/first_equal.c",
+      "kind": "example",
+      "sha256": "8634201e34e2f7c60ebaece55a83176dcf880af1fa2b4ca7f3177199b17884f1"
+    },
+    {
+      "id": "resource-0f0b443cc383acad205af7b5",
+      "title": "zero_pair.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/zero_pair.c",
+      "kind": "example",
+      "sha256": "c507cc991a16ece267a3d8a2c3749353e3c22ba477f05f9ede70fa3ea1dea17b"
+    },
+    {
+      "id": "resource-5007112038cb2ba70d51f773",
+      "title": "entry_text.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/entry_text.c",
+      "kind": "example",
+      "sha256": "d08e333a80787bf3a3cf5aaf8074050235d39e78e4a42b4d034cf5c09373d7d0"
+    },
+    {
+      "id": "resource-c15d23bc6361e0e659d041f4",
+      "title": "parse_decimal.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/parse_decimal.c",
+      "kind": "example",
+      "sha256": "5cbb194dfd4fa312c33f085240d26256dbfad0979b20ddd067d1ad2fcf65c9d5"
+    },
+    {
+      "id": "resource-2740fa729ffd1d519bd6f72b",
+      "title": "guard_mean.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/guard_mean.c",
+      "kind": "example",
+      "sha256": "53cba7fa9e8e3162a959c177bc2e3518065db0e54f59533d5cf7106a1e20ad5f"
+    },
+    {
+      "id": "resource-4cf5c776f8978330c9acbcc2",
+      "title": "callback.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/callback.c",
+      "kind": "example",
+      "sha256": "3bb6b574545f8ddc3c75a334bacb37016bda68e5c2cb22b77e9d290a4d915c81"
+    },
+    {
+      "id": "resource-9437a3213ac30c133d0f9eae",
+      "title": "mean.h",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/mean.h",
+      "kind": "example",
+      "sha256": "8d7a4248036ef3f6a2d7ad3593eed8d9a6327e9ece7cc7ebcc8be79c316dac2e"
+    },
+    {
+      "id": "resource-1384ce2bbeb88ec2a2ae62ec",
+      "title": "mean.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/mean.c",
+      "kind": "example",
+      "sha256": "ac1d54cf6331f3a9dc7683cf39e34f2fd871724a26a3b70288683409ec4ef7b0"
+    },
+    {
+      "id": "resource-f3b5949ed4fa066319a8155c",
+      "title": "use_mean.c",
+      "topic": "visitor-desk-c",
+      "path": "content/labs/native/c-workshop/use_mean.c",
+      "kind": "example",
+      "sha256": "c68560adf20fd167c6dec51a08032c1d7d366fc9ab3d433a31fd65c15668b2ca"
+    },
+    {
+      "id": "resource-67b27c334dd686a6bf13d822",
+      "title": "Declare an integer and print its value · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/variable/output.svg",
+      "kind": "image",
+      "sha256": "179914bee24d2ff28e9b479f0ee3fde0e489d38b99cfcdf77fe6d91f27182d5c"
+    },
+    {
+      "id": "resource-010a2817bd43144e1f6e7a0c",
+      "title": "Read one character · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/one_character/output.svg",
+      "kind": "image",
+      "sha256": "ece100273793087a6068bdf0f050ade5330c6e437db91828b7fe1d4e77f11007"
+    },
+    {
+      "id": "resource-379db3fa992c52f472f9a38a",
+      "title": "Test a value with if · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/equal_value/output.svg",
+      "kind": "image",
+      "sha256": "6d857b9300afed0d5b27a1d653e15fbd4ee13216790bd7de14279b8aa8b187a9"
+    },
+    {
+      "id": "resource-45b9d47dc1e8b4011554eab1",
+      "title": "Choose one of two results · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/two_paths/output.svg",
+      "kind": "image",
+      "sha256": "d10cf224393b0592d1a9209b6840a138f1fbd880cc3a512fe96106c1899f5ccb"
+    },
+    {
+      "id": "resource-03458dd5e2c4c1b26fbe80a3",
+      "title": "Distinguish less, equal and greater · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/three_paths/output.svg",
+      "kind": "image",
+      "sha256": "cf6eb37449cec68612111047d320f870c3ffa4c670453644a3f36a5f8c499774"
+    },
+    {
+      "id": "resource-e4cc81a152f550a123e09866",
+      "title": "Follow a while loop · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/count_while/output.svg",
+      "kind": "image",
+      "sha256": "46dac41d2e144742594a7da5d9eed9380f59462977ecad2f788edab519c1682b"
+    },
+    {
+      "id": "resource-30ab68214a96df3a372d3b15",
+      "title": "Add three scores with a for loop · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/sum_for/output.svg",
+      "kind": "image",
+      "sha256": "7cf2f7ad2e2dba5f3274995d2edc2e21b6286d52cfa65ad59b5757b6b1cea31b"
+    },
+    {
+      "id": "resource-b750109c03f6012d8596564a",
+      "title": "Use switch to examine a character · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/character_case/output.svg",
+      "kind": "image",
+      "sha256": "db7af2cc135a7815e82c70cb491cf1c095e6e91465e2e4d99bb7ea970585e186"
+    },
+    {
+      "id": "resource-6352959b46692406bd76b1a9",
+      "title": "Return a mean from a function · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/mean_function/output.svg",
+      "kind": "image",
+      "sha256": "4a98f849d3e92da76b4151c44b19995d5383e826a112f9b38c4215b4da5da540"
+    },
+    {
+      "id": "resource-3c1527fc8f946cda03893530",
+      "title": "Keep a total and count together · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/aggregate/output.svg",
+      "kind": "image",
+      "sha256": "88dae0535197c1c535fc84f8df7bd7374c1aaa24e5baddd9d6ede923e6b28944"
+    },
+    {
+      "id": "resource-b13e7fb844d2f5449b0c29b5",
+      "title": "Count matching elements · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/count_equal/output.svg",
+      "kind": "image",
+      "sha256": "ac652f7f49ef540085713117d5bb97057e7f94be04ab8f26d7772e8f2fb30919"
+    },
+    {
+      "id": "resource-bcb614e4b00eccfc6829ae34",
+      "title": "Read a complete line · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/read_text/output.svg",
+      "kind": "image",
+      "sha256": "2fa3fe639f7a34b827484b6f27beec06f7925ab84e28562ac99630bb2cdd7d46"
+    },
+    {
+      "id": "resource-2518c77330fe46207cfe96ed",
+      "title": "Remove the oldest value from a queue · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/first_in/output.svg",
+      "kind": "image",
+      "sha256": "dcadb62d523a68c30aa260995cdb409e5ffb442080019b9859db1fa988c53f86"
+    },
+    {
+      "id": "resource-b482ce915ce311006be8e7b2",
+      "title": "Remove the newest value from a stack · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/last_in/output.svg",
+      "kind": "image",
+      "sha256": "aacb84bd1a27ca66822168354b86910f902784e56ff57cb1b66631b1b72a1864"
+    },
+    {
+      "id": "resource-e8e9e8755785a81ed39cfd92",
+      "title": "Sort a copy by insertion · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/insert_copy/output.svg",
+      "kind": "image",
+      "sha256": "b8b42bd3571c34dec936711d4e3b13b2756afd2b4e445d6dea9ccb9dd1420cb9"
+    },
+    {
+      "id": "resource-e9ce6f2352bf4fe54542d0f1",
+      "title": "Find the first occurrence · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/first_equal/output.svg",
+      "kind": "image",
+      "sha256": "0e3f69b0e7a989ec6996db429f335bb9ab792e1894c1717e0c13abf65ee87de9"
+    },
+    {
+      "id": "resource-5a5f180023541c6c30008107",
+      "title": "Find two entries whose sum is zero · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/zero_pair/output.svg",
+      "kind": "image",
+      "sha256": "62a30cc5c03e0021177865396ea82ecfecefebb084557ed46e7384b7fb96695a"
+    },
+    {
+      "id": "resource-49e690ef9e26a909c6096584",
+      "title": "Read a text field in GTK 4 · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/entry_text/output.svg",
+      "kind": "image",
+      "sha256": "872dd3948052843437d9d09d4ed539fb497a5f067184660229a4c605b4834cdb"
+    },
+    {
+      "id": "resource-e2ff51c0589653b44d6bcb11",
+      "title": "Check a decimal conversion · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/parse_decimal/output.svg",
+      "kind": "image",
+      "sha256": "d84089f7b6fa6accac5cbf86092036223e7845d585dd8c37e6816d6565887360"
+    },
+    {
+      "id": "resource-45aeac1144e32e73fcdaf88d",
+      "title": "Handle an empty array before division · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/guard_mean/output.svg",
+      "kind": "image",
+      "sha256": "5357e1b4f984808ad65c8a4a785eba98f294449591d1f9ec9bd4d8759961ae7f"
+    },
+    {
+      "id": "resource-b2eef2fe39492af749b68a98",
+      "title": "Let the caller choose the output · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/callback/output.svg",
+      "kind": "image",
+      "sha256": "91b3f7d0a1f72ba4951d9d841fa476fc4f7c1d96fba92325e2159f935ddaa659"
+    },
+    {
+      "id": "resource-47123a9e4a7c4747ce957b00",
+      "title": "Build one program from two C files · expected display",
+      "topic": "visitor-desk-c",
+      "path": "content/assets/illustrations/c-workshop/use_mean/output.svg",
+      "kind": "image",
+      "sha256": "fbae7cd23a1eccc190e870894651fd4c616f326461be88a2d12cb9247ddc5608"
+    }
+  ]
+}

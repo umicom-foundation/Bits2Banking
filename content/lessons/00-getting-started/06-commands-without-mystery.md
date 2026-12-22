@@ -3,6 +3,63 @@ hide:
   - footer
 ---
 
+# Read a file in a terminal
+
+Introduction to Computers · Lesson 6 of 8
+
+A terminal gives you a place to type commands and see the results. The **shell** is the program that reads those commands. We’ll ask it to open the folder you created and display one saved file.
+
+## 1. Open a terminal
+
+On Windows open Start, type `PowerShell` and open it. On Ubuntu open Terminal. On a Mac use Spotlight to find Terminal. Look for the **prompt**, where the shell is waiting for a command. The prompt may show your username or current folder. You don’t type that part.
+
+## 2. Open the Letters folder
+
+Enter one line at a time for your system. Stop if a command reports an error. If you chose a different folder in lesson 3, use its actual name here.
+
+**PowerShell**
+
+```powershell
+Set-Location -LiteralPath "$HOME\Letters"
+Get-Location
+Get-ChildItem -Name
+Get-Content -LiteralPath .\letters.txt
+```
+
+**Bash or zsh**
+
+```bash
+cd "$HOME/Letters"
+pwd
+ls
+cat letters.txt
+```
+
+![The shell lists two files called letter.txt and letters.txt.](../../assets/illustrations/computer-basics/file-terminal-1.png)
+
+*Only the commands and file list matter here. Your own prompt will show your working folder.*
+
+The first command changes the current folder. The second shows its path. The third lists the names there. The last reads the contents of the file. The order of the filenames can differ.
+
+![PowerShell displays ABC from letters.txt and A from letter.txt.](../../assets/illustrations/computer-basics/file-terminal-2.png)
+
+*A small difference in the filename selects a different file.*
+
+## 3. Identify the argument
+
+In `cat letters.txt`, `cat` is the command and `letters.txt` is an argument that tells it which file to read. In PowerShell, `-LiteralPath` tells `Get-Content` to use the filename exactly as written. The prefix `.\` means the current folder.
+
+## Check your understanding
+
+Which line came from the file? `ABC`. If you see A by itself, check whether you opened `letter.txt`. If the file isn’t listed at all, compare the current folder with the one in the editor’s Open window.
+
+[Course contents](index.md) · [Previous · Follow instructions and check the result](05-instructions-and-checking.md) · [Next · Follow a file request through the operating system](07-applications-os-and-kernel.md) · [Video script 10](../../videos/scripts/meet-umicom/10-read-the-note-in-a-terminal.md)
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/06-commands-without-mystery.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<span id="another-way-to-give-an-instruction"></span><span id="read-the-parts-separately"></span><span id="an-optional-read-only-practice"></span><span id="commands-have-consequences"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
 # Read the saved note from a terminal
 
 Introduction to Computers · Lesson 6 of 8
@@ -46,12 +103,20 @@ The last line printed by the third command matches the saved return note. These 
 
 [Previous · Apply a decision](05-instructions-and-checking.md) · [Course contents](index.md) · [Next · See how two applications read one file](07-applications-os-and-kernel.md)
 
+
+-->
 <!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+
+
 <!-- markdownlint-disable-next-line MD033 -->
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+
 <span id="another-way-to-give-an-instruction"></span><span id="read-the-parts-separately"></span><span id="an-optional-read-only-practice"></span><span id="commands-have-consequences"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
 
 [Original reading and activities](../../courses/computing-from-the-beginning/lessons/06-commands-without-mystery.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
 
+
+-->
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # Read a command before running it
 

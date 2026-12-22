@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/60-last-step.md
 
 PURPOSE:
-Stage the office demonstration for “When does it become a program I can run?”
+Demonstrate the link step with the program saved in episode 56.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,65 @@ LICENCE:
 MIT
 -->
 
+# When does it become a program I can run?
+
+**Episode 60** · Target 2:30 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · One object, two numbers
+
+*Adam points to variable.o in the folder. Sammy opens the terminal in that folder.*
+
+**Adam** “Sammy, if this one already has the instructions, why have we got to make another file?”
+
+**Sammy** “Remember your question about printf? We’ve got our part of the program. Now we need to connect it to the code that helps it start up and print the number.”
+
+## 0:25–1:15 · Give the result a different name
+
+*Show [Link the saved object](../../../assets/illustrations/c-workshop/build/link.svg) on @image1. Choose the PowerShell line and point to the new executable name.*
+
+**Sammy** “I’m going to use GCC again. Read the name immediately after gcc.”
+
+**Adam** “Variable dot o. We’re starting with the object.”
+
+**Sammy** “That’s right. This time we let GCC call the linker. I’ve called the result show so we can tell it apart from the one we made earlier.”
+
+**Adam** “Why hasn’t it printed seventy-two?”
+
+**Sammy** “You asked it to build the program. What would you type to run it?”
+
+**Adam** “In PowerShell? Dot, backslash, show dot exe.”
+
+## 1:15–2:10 · Separate the output from the status
+
+*Show [Read the result in PowerShell](../../../assets/illustrations/c-workshop/build/run.svg) on @image1. Run the program. Ask what each number means before reading the source.*
+
+**Adam** “There it is. Seventy-two. What’s that zero underneath it?”
+
+**Sammy** “I asked PowerShell for the exit status straight after the program finished. Let’s go back to the source. Which line accounts for the seventy-two?”
+
+**Adam** “The one with printf. Oh, and right underneath it we wrote return zero.”
+
+**Sammy** “Exactly. One number is for the person reading the screen. The other tells the program that launched ours how we finished.”
+
+## 2:10–2:30 · Predict a change
+
+**Sammy** “Now, if you change the score in the source and link the very same object, which number will you see?”
+
+**Adam** “Still seventy-two. I need a new object first.”
+
+**Sammy** “Try it. Go back to the saved C file, repeat all four commands and check both numbers.”
+
+[Work through the example](../../../start/computer-to-c/14d-link-and-launch.md) · [Previous episode](59-open-an-object.md) · [Next episode](61-two-returns.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “When does it become a program I can run?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # When does it become a program I can run?
 
 **Episode 60** · Target 2:36 · Umicom office
@@ -92,3 +151,5 @@ Load [margin-launch.png](../../../assets/illustrations/office-video/margin-launc
 **Sara.** Just give me the question.
 
 [Work through the example](../../../start/computer-to-c/14d-link-and-launch.md) · [Previous episode](59-open-an-object.md) · [Next episode](61-two-returns.md) · [Opening series](index.md)
+
+-->

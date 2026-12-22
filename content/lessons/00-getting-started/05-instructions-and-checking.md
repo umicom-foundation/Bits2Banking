@@ -3,6 +3,48 @@ hide:
   - footer
 ---
 
+# Follow instructions and check the result
+
+Introduction to Computers · Lesson 5 of 8
+
+How could you count the letters on a line without knowing its length beforehand? We’ll describe the instructions in plain language. You can try them with the text from your two files.
+
+## 1. Decide what to count
+
+Use only the letters on the first line. Stop when you reach the end of that line. A new line is a way of separating lines, so it won’t contribute to this count.
+
+1. Write `count = 0` on paper. Put your finger under the first position.
+2. Ask whether there is another letter on this line. If there isn’t, report the count and stop.
+3. Otherwise, add one to the count and move one place to the right.
+4. Go back to step 2.
+
+![Start at zero. Check for the end of the line before counting each letter.](../../assets/illustrations/computer-basics/file-count-1.png)
+
+*Repeat the check after every letter. Set the starting count only once.*
+
+## 2. Trace the instructions
+
+A **trace** records what changes as you follow a set of instructions. On the line `ABC`, the first letter changes the count from 0 to 1. After B the count is 2. After C it is 3. There’s nothing more to count on this line.
+
+![Reading A, B and C in sequence increases the count to one, two and three.](../../assets/illustrations/computer-basics/file-count-2.png)
+
+*The count is two after B. Only C remains on this line.*
+
+## 3. Check when to stop
+
+Follow exactly the same instructions for the line `A`. You should stop at 1. Now imagine the line is empty. The first check immediately tells you to stop. The answer is zero.
+
+## Check your understanding
+
+Why does step 4 return to step 2? Returning to step 1 would keep setting the count back to zero and moving to the beginning. An instruction that chooses between actions is a decision. A group of instructions that repeats is a loop. You’ve just used both.
+
+[Course contents](index.md) · [Previous · What changes when you save?](04-memory-storage-and-information.md) · [Next · Read a file in a terminal](06-commands-without-mystery.md) · [Video script 9](../../videos/scripts/meet-umicom/09-a-rule-for-the-equipment-return.md)
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/05-instructions-and-checking.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<span id="order-changes-the-result"></span><span id="a-choice-is-a-question-with-consequences"></span><span id="repetition-needs-a-stopping-point"></span><span id="a-test-compares-expectation-with-observation"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
 # Record a return using a decision
 
 Introduction to Computers · Lesson 5 of 8
@@ -29,12 +71,20 @@ The last line in return.txt now reads “Returned: complete”. You used a condi
 
 [Previous · Keep two versions](04-memory-storage-and-information.md) · [Course contents](index.md) · [Next · Read the file from a terminal](06-commands-without-mystery.md)
 
+
+-->
 <!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+
+
 <!-- markdownlint-disable-next-line MD033 -->
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+
 <span id="order-changes-the-result"></span><span id="a-choice-is-a-question-with-consequences"></span><span id="repetition-needs-a-stopping-point"></span><span id="a-test-compares-expectation-with-observation"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
 
 [Original reading and activities](../../courses/computing-from-the-beginning/lessons/05-instructions-and-checking.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
 
+
+-->
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # Give instructions and check what happens
 

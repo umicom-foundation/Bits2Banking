@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/14l-compare-optimisation.md
 
 PURPOSE:
-Compare two optimisation settings using the same inputs.
+Guide the reader through the worked example for lesson 14l and show how to check the result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,71 @@ LICENCE:
 MIT
 -->
 
+
+# Compare two optimisation settings
+
+The C expression asks two questions. An optimising compiler can sometimes use a single unsigned comparison. We’ll compare the instructions and then run the same checks on both programs.
+
+## 1. Save two listings
+
+Keep the original `score.c`. Save the compiler’s Assembly output twice under separate names. In `-O0` the first character after the dash is a capital O and the last is a zero.
+
+Keep these files beside the new program or save them again using the links below.
+
+[edges.c](../../labs/native/score-series/edges.c) · [score.h](../../labs/native/score-series/score.h) · [score.c](../../labs/native/score-series/score.c)
+
+Run one command at a time in the folder containing the source. Stop if a build fails.
+
+In either shell, save both listings in your practice folder.
+
+```text
+gcc -std=c17 -O0 -S score.c -o plain.s
+gcc -std=c17 -O2 -S score.c -o fast.s
+```
+
+## 2. Compare the two listings
+
+Find `valid_score` in each file. Ignore directives while you compare the instructions. The compiler may produce two branches, a conditional instruction or another equivalent sequence. Neither listing is required to match the illustration.
+
+![The same input viewed two ways. Example with 32-bit int and unsigned int.](../../assets/illustrations/c-workshop/score-series/14l-trace.svg)
+
+For a 32-bit unsigned integer, converting −1 gives 4,294,967,295. Every negative 32-bit signed integer becomes a large unsigned value. All those values exceed 100. Values from 0 to 100 stay unchanged. This explains why `((unsigned)score <= 100u)` works here.
+
+## 3. Compare the program results
+
+**PowerShell on Windows**
+
+```powershell
+gcc -O0 edges.c score.c -o plain.exe
+.\plain.exe
+gcc -O2 edges.c score.c -o fast.exe
+.\fast.exe
+```
+
+**Bash on Linux**
+
+```bash
+gcc -O0 edges.c score.c -o plain
+./plain
+gcc -O2 edges.c score.c -o fast
+./fast
+```
+
+![Compare behaviour as well as text. Use separate output files so both builds are available.](../../assets/illustrations/c-workshop/score-series/14l-result.svg)
+
+Run the five checks at both optimisation levels. Each should report zero failures. Five matching results are useful evidence. The reasoning about the entire range explains why this particular transformation works. Do not generalise it to a range starting at 1.
+
+[Compare a range check in five languages](14m-compare-width-checks.md) · [Source file guide](../../wiki/picture-frame-files.md)
+
+[Previous](14k-link-an-assembly-function.md) · [Episode 68](../../videos/scripts/meet-umicom/68-shorter-listing.md) · [Next](15-read-one-character.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare two optimisation settings using the same inputs.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Compare two optimisation settings
 
 Sara can see two comparisons in the C function. In one Assembly listing she can find only one. Could that still give the same answer?
@@ -76,3 +141,5 @@ So far each width came from a value written into a file. Keep `frame.c` and `fra
 [Previous](14k-link-an-assembly-function.md) · [Next · Can I type a new width without rebuilding?](15-read-one-character.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 68](../../videos/scripts/meet-umicom/68-shorter-listing.md) · [Compare the width check in five languages](14m-compare-width-checks.md)
+
+-->

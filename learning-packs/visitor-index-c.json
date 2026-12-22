@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-index-c",
+  "title": "Halve a sorted search interval",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-1bbbc95f372fa455770e20b0",
+      "title": "Halve a sorted search interval",
+      "topic": "visitor-index-c",
+      "path": "content/start/visitor-index-c/index.md",
+      "kind": "guide",
+      "sha256": "53db13bbf9593a450a1680c94a81037cbbeac7e1d7429065266d7ae92b3c3db9"
+    },
+    {
+      "id": "resource-97e7e5e3b89e5a8cb719a5f3",
+      "title": "Prepare search_interval.c",
+      "topic": "visitor-index-c",
+      "path": "content/start/visitor-index-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "665abaa37a3319b40789ac6f3bde5bfa8eae415da41563034285215a49db1f79"
+    },
+    {
+      "id": "resource-329bba7a9a549e6c5acd3220",
+      "title": "Why must the values be ordered?",
+      "topic": "visitor-index-c",
+      "path": "content/start/visitor-index-c/01-count-lookups.md",
+      "kind": "lesson",
+      "sha256": "f55c6000df22e546ec11c9e75dd1895139913b13d14261f3fd584336846f1db1"
+    },
+    {
+      "id": "resource-6b0fa219733336abbe653626",
+      "title": "Why is the upper bound seven?",
+      "topic": "visitor-index-c",
+      "path": "content/start/visitor-index-c/02-check-order.md",
+      "kind": "lesson",
+      "sha256": "97ca090e1993ead56e7023fd5e3a2aa001ec322878a5f74a910976708dd9644d"
+    },
+    {
+      "id": "resource-2cd18fd0db888e3639859402",
+      "title": "Which value is checked first?",
+      "topic": "visitor-index-c",
+      "path": "content/start/visitor-index-c/03-halve-list.md",
+      "kind": "lesson",
+      "sha256": "5f26a5b7215a3457c9cf1aa4877848625b447e087246fcd05c6eb5876b1d507e"
+    },
+    {
+      "id": "resource-cc5e9aa065c752173bf13a61",
+      "title": "Why add one to the midpoint?",
+      "topic": "visitor-index-c",
+      "path": "content/start/visitor-index-c/04-missing-place.md",
+      "kind": "lesson",
+      "sha256": "23881b7bd073fe11b1e6d3c5dad929650d8d51042e96d67fe08ba932a584ed23"
+    },
+    {
+      "id": "resource-bdc2ba2c604fae6b8d0c0dc5",
+      "title": "Why does the other branch keep mid as a bound?",
+      "topic": "visitor-index-c",
+      "path": "content/start/visitor-index-c/05-all-equal.md",
+      "kind": "lesson",
+      "sha256": "2af24d940e6759d10924893248d5ba4e9113e826be358fe792310024a6f0271f"
+    },
+    {
+      "id": "resource-ef11256cbbd92d4f24649885",
+      "title": "How do we finish on a match?",
+      "topic": "visitor-index-c",
+      "path": "content/start/visitor-index-c/06-file-positions.md",
+      "kind": "lesson",
+      "sha256": "6205b137a3e2d69e782a798f94ee300a5b4a6a1c8f9013ce03a807f30467fe33"
+    },
+    {
+      "id": "resource-9a0320963327d947a10ee2f4",
+      "title": "What if the key is between two values?",
+      "topic": "visitor-index-c",
+      "path": "content/start/visitor-index-c/07-check-directory.md",
+      "kind": "lesson",
+      "sha256": "e9e456a671f68d05a62d3b59523cde8353019448c35375d447d82820a90b39dc"
+    },
+    {
+      "id": "resource-2398fcbae0be5c14e0a4ebd7",
+      "title": "Can we find both ends?",
+      "topic": "visitor-index-c",
+      "path": "content/start/visitor-index-c/08-lookup-name.md",
+      "kind": "lesson",
+      "sha256": "a361b2072f57909412a434def31ca429227ce76b2ee0027cac6d51cdcdbe6115"
+    },
+    {
+      "id": "resource-30b60d827576697a468dcdd5",
+      "title": "Episode 637 · Why must the values be ordered?",
+      "topic": "visitor-index-c",
+      "path": "content/videos/scripts/meet-umicom/637-count-lookups.md",
+      "kind": "guide",
+      "sha256": "fda1778381fa512cf10462aa987b88e924138d7c14450fa280265d83f697ca52"
+    },
+    {
+      "id": "resource-9c6beeaa04f18f520dc99a18",
+      "title": "Episode 638 · Why is the upper bound seven?",
+      "topic": "visitor-index-c",
+      "path": "content/videos/scripts/meet-umicom/638-check-order.md",
+      "kind": "guide",
+      "sha256": "df62e787dd04fc0489f83308b9534013c2422152e28e3bd04b44632dce08d6dc"
+    },
+    {
+      "id": "resource-43c561b52cc9ef68df02f54d",
+      "title": "Episode 639 · Which value is checked first?",
+      "topic": "visitor-index-c",
+      "path": "content/videos/scripts/meet-umicom/639-halve-list.md",
+      "kind": "guide",
+      "sha256": "3a71ee465fea3783c99eb7ff9cb6707b3c91c5b90a735efd7e2849cb7e555efc"
+    },
+    {
+      "id": "resource-295b27b9b4290abc18a1659a",
+      "title": "Episode 640 · Why add one to the midpoint?",
+      "topic": "visitor-index-c",
+      "path": "content/videos/scripts/meet-umicom/640-missing-place.md",
+      "kind": "guide",
+      "sha256": "62bd7529800755de7e27c0acfb3aac078687d9027a5edfa7e4175fe2ffa9f394"
+    },
+    {
+      "id": "resource-63e26a977305f71ff7120f94",
+      "title": "Episode 641 · Why does the other branch keep mid as a bound?",
+      "topic": "visitor-index-c",
+      "path": "content/videos/scripts/meet-umicom/641-all-equal.md",
+      "kind": "guide",
+      "sha256": "ae015c2b8381ee0031a994c7db9f84a9ba1e7cc9ca5d496611f7a2f7a2c19da7"
+    },
+    {
+      "id": "resource-8c84648d2804000a9a44dd07",
+      "title": "Episode 642 · How do we finish on a match?",
+      "topic": "visitor-index-c",
+      "path": "content/videos/scripts/meet-umicom/642-file-positions.md",
+      "kind": "guide",
+      "sha256": "ed20dc66f34f24d739a63eaf6ee6f7fc3cdb9fbcccc9270df953d3f44ffced82"
+    },
+    {
+      "id": "resource-ab95831ae1435ca6ec520ccd",
+      "title": "Episode 643 · What if the key is between two values?",
+      "topic": "visitor-index-c",
+      "path": "content/videos/scripts/meet-umicom/643-check-directory.md",
+      "kind": "guide",
+      "sha256": "1ecdce7c85f1a283ca4cc71258c841259cff80a6387fcbd94b1d8cd7afc32d89"
+    },
+    {
+      "id": "resource-d923a61afbd57ec5118c2bdc",
+      "title": "Episode 644 · Can we find both ends?",
+      "topic": "visitor-index-c",
+      "path": "content/videos/scripts/meet-umicom/644-lookup-name.md",
+      "kind": "guide",
+      "sha256": "273b4f77231f5d6dbc851a3f37f5fcb9ba76499f5fa6bf3a34830a9ebf995cbf"
+    },
+    {
+      "id": "resource-4422668c613bdeb9bbd24b8f",
+      "title": "search_interval.c",
+      "topic": "visitor-index-c",
+      "path": "content/labs/native/c-workshop/search_interval.c",
+      "kind": "example",
+      "sha256": "91564cfe83e580b2a2e216fc229d1d656a0f1fbf5327b0a7992954db1cc5321e"
+    },
+    {
+      "id": "resource-19d7bf47fcc47501171ef11c",
+      "title": "Halve a sorted search interval · expected display",
+      "topic": "visitor-index-c",
+      "path": "content/assets/illustrations/c-workshop/search_interval/output.svg",
+      "kind": "image",
+      "sha256": "51839b8f286790f1269906fb8e95e8bbd93d2543d80bfbffea4b346cc777319a"
+    },
+    {
+      "id": "resource-a7b74eef3eee17e01b136b67",
+      "title": "Why must the values be ordered? · source",
+      "topic": "visitor-index-c",
+      "path": "content/assets/illustrations/c-workshop/search_interval/step-1.svg",
+      "kind": "image",
+      "sha256": "39b4c037ab6107a43e331f2daac20f6cd04d782e30df462d991a9e171982b250"
+    },
+    {
+      "id": "resource-18848159c29647b9176fae14",
+      "title": "Why is the upper bound seven? · source",
+      "topic": "visitor-index-c",
+      "path": "content/assets/illustrations/c-workshop/search_interval/step-2.svg",
+      "kind": "image",
+      "sha256": "bcb38220f009f244ada0902ad002d1240c441cc4c2b5a8147490c14e7c5495ae"
+    },
+    {
+      "id": "resource-cc4ede109ba76d0a89b028c8",
+      "title": "Which value is checked first? · source",
+      "topic": "visitor-index-c",
+      "path": "content/assets/illustrations/c-workshop/search_interval/step-3.svg",
+      "kind": "image",
+      "sha256": "7a051f051daf574c1b2df3e6040753e2fd3c3b9c4651735ce37a6f5ef3cfc318"
+    },
+    {
+      "id": "resource-be77704f0abfb2d9539a1632",
+      "title": "Why add one to the midpoint? · source",
+      "topic": "visitor-index-c",
+      "path": "content/assets/illustrations/c-workshop/search_interval/step-4.svg",
+      "kind": "image",
+      "sha256": "359d57f5a3d3ecaf2ea2a5e527bbadc6d1eb47870cfd80e8e58ac0810bd7e11d"
+    },
+    {
+      "id": "resource-4a2a6c4a6124153efbd20684",
+      "title": "Why does the other branch keep mid as a bound? · source",
+      "topic": "visitor-index-c",
+      "path": "content/assets/illustrations/c-workshop/search_interval/step-5.svg",
+      "kind": "image",
+      "sha256": "5da855e5c1cf8d7aaf8239437eaaaacb0044942251c52ea22183bf19ee12d0ff"
+    },
+    {
+      "id": "resource-8b39e820f605edfdaa400b17",
+      "title": "How do we finish on a match? · source",
+      "topic": "visitor-index-c",
+      "path": "content/assets/illustrations/c-workshop/search_interval/step-6.svg",
+      "kind": "image",
+      "sha256": "a0c1af7fed90a7381e105c03ecd9dc6916d0b3e7d686ab520bf0bd83eb86e831"
+    },
+    {
+      "id": "resource-2ebb8240434a50bfaf0c4eb8",
+      "title": "What if the key is between two values? · source",
+      "topic": "visitor-index-c",
+      "path": "content/assets/illustrations/c-workshop/search_interval/step-7.svg",
+      "kind": "image",
+      "sha256": "0696a495f6b6d395009612d6ace50ac63e05f2ce59b0d151578c1d7e665a4420"
+    },
+    {
+      "id": "resource-86c933780d92ab2085c8333a",
+      "title": "Can we find both ends? · source",
+      "topic": "visitor-index-c",
+      "path": "content/assets/illustrations/c-workshop/search_interval/step-8.svg",
+      "kind": "image",
+      "sha256": "22335eb63f428f2b382c65d9d28cdd61977d00304cbc0633e1f62f84dc982fb8"
+    }
+  ]
+}

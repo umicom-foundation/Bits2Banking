@@ -2,7 +2,25 @@
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Follow a file request through the operating system | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
 </head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom"> Introduction to Computers</a></div></header>
-<main id="main" class="simple-page"><article>
+<main id="main" class="simple-page"><article><h1>Follow a file request through the operating system</h1>
+<p class="lesson-intro">Introduction to Computers · Lesson 7 of 8</p>
+<p>Your text editor and a command in the terminal can both display <code>letters.txt</code>. Why don’t you have to explain to each application how the storage device works?</p>
+<h2>1. Compare two ways of reading</h2>
+<ol><li>Open <code>letters.txt</code> in the editor. Look at the first line.</li><li>Return to the terminal in your Letters folder. Type <code>Get-Content -LiteralPath .\letters.txt</code> in PowerShell or <code>cat letters.txt</code> in Bash.</li><li>Compare the output with the editor. In both places you should see <code>ABC</code>.</li></ol>
+<figure><img src="../../../assets/illustrations/computer-basics/file-system-1.png" alt="The editor and terminal both show ABC from letters.txt." width="1280" style="max-width:100%;height:auto"></figure>
+<p><em>Both applications have requested the same saved text.</em></p>
+<h2>2. Follow the request</h2>
+<p>An <strong>application</strong> asks for a service, such as opening a file. The <strong>operating system</strong> supplies services that different programs can use. The <strong>kernel</strong> is the part of the operating system that manages access to resources such as memory, files and devices.</p>
+<p>When a program opens a file, the operating system uses the path to find it and checks whether the program is allowed to read it. The program can then request the bytes. Some may already be in memory. If data has to be retrieved from the device, a driver helps the system communicate with it.</p>
+<figure><img src="../../../assets/illustrations/computer-basics/file-system-2.png" alt="The application requests a file. The operating system checks access and supplies the bytes." width="1280" style="max-width:100%;height:auto"></figure>
+<p><em>The kernel manages access. Reading may use data already held in memory.</em></p>
+<p>The editor interprets the returned bytes as text. Another application could use exactly the same bytes to display numeric character codes.</p>
+<h2>Check your understanding</h2>
+<p>If a command can’t find a file, does that prove the storage device has failed? No. A different working folder or a missing letter in the filename is enough to cause that message. Check the path before drawing a conclusion.</p>
+<nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a rel="prev" href="06-commands-without-mystery.html">Previous · Read a file in a terminal</a> · <a rel="next" href="08-choose-your-next-project.html">Next · How does a computer store a letter?</a></p></nav>
+<p><a href="../../computing-from-the-beginning/lessons/07-applications-os-and-kernel.html">Original reading and activities</a> · <a href="../glossary.html">Words explained</a></p></article>
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+<article>
 <h1>Follow a file request through the operating system</h1>
 <p class="lesson-intro">Introduction to Computers · Lesson 7 of 8</p>
 <p>The editor and the shell can read the same file. Use the note to see what they share and what each displays independently.</p>
@@ -16,7 +34,9 @@ Shell reads return.txt  → terminal displays the saved lines</code></pre>
 <details><summary>If you get a different result</summary><p>If the new line is missing, check that the editor is showing return.txt, save it, and run the read command again in the same folder.</p></details>
 <nav aria-label="Lesson navigation"><p><a rel="prev" href="06-commands-without-mystery.html">Previous · Read the file from a terminal</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="08-choose-your-next-project.html">Next · Retrieve the finished record</a></p></nav>
 <p><a href="../../computing-from-the-beginning/lessons/07-applications-os-and-kernel.html">Original reading and activities</a> · <a href="../glossary.html">Words explained</a></p>
-</article></main>
+</article>
+-->
+</main>
 <footer><div class="container"><p>Sammy Hegab · Umicom Foundation · MIT. Original learning material.</p></div></footer>
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 <header class="site"><div class="topbar"><a class="logo" href="../index.html">Umicom · Bits2Banking</a><nav class="site-nav" aria-label="Learning navigation"><a href="../index.html">Course contents</a><a href="../glossary.html">Words explained</a><a rel="prev" href="06-commands-without-mystery.html">Previous: Read a command before running it</a><a rel="next" href="08-choose-your-next-project.html">Next: Choose your next learning route</a></nav></div></header><main id="main" class="simple-page"><article><h1>How applications, an OS and a kernel fit together</h1><p class="lesson-intro">Explain the role of each layer and distinguish Umicom OS from Umicom Kernel.</p><p>Before you begin: read <a href="06-commands-without-mystery.html">Read a command before running it</a>, or use it for a refresher.</p><section><h2>Begin with something familiar</h2><p>Suppose you save a greeting. The text editor is an application: a program that helps with a particular activity. The application asks the operating system for a file operation. An operating system, often shortened to OS, is the software that manages resources and provides services to programs and people.</p><p>A service performs work for another part of the system. A file service helps programs open, read and write files. A process is a running instance of a program with its execution state and resources. Two windows do not always mean two processes; the application decides how to organise its work.</p></section>

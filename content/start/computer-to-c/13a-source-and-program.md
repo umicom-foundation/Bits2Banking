@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/13a-source-and-program.md
 
 PURPOSE:
-Distinguish the editor, the C source file and the executable.
+Teach hello.c through a source and terminal comparison.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,45 @@ LICENCE:
 MIT
 -->
 
+# Which file should I edit?
+
+When a program and its source share a name, look at the ending. The file `hello.c` contains the instructions. On Windows the compiler can produce `hello.exe`. On Linux the command in this lesson produces `hello`.
+
+1. Open [the compiler setup guide](../first-workspace/02-find-gcc.md). Check that `gcc --version` works before trying to build anything.
+2. In an empty practice folder, save the listing below as `hello.c`. If your editor has a file type selector, use plain text and check the full filename. In Windows File Explorer turn on file name extensions.
+3. Type `Get-ChildItem -Name` in PowerShell or `ls` in Bash. If the file ends in `.c.txt`, save it again with the correct extension. Open `hello.c` to change the message.
+
+## Complete program
+
+[Save hello.c](../../labs/native/c-workshop/hello.c)
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    printf("hello, world\n");
+    return 0;
+}
+```
+
+## Check the result
+
+![Source and executable](../../assets/illustrations/c-workshop/first_build/files.svg)
+
+A new folder may contain only the source. The executable appears after you build the program in step 13c. Keep the two files separate.
+
+![hello.c in a text editor](../../assets/illustrations/c-workshop/first_build/hello.svg)
+
+[Previous](13-start-learning-c.md) · [Episode 51](../../videos/scripts/meet-umicom/51-which-file.md) · [Next](13b-read-a-c-heading.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Distinguish the editor, the C source file and the executable.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which file do I edit?
 
 In the picture lab we read a report in a terminal. Suppose we'd like to put a heading above the measurements. Where do we type it, and how does it get onto the screen?
@@ -51,3 +90,5 @@ If you have `caption.c` and `caption.exe` on Windows, which one would you open t
 [Previous](13-start-learning-c.md) · [Next · Where does a C program begin?](13b-read-a-c-heading.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 51](../../videos/scripts/meet-umicom/51-which-file.md) · [Compare the width calculation in five languages](riscv64/compare-width-readers.md)
+
+-->

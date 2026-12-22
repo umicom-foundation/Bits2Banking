@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/03-why-bits2banking.md
 
 PURPOSE:
-Stage an opening lesson in the Umicom office.
+Connect a character, its numerical code and the bits used to store it.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,73 @@ LICENCE:
 MIT
 -->
 
+# Why did we call it Bits2Banking?
+
+**Episode 3** · Target 2:15 · Umicom office
+
+**Cast** Sammy, Adam and Islam
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Connect a character, its numerical code and the bits used to store it.
+
+## 0:00–0:34 · From the name to the keyboard
+
+*Adam points to the name Bits2Banking above the course list.*
+
+**Adam.** Hey Sammy, I’ve been meaning to ask you. Why did you call the project Bits2Banking? What’s a bit got to do with banking?
+
+**Sammy.** Well, Adam, let me ask you something first. If I type a capital A, what do you see?
+
+**Adam.** The letter A.
+
+**Sammy.** That’s right. Now, suppose I save the file, close it and come back tomorrow. How does the computer know which letter to put back on my screen?
+
+## 0:34–1:22 · One letter at three levels
+
+*Start on the letter A. Uncover the number 65 and the eight positions only when Sammy names them.*
+
+![A, the number 65 and the eight bits 01000001 are connected by the ASCII character table.](../../../assets/illustrations/computer-basics/course-byte.png)
+
+[Open the full screen](../../../assets/illustrations/computer-basics/course-byte.png) · @image1
+
+**Adam.** Does it keep a picture of the letter?
+
+**Sammy.** In a plain text file it can keep a number for the letter. Here’s one way to do that. There’s a table called ASCII. Look up capital A and you’ll find the number sixty-five.
+
+**Islam.** And those ones and zeros? Are they another number?
+
+**Sammy.** Read them together and you’ve got the same number written in binary. Each position holds a zero or a one. We call one of those positions a bit. Later, we’ll work out why those two ones represent sixty-five.
+
+**Adam.** So the first part of the name is where we start. Where does the other part come in?
+
+## 1:22–2:15 · What should I learn before programming?
+
+*Trace the three stages from left to right. End on the first stage.*
+
+![Learn to use the computer, examine data and instructions, then begin programming.](../../../assets/illustrations/computer-basics/course-order.png)
+
+[Open the full screen](../../../assets/illustrations/computer-basics/course-order.png) · @image1
+
+**Sammy.** Banking is one field where we can apply what we learn. Before we get there, we’ll learn how a computer stores data, how a processor carries out instructions and how to write programs of our own.
+
+**Islam.** I know a little BASIC. Will that help me?
+
+**Sammy.** Yes. You may already know how to display a message or read a value. If you’ve never written a program before, you can start at the same place. We’ll explain each step as we go.
+
+**Adam.** Can we go back to the keyboard now? I still want to know how the A gets onto the screen in the first place.
+
+**Sammy.** Let’s have a look.
+
+[Learning sequence](../../../start/learning-sequence.md) · [Previous episode](02-open-source-and-closed-source.md) · [Next episode](04-a-look-inside-the-computer.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage an opening lesson in the Umicom office.
+
+
+-->
+<!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
 # Why did we call it Bits2Banking?
 
 **Episode 3** · Target 3:04 · Umicom office  
@@ -34,7 +101,7 @@ MIT
 
 ![Course diagram showing computer parts, bits and logic, processor instructions, programming and a cash forecast](../../../assets/illustrations/office-video/bits-to-banking-route.png)
 
-**Screen shot · Projector:**
+**Screen shot · Projector**
 
 Load [bits-to-banking-route.png](../../../assets/illustrations/office-video/bits-to-banking-route.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -60,7 +127,7 @@ Load [bits-to-banking-route.png](../../../assets/illustrations/office-video/bits
 
 *Sammy puts a small sample on screen. It shows a cash forecast with three labelled figures: money at the start, expected payments in, expected payments out. Use practice figures only.*
 
-**Screen shot · Projector:**
+**Screen shot · Projector**
 
 Load [cash-forecast-day-one.png](../../../assets/illustrations/office-video/cash-forecast-day-one.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -79,3 +146,5 @@ Load [cash-forecast-day-one.png](../../../assets/illustrations/office-video/cash
 **Continue reading** [Introduction to Computers](../../../lessons/00-getting-started/index.md) · [From computers to C](../../../start/computer-to-c/index.md) · [Follow a cash forecast in C](../../../start/computer-to-c/tms-cash-forecast/index.md)
 
 [Previous episode](02-open-source-and-closed-source.md) · [Opening series](index.md) · [Next episode](04-a-look-inside-the-computer.md)
+
+-->

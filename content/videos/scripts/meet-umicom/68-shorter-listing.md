@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/68-shorter-listing.md
 
 PURPOSE:
-Stage the office demonstration for “Has the compiler missed a check?”
+Demonstrate the worked example in 14l-compare-optimisation.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can one comparison check both limits?
+
+**Episode 68** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Compare two optimisation settings
+
+*Sara and Sammy face the office display. Keep the text large enough to read.*
+
+**Sara** “Sammy, I can see two comparisons in the C file. In the shorter Assembly listing I can only find one. What happened to the check for negative numbers?”
+
+**Sammy** “Let’s take the value minus one. I want to show you two ways of reading the same thirty-two bits. On this side we’re reading them as a signed integer. What do we get?”
+
+## 0:25–1:15 · The same input viewed two ways
+
+*Show [The same input viewed two ways](../../../assets/illustrations/c-workshop/score-series/14l-trace.svg) on @image1. Read the top row across. Compare it with the row for 100.*
+
+**Sara** “Minus one. On the other side that’s a very large number. Where did that come from?”
+
+**Sammy** “This column treats the value as unsigned. With thirty-two bits, converting minus one gives the largest unsigned value we can represent. Have a look at it. Is it a hundred or less?”
+
+**Sara** “No. So the same comparison that rejects a hundred and one will reject that as well.”
+
+## 1:15–2:20 · Compare behaviour as well as text
+
+*Show [Compare behaviour as well as text](../../../assets/illustrations/c-workshop/score-series/14l-result.svg) on @image1. Show the two output names and compare the results.*
+
+**Sammy** “Exactly. All the negative values in this signed range become large unsigned values. The numbers we want to accept, zero through a hundred, keep their values. That gives the compiler another way of doing the job.”
+
+**Sara** “Does that mean I should always see the shorter version when I turn optimisation on?”
+
+**Sammy** “No. Your compiler chooses the instructions for your target. Save both listings and run the same checks against both builds. If you get two different answers, that’s worth investigating. The number of lines on its own won’t tell you whether the result is correct.”
+
+[Follow the written steps](../../../start/computer-to-c/14l-compare-optimisation.md) · [Previous episode](67-new-body.md) · [Next episode](69-first-key.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Has the compiler missed a check?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Has the compiler missed a check?
 
 **Episode 68** · Target 2:42 · Umicom office
@@ -92,3 +135,5 @@ Load [frame-optimised.png](../../../assets/illustrations/office-video/frame-opti
 **Sammy.** That's a good idea. Let's start with the first key you press.
 
 [Work through the example](../../../start/computer-to-c/14l-compare-optimisation.md) · [Previous episode](67-new-body.md) · [Next episode](69-first-key.md) · [Opening series](index.md)
+
+-->

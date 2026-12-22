@@ -27,9 +27,9 @@ Exercise creates WTestEnvironment first and then the application. On return, the
 Setting input text alone does not activate the validation handler. The click case emits the production button signal, while the Enter case emits the input signal. Both should reach the existing lambda and the real C policy. These are in-memory signal calls; no browser sends a request.
 
 ~~~cpp
-input->setText("Bob-8");
+input->setText("Key-8");
 input->enterPressed().emit();
-CHECK(result->text().toUTF8() == "Accepted name: bob-8");
+CHECK(result->text().toUTF8() == "Accepted name: key-8");
 ~~~
 
 ## Run the focused checks
@@ -59,3 +59,8 @@ The fresh-session case destroys one application and creates another, checking th
 ## Continue learning
 
 [Course contents](../../../courses/learning-wt/index.html) · [Previous: Build one shared C policy for the web adapter](09-build-a-shared-c-policy-target.md) · [Next: Separate public assets from application source](11-separate-public-assets-from-source.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+input->setText("Bob-8");
+CHECK(result->text().toUTF8() == "Accepted name: bob-8");
+-->

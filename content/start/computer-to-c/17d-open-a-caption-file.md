@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/17d-open-a-caption-file.md
 
 PURPOSE:
-Separate a failed open, an empty file and a successful read.
+Guide the reader through the worked example for lesson 17d and show how to check the result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,90 @@ LICENCE:
 MIT
 -->
 
+
+# Distinguish a missing file from an empty file
+
+An empty file can open successfully. A failed open gives the program no stream to read. Checking the result of each operation tells us which case occurred.
+
+## 1. Prepare the input
+
+Use the [file preparation guide](../../simple-steps/check-caption-list.md) to create `first line.txt` and `empty.txt` in a fresh folder. Keep the executable in that folder or supply the complete path to the data.
+
+### open-text.c
+
+[Save open-text.c](../../labs/native/score-series/open-text.c)
+
+```c
+#include <stdio.h>
+
+int main(int argc, char *argv[])
+{
+    if (argc != 2) {
+        fputs("Expected one file name\n", stderr);
+        return 1;
+    }
+    FILE *input = fopen(argv[1], "rb");
+    if (!input) {
+        fputs("Cannot open file\n", stderr);
+        return 1;
+    }
+    int ch = fgetc(input);
+    int failed = ferror(input);
+    if (fclose(input) != 0 || failed) {
+        fputs("File error\n", stderr);
+        return 2;
+    }
+    if (ch == EOF)
+        puts("Empty file");
+    else
+        printf("First byte: %d\n", ch);
+    return 0;
+}
+```
+
+## 2. Check the stream
+
+The mode `"rb"` requests binary reading. `fopen` returns a stream pointer on success and a null pointer on failure. Only a successful open can be followed by `fgetc`.
+
+![Check the result of each call. An empty file passes the first check.](../../assets/illustrations/c-workshop/score-series/17d-trace.svg)
+
+The program reads one byte. When the read gives `EOF`, check the stream for an error before closing it. The program also checks the result of `fclose`. In this first read, an ordinary end of file means there were no bytes.
+
+## 3. Build and check the result
+
+Run one command at a time in the folder containing the source. Stop if a build fails.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra open-text.c -o open-text.exe
+.\open-text.exe "first line.txt"
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra open-text.c -o open-text
+./open-text "first line.txt"
+```
+
+Then run `.\open-text.exe empty.txt` and `.\open-text.exe absent.txt` in PowerShell, or `./open-text empty.txt` and `./open-text absent.txt` in Bash. Choose an absent name for the last run.
+
+![Try three different inputs. The output assumes plain ASCII with no byte order mark.](../../assets/illustrations/c-workshop/score-series/17d-result.svg)
+
+The plain ASCII file starts with h, so expect `First byte: 104`. For `empty.txt` expect `Empty file`. A missing path gives `Cannot open file`. That last message can also mean a lack of permission. Check the directory and access before drawing a conclusion.
+
+[Measure an ASCII greeting in five languages](17f-compare-text-length.md) · [Source file guide](../../wiki/picture-frame-files.md)
+
+[Previous](17c-pass-a-file-name.md) · [Episode 85](../../videos/scripts/meet-umicom/85-open-the-list.md) · [Next](17e-review-captions.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Separate a failed open, an empty file and a successful read.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Open a caption file for reading
 
 An empty file and a missing file both have no caption to show. Only one can be opened. We’ll try both before using a file with text in it.
@@ -96,3 +180,5 @@ For a second example that reads more than one character, try [the existing file 
 [Previous](17c-pass-a-file-name.md) · [Next · Can one long caption throw off every picture number?](17e-review-captions.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 85](../../videos/scripts/meet-umicom/85-open-the-list.md) · [Compare the caption length in five languages](17f-compare-text-length.md)
+
+-->

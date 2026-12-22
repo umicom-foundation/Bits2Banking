@@ -16,6 +16,51 @@ MIT
 # 13. Start learning C
 
 
+## Prepare the editor and compiler
+
+C is a programming language. A source file holds the instructions you write as text. A compiler translates them into instructions for a particular processor. The linker combines the translated code with the parts needed to run it.
+
+Follow [Set up the C tools](../../lessons/learning-c/foundations/01-set-up-the-c-tools.md) for Windows or Ubuntu. Keep the editor open beside the terminal. Check that you can see the compiler version and the name of your practice folder.
+
+## Your first C file, one step at a time
+
+Start with a program that prints one line. You’ll save it, build it, correct a missing semicolon and make a change you can see on the screen. The sixth exercise introduces a variable, a named place to store a value.
+
+1. [Which file should I edit?](13a-source-and-program.md)
+2. [Where does a C program begin?](13b-read-a-c-heading.md)
+3. [How do I build and run the program?](13c-save-build-run.md)
+4. [Why does GCC point at the next line?](13d-first-compiler-message.md)
+5. [Why does the program still print the old message?](13e-check-or-build.md)
+6. [How does printf get a number from a variable?](13f-name-the-margin.md)
+
+## Check the result
+
+Run your saved greeting. Change one letter inside the quotation marks and save. What will you see if you run the existing program before rebuilding? Try it, then rebuild and run it again. If both results look the same, [compare the two files](13e-check-or-build.md).
+
+In the final exercise, keep `variable.c` for [the four stages of a build](14-c-to-machine-code.md). You’ll follow the same value from source to executable.
+
+## Read the declarations
+
+In `int score = 72;`, the type `int` tells the compiler to expect an integer. In `int main(void)`, the same type describes the value the function returns. Compare the number that appears on the screen with the value returned to the shell.
+
+For a closer look, [read the introduction to C](../language-introductions/c.md) and [identify the parts of a program](../../lessons/learning-c/foundations/02-understand-c-building-blocks.md).
+
+## Read the lessons in this order
+
+| Learn to | Read and practise |
+| --- | --- |
+| Edit, build and run one source file | [Build and run your first C program](../../lessons/learning-c/02-build-and-run-one-step.md) |
+| Name values and choose types | [Variables and simple calculations](../../lessons/learning-c/03-values-and-calculations.md) and [C23 names and types](../../courses/c23-keyword-reference/lessons/01-name-values-and-types.html) |
+| Write output and read input | [Run a terminal example](../../lessons/learning-c/terminal-lab.md) and [write and check a note](../../lessons/03-native-code/09-c.md) |
+| Make a choice and repeat work | [Decisions with if](../../lessons/learning-c/04-decisions-and-valid-input.md), [repeating work](../../lessons/learning-c/05-repeat-with-a-boundary.md) and [C23 choices and loops](../../courses/c23-keyword-reference/lessons/02-choose-and-repeat.html) for switch, for and while |
+| Group information and explain who owns it | [Arrays](../../lessons/learning-c/09-arrays-and-valid-positions.md), [pointers](../../lessons/learning-c/10-pointers-and-borrowing.md), [structures](../../lessons/learning-c/12-structures-and-complete-results.md) and [allocation and lifetime](../../lessons/learning-c/20-allocation-outputs-and-lifetimes.md) |
+| Read the build and linking steps | [Headers, objects and linking](../../lessons/learning-c/15-headers-objects-and-linking.md) and the [next lesson](14-c-to-machine-code.md) |
+
+The [C23 keyword course](../../courses/c23-keyword-reference/index.html) groups keywords by their jobs. Keep it open while studying the course. Look up a keyword when you meet it, then check what it changes in a small example. The [full Learning C contents](../../lessons/learning-c/index.md) leads into file handling, native linking and larger programs.
+
+[Previous: Add, compare and repeat](12-assembly-add-compare-loop.md) · [Next: Follow C into machine code](14-c-to-machine-code.md) · [Course contents](index.md)
+
+<!-- The sequence now follows the saved variable.c through all four build steps. Retain the former instructions for comparison.
 ## Your first C file, one step at a time
 
 If this is your first time writing C, start here. You’ll give a picture report a heading, find a missing punctuation mark and keep two versions of the program so you can see exactly what changed. You can start without doing the Assembly lab.
@@ -90,18 +135,5 @@ Before writing code, [set up the C tools](../../lessons/learning-c/foundations/0
 Then work through [Count classroom supplies in C](classroom-stock/index.md) to use values, input, decisions, loops and memory in the same project.
 
 
-## Read the lessons in this order
 
-| Learn to | Read and practise |
-| --- | --- |
-| Edit, build and run one source file | [Build and run your first C program](../../lessons/learning-c/02-build-and-run-one-step.md) |
-| Name values and choose types | [Variables and simple calculations](../../lessons/learning-c/03-values-and-calculations.md) and [C23 names and types](../../courses/c23-keyword-reference/lessons/01-name-values-and-types.html) |
-| Write output and read input | [Run a terminal example](../../lessons/learning-c/terminal-lab.md) and [write and check a note](../../lessons/03-native-code/09-c.md) |
-| Make a choice and repeat work | [Decisions with if](../../lessons/learning-c/04-decisions-and-valid-input.md), [repeating work](../../lessons/learning-c/05-repeat-with-a-boundary.md) and [C23 choices and loops](../../courses/c23-keyword-reference/lessons/02-choose-and-repeat.html) for switch, for and while |
-| Group information and explain who owns it | [Arrays](../../lessons/learning-c/09-arrays-and-valid-positions.md), [pointers](../../lessons/learning-c/10-pointers-and-borrowing.md), [structures](../../lessons/learning-c/12-structures-and-complete-results.md) and [allocation and lifetime](../../lessons/learning-c/20-allocation-outputs-and-lifetimes.md) |
-| Read the build and linking steps | [Headers, objects and linking](../../lessons/learning-c/15-headers-objects-and-linking.md) and the [next lesson](14-c-to-machine-code.md) |
-
-The [C23 keyword course](../../courses/c23-keyword-reference/index.html) groups keywords by their jobs. Keep it open while studying the course. Look up a keyword when you meet it, then check what it changes in a small example. The [full Learning C contents](../../lessons/learning-c/index.md) leads into file handling, native linking and larger programs.
-
-[Previous: Add, compare and repeat](12-assembly-add-compare-loop.md) · [Next: Follow C into machine code](14-c-to-machine-code.md) · [Course contents](index.md)
-
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/54-line-above.md
 
 PURPOSE:
-Film a discussion of the question “Why is the compiler pointing at the next line?”
+Introduce the C build process in episode 54 using the accompanying source and terminal views.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,55 @@ LICENCE:
 MIT
 -->
 
+# Why does GCC point at the next line?
+
+**Episode 54** · Target 2:30 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · The question
+
+*Show the office monitor. Islam points to the problem while Sammy follows the question on screen.*
+
+**Islam** “Sammy, I’ve just had an error and it mentions return. I haven’t changed that line at all.”
+
+**Sammy** “Show me the very first error. Let’s leave the other messages for a moment. We’ll read the two lines together. What’s the last character you see on the printf line?”
+
+## 0:25–1:15 · check.c with an unfinished statement
+
+*Use [the first screen](../../../assets/illustrations/c-workshop/first_build/semicolon.svg) as @image1. In a separate copy, show the missing semicolon. Point first to return, then to the line above.*
+
+**Islam** “A closing bracket. I can see the other one after printf, so the two match.”
+
+**Sammy** “They do. Now compare that line with the copy we kept. Start at the end and work backwards. What’s in the original just after that closing parenthesis?”
+
+**Islam** “There’s a semicolon. Why is the compiler talking about return if the semicolon belongs up here?”
+
+**Sammy** “Imagine reading the statement one word at a time. The compiler sees a complete call to printf. It’s still expecting the end of the statement. Then it comes across the word return. At that point it knows something is missing.”
+
+## 1:15–2:10 · Check the saved correction
+
+*Switch @image1 to [the second screen](../../../assets/illustrations/c-workshop/first_build/fixed.svg). Restore the semicolon, save and repeat the check. Wait for the prompt before checking the status.*
+
+**Islam** “So I should check what comes immediately before the place it points to.”
+
+**Sammy** “Yes. Let’s put the semicolon back and save the copy. Read the name at the end of this command. We need to check the file we actually edited.”
+
+**Islam** “It says check.c. I’ve run it again and that message has gone. Should I see a new program in the folder?”
+
+## 2:10–2:30 · Review
+
+**Sammy** “Look at the option that says syntax only. We asked GCC to check our source. To make an executable we need the build command from the previous lesson. Let’s keep those two commands beside one another.”
+
+[Follow the written steps](../../../start/computer-to-c/13d-first-compiler-message.md) · [Recording index](index.md) · [Next episode](55-old-heading.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film a discussion of the question “Why is the compiler pointing at the next line?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is the compiler pointing at the next line?
 
 **Episode 54** · Target 2:33 · Umicom office
@@ -106,3 +155,5 @@ Load [heading-repair.png](../../../assets/illustrations/office-video/heading-rep
 **Sammy.** That's worth remembering. It explains a very puzzling thing that happened when I changed the heading yesterday.
 
 [Work through the example](../../../start/computer-to-c/13d-first-compiler-message.md) · [Previous episode](53-run-the-heading.md) · [Next episode](55-old-heading.md) · [Opening series](index.md)
+
+-->

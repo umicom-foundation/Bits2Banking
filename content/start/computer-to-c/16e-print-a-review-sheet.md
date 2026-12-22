@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/16e-print-a-review-sheet.md
 
 PURPOSE:
-Keep the original line numbers when printing a short review sheet.
+Guide the reader through the worked example for lesson 16e and show how to check the result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,111 @@ LICENCE:
 MIT
 -->
 
+
+# Report invalid lines before averaging
+
+A retry is useful at a keyboard. For a fixed set of three lines, quietly skipping an invalid one would change the positions. This program keeps the first three lines in their original order and reports any that need attention.
+
+## 1. Keep all three lines
+
+Save `review.c` with the reader and validation files. Read the two loops separately. The first stores one record for each line. It stops early if it cannot read three lines.
+
+Keep these files beside the new program or save them again using the links below.
+
+[reader.h](../../labs/native/score-series/reader.h) · [reader.c](../../labs/native/score-series/reader.c) · [score.h](../../labs/native/score-series/score.h) · [score.c](../../labs/native/score-series/score.c)
+
+### review.c
+
+[Save review.c](../../labs/native/score-series/review.c)
+
+```c
+#include <stdio.h>
+#include "reader.h"
+
+struct result {
+    int position;
+    int score;
+};
+
+int main(void)
+{
+    struct result rows[3];
+    for (int i = 0; i < 3; ++i) {
+        int value = read_score();
+        if (value == SCORE_END) {
+            puts("Need three lines");
+            return 1;
+        }
+        if (value == SCORE_ERROR) {
+            fputs("Input error\n", stderr);
+            return 2;
+        }
+        rows[i].position = i + 1;
+        rows[i].score = value;
+    }
+
+    int total = 0;
+    int rejected = 0;
+    for (int i = 0; i < 3; ++i) {
+        if (rows[i].score == SCORE_INVALID) {
+            printf("Check line %d\n", rows[i].position);
+            ++rejected;
+        } else {
+            total += rows[i].score;
+        }
+    }
+    if (rejected != 0) {
+        printf("Rejected: %d\n", rejected);
+        return 1;
+    }
+    printf("Mean: %.2f\n", total / 3.0);
+    return 0;
+}
+```
+
+## 2. Check the saved results
+
+The second loop checks the stored result before adding it. `SCORE_INVALID` identifies a rejected line. The line number stored in the same record tells you where to look. A negative status never enters the sum.
+
+![Keep the original line numbers. A rejected line still has a position in the input.](../../assets/illustrations/c-workshop/score-series/16e-trace.svg)
+
+Try 72, 101 and 33 on separate lines. The expected output is `Check line 2` followed by `Rejected: 1`. The program returns status 1 and withholds the mean.
+
+## 3. Build and check the result
+
+Run one command at a time in the folder containing the source. Stop if a build fails.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra review.c reader.c score.c -o review.exe
+.\review.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra review.c reader.c score.c -o review
+./review
+echo $?
+```
+
+![Check before calculating. Only a complete set of accepted values has a mean.](../../assets/illustrations/c-workshop/score-series/16e-result.svg)
+
+Run again with 72, 73 and 33. Expect `Mean: 59.33` and status 0. This program processes exactly three lines. The earlier retry example instead waits for three accepted values. Use the linked guide to repeat both cases from files.
+
+[Check both reports](../../simple-steps/review-picture-list.md) · [Read the second score in five languages](16f-compare-array-access.md) · [Source file guide](../../wiki/picture-frame-files.md)
+
+[Previous](16d-keep-a-picture-record.md) · [Episode 80](../../videos/scripts/meet-umicom/80-print-a-review.md) · [Next](17-end-of-a-string.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Keep the original line numbers when printing a short review sheet.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Print a short review sheet
 
 The five widths have been checked. The editor wants only the lines that need a correction, with their original picture numbers. We’ll keep the results in memory until we know the complete list fits on one sheet.
@@ -114,3 +219,5 @@ You can now explain why an array of five records may contain only two entries wo
 [Read the office conversation for episode 80](../../videos/scripts/meet-umicom/80-print-a-review.md) · [Compare the second picture in five languages](16f-compare-array-access.md)
 
 [Work with the text under each picture](17-end-of-a-string.md).
+
+-->

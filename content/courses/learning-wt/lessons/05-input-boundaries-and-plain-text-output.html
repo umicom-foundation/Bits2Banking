@@ -36,7 +36,7 @@ MIT
 </ol>
 <p>Plain-text rendering treats the result as text. It does not ask Wt to interpret user-controlled content as markup. Validation and output encoding address different problems; a broad future text field still needs correct output handling even if it passes validation.</p>
 <h2>Boundary exercise</h2>
-<div class="table-scroll"><table><thead><tr><th scope="col">Input</th><th scope="col">Expected result</th></tr></thead><tbody><tr><td>Alice_7</td><td>Accepted as alice_7</td></tr><tr><td>Ab</td><td>Rejected: too short</td></tr><tr><td>48 ASCII letters</td><td>Accepted</td></tr><tr><td>49 ASCII letters</td><td>Rejected</td></tr><tr><td>7Alice</td><td>Rejected: first character</td></tr><tr><td>../Alice</td><td>Rejected: punctuation</td></tr><tr><td>A name with a space</td><td>Rejected</td></tr></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th scope="col">Input</th><th scope="col">Expected result</th></tr></thead><tbody><tr><td>Field_7</td><td>Accepted as field_7</td></tr><tr><td>Ab</td><td>Rejected: too short</td></tr><tr><td>48 ASCII letters</td><td>Accepted</td></tr><tr><td>49 ASCII letters</td><td>Rejected</td></tr><tr><td>7Field</td><td>Rejected: first character</td></tr><tr><td>../Field</td><td>Rejected: punctuation</td></tr><tr><td>A name with a space</td><td>Rejected</td></tr></tbody></table></div>
 <p>Try these cases through the running page. Add an accented character and record the rejection under this contract. Do not paste passwords or personal account details into the exercise.</p>
 <h2>Think beyond the example</h2>
 <p>A profile name validator does not make a filesystem path safe, authorise a user, prevent request flooding or secure a database query. Each operation needs its own boundary. For example, writing a file still requires a rooted path policy, and an account update still requires authentication and authorisation.</p>
@@ -47,3 +47,7 @@ MIT
 <a href="https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/framework/wt-profile/profile_application.cpp">Open the example source</a>.</p>
 <nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="04-events-and-shared-c-services.html">Previous: Connect web controls to the shared C service</a> · <a href="06-test-a-local-web-workflow.html">Next: Test a local web workflow and record outcomes</a></p>
 </nav><p><a href="../../../lessons/04-web/learning-wt/05-input-boundaries-and-plain-text-output.md">Markdown manuscript</a></p></article></main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+<div class="table-scroll"><table><thead><tr><th scope="col">Input</th><th scope="col">Expected result</th></tr></thead><tbody><tr><td>Alice_7</td><td>Accepted as alice_7</td></tr><tr><td>Ab</td><td>Rejected: too short</td></tr><tr><td>48 ASCII letters</td><td>Accepted</td></tr><tr><td>49 ASCII letters</td><td>Rejected</td></tr><tr><td>7Alice</td><td>Rejected: first character</td></tr><tr><td>../Alice</td><td>Rejected: punctuation</td></tr><tr><td>A name with a space</td><td>Rejected</td></tr></tbody></table></div>
+-->

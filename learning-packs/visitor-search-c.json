@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-search-c",
+  "title": "Find a substring in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-5008fac1418da17b40805ef5",
+      "title": "Find a substring in C",
+      "topic": "visitor-search-c",
+      "path": "content/start/visitor-search-c/index.md",
+      "kind": "guide",
+      "sha256": "6848bbf6cee07bc49ae11bb442415fae71734c0bc934235afdeb9196160fcc65"
+    },
+    {
+      "id": "resource-0b42225533d903718374c7d2",
+      "title": "Prepare substring.c",
+      "topic": "visitor-search-c",
+      "path": "content/start/visitor-search-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "9b2505976d61f6e6236ffcfd5d07fc17c97dd955e882e5cbdf90d082124575e4"
+    },
+    {
+      "id": "resource-b7c6c249e3b05e91e36b5702",
+      "title": "Which bytes count towards the position?",
+      "topic": "visitor-search-c",
+      "path": "content/start/visitor-search-c/01-part-name.md",
+      "kind": "lesson",
+      "sha256": "69097fd55f351ce22d16e56b9463497bfc5b00180134e8a8761f5e4c0c2f5dd9"
+    },
+    {
+      "id": "resource-070cf42a847fb98e33ed3f0e",
+      "title": "What makes a substring?",
+      "topic": "visitor-search-c",
+      "path": "content/start/visitor-search-c/02-empty-search.md",
+      "kind": "lesson",
+      "sha256": "cda20f57dbb1fed705daf9b4f052128e81959f0d86ff96a98fb403f762850c1a"
+    },
+    {
+      "id": "resource-9e1a10955b87a0b914ada21e",
+      "title": "What does a successful search return?",
+      "topic": "visitor-search-c",
+      "path": "content/start/visitor-search-c/03-name-offset.md",
+      "kind": "lesson",
+      "sha256": "56dcd85cf73428958ad0a23200a403f077eb32332df8c636f59280d3fe6f5ac7"
+    },
+    {
+      "id": "resource-dbb7084210ddee54519ba470",
+      "title": "What if the case differs?",
+      "topic": "visitor-search-c",
+      "path": "content/start/visitor-search-c/04-mark-name.md",
+      "kind": "lesson",
+      "sha256": "09fd6e06aa9f0c0a400d4cad09759a8410f39b8abcf34d2f67b2aa89d4ce5964"
+    },
+    {
+      "id": "resource-3d1be38b501f68513e339cf7",
+      "title": "How is the position calculated?",
+      "topic": "visitor-search-c",
+      "path": "content/start/visitor-search-c/05-case-copy.md",
+      "kind": "lesson",
+      "sha256": "b086ee1fac9fdae782d28afc7089e1df44980d8d34fcfbbe1ae1b12894c11d0d"
+    },
+    {
+      "id": "resource-5712f4ff075fc377c0a022b0",
+      "title": "Why does the rest of the word appear?",
+      "topic": "visitor-search-c",
+      "path": "content/start/visitor-search-c/06-last-start.md",
+      "kind": "lesson",
+      "sha256": "f75c1dd86cb3a292fbe5f883f54a8fadb6a3b666a43b2e5bde7975b62f40cae2"
+    },
+    {
+      "id": "resource-8005866e9b1468e136d2ec85",
+      "title": "How do we print only the match?",
+      "topic": "visitor-search-c",
+      "path": "content/start/visitor-search-c/07-search-checks.md",
+      "kind": "lesson",
+      "sha256": "fa065cd875820752312fd091ca5ad0dcf01144419bd052dc2e61cf14fbefb2be"
+    },
+    {
+      "id": "resource-245c431a75ed4b975f04db63",
+      "title": "What does an empty key match?",
+      "topic": "visitor-search-c",
+      "path": "content/start/visitor-search-c/08-desk-search.md",
+      "kind": "lesson",
+      "sha256": "68c81c28135887a3ab28ec31e0f0166799d9fc9edaf85a987c5a92bb5c80c3a4"
+    },
+    {
+      "id": "resource-b9ff0ef9f6ecba5564a7d0f1",
+      "title": "Episode 597 · Which bytes count towards the position?",
+      "topic": "visitor-search-c",
+      "path": "content/videos/scripts/meet-umicom/597-part-name.md",
+      "kind": "guide",
+      "sha256": "7ba08a780a43e82b3a596dc92e8cc3c3f5978c88a8b3cf41d86f9c90c2030688"
+    },
+    {
+      "id": "resource-9aa06c25b2feb9eafd542756",
+      "title": "Episode 598 · What makes a substring?",
+      "topic": "visitor-search-c",
+      "path": "content/videos/scripts/meet-umicom/598-empty-search.md",
+      "kind": "guide",
+      "sha256": "7c21b5e0065754f684c0f170984be13a2dce494ec22e5ea70a52d5414e1c3d2d"
+    },
+    {
+      "id": "resource-449a866f44177898e5e3c18f",
+      "title": "Episode 599 · What does a successful search return?",
+      "topic": "visitor-search-c",
+      "path": "content/videos/scripts/meet-umicom/599-name-offset.md",
+      "kind": "guide",
+      "sha256": "05b969ead880506b9f83fe6ecc48efd78d879ad5d9e55494d9ff7d2fdabac8cf"
+    },
+    {
+      "id": "resource-4dd4bb4a9dce20a04dd223f0",
+      "title": "Episode 600 · What if the case differs?",
+      "topic": "visitor-search-c",
+      "path": "content/videos/scripts/meet-umicom/600-mark-name.md",
+      "kind": "guide",
+      "sha256": "6ffd2685fea4e81ffcadc4edd879af4229a6110e78716dd378061f4431381be8"
+    },
+    {
+      "id": "resource-cadeb6f4c8d306326a64c818",
+      "title": "Episode 601 · How is the position calculated?",
+      "topic": "visitor-search-c",
+      "path": "content/videos/scripts/meet-umicom/601-case-copy.md",
+      "kind": "guide",
+      "sha256": "360f76c55044b02b6484c95e45090817ea78920bc2185553043834f3ab40d320"
+    },
+    {
+      "id": "resource-3993ef8c4981bfac547637b7",
+      "title": "Episode 602 · Why does the rest of the word appear?",
+      "topic": "visitor-search-c",
+      "path": "content/videos/scripts/meet-umicom/602-last-start.md",
+      "kind": "guide",
+      "sha256": "607a77e3664c306566a70c5e146bc361ed09306e77682f79b70ae93c9ea43a61"
+    },
+    {
+      "id": "resource-01060a49c0bfbe58d73ca1c0",
+      "title": "Episode 603 · How do we print only the match?",
+      "topic": "visitor-search-c",
+      "path": "content/videos/scripts/meet-umicom/603-search-checks.md",
+      "kind": "guide",
+      "sha256": "a4fadd346b901e5ef7241f22c175ad6d682c483c921bebce52f76a1e73968a2e"
+    },
+    {
+      "id": "resource-208daeef89ee2497d076870f",
+      "title": "Episode 604 · What does an empty key match?",
+      "topic": "visitor-search-c",
+      "path": "content/videos/scripts/meet-umicom/604-desk-search.md",
+      "kind": "guide",
+      "sha256": "980f1973140ca1978bbc27a8be6f8134ea77e4817f0b2817b2067de0bec92569"
+    },
+    {
+      "id": "resource-3a7d95e8589da3ce67db4d73",
+      "title": "substring.c",
+      "topic": "visitor-search-c",
+      "path": "content/labs/native/c-workshop/substring.c",
+      "kind": "example",
+      "sha256": "abc54508c50db0408fc4ddc2bb5046b163e7c8b1864fe10123f2564a6e34f08b"
+    },
+    {
+      "id": "resource-0d77bb6b1e384962d603ff08",
+      "title": "Find a substring in C · expected display",
+      "topic": "visitor-search-c",
+      "path": "content/assets/illustrations/c-workshop/substring/output.svg",
+      "kind": "image",
+      "sha256": "bd6078c1f530d8422057c564f5678cae90e128540101e234d3383a856b45f13b"
+    },
+    {
+      "id": "resource-1a8c376f82f2758dc75ac966",
+      "title": "Which bytes count towards the position? · source",
+      "topic": "visitor-search-c",
+      "path": "content/assets/illustrations/c-workshop/substring/step-1.svg",
+      "kind": "image",
+      "sha256": "b4c54cbafbfbcdfa50c53230d4bdc0d46f7f969b5755e6ae35a902c889d41a29"
+    },
+    {
+      "id": "resource-6c0967ef0d16c1637f92f843",
+      "title": "What makes a substring? · source",
+      "topic": "visitor-search-c",
+      "path": "content/assets/illustrations/c-workshop/substring/step-2.svg",
+      "kind": "image",
+      "sha256": "d18826f57ef3eb3148f1d5c8dd957bc70354cbde34fcf18892d4632be1330159"
+    },
+    {
+      "id": "resource-b66bc325af288021c750631e",
+      "title": "What does a successful search return? · source",
+      "topic": "visitor-search-c",
+      "path": "content/assets/illustrations/c-workshop/substring/step-3.svg",
+      "kind": "image",
+      "sha256": "6592ab2c60129b128aa5d0212e10d01cacb263b921f4509e8c5435e3b971e009"
+    },
+    {
+      "id": "resource-345af4dc7f538d76997047e0",
+      "title": "What if the case differs? · source",
+      "topic": "visitor-search-c",
+      "path": "content/assets/illustrations/c-workshop/substring/step-4.svg",
+      "kind": "image",
+      "sha256": "437c22ba4e7a5157b89710d40d4ed37c0005c7fa3359f1a8c335da536962fcfb"
+    },
+    {
+      "id": "resource-cdab4bbc001fd0ed69733f96",
+      "title": "How is the position calculated? · source",
+      "topic": "visitor-search-c",
+      "path": "content/assets/illustrations/c-workshop/substring/step-5.svg",
+      "kind": "image",
+      "sha256": "ee4b6bb8f908cbf35163a758ad2bbb9faad28219791fc8ec47b505507bba5aab"
+    },
+    {
+      "id": "resource-1f7cbe2a128ba459f2808710",
+      "title": "Why does the rest of the word appear? · source",
+      "topic": "visitor-search-c",
+      "path": "content/assets/illustrations/c-workshop/substring/step-6.svg",
+      "kind": "image",
+      "sha256": "ea8802ee1930a2c1a6fc557738ebcd8794af5e64ed3839a022a47e2a0eb6f1ef"
+    },
+    {
+      "id": "resource-a6fd426dfdea384992746dbc",
+      "title": "How do we print only the match? · source",
+      "topic": "visitor-search-c",
+      "path": "content/assets/illustrations/c-workshop/substring/step-7.svg",
+      "kind": "image",
+      "sha256": "0eaccedb3edc5aeb160cdd38de16ae667c05bde6e65abf2263d8a9362141c0da"
+    },
+    {
+      "id": "resource-c0e38ee516443bfdba42ceac",
+      "title": "What does an empty key match? · source",
+      "topic": "visitor-search-c",
+      "path": "content/assets/illustrations/c-workshop/substring/step-8.svg",
+      "kind": "image",
+      "sha256": "ba9b7fa9c1beaa298dca350e7fe1537274e92024e7923ea32eb5c05bf8f184a1"
+    }
+  ]
+}

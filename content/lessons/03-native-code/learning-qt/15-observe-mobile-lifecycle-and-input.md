@@ -25,7 +25,7 @@ QObject parent ownership controls when widgets are destroyed. It does not write 
 ## Run an input journey
 
 1. Launch the lab and focus Profile name. Record whether the on-screen keyboard leaves Check name and the result reachable.
-2. Enter Alice_7, tap Check name and record the exact result.
+2. Enter Field_7, tap Check name and record the exact result.
 3. Replace it with ../../other, tap again and confirm the old success disappears.
 4. Rotate the device or resize the simulator, then inspect wrapping and focus.
 5. Move to the background and return. Record whether the same process survived.
@@ -50,3 +50,7 @@ Use device accessibility inspection to confirm the input’s accessible name and
 ## Continue learning
 
 [Course contents](../../../courses/learning-qt/index.html) · [Previous: Build and observe the lab on iOS](14-build-and-observe-on-ios.md) · [Next: Compare desktop, web and mobile release evidence](16-compare-desktop-web-and-mobile-evidence.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+2. Enter Alice_7, tap Check name and record the exact result.
+-->

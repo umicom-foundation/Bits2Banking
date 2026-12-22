@@ -1,0 +1,255 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-verify-c",
+  "title": "Check a sorted result",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 4,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-a1f95e79b873a1fbdc8f4c53",
+      "title": "Check a sorted result",
+      "topic": "visitor-verify-c",
+      "path": "content/start/visitor-verify-c/index.md",
+      "kind": "guide",
+      "sha256": "d11a42d1b585cf7b4126c4ed1b741351a9d3cddc01f5b991aa40a7579703ab28"
+    },
+    {
+      "id": "resource-bb4a1b2cd0d15a2fdb7cd96e",
+      "title": "Prepare verify_order.c",
+      "topic": "visitor-verify-c",
+      "path": "content/start/visitor-verify-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "f5438da8409b6b5892beeab5869f85dc04a352cc177c7f8f0589ea00c381d589"
+    },
+    {
+      "id": "resource-a6ae2dbd27e85ae6783128c1",
+      "title": "What does a correct sort guarantee?",
+      "topic": "visitor-verify-c",
+      "path": "content/start/visitor-verify-c/01-proof-size.md",
+      "kind": "lesson",
+      "sha256": "7bc8ea465d5485cdaec96449f0b5ac43e5eea9f5db5b213628058e63aac6e5cc"
+    },
+    {
+      "id": "resource-0b77686b702d7b111d58eaf1",
+      "title": "Why start at the second element?",
+      "topic": "visitor-verify-c",
+      "path": "content/start/visitor-verify-c/02-proof-absent.md",
+      "kind": "lesson",
+      "sha256": "6346dfd8cbaa18669af2faf99e4b103827c0b513f0c8668736e2eb9cc26510b7"
+    },
+    {
+      "id": "resource-a8a002224e7c88671f24d656",
+      "title": "Can equal neighbours be sorted?",
+      "topic": "visitor-verify-c",
+      "path": "content/start/visitor-verify-c/03-proof-spelling.md",
+      "kind": "lesson",
+      "sha256": "a121aa9d9f306e14dfb400badf481674bf64221e8f0ef47edc0c6b5a1fd08219"
+    },
+    {
+      "id": "resource-90d78ecddbfd50edf32970b1",
+      "title": "Why count each value?",
+      "topic": "visitor-verify-c",
+      "path": "content/start/visitor-verify-c/04-proof-totals.md",
+      "kind": "lesson",
+      "sha256": "88834148abac330e5a457ef98ad797821f02c90c1a3d61a68c113de6b0a4aeb8"
+    },
+    {
+      "id": "resource-2dbc45f889cd9047f9b73239",
+      "title": "Could an extra value go unnoticed?",
+      "topic": "visitor-verify-c",
+      "path": "content/start/visitor-verify-c/05-proof-extra.md",
+      "kind": "lesson",
+      "sha256": "276889ea135a86af3e48b7f7817fefd04e5ce9a08d0db8efe26842d825255293"
+    },
+    {
+      "id": "resource-5ed373093e8f13086cfa1cdb",
+      "title": "When can the count comparisons stop?",
+      "topic": "visitor-verify-c",
+      "path": "content/start/visitor-verify-c/06-proof-first.md",
+      "kind": "lesson",
+      "sha256": "de957fabbff228a4f4b42e253c80532c9a744a513425083d0e04e6723eb91cc6"
+    },
+    {
+      "id": "resource-03a8f8a61f4dd47ad26d0af2",
+      "title": "Do both checks run after a mismatch?",
+      "topic": "visitor-verify-c",
+      "path": "content/start/visitor-verify-c/07-proof-position.md",
+      "kind": "lesson",
+      "sha256": "0eb99c9c9a3c6f36396219dcc9a40a9c45920830a50653d2a4bf0589825fe293"
+    },
+    {
+      "id": "resource-a22b795833babc2cc36806b8",
+      "title": "How much work does this check do?",
+      "topic": "visitor-verify-c",
+      "path": "content/start/visitor-verify-c/08-proof-mode.md",
+      "kind": "lesson",
+      "sha256": "7127cce7ccbe0999cf2e3bfd8a44df45e76169647a8ff7f624e88d20471d4e91"
+    },
+    {
+      "id": "resource-aaef3636c86e8f7a92237fae",
+      "title": "Check the two properties separately",
+      "topic": "visitor-verify-c",
+      "path": "content/start/visitor-verify-c/repeat-checks.md",
+      "kind": "lesson",
+      "sha256": "68449ef3de0a2489c816e107e3e9d7ba5990f444fcec426cfb2f2b6ed0d3a879"
+    },
+    {
+      "id": "resource-641046fb8eb381eeddbd0a89",
+      "title": "Episode 789 · What does a correct sort guarantee?",
+      "topic": "visitor-verify-c",
+      "path": "content/videos/scripts/meet-umicom/789-proof-size.md",
+      "kind": "guide",
+      "sha256": "1d93eb2892b09fdc0bdd3f9140365f21f1bf40f240e51dd77c2824e782c373fa"
+    },
+    {
+      "id": "resource-e1bfc38137e2c1e4bd726400",
+      "title": "Episode 790 · Why start at the second element?",
+      "topic": "visitor-verify-c",
+      "path": "content/videos/scripts/meet-umicom/790-proof-absent.md",
+      "kind": "guide",
+      "sha256": "09e035997d3a9b6918bc9cdf9d4edb2b0cec07558e86df831fdfc64b958ad717"
+    },
+    {
+      "id": "resource-6b4fc10fb8ddf62bcd54dd07",
+      "title": "Episode 791 · Can equal neighbours be sorted?",
+      "topic": "visitor-verify-c",
+      "path": "content/videos/scripts/meet-umicom/791-proof-spelling.md",
+      "kind": "guide",
+      "sha256": "b5258fb2585360fac830c1b590d9b81bf13a3013702c0cddce2c6671b3e140ad"
+    },
+    {
+      "id": "resource-5cf9bc05ceeae57a2c761de2",
+      "title": "Episode 792 · Why count each value?",
+      "topic": "visitor-verify-c",
+      "path": "content/videos/scripts/meet-umicom/792-proof-totals.md",
+      "kind": "guide",
+      "sha256": "a2f2d8e174a2c8ca9c6ff038f9849b5b2d3f4e76e595ce5d78ea94ef6ae1fc12"
+    },
+    {
+      "id": "resource-dfbb68b18a2388e3a69a9425",
+      "title": "Episode 793 · Could an extra value go unnoticed?",
+      "topic": "visitor-verify-c",
+      "path": "content/videos/scripts/meet-umicom/793-proof-extra.md",
+      "kind": "guide",
+      "sha256": "f6878206927c18ca57f2329d9a1795f199e9da94c88b68b5527d1c90fc4ab1a7"
+    },
+    {
+      "id": "resource-c50d49b2c7929e2c2c359455",
+      "title": "Episode 794 · When can the count comparisons stop?",
+      "topic": "visitor-verify-c",
+      "path": "content/videos/scripts/meet-umicom/794-proof-first.md",
+      "kind": "guide",
+      "sha256": "7eaad703e6b78915b99a3ecf636ad140cccb19d58233fdfe20333b5a6c6e3242"
+    },
+    {
+      "id": "resource-af4862d515e79631bc959d18",
+      "title": "Episode 795 · Do both checks run after a mismatch?",
+      "topic": "visitor-verify-c",
+      "path": "content/videos/scripts/meet-umicom/795-proof-position.md",
+      "kind": "guide",
+      "sha256": "6eb7599687f7b9267263deb479fa18e7e397a7ddbb9be1ea1e0d1721c80fd3ea"
+    },
+    {
+      "id": "resource-b68b98e6b258d9962b522be2",
+      "title": "Episode 796 · How much work does this check do?",
+      "topic": "visitor-verify-c",
+      "path": "content/videos/scripts/meet-umicom/796-proof-mode.md",
+      "kind": "guide",
+      "sha256": "6291d17ab2541cfd64e78fe5b585224696cd80ddaaf8efa418bd23f8abb1774b"
+    },
+    {
+      "id": "resource-a1d47306f09733f03f42f889",
+      "title": "verify_order.c",
+      "topic": "visitor-verify-c",
+      "path": "content/labs/native/c-workshop/verify_order.c",
+      "kind": "example",
+      "sha256": "8c1d5a77f1fe8429fae1d9ff74d85ad75d1fa793661c40b9a79445c8379c7e32"
+    },
+    {
+      "id": "resource-b4ffe89f8d4c84b3b8ff220d",
+      "title": "Check a sorted result · expected display",
+      "topic": "visitor-verify-c",
+      "path": "content/assets/illustrations/c-workshop/verify_order/output.svg",
+      "kind": "image",
+      "sha256": "5ac5d5d2dff649d3253ee739f7887e6523509a94138cd9e9493cd85ff6ecad71"
+    },
+    {
+      "id": "resource-75dbea4d407fd828ca3905f5",
+      "title": "What does a correct sort guarantee? · source",
+      "topic": "visitor-verify-c",
+      "path": "content/assets/illustrations/c-workshop/verify_order/step-1.svg",
+      "kind": "image",
+      "sha256": "ae8395f361063191b095e68c3f9034aa34c4c93d2beb7a5513ae63420ac30cb0"
+    },
+    {
+      "id": "resource-2cdc728d45454c2f753a1898",
+      "title": "Why start at the second element? · source",
+      "topic": "visitor-verify-c",
+      "path": "content/assets/illustrations/c-workshop/verify_order/step-2.svg",
+      "kind": "image",
+      "sha256": "7f929c1791cd00f4b6040c93ae7175576ecd783b5b4c8b500c8bea39dd2f5ea4"
+    },
+    {
+      "id": "resource-06d2437fd72aa7a61da59b0a",
+      "title": "Can equal neighbours be sorted? · source",
+      "topic": "visitor-verify-c",
+      "path": "content/assets/illustrations/c-workshop/verify_order/step-3.svg",
+      "kind": "image",
+      "sha256": "1a7a465c239adeadf84a9c372afa7dbe8e4f5d1cd2a10239def8c91cabe77803"
+    },
+    {
+      "id": "resource-b6b06f2bf7cc6b73710cfc9c",
+      "title": "Why count each value? · source",
+      "topic": "visitor-verify-c",
+      "path": "content/assets/illustrations/c-workshop/verify_order/step-4.svg",
+      "kind": "image",
+      "sha256": "456249e720e7b5068a41be13b8af60b2a90afde31953fb759a5800e87e98761a"
+    },
+    {
+      "id": "resource-e00adda29df77d7407fe2075",
+      "title": "Could an extra value go unnoticed? · source",
+      "topic": "visitor-verify-c",
+      "path": "content/assets/illustrations/c-workshop/verify_order/step-5.svg",
+      "kind": "image",
+      "sha256": "ce3dc9c1454ff4145577daba90e5c92af46b074c46a010a71e6a9d50bbb6d8c3"
+    },
+    {
+      "id": "resource-b6e30fc81498a6707a4a5cdb",
+      "title": "When can the count comparisons stop? · source",
+      "topic": "visitor-verify-c",
+      "path": "content/assets/illustrations/c-workshop/verify_order/step-6.svg",
+      "kind": "image",
+      "sha256": "c5525b8632d779d0656d8796b3a718ff764e41aa9ad28cef4081756fc920edfe"
+    },
+    {
+      "id": "resource-3587176a5424210266a5d7ca",
+      "title": "Do both checks run after a mismatch? · source",
+      "topic": "visitor-verify-c",
+      "path": "content/assets/illustrations/c-workshop/verify_order/step-7.svg",
+      "kind": "image",
+      "sha256": "93f0d2adc65ed916c3b860fa942f4a1e9ac35f4b9cf0c3037ae32839384901ee"
+    },
+    {
+      "id": "resource-e61e692f39a1d438c3ec8d6b",
+      "title": "How much work does this check do? · source",
+      "topic": "visitor-verify-c",
+      "path": "content/assets/illustrations/c-workshop/verify_order/step-8.svg",
+      "kind": "image",
+      "sha256": "65a5100ec8329ac55544eb65cde44440aff4c8f46ab508ec94fa9faf6185c694"
+    }
+  ]
+}

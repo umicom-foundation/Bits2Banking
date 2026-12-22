@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/22-what-does-not-flip.md
 
 PURPOSE:
-Stage and illustrate an office video that teaches one beginner concept.
+Invert a single bit, then combine NOT and OR into a zero detector.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,75 @@ LICENCE:
 MIT
 -->
 
+# How can a circuit recognise zero?
+
+**Episode 22** · Target 2:11 · Umicom office
+
+**Cast** Sammy (@image2) · Islam (@image3)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Invert a single bit, then combine NOT and OR into a zero detector.
+
+## 0:00–0:35 · A question about zero
+
+*Sammy (@image2) writes 00, 01, 10 and 11. Islam (@image3) underlines the first pair.*
+
+**Islam.** Sammy, you showed me how to detect whether either bit is one. Can we tell when the whole number is zero?
+
+**Sammy.** We can. Keep the OR gate you’ve just used. How many times does its output go to zero in this table?
+
+**Islam.** Only once. Right at the top.
+
+**Sammy.** Good. Now we need one more gate.
+
+## 0:35–1:14 · Invert the result
+
+*Show @image1. Point to the single input column and then the output.*
+
+![Zero becomes one. One becomes zero.](../../../assets/illustrations/digital-logic/logic-not-1.png)
+
+**Sammy.** This one is called NOT. It’s also called an inverter. How many inputs can you see?
+
+**Islam.** Just one.
+
+**Sammy.** Right. Give it zero and it returns one. Give it one and it returns zero.
+
+**Islam.** So we could put it after the OR gate.
+
+**Sammy.** Let’s do that. Keep your finger on the first row.
+
+## 1:14–1:48 · Follow the two stages
+
+*Switch @image1 to the two-stage table. Trace the first and then the third row.*
+
+![Inverting the OR result identifies the zero input pair.](../../../assets/illustrations/digital-logic/logic-not-2.png)
+
+**Islam.** Both bits are zero. OR gives me zero. NOT changes that to one.
+
+**Sammy.** Now try one zero.
+
+**Islam.** OR gives me one. NOT changes it to zero.
+
+**Sammy.** And that’s true for any pair containing a one. Only the first pair sets the final output.
+
+## 1:48–2:11 · Read the expression
+
+*Sammy draws parentheses around A OR B.*
+
+**Islam.** So the one on the output means the number was zero.
+
+**Sammy.** Exactly. Look at the brackets. We combine the two inputs first. Then we invert that single result. Together those operations are called NOR.
+
+[Work through the example](../../../start/computer-to-c/logic-gates-and-a-backup.md#not) · [Previous episode](21-when-does-or-say-yes.md) · [Next episode](23-how-do-gates-add-two-bits.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage and illustrate an office video that teaches one beginner concept.
+
+
+-->
+<!-- This explanation now follows the same bit patterns as the circuit demonstrations. The previous edition remains in source for comparison.
 # Which files still need to be copied?
 
 **Episode 22** · Target 2:28 · Umicom office
@@ -35,7 +104,7 @@ MIT
 
 ## 0:29–1:09 · Give NOT a single input
 
-**Screen shot · Monitor:**
+**Screen shot · Monitor**
 
 Load [backup-not-needs-copy.png](../../../assets/illustrations/office-video/backup-not-needs-copy.png) as @image1.
 
@@ -51,7 +120,7 @@ Load [backup-not-needs-copy.png](../../../assets/illustrations/office-video/back
 
 ## 1:09–1:54 · Check the two rows
 
-**Screen shot · Full-screen insert:**
+**Screen shot · Full-screen insert**
 
 Load [backup-not-copy-table.png](../../../assets/illustrations/office-video/backup-not-copy-table.png) as @image1.
 
@@ -83,6 +152,8 @@ Load [backup-not-copy-table.png](../../../assets/illustrations/office-video/back
 
 [Previous episode](21-when-does-or-say-yes.md) · [Next episode](23-how-do-gates-add-two-bits.md) · [Opening series](index.md)
 
+
+-->
 <!-- Earlier application example retained for source comparison. This beginner lesson uses the computing example above.
 # How do you find unmatched payments?
 
@@ -152,6 +223,8 @@ Load [tms-not-completed-match-table.png](../../../assets/illustrations/office-vi
 
 [Previous episode](21-when-does-or-say-yes.md) · [Next episode](23-how-do-gates-add-two-bits.md) · [Opening series](index.md)
 -->
+
+
 
 <!-- Earlier teaching scene kept for source comparison. The active scene above uses a worked treasury example for the same gate.
 # What does a NOT gate flip?

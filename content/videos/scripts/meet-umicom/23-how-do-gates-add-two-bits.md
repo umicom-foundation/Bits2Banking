@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/23-how-do-gates-add-two-bits.md
 
 PURPOSE:
-Stage and illustrate an office video that teaches one beginner concept.
+Read the sum and carry of a half adder as a two-bit result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,79 @@ LICENCE:
 MIT
 -->
 
+# How do two gates add a pair of bits?
+
+**Episode 23** · Target 2:12 · Umicom office
+
+**Cast** Sammy (@image2) · Adam (@image4) · Sara (@image5)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Read the sum and carry of a half adder as a two-bit result.
+
+## 0:00–0:34 · Two answers from one circuit
+
+*Sammy (@image2) writes the addition on the monitor. Adam (@image4) and Sara (@image5) look at the ones column.*
+
+**Sammy.** Let’s add one and one in binary. Adam, what do you write?
+
+**Adam.** One zero.
+
+**Sammy.** Which digit goes in the column we’re adding?
+
+**Adam.** Zero. The one goes into the next column.
+
+**Sara.** So we need two outputs. One for the sum in this column and another for the carry.
+
+**Sammy.** Exactly. Let’s find a gate for each.
+
+## 0:34–1:18 · Find the sum bit
+
+*Show @image1. Cover the XOR column until the last OR result has been checked.*
+
+![OR and XOR disagree for the input pair 11. Only XOR gives the low bit of the sum.](../../../assets/illustrations/digital-logic/logic-half-1.png)
+
+**Sammy.** Try OR for the sum. It works for zero plus zero. It works when one input is one. What happens on the last row?
+
+**Sara.** It gives one. We need zero.
+
+**Sammy.** That’s where exclusive OR comes in. We write it XOR. Its output is one when the two inputs differ.
+
+**Adam.** One and one are the same. So now we get zero.
+
+## 1:18–1:48 · Put the outputs together
+
+*Switch @image1 to the two output bits. Point to the carry on the left.*
+
+![AND produces the carry and XOR produces the sum. Adding one and one gives binary 10.](../../../assets/illustrations/digital-logic/logic-half-2.png)
+
+**Sammy.** What about the carry?
+
+**Adam.** We only need one when both inputs are one. That was AND.
+
+**Sammy.** Good. Read the last row, carry first.
+
+**Sara.** One zero. Two in decimal.
+
+**Sammy.** Those two gates together make a half adder.
+
+## 1:48–2:12 · A third input
+
+*Sammy points at the next column on the left.*
+
+**Adam.** Why do you call it half?
+
+**Sammy.** We’ve added two bits. In the next column, we may also have a carry coming in. Then we need to add three bits. That’s the job of a full adder.
+
+[Work through the example](../../../start/computer-to-c/logic-gates-and-a-backup.md#half-adder) · [Previous episode](22-what-does-not-flip.md) · [Next episode](24-a-third-input.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage and illustrate an office video that teaches one beginner concept.
+
+
+-->
+<!-- This explanation now follows the same bit patterns as the circuit demonstrations. The previous edition remains in source for comparison.
 # How do gates count two files?
 
 **Episode 23** · Target 2:54 · Umicom office
@@ -89,6 +162,8 @@ Load [backup-half-adder-file-count.png](../../../assets/illustrations/office-vid
 
 [Previous episode](22-what-does-not-flip.md) · [Opening series](index.md)
 
+
+-->
 <!-- Earlier application example retained for source comparison. This beginner lesson uses the computing example above.
 # How do two bits count exceptions?
 
@@ -160,6 +235,8 @@ Load [tms-half-adder-exception-count.png](../../../assets/illustrations/office-v
 
 [Previous episode](22-what-does-not-flip.md) · [Opening series](index.md)
 -->
+
+
 
 <!-- Earlier teaching scene kept for source comparison. The active scene above uses a worked treasury example for the same gate.
 # How do gates add two bits?
@@ -236,6 +313,8 @@ Load [half-adder-sum-and-carry.png](../../../assets/illustrations/office-video/h
 
 [Previous episode](22-what-does-not-flip.md) · [Opening series](index.md)
 -->
+
+
 
 <!-- Earlier local cues retained for comparison. The published labels above keep episode numbers and shot headings visible across Markdown lists.
 **Screen shot · Projector**

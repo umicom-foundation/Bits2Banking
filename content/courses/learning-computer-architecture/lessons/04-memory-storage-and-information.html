@@ -1,8 +1,25 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Keep an original and edit a copy | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What changes when you save? | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
 </head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom"> Introduction to Computers</a></div></header>
-<main id="main" class="simple-page"><article>
+<main id="main" class="simple-page"><article><h1>What changes when you save?</h1>
+<p class="lesson-intro">Introduction to Computers · Lesson 4 of 8</p>
+<p>The document is open and <code>letters.txt</code> contains <code>ABC</code>. The editor can hold a change that hasn’t yet reached the saved file. Some editors save changes automatically, so we’ll use two separate files to make the difference visible.</p>
+<h2>1. Make a separate copy</h2>
+<ol><li>Open <code>letters.txt</code>. Before editing it, choose File → Save As. In TextEdit you can choose File → Duplicate and save the duplicate.</li><li>Save the copy as <code>letter.txt</code> in the same folder. Look carefully at the final s. If the destination already exists, cancel and select an unused name.</li><li>Confirm that the active document is the new file, <code>letter.txt</code>.</li></ol>
+<figure><img src="../../../assets/illustrations/computer-basics/file-saved-1.png" alt="The original and the new copy both contain ABC." width="1280" style="max-width:100%;height:auto"></figure>
+<p><em>The names differ by one letter. Both files still contain the same text.</em></p>
+<h2>2. Change only the copy</h2>
+<p>Select the last two characters, B and C. Press Backspace or Delete. Leave A in place. Save the document, then open the original <code>letters.txt</code> as well.</p>
+<figure><img src="../../../assets/illustrations/computer-basics/file-saved-2.png" alt="The original contains ABC. The saved copy contains A." width="1280" style="max-width:100%;height:auto"></figure>
+<p><em>Reopen both files to check the contents independently.</em></p>
+<p>Editing changes the text the application is working with. Saving asks the operating system to write that version to storage. A saved file can be opened again when the application is no longer running. An editor’s recovery feature may also remember an unsaved draft, so a restored tab by itself tells you very little about what was saved.</p>
+<h2>Check your understanding</h2>
+<p>Which file contains three letters? <code>letters.txt</code>. Which contains just one? <code>letter.txt</code>. If both files contain A, check the exact paths you opened. If you changed the original by mistake, recreate the three-letter example in a fresh folder and repeat the steps.</p>
+<nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a rel="prev" href="03-files-folders-and-saving.html">Previous · Save a file and find it again</a> · <a rel="next" href="05-instructions-and-checking.html">Next · Follow instructions and check the result</a></p></nav>
+<p><a href="../../computing-from-the-beginning/lessons/04-memory-storage-and-information.html">Original reading and activities</a> · <a href="../glossary.html">Words explained</a></p></article>
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+<article>
 <h1>Keep an original and edit a copy</h1>
 <p class="lesson-intro">Introduction to Computers · Lesson 4 of 8</p>
 <p>The first note records what was supplied. Keep it as an original while you prepare a working copy for the return. This also lets you see the difference between what an editor is working on and what was saved.</p>
@@ -17,7 +34,9 @@ return.txt ends with:    Returned: pending</code></pre>
 <details><summary>If you get a different result</summary><p>If both windows show the same last line, look at the filename in each title bar. Reopen the two distinct files from the folder before editing again.</p></details>
 <nav aria-label="Lesson navigation"><p><a rel="prev" href="03-files-folders-and-saving.html">Previous · Save and reopen a file</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="05-instructions-and-checking.html">Next · Apply a decision</a></p></nav>
 <p><a href="../../computing-from-the-beginning/lessons/04-memory-storage-and-information.html">Original reading and activities</a> · <a href="../glossary.html">Words explained</a></p>
-</article></main>
+</article>
+-->
+</main>
 <footer><div class="container"><p>Sammy Hegab · Umicom Foundation · MIT. Original learning material.</p></div></footer>
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 <header class="site"><div class="topbar"><a class="logo" href="../index.html">Umicom · Bits2Banking</a><nav class="site-nav" aria-label="Learning navigation"><a href="../index.html">Course contents</a><a href="../glossary.html">Words explained</a><a rel="prev" href="03-files-folders-and-saving.html">Previous: Keep something you can find again</a><a rel="next" href="05-instructions-and-checking.html">Next: Give instructions and check what happens</a></nav></div></header><main id="main" class="simple-page"><article><h1>What the computer keeps while it works</h1><p class="lesson-intro">Distinguish working memory from storage and explain a bit and a byte.</p><p>Before you begin: read <a href="03-files-folders-and-saving.html">Keep something you can find again</a>, or use it for a refresher.</p><section><h2>Working space and a saved record</h2><p>Memory is a general word for information-holding resources. Here, working memory means RAM, short for random-access memory. Applications commonly keep their current working information in RAM. Persistent storage, such as an SSD, keeps information across normal power-off. SSD means solid-state drive. Not every kind of memory behaves the same way, so we name the kind when it matters.</p><p>Think of a table where you arrange a puzzle and a cupboard where you keep a photograph of the arrangement. The table helps explain working space; the saved photograph helps explain a lasting record. This is an analogy, a comparison that illustrates one idea. A computer does not literally have a table or take a photograph of every program.</p></section>

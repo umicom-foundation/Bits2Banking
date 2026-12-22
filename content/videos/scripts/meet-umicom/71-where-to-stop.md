@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/71-where-to-stop.md
 
 PURPOSE:
-Stage the office demonstration for “How does the program know I’ve finished typing?”
+Demonstrate the worked example in 15b-read-a-line.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How does the loop know I pressed Enter?
+
+**Episode 71** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read until the end of a line
+
+*Sara and Sammy face the office display. Keep the text large enough to read.*
+
+**Sara** “Sammy, if I call getchar twice, I can get both digits in seventy-two. But what happens when I type a hundred?”
+
+**Sammy** “You’d need another call. And for seven alone you’d have a different problem. Could we use something at the end to tell us when to stop?”
+
+## 0:25–1:15 · Follow three reads
+
+*Show [Follow three reads](../../../assets/illustrations/c-workshop/score-series/15b-trace.svg) on @image1. Stop on the third read before entering the body again.*
+
+**Sara** “When I’ve finished typing I press Enter. Could we keep reading until we get to that?”
+
+**Sammy** “Yes. Look at the word while. Every time we come back to this line we read another character. First we check that the read gave us something. Then we ask whether it’s a newline. Let’s follow seventy-two through those checks.”
+
+**Sara** “Seven gets through. Two gets through. The newline is read as well, but we don’t come back down to the line that prints a digit.”
+
+## 1:15–2:20 · Compare two lines
+
+*Show [Compare two lines](../../../assets/illustrations/c-workshop/score-series/15b-result.svg) on @image1. Leave the empty input line visible on the second run.*
+
+**Sammy** “That’s right. Now run it again and press Enter straight away. How many times will the statements inside the loop run?”
+
+**Sara** “I was going to say once. But the check is at the top. It’s already got a newline. So it won’t print any digits.”
+
+**Sammy** “Give it a try. There’s the end of line message. Now we know how to recognise the separate digits and when to stop. What we still need to do is turn those digits into one number.”
+
+[Follow the written steps](../../../start/computer-to-c/15b-read-a-line.md) · [Previous episode](70-digit-or-number.md) · [Next episode](72-place-value.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “How does the program know I’ve finished typing?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How does the program know I’ve finished typing?
 
 **Episode 71** · Target 2:38 · Umicom office
@@ -94,3 +137,5 @@ Load [input-stop.png](../../../assets/illustrations/office-video/input-stop.png)
 **Sammy.** Exactly. Now we can decide what to do with the digits instead of just printing them back.
 
 [Work through the example](../../../start/computer-to-c/15b-read-a-line.md) · [Previous episode](70-digit-or-number.md) · [Next episode](72-place-value.md) · [Opening series](index.md)
+
+-->

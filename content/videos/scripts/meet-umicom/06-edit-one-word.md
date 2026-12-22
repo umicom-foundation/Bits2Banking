@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/06-edit-one-word.md
 
 PURPOSE:
-Stage a short beginner lesson in the Umicom office.
+Move the insertion point and distinguish inserting a character from replacing a selection.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,81 @@ LICENCE:
 MIT
 -->
 
+# How do I insert a missing character?
+
+**Episode 6** · Target 2:09 · Umicom office
+
+**Cast** Sammy (@image2) · Sara (@image5)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Move the insertion point and distinguish inserting a character from replacing a selection.
+
+## 0:00–0:36 · Enter two letters
+
+*Sara (@image5) takes the keyboard. Sammy (@image2) points to the end of the line.*
+
+**Sammy.** Sara, I’d like you to type a capital C just after the A.
+
+**Sara.** Don’t you mean B?
+
+**Sammy.** I did leave one out. I want to show you what to do when you notice something missing in the middle of a line.
+
+**Sara.** I’d normally go back and type the whole thing again.
+
+**Sammy.** Leave both letters there for a moment.
+
+## 0:36–1:11 · Move without changing the text
+
+*Show @image1. Point between A and C.*
+
+![The editor shows A followed immediately by C.](../../../assets/illustrations/computer-basics/file-insert-1.png)
+
+**Sammy.** Where’s the flashing line now?
+
+**Sara.** Just after the C.
+
+**Sammy.** Press the left arrow once. Did either letter disappear?
+
+**Sara.** No. The line moved between them.
+
+**Sammy.** That’s called the insertion point. Now hold Shift and press B. Have a look at the C while you do it.
+
+## 1:11–1:46 · Read the result
+
+*Switch @image1 to ABC. Pause while Sara reads the letters.*
+
+![The editor now reads ABC.](../../../assets/illustrations/computer-basics/file-insert-2.png)
+
+**Sara.** The C has moved over. I didn’t have to type it again.
+
+**Sammy.** Good. Now choose Select All from the Edit menu. What’s different?
+
+**Sara.** All three letters are highlighted.
+
+**Sammy.** Type A once more.
+
+**Sara.** The other two disappeared.
+
+**Sammy.** That’s because you replaced the selection. Choose Undo.
+
+## 1:46–2:09 · Check the difference
+
+*Sara removes the selection without typing.*
+
+**Sara.** There’s ABC again.
+
+**Sammy.** So before you type, check whether you’ve got a thin line or a block of highlighted text. One tells you where you’ll insert a letter. The other shows what you’ll replace.
+
+[Work through the example](../../../lessons/00-getting-started/02-input-instructions-and-results.md) · [Previous episode](05-start-a-handover-note.md) · [Next episode](07-save-the-note-where-you-can-find-it.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage a short beginner lesson in the Umicom office.
+
+
+-->
+<!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
 # How do you change one word without retyping the note?
 
 **Episode 6** · Target 2:40 · Umicom office  
@@ -44,7 +119,7 @@ MIT
 
 ## 1:21–2:10 · Replace only what needs changing
 
-**Screen shot · Full screen:**
+**Screen shot · Full screen**
 
 Load [editor-correct-charger.png](../../../assets/illustrations/office-video/editor-correct-charger.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -79,3 +154,5 @@ Accessory: charger
 **Continue reading** [Edit a line and add the charger](../../../lessons/00-getting-started/02-input-instructions-and-results.md)
 
 [Previous episode](05-start-a-handover-note.md) · [Opening series](index.md) · [Next episode](07-save-the-note-where-you-can-find-it.md)
+
+-->

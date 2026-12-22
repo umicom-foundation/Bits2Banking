@@ -7,6 +7,45 @@ hide:
 
 Introduction to Computers · Lesson 7 of 8
 
+Your text editor and a command in the terminal can both display `letters.txt`. Why don’t you have to explain to each application how the storage device works?
+
+## 1. Compare two ways of reading
+
+1. Open `letters.txt` in the editor. Look at the first line.
+2. Return to the terminal in your Letters folder. Type `Get-Content -LiteralPath .\letters.txt` in PowerShell or `cat letters.txt` in Bash.
+3. Compare the output with the editor. In both places you should see `ABC`.
+
+![The editor and terminal both show ABC from letters.txt.](../../assets/illustrations/computer-basics/file-system-1.png)
+
+*Both applications have requested the same saved text.*
+
+## 2. Follow the request
+
+An **application** asks for a service, such as opening a file. The **operating system** supplies services that different programs can use. The **kernel** is the part of the operating system that manages access to resources such as memory, files and devices.
+
+When a program opens a file, the operating system uses the path to find it and checks whether the program is allowed to read it. The program can then request the bytes. Some may already be in memory. If data has to be retrieved from the device, a driver helps the system communicate with it.
+
+![The application requests a file. The operating system checks access and supplies the bytes.](../../assets/illustrations/computer-basics/file-system-2.png)
+
+*The kernel manages access. Reading may use data already held in memory.*
+
+The editor interprets the returned bytes as text. Another application could use exactly the same bytes to display numeric character codes.
+
+## Check your understanding
+
+If a command can’t find a file, does that prove the storage device has failed? No. A different working folder or a missing letter in the filename is enough to cause that message. Check the path before drawing a conclusion.
+
+[Course contents](index.md) · [Previous · Read a file in a terminal](06-commands-without-mystery.md) · [Next · How does a computer store a letter?](08-choose-your-next-project.md) · [Video script 11](../../videos/scripts/meet-umicom/11-why-the-terminal-shows-the-old-note.md)
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/07-applications-os-and-kernel.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<span id="begin-with-something-familiar"></span><span id="why-a-kernel-has-a-special-role"></span><span id="startup-has-several-steps"></span><span id="the-umicom-projects-have-different-jobs"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+# Follow a file request through the operating system
+
+Introduction to Computers · Lesson 7 of 8
+
 The editor and the shell can read the same file. Use the note to see what they share and what each displays independently.
 
 ## See how two applications read one file
@@ -28,12 +67,20 @@ Both applications use services provided by the operating system to access the na
 
 [Previous · Read the file from a terminal](06-commands-without-mystery.md) · [Course contents](index.md) · [Next · Retrieve the finished record](08-choose-your-next-project.md)
 
+
+-->
 <!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+
+
 <!-- markdownlint-disable-next-line MD033 -->
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+
 <span id="begin-with-something-familiar"></span><span id="why-a-kernel-has-a-special-role"></span><span id="startup-has-several-steps"></span><span id="the-umicom-projects-have-different-jobs"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
 
 [Original reading and activities](../../courses/computing-from-the-beginning/lessons/07-applications-os-and-kernel.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
 
+
+-->
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # How applications, an OS and a kernel fit together
 

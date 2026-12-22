@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/09-a-rule-for-the-equipment-return.md
 
 PURPOSE:
-Stage a short beginner lesson in the Umicom office.
+Trace a counter, a decision and a repetition using the characters on a single line.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,83 @@ LICENCE:
 MIT
 -->
 
+# When should I stop counting?
+
+**Episode 9** · Target 2:15 · Umicom office
+
+**Cast** Sammy (@image2) · Adam (@image4)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Trace a counter, a decision and a repetition using the characters on a single line.
+
+## 0:00–0:31 · Give a precise instruction
+
+*Sammy (@image2) puts ABC on the monitor. Adam (@image4) follows the letters with a pointer.*
+
+**Sammy.** Adam, how many letters can you see?
+
+**Adam.** Three.
+
+**Sammy.** Now tell me how to count them if I can’t see the whole line at once.
+
+**Adam.** Start on the left and add one for every letter.
+
+**Sammy.** What should I start the count at?
+
+**Adam.** Zero, because we haven’t looked at anything yet.
+
+## 0:31–1:12 · Decide before counting
+
+*Show @image1. Move to the check before revealing the next letter.*
+
+![Start at zero. Check for the end of the line before counting each letter.](../../../assets/illustrations/computer-basics/file-count-1.png)
+
+**Sammy.** Good. I’ll put my finger at the beginning of the line. What do I check first?
+
+**Adam.** Is there a letter there?
+
+**Sammy.** There is. So I add one and move to the right. Where do I go back to?
+
+**Adam.** The beginning.
+
+**Sammy.** The beginning of the line?
+
+**Adam.** No, sorry. Back to the question. Is there another letter?
+
+## 1:12–1:47 · Trace each step
+
+*Switch @image1 to the trace. Pause after B.*
+
+![Reading A, B and C in sequence increases the count to one, two and three.](../../../assets/illustrations/computer-basics/file-count-2.png)
+
+**Sammy.** That makes quite a difference. Here’s the trace. After A the count is one. Where are we after B?
+
+**Adam.** Two. Then C takes us to three. Now we’re at the end.
+
+**Sammy.** Would the same instructions work for our shorter file?
+
+**Adam.** Yes. We’d stop after A.
+
+## 1:47–2:15 · Try an empty line
+
+*Sammy covers all three letters.*
+
+**Sammy.** And what if there’s nothing on the line?
+
+**Adam.** We’d stop at the very first check. Count would still be zero.
+
+**Sammy.** Exactly. You’ve given me a decision, a set of instructions to repeat and a reason to stop. That’s how a loop works.
+
+[Work through the example](../../../lessons/00-getting-started/05-instructions-and-checking.md) · [Previous episode](08-keep-the-original-and-work-on-a-copy.md) · [Next episode](10-read-the-note-in-a-terminal.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage a short beginner lesson in the Umicom office.
+
+
+-->
+<!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
 # Is the laptop return complete?
 
 **Episode 9** · Target 2:46 · Umicom office  
@@ -46,7 +123,7 @@ MIT
 
 ![Decision diagram showing waiting for charger with one item present and complete with both items present](../../../assets/illustrations/office-video/check-both-items.png)
 
-**Screen shot · Projector:**
+**Screen shot · Projector**
 
 Load [check-both-items.png](../../../assets/illustrations/office-video/check-both-items.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -73,3 +150,5 @@ Load [check-both-items.png](../../../assets/illustrations/office-video/check-bot
 **Continue reading** [Record a return using a decision](../../../lessons/00-getting-started/05-instructions-and-checking.md)
 
 [Previous episode](08-keep-the-original-and-work-on-a-copy.md) · [Opening series](index.md) · [Next episode](10-read-the-note-in-a-terminal.md)
+
+-->

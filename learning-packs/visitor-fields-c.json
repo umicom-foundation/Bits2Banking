@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-fields-c",
+  "title": "Compare C strings by content",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-d9476b35769e51798b82955e",
+      "title": "Compare C strings by content",
+      "topic": "visitor-fields-c",
+      "path": "content/start/visitor-fields-c/index.md",
+      "kind": "guide",
+      "sha256": "f8b8e241766edf3a65226aca8fc50735e235908eea363ea7047685c624fa4b6e"
+    },
+    {
+      "id": "resource-1180434c38519dfb51b0b4fb",
+      "title": "Prepare compare_strings.c",
+      "topic": "visitor-fields-c",
+      "path": "content/start/visitor-fields-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "4a375cf79fe4b5e5c5c573e1e40d828ef8011ca1a670ec8027517bd787d21962"
+    },
+    {
+      "id": "resource-b810d2e5bc5f9a8630e0b079",
+      "title": "How is the text stored?",
+      "topic": "visitor-fields-c",
+      "path": "content/start/visitor-fields-c/01-field-answer.md",
+      "kind": "lesson",
+      "sha256": "a0604e77dd36b64ea7d211b9cf44370933f5a300e426106de8a229c92661f414"
+    },
+    {
+      "id": "resource-a11317a827aa90f4c8c7b8d5",
+      "title": "Do identical strings share an array?",
+      "topic": "visitor-fields-c",
+      "path": "content/start/visitor-fields-c/02-field-prefix.md",
+      "kind": "lesson",
+      "sha256": "376a7d1d1b154330d2530f7e0183f319260f33f453242e22f4f8f32e3a89b283"
+    },
+    {
+      "id": "resource-64ad7dd90834b004ab9b79c8",
+      "title": "How much space does the string use?",
+      "topic": "visitor-fields-c",
+      "path": "content/start/visitor-fields-c/03-field-space.md",
+      "kind": "lesson",
+      "sha256": "53d912eec45736a0d5ea97563eec8564f9e9246e99ccc6eb4dcbbe602f203c4f"
+    },
+    {
+      "id": "resource-4e363b12f25b3afbeadcedc0",
+      "title": "What does a zero comparison mean?",
+      "topic": "visitor-fields-c",
+      "path": "content/start/visitor-fields-c/04-field-format.md",
+      "kind": "lesson",
+      "sha256": "a0e90a04959d9690bfed6e02750215bc61f2544eed19a388141fce67f5b235a9"
+    },
+    {
+      "id": "resource-c5831fd65c320826779530f7",
+      "title": "Do I need to compare lengths first?",
+      "topic": "visitor-fields-c",
+      "path": "content/start/visitor-fields-c/05-field-empty.md",
+      "kind": "lesson",
+      "sha256": "5f96d1719183588f2bef23228d186ba3dc84382d713509392df58ccc69a4c69b"
+    },
+    {
+      "id": "resource-ec360b37e03e358c48f38f83",
+      "title": "Which character is overwritten?",
+      "topic": "visitor-fields-c",
+      "path": "content/start/visitor-fields-c/06-field-range.md",
+      "kind": "lesson",
+      "sha256": "267faa4bd58c434ffdc3ea346b25494ea5a2ef557eb5ab94b1d4d6cf1abc1c97"
+    },
+    {
+      "id": "resource-7ed9e0b98fd714f9c602226a",
+      "title": "Can a write change the visible length?",
+      "topic": "visitor-fields-c",
+      "path": "content/start/visitor-fields-c/07-field-retain.md",
+      "kind": "lesson",
+      "sha256": "85d85ac5ea3738bd3d9bfe32b4e69cd19ec50b3f6d5b58d0a8914a1695a05364"
+    },
+    {
+      "id": "resource-8f79668fb1a5a496d7c6ed70",
+      "title": "Does a matching prefix prove equality?",
+      "topic": "visitor-fields-c",
+      "path": "content/start/visitor-fields-c/08-field-cases.md",
+      "kind": "lesson",
+      "sha256": "7e9250770f1032b26b8281400e5c993baf515fe3becd2a1aa8a4025998315c6f"
+    },
+    {
+      "id": "resource-cc6b9908a50ae61b2c2f59b3",
+      "title": "Episode 813 · How is the text stored?",
+      "topic": "visitor-fields-c",
+      "path": "content/videos/scripts/meet-umicom/813-field-answer.md",
+      "kind": "guide",
+      "sha256": "6f6103e1b12c1cf4bbdc71a3a566dbed7f4fc37459139aeeebdf97ae1c626100"
+    },
+    {
+      "id": "resource-0c34f22f7985ebdd2a9bd474",
+      "title": "Episode 814 · Do identical strings share an array?",
+      "topic": "visitor-fields-c",
+      "path": "content/videos/scripts/meet-umicom/814-field-prefix.md",
+      "kind": "guide",
+      "sha256": "fba0652fd4438269ce427cd7ac80381d9f9b41306e3fb3d379744ac962637f4b"
+    },
+    {
+      "id": "resource-187c09a7797a480fb7458fa5",
+      "title": "Episode 815 · How much space does the string use?",
+      "topic": "visitor-fields-c",
+      "path": "content/videos/scripts/meet-umicom/815-field-space.md",
+      "kind": "guide",
+      "sha256": "55a74f50cd4182bb605cb30990dd8c0914395b2e939f0991e92c2710e5c34496"
+    },
+    {
+      "id": "resource-e08c474e57b5e0cbb60b2bba",
+      "title": "Episode 816 · What does a zero comparison mean?",
+      "topic": "visitor-fields-c",
+      "path": "content/videos/scripts/meet-umicom/816-field-format.md",
+      "kind": "guide",
+      "sha256": "d29e9e7ece006bd06f772c86ac3c732065f3cbf4112c605645c3b26bebefdcfe"
+    },
+    {
+      "id": "resource-5d5932904326d60074aaa5e7",
+      "title": "Episode 817 · Do I need to compare lengths first?",
+      "topic": "visitor-fields-c",
+      "path": "content/videos/scripts/meet-umicom/817-field-empty.md",
+      "kind": "guide",
+      "sha256": "1eb84cca9ba1b883f04c8e10292291e25d52799949d764eb8b9541ad5a39a29d"
+    },
+    {
+      "id": "resource-a8546573e4914096c223b1ef",
+      "title": "Episode 818 · Which character is overwritten?",
+      "topic": "visitor-fields-c",
+      "path": "content/videos/scripts/meet-umicom/818-field-range.md",
+      "kind": "guide",
+      "sha256": "3c0e96991833290a03b68db3358b57111477d152394e56b310ad3af6c8a7c04d"
+    },
+    {
+      "id": "resource-8fa9b721d2a079598f79f40d",
+      "title": "Episode 819 · Can a write change the visible length?",
+      "topic": "visitor-fields-c",
+      "path": "content/videos/scripts/meet-umicom/819-field-retain.md",
+      "kind": "guide",
+      "sha256": "cb93bd612012d8d80898ab3e6328a8e62021919686071b19c2c846e4625070b0"
+    },
+    {
+      "id": "resource-f75c231f17997ca21019079e",
+      "title": "Episode 820 · Does a matching prefix prove equality?",
+      "topic": "visitor-fields-c",
+      "path": "content/videos/scripts/meet-umicom/820-field-cases.md",
+      "kind": "guide",
+      "sha256": "2b3212cdc67d8a3b48cb8c22f31e68750fae5cec5af42cd17562b253190203dc"
+    },
+    {
+      "id": "resource-9df3533d39ab5669fe421b93",
+      "title": "compare_strings.c",
+      "topic": "visitor-fields-c",
+      "path": "content/labs/native/c-workshop/compare_strings.c",
+      "kind": "example",
+      "sha256": "17c78e3e6bafdd78106e7b98f96ed5f64d8ead247d64543340869ace094784f5"
+    },
+    {
+      "id": "resource-0dbf95a294e9d8ad31e037d7",
+      "title": "Compare C strings by content · expected display",
+      "topic": "visitor-fields-c",
+      "path": "content/assets/illustrations/c-workshop/compare_strings/output.svg",
+      "kind": "image",
+      "sha256": "84de96b5c5c95290cbe6512762eef952c90cf7a4eab0f5abc03097d1360bde75"
+    },
+    {
+      "id": "resource-e21081090197e4660279e823",
+      "title": "How is the text stored? · source",
+      "topic": "visitor-fields-c",
+      "path": "content/assets/illustrations/c-workshop/compare_strings/step-1.svg",
+      "kind": "image",
+      "sha256": "cf66b469fbb07542573f6d191c1633a541750715ec52e127ec70ac1011cd7e7d"
+    },
+    {
+      "id": "resource-832928f719dd1a47610cc83b",
+      "title": "Do identical strings share an array? · source",
+      "topic": "visitor-fields-c",
+      "path": "content/assets/illustrations/c-workshop/compare_strings/step-2.svg",
+      "kind": "image",
+      "sha256": "1b0df53a62f84486afe58657c5e1a1964126d83190c3b44c0b587d448e6e22ac"
+    },
+    {
+      "id": "resource-5c6c264d6db16b4fb610d397",
+      "title": "How much space does the string use? · source",
+      "topic": "visitor-fields-c",
+      "path": "content/assets/illustrations/c-workshop/compare_strings/step-3.svg",
+      "kind": "image",
+      "sha256": "70d924959cd9cddef3c1216aceb091dad0cb35029aa7e34f9d130efe1a3bbad6"
+    },
+    {
+      "id": "resource-fdc21679b0fbb1b91e7b22a5",
+      "title": "What does a zero comparison mean? · source",
+      "topic": "visitor-fields-c",
+      "path": "content/assets/illustrations/c-workshop/compare_strings/step-4.svg",
+      "kind": "image",
+      "sha256": "d600e94750979fc5261f0c3257921d67016160219d4e448fefd2bcd0669da5ef"
+    },
+    {
+      "id": "resource-f6cd38e5917cc23422ba4be5",
+      "title": "Do I need to compare lengths first? · source",
+      "topic": "visitor-fields-c",
+      "path": "content/assets/illustrations/c-workshop/compare_strings/step-5.svg",
+      "kind": "image",
+      "sha256": "533d3ebb6e999978616b79f45b0220cc456c3f4d253c59c6db4ea6f08441b4e6"
+    },
+    {
+      "id": "resource-0e25928a81a652f66cac4d3c",
+      "title": "Which character is overwritten? · source",
+      "topic": "visitor-fields-c",
+      "path": "content/assets/illustrations/c-workshop/compare_strings/step-6.svg",
+      "kind": "image",
+      "sha256": "30bd5a72d0c6f6baf8464a69ed677c53621526339bdc4e0acc1dfaafcea55367"
+    },
+    {
+      "id": "resource-7bcd524a24b369a98786376d",
+      "title": "Can a write change the visible length? · source",
+      "topic": "visitor-fields-c",
+      "path": "content/assets/illustrations/c-workshop/compare_strings/step-7.svg",
+      "kind": "image",
+      "sha256": "ed50d3a6fc7790fb4d2b0329c1b0134c9f182d4fb74fec82cf1b2f5bf57b15c5"
+    },
+    {
+      "id": "resource-aa613d43e7c2195a859f8204",
+      "title": "Does a matching prefix prove equality? · source",
+      "topic": "visitor-fields-c",
+      "path": "content/assets/illustrations/c-workshop/compare_strings/step-8.svg",
+      "kind": "image",
+      "sha256": "059292dd1c7ac6c83e38cd4e1f2937a9e366f30a25289ded3b02e4f2b01e334c"
+    }
+  ]
+}

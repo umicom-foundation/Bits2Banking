@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/13c-save-build-run.md
 
 PURPOSE:
-Save a C source file, build it in the right folder and run it.
+Teach hello.c through a source and terminal comparison.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,65 @@ LICENCE:
 MIT
 -->
 
+# How do I build and run the program?
+
+Saving writes text to a file. Compiling and linking produce a program. Running that program is a separate command.
+
+1. Open the terminal in the folder containing `hello.c`. Use `Get-Location` or `pwd` to check. List the files and find the exact spelling.
+2. Choose the commands for your system below. Type the first line and wait for the prompt. If you see an error, read the first message and correct it before going on.
+3. Run the second line. Ask for the exit status immediately with `$LASTEXITCODE` or `echo $?`. Another command may change the result.
+
+## Complete program
+
+[Save hello.c](../../labs/native/c-workshop/hello.c)
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    printf("hello, world\n");
+    return 0;
+}
+```
+
+## Build and run
+
+Use one terminal in the folder containing the source. Enter each line separately and stop if a command fails.
+
+**PowerShell**
+
+```powershell
+gcc -std=c17 -Wall -Wextra hello.c -o hello.exe
+.\hello.exe
+$LASTEXITCODE
+```
+
+**Bash**
+
+```bash
+gcc -std=c17 -Wall -Wextra hello.c -o hello
+./hello
+echo $?
+```
+
+## Check the result
+
+![PowerShell on Windows](../../assets/illustrations/c-workshop/first_build/windows.svg)
+
+GCC can finish without displaying a message. The greeting comes from the program. The status command should show zero after a successful run.
+
+![Bash on Linux](../../assets/illustrations/c-workshop/first_build/bash.svg)
+
+[Previous](13b-read-a-c-heading.md) · [Episode 53](../../videos/scripts/meet-umicom/53-run-the-heading.md) · [Next](13d-first-compiler-message.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Save a C source file, build it in the right folder and run it.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Save, build and run the heading
 
 Keep [the seven-line listing](13b-read-a-c-heading.md) open beside your editor. Use one route below from start to finish. You can leave the picture files where they are. This program only prints a heading.
@@ -92,3 +151,5 @@ Repeat `Get-ChildItem -Name` or `ls`. You should now see the source and the exec
 [Previous](13b-read-a-c-heading.md) · [Next · Why is the compiler pointing at the next line?](13d-first-compiler-message.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 53](../../videos/scripts/meet-umicom/53-run-the-heading.md) · [Compare the width calculation in five languages](riscv64/compare-width-readers.md)
+
+-->

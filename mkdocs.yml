@@ -132,10 +132,14 @@ nav:
           - "Ports, USB and networks": start/computer-to-c/02-ports-and-networks.md
           - "Follow data through the network layers": start/computer-to-c/03-network-layers.md
           - "Decimal, binary and hexadecimal": start/computer-to-c/04-number-systems.md
-          - "Logic gates and a file backup": start/computer-to-c/logic-gates-and-a-backup.md
+# Earlier title retained to identify the previous edition.
+#           - "Logic gates and a file backup": start/computer-to-c/logic-gates-and-a-backup.md
+          - "Logic gates and binary addition": start/computer-to-c/logic-gates-and-a-backup.md
           - "Add two binary numbers": start/computer-to-c/05-add-binary.md
           - "From a file count to a value in memory": start/computer-to-c/from-counts-to-memory.md
-          - "Where did the third one come from?": start/computer-to-c/05a-full-adder.md
+# Earlier title retained to identify the previous edition.
+#           - "Where did the third one come from?": start/computer-to-c/05a-full-adder.md
+          - "Where does the third input come from?": start/computer-to-c/05a-full-adder.md
           - "How can one carry start another?": start/computer-to-c/05b-follow-the-carry.md
           - "Why did the counter show two?": start/computer-to-c/05c-beyond-one-byte.md
           - "How does a counter keep its answer?": start/computer-to-c/05d-hold-a-count.md
@@ -187,12 +191,12 @@ nav:
               - "Check the placement program one case at a time": simple-steps/check-frame-results.md
               - "One picture width in five languages": start/computer-to-c/riscv64/compare-width-readers.md
           - "Start learning C": start/computer-to-c/13-start-learning-c.md
-          - "Which file do I edit?": start/computer-to-c/13a-source-and-program.md
-          - "Read a C program from the first line": start/computer-to-c/13b-read-a-c-heading.md
-          - "Save, build and run the heading": start/computer-to-c/13c-save-build-run.md
-          - "Use the first compiler message": start/computer-to-c/13d-first-compiler-message.md
-          - "Why does the old heading still appear?": start/computer-to-c/13e-check-or-build.md
-          - "Name the picture width in C": start/computer-to-c/13f-name-the-margin.md
+          - "Which file should I edit?": start/computer-to-c/13a-source-and-program.md
+          - "Where does a C program begin?": start/computer-to-c/13b-read-a-c-heading.md
+          - "How do I build and run the program?": start/computer-to-c/13c-save-build-run.md
+          - "Why does GCC point at the next line?": start/computer-to-c/13d-first-compiler-message.md
+          - "Why does the program still print the old message?": start/computer-to-c/13e-check-or-build.md
+          - "How does printf get a number from a variable?": start/computer-to-c/13f-name-the-margin.md
           - "Follow a cash forecast in C":
               - "Overview": start/computer-to-c/tms-cash-forecast/index.md
               - "Work out the closing balance": start/computer-to-c/tms-cash-forecast/01-calculate-by-hand.md
@@ -208,37 +212,561 @@ nav:
           - "Find your code after preprocessing": start/computer-to-c/14a-open-the-preprocessed-file.md
           - "Find main in the Assembly listing": start/computer-to-c/14b-find-main-in-assembly.md
           - "Read an instruction inside an object file": start/computer-to-c/14c-read-an-object.md
-          - "Link the object and run the picture report": start/computer-to-c/14d-link-and-launch.md
+          - "Link the object and check the exit status": start/computer-to-c/14d-link-and-launch.md
           - "Return an answer to the caller": start/computer-to-c/14e-return-a-decision.md
           - "Share a function between two C files": start/computer-to-c/14f-share-a-declaration.md
-          - "Find the missing function at link time": start/computer-to-c/14g-find-the-missing-object.md
-          - "Find out which rule reached the executable": start/computer-to-c/14h-rebuild-the-right-file.md
-          - "Test the edges of the frame": start/computer-to-c/14i-check-the-edges.md
+          - "Find a missing function at link time": start/computer-to-c/14g-find-the-missing-object.md
+          - "Rebuild the object that changed": start/computer-to-c/14h-rebuild-the-right-file.md
+          - "Test both limits of a range": start/computer-to-c/14i-check-the-edges.md
           - "Follow an integer through a function call": start/computer-to-c/14j-follow-an-argument.md
-          - "Call the Assembly function from C": start/computer-to-c/14k-link-an-assembly-function.md
+          - "Call an Assembly function from C": start/computer-to-c/14k-link-an-assembly-function.md
           - "Compare two optimisation settings": start/computer-to-c/14l-compare-optimisation.md
-          - "Does a picture fit the frame?": start/computer-to-c/14m-compare-width-checks.md
+          - "Compare a range check in five languages": start/computer-to-c/14m-compare-width-checks.md
           - "Read the first character you type": start/computer-to-c/15-read-one-character.md
           - "Turn a digit into a number": start/computer-to-c/15a-recognise-a-digit.md
           - "Read until the end of a line": start/computer-to-c/15b-read-a-line.md
-          - "Build 901 one digit at a time": start/computer-to-c/15c-build-a-width.md
+          - "Build a number one digit at a time": start/computer-to-c/15c-build-a-width.md
           - "Start the next attempt on a fresh line": start/computer-to-c/15d-reject-the-whole-line.md
-          - "Check several picture widths in one run": start/computer-to-c/15e-print-the-layout.md
-          - "Keep the zero in 901": start/computer-to-c/15f-compare-place-value.md
-          - "Find the second picture in a list": start/computer-to-c/16-find-a-picture.md
+          - "Calculate the mean of three accepted scores": start/computer-to-c/15e-print-the-layout.md
+          - "Follow the digits of 100 in five languages": start/computer-to-c/15f-compare-place-value.md
+          - "Read and update the second array element": start/computer-to-c/16-find-a-picture.md
           - "Count elements and bytes separately": start/computer-to-c/16a-count-the-entries.md
-          - "Print every picture with a for loop": start/computer-to-c/16b-visit-the-list.md
-          - "Find the first picture that needs attention": start/computer-to-c/16c-find-the-first-problem.md
-          - "Keep the picture number with its width": start/computer-to-c/16d-keep-a-picture-record.md
-          - "Print a short review sheet": start/computer-to-c/16e-print-a-review-sheet.md
-          - "Look up the second picture in five languages": start/computer-to-c/16f-compare-array-access.md
-          - "Store a caption in a character array": start/computer-to-c/17-end-of-a-string.md
-          - "Measure the text and the room left over": start/computer-to-c/17a-length-and-capacity.md
-          - "Read a caption that contains a space": start/computer-to-c/17b-read-a-caption.md
-          - "Pass a file name with spaces to a program": start/computer-to-c/17c-pass-a-file-name.md
-          - "Open a caption file for reading": start/computer-to-c/17d-open-a-caption-file.md
-          - "Keep one caption per picture": start/computer-to-c/17e-review-captions.md
-          - "Count the space in Bay 2": start/computer-to-c/17f-compare-text-length.md
+          - "Visit each element with a for loop": start/computer-to-c/16b-visit-the-list.md
+          - "Find the first invalid score": start/computer-to-c/16c-find-the-first-problem.md
+          - "Keep a score with its original position": start/computer-to-c/16d-keep-a-picture-record.md
+          - "Report invalid lines before averaging": start/computer-to-c/16e-print-a-review-sheet.md
+          - "Read the second score in five languages": start/computer-to-c/16f-compare-array-access.md
+          - "Find the end of a C string": start/computer-to-c/17-end-of-a-string.md
+          - "Measure length and spare capacity": start/computer-to-c/17a-length-and-capacity.md
+          - "Read a line that includes a space": start/computer-to-c/17b-read-a-caption.md
+          - "Pass a file name containing spaces": start/computer-to-c/17c-pass-a-file-name.md
+          - "Distinguish a missing file from an empty file": start/computer-to-c/17d-open-a-caption-file.md
+          - "Count bytes on each line of a file": start/computer-to-c/17e-review-captions.md
+          - "Measure an ASCII greeting in five languages": start/computer-to-c/17f-compare-text-length.md
+          - "Memory addresses and pointers":
+              - "Memory addresses and pointers in C": start/computer-to-c/pointers/index.md
+              - "Read a value and its address": start/computer-to-c/pointers/01-value-and-address.md
+              - "Store an address in a pointer": start/computer-to-c/pointers/02-keep-an-address.md
+              - "Read and write through a pointer": start/computer-to-c/pointers/03-follow-a-pointer.md
+              - "Compare a copy with a shared value": start/computer-to-c/pointers/04-copy-or-share.md
+              - "Swap two integers in a function": start/computer-to-c/pointers/05-pass-a-pointer.md
+              - "Handle a missing pointer": start/computer-to-c/pointers/06-no-selection.md
+              - "Pass an array and its length": start/computer-to-c/pointers/07-first-element.md
+              - "Move to the next array element": start/computer-to-c/pointers/08-step-through-an-array.md
+              - "Stop at the end of an array": start/computer-to-c/pointers/09-stop-at-the-end.md
+              - "Find the text after a space": start/computer-to-c/pointers/10-find-a-space.md
+              - "Copy text into independent storage": start/computer-to-c/pointers/11-own-a-copy.md
+              - "Keep the result after a function returns": start/computer-to-c/pointers/12-keep-storage-alive.md
+              - "Access a field through a pointer": start/computer-to-c/pointers/13-point-to-a-record.md
+              - "Find a record after the rows move": start/computer-to-c/pointers/14-find-a-picture.md
+              - "Check capacity before changing a string": start/computer-to-c/pointers/15-check-before-copying.md
+              - "Move text inside the same array": start/computer-to-c/pointers/16-move-overlapping-text.md
+              - "Test a successful edit and a refusal": start/computer-to-c/pointers/17-test-the-editor.md
+              - "Preview an edit in a separate array": start/computer-to-c/pointers/18-preview-an-edit.md
+              - "Keep a copy of 72 and change the score to 73": start/computer-to-c/pointers/19-compare-selection.md
+              - "Find the first matching score in five languages": start/computer-to-c/pointers/20-compare-search.md
+              - "Allocate enough space for a string": start/computer-to-c/pointers/21-allocate-a-draft.md
+              - "Return an allocated copy to the caller": start/computer-to-c/pointers/22-return-a-copy.md
+              - "Count repeated scores with calloc": start/computer-to-c/pointers/23-start-with-zero.md
+              - "Grow an allocation without losing the original": start/computer-to-c/pointers/24-grow-the-review.md
+              - "Find an element again after a resize": start/computer-to-c/pointers/25-keep-the-selection.md
+              - "Release each completed allocation": start/computer-to-c/pointers/26-release-every-draft.md
+              - "Change a pointer in the calling function": start/computer-to-c/pointers/27-change-the-selection.md
+              - "Swap pointers to two strings": start/computer-to-c/pointers/28-swap-two-views.md
+              - "Store and call a function pointer": start/computer-to-c/pointers/29-select-a-function.md
+              - "Pass a callback into a loop": start/computer-to-c/pointers/30-pass-a-callback.md
+              - "Give a callback a running total": start/computer-to-c/pointers/31-check-a-callback.md
+              - "Sort records using a comparison function": start/computer-to-c/pointers/32-sort-the-sheet.md
+              - "Compare two scores in five languages": start/computer-to-c/pointers/33-compare-order.md
+              - "Create a file without replacing an earlier result": start/computer-to-c/pointers/34-write-a-new-sheet.md
+              - "Let a function write all three scores": start/computer-to-c/pointers/35-write-the-records.md
+              - "Read the saved scores through a stream": start/computer-to-c/pointers/36-read-the-sheet.md
+              - "Check the complete saved text": start/computer-to-c/pointers/37-check-the-sheet.md
+          - "Reading and validating records":
+              - "Reading and validating records in C": start/computer-to-c/records/index.md
+              - "Keep a position and a score in one record": start/computer-to-c/records/01-record.md
+              - "Find the separator between two fields": start/computer-to-c/records/02-separator.md
+              - "Find where a number ends": start/computer-to-c/records/03-end-pointer.md
+              - "Check the original position": start/computer-to-c/records/04-id.md
+              - "Validate all the digits of a score": start/computer-to-c/records/05-title.md
+              - "Keep the previous record when a check fails": start/computer-to-c/records/06-commit.md
+              - "Read one short line at a time": start/computer-to-c/records/07-fgets.md
+              - "See how one line can arrive in pieces": start/computer-to-c/records/08-fragments.md
+              - "Count the last line without an Enter key": start/computer-to-c/records/09-ending.md
+              - "Spot a zero byte inside a line": start/computer-to-c/records/10-bytes.md
+              - "Recognise LF and CRLF line endings": start/computer-to-c/records/11-line-break.md
+              - "Recover after a line exceeds the buffer": start/computer-to-c/records/12-reader.md
+              - "Report an error on the right line": start/computer-to-c/records/13-report.md
+              - "Keep a separate copy of each picture": start/computer-to-c/records/14-store.md
+              - "Locate the first occurrence of a repeated ID": start/computer-to-c/records/15-duplicates.md
+              - "Check capacity before storing a record": start/computer-to-c/records/16-capacity.md
+              - "Check a pair before updating the display": start/computer-to-c/records/17-batch.md
+              - "Load a complete picture sheet": start/computer-to-c/records/18-import.md
+              - "Check both sides of a limit": start/computer-to-c/records/19-boundaries.md
+              - "Check a reader with a temporary file": start/computer-to-c/records/20-stream-cases.md
+              - "Match pictures after the rows move": start/computer-to-c/records/21-find.md
+              - "Find an edited caption": start/computer-to-c/records/22-diff.md
+              - "Find additions and removals": start/computer-to-c/records/23-delta.md
+              - "Compare two files after checking both": start/computer-to-c/records/24-reconcile.md
+              - "Check the position digit in five languages": start/computer-to-c/records/25-compare-digits.md
+              - "Count a final line in five languages": start/computer-to-c/records/26-compare-breaks.md
+              - "Find the earlier line of a duplicate ID": start/computer-to-c/records/27-compare-duplicates.md
+              - "Can the lengths rule out a match?": start/computer-to-c/records/28-compare-pairs.md
+              - "Start with the column headings": start/computer-to-c/records/29-csv-header.md
+              - "Keep the place of an empty field": start/computer-to-c/records/30-csv-empty.md
+              - "Keep a comma inside a title": start/computer-to-c/records/31-csv-comma.md
+              - "Read quotation marks inside a quoted title": start/computer-to-c/records/32-csv-quote.md
+              - "Read a two-column picture export": start/computer-to-c/records/33-csv-picture.md
+              - "Check a caption after writing and reading it": start/computer-to-c/records/34-csv-return.md
+              - "Check the mistakes a writer would never make": start/computer-to-c/records/35-csv-reject.md
+              - "Check the whole CSV list before displaying it": start/computer-to-c/records/36-csv-load.md
+              - "Compare the pictures in two file formats": start/computer-to-c/records/37-csv-content.md
+              - "Check which photograph comes first": start/computer-to-c/records/38-csv-order.md
+              - "Check the writer against a hand-written answer": start/computer-to-c/records/39-csv-bytes.md
+              - "Check a complete export before printing": start/computer-to-c/records/40-csv-sheet.md
+              - "Pass a title to a program": start/computer-to-c/records/41-command.md
+              - "Check every digit in a search request": start/computer-to-c/records/42-command-id.md
+              - "Find part of a title": start/computer-to-c/records/43-title-search.md
+              - "Find a title regardless of capital letters": start/computer-to-c/records/44-case-search.md
+              - "Build the catalogue search command": start/computer-to-c/records/45-catalogue.md
+              - "Tell an empty result from a failed search": start/computer-to-c/records/46-result.md
+              - "Show every picture with the same title": start/computer-to-c/records/47-same-title.md
+              - "Remember a picture after the list moves": start/computer-to-c/records/48-remember-id.md
+          - "Editing picture records":
+              - "Editing records in C": start/computer-to-c/editing/index.md
+              - "Set up the caption editor": start/computer-to-c/editing/00-files.md
+              - "Make a private copy of a caption": start/computer-to-c/editing/01-preview.md
+              - "Follow a pointer to the original picture": start/computer-to-c/editing/02-alias.md
+              - "Mark the end of a shorter title": start/computer-to-c/editing/03-shorter.md
+              - "Check a title before accepting it": start/computer-to-c/editing/04-fit.md
+              - "Check whether anything changed": start/computer-to-c/editing/05-same.md
+              - "Preview a change and cancel it": start/computer-to-c/editing/06-decision.md
+              - "Apply the edit after a change of order": start/computer-to-c/editing/07-moved-edit.md
+              - "Stop when the original has changed": start/computer-to-c/editing/08-conflict.md
+              - "Undo one accepted edit": start/computer-to-c/editing/09-undo.md
+              - "Keep one step of Undo and Redo": start/computer-to-c/editing/10-history.md
+              - "Read a title with spaces at the keyboard": start/computer-to-c/editing/11-typing.md
+              - "Ask for a decision after the preview": start/computer-to-c/editing/12-confirm.md
+              - "Choose and edit a picture at the terminal": start/computer-to-c/editing/13-desk.md
+              - "Read a list of requested corrections": start/computer-to-c/editing/14-plan.md
+              - "Keep a set of corrections together": start/computer-to-c/editing/15-staging.md
+              - "Print only the captions that changed": start/computer-to-c/editing/16-difference.md
+              - "Rehearse the export in a temporary file": start/computer-to-c/editing/17-proof-copy.md
+              - "Save under a fresh file name": start/computer-to-c/editing/18-new-copy.md
+              - "Check the file the printer will receive": start/computer-to-c/editing/19-read-back.md
+              - "Review the changes and save a checked copy": start/computer-to-c/editing/20-editor.md
+              - "Compare the decision to accept an edit": start/computer-to-c/editing/21-decisions.md
+              - "When two people edit a picture list": start/computer-to-c/editing/22-two-editors.md
+              - "Put three versions of a caption side by side": start/computer-to-c/editing/23-three-copies.md
+              - "Recognise an edit that is already there": start/computer-to-c/editing/24-agreement.md
+              - "Keep a correction made after the notes were written": start/computer-to-c/editing/25-old-note.md
+              - "Distinguish two missing pictures": start/computer-to-c/editing/26-missing-id.md
+              - "Explain each correction before applying it": start/computer-to-c/editing/27-verdict.md
+              - "Keep the new cover and the extra photograph": start/computer-to-c/editing/28-combine.md
+              - "Record a decision without hiding another conflict": start/computer-to-c/editing/29-resolution.md
+              - "Check every reply with small examples": start/computer-to-c/editing/30-review-cases.md
+              - "Deliver a checked edition after a second review": start/computer-to-c/editing/31-final-proof.md
+              - "A second booklet for reception": start/computer-to-c/editing/32-print-order.md
+              - "Match a page to an array element": start/computer-to-c/editing/33-page-number.md
+              - "Exchange two photographs and check the brief": start/computer-to-c/editing/34-swap-pages.md
+              - "Make room at the front of the array": start/computer-to-c/editing/35-move-cover.md
+              - "Move the first picture to the back with memmove": start/computer-to-c/editing/36-move-back.md
+              - "Place a photograph on a chosen page": start/computer-to-c/editing/37-place-photo.md
+              - "Check every move on the four-page sheet": start/computer-to-c/editing/38-page-cases.md
+              - "Save a visitor guide and check the order": start/computer-to-c/editing/39-visitor-proof.md
+              - "Adding records in C": start/computer-to-c/growing/index.md
+              - "Set up the photograph files": start/computer-to-c/growing/00-files.md
+              - "Count the places on a full sheet": start/computer-to-c/growing/01-four-places.md
+              - "Add a record in the last free place": start/computer-to-c/growing/02-last-place.md
+              - "Recognise a repeated picture number": start/computer-to-c/growing/03-same-number.md
+              - "Read a proposed record before changing the sheet": start/computer-to-c/growing/04-accept-photo.md
+              - "Keep a fifth record separately": start/computer-to-c/growing/05-loose-print.md
+              - "Copy the four records into a larger array": start/computer-to-c/growing/06-larger-proof.md
+              - "Ask for space while the program runs": start/computer-to-c/growing/07-request-space.md
+              - "Check the byte count before multiplying": start/computer-to-c/growing/08-measure-room.md
+              - "Resize an allocated copy with realloc": start/computer-to-c/growing/09-resize-copy.md
+              - "Decide when to ask for more places": start/computer-to-c/growing/10-plan-space.md
+              - "Reserve space without adding a picture": start/computer-to-c/growing/11-reserve-only.md
+              - "Add the fifth picture to a growing album": start/computer-to-c/growing/12-add-fifth.md
+              - "Insert a photograph between two pages": start/computer-to-c/growing/13-insert-before.md
+              - "Find a record again after the album changes": start/computer-to-c/growing/14-borrow-again.md
+              - "Check a refusal without using up memory": start/computer-to-c/growing/15-refuse-space.md
+              - "Check what a refused request left behind": start/computer-to-c/growing/16-unchanged-book.md
+              - "Add a record from the terminal": start/computer-to-c/growing/17-ask-photo.md
+              - "Open a CSV file with five pictures": start/computer-to-c/growing/18-read-five.md
+              - "Keep the open album when a new file fails": start/computer-to-c/growing/19-keep-open.md
+              - "Write a separate proof with six records": start/computer-to-c/growing/20-save-six.md
+              - "Compare the pictures after reading them back": start/computer-to-c/growing/21-proof-values.md
+              - "Make a draft that owns its own records": start/computer-to-c/growing/22-independent-draft.md
+              - "Accept two new photographs together": start/computer-to-c/growing/23-two-arrivals.md
+              - "Deliver a checked seven-picture guide": start/computer-to-c/growing/24-handover-guide.md
+              - "Can this sheet take one more record?": start/computer-to-c/growing/25-compare-space.md
+              - "Make a shorter proof": start/computer-to-c/growing/26-short-proof.md
+              - "Leave the last row out of a working copy": start/computer-to-c/growing/27-shorter-list.md
+              - "Close a gap in the middle of a sheet": start/computer-to-c/growing/28-close-gap.md
+              - "Choose a picture by its number": start/computer-to-c/growing/29-select-picture.md
+              - "Put a new picture in the free place": start/computer-to-c/growing/30-space-for-ramp.md
+              - "Undo the last cut": start/computer-to-c/growing/31-put-it-back.md
+              - "Check the edges of the list": start/computer-to-c/growing/32-check-positions.md
+              - "Give reception a title index": start/computer-to-c/growing/33-reception.md
+              - "Which caption comes first?": start/computer-to-c/growing/34-compare-captions.md
+              - "Keep the page number with the title": start/computer-to-c/growing/35-page-slips.md
+              - "Insert each slip into a sorted list": start/computer-to-c/growing/36-file-the-slips.md
+              - "Sort equal titles by page": start/computer-to-c/growing/37-two-lifts.md
+              - "Rebuild the index when a page moves": start/computer-to-c/growing/38-refresh-slips.md
+              - "Print an index for the five-picture guide": start/computer-to-c/growing/39-desk-index.md
+              - "When two photographs have the same caption": start/computer-to-c/growing/40-find-captions.md
+              - "Find both photographs called Lift": start/computer-to-c/growing/41-every-lift.md
+              - "Spot a repeated title in the index": start/computer-to-c/growing/42-neighbouring-slips.md
+              - "Count a repeated caption once": start/computer-to-c/growing/43-caption-groups.md
+              - "What a single search can tell you": start/computer-to-c/growing/44-one-answer.md
+              - "Find the first possible match": start/computer-to-c/growing/45-left-edge.md
+              - "Return every matching page": start/computer-to-c/growing/46-both-edges.md
+              - "Check the answer against the original guide": start/computer-to-c/growing/47-check-captions.md
+              - "Finding photographs by caption in C": start/computer-to-c/lookup/index.md
+              - "Prepare your search desk": start/computer-to-c/lookup/00-files.md
+              - "Where would the missing caption go?": start/computer-to-c/lookup/01-missing-position.md
+              - "Search empty, single and identical lists": start/computer-to-c/lookup/02-empty-guide.md
+              - "Does a capital letter change a match?": start/computer-to-c/lookup/03-capital-letter.md
+              - "Give the request and caption the same key": start/computer-to-c/lookup/04-same-key.md
+              - "Sort the keys before searching": start/computer-to-c/lookup/05-sort-the-keys.md
+              - "Find all three photographs in a longer guide": start/computer-to-c/lookup/06-desk-matches.md
+              - "List all the repeated headings": start/computer-to-c/lookup/07-desk-repeats.md
+              - "Find titles that begin with a word": start/computer-to-c/lookup/08-desk-prefix.md
+              - "Look for letters anywhere in a title": start/computer-to-c/lookup/09-part-of-caption.md
+              - "Read one complete request from the keyboard": start/computer-to-c/lookup/10-read-caption.md
+              - "Recover from a mistyped caption": start/computer-to-c/lookup/11-try-another.md
+              - "Build a search desk for the visitor guide": start/computer-to-c/lookup/12-reception-search.md
+              - "How many slips are between two marks?": start/computer-to-c/lookup/13-count-results.md
+              - "Did the photographs change?": start/computer-to-c/lookup/14-compare-editions.md
+              - "Compare the two editions side by side": start/computer-to-c/lookup/15-count-editions.md
+              - "Find a photograph after its caption changes": start/computer-to-c/lookup/16-follow-the-id.md
+              - "Compare picture numbers in the same order": start/computer-to-c/lookup/17-order-the-ids.md
+              - "Walk through two ordered lists": start/computer-to-c/lookup/18-compare-piles.md
+              - "Look up the same picture after a reload": start/computer-to-c/lookup/19-change-edition.md
+              - "Keep the current guide when a replacement fails": start/computer-to-c/lookup/20-keep-working-guide.md
+              - "Check a print proof": start/computer-to-c/lookup/21-print-check.md
+              - "Read the reason and line number": start/computer-to-c/lookup/22-read-the-refusal.md
+              - "Find both lines with the same ID": start/computer-to-c/lookup/23-remember-a-line.md
+              - "Check a correction against the original prints": start/computer-to-c/lookup/24-check-the-labels.md
+              - "Sort picture numbers without losing the pages": start/computer-to-c/lookup/25-keep-id-and-page.md
+              - "Match pages in the old and new guides": start/computer-to-c/lookup/26-pair-the-pages.md
+              - "Compare a heading from the command line": start/computer-to-c/lookup/27-answer-the-printer.md
+              - "Make an index for the back of the guide": start/computer-to-c/lookup/28-printed-index.md
+              - "Choose the printed spelling of a heading": start/computer-to-c/lookup/29-choose-a-heading.md
+              - "Print a comma between page numbers": start/computer-to-c/lookup/30-print-the-gaps.md
+              - "Turn consecutive pages into a range": start/computer-to-c/lookup/31-consecutive-pages.md
+              - "Save a new copy of the index": start/computer-to-c/lookup/32-save-an-index.md
+              - "Check every line of the saved index": start/computer-to-c/lookup/33-check-an-index.md
+              - "Finding bookmarked photographs in C": start/computer-to-c/bookmarks/index.md
+              - "Set up the photograph guides": start/computer-to-c/bookmarks/00-files.md
+              - "Check the photograph on a bookmarked page": start/computer-to-c/bookmarks/01-wrong-bookmark.md
+              - "Check a page before using it": start/computer-to-c/bookmarks/02-page-before-index.md
+              - "Save the details while the book is open": start/computer-to-c/bookmarks/03-read-a-mark.md
+              - "Find the saved number in a new guide": start/computer-to-c/bookmarks/04-find-the-print.md
+              - "Give the reader the correct page": start/computer-to-c/bookmarks/05-return-a-page.md
+              - "Check the page and the caption separately": start/computer-to-c/bookmarks/06-read-the-changes.md
+              - "Tell an absent photo from an unreadable guide": start/computer-to-c/bookmarks/07-missing-print.md
+              - "Keep the guide name with the bookmark": start/computer-to-c/bookmarks/08-which-guide.md
+              - "Read the whole number on a bookmark": start/computer-to-c/bookmarks/09-whole-number.md
+              - "Ask for a photograph at the keyboard": start/computer-to-c/bookmarks/10-ask-for-photo.md
+              - "Read a list of bookmarks in the order saved": start/computer-to-c/bookmarks/11-saved-order.md
+              - "Move a bookmark using the old guide": start/computer-to-c/bookmarks/12-move-a-bookmark.md
+              - "Save a place and come back to it": start/computer-to-c/bookmarks/13-saved-files.md
+              - "Save a bookmark before closing the program": start/computer-to-c/bookmarks/14-save-one-mark.md
+              - "Read the two saved lines": start/computer-to-c/bookmarks/15-read-one-mark.md
+              - "Check for an unexpected third line": start/computer-to-c/bookmarks/16-one-more-read.md
+              - "Protect a bookmark while checking a new one": start/computer-to-c/bookmarks/17-validate-the-note.md
+              - "Open the right page after a restart": start/computer-to-c/bookmarks/18-reopen-photo.md
+              - "Check the reply and the number left behind": start/computer-to-c/bookmarks/19-check-replies.md
+              - "Read a route in visiting order": start/computer-to-c/bookmarks/20-read-the-walk.md
+              - "Find the line that needs attention": start/computer-to-c/bookmarks/21-locate-a-bad-stop.md
+              - "Allow the last place in an array": start/computer-to-c/bookmarks/22-eight-stops.md
+              - "Keep the whole walk when a change fails": start/computer-to-c/bookmarks/23-keep-the-walk.md
+              - "Print the walk for two editions": start/computer-to-c/bookmarks/24-print-the-itinerary.md
+              - "Save the return walk and read it back": start/computer-to-c/bookmarks/25-save-the-return.md
+              - "Make a viewer for the photographs in the guide": start/computer-to-c/bookmarks/26-viewer-files.md
+              - "Go back to the last photograph you saw": start/computer-to-c/bookmarks/27-last-view.md
+              - "Tell an empty history from the first visit": start/computer-to-c/bookmarks/28-empty-view.md
+              - "Decide when to offer Back and Forward": start/computer-to-c/bookmarks/29-edge-buttons.md
+              - "Recognise a second visit to the same picture": start/computer-to-c/bookmarks/30-same-again.md
+              - "Make a new choice after going back": start/computer-to-c/bookmarks/31-new-direction.md
+              - "Keep the four most recent visits": start/computer-to-c/bookmarks/32-recent-four.md
+              - "Give a second viewer its own history": start/computer-to-c/bookmarks/33-second-desk.md
+              - "Turn a typed request into a visit": start/computer-to-c/bookmarks/34-open-a-visit.md
+              - "Keep Forward available after a failed search": start/computer-to-c/bookmarks/35-protect-forward.md
+              - "Reopen a saved bookmark in the viewer": start/computer-to-c/bookmarks/36-resume-the-strip.md
+              - "Replay a saved walk one visit at a time": start/computer-to-c/bookmarks/37-replay-the-walk.md
+              - "Build a small photograph viewer for the terminal": start/computer-to-c/bookmarks/38-photo-console.md
+              - "Give the viewer a Save button": start/computer-to-c/bookmarks/39-desk-files.md
+              - "Choose the photograph to save": start/computer-to-c/bookmarks/40-which-visit.md
+              - "Save the current photograph once": start/computer-to-c/bookmarks/41-keep-the-door.md
+              - "Check a saved request before moving": start/computer-to-c/bookmarks/42-reopen-at-reception.md
+              - "Save a photograph and return in a new session": start/computer-to-c/bookmarks/43-bookmark-viewer.md
+              - "Managing named bookmarks in C": start/computer-to-c/named-marks/index.md
+              - "Set up the bookmark examples": start/computer-to-c/named-marks/00-files.md
+              - "Give two bookmarks different names": start/computer-to-c/named-marks/01-two-names.md
+              - "List the occupied places in order": start/computer-to-c/named-marks/02-read-the-list.md
+              - "Compare the whole bookmark name": start/computer-to-c/named-marks/03-match-a-name.md
+              - "Handle a name that nobody saved": start/computer-to-c/named-marks/04-missing-name.md
+              - "Copy a label before typing another one": start/computer-to-c/named-marks/05-keep-a-copy.md
+              - "Leave space for the end of a name": start/computer-to-c/named-marks/06-name-space.md
+              - "Check spaces and letters in a name": start/computer-to-c/named-marks/07-name-rules.md
+              - "Put a new name in the next free place": start/computer-to-c/named-marks/08-add-a-card.md
+              - "Keep an existing name when another request arrives": start/computer-to-c/named-marks/09-same-name.md
+              - "Find all names for one photograph": start/computer-to-c/named-marks/10-one-photo.md
+              - "Check the limit before adding a card": start/computer-to-c/named-marks/11-full-shelf.md
+              - "Open a named photograph in the current guide": start/computer-to-c/named-marks/12-find-by-label.md
+              - "Rename one bookmark in place": start/computer-to-c/named-marks/13-new-label.md
+              - "Distinguish an unchanged name from a clash": start/computer-to-c/named-marks/14-rename-decisions.md
+              - "Point one name at another photograph": start/computer-to-c/named-marks/15-move-one-mark.md
+              - "Close a gap without losing the order": start/computer-to-c/named-marks/16-close-the-gap.md
+              - "Find the name again after an edit": start/computer-to-c/named-marks/17-look-again.md
+              - "Keep one previous list for Undo": start/computer-to-c/named-marks/18-undo-one-edit.md
+              - "Read a complete name at the keyboard": start/computer-to-c/named-marks/19-type-a-name.md
+              - "Separate a name from a number": start/computer-to-c/named-marks/20-find-an-equals.md
+              - "Accept a complete name and number together": start/computer-to-c/named-marks/21-type-one-card.md
+              - "Save the current visit under a typed name": start/computer-to-c/named-marks/22-name-the-view.md
+              - "Reopen a label and return to the previous picture": start/computer-to-c/named-marks/23-ask-by-name.md
+              - "List the names before asking for one": start/computer-to-c/named-marks/24-two-requests.md
+              - "Read the collection name before the first card": start/computer-to-c/named-marks/25-read-the-header.md
+              - "Report the first card that needs attention": start/computer-to-c/named-marks/26-problem-line.md
+              - "Keep the working list when a file fails": start/computer-to-c/named-marks/27-keep-my-list.md
+              - "Check the longest bookmark line": start/computer-to-c/named-marks/28-longest-line.md
+              - "Create a new bookmark file": start/computer-to-c/named-marks/29-write-a-list.md
+              - "Check every saved name and number": start/computer-to-c/named-marks/30-read-it-back.md
+              - "Tell an empty list from an unreadable one": start/computer-to-c/named-marks/31-blank-list.md
+              - "Check all the names against a shorter guide": start/computer-to-c/named-marks/32-check-the-edition.md
+              - "Separate a name from a command": start/computer-to-c/named-marks/33-open-by-prefix.md
+              - "Put a name on the current picture": start/computer-to-c/named-marks/34-name-on-screen.md
+              - "Browse, name and reopen photos at the keyboard": start/computer-to-c/named-marks/35-desk-requests.md
+              - "Save a list and use it in a second session": start/computer-to-c/named-marks/36-named-viewer.md
+              - "Compare two bookmarks before combining lists": start/computer-to-c/named-marks/37-compare-a-pair.md
+              - "Combine lists that share a bookmark": start/computer-to-c/named-marks/38-combine-two-lists.md
+              - "Keep both lists when the last name clashes": start/computer-to-c/named-marks/39-stop-at-a-clash.md
+              - "Save the combined list and read it back": start/computer-to-c/named-marks/40-third-copy.md
+              - "Finding bookmarks by part of a name in C": start/computer-to-c/partial-names/index.md
+              - "Set up the partial name search examples": start/computer-to-c/partial-names/00-files.md
+              - "Find a bookmark from the first few letters": start/computer-to-c/partial-names/01-remember-east.md
+              - "Let the search word set the length": start/computer-to-c/partial-names/02-use-typed-length.md
+              - "Recognise the end of a shorter name": start/computer-to-c/partial-names/03-shorter-label.md
+              - "Handle an empty search deliberately": start/computer-to-c/partial-names/04-nothing-typed.md
+              - "Continue after the first match": start/computer-to-c/partial-names/05-keep-looking.md
+              - "Use the result number to find the original card": start/computer-to-c/partial-names/06-which-card.md
+              - "Find a piece of text anywhere in a label": start/computer-to-c/partial-names/07-lift-anywhere.md
+              - "Locate the start of the match": start/computer-to-c/partial-names/08-where-it-starts.md
+              - "Print only the letters that matched": start/computer-to-c/partial-names/09-print-the-hit.md
+              - "Mark the match without changing the name": start/computer-to-c/partial-names/10-frame-the-match.md
+              - "Look for a whole word in a label": start/computer-to-c/partial-names/11-little-word.md
+              - "Count matching names separately from occurrences": start/computer-to-c/partial-names/12-one-row-per-name.md
+              - "Make a lowercase copy of the search text": start/computer-to-c/partial-names/13-cases-on-paper.md
+              - "Keep a gap between words": start/computer-to-c/partial-names/14-space-pending.md
+              - "Check the request before searching": start/computer-to-c/partial-names/15-search-spelling.md
+              - "Read the original list and find the matches": start/computer-to-c/partial-names/16-saved-starts.md
+              - "Choose a start, a fragment or a word": start/computer-to-c/partial-names/17-three-modes.md
+              - "Separate matching names from distinct photos": start/computer-to-c/partial-names/18-two-labels-one-photo.md
+              - "Read a new search at the keyboard": start/computer-to-c/partial-names/19-ask-the-list.md
+              - "Read a choice as a complete number": start/computer-to-c/partial-names/20-choose-a-line.md
+              - "Turn a choice into a name and number": start/computer-to-c/partial-names/21-read-my-choice.md
+              - "Find the same pair after the list moves": start/computer-to-c/partial-names/22-card-moved.md
+              - "Detect a changed name or photograph": start/computer-to-c/partial-names/23-different-pair.md
+              - "Open the chosen photo in the guide": start/computer-to-c/partial-names/24-open-the-answer.md
+              - "Keep your place when an edition omits the photo": start/computer-to-c/partial-names/25-missing-from-pocket.md
+              - "Keep searches out of the visit history": start/computer-to-c/partial-names/26-search-and-back.md
+              - "Clear old choices when a new request fails": start/computer-to-c/partial-names/27-clear-old-answers.md
+              - "Refine a search and broaden it again": start/computer-to-c/partial-names/28-one-more-letter.md
+              - "Find the beginning shared by every result": start/computer-to-c/partial-names/29-finish-the-start.md
+              - "Sort the results and keep the guide in its original order": start/computer-to-c/partial-names/30-sort-the-menu.md
+              - "Put a complete match first": start/computer-to-c/partial-names/31-exact-on-top.md
+              - "Keep results available in the current edition": start/computer-to-c/partial-names/32-only-this-guide.md
+              - "Check a short list before opening a photo": start/computer-to-c/partial-names/33-one-candidate.md
+              - "Read the first character of a request": start/computer-to-c/partial-names/34-request-mark.md
+              - "Keep a row number separate from a photo number": start/computer-to-c/partial-names/35-number-or-row.md
+              - "Recover after a long line of input": start/computer-to-c/partial-names/36-unfinished-line.md
+              - "Turn a sheet of predictions into a C check": start/computer-to-c/partial-names/37-count-the-replies.md
+              - "Check the photo and the highlight after sorting": start/computer-to-c/partial-names/38-verify-highlights.md
+              - "Keep two readers’ search results separate": start/computer-to-c/partial-names/39-two-readers.md
+              - "Use the photo viewer from the keyboard": start/computer-to-c/partial-names/40-search-the-guide.md
+              - "Finding two words on one bookmark in C": start/computer-to-c/two-words/index.md
+              - "Set up the two-word examples": start/computer-to-c/two-words/00-files.md
+              - "Look for two clues in the same name": start/computer-to-c/two-words/01-word-order.md
+              - "Tell a complete word from part of a word": start/computer-to-c/two-words/02-sign-or-design.md
+              - "Compare the names on two short lists": start/computer-to-c/two-words/03-one-label.md
+              - "Split a writable copy at a space": start/computer-to-c/two-words/04-split-a-copy.md
+              - "Accept two different words": start/computer-to-c/two-words/05-two-different-words.md
+              - "Keep the first clue with its position": start/computer-to-c/two-words/06-first-word-box.md
+              - "Check the name even when the numbers agree": start/computer-to-c/two-words/07-same-photo-trap.md
+              - "Search for two words and open a page": start/computer-to-c/two-words/08-find-the-sign.md
+              - "Finding photographs by date in C": start/computer-to-c/photo-dates/index.md
+              - "Set up the photograph date examples": start/computer-to-c/photo-dates/00-files.md
+              - "Read a date on a photograph": start/computer-to-c/photo-dates/01-envelope-date.md
+              - "Keep a photo number with its date": start/computer-to-c/photo-dates/02-photo-fields.md
+              - "Print a month and a day in two places": start/computer-to-c/photo-dates/03-date-width.md
+              - "Compare dates written as text": start/computer-to-c/photo-dates/04-october-first.md
+              - "Look up the last day of a month": start/computer-to-c/photo-dates/05-last-day.md
+              - "Decide whether February has an extra day": start/computer-to-c/photo-dates/06-leap-day.md
+              - "Check the outline of a date": start/computer-to-c/photo-dates/07-ten-characters.md
+              - "Read a small decimal field": start/computer-to-c/photo-dates/08-read-the-digits.md
+              - "Keep the last date until a correction is valid": start/computer-to-c/photo-dates/09-keep-the-good-date.md
+              - "Check the boundaries of a calendar": start/computer-to-c/photo-dates/10-calendar-cases.md
+              - "Compare the year, month and day in order": start/computer-to-c/photo-dates/11-which-print-first.md
+              - "Separate the photo number from its date": start/computer-to-c/photo-dates/12-separate-the-number.md
+              - "Tell a repeated number from a shared date": start/computer-to-c/photo-dates/13-one-note-per-print.md
+              - "Load a page of photo dates": start/computer-to-c/photo-dates/14-read-the-insert.md
+              - "Find a bad line without losing the current list": start/computer-to-c/photo-dates/15-refuse-the-copy.md
+              - "Look up the date of each picture with a shared caption": start/computer-to-c/photo-dates/16-dates-beside-names.md
+              - "List photographs that still need dates": start/computer-to-c/photo-dates/17-dates-missing.md
+              - "Find a date note that has no page": start/computer-to-c/photo-dates/18-no-such-page.md
+              - "Find every picture from one day": start/computer-to-c/photo-dates/19-one-visit.md
+              - "Include both ends of a date range": start/computer-to-c/photo-dates/20-include-both-days.md
+              - "Return every picture on the latest date": start/computer-to-c/photo-dates/21-latest-visit.md
+              - "Put a copy of the notes in date order": start/computer-to-c/photo-dates/22-date-order-copy.md
+              - "Ask for a date at the keyboard": start/computer-to-c/photo-dates/23-ask-for-a-day.md
+              - "Open the right guide pages from a date": start/computer-to-c/photo-dates/24-visit-viewer.md
+              - "Look up two dated prints without losing the first": start/computer-to-c/photo-dates/25-compare-prints.md
+              - "Count day changes between two dates": start/computer-to-c/photo-dates/26-count-midnights.md
+              - "Give each day a number within the year": start/computer-to-c/photo-dates/27-days-since-january.md
+              - "Compare dates in different years": start/computer-to-c/photo-dates/28-across-new-year.md
+              - "Check a calendar calculation against known gaps": start/computer-to-c/photo-dates/29-check-the-gap.md
+              - "Count dated photographs for a caption": start/computer-to-c/photo-dates/30-choose-a-pair.md
+              - "Check the numbers, pages and dates together": start/computer-to-c/photo-dates/31-proof-the-pair.md
+              - "Prepare a two-picture comparison from the keyboard": start/computer-to-c/photo-dates/32-entrance-proof.md
+              - "Reading the camera clock in C": start/computer-to-c/camera-clock/index.md
+              - "Set up the camera clock examples": start/computer-to-c/camera-clock/00-files.md
+              - "Read a 24-hour clock": start/computer-to-c/camera-clock/01-camera-label.md
+              - "Count minutes from midnight": start/computer-to-c/camera-clock/02-minute-scale.md
+              - "Recover hours and minutes with division and remainder": start/computer-to-c/camera-clock/03-clock-face.md
+              - "Check the writing before you read a time": start/computer-to-c/camera-clock/04-clock-writing.md
+              - "Correct a time at the keyboard": start/computer-to-c/camera-clock/05-clock-desk.md
+              - "Compare readings that have no seconds": start/computer-to-c/camera-clock/06-same-minute.md
+              - "Use the sign of a time difference": start/computer-to-c/camera-clock/07-signed-gap.md
+              - "Find every photograph in a time window": start/computer-to-c/camera-clock/08-clock-window.md
+              - "Read the dates on both sides of midnight": start/computer-to-c/camera-clock/09-midnight-print.md
+              - "Separate a written date from its time": start/computer-to-c/camera-clock/10-camera-slip.md
+              - "Accept both parts of a label together": start/computer-to-c/camera-clock/11-confirmed-slip.md
+              - "Check a file of camera readings in order": start/computer-to-c/camera-clock/12-night-shift.md
+              - "Comparing two cameras in C": start/computer-to-c/two-cameras/index.md
+              - "Set up the two camera examples": start/computer-to-c/two-cameras/00-files.md
+              - "Check both cameras against one clock": start/computer-to-c/two-cameras/01-clock-check.md
+              - "Compare corrected readings from two cameras": start/computer-to-c/two-cameras/02-second-camera.md
+              - "Carry a correction across midnight": start/computer-to-c/two-cameras/03-date-edge.md
+              - "Compare two checks of the same clock": start/computer-to-c/two-cameras/04-check-again.md
+              - "Read the camera letter before applying a correction": start/computer-to-c/two-cameras/05-whose-camera.md
+              - "Find every print nearest to a requested minute": start/computer-to-c/two-cameras/06-closest-print.md
+              - "Keep the original order when two readings tie": start/computer-to-c/two-cameras/07-tray-order.md
+              - "Prepare a print list from both cameras": start/computer-to-c/two-cameras/08-morning-proof.md
+              - "Saving a print report in C": start/computer-to-c/print-report/index.md
+              - "Set up a folder for the print reports": start/computer-to-c/print-report/00-files.md
+              - "Plan a line for the saved report": start/computer-to-c/print-report/01-proof-line.md
+              - "Check that a formatted line fits": start/computer-to-c/print-report/02-measure-line.md
+              - "Create a new file for one print": start/computer-to-c/print-report/03-single-proof.md
+              - "Check a saved line and the end of the file": start/computer-to-c/print-report/04-read-the-slip.md
+              - "Check the input before creating a file": start/computer-to-c/print-report/05-hold-the-tray.md
+              - "Write the ordered tray to a new report": start/computer-to-c/print-report/06-save-the-tray.md
+              - "Compare a report with the original labels": start/computer-to-c/print-report/07-inspect-the-copy.md
+              - "Save a new report and check it before handing it over": start/computer-to-c/print-report/08-verified-report.md
+              - "Matching photo numbers to captions in C": start/computer-to-c/match-photos/index.md
+              - "Set up the photo guide": start/computer-to-c/match-photos/00-files.md
+              - "Read the number on the back of a photograph": start/computer-to-c/match-photos/01-number-on-the-back.md
+              - "Keep a number and its caption in one structure": start/computer-to-c/match-photos/02-caption-card.md
+              - "Tell an array position from a photo number": start/computer-to-c/match-photos/03-four-caption-cards.md
+              - "Search the cards one at a time": start/computer-to-c/match-photos/04-find-one-print.md
+              - "Find every card with the same caption": start/computer-to-c/match-photos/05-both-entrances.md
+              - "Check that a photo number identifies one card": start/computer-to-c/match-photos/06-conflicting-cards.md
+              - "Return a pointer to the matching card": start/computer-to-c/match-photos/07-borrow-a-card.md
+              - "Find the caption in the existing photo album": start/computer-to-c/match-photos/08-album-caption.md
+              - "Open the caption guide from a file": start/computer-to-c/match-photos/09-read-the-guide.md
+              - "Check a photo number before looking it up": start/computer-to-c/match-photos/10-number-request.md
+              - "Look up a number from the keyboard": start/computer-to-c/match-photos/11-ask-for-a-print.md
+              - "Keep the page and caption together": start/computer-to-c/match-photos/12-keep-the-caption.md
+              - "Trace a print back to the original list": start/computer-to-c/match-photos/13-trace-the-print.md
+              - "Read a camera label and a photo number": start/computer-to-c/match-photos/14-read-one-sleeve.md
+              - "Keep the last complete reading": start/computer-to-c/match-photos/15-correct-a-sleeve.md
+              - "Detect a label that cannot identify one print": start/computer-to-c/match-photos/16-two-sleeves.md
+              - "Read the numbered sheet in its original order": start/computer-to-c/match-photos/17-original-sheet.md
+              - "Check each original label before taking its number": start/computer-to-c/match-photos/18-compare-the-label.md
+              - "Check that every requested print has a caption": start/computer-to-c/match-photos/19-check-the-set.md
+              - "Put the captions in meeting order": start/computer-to-c/match-photos/20-caption-the-report.md
+              - "Spot a mistake that passes every lookup": start/computer-to-c/match-photos/21-swapped-numbers.md
+              - "Compare the numbers with a separate note": start/computer-to-c/match-photos/22-check-the-backs.md
+              - "Compare the complete caption with approved wording": start/computer-to-c/match-photos/23-approved-wording.md
+              - "Check the complete set against the signed sheet": start/computer-to-c/match-photos/24-meeting-labels.md
+              - "Checking a print order in C": start/computer-to-c/photo-approvals/index.md
+              - "Prepare the printer’s files": start/computer-to-c/photo-approvals/00-files.md
+              - "Read the approved captions from a file": start/computer-to-c/photo-approvals/01-read-the-note.md
+              - "Compare two lists in order": start/computer-to-c/photo-approvals/02-compare-lists.md
+              - "Look up each approved number in the reply": start/computer-to-c/photo-approvals/03-check-the-words.md
+              - "Find photographs nobody requested": start/computer-to-c/photo-approvals/04-extra-prints.md
+              - "Return three counts from a function": start/computer-to-c/photo-approvals/05-approved-set.md
+              - "Keep the last readable sheet after a failed replacement": start/computer-to-c/photo-approvals/06-last-good-list.md
+              - "Save a new copy after the labels agree": start/computer-to-c/photo-approvals/07-export-captions.md
+              - "Read back the saved labels and compare every position": start/computer-to-c/photo-approvals/08-verify-export.md
+              - "Testing the caption checker in C": start/computer-to-c/caption-tests/index.md
+              - "Set up the caption tests": start/computer-to-c/caption-tests/00-files.md
+              - "Write a test for one decision": start/computer-to-c/caption-tests/01-one-decision.md
+              - "Check that a missing photograph causes a refusal": start/computer-to-c/caption-tests/02-a-good-refusal.md
+              - "Run a table of small test cases": start/computer-to-c/caption-tests/03-decision-cases.md
+              - "Test the comparison with two small albums": start/computer-to-c/caption-tests/04-one-word-change.md
+              - "Test a replacement without changing the words": start/computer-to-c/caption-tests/05-two-entrance-test.md
+              - "Test a change of order": start/computer-to-c/caption-tests/06-turn-the-pair.md
+              - "Test a failed replacement against a separate copy": start/computer-to-c/caption-tests/07-refuse-and-keep.md
+              - "Run a set of caption checks from one program": start/computer-to-c/caption-tests/08-caption-checks.md
+              - "Comparing files line by line in C": start/computer-to-c/compare-lines/index.md
+              - "Prepare the two copies": start/computer-to-c/compare-lines/00-files.md
+              - "Find the first line that differs": start/computer-to-c/compare-lines/01-which-line.md
+              - "Open two files for reading": start/computer-to-c/compare-lines/02-open-the-pair.md
+              - "See what fgets keeps": start/computer-to-c/compare-lines/03-read-the-heading.md
+              - "Spot a line split across two reads": start/computer-to-c/compare-lines/04-half-a-heading.md
+              - "Count complete lines with the course reader": start/computer-to-c/compare-lines/05-count-whole-lines.md
+              - "Read a pair of lines together": start/computer-to-c/compare-lines/06-read-in-pairs.md
+              - "Stop on the first changed line": start/computer-to-c/compare-lines/07-first-changed-line.md
+              - "Check which file ended first": start/computer-to-c/compare-lines/08-a-shorter-copy.md
+              - "Keep a blank line in its place": start/computer-to-c/compare-lines/09-an-empty-line.md
+              - "Read the result of a paired comparison": start/computer-to-c/compare-lines/10-paired-read-results.md
+              - "Find the first different character": start/computer-to-c/compare-lines/11-point-to-the-column.md
+              - "Reveal a second space": start/computer-to-c/compare-lines/12-a-space-apart.md
+              - "Describe the end of a shorter string": start/computer-to-c/compare-lines/13-a-line-ends.md
+              - "Recognise when a line has been inserted": start/computer-to-c/compare-lines/14-out-of-step.md
+              - "Name the file that needs attention": start/computer-to-c/compare-lines/15-which-input.md
+              - "Compare two named files from the terminal": start/computer-to-c/compare-lines/16-compare-lines.md
+              - "Comparing long lines in C": start/computer-to-c/long-lines/index.md
+              - "Set up the long caption examples": start/computer-to-c/long-lines/00-files.md
+              - "Find a change beyond the first sixteen characters": start/computer-to-c/long-lines/01-beyond-sixteen.md
+              - "Read one byte at a time with fgetc": start/computer-to-c/long-lines/02-one-byte-forward.md
+              - "Count the width of each line": start/computer-to-c/long-lines/03-count-the-caption.md
+              - "Remember the longest line": start/computer-to-c/long-lines/04-widest-print.md
+              - "Stop at a chosen line and column": start/computer-to-c/long-lines/05-column-on-demand.md
+              - "Compare long lines without keeping a copy": start/computer-to-c/long-lines/06-two-long-captions.md
+              - "Keep a shorter line in step with a longer one": start/computer-to-c/long-lines/07-hold-the-short-side.md
+              - "Report every extra line at the end": start/computer-to-c/long-lines/08-two-more-prints.md
+              - "Recognise text at the end of a file": start/computer-to-c/long-lines/09-last-letter.md
+              - "Compare two kinds of line endings": start/computer-to-c/long-lines/10-ending-policy.md
+              - "Count each changed line once": start/computer-to-c/long-lines/11-all-corrections.md
+              - "Run a complete comparison from the terminal": start/computer-to-c/long-lines/12-review-lines.md
+              - "Testing a file comparison in C": start/computer-to-c/line-tests/index.md
+              - "Prepare the comparison checks": start/computer-to-c/line-tests/00-files.md
+              - "Test a change you made on purpose": start/computer-to-c/line-tests/01-expected-change.md
+              - "Check the column as well as the reply": start/computer-to-c/line-tests/02-check-the-column.md
+              - "Test the smallest possible pair of files": start/computer-to-c/line-tests/03-blank-against-empty.md
+              - "Check a sequence of replies": start/computer-to-c/line-tests/04-after-the-gap.md
+              - "Give a reusable check your own predictions": start/computer-to-c/line-tests/05-proof-expectations.md
+              - "Check a comparison in both directions": start/computer-to-c/line-tests/06-reverse-the-proof.md
+              - "Check what a tab does to a caption": start/computer-to-c/line-tests/07-tab-at-the-desk.md
+              - "Test a zero byte inside a sample": start/computer-to-c/line-tests/08-inside-the-string.md
+              - "Check for invalid input after a difference": start/computer-to-c/line-tests/09-read-past-a-change.md
+              - "Place a change at a known distant column": start/computer-to-c/line-tests/10-far-column.md
+              - "Turn a decision table into C test cases": start/computer-to-c/line-tests/11-endings-table.md
+              - "Run a small regression suite for the line reader": start/computer-to-c/line-tests/12-proof-suite.md
+              - "Finding an extra line in C": start/computer-to-c/align-lines/index.md
+              - "Set up the visitor lists": start/computer-to-c/align-lines/00-files.md
+              - "Compare an edit with its effect on line numbers": start/computer-to-c/align-lines/01-one-extra-stop.md
+              - "Find the common prefix of two lists": start/computer-to-c/align-lines/02-front-agreement.md
+              - "Compare from the end of each list": start/computer-to-c/align-lines/03-back-agreement.md
+              - "Find the gap between the matching ends": start/computer-to-c/align-lines/04-between-the-matches.md
+              - "Report every position that fits": start/computer-to-c/align-lines/05-which-lift.md
+              - "Load two short lists and keep their headings": start/computer-to-c/align-lines/06-load-the-walk.md
+              - "Check the first gap, the last gap and a repeated line": start/computer-to-c/align-lines/07-check-gap-positions.md
+              - "Find a single extra line in two files": start/computer-to-c/align-lines/08-locate-gap.md
       - "Language foundations":
           - "How programming languages work": start/language-introductions/index.md
           - "Assembly": start/language-introductions/assembly.md
@@ -365,6 +893,531 @@ nav:
       # Each language has its own starting point so prerequisites stay with the course.
       - "Start a programming language":
           - "Choose a language": start/language-first-steps.md
+          - "Your first C program on Windows":
+              - "Course contents": start/first-workspace/index.md
+              - "Open PowerShell and read the prompt": start/first-workspace/01-open-powershell.md
+              - "PowerShell cannot find GCC": start/first-workspace/02-find-gcc.md
+              - "Install GCC with MSYS2 on Windows": start/first-workspace/03-install-gcc.md
+              - "Save your first C file": start/first-workspace/04-save-hello.md
+              - "Compile and run Hello, World!": start/first-workspace/05-build-run.md
+              - "Read the first error": start/first-workspace/06-compiler-messages.md
+              - "Prepare GTK 4 for a window": start/first-workspace/07-prepare-gtk.md
+              - "Build a welcome window in C": start/first-workspace/08-visitor-window.md
+          - "Introduction to C Programming":
+              - "Course contents": start/visitor-recovery-c/index.md
+              - "Set up an editor, a terminal and GCC": start/visitor-recovery-c/00-practice.md
+              - "What happens to a C program before it runs?": start/visitor-recovery-c/01-recover-set.md
+              - "How do I create average.c?": start/visitor-recovery-c/02-recover-list.md
+              - "Where does the program start?": start/visitor-recovery-c/03-recover-where.md
+              - "Why are there five variables for three numbers?": start/visitor-recovery-c/04-recover-paper.md
+              - "How does printf display a message?": start/visitor-recovery-c/05-recover-count.md
+              - "How does scanf know where to put the numbers?": start/visitor-recovery-c/06-recover-pick.md
+              - "How does C calculate the average?": start/visitor-recovery-c/07-recover-copy.md
+              - "How do I compile, run and check average.c?": start/visitor-recovery-c/08-recover-close.md
+              - "Check the input, sum and result": start/visitor-recovery-c/check-saved-books.md
+          - "Calculations, loops, arrays and files in C":
+              - "Course contents": start/visitor-revision-c/index.md
+              - "Build each example in its own file": start/visitor-revision-c/00-practice.md
+              - "Why does C give two answers for the same division?": start/visitor-revision-c/01-revise-orders.md
+              - "How do we know whether the input is complete?": start/visitor-revision-c/02-revise-draft.md
+              - "How does a while loop keep track of the total?": start/visitor-revision-c/03-revise-agree.md
+              - "Where does an array store the three scores?": start/visitor-revision-c/04-revise-limits.md
+              - "When does a for loop move to the next element?": start/visitor-revision-c/05-revise-show.md
+              - "What information does a function need?": start/visitor-revision-c/06-revise-save.md
+              - "How do we write one score per line?": start/visitor-revision-c/07-revise-reopen.md
+              - "Can we recover the same mean from the file?": start/visitor-revision-c/08-revise-repeat.md
+              - "Verify a calculation after closing the program": start/visitor-revision-c/check-changes.md
+          - "C fundamentals and data structures":
+              - "Course contents": start/visitor-desk-c/index.md
+              - "Declare an integer and print its value": start/visitor-desk-c/01-desk-name.md
+              - "Read one character": start/visitor-desk-c/02-desk-letter.md
+              - "Test a value with if": start/visitor-desk-c/03-desk-if.md
+              - "Choose one of two results": start/visitor-desk-c/04-desk-choice.md
+              - "Distinguish less, equal and greater": start/visitor-desk-c/05-desk-status.md
+              - "Follow a while loop": start/visitor-desk-c/06-desk-while.md
+              - "Add three scores with a for loop": start/visitor-desk-c/07-desk-for.md
+              - "Use switch to examine a character": start/visitor-desk-c/08-desk-menu.md
+              - "Return a mean from a function": start/visitor-desk-c/09-desk-function.md
+              - "Keep a total and count together": start/visitor-desk-c/10-desk-object.md
+              - "Count matching elements": start/visitor-desk-c/11-desk-report.md
+              - "Read a complete line": start/visitor-desk-c/12-desk-input.md
+              - "Remove the oldest value from a queue": start/visitor-desk-c/13-desk-queue.md
+              - "Remove the newest value from a stack": start/visitor-desk-c/14-desk-undo.md
+              - "Sort a copy by insertion": start/visitor-desk-c/15-desk-sort.md
+              - "Find the first occurrence": start/visitor-desk-c/16-desk-search.md
+              - "Find two entries whose sum is zero": start/visitor-desk-c/17-desk-pair.md
+              - "Read a text field in GTK 4": start/visitor-desk-c/18-name-desk.md
+              - "Check a decimal conversion": start/visitor-desk-c/19-desk-count.md
+              - "Handle an empty array before division": start/visitor-desk-c/20-desk-flow.md
+              - "Let the caller choose the output": start/visitor-desk-c/21-desk-output.md
+              - "Build one program from two C files": start/visitor-desk-c/22-desk-modules.md
+          - "Read and validate three scores in C":
+              - "Course contents": start/reading-input-c/index.md
+              - "Prepare read_scores.c": start/reading-input-c/00-practice.md
+              - "Where will my answers go?": start/reading-input-c/01-name-preview.md
+              - "Why does the first prompt say 1?": start/reading-input-c/02-read-keys.md
+              - "How can I see the question before typing?": start/reading-input-c/03-badge-word.md
+              - "What does pressing Enter do?": start/reading-input-c/04-greeting-line.md
+              - "Why give the reader a size?": start/reading-input-c/05-name-edges.md
+              - "What if the input ends early?": start/reading-input-c/06-short-field.md
+              - "How do we know a whole line arrived?": start/reading-input-c/07-fresh-answer.md
+              - "Why replace the newline with zero?": start/reading-input-c/08-last-line.md
+              - "How does text become an integer?": start/reading-input-c/09-two-answers.md
+              - "Does a blank line count as zero?": start/reading-input-c/10-copy-count.md
+              - "What if I type a decimal point?": start/reading-input-c/11-confirm-badge.md
+              - "Can a long string of digits fit in a long?": start/reading-input-c/12-revise-badge.md
+              - "Are both ends of the interval allowed?": start/reading-input-c/13-answer-checks.md
+              - "Why does the question repeat?": start/reading-input-c/14-copies-left.md
+              - "When can we safely store the number?": start/reading-input-c/15-desk-keys.md
+              - "Why does the mean have a decimal part?": start/reading-input-c/16-badge-preview.md
+              - "Compare the score calculation in five languages": start/reading-input-c/17-compare-the-rule.md
+          - "Store scores in an array of structures":
+              - "Course contents": start/visitor-rows-c/index.md
+              - "Prepare score_rows.c": start/visitor-rows-c/00-practice.md
+              - "What makes two numbers one record?": start/visitor-rows-c/01-shared-line.md
+              - "Which number labels the score?": start/visitor-rows-c/02-separate-names.md
+              - "What do the inner braces mean?": start/visitor-rows-c/03-badge-fields.md
+              - "How do we count records?": start/visitor-rows-c/04-replace-request.md
+              - "Does a saved structure change later?": start/visitor-rows-c/05-two-requests.md
+              - "Which field changes?": start/visitor-rows-c/06-matching-names.md
+              - "Can two rows now show the same score?": start/visitor-rows-c/07-ticket-edit.md
+              - "Can we restore the previous score?": start/visitor-rows-c/08-broken-pair.md
+          - "Read a line of text from a file":
+              - "Course contents": start/visitor-files-c/index.md
+              - "Prepare text_fields.c": start/visitor-files-c/00-practice.md
+              - "Where is the sample saved?": start/visitor-files-c/01-open-list.md
+              - "What separates two lines?": start/visitor-files-c/02-number-list.md
+              - "How can we read what we just wrote?": start/visitor-files-c/03-first-pair.md
+              - "How long can a complete line be?": start/visitor-files-c/04-file-queue.md
+              - "Does the second read append to the first?": start/visitor-files-c/05-locate-answer.md
+              - "What if the final newline is missing?": start/visitor-files-c/06-choose-list.md
+              - "Why measure after trimming?": start/visitor-files-c/07-keep-list.md
+              - "How do we recognise a clean finish?": start/visitor-files-c/08-find-visitor.md
+          - "Select a branch with switch":
+              - "Course contents": start/visitor-menu-c/index.md
+              - "Prepare classify_character.c": start/visitor-menu-c/00-practice.md
+              - "How does a string end?": start/visitor-menu-c/01-ask-again.md
+              - "Why does the loop stop before the zero?": start/visitor-menu-c/02-one-key.md
+              - "What selects the branch?": start/visitor-menu-c/03-menu-choice.md
+              - "What happens with no match?": start/visitor-menu-c/04-prompt-context.md
+              - "Why is there no statement after the first label?": start/visitor-menu-c/05-ticket-number.md
+              - "Does the count restart for each character?": start/visitor-menu-c/06-reload-list.md
+              - "Which statement does break leave?": start/visitor-menu-c/07-check-commands.md
+              - "What happens with an empty string?": start/visitor-menu-c/08-visitor-menu.md
+          - "Find a substring in C":
+              - "Course contents": start/visitor-search-c/index.md
+              - "Prepare substring.c": start/visitor-search-c/00-practice.md
+              - "Which bytes count towards the position?": start/visitor-search-c/01-part-name.md
+              - "What makes a substring?": start/visitor-search-c/02-empty-search.md
+              - "What does a successful search return?": start/visitor-search-c/03-name-offset.md
+              - "What if the case differs?": start/visitor-search-c/04-mark-name.md
+              - "How is the position calculated?": start/visitor-search-c/05-case-copy.md
+              - "Why does the rest of the word appear?": start/visitor-search-c/06-last-start.md
+              - "How do we print only the match?": start/visitor-search-c/07-search-checks.md
+              - "What does an empty key match?": start/visitor-search-c/08-desk-search.md
+          - "Compare complete words in a string":
+              - "Course contents": start/visitor-words-c/index.md
+              - "Prepare word_limits.c": start/visitor-words-c/00-practice.md
+              - "What counts as a boundary here?": start/visitor-words-c/01-name-edges-check.md
+              - "When does the scan finish?": start/visitor-words-c/02-scan-spaces.md
+              - "How do we skip a group of separators?": start/visitor-words-c/03-each-word.md
+              - "Can the string end with separators?": start/visitor-words-c/04-same-word.md
+              - "How long is the next word?": start/visitor-words-c/05-case-choice.md
+              - "Is a prefix a complete word?": start/visitor-words-c/06-check-word.md
+              - "Can equal lengths hide different words?": start/visitor-words-c/07-one-word-prompt.md
+              - "How does the next pass make progress?": start/visitor-words-c/08-which-search.md
+          - "Use an index to read a search result":
+              - "Course contents": start/visitor-results-c/index.md
+              - "Prepare text_positions.c": start/visitor-results-c/00-practice.md
+              - "Which header describes a string search?": start/visitor-results-c/01-row-ticket.md
+              - "Where do I start counting?": start/visitor-results-c/02-save-positions.md
+              - "Does the search return a number?": start/visitor-results-c/03-choose-row.md
+              - "What if the character is absent?": start/visitor-results-c/04-replace-results.md
+              - "How can two addresses give an index?": start/visitor-results-c/05-same-spelling.md
+              - "Why does one pointer print several characters?": start/visitor-results-c/06-order-results.md
+              - "How do I locate the final occurrence?": start/visitor-results-c/07-check-rows.md
+              - "Does a distance of zero mean failure?": start/visitor-results-c/08-open-result.md
+          - "Display a score in a GTK window":
+              - "Course contents": start/visitor-window-c/index.md
+              - "Prepare show_score.c": start/visitor-window-c/00-practice.md
+              - "Which object represents the application?": start/visitor-window-c/01-visitor-list.md
+              - "When is the window built?": start/visitor-window-c/02-row-action.md
+              - "How is the window associated with the application?": start/visitor-window-c/03-row-details.md
+              - "Where does the label value originate?": start/visitor-window-c/04-query-change.md
+              - "How do we display the integer?": start/visitor-window-c/05-live-results.md
+              - "Which widget shows the text?": start/visitor-window-c/06-choose-name.md
+              - "Why do we need a box?": start/visitor-window-c/07-check-display.md
+              - "When is the window shown?": start/visitor-window-c/08-file-window.md
+          - "Update a label in a GTK callback":
+              - "Course contents": start/visitor-refresh-c/index.md
+              - "Prepare refresh_score.c": start/visitor-refresh-c/00-practice.md
+              - "Which text can I click?": start/visitor-refresh-c/01-ask-button.md
+              - "Why does the result say Ready?": start/visitor-refresh-c/02-clear-entry.md
+              - "What controls the order of the widgets?": start/visitor-refresh-c/03-enable-clear.md
+              - "Which event changes the display?": start/visitor-refresh-c/04-try-refresh.md
+              - "Why does the callback receive a button?": start/visitor-refresh-c/05-check-name-lines.md
+              - "How does the function reach the result?": start/visitor-refresh-c/06-count-again.md
+              - "Is another label created each time?": start/visitor-refresh-c/07-repeat-filter.md
+              - "What happens when I restart?": start/visitor-refresh-c/08-reload-window.md
+          - "Halve a sorted search interval":
+              - "Course contents": start/visitor-index-c/index.md
+              - "Prepare search_interval.c": start/visitor-index-c/00-practice.md
+              - "Why must the values be ordered?": start/visitor-index-c/01-count-lookups.md
+              - "Why is the upper bound seven?": start/visitor-index-c/02-check-order.md
+              - "Which value is checked first?": start/visitor-index-c/03-halve-list.md
+              - "Why add one to the midpoint?": start/visitor-index-c/04-missing-place.md
+              - "Why does the other branch keep mid as a bound?": start/visitor-index-c/05-all-equal.md
+              - "How do we finish on a match?": start/visitor-index-c/06-file-positions.md
+              - "What if the key is between two values?": start/visitor-index-c/07-check-directory.md
+              - "Can we find both ends?": start/visitor-index-c/08-lookup-name.md
+          - "Find the first value at least as large as a key":
+              - "Course contents": start/visitor-prefix-c/index.md
+              - "Prepare lower_bound.c": start/visitor-prefix-c/00-practice.md
+              - "What makes an equal range?": start/visitor-prefix-c/01-start-of-name.md
+              - "Is the first match we inspect the leftmost one?": start/visitor-prefix-c/02-prefix-width.md
+              - "Why continue after seeing an equal value?": start/visitor-prefix-c/03-scan-prefix.md
+              - "How far left do we go?": start/visitor-prefix-c/04-first-prefix.md
+              - "What eliminates a smaller value?": start/visitor-prefix-c/05-end-prefix.md
+              - "Can a position exist without a match?": start/visitor-prefix-c/06-prefix-tickets.md
+              - "What if every value is smaller?": start/visitor-prefix-c/07-verify-prefix.md
+              - "What if the key comes before every value?": start/visitor-prefix-c/08-ask-prefix.md
+          - "Print part of an array":
+              - "Course contents": start/visitor-pages-c/index.md
+              - "Prepare array_slice.c": start/visitor-pages-c/00-practice.md
+              - "Which two numbers define the slice?": start/visitor-pages-c/01-two-rows.md
+              - "Does the function modify the array?": start/visitor-pages-c/02-page-count.md
+              - "What if the first position is past the end?": start/visitor-pages-c/03-next-position.md
+              - "Can a slice contain no items?": start/visitor-pages-c/04-previous-position.md
+              - "How many elements remain?": start/visitor-pages-c/05-restart-page.md
+              - "Which limit wins?": start/visitor-pages-c/06-page-ticket.md
+              - "How do we convert a local index to an array position?": start/visitor-pages-c/07-check-pages.md
+              - "How can I print every item once?": start/visitor-pages-c/08-browse-pages.md
+          - "Move through an array with a button":
+              - "Course contents": start/visitor-controls-c/index.md
+              - "Prepare step_array.c": start/visitor-controls-c/00-practice.md
+              - "Which values survive a click?": start/visitor-controls-c/01-button-pair.md
+              - "Why does the first position start at zero?": start/visitor-controls-c/02-page-heading.md
+              - "Who releases the structure?": start/visitor-controls-c/03-page-labels.md
+              - "Which function receives the stored state?": start/visitor-controls-c/04-row-on-page.md
+              - "Does the function copy the whole structure?": start/visitor-controls-c/05-page-question.md
+              - "How do we return to the start?": start/visitor-controls-c/06-page-search.md
+              - "Why fetch after moving the position?": start/visitor-controls-c/07-one-suggestion.md
+              - "Can repeated clicks create extra labels?": start/visitor-controls-c/08-paged-file.md
+          - "Count occurrences in an array":
+              - "Course contents": start/visitor-counts-c/index.md
+              - "Prepare score_counts.c": start/visitor-counts-c/00-practice.md
+              - "How often does one value occur?": start/visitor-counts-c/01-count-copies.md
+              - "Why reserve a hundred and one counters?": start/visitor-counts-c/02-file-quantity.md
+              - "Which counters begin at zero?": start/visitor-counts-c/03-quantity-groups.md
+              - "How does an input become an index?": start/visitor-counts-c/04-request-bars.md
+              - "Why check both limits?": start/visitor-counts-c/05-rebuild-total.md
+              - "What happens on the second occurrence?": start/visitor-counts-c/06-mean-badges.md
+              - "Why is the output in ascending order?": start/visitor-counts-c/07-popular-counts.md
+              - "Why are most counters invisible?": start/visitor-counts-c/08-correct-quantity.md
+          - "Save a table of scores as text":
+              - "Course contents": start/visitor-save-c/index.md
+              - "Prepare write_table.c": start/visitor-save-c/00-practice.md
+              - "Which file will the program create?": start/visitor-save-c/01-two-lines.md
+              - "What protects an earlier result?": start/visitor-save-c/02-new-slip.md
+              - "How is open failure detected?": start/visitor-save-c/03-reopen-slip.md
+              - "How many rows should appear?": start/visitor-save-c/04-save-pair.md
+              - "Which value comes first?": start/visitor-save-c/05-refuse-pair.md
+              - "What happens when a write fails?": start/visitor-save-c/06-compare-slips.md
+              - "Can closing change the outcome?": start/visitor-save-c/07-confirm-copy.md
+              - "Does the exit status agree with the message?": start/visitor-save-c/08-verify-copy.md
+          - "Set the limits of a GTK control":
+              - "Course contents": start/visitor-review-c/index.md
+              - "Prepare score_range.c": start/visitor-review-c/00-practice.md
+              - "What do the three numbers specify?": start/visitor-review-c/01-copy-step.md
+              - "Why is the number on top?": start/visitor-review-c/02-copy-delta.md
+              - "How does the label know I clicked?": start/visitor-review-c/03-limit-buttons.md
+              - "Who supplies the first score?": start/visitor-review-c/04-quantity-note.md
+              - "Why read from the control again?": start/visitor-review-c/05-group-total.md
+              - "Where is the word Score added?": start/visitor-review-c/06-reset-group.md
+              - "Is the text still available after the function returns?": start/visitor-review-c/07-save-group.md
+              - "How can I check both boundaries?": start/visitor-review-c/08-check-group.md
+          - "Find every occurrence of a character":
+              - "Course contents": start/visitor-choice-c/index.md
+              - "Prepare occurrences.c": start/visitor-choice-c/00-practice.md
+              - "Where does the first l occur?": start/visitor-choice-c/01-same-name.md
+              - "Can a letter occur more than once?": start/visitor-choice-c/02-list-every-sam.md
+              - "How much room do the positions need?": start/visitor-choice-c/03-match-positions.md
+              - "Why store the position before increasing the count?": start/visitor-choice-c/04-digit-ticket.md
+              - "Why is the first result numbered one?": start/visitor-choice-c/05-allowed-ticket.md
+              - "How do I select the last match?": start/visitor-choice-c/06-same-details.md
+              - "What happens if I select zero?": start/visitor-choice-c/07-selection-cases.md
+              - "What if the search finds nothing?": start/visitor-choice-c/08-ask-ticket.md
+          - "Change a copy without changing the array":
+              - "Course contents": start/visitor-amend-c/index.md
+              - "Prepare copy_array.c": start/visitor-amend-c/00-practice.md
+              - "Can a structure contain an array?": start/visitor-amend-c/01-copy-request.md
+              - "Why use two pairs of braces?": start/visitor-amend-c/02-target-copies.md
+              - "Does assignment copy the scores?": start/visitor-amend-c/03-equal-total.md
+              - "What does the pointer refer to?": start/visitor-amend-c/04-propose-count.md
+              - "Which score changes first?": start/visitor-amend-c/05-audit-change.md
+              - "Where can I recover the old first value?": start/visitor-amend-c/06-read-proposal.md
+              - "Do equal totals prove the rows are equal?": start/visitor-amend-c/07-authorise-change.md
+              - "How do I check that only two values changed?": start/visitor-amend-c/08-confirmed-ticket.md
+          - "Select a position in GTK":
+              - "Course contents": start/visitor-pick-c/index.md
+              - "Prepare select_index.c": start/visitor-pick-c/00-practice.md
+              - "Why are the scores in quotes?": start/visitor-pick-c/01-slip-window.md
+              - "How do the strings become choices?": start/visitor-pick-c/02-selected-slip.md
+              - "Why call the function at startup?": start/visitor-pick-c/03-clear-slip.md
+              - "What makes the callback run later?": start/visitor-pick-c/04-file-shortlist.md
+              - "How can I distinguish equal labels?": start/visitor-pick-c/05-reverse-slips.md
+              - "Can a selection be absent?": start/visitor-pick-c/06-hold-ticket.md
+              - "What does the middle argument describe?": start/visitor-pick-c/07-try-extra.md
+              - "Will the index stay with a score if I reorder the list?": start/visitor-pick-c/08-save-selected.md
+          - "Keep the original index when sorting":
+              - "Course contents": start/visitor-reference-c/index.md
+              - "Prepare rank_scores.c": start/visitor-reference-c/00-practice.md
+              - "What should move with a score?": start/visitor-reference-c/01-moving-slip.md
+              - "Why is the first index zero?": start/visitor-reference-c/02-printed-ref.md
+              - "How many objects does qsort see?": start/visitor-reference-c/03-reference-shape.md
+              - "What does qsort need to know?": start/visitor-reference-c/04-ref-lookup.md
+              - "How can the comparison read a row?": start/visitor-reference-c/05-find-after-move.md
+              - "What does a positive result mean?": start/visitor-reference-c/06-repeated-ref.md
+              - "What happens when scores tie?": start/visitor-reference-c/07-check-register.md
+              - "Can I recover the original sequence?": start/visitor-reference-c/08-ask-reference.md
+          - "Read integers from a stream":
+              - "Course contents": start/visitor-register-c/index.md
+              - "Prepare scan_stream.c": start/visitor-register-c/00-practice.md
+              - "Where does the input come from?": start/visitor-register-c/01-read-slip.md
+              - "Where does each number end?": start/visitor-register-c/02-three-lines.md
+              - "Why return to the start?": start/visitor-register-c/03-end-between.md
+              - "What does the conversion return?": start/visitor-register-c/04-absent-count.md
+              - "Why count inside the loop?": start/visitor-register-c/05-two-line-numbers.md
+              - "Can I just retry the failed conversion?": start/visitor-register-c/06-file-reference.md
+              - "How can I tell a read error from normal completion?": start/visitor-register-c/07-retain-list.md
+              - "When can the program report success?": start/visitor-register-c/08-slip-counter.md
+          - "Compare arrays element by element":
+              - "Course contents": start/visitor-compare-c/index.md
+              - "Prepare compare_arrays.c": start/visitor-compare-c/00-practice.md
+              - "Will a total detect a change of order?": start/visitor-compare-c/01-compare-top-slips.md
+              - "Why pass two lengths?": start/visitor-compare-c/02-paired-rows.md
+              - "What does the counter measure?": start/visitor-compare-c/03-order-fields.md
+              - "How does the loop avoid reading past the end?": start/visitor-compare-c/04-moved-slip-details.md
+              - "Why print both values?": start/visitor-compare-c/05-only-before.md
+              - "What if one array is shorter?": start/visitor-compare-c/06-only-after.md
+              - "What proves that the two inputs match?": start/visitor-compare-c/07-account-for-all.md
+              - "Can the difference be at the last element?": start/visitor-compare-c/08-request-report.md
+          - "Pass values and addresses to a function":
+              - "Course contents": start/visitor-recheck-c/index.md
+              - "Prepare swap_values.c": start/visitor-recheck-c/00-practice.md
+              - "Which variables belong to main?": start/visitor-recheck-c/01-note-three.md
+              - "Does a stand for x?": start/visitor-recheck-c/02-note-now.md
+              - "Why keep a temporary value?": start/visitor-recheck-c/03-note-value.md
+              - "Where did the exchange go?": start/visitor-recheck-c/04-note-position.md
+              - "What does the ampersand pass?": start/visitor-recheck-c/05-note-spelling.md
+              - "Why is tmp an integer here?": start/visitor-recheck-c/06-note-lost.md
+              - "Which box changes first?": start/visitor-recheck-c/07-note-outcomes.md
+              - "Can we undo the exchange?": start/visitor-recheck-c/08-note-draft.md
+          - "Check an array index before use":
+              - "Course contents": start/visitor-confirm-c/index.md
+              - "Prepare validate_index.c": start/visitor-confirm-c/00-practice.md
+              - "Why does one argument make the count two?": start/visitor-confirm-c/01-morning-slip.md
+              - "What does base ten mean here?": start/visitor-confirm-c/02-key-reply.md
+              - "How do we tell zero from a failed conversion?": start/visitor-confirm-c/03-count-reply.md
+              - "What if a number has extra text?": start/visitor-confirm-c/04-phone-note.md
+              - "Why clear the error indicator?": start/visitor-confirm-c/05-later-slip.md
+              - "Why check the sign before the cast?": start/visitor-confirm-c/06-read-conflict.md
+              - "Can the index equal the length?": start/visitor-confirm-c/07-exact-yes.md
+              - "When do we read an element?": start/visitor-confirm-c/08-confirm-phone.md
+          - "Copy a stream one byte at a time":
+              - "Course contents": start/visitor-write-c/index.md
+              - "Prepare copy_bytes.c": start/visitor-write-c/00-practice.md
+              - "Why open two streams?": start/visitor-write-c/01-slip-lines.md
+              - "Does the string terminator get copied?": start/visitor-write-c/02-slip-boundary.md
+              - "Why position the source before copying?": start/visitor-write-c/03-one-slip-copy.md
+              - "Why store a byte in an int?": start/visitor-write-c/04-copy-whole-list.md
+              - "What happens after a successful read?": start/visitor-write-c/05-open-written.md
+              - "Can EOF mean a failed read?": start/visitor-write-c/06-copy-order.md
+              - "Which stream do we display?": start/visitor-write-c/07-copy-of-draft.md
+              - "Why check both closes?": start/visitor-write-c/08-checked-copy.md
+          - "Display a mean on request":
+              - "Course contents": start/visitor-approval-c/index.md
+              - "Prepare toggle_mean.c": start/visitor-approval-c/00-practice.md
+              - "What does the check button control?": start/visitor-approval-c/01-review-labels.md
+              - "Why is the result below the button?": start/visitor-approval-c/02-review-click.md
+              - "When is the mean calculated?": start/visitor-approval-c/03-review-counts.md
+              - "How does the function find the right label?": start/visitor-approval-c/04-review-back.md
+              - "Why return so early?": start/visitor-approval-c/05-review-open.md
+              - "Why use a floating-point sum?": start/visitor-approval-c/06-review-reread.md
+              - "Can we show another decimal place?": start/visitor-approval-c/07-review-again.md
+              - "Where does the text live after the call?": start/visitor-approval-c/08-window-proof.md
+          - "Test a mean with known answers":
+              - "Course contents": start/visitor-tests-c/index.md
+              - "Prepare check_mean.c": start/visitor-tests-c/00-practice.md
+              - "How can one function return a status and a value?": start/visitor-tests-c/01-check-ready.md
+              - "What does an empty input mean?": start/visitor-tests-c/02-check-failure.md
+              - "Where does the expected result come from?": start/visitor-tests-c/03-check-draft.md
+              - "Why compare the size of the difference?": start/visitor-tests-c/04-check-untouched.md
+              - "What does a single input tell us?": start/visitor-tests-c/05-check-limits.md
+              - "Why check x after a rejected request?": start/visitor-tests-c/06-check-spelling-first.md
+              - "Can I see every failure in one run?": start/visitor-tests-c/07-check-key.md
+              - "Why return zero when the checks print ones?": start/visitor-tests-c/08-check-suite.md
+          - "Inspect command-line arguments":
+              - "Course contents": start/visitor-command-c/index.md
+              - "Prepare show_arguments.c": start/visitor-command-c/00-practice.md
+              - "How does text get into main?": start/visitor-command-c/01-desk-words.md
+              - "Why subtract one?": start/visitor-command-c/02-desk-space.md
+              - "How can I see the program name?": start/visitor-command-c/03-desk-usage.md
+              - "Why stop before argc?": start/visitor-command-c/04-desk-read.md
+              - "What happens to spaces inside quotes?": start/visitor-command-c/05-desk-lines.md
+              - "What do the square brackets reveal?": start/visitor-command-c/06-desk-many.md
+              - "Is the final zero included?": start/visitor-command-c/07-desk-predict.md
+              - "Why use a different format for length?": start/visitor-command-c/08-desk-cases.md
+          - "Check a sorted result":
+              - "Course contents": start/visitor-verify-c/index.md
+              - "Prepare verify_order.c": start/visitor-verify-c/00-practice.md
+              - "What does a correct sort guarantee?": start/visitor-verify-c/01-proof-size.md
+              - "Why start at the second element?": start/visitor-verify-c/02-proof-absent.md
+              - "Can equal neighbours be sorted?": start/visitor-verify-c/03-proof-spelling.md
+              - "Why count each value?": start/visitor-verify-c/04-proof-totals.md
+              - "Could an extra value go unnoticed?": start/visitor-verify-c/05-proof-extra.md
+              - "When can the count comparisons stop?": start/visitor-verify-c/06-proof-first.md
+              - "Do both checks run after a mismatch?": start/visitor-verify-c/07-proof-position.md
+              - "How much work does this check do?": start/visitor-verify-c/08-proof-mode.md
+              - "Check the two properties separately": start/visitor-verify-c/repeat-checks.md
+          - "Diagnose a search that skips the last element":
+              - "Course contents": start/visitor-repair-c/index.md
+              - "Prepare last_item.c": start/visitor-repair-c/00-practice.md
+              - "How can we predict three results before running?": start/visitor-repair-c/01-five-refused.md
+              - "Can a passing first case hide a bug?": start/visitor-repair-c/02-five-neighbours.md
+              - "Which iteration is missing?": start/visitor-repair-c/03-trace-five.md
+              - "How do we see the search path?": start/visitor-repair-c/04-five-included.md
+              - "What makes an early exit correct?": start/visitor-repair-c/05-limits-again.md
+              - "When is it safe to say the key is absent?": start/visitor-repair-c/06-limits-pairs.md
+              - "What is the smallest useful boundary case?": start/visitor-repair-c/07-limits-named.md
+              - "Why negate the last flag?": start/visitor-repair-c/08-limits-sweep.md
+          - "Inspect a running total in GDB":
+              - "Course contents": start/visitor-debug-c/index.md
+              - "Prepare trace_sum.c": start/visitor-debug-c/00-practice.md
+              - "How do I pause inside a function?": start/visitor-debug-c/01-queue-count.md
+              - "How many elements did the caller pass?": start/visitor-debug-c/02-queue-arguments.md
+              - "When is the initial value valid?": start/visitor-debug-c/03-queue-next.md
+              - "Which integer is about to be added?": start/visitor-debug-c/04-queue-step.md
+              - "What changes after a single step?": start/visitor-debug-c/05-queue-caller.md
+              - "How can I watch the index move?": start/visitor-debug-c/06-queue-condition.md
+              - "How do I check the value before the function returns?": start/visitor-debug-c/07-queue-watch.md
+              - "How do I finish the run?": start/visitor-debug-c/08-queue-recheck.md
+          - "Compare C strings by content":
+              - "Course contents": start/visitor-fields-c/index.md
+              - "Prepare compare_strings.c": start/visitor-fields-c/00-practice.md
+              - "How is the text stored?": start/visitor-fields-c/01-field-answer.md
+              - "Do identical strings share an array?": start/visitor-fields-c/02-field-prefix.md
+              - "How much space does the string use?": start/visitor-fields-c/03-field-space.md
+              - "What does a zero comparison mean?": start/visitor-fields-c/04-field-format.md
+              - "Do I need to compare lengths first?": start/visitor-fields-c/05-field-empty.md
+              - "Which character is overwritten?": start/visitor-fields-c/06-field-range.md
+              - "Can a write change the visible length?": start/visitor-fields-c/07-field-retain.md
+              - "Does a matching prefix prove equality?": start/visitor-fields-c/08-field-cases.md
+          - "Recognise the end of an input line":
+              - "Course contents": start/visitor-lines-c/index.md
+              - "Prepare line_end.c": start/visitor-lines-c/00-practice.md
+              - "Where does the first line end?": start/visitor-lines-c/01-line-first.md
+              - "Why can five bytes hold only four input bytes?": start/visitor-lines-c/02-line-blank.md
+              - "How do we find a newline?": start/visitor-lines-c/03-line-last.md
+              - "Why replace the newline?": start/visitor-lines-c/04-line-capacity.md
+              - "Does a full buffer mean the line is too long?": start/visitor-lines-c/05-line-resume.md
+              - "What happens without a final newline?": start/visitor-lines-c/06-line-zero.md
+              - "What is the first length that cannot fit?": start/visitor-lines-c/07-line-priority.md
+              - "How is an empty file different from an empty line?": start/visitor-lines-c/08-line-desk.md
+              - "Check the line boundary": start/visitor-lines-c/repeat-repairs.md
+          - "Pass a printing function as an argument":
+              - "Course contents": start/visitor-printer-c/index.md
+              - "Prepare visit_scores.c": start/visitor-printer-c/00-practice.md
+              - "How can one loop print two layouts?": start/visitor-printer-c/01-print-preview.md
+              - "How do we describe the callback?": start/visitor-printer-c/02-print-select.md
+              - "Why pass the name without parentheses?": start/visitor-printer-c/03-print-count.md
+              - "Where is the callback invoked?": start/visitor-printer-c/04-print-callback.md
+              - "What puts each result on its own line?": start/visitor-printer-c/05-print-block.md
+              - "How do we avoid a leading comma?": start/visitor-printer-c/06-print-decline.md
+              - "Does the second pass remember the first index?": start/visitor-printer-c/07-print-snapshot.md
+              - "Who finishes the line of fields?": start/visitor-printer-c/08-print-retry.md
+              - "Follow the output of each callback": start/visitor-printer-c/check-destination.md
+          - "Stop a traversal when a callback reports a match":
+              - "Course contents": start/visitor-receipts-c/index.md
+              - "Prepare stop_visit.c": start/visitor-receipts-c/00-practice.md
+              - "What is a predicate?": start/visitor-receipts-c/01-reply-silence.md
+              - "Which score satisfies equality?": start/visitor-receipts-c/02-reply-number.md
+              - "Does the boundary count?": start/visitor-receipts-c/03-reply-lookup.md
+              - "What changes when the function changes?": start/visitor-receipts-c/04-reply-repeat.md
+              - "How many matches are returned?": start/visitor-receipts-c/05-reply-conflict.md
+              - "How is a missing result represented?": start/visitor-receipts-c/06-reply-full.md
+              - "Why check the position before using it?": start/visitor-receipts-c/07-reply-late.md
+              - "When will neither search succeed?": start/visitor-receipts-c/08-reply-restart.md
+              - "Check the stopping position": start/visitor-receipts-c/check-receipts.md
+          - "Save one value and reopen the file":
+              - "Course contents": start/visitor-slip-c/index.md
+              - "Prepare save_score.c": start/visitor-slip-c/00-practice.md
+              - "Where will the file appear?": start/visitor-slip-c/01-slip-create.md
+              - "Will a second run replace my file?": start/visitor-slip-c/02-slip-open.md
+              - "How is the integer stored?": start/visitor-slip-c/03-slip-bytes.md
+              - "Why close before reopening?": start/visitor-slip-c/04-slip-exact.md
+              - "Where does the new read start?": start/visitor-slip-c/05-slip-fields.md
+              - "What does the field width limit?": start/visitor-slip-c/06-slip-digits.md
+              - "What does a successful conversion tell us?": start/visitor-slip-c/07-slip-rebuild.md
+              - "Why check the saved value again?": start/visitor-slip-c/08-slip-ask.md
+          - "Read back an array of scores":
+              - "Course contents": start/visitor-book-c/index.md
+              - "Prepare save_array.c": start/visitor-book-c/00-practice.md
+              - "What does the verifier expect?": start/visitor-book-c/01-book-plan.md
+              - "Where is the number of fields stored?": start/visitor-book-c/02-book-save.md
+              - "Why write a newline for every value?": start/visitor-book-c/03-book-heading.md
+              - "Does a failed write skip the close?": start/visitor-book-c/04-book-step.md
+              - "When is the local variable safe to use?": start/visitor-book-c/05-book-load.md
+              - "Can the same values appear in reverse order?": start/visitor-book-c/06-book-check.md
+              - "How do we detect surplus text?": start/visitor-book-c/07-book-add.md
+              - "Does reaching the end prove success?": start/visitor-book-c/08-book-two.md
+          - "Validate complete lines before storing scores":
+              - "Course contents": start/visitor-restore-c/index.md
+              - "Prepare check_lines.c": start/visitor-restore-c/00-practice.md
+              - "What should remain after a failed read?": start/visitor-restore-c/01-restore-empty.md
+              - "Where are the first two values held?": start/visitor-restore-c/02-restore-heading.md
+              - "Why reserve four bytes for two digits?": start/visitor-restore-c/03-restore-cut.md
+              - "When should we inspect the buffer?": start/visitor-restore-c/04-restore-twice.md
+              - "How does a one-digit line fail?": start/visitor-restore-c/05-restore-name.md
+              - "Why require a newline at the end?": start/visitor-restore-c/06-restore-lines.md
+              - "How do two characters become an integer?": start/visitor-restore-c/07-restore-end.md
+              - "Can a fourth line slip through?": start/visitor-restore-c/08-restore-again.md
+          - "Command-line arguments in C":
+              - "Course contents": start/visitor-snapshot-c/index.md
+              - "Set up the practice files": start/visitor-snapshot-c/00-practice.md
+              - "What does main receive?": start/visitor-snapshot-c/01-desk-begin.md
+              - "How do I pass a filename that contains a space?": start/visitor-snapshot-c/02-desk-show.md
+              - "Why is 72 a string here?": start/visitor-snapshot-c/03-desk-number.md
+              - "Did the conversion use the whole argument?": start/visitor-snapshot-c/04-desk-summary.md
+              - "Can a valid integer be an invalid score?": start/visitor-snapshot-c/05-desk-backup.md
+              - "How do I average three command-line values?": start/visitor-snapshot-c/06-desk-extend.md
+              - "How can the same program open a different file?": start/visitor-snapshot-c/07-desk-changes.md
+              - "How do I check a complete file before printing the mean?": start/visitor-snapshot-c/08-desk-query.md
+# The two C chapters now use one calculation from input to file handling. Previous links are retained for comparison.
+#           - "Recover a saved receipt book in C":
+#               - "Course contents": start/visitor-recovery-c/index.md
+#               - "Set up the practice files": start/visitor-recovery-c/00-practice.md
+#               - "The latest copy won’t open. What can we keep?": start/visitor-recovery-c/01-recover-set.md
+#               - "Which files can the reader open?": start/visitor-recovery-c/02-recover-list.md
+#               - "Which receipt was interrupted?": start/visitor-recovery-c/03-recover-where.md
+#               - "Which order is missing from the older copy?": start/visitor-recovery-c/04-recover-paper.md
+#               - "Could three complete rows still be wrong?": start/visitor-recovery-c/05-recover-count.md
+#               - "Which copy agrees with all three slips?": start/visitor-recovery-c/06-recover-pick.md
+#               - "Where should the recovered list go?": start/visitor-recovery-c/07-recover-copy.md
+#               - "What would you show the next person on duty?": start/visitor-recovery-c/08-recover-close.md
+#               - "Repeat the saved book exercises with CTest": start/visitor-recovery-c/check-saved-books.md
+#           - "Change a saved order in C":
+#               - "Course contents": start/visitor-revision-c/index.md
+#               - "Set up the practice files": start/visitor-revision-c/00-practice.md
+#               - "Which of Adam’s orders should change?": start/visitor-revision-c/01-revise-orders.md
+#               - "Can we show a change without saving it?": start/visitor-revision-c/02-revise-draft.md
+#               - "Does the slip still agree with the book?": start/visitor-revision-c/03-revise-agree.md
+#               - "Is the new quantity allowed?": start/visitor-revision-c/04-revise-limits.md
+#               - "What exactly will the visitor approve?": start/visitor-revision-c/05-revise-show.md
+#               - "Can we save the change and keep the first file?": start/visitor-revision-c/06-revise-save.md
+#               - "Will the change survive a restart?": start/visitor-revision-c/07-revise-reopen.md
+#               - "What if someone brings the old request back?": start/visitor-revision-c/08-revise-repeat.md
+#               - "Did the preview change a file?": start/visitor-revision-c/check-changes.md
           - "C":
               - "Set up your workspace": lessons/learning-c/set-up-your-workspace.md
               - "Add two journey times": lessons/learning-c/add-two-journey-times.md
@@ -422,25 +1475,37 @@ nav:
           - "Introduction to Computers and Applications": lessons/00-getting-started/01-learning-at-your-own-pace.md
           # Former menu label retained so existing course references can be recognised.
           # - "What does a computer do?": lessons/00-getting-started/02-input-instructions-and-results.md
-          - "Edit a line and add the charger": lessons/00-getting-started/02-input-instructions-and-results.md
+# Earlier title retained for comparison.
+#           - "Edit a line and add the charger": lessons/00-getting-started/02-input-instructions-and-results.md
+          - "Edit a line of text": lessons/00-getting-started/02-input-instructions-and-results.md
           # Former menu label retained so existing course references can be recognised.
           # - "Keep something you can find again": lessons/00-getting-started/03-files-folders-and-saving.md
-          - "Save the note and find it again": lessons/00-getting-started/03-files-folders-and-saving.md
+# Earlier title retained for comparison.
+#           - "Save the note and find it again": lessons/00-getting-started/03-files-folders-and-saving.md
+          - "Save a file and find it again": lessons/00-getting-started/03-files-folders-and-saving.md
           # Former menu label retained so existing course references can be recognised.
           # - "What the computer keeps while it works": lessons/00-getting-started/04-memory-storage-and-information.md
-          - "Keep an original and edit a copy": lessons/00-getting-started/04-memory-storage-and-information.md
+# Earlier title retained for comparison.
+#           - "Keep an original and edit a copy": lessons/00-getting-started/04-memory-storage-and-information.md
+          - "What changes when you save?": lessons/00-getting-started/04-memory-storage-and-information.md
           # Former menu label retained so existing course references can be recognised.
           # - "Give instructions and check what happens": lessons/00-getting-started/05-instructions-and-checking.md
-          - "Record a return using a decision": lessons/00-getting-started/05-instructions-and-checking.md
+# Earlier title retained for comparison.
+#           - "Record a return using a decision": lessons/00-getting-started/05-instructions-and-checking.md
+          - "Follow instructions and check the result": lessons/00-getting-started/05-instructions-and-checking.md
           # Former menu label retained so existing course references can be recognised.
           # - "Read a command before running it": lessons/00-getting-started/06-commands-without-mystery.md
-          - "Read the saved note from a terminal": lessons/00-getting-started/06-commands-without-mystery.md
+# Earlier title retained for comparison.
+#           - "Read the saved note from a terminal": lessons/00-getting-started/06-commands-without-mystery.md
+          - "Read a file in a terminal": lessons/00-getting-started/06-commands-without-mystery.md
           # Former menu label retained so existing course references can be recognised.
           # - "How applications, an OS and a kernel fit together": lessons/00-getting-started/07-applications-os-and-kernel.md
           - "Follow a file request through the operating system": lessons/00-getting-started/07-applications-os-and-kernel.md
           # Former menu label retained so existing course references can be recognised.
           # - "Choose your next learning route": lessons/00-getting-started/08-choose-your-next-project.md
-          - "Retrieve the finished handover and carry it forward": lessons/00-getting-started/08-choose-your-next-project.md
+# Earlier title retained for comparison.
+#           - "Retrieve the finished handover and carry it forward": lessons/00-getting-started/08-choose-your-next-project.md
+          - "How does a computer store a letter?": lessons/00-getting-started/08-choose-your-next-project.md
       - "Connected learning paths": start/systems-learning.md
       - Learning roadmap: roadmap.md
   - Step-by-step guides:
@@ -456,10 +1521,54 @@ nav:
           - "10. Clone your repository": simple-steps/git-clone.md
           - "11. Build and test with CMake": simple-steps/build-project.md
           - "12. Plan a robot’s route": simple-steps/maze.md
-          - "Rebuild the picture report from a saved file": simple-steps/picture-frame-build.md
-          - "Repeat a picture layout check from a file": simple-steps/check-picture-input.md
-          - "Check the picture review sheet": simple-steps/review-picture-list.md
-          - "Check the last caption in a file": simple-steps/check-caption-list.md
+          - "Build variable.c in four steps": simple-steps/picture-frame-build.md
+          - "Repeat the mean calculation from a file": simple-steps/check-picture-input.md
+          - "Report a rejected score by line number": simple-steps/review-picture-list.md
+          - "Compare an empty file and two different endings": simple-steps/check-caption-list.md
+          - "Preview a string and verify the original": simple-steps/preview-one-caption.md
+          - "Trace the lifetime of an allocated copy": simple-steps/review-drafts.md
+          - "Verify how qsort handles a tie": simple-steps/check-picture-order.md
+          - "Check every character in a saved text file": simple-steps/verify-saved-sheet.md
+          - "Find the typing mistake in a picture list": simple-steps/try-records.md
+          - "Which limit did this picture reach?": simple-steps/check-record-limits.md
+          - "Compare two editions of a picture list": simple-steps/compare-picture-files.md
+          - "Check the captions in a CSV export": simple-steps/check-csv-captions.md
+          - "Proof a picture export before printing": simple-steps/proof-an-export.md
+          - "Search a picture list from the terminal": simple-steps/search-picture-list.md
+          - "Keep a photograph selected after a change": simple-steps/remember-a-picture.md
+          - "Prepare a corrected picture list for printing": simple-steps/review-a-caption.md
+          - "Check a new edition before sending it to print": simple-steps/check-an-edition.md
+          - "Prepare a visitor guide from the exhibition photographs": simple-steps/prepare-a-visitor-guide.md
+          - "Put the ramp before the lift": simple-steps/add-a-fifth-picture.md
+          - "Check the visitor guide before handing it over": simple-steps/check-the-growing-guide.md
+          - "Make room for the ramp on the back page": simple-steps/reuse-a-place.md
+          - "Can a visitor find every picture?": simple-steps/read-the-index.md
+          - "Find every page for a caption": simple-steps/locate-every-caption.md
+          - "Three ways to ask for Lift": simple-steps/three-caption-requests.md
+          - "Take two calls using one guide": simple-steps/take-two-calls.md
+          - "Help a caller with an older guide": simple-steps/compare-print-editions.md
+          - "Answer the printer’s next question": simple-steps/answer-a-print-query.md
+          - "Check the back page before printing": simple-steps/print-a-caption-index.md
+          - "Recover a bookmark from a page number": simple-steps/recover-a-bookmark.md
+          - "Follow a visitor’s five bookmarks": simple-steps/read-a-photo-route.md
+          - "Find your photograph after closing the program": simple-steps/restore-a-photo.md
+          - "Try the photograph viewer at your desk": simple-steps/try-the-viewer.md
+          - "Leave a bookmark for someone else": simple-steps/keep-your-place.md
+          - "Leave a photo list for the next person": simple-steps/share-a-list.md
+          - "Bring two bookmark lists together": simple-steps/combine-photo-lists.md
+          - "Compare two photographs from the keyboard": simple-steps/choose-a-bookmark.md
+          - "Find the print from two handwritten notes": simple-steps/search-the-envelope.md
+          - "Prepare a print request": simple-steps/print-a-visit.md
+          - "Check the night shift before printing": simple-steps/check-a-night.md
+          - "Check the list before you hand over the prints": simple-steps/prepare-the-shoot.md
+          - "Take a checked copy to the meeting": simple-steps/check-the-report.md
+          - "Check the four labels before the meeting": simple-steps/match-the-sleeves.md
+          - "Review the printer’s copy": simple-steps/review-the-printer-copy.md
+          - "Add another test case for a missing print": simple-steps/test-the-caption-checker.md
+          - "Compare two copies of a print list": simple-steps/compare-two-copies.md
+          - "Check a proof with long captions": simple-steps/check-a-long-proof.md
+          - "Add a check for a trailing space": simple-steps/add-a-proof-check.md
+          - "Check the visitor list before ordering a new sign": simple-steps/check-a-visitor-list.md
           - "Step-by-step course guides": simple-steps/course-guides/index.md
           - "Study Bits2Banking on any device": start/study-on-any-device.md
           - "Practise a small example":
@@ -6216,7 +7325,27 @@ nav:
       - "Ask for student help": community/student-help/index.md
       - "Umicom contributor wiki":
           - "Start here": wiki/index.md
-          - "Which files make the picture program?": wiki/picture-frame-files.md
+          - "Which source files do I need?": wiki/picture-frame-files.md
+          - "Reading pointer expressions in C": wiki/reading-pointer-code.md
+          - "Picture record reference": wiki/picture-records.md
+          - "Caption editor messages": wiki/caption-editor.md
+          - "When a photograph won’t go into the guide": wiki/growing-album.md
+          - "Caption search reference": wiki/caption-lookup.md
+          - "Photograph bookmarks": wiki/photo-bookmarks.md
+          - "Photo viewer commands and messages": wiki/named-marks.md
+          - "Photo viewer commands": wiki/partial-names.md
+          - "Phrase or two words?": wiki/two-words.md
+          - "Photo dates and print requests": wiki/photo-dates.md
+          - "Camera labels at a glance": wiki/camera-clock.md
+          - "Read a two-camera print list": wiki/two-cameras.md
+          - "Print report reference": wiki/print-report.md
+          - "Which number should I use?": wiki/match-photos.md
+          - "Comparing a pair of photo lists": wiki/photo-approvals.md
+          - "Read a caption test result": wiki/caption-tests.md
+          - "Reading a line comparison": wiki/compare-lines.md
+          - "What a line report tells you": wiki/long-lines.md
+          - "Read a comparison test result": wiki/line-tests.md
+          - "When does one extra line explain a change?": wiki/align-lines.md
           - "Compiler and toolchain": wiki/toolchain.md
           - "Framework SDK": wiki/framework-sdk.md
           - "Read an SDK header identity error": wiki/sdk-header-identity.md
@@ -7734,3 +8863,518 @@ nav:
 # Previous layout. The active entries are under Courses > Software engineering > Build a compiler in C.
 # Current location of the following retained entries: Programming foundations and projects > Programming-language project.
 # |   - "Submit a typed script as one block": lessons/05-engineering/building-a-compiler-in-c/127-submit-a-typed-script-as-one-block.md
+
+# Earlier command-line headings retained for comparison with the revised examples.
+#           - "Use a receipt book from the command line in C":
+#               - "Can I choose a filename when I run the program?": start/visitor-snapshot-c/01-desk-begin.md
+#               - "Which orders are in this file?": start/visitor-snapshot-c/02-desk-show.md
+#               - "Which of Sam’s orders did he mean?": start/visitor-snapshot-c/03-desk-number.md
+#               - "How much room is left?": start/visitor-snapshot-c/04-desk-summary.md
+#               - "Did the copy keep both of Sam’s orders?": start/visitor-snapshot-c/05-desk-backup.md
+#               - "Can I add a visitor without changing the first file?": start/visitor-snapshot-c/06-desk-extend.md
+#               - "Can I find a change if the rows move?": start/visitor-snapshot-c/07-desk-changes.md
+#               - "Can one program answer three questions?": start/visitor-snapshot-c/08-desk-query.md
+
+# These labels are retained for review. The live entries use the current C course titles.
+#               - "Set up the practice files": start/visitor-results-c/00-practice.md
+#               - "Why is the second result ticket three?": start/visitor-results-c/01-row-ticket.md
+#               - "Build the shorter list as you search": start/visitor-results-c/02-save-positions.md
+#               - "Read a row number from the keyboard": start/visitor-results-c/03-choose-row.md
+#               - "Start a fresh list every time the question changes": start/visitor-results-c/04-replace-results.md
+#               - "Keep two visitors with the same name separate": start/visitor-results-c/05-same-spelling.md
+#               - "Put the results in order without moving the requests": start/visitor-results-c/06-order-results.md
+#               - "Check the first, last and missing choices": start/visitor-results-c/07-check-rows.md
+#               - "Open a request from a filtered list": start/visitor-results-c/08-open-result.md
+#           - "Choose a row in C":
+#               - "Set up the practice files": start/visitor-review-c/00-practice.md
+#               - "Choose between one and two badges": start/visitor-review-c/01-copy-step.md
+#               - "Increase or decrease the current number": start/visitor-review-c/02-copy-delta.md
+#               - "Show when a button is unavailable": start/visitor-review-c/03-limit-buttons.md
+#               - "Tell the rest of the window what changed": start/visitor-review-c/04-quantity-note.md
+#               - "Show how one request changes the whole order": start/visitor-review-c/05-group-total.md
+#               - "Restore the original quantity with one click": start/visitor-review-c/06-reset-group.md
+#               - "Save the proposed order from the window": start/visitor-review-c/07-save-group.md
+#               - "Read back the order before confirming the save": start/visitor-review-c/08-check-group.md
+#           - "Review a badge order in a GTK window":
+#               - "Set up the practice files": start/visitor-choice-c/00-practice.md
+#               - "Which Sam Lee made the request?": start/visitor-choice-c/01-same-name.md
+#               - "Keep looking after the first match": start/visitor-choice-c/02-list-every-sam.md
+#               - "Follow a sorted result to its original ticket": start/visitor-choice-c/03-match-positions.md
+#               - "Read a ticket number one digit at a time": start/visitor-choice-c/04-digit-ticket.md
+#               - "Check that a ticket belongs to the search": start/visitor-choice-c/05-allowed-ticket.md
+#               - "Choose between two identical orders": start/visitor-choice-c/06-same-details.md
+#               - "Check that a refused choice leaves the row alone": start/visitor-choice-c/07-selection-cases.md
+#               - "Ask which request to open": start/visitor-choice-c/08-ask-ticket.md
+#           - "Choose a ticket when names repeat in C":
+#               - "Set up the practice files": start/visitor-amend-c/00-practice.md
+#               - "Make a draft you can set aside": start/visitor-amend-c/01-copy-request.md
+#               - "Change the chosen request and leave its neighbour alone": start/visitor-amend-c/02-target-copies.md
+#               - "Can an incorrect order give the correct total?": start/visitor-amend-c/03-equal-total.md
+#               - "Tell a change from a repeated request": start/visitor-amend-c/04-propose-count.md
+#               - "Check the other five requests as well": start/visitor-amend-c/05-audit-change.md
+#               - "Ask for the new quantity at the keyboard": start/visitor-amend-c/06-read-proposal.md
+#               - "Read the correction back before saving": start/visitor-amend-c/07-authorise-change.md
+#               - "Verify the saved change against the original": start/visitor-amend-c/08-confirmed-ticket.md
+#           - "Correct one of two matching requests in C":
+#               - "Set up the practice files": start/visitor-pick-c/00-practice.md
+#               - "Give each request a line in the window": start/visitor-pick-c/01-slip-window.md
+#               - "Read the ticket behind the highlight": start/visitor-pick-c/02-selected-slip.md
+#               - "Let the caller withdraw a choice": start/visitor-pick-c/03-clear-slip.md
+#               - "Fill the window from six saved requests": start/visitor-pick-c/04-file-shortlist.md
+#               - "Reverse the display without changing the tickets": start/visitor-pick-c/05-reverse-slips.md
+#               - "Keep the selection still during a review": start/visitor-pick-c/06-hold-ticket.md
+#               - "Preview one more badge for the selected visitor": start/visitor-pick-c/07-try-extra.md
+#               - "Save and verify the request you chose": start/visitor-pick-c/08-save-selected.md
+#           - "Choose a matching ticket in a GTK window":
+#               - "Set up the practice files": start/visitor-reference-c/00-practice.md
+#               - "What moved when we added a request?": start/visitor-reference-c/01-moving-slip.md
+#               - "Keep the reference with the request": start/visitor-reference-c/02-printed-ref.md
+#               - "Read a reference one character at a time": start/visitor-reference-c/03-reference-shape.md
+#               - "Find a request from its printed reference": start/visitor-reference-c/04-ref-lookup.md
+#               - "Look up the same reference after a move": start/visitor-reference-c/05-find-after-move.md
+#               - "Stop when two requests carry one reference": start/visitor-reference-c/06-repeated-ref.md
+#               - "Check every reference before using the list": start/visitor-reference-c/07-check-register.md
+#               - "Ask for the reference on the slip": start/visitor-reference-c/08-ask-reference.md
+#           - "Keep a reference with each request in C":
+#               - "Set up the practice files": start/visitor-register-c/00-practice.md
+#               - "Read just the first reference": start/visitor-register-c/01-read-slip.md
+#               - "Read the name and quantity with the reference": start/visitor-register-c/02-three-lines.md
+#               - "Recognise the end between two requests": start/visitor-register-c/03-end-between.md
+#               - "Find the field that never arrived": start/visitor-register-c/04-absent-count.md
+#               - "Report both lines of a repeated reference": start/visitor-register-c/05-two-line-numbers.md
+#               - "Find a request in the checked file": start/visitor-register-c/06-file-reference.md
+#               - "Keep the working list when a replacement fails": start/visitor-register-c/07-retain-list.md
+#               - "Look up a visitor at the desk": start/visitor-register-c/08-slip-counter.md
+#           - "Read a register of requests in C":
+#               - "Set up the practice files": start/visitor-compare-c/00-practice.md
+#               - "Do the first rows belong together?": start/visitor-compare-c/01-compare-top-slips.md
+#               - "Find the same slip in both files": start/visitor-compare-c/02-paired-rows.md
+#               - "Check the spelling and quantity separately": start/visitor-compare-c/03-order-fields.md
+#               - "Tell a move from a change": start/visitor-compare-c/04-moved-slip-details.md
+#               - "Which requests appear only in the first file?": start/visitor-compare-c/05-only-before.md
+#               - "Which requests appear only in the second file?": start/visitor-compare-c/06-only-after.md
+#               - "Check that the totals account for both lists": start/visitor-compare-c/07-account-for-all.md
+#               - "Write a report the desk can check": start/visitor-compare-c/08-request-report.md
+#           - "Compare two lists of requests in C":
+#               - "Set up the practice files": start/visitor-recheck-c/00-practice.md
+#               - "Five in total or five more?": start/visitor-recheck-c/01-note-three.md
+#               - "What happened while I was away?": start/visitor-recheck-c/02-note-now.md
+#               - "Keep a copy of what you saw": start/visitor-recheck-c/03-note-value.md
+#               - "Find the slip after someone moves it": start/visitor-recheck-c/04-note-position.md
+#               - "What if the name changed as well?": start/visitor-recheck-c/05-note-spelling.md
+#               - "What if a request is missing or listed twice?": start/visitor-recheck-c/06-note-lost.md
+#               - "Try three replies to the same proposal": start/visitor-recheck-c/07-note-outcomes.md
+#               - "Keep the other changes on the list": start/visitor-recheck-c/08-note-draft.md
+#           - "Check a proposed change in C":
+#               - "Set up the practice files": start/visitor-confirm-c/00-practice.md
+#               - "Read the order as it was this morning": start/visitor-confirm-c/01-morning-slip.md
+#               - "Let the visitor type a reference": start/visitor-confirm-c/02-key-reply.md
+#               - "Ask again after an invalid quantity": start/visitor-confirm-c/03-count-reply.md
+#               - "Ask the questions in the right order": start/visitor-confirm-c/04-phone-note.md
+#               - "Check the later file before preparing an edit": start/visitor-confirm-c/05-later-slip.md
+#               - "Show the numbers behind a warning": start/visitor-confirm-c/06-read-conflict.md
+#               - "What counts as a clear yes?": start/visitor-confirm-c/07-exact-yes.md
+#               - "Review a change with the visitor": start/visitor-confirm-c/08-confirm-phone.md
+#           - "Review a quantity with the visitor in C":
+#               - "Set up the practice files": start/visitor-write-c/00-practice.md
+#               - "Which three lines should I save?": start/visitor-write-c/01-slip-lines.md
+#               - "What if a name runs onto a second line?": start/visitor-write-c/02-slip-boundary.md
+#               - "Create a new file without replacing an old one": start/visitor-write-c/03-one-slip-copy.md
+#               - "Write all the entries in order": start/visitor-write-c/04-copy-whole-list.md
+#               - "Read back the file and compare every request": start/visitor-write-c/05-open-written.md
+#               - "Should a reordered copy pass?": start/visitor-write-c/06-copy-order.md
+#               - "Save the proposal in its own file": start/visitor-write-c/07-copy-of-draft.md
+#               - "Ask, save and check the new file": start/visitor-write-c/08-checked-copy.md
+#           - "Save and check a new register in C":
+#               - "Set up the practice files": start/visitor-approval-c/00-practice.md
+#               - "Read the numbers before adding a button": start/visitor-approval-c/01-review-labels.md
+#               - "Make the Review button answer": start/visitor-approval-c/02-review-click.md
+#               - "Use the same numbers in the question and the labels": start/visitor-approval-c/03-review-counts.md
+#               - "Cancel without closing the window": start/visitor-approval-c/04-review-back.md
+#               - "Put the saved quantity in the window": start/visitor-approval-c/05-review-open.md
+#               - "Check for a change while the window is open": start/visitor-approval-c/06-review-reread.md
+#               - "Check the rest of the list before saving": start/visitor-approval-c/07-review-again.md
+#               - "Save the reviewed copy from a window": start/visitor-approval-c/08-window-proof.md
+#           - "Review a request in a GTK window":
+#               - "Set up the practice files": start/visitor-tests-c/00-practice.md
+#               - "What does a unit test check?": start/visitor-tests-c/01-check-ready.md
+#               - "Read a failing check": start/visitor-tests-c/02-check-failure.md
+#               - "Did the right Sam get five badges?": start/visitor-tests-c/03-check-draft.md
+#               - "What happens to an earlier draft?": start/visitor-tests-c/04-check-untouched.md
+#               - "Check both ends of a range": start/visitor-tests-c/05-check-limits.md
+#               - "Which detail should we check first?": start/visitor-tests-c/06-check-spelling-first.md
+#               - "When should a reference be refused?": start/visitor-tests-c/07-check-key.md
+#               - "Run all seven checks together": start/visitor-tests-c/08-check-suite.md
+#           - "Write your first unit tests in C":
+#               - "Set up the practice files": start/visitor-command-c/00-practice.md
+#               - "What comes after the program name?": start/visitor-command-c/01-desk-words.md
+#               - "Keep a file name with spaces together": start/visitor-command-c/02-desk-space.md
+#               - "Ask for exactly one file name": start/visitor-command-c/03-desk-usage.md
+#               - "Open the file named in the command": start/visitor-command-c/04-desk-read.md
+#               - "Which line needs attention?": start/visitor-command-c/05-desk-lines.md
+#               - "Check every file in the command": start/visitor-command-c/06-desk-many.md
+#               - "When should a rejected file pass a test?": start/visitor-command-c/07-desk-predict.md
+#               - "Run three file checks with one command": start/visitor-command-c/08-desk-cases.md
+#           - "Check files from the command line in C":
+#               - "Set up the practice files": start/visitor-verify-c/00-practice.md
+#               - "Can two different files pass the same check?": start/visitor-verify-c/01-proof-size.md
+#               - "Did Dana’s request arrive?": start/visitor-verify-c/02-proof-absent.md
+#               - "Which name is on the slip?": start/visitor-verify-c/03-proof-spelling.md
+#               - "Can the total be right when two orders are wrong?": start/visitor-verify-c/04-proof-totals.md
+#               - "Who is on the list without a slip?": start/visitor-verify-c/05-proof-extra.md
+#               - "Report the first difference you can explain": start/visitor-verify-c/06-proof-first.md
+#               - "Does the order of the rows matter?": start/visitor-verify-c/07-proof-position.md
+#               - "Let the caller choose the check": start/visitor-verify-c/08-proof-mode.md
+#           - "Check a register against the original slips in C":
+#               - "Run the visitor checks with CTest": start/visitor-verify-c/repeat-checks.md
+#               - "Set up the practice files": start/visitor-repair-c/00-practice.md
+#               - "Why did the test fail at five?": start/visitor-repair-c/01-five-refused.md
+#               - "Try the numbers on either side": start/visitor-repair-c/02-five-neighbours.md
+#               - "Which comparison refused the request?": start/visitor-repair-c/03-trace-five.md
+#               - "Correct the rule and repeat the same test": start/visitor-repair-c/04-five-included.md
+#               - "Did fixing five change anything else?": start/visitor-repair-c/05-limits-again.md
+#               - "Keep each input beside its expected answer": start/visitor-repair-c/06-limits-pairs.md
+#               - "Which check needs attention?": start/visitor-repair-c/07-limits-named.md
+#               - "Check every permitted quantity": start/visitor-repair-c/08-limits-sweep.md
+#           - "Find and fix a failing C test":
+#               - "Set up the practice files": start/visitor-debug-c/00-practice.md
+#               - "Open the failing program in GDB": start/visitor-debug-c/01-queue-count.md
+#               - "Stop at a function and read its inputs": start/visitor-debug-c/02-queue-arguments.md
+#               - "Run one line and check what changed": start/visitor-debug-c/03-queue-next.md
+#               - "Go inside a function call": start/visitor-debug-c/04-queue-step.md
+#               - "Who supplied the wrong quantity?": start/visitor-debug-c/05-queue-caller.md
+#               - "Pause only on the request you need": start/visitor-debug-c/06-queue-condition.md
+#               - "Find the line that changes the total": start/visitor-debug-c/07-queue-watch.md
+#               - "Prove the correction with a second request": start/visitor-debug-c/08-queue-recheck.md
+#           - "Follow a C program in GDB":
+#               - "Set up the practice files": start/visitor-fields-c/00-practice.md
+#               - "Which answer did we test?": start/visitor-fields-c/01-field-answer.md
+#               - "Why did 5x look like five?": start/visitor-fields-c/02-field-prefix.md
+#               - "Make a trailing space visible": start/visitor-fields-c/03-field-space.md
+#               - "Does a leading zero change the order?": start/visitor-fields-c/04-field-format.md
+#               - "Is an empty answer the same as zero?": start/visitor-fields-c/05-field-empty.md
+#               - "How big is too big to convert?": start/visitor-fields-c/06-field-range.md
+#               - "What should happen after a bad edit?": start/visitor-fields-c/07-field-retain.md
+#               - "Keep a named set of input checks": start/visitor-fields-c/08-field-cases.md
+#           - "Test the text in a C form field":
+#               - "Set up the practice files": start/visitor-lines-c/00-practice.md
+#               - "Is a blank line the end of the file?": start/visitor-lines-c/02-line-blank.md
+#               - "What if the final line has no line feed?": start/visitor-lines-c/03-line-last.md
+#               - "Will three characters fit in three bytes?": start/visitor-lines-c/04-line-capacity.md
+#               - "Can we still read the next request?": start/visitor-lines-c/05-line-resume.md
+#               - "Can a zero byte hide part of a line?": start/visitor-lines-c/06-line-zero.md
+#               - "Which error should the reader report first?": start/visitor-lines-c/07-line-priority.md
+#               - "From a file to a checked order": start/visitor-lines-c/08-line-desk.md
+#           - "Test a C line reader with small files":
+#               - "Repeat the C repairs with CTest": start/visitor-lines-c/repeat-repairs.md
+#               - "Set up the practice files": start/visitor-printer-c/00-practice.md
+#               - "See what would go to the printer": start/visitor-printer-c/01-print-preview.md
+#               - "Choose a function before you call it": start/visitor-printer-c/02-print-select.md
+#               - "Did we send three jobs or one?": start/visitor-printer-c/03-print-count.md
+#               - "Let the caller supply a test printer": start/visitor-printer-c/04-print-callback.md
+#               - "Did an invalid request leave the desk?": start/visitor-printer-c/05-print-block.md
+#               - "The job was valid. Why wasn’t it accepted?": start/visitor-printer-c/06-print-decline.md
+#               - "Which name will be on the badge later?": start/visitor-printer-c/07-print-snapshot.md
+#               - "Which order needs another attempt?": start/visitor-printer-c/08-print-retry.md
+#               - "Check what reached the printer": start/visitor-printer-c/check-destination.md
+#           - "Test a print request without a printer in C":
+#               - "Set up the practice files": start/visitor-receipts-c/00-practice.md
+#               - "Did the order arrive?": start/visitor-receipts-c/01-reply-silence.md
+#               - "Can two identical slips be different orders?": start/visitor-receipts-c/02-reply-number.md
+#               - "Find the receipt before sending again": start/visitor-receipts-c/03-reply-lookup.md
+#               - "How do we recognise a repeated request?": start/visitor-receipts-c/04-reply-repeat.md
+#               - "What if the number matches but the details change?": start/visitor-receipts-c/05-reply-conflict.md
+#               - "Can a full book recognise an old order?": start/visitor-receipts-c/06-reply-full.md
+#               - "Does that reply belong to the order on screen?": start/visitor-receipts-c/07-reply-late.md
+#               - "Will the desk remember after a restart?": start/visitor-receipts-c/08-reply-restart.md
+#               - "Repeat the receipt checks": start/visitor-receipts-c/check-receipts.md
+#           - "Check a missing reply in C":
+#               - "Set up the practice files": start/visitor-slip-c/00-practice.md
+#               - "Can I keep a receipt after the program closes?": start/visitor-slip-c/01-slip-create.md
+#               - "Where did the program put my file?": start/visitor-slip-c/02-slip-open.md
+#               - "How many bytes did we save?": start/visitor-slip-c/03-slip-bytes.md
+#               - "Did I reopen the same receipt?": start/visitor-slip-c/04-slip-exact.md
+#               - "How do I read all three fields?": start/visitor-slip-c/05-slip-fields.md
+#               - "When does “41” become a number?": start/visitor-slip-c/06-slip-digits.md
+#               - "How do I put the saved order back in the book?": start/visitor-slip-c/07-slip-rebuild.md
+#               - "What if Dana asks again tomorrow?": start/visitor-slip-c/08-slip-ask.md
+#           - "Save and reopen a receipt in C":
+#               - "Set up the practice files": start/visitor-book-c/00-practice.md
+#               - "How will the reader know how many orders to expect?": start/visitor-book-c/01-book-plan.md
+#               - "Can I save both orders together?": start/visitor-book-c/02-book-save.md
+#               - "Can I trust the number on the second line?": start/visitor-book-c/03-book-heading.md
+#               - "Where does the second receipt start?": start/visitor-book-c/04-book-step.md
+#               - "When is it safe to replace the book on screen?": start/visitor-book-c/05-book-load.md
+#               - "Are these the two receipts we meant to save?": start/visitor-book-c/06-book-check.md
+#               - "How can I keep the morning copy?": start/visitor-book-c/07-book-add.md
+#               - "Can we prove that only one order was added?": start/visitor-book-c/08-book-two.md
+#           - "Save and reopen a receipt book in C":
+#               - "Set up the practice files": start/visitor-restore-c/00-practice.md
+#               - "Is an empty file an empty receipt book?": start/visitor-restore-c/01-restore-empty.md
+#               - "Which line should I check first?": start/visitor-restore-c/02-restore-heading.md
+#               - "What if the file stops after Sam’s name?": start/visitor-restore-c/03-restore-cut.md
+#               - "Why refuse the same order twice in a file?": start/visitor-restore-c/04-restore-twice.md
+#               - "Why did the name stop at Dana?": start/visitor-restore-c/05-restore-name.md
+#               - "It looks the same in my editor. What changed?": start/visitor-restore-c/06-restore-lines.md
+#               - "Do we really need to read past END?": start/visitor-restore-c/07-restore-end.md
+#               - "Can a repaired file pass the same check?": start/visitor-restore-c/08-restore-again.md
+#           - "Check a damaged receipt file in C":
+#               - "Prepare the visitor input exercises": start/reading-input-c/00-practice.md
+#               - "Read the name a visitor types": start/reading-input-c/01-name-preview.md
+#               - "What does pressing Enter leave behind?": start/reading-input-c/02-read-keys.md
+#               - "Why did the second half of a name disappear?": start/reading-input-c/03-badge-word.md
+#               - "Keep the punctuation beside the name": start/reading-input-c/04-greeting-line.md
+#               - "Keep the spaces that belong in a name": start/reading-input-c/05-name-edges.md
+#               - "Did the name fit in the array?": start/reading-input-c/06-short-field.md
+#               - "Ask again without reading the old answer": start/reading-input-c/07-fresh-answer.md
+#               - "Tell a blank line from the end of input": start/reading-input-c/08-last-line.md
+#               - "Keep the visitor’s name and desk separate": start/reading-input-c/09-two-answers.md
+#               - "Read a whole number without accepting half an answer": start/reading-input-c/10-copy-count.md
+#               - "Ask for confirmation before accepting a badge": start/reading-input-c/11-confirm-badge.md
+#               - "Correct a quantity without starting again": start/reading-input-c/12-revise-badge.md
+#               - "Check the reader with a list of known answers": start/reading-input-c/13-answer-checks.md
+#               - "Separate reading a number from using it": start/reading-input-c/14-copies-left.md
+#               - "Make Enter and Continue do the same job": start/reading-input-c/15-desk-keys.md
+#               - "Retire a preview as soon as the answer changes": start/reading-input-c/16-badge-preview.md
+#               - "Compare one rule in five languages": start/reading-input-c/17-compare-the-rule.md
+#           - "Read user input in C":
+#               - "Set up the practice files": start/visitor-rows-c/00-practice.md
+#               - "Why do both badges say Sara?": start/visitor-rows-c/01-shared-line.md
+#               - "Keep each answer in its own array": start/visitor-rows-c/02-separate-names.md
+#               - "Keep the name and quantity together": start/visitor-rows-c/03-badge-fields.md
+#               - "Check both answers before replacing a badge": start/visitor-rows-c/04-replace-request.md
+#               - "Stop when both places are full": start/visitor-rows-c/05-two-requests.md
+#               - "Find everyone who gave the same name": start/visitor-rows-c/06-matching-names.md
+#               - "Change the right request": start/visitor-rows-c/07-ticket-edit.md
+#               - "What if the input stops after the name?": start/visitor-rows-c/08-broken-pair.md
+#           - "Two visitors at the desk":
+#               - "Set up the practice files": start/visitor-files-c/00-practice.md
+#               - "Open the list without changing it": start/visitor-files-c/01-open-list.md
+#               - "See the line that looks empty": start/visitor-files-c/02-number-list.md
+#               - "Read two lines as one request": start/visitor-files-c/03-first-pair.md
+#               - "Read every request and count the badges": start/visitor-files-c/04-file-queue.md
+#               - "Point to the line that needs attention": start/visitor-files-c/05-locate-answer.md
+#               - "Choose a filename when you run the program": start/visitor-files-c/06-choose-list.md
+#               - "Keep the current list if a replacement fails": start/visitor-files-c/07-keep-list.md
+#               - "Ask the keyboard a question about a file": start/visitor-files-c/08-find-visitor.md
+#           - "Read a visitor list in C":
+#               - "Set up the practice files": start/visitor-menu-c/00-practice.md
+#               - "Ask for a second name without reopening the file": start/visitor-menu-c/01-ask-again.md
+#               - "Why does pressing a key still need Enter?": start/visitor-menu-c/02-one-key.md
+#               - "Show the choices again after an action": start/visitor-menu-c/03-menu-choice.md
+#               - "Let Enter cancel just one question": start/visitor-menu-c/04-prompt-context.md
+#               - "Read a ticket that might have two digits": start/visitor-menu-c/05-ticket-number.md
+#               - "Read a replacement without restarting": start/visitor-menu-c/06-reload-list.md
+#               - "Check that a rejected command leaves the next one alone": start/visitor-menu-c/07-check-commands.md
+#               - "Run a visitor desk that stays open": start/visitor-menu-c/08-visitor-menu.md
+#           - "Run a visitor menu in C":
+#               - "Set up the practice files": start/visitor-search-c/00-practice.md
+#               - "Find a name when you remember only part of it": start/visitor-search-c/01-part-name.md
+#               - "What should an empty search do?": start/visitor-search-c/02-empty-search.md
+#               - "Where do the matching letters begin?": start/visitor-search-c/03-name-offset.md
+#               - "Put brackets around just the part you found": start/visitor-search-c/04-mark-name.md
+#               - "Find Ali when someone types ali": start/visitor-search-c/05-case-copy.md
+#               - "Check the last place a match could start": start/visitor-search-c/06-last-start.md
+#               - "Catch a result left over from the last search": start/visitor-search-c/07-search-checks.md
+#               - "Find everyone whose name contains the same letters": start/visitor-search-c/08-desk-search.md
+#           - "Find part of a name in C":
+#               - "Set up the practice files": start/visitor-words-c/00-practice.md
+#               - "Is Ali a whole word in this name?": start/visitor-words-c/01-name-edges-check.md
+#               - "Move past spaces without changing the name": start/visitor-words-c/02-scan-spaces.md
+#               - "Read the next word even when two spaces separate it": start/visitor-words-c/03-each-word.md
+#               - "Compare the word you measured": start/visitor-words-c/04-same-word.md
+#               - "Choose whether capital letters matter": start/visitor-words-c/05-case-choice.md
+#               - "Check a name with a hyphen or an apostrophe": start/visitor-words-c/06-check-word.md
+#               - "Explain a question the program cannot use": start/visitor-words-c/07-one-word-prompt.md
+#               - "Choose between a complete name, a word and a few letters": start/visitor-words-c/08-which-search.md
+#           - "Find a whole word in C":
+#               - "Set up the practice files": start/visitor-window-c/00-practice.md
+#               - "Put the names in a window": start/visitor-window-c/01-visitor-list.md
+#               - "Make the window reply when you choose a row": start/visitor-window-c/02-row-action.md
+#               - "Show a ticket when a name is opened": start/visitor-window-c/03-row-details.md
+#               - "Read the search field while someone types": start/visitor-window-c/04-query-change.md
+#               - "Show matching names as you type": start/visitor-window-c/05-live-results.md
+#               - "Clear an old choice as soon as the search changes": start/visitor-window-c/06-choose-name.md
+#               - "Check a saved name before showing it in GTK": start/visitor-window-c/07-check-display.md
+#               - "Open the visitor list in a searchable window": start/visitor-window-c/08-file-window.md
+#           - "Search a visitor list in GTK":
+#               - "Set up the practice files": start/visitor-refresh-c/00-practice.md
+#               - "Make a button reply": start/visitor-refresh-c/01-ask-button.md
+#               - "Clear the search box with one click": start/visitor-refresh-c/02-clear-entry.md
+#               - "Make Clear available only when there is text": start/visitor-refresh-c/03-enable-clear.md
+#               - "Check a replacement list before you use it": start/visitor-refresh-c/04-try-refresh.md
+#               - "Find the exact name line that needs attention": start/visitor-refresh-c/05-check-name-lines.md
+#               - "Read the file when someone clicks Reload": start/visitor-refresh-c/06-count-again.md
+#               - "Keep the search text when the file changes": start/visitor-refresh-c/07-repeat-filter.md
+#               - "Recover from a file error without closing the window": start/visitor-refresh-c/08-reload-window.md
+#           - "Reload a visitor list in GTK":
+#               - "Set up the practice files": start/visitor-index-c/00-practice.md
+#               - "How many names did we check?": start/visitor-index-c/01-count-lookups.md
+#               - "Can we trust the order of the names?": start/visitor-index-c/02-check-order.md
+#               - "Find Sara by checking the middle name": start/visitor-index-c/03-halve-list.md
+#               - "Where would a missing name fit?": start/visitor-index-c/04-missing-place.md
+#               - "How many visitors are called Mona?": start/visitor-index-c/05-all-equal.md
+#               - "Put names in order and keep the original tickets": start/visitor-index-c/06-file-positions.md
+#               - "Check an empty list, repeated names and a correction": start/visitor-index-c/07-check-directory.md
+#               - "Find every ticket for a complete name": start/visitor-index-c/08-lookup-name.md
+#           - "Binary search in C":
+#               - "Set up the practice files": start/visitor-prefix-c/00-practice.md
+#               - "What counts as the beginning of a name?": start/visitor-prefix-c/01-start-of-name.md
+#               - "How many letters should we compare?": start/visitor-prefix-c/02-prefix-width.md
+#               - "Read the beginning of each request": start/visitor-prefix-c/03-scan-prefix.md
+#               - "Find the first possible suggestion": start/visitor-prefix-c/04-first-prefix.md
+#               - "Where do the suggestions stop?": start/visitor-prefix-c/05-end-prefix.md
+#               - "Find the original ticket behind a suggestion": start/visitor-prefix-c/06-prefix-tickets.md
+#               - "Does the faster search give the same answers?": start/visitor-prefix-c/07-verify-prefix.md
+#               - "Type the beginning of a name at the desk": start/visitor-prefix-c/08-ask-prefix.md
+#           - "Find names by their first letters in C":
+#               - "Set up the practice files": start/visitor-pages-c/00-practice.md
+#               - "Show two suggestions at a time": start/visitor-pages-c/01-two-rows.md
+#               - "How many pages do we need?": start/visitor-pages-c/02-page-count.md
+#               - "Move forward without skipping a visitor": start/visitor-pages-c/03-next-position.md
+#               - "Go back from a short last page": start/visitor-pages-c/04-previous-position.md
+#               - "Return to the first page after an edit": start/visitor-pages-c/05-restart-page.md
+#               - "Follow a page row back to a ticket": start/visitor-pages-c/06-page-ticket.md
+#               - "Check for missing rows between pages": start/visitor-pages-c/07-check-pages.md
+#               - "Browse suggestions with Next and Previous": start/visitor-pages-c/08-browse-pages.md
+#           - "Browse a list in pages with C":
+#               - "Set up the practice files": start/visitor-controls-c/00-practice.md
+#               - "Tell two buttons apart in one function": start/visitor-controls-c/01-button-pair.md
+#               - "Keep the page heading and buttons together": start/visitor-controls-c/02-page-heading.md
+#               - "Replace the names when you turn the page": start/visitor-controls-c/03-page-labels.md
+#               - "Which row did I press on this page?": start/visitor-controls-c/04-row-on-page.md
+#               - "Change the page count while typing": start/visitor-controls-c/05-page-question.md
+#               - "Put the names, buttons and reply together": start/visitor-controls-c/06-page-search.md
+#               - "Should Enter open the only name I can see?": start/visitor-controls-c/07-one-suggestion.md
+#               - "Open the same practice list in the terminal and GTK": start/visitor-controls-c/08-paged-file.md
+#           - "Turn pages in a GTK window":
+#               - "Set up the practice files": start/visitor-counts-c/00-practice.md
+#               - "Count requests and copies separately": start/visitor-counts-c/01-count-copies.md
+#               - "Follow each quantity in the saved list": start/visitor-counts-c/02-file-quantity.md
+#               - "Count how many people asked for each quantity": start/visitor-counts-c/03-quantity-groups.md
+#               - "Draw a chart in the terminal": start/visitor-counts-c/04-request-bars.md
+#               - "Recover the badge total from the chart": start/visitor-counts-c/05-rebuild-total.md
+#               - "Calculate the average without losing the fraction": start/visitor-counts-c/06-mean-badges.md
+#               - "Find every quantity tied for first place": start/visitor-counts-c/07-popular-counts.md
+#               - "Check the effect of a corrected order": start/visitor-counts-c/08-correct-quantity.md
+#           - "Count requests and badges in C":
+#               - "Set up the practice files": start/visitor-save-c/00-practice.md
+#               - "Arrange one request on two lines": start/visitor-save-c/01-two-lines.md
+#               - "Save a request without replacing an earlier file": start/visitor-save-c/02-new-slip.md
+#               - "Reopen the saved request in C": start/visitor-save-c/03-reopen-slip.md
+#               - "Save two requests in their original order": start/visitor-save-c/04-save-pair.md
+#               - "Catch a damaged row before creating a file": start/visitor-save-c/05-refuse-pair.md
+#               - "Find the first request that changed": start/visitor-save-c/06-compare-slips.md
+#               - "Ask before saving a correction": start/visitor-save-c/07-confirm-copy.md
+#               - "Check every ticket in the saved copy": start/visitor-save-c/08-verify-copy.md
+#           - "Save a corrected visitor list in C":
+#               - "Give a value a name": start/visitor-desk-c/01-desk-name.md
+#               - "Read a single desk letter": start/visitor-desk-c/02-desk-letter.md
+#               - "Use if to show a reminder": start/visitor-desk-c/03-desk-if.md
+#               - "Choose between two replies": start/visitor-desk-c/04-desk-choice.md
+#               - "Check several cases with else if": start/visitor-desk-c/05-desk-status.md
+#               - "Repeat a task with while": start/visitor-desk-c/06-desk-while.md
+#               - "Visit each desk with a for loop": start/visitor-desk-c/07-desk-for.md
+#               - "Choose a menu action with switch": start/visitor-desk-c/08-desk-menu.md
+#               - "Give a repeated decision a function": start/visitor-desk-c/09-desk-function.md
+#               - "Keep each desk’s state together": start/visitor-desk-c/10-desk-object.md
+#               - "Count open desks in an array": start/visitor-desk-c/11-desk-report.md
+#               - "Read a name from the keyboard": start/visitor-desk-c/12-desk-input.md
+#               - "Take the next request in order": start/visitor-desk-c/13-desk-queue.md
+#               - "Undo the most recent change": start/visitor-desk-c/14-desk-undo.md
+#               - "Sort a copy with insertion sort": start/visitor-desk-c/15-desk-sort.md
+#               - "Find the first matching ticket": start/visitor-desk-c/16-desk-search.md
+#               - "Find two distinct groups that fit": start/visitor-desk-c/17-desk-pair.md
+#               - "Let the visitor type a name in GTK 4": start/visitor-desk-c/18-name-desk.md
+#               - "Read a number and explain a mistake": start/visitor-desk-c/19-desk-count.md
+#               - "Make a decision easier to follow": start/visitor-desk-c/20-desk-flow.md
+#               - "Let the caller choose where a message goes": start/visitor-desk-c/21-desk-output.md
+#           - "A visitor desk in C":
+
+# The former titles are retained for review. The visible titles match the current introductory programs.
+#           - "Which file do I edit?": start/computer-to-c/13a-source-and-program.md
+#           - "Read a C program from the first line": start/computer-to-c/13b-read-a-c-heading.md
+#           - "Save, build and run the heading": start/computer-to-c/13c-save-build-run.md
+#           - "Use the first compiler message": start/computer-to-c/13d-first-compiler-message.md
+#           - "Why does the old heading still appear?": start/computer-to-c/13e-check-or-build.md
+#           - "Name the picture width in C": start/computer-to-c/13f-name-the-margin.md
+
+# The sequence now follows the saved variable.c through all four build steps. Retain the former instructions for comparison.
+# - "Link the object and run the picture report": start/computer-to-c/14d-link-and-launch.md
+# - "Rebuild the picture report from a saved file": simple-steps/picture-frame-build.md
+
+# Navigation now follows the C examples. Earlier lesson titles are retained for comparison.
+#           - "Find the missing function at link time": start/computer-to-c/14g-find-the-missing-object.md
+#           - "Find out which rule reached the executable": start/computer-to-c/14h-rebuild-the-right-file.md
+#           - "Test the edges of the frame": start/computer-to-c/14i-check-the-edges.md
+#           - "Call the Assembly function from C": start/computer-to-c/14k-link-an-assembly-function.md
+#           - "Build 901 one digit at a time": start/computer-to-c/15c-build-a-width.md
+#           - "Check several picture widths in one run": start/computer-to-c/15e-print-the-layout.md
+#           - "Find the second picture in a list": start/computer-to-c/16-find-a-picture.md
+#           - "Print every picture with a for loop": start/computer-to-c/16b-visit-the-list.md
+#           - "Find the first picture that needs attention": start/computer-to-c/16c-find-the-first-problem.md
+#           - "Keep the picture number with its width": start/computer-to-c/16d-keep-a-picture-record.md
+#           - "Print a short review sheet": start/computer-to-c/16e-print-a-review-sheet.md
+#           - "Store a caption in a character array": start/computer-to-c/17-end-of-a-string.md
+#           - "Measure the text and the room left over": start/computer-to-c/17a-length-and-capacity.md
+#           - "Read a caption that contains a space": start/computer-to-c/17b-read-a-caption.md
+#           - "Pass a file name with spaces to a program": start/computer-to-c/17c-pass-a-file-name.md
+#           - "Open a caption file for reading": start/computer-to-c/17d-open-a-caption-file.md
+#           - "Keep one caption per picture": start/computer-to-c/17e-review-captions.md
+#           - "Does a picture fit the frame?": start/computer-to-c/14m-compare-width-checks.md
+#           - "Keep the zero in 901": start/computer-to-c/15f-compare-place-value.md
+#           - "Look up the second picture in five languages": start/computer-to-c/16f-compare-array-access.md
+#           - "Count the space in Bay 2": start/computer-to-c/17f-compare-text-length.md
+#           - "Repeat a picture layout check from a file": simple-steps/check-picture-input.md
+#           - "Check the picture review sheet": simple-steps/review-picture-list.md
+#           - "Check the last caption in a file": simple-steps/check-caption-list.md
+#           - "Which files make the picture program?": wiki/picture-frame-files.md
+#               - "A number and its address": start/computer-to-c/pointers/01-value-and-address.md
+#               - "Save the address in a pointer": start/computer-to-c/pointers/02-keep-an-address.md
+#               - "Read and change a number through a pointer": start/computer-to-c/pointers/03-follow-a-pointer.md
+#               - "Keep an original and share a proof": start/computer-to-c/pointers/04-copy-or-share.md
+#               - "Let a function correct the caller’s number": start/computer-to-c/pointers/05-pass-a-pointer.md
+#               - "Handle an empty selection": start/computer-to-c/pointers/06-no-selection.md
+#               - "Pass the first width and the count": start/computer-to-c/pointers/07-first-element.md
+#               - "Measure the distance between two elements": start/computer-to-c/pointers/08-step-through-an-array.md
+#               - "Stop before reading past the last element": start/computer-to-c/pointers/09-stop-at-the-end.md
+#               - "Find the text after the first space": start/computer-to-c/pointers/10-find-a-space.md
+#               - "Make a separate copy of a caption": start/computer-to-c/pointers/11-own-a-copy.md
+#               - "Keep the caption alive after a call": start/computer-to-c/pointers/12-keep-storage-alive.md
+#               - "Select one member of a picture record": start/computer-to-c/pointers/13-point-to-a-record.md
+#               - "Find a picture by its number": start/computer-to-c/pointers/14-find-a-picture.md
+#               - "Check a proposed caption before copying it": start/computer-to-c/pointers/15-check-before-copying.md
+#               - "Move a caption to the start of its array": start/computer-to-c/pointers/16-move-overlapping-text.md
+#               - "Check an edit and the text it leaves behind": start/computer-to-c/pointers/17-test-the-editor.md
+#               - "Preview a caption without changing the list": start/computer-to-c/pointers/18-preview-an-edit.md
+#               - "Allocate space for a working draft": start/computer-to-c/pointers/21-allocate-a-draft.md
+#               - "Return a copy that the caller can keep": start/computer-to-c/pointers/22-return-a-copy.md
+#               - "Start each review counter at zero": start/computer-to-c/pointers/23-start-with-zero.md
+#               - "Grow a list without losing its counts": start/computer-to-c/pointers/24-grow-the-review.md
+#               - "Find the selected counter again after a resize": start/computer-to-c/pointers/25-keep-the-selection.md
+#               - "Release every completed draft": start/computer-to-c/pointers/26-release-every-draft.md
+#               - "Change a selection through a pointer to a pointer": start/computer-to-c/pointers/27-change-the-selection.md
+#               - "Exchange two views without moving the letters": start/computer-to-c/pointers/28-swap-two-views.md
+#               - "Choose a function before calling it": start/computer-to-c/pointers/29-select-a-function.md
+#               - "Let the caller choose what happens in a loop": start/computer-to-c/pointers/30-pass-a-callback.md
+#               - "Give a callback its own counter": start/computer-to-c/pointers/31-check-a-callback.md
+#               - "Sort a sheet and keep each caption with its picture": start/computer-to-c/pointers/32-sort-the-sheet.md
+#               - "Save the first line in a new file": start/computer-to-c/pointers/34-write-a-new-sheet.md
+#               - "Let a helper write the picture rows": start/computer-to-c/pointers/35-write-the-records.md
+#               - "Read the saved sheet through a stream": start/computer-to-c/pointers/36-read-the-sheet.md
+#               - "Check the saved text against the picture sheet": start/computer-to-c/pointers/37-check-the-sheet.md
+#               - "Keep 2 and show 3 in five languages": start/computer-to-c/pointers/19-compare-selection.md
+#               - "Find the first matching width in five languages": start/computer-to-c/pointers/20-compare-search.md
+#               - "Compare two picture IDs in five languages": start/computer-to-c/pointers/33-compare-order.md
+#           - "How do I read a pointer expression?": wiki/reading-pointer-code.md
+#           - "Build and check a caption preview": simple-steps/preview-one-caption.md
+#           - "Check a complete and an interrupted review": simple-steps/review-drafts.md
+#           - "Check a sorted picture sheet": simple-steps/check-picture-order.md
+#           - "Check a saved picture sheet": simple-steps/verify-saved-sheet.md
+
+# Earlier record labels retained for reference. The opening examples use positions and scores.
+#               - "What is a record?": start/computer-to-c/records/01-record.md
+#               - "Decide which picture numbers to accept": start/computer-to-c/records/04-id.md
+#               - "Check the length and edges of a title": start/computer-to-c/records/05-title.md
+#               - "Replace a picture only after both fields pass": start/computer-to-c/records/06-commit.md
+#               - "Check the first digit of a picture ID": start/computer-to-c/records/25-compare-digits.md

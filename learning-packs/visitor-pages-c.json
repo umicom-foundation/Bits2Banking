@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-pages-c",
+  "title": "Print part of an array",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-d53201f268a455ea79fb464d",
+      "title": "Print part of an array",
+      "topic": "visitor-pages-c",
+      "path": "content/start/visitor-pages-c/index.md",
+      "kind": "guide",
+      "sha256": "7949bd457a9f0fb7622441a82da88ad3c76c14aae8c716dad1111d1bfa9a5377"
+    },
+    {
+      "id": "resource-6deb45c76f37eb10c7f1b1bb",
+      "title": "Prepare array_slice.c",
+      "topic": "visitor-pages-c",
+      "path": "content/start/visitor-pages-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "cea8f8726a4da03f29a3caded4ce90093944de4f5599e54063d8b8810e7c2bff"
+    },
+    {
+      "id": "resource-6bf7b372c87d90f6ca91d400",
+      "title": "Which two numbers define the slice?",
+      "topic": "visitor-pages-c",
+      "path": "content/start/visitor-pages-c/01-two-rows.md",
+      "kind": "lesson",
+      "sha256": "0af764fbf204e3ff43a16d0462f14ec41148372813c3b9db0820bf71417bd78c"
+    },
+    {
+      "id": "resource-51ea604ea91076c3a6a3c813",
+      "title": "Does the function modify the array?",
+      "topic": "visitor-pages-c",
+      "path": "content/start/visitor-pages-c/02-page-count.md",
+      "kind": "lesson",
+      "sha256": "8345b7bbd246a4e1d828ad70ab60b0d027c74b73ff40494270d2150db9cc329b"
+    },
+    {
+      "id": "resource-44f12b6a55425d30f7238072",
+      "title": "What if the first position is past the end?",
+      "topic": "visitor-pages-c",
+      "path": "content/start/visitor-pages-c/03-next-position.md",
+      "kind": "lesson",
+      "sha256": "b9f8d4478d6f8886802e50a946f26003f817b76dec21b5e90652dbba4f5e3aa6"
+    },
+    {
+      "id": "resource-ab8bd325c71b5a568bf77aa0",
+      "title": "Can a slice contain no items?",
+      "topic": "visitor-pages-c",
+      "path": "content/start/visitor-pages-c/04-previous-position.md",
+      "kind": "lesson",
+      "sha256": "bc7516ac5c03eb4f5499b10acfb42dcb114b9e7bf94c7b8211208eb2b7125839"
+    },
+    {
+      "id": "resource-a8e35d106c27d33359e077dc",
+      "title": "How many elements remain?",
+      "topic": "visitor-pages-c",
+      "path": "content/start/visitor-pages-c/05-restart-page.md",
+      "kind": "lesson",
+      "sha256": "1373585e1792d0e7341525319c3ef2bab639254e2d406b9aef73ca550cda5f08"
+    },
+    {
+      "id": "resource-8931033e3bc1fbf256952503",
+      "title": "Which limit wins?",
+      "topic": "visitor-pages-c",
+      "path": "content/start/visitor-pages-c/06-page-ticket.md",
+      "kind": "lesson",
+      "sha256": "9a6fd4ce48ee2c42ca7ebcaef47a6707b1d711edf704aade22971e0719676ad7"
+    },
+    {
+      "id": "resource-2c5055f38ffbf1da64b27f9a",
+      "title": "How do we convert a local index to an array position?",
+      "topic": "visitor-pages-c",
+      "path": "content/start/visitor-pages-c/07-check-pages.md",
+      "kind": "lesson",
+      "sha256": "afc871984defff2910f2fa2d067533d24a7de88e252deba6e068f8695c21b596"
+    },
+    {
+      "id": "resource-addd2085ab8edc5efaada588",
+      "title": "How can I print every item once?",
+      "topic": "visitor-pages-c",
+      "path": "content/start/visitor-pages-c/08-browse-pages.md",
+      "kind": "lesson",
+      "sha256": "33262c53c152a906ab67da315c16cf9393a3dead94e293ccca8ca5c913952fa4"
+    },
+    {
+      "id": "resource-db1898dba08096a261e4054d",
+      "title": "Episode 653 · Which two numbers define the slice?",
+      "topic": "visitor-pages-c",
+      "path": "content/videos/scripts/meet-umicom/653-two-rows.md",
+      "kind": "guide",
+      "sha256": "74f6c268f0967096e353e3d62a378c538d4ebf1d4793bd78012af1fe193dd529"
+    },
+    {
+      "id": "resource-82af562d7d98756dc4be570f",
+      "title": "Episode 654 · Does the function modify the array?",
+      "topic": "visitor-pages-c",
+      "path": "content/videos/scripts/meet-umicom/654-page-count.md",
+      "kind": "guide",
+      "sha256": "b6e22f1f15957c141a078790b3eecd2cb54bc2cdd82f56927ce6ae4e2de3acb3"
+    },
+    {
+      "id": "resource-6c4361fc555619d82f709ba1",
+      "title": "Episode 655 · What if the first position is past the end?",
+      "topic": "visitor-pages-c",
+      "path": "content/videos/scripts/meet-umicom/655-next-position.md",
+      "kind": "guide",
+      "sha256": "f920eb157af07a28dcfcb3c3b0f2ecb9e247e8a3e748452bea0ea6402307770b"
+    },
+    {
+      "id": "resource-42a7d3303ce704b8d8fab790",
+      "title": "Episode 656 · Can a slice contain no items?",
+      "topic": "visitor-pages-c",
+      "path": "content/videos/scripts/meet-umicom/656-previous-position.md",
+      "kind": "guide",
+      "sha256": "b87e635aad419d683a122fc84b9b18439143b1ead9c1fc7a8aeeb2ffcc5baa5c"
+    },
+    {
+      "id": "resource-be9ab47b1b9bba5c93286477",
+      "title": "Episode 657 · How many elements remain?",
+      "topic": "visitor-pages-c",
+      "path": "content/videos/scripts/meet-umicom/657-restart-page.md",
+      "kind": "guide",
+      "sha256": "770a21601210038bd887822cf9206ad580d2e89ca9de30cfd0eb0a0fda194399"
+    },
+    {
+      "id": "resource-e95b443fe9268dde5685e8e4",
+      "title": "Episode 658 · Which limit wins?",
+      "topic": "visitor-pages-c",
+      "path": "content/videos/scripts/meet-umicom/658-page-ticket.md",
+      "kind": "guide",
+      "sha256": "2109a017259e3a4356c971b14f3e16f3d7027b5d480aee5a796635527ef7124c"
+    },
+    {
+      "id": "resource-eec0a7718f6151ecceed0de9",
+      "title": "Episode 659 · How do we convert a local index to an array position?",
+      "topic": "visitor-pages-c",
+      "path": "content/videos/scripts/meet-umicom/659-check-pages.md",
+      "kind": "guide",
+      "sha256": "8ba76def48474cb5c1f878dc49863c1f2ebef631a8022ba468fcb964e7699559"
+    },
+    {
+      "id": "resource-6326a240ed0c45bad9f276db",
+      "title": "Episode 660 · How can I print every item once?",
+      "topic": "visitor-pages-c",
+      "path": "content/videos/scripts/meet-umicom/660-browse-pages.md",
+      "kind": "guide",
+      "sha256": "6ec59428b7e423641c0361120efaf19bd3bb1def8f41e4520de5795bdf594a9d"
+    },
+    {
+      "id": "resource-d4f78d56b5bc5752c18ba88d",
+      "title": "array_slice.c",
+      "topic": "visitor-pages-c",
+      "path": "content/labs/native/c-workshop/array_slice.c",
+      "kind": "example",
+      "sha256": "6503216044d2836f6849044055fab90bbbb76ed00e97d17afa7387b727261ca5"
+    },
+    {
+      "id": "resource-4952c983d539855f10866e1e",
+      "title": "Print part of an array · expected display",
+      "topic": "visitor-pages-c",
+      "path": "content/assets/illustrations/c-workshop/array_slice/output.svg",
+      "kind": "image",
+      "sha256": "474a2b95ea1ea864c217f452f8e99829d965b90cb40edb97b7e7b3fbe176f53d"
+    },
+    {
+      "id": "resource-e3ccb821e4bdbb2d6babebf9",
+      "title": "Which two numbers define the slice? · source",
+      "topic": "visitor-pages-c",
+      "path": "content/assets/illustrations/c-workshop/array_slice/step-1.svg",
+      "kind": "image",
+      "sha256": "c68f7d1d49f7d9a2879ea22628b150c1250dc161157143f0164f5fcd7ce76410"
+    },
+    {
+      "id": "resource-537194a0937edf7c8f882857",
+      "title": "Does the function modify the array? · source",
+      "topic": "visitor-pages-c",
+      "path": "content/assets/illustrations/c-workshop/array_slice/step-2.svg",
+      "kind": "image",
+      "sha256": "bef755754d7dfc7b2f39abbd8f59c62d28d27160d418fdc5af5f05d676dd49e9"
+    },
+    {
+      "id": "resource-eda7793edc917d4a4427e5ac",
+      "title": "What if the first position is past the end? · source",
+      "topic": "visitor-pages-c",
+      "path": "content/assets/illustrations/c-workshop/array_slice/step-3.svg",
+      "kind": "image",
+      "sha256": "b1bc33b2a997f8d3c21dbac860a467625733bcf1d2b93de763bf517f4ace9f6f"
+    },
+    {
+      "id": "resource-fb9f3fdac7e41ead92cb99e9",
+      "title": "Can a slice contain no items? · source",
+      "topic": "visitor-pages-c",
+      "path": "content/assets/illustrations/c-workshop/array_slice/step-4.svg",
+      "kind": "image",
+      "sha256": "b61e03fc05ab45625129e2d11c8d388bd328265d481a3c5b84ff43e981d9e14f"
+    },
+    {
+      "id": "resource-1006a23e7095de9de1dabd5f",
+      "title": "How many elements remain? · source",
+      "topic": "visitor-pages-c",
+      "path": "content/assets/illustrations/c-workshop/array_slice/step-5.svg",
+      "kind": "image",
+      "sha256": "774d780d62b7adace2b45711045a3e24e43b0c8733eeecb39607c76c49f0f8af"
+    },
+    {
+      "id": "resource-1f48208fae4bc45c68df6176",
+      "title": "Which limit wins? · source",
+      "topic": "visitor-pages-c",
+      "path": "content/assets/illustrations/c-workshop/array_slice/step-6.svg",
+      "kind": "image",
+      "sha256": "c1a4ba772d51b0b53cd0c649d06cfe3e1262d689dee0cd955d46c94a85ab8551"
+    },
+    {
+      "id": "resource-6d27e36e935b34c19f0303e4",
+      "title": "How do we convert a local index to an array position? · source",
+      "topic": "visitor-pages-c",
+      "path": "content/assets/illustrations/c-workshop/array_slice/step-7.svg",
+      "kind": "image",
+      "sha256": "a39a79427338f72ef78096157796d25fb05dc3a43c85e760d6469c3e1229fea1"
+    },
+    {
+      "id": "resource-329b00fc822504eb12838c1a",
+      "title": "How can I print every item once? · source",
+      "topic": "visitor-pages-c",
+      "path": "content/assets/illustrations/c-workshop/array_slice/step-8.svg",
+      "kind": "image",
+      "sha256": "1ec8c95a2d5c16a97dc10e28a0a8fb5b353dbdaa6376e5a35f8a584fb16be16e"
+    }
+  ]
+}

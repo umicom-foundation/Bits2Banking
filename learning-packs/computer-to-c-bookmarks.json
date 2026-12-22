@@ -1,0 +1,2031 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.computer-to-c-bookmarks",
+  "title": "Finding bookmarked photographs in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 5,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-3ac75679f3aa16b56e3caa92",
+      "title": "Finding bookmarked photographs in C",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/index.md",
+      "kind": "guide",
+      "sha256": "0b2b407b9bcdff8cbb8909f3aae0958e9613a1e42c1e3c47488f8b29280a5393"
+    },
+    {
+      "id": "resource-17459558dcfa321dde224365",
+      "title": "Visual Studio Code showing an empty C file",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/screenshots/c-average-empty-editor.png",
+      "kind": "image",
+      "sha256": "76a74af533c379de64f29a2236ec524a21f7bd2c37d092e7a0c1f7e5ec5e35e0"
+    },
+    {
+      "id": "resource-655fdc2b616c6d76d058ccbe",
+      "title": "PowerShell choices in Windows Search",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/screenshots/windows-search-powershell-choices-update38.jpeg",
+      "kind": "image",
+      "sha256": "7e6fb27b7f05db7a3691d16d913517c42b976957c7693dda9b956118abb0d1f1"
+    },
+    {
+      "id": "resource-7f5a5756d55e180be06cd941",
+      "title": "Set up the photograph guides",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/00-files.md",
+      "kind": "lesson",
+      "sha256": "8010206c64b7c1b36cceffb5f10492b349c64b9540071c569bcd28c3e3a977bc"
+    },
+    {
+      "id": "resource-320bb373b0398c74dba1574d",
+      "title": "Check the photograph on a bookmarked page",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/01-wrong-bookmark.md",
+      "kind": "lesson",
+      "sha256": "b2b95c99a68e5455ab15b6c2308a8fdc101df58a3eeca3f7d74fedbaedc76df1"
+    },
+    {
+      "id": "resource-0d4e50a73ed7af8d40f90cad",
+      "title": "Check a page before using it",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/02-page-before-index.md",
+      "kind": "lesson",
+      "sha256": "e920e9647c94df9568cf45ab30b1f924e7830e44eb80a636660689e1647f80fd"
+    },
+    {
+      "id": "resource-a44f8732ad67a91215f2f389",
+      "title": "Save the details while the book is open",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/03-read-a-mark.md",
+      "kind": "lesson",
+      "sha256": "ac28606aabaffbdf0a7ce5a6c83b941ae4053dbe7ea6d338db928bfd13fe4151"
+    },
+    {
+      "id": "resource-159869328d215f36395a0551",
+      "title": "Find the saved number in a new guide",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/04-find-the-print.md",
+      "kind": "lesson",
+      "sha256": "e6a49d4da75fed5d6328c67fd397fbb0f633ea1897484869f94f188a3071064e"
+    },
+    {
+      "id": "resource-333092b6903a6bb51f2af66f",
+      "title": "Give the reader the correct page",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/05-return-a-page.md",
+      "kind": "lesson",
+      "sha256": "38c47d1c71eeb25b518348c413f7b3f7b90f2cf7df6b23657cd8dc35010b3500"
+    },
+    {
+      "id": "resource-6be8e8ce95f6db2d4c03f10b",
+      "title": "Check the page and the caption separately",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/06-read-the-changes.md",
+      "kind": "lesson",
+      "sha256": "bec988d3276d3497f0a8c409a5aa35e139ed0e1faca4770df03c2acfcd9430a2"
+    },
+    {
+      "id": "resource-f9e480e4f1e26212720006c0",
+      "title": "Tell an absent photo from an unreadable guide",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/07-missing-print.md",
+      "kind": "lesson",
+      "sha256": "25310f36edcb1081c9598cac04f86084007fc12324f96b565a9cc6e0b1344abd"
+    },
+    {
+      "id": "resource-84455dc3893e083bf97b68b0",
+      "title": "Keep the guide name with the bookmark",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/08-which-guide.md",
+      "kind": "lesson",
+      "sha256": "f0389d074c8c768c57356769eb9fba43a5e76cb79381d91b546bf52a99a31b2c"
+    },
+    {
+      "id": "resource-1294272d614a524f22feb373",
+      "title": "Read the whole number on a bookmark",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/09-whole-number.md",
+      "kind": "lesson",
+      "sha256": "e1ea76347a8af3272afa91383785c25453cdb625f63be30f2db4b58b0c28f65f"
+    },
+    {
+      "id": "resource-fe780f74081a08a26d939595",
+      "title": "Ask for a photograph at the keyboard",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/10-ask-for-photo.md",
+      "kind": "lesson",
+      "sha256": "cf69bee50f15728f06ba3b8f3739313bba53ae329d24a2955554d7328d035ce7"
+    },
+    {
+      "id": "resource-4d2d97a468ea58f7411feb9b",
+      "title": "Read a list of bookmarks in the order saved",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/11-saved-order.md",
+      "kind": "lesson",
+      "sha256": "aa85b24bff21eebeb2095d0e44df64cfbedc36a2f50518ef8f70498a429d59c8"
+    },
+    {
+      "id": "resource-d10d5eaa7155200a5c03b354",
+      "title": "Move a bookmark using the old guide",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/12-move-a-bookmark.md",
+      "kind": "lesson",
+      "sha256": "3b2a481c2cf69894e3c947492a0be1f7f014a5ae639d820ff13359bb7e626248"
+    },
+    {
+      "id": "resource-789367377a7276b5ae3a0561",
+      "title": "Save a place and come back to it",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/13-saved-files.md",
+      "kind": "lesson",
+      "sha256": "27fd1fe42f2e36c6589eae11c3beedc21100a7959212ccf467b9a9df7b959796"
+    },
+    {
+      "id": "resource-f2b726d1a46df8717614de9d",
+      "title": "Save a bookmark before closing the program",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/14-save-one-mark.md",
+      "kind": "lesson",
+      "sha256": "abf762bdf4bfcbb4ac02bd2470f918bd76581f73cd9771060abd85e3646d8afd"
+    },
+    {
+      "id": "resource-b6769e13c2ff706f377a54cc",
+      "title": "Read the two saved lines",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/15-read-one-mark.md",
+      "kind": "lesson",
+      "sha256": "a5d541362e8923935b94819e508d4332ecf87090315629dff495bc048c6cd1c0"
+    },
+    {
+      "id": "resource-92bd13c7ce3239aa9c4cb7bd",
+      "title": "Check for an unexpected third line",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/16-one-more-read.md",
+      "kind": "lesson",
+      "sha256": "7678c759e3acb879bf1d35cc78f87e9b449dbcb56c643e2b58f6336491f2ed46"
+    },
+    {
+      "id": "resource-6850b32cf282be01a64a1eae",
+      "title": "Protect a bookmark while checking a new one",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/17-validate-the-note.md",
+      "kind": "lesson",
+      "sha256": "d19f40a98fcc1b28d48cbc30bb74b525c33c98bc9552aafa66bd8e58a101b705"
+    },
+    {
+      "id": "resource-93660315b163b5732f8290e2",
+      "title": "Open the right page after a restart",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/18-reopen-photo.md",
+      "kind": "lesson",
+      "sha256": "1a72b82d66175be3d003d5235d8ce0e65ced966200f041493d36e68e9ae1cb02"
+    },
+    {
+      "id": "resource-9b3246e54e9a857f9e5e9a1a",
+      "title": "Check the reply and the number left behind",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/19-check-replies.md",
+      "kind": "lesson",
+      "sha256": "d660403bb923fc3bfe1ec1f05078b13ba2d19b531b39c2a8561f98317bbc6d13"
+    },
+    {
+      "id": "resource-fab605a269a0b4c4cec8cda4",
+      "title": "Read a route in visiting order",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/20-read-the-walk.md",
+      "kind": "lesson",
+      "sha256": "3fc58adce8e7cd23e914ff976a9d3567fe8d9fdd5b3840dbd23b446a22340ccb"
+    },
+    {
+      "id": "resource-056c3d2b9a9f87047cef3e7a",
+      "title": "Find the line that needs attention",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/21-locate-a-bad-stop.md",
+      "kind": "lesson",
+      "sha256": "c1e600534d5b0182185c042c2174520101e4689bebdee6239ea2d3409a8067db"
+    },
+    {
+      "id": "resource-02755669659113cf72098414",
+      "title": "Allow the last place in an array",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/22-eight-stops.md",
+      "kind": "lesson",
+      "sha256": "1348e0cfedc2d6ece3fb292d9e5d8e2d60ce8649bcacae2fb30d2cfe5e915fb8"
+    },
+    {
+      "id": "resource-32a55a0e0fdf6fbf7bcfb953",
+      "title": "Keep the whole walk when a change fails",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/23-keep-the-walk.md",
+      "kind": "lesson",
+      "sha256": "90c786b7b2019e5a5f0dbbd8f7d036a7580921db88c37fa0dd57f46016f7cbbe"
+    },
+    {
+      "id": "resource-3c7d959c5c144807f8bb2f8f",
+      "title": "Print the walk for two editions",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/24-print-the-itinerary.md",
+      "kind": "lesson",
+      "sha256": "89914ef4254e9a8afd1f13b9a8af8159f5ca21eb29544334663f0bb69ff82379"
+    },
+    {
+      "id": "resource-e73d86b39aed516e29c0d682",
+      "title": "Save the return walk and read it back",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/25-save-the-return.md",
+      "kind": "lesson",
+      "sha256": "3201347e5b13856279cb49bb30c662275c00c05ac783208e5b970b4c6e980928"
+    },
+    {
+      "id": "resource-a3c423b4072e9748066f61ea",
+      "title": "Make a viewer for the photographs in the guide",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/26-viewer-files.md",
+      "kind": "lesson",
+      "sha256": "478b1596fa8ce38549cf3b68ba2667578f20277a23dba50e247662eea619f0bc"
+    },
+    {
+      "id": "resource-1c2bb4a69e582db4622a9435",
+      "title": "Go back to the last photograph you saw",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/27-last-view.md",
+      "kind": "lesson",
+      "sha256": "ae7afca698015a7f7a17f22fcdb7b1ff561e449ddb5b2f96ececf5d879b68b8a"
+    },
+    {
+      "id": "resource-3642306d303c200b7f84c9c4",
+      "title": "Tell an empty history from the first visit",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/28-empty-view.md",
+      "kind": "lesson",
+      "sha256": "4b2b788244638b7b065d22282143f04d5282f26768381e14e5791ac20acbfa71"
+    },
+    {
+      "id": "resource-da8aae3aeff7e579da3c1116",
+      "title": "Decide when to offer Back and Forward",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/29-edge-buttons.md",
+      "kind": "lesson",
+      "sha256": "26fd446024474648e8294c3a6b7e6b453d0c3c62da51a13f8fc2341aae70cf84"
+    },
+    {
+      "id": "resource-ffe6f9b8187362d6e1cb791b",
+      "title": "Recognise a second visit to the same picture",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/30-same-again.md",
+      "kind": "lesson",
+      "sha256": "fcd61f3bb553121bed6cff75649a3a937d8987a27634cf095089ed9482f9830b"
+    },
+    {
+      "id": "resource-cd195e32de71a87f6cb62b13",
+      "title": "Make a new choice after going back",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/31-new-direction.md",
+      "kind": "lesson",
+      "sha256": "7aec8971e53cdf3bbd35620d51e8431ce8f50e5a8abf01c56a829013a51ec670"
+    },
+    {
+      "id": "resource-e6141303b1ebbd455ab40d4e",
+      "title": "Keep the four most recent visits",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/32-recent-four.md",
+      "kind": "lesson",
+      "sha256": "a936da64edc60dd176c78dfb0f43dee9c399f1cefdaf610a3fbd4299bb840bea"
+    },
+    {
+      "id": "resource-820b555bc8b1f6478cd1e823",
+      "title": "Give a second viewer its own history",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/33-second-desk.md",
+      "kind": "lesson",
+      "sha256": "f0b0fe73aa598f4720f02a8834088f3100e3ea6e34149ed0a303ba7c980556f6"
+    },
+    {
+      "id": "resource-cf01d5324371698d0710bd6f",
+      "title": "Turn a typed request into a visit",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/34-open-a-visit.md",
+      "kind": "lesson",
+      "sha256": "bc2a4906b13f1c19b3520fac25b944cf6b318fc34a4462b228f5ea45eb8bdf59"
+    },
+    {
+      "id": "resource-7003a0f466ca15d3596af498",
+      "title": "Keep Forward available after a failed search",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/35-protect-forward.md",
+      "kind": "lesson",
+      "sha256": "31e7f486dfbad896b136a91b329a474df515213211d1f6ffd35345f3e9180336"
+    },
+    {
+      "id": "resource-d9406afdf737e09b933fda18",
+      "title": "Reopen a saved bookmark in the viewer",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/36-resume-the-strip.md",
+      "kind": "lesson",
+      "sha256": "562176e98af76d9220ab4965c0489bb0ee67a2e9565f0b43154eaa04149d0373"
+    },
+    {
+      "id": "resource-cb184bf4182ed0a22809be6b",
+      "title": "Replay a saved walk one visit at a time",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/37-replay-the-walk.md",
+      "kind": "lesson",
+      "sha256": "8ba1070c104419bf57a55d9f72efa74870fd781282becdfe50416fbc5585d917"
+    },
+    {
+      "id": "resource-8b6e3fd6d2f13a47af5f2785",
+      "title": "Build a small photograph viewer for the terminal",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/38-photo-console.md",
+      "kind": "lesson",
+      "sha256": "76b207f6955f9782f81ffe98101b243291a1ba762cdcd2ab5a1e4cc38881c1e0"
+    },
+    {
+      "id": "resource-1d571e08303fa86358d7b1e1",
+      "title": "Give the viewer a Save button",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/39-desk-files.md",
+      "kind": "lesson",
+      "sha256": "8899592ac66a70402752b767bd885c57ef500be9de6fca55e8eb434160d11b3f"
+    },
+    {
+      "id": "resource-97bee53627830481dd538e4d",
+      "title": "Choose the photograph to save",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/40-which-visit.md",
+      "kind": "lesson",
+      "sha256": "97f9f21eecf7ea10148fb4199a098c533b854bc15cd9768c9a2c6005c4c46ae1"
+    },
+    {
+      "id": "resource-ba8b19cd4e022e76dbc05b33",
+      "title": "Save the current photograph once",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/41-keep-the-door.md",
+      "kind": "lesson",
+      "sha256": "7b5c3a24ea8baab0748c04e41ef7d7c095112da628e63d28cb91ff60c2c75e1b"
+    },
+    {
+      "id": "resource-4440bf86c4b6aee606bde3b4",
+      "title": "Check a saved request before moving",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/42-reopen-at-reception.md",
+      "kind": "lesson",
+      "sha256": "ad27e399fb60193a61f5d6168b82ab7b7d764ed78eb180167bb822eda4a2ebe3"
+    },
+    {
+      "id": "resource-c4274dde499ac7f0b700e123",
+      "title": "Save a photograph and return in a new session",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/start/computer-to-c/bookmarks/43-bookmark-viewer.md",
+      "kind": "lesson",
+      "sha256": "bb906b424a8b18208897d68b95750ff71aa8689bdb2d7aff1da184162db9f4e0"
+    },
+    {
+      "id": "resource-28f6d906864f071d7864476c",
+      "title": "Recover a bookmark from a page number",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/simple-steps/recover-a-bookmark.md",
+      "kind": "guide",
+      "sha256": "cbaf76336d3186b43b0b5100d19fbdf63f4847303a51742441d2bd2766e36be0"
+    },
+    {
+      "id": "resource-30a3d311366ae0f8623ae35d",
+      "title": "Follow a visitor’s five bookmarks",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/simple-steps/read-a-photo-route.md",
+      "kind": "guide",
+      "sha256": "edcdfc34f4c24d21b8283fd58839e6a16a598be3715d314d82632e9b6a4c3afc"
+    },
+    {
+      "id": "resource-e2164e78ec2c667bd419d3f3",
+      "title": "Photograph bookmarks",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/wiki/photo-bookmarks.md",
+      "kind": "guide",
+      "sha256": "8253a96d8e185931571bc3e64c8c7ee66c88a53b2522f37cc648f44866bb02b7"
+    },
+    {
+      "id": "resource-9038fda7cd1e2e2d63082444",
+      "title": "Office conversation 273 — How did I bookmark the wrong lift?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/273-wrong-bookmark.md",
+      "kind": "guide",
+      "sha256": "ae32cd3f60d8a74acc4b0eb194755873ae79dc6565f5d5f5987147e1f65fd7b7"
+    },
+    {
+      "id": "resource-76807cb24d5549fc3ff389fc",
+      "title": "Office conversation 274 — If the first position is zero, why can’t I ask for page zero?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/274-page-before-index.md",
+      "kind": "guide",
+      "sha256": "89e8261d7a23e98369ea621bd8413eae5bb2f4a1ed4e94ad6e0b5aead023ea86"
+    },
+    {
+      "id": "resource-72c1463e185c52fe49f2d44c",
+      "title": "Office conversation 275 — Can I close the guide and still keep the bookmark?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/275-read-a-mark.md",
+      "kind": "guide",
+      "sha256": "ab06388c391821e94c5babaa9d44b2582340bcc4df23a5a8e7ad4f4b15b0b6d2"
+    },
+    {
+      "id": "resource-803c61b0d49b8e24f46541cf",
+      "title": "Office conversation 276 — The caption has changed. Is this still my photograph?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/276-find-the-print.md",
+      "kind": "guide",
+      "sha256": "cc93a59315962f8859b9044d7b789beaa8e79479528f7d00a349139ef01637c7"
+    },
+    {
+      "id": "resource-ddbde163abcb919e0158ee9d",
+      "title": "Office conversation 277 — How do I get the page number as well as the name?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/277-return-a-page.md",
+      "kind": "guide",
+      "sha256": "1ff10bd509968ae51afd3a034befe59ea6c34e9017d47d87208a16998d943521"
+    },
+    {
+      "id": "resource-03fabfe43aa6cbded9a50d4b",
+      "title": "Office conversation 278 — Did the photograph move, or did somebody rename it?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/278-read-the-changes.md",
+      "kind": "guide",
+      "sha256": "8e00da6e6def607d9e62a88e3476dee07516f3c89dc24d020efe7aee08eca4bf"
+    },
+    {
+      "id": "resource-942e20a1cfd8b7f2c9676ddf",
+      "title": "Office conversation 279 — Has someone taken my photograph out of the guide?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/279-missing-print.md",
+      "kind": "guide",
+      "sha256": "38c6b982fcbd6ea99982866081dffd40e4bccf94b8844cf211214d260f657c00"
+    },
+    {
+      "id": "resource-aa2efeb2fa962fd919f3de9f",
+      "title": "Office conversation 280 — How did my lift turn into a mixing desk?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/280-which-guide.md",
+      "kind": "guide",
+      "sha256": "257d9d4728a8260cc02771b5b1f4cb02f7b7157440fc5a7b5d4ad16905f9b9ea"
+    },
+    {
+      "id": "resource-415a96b9923ef9a659db25c2",
+      "title": "Office conversation 281 — Why did typing 17B bring up photograph 17?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/281-whole-number.md",
+      "kind": "guide",
+      "sha256": "bedf487b7e534043a6c9e5591b81eb05c6d3ef704f0fe2078de2153d863ab26c"
+    },
+    {
+      "id": "resource-2372d263280b0255ec9b8da8",
+      "title": "Office conversation 282 — Can I try the number again without starting over?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/282-ask-for-photo.md",
+      "kind": "guide",
+      "sha256": "98a4be3812ea65d527d95bf849eacab2a46ec2aa89c25ec784e3e1519c86abda"
+    },
+    {
+      "id": "resource-a0556543a1ee3ca2c2e5c650",
+      "title": "Office conversation 283 — Why did my photographs come back in a different order?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/283-saved-order.md",
+      "kind": "guide",
+      "sha256": "081d35333b459036a9bb5b805a6c9786e1ac1e9e362f6567ac6c9dcc19f9efc8"
+    },
+    {
+      "id": "resource-f0154fa05b0653c8bb3d78f9",
+      "title": "Office conversation 284 — What if I only wrote down the page number?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/284-move-a-bookmark.md",
+      "kind": "guide",
+      "sha256": "1b5a7bd3e4e90b64a577125cd8d9f6d8e0957cdc05b614eb12a8c1682cb74ad8"
+    },
+    {
+      "id": "resource-730f2db3a9f0815ae51efabb",
+      "title": "Two copies open at page 4",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-wrong-bookmark-desk.png",
+      "kind": "image",
+      "sha256": "d45929870d0d3c3208439f74fc8cccd578c1920089d1baa09ac0e5b674020d36"
+    },
+    {
+      "id": "resource-b0938bd4855d3d701a7a2219",
+      "title": "Find the number on the ribbon",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-wrong-bookmark-result.png",
+      "kind": "image",
+      "sha256": "6bae445cf18339fff7a4e367dc3a7062c8c71e89fbb43bdd08c5f20fbb866ef8"
+    },
+    {
+      "id": "resource-6b945515462830f128cb072a",
+      "title": "One page, two numbers",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-page-before-index-desk.png",
+      "kind": "image",
+      "sha256": "60fbd1cff3cab7d802e2c8f5f23599f8d515cfc50c1284655d7509b7e3269e32"
+    },
+    {
+      "id": "resource-6700a9096841421b167ad56a",
+      "title": "Check the request first",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-page-before-index-result.png",
+      "kind": "image",
+      "sha256": "65e5c3cceccb15b0f05699e709af846a9f1916f6f34522e297796d3ea0a41d0b"
+    },
+    {
+      "id": "resource-adb074de169b4566bd98a87c",
+      "title": "Make a copy",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-read-a-mark-desk.png",
+      "kind": "image",
+      "sha256": "7220d22e4f537a485503d0317e6721dea0cd490bdb372b60330763b180509e90"
+    },
+    {
+      "id": "resource-c0fbddb757dbe5b814c6cf7f",
+      "title": "Read it after closing",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-read-a-mark-result.png",
+      "kind": "image",
+      "sha256": "1382ba2ffa31015850a2f4b4e3b64123c204793729dbf64be145964b8a3c1a88"
+    },
+    {
+      "id": "resource-cbd72966b0850e3af33b759e",
+      "title": "Read only the IDs",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-find-the-print-desk.png",
+      "kind": "image",
+      "sha256": "8cda411751a2473c6dd59c7b07bc733b8c6a28a4275426ac234edc64822bdbd2"
+    },
+    {
+      "id": "resource-337bd5dbfb7130cfdbe534f0",
+      "title": "Check before reading",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-find-the-print-result.png",
+      "kind": "image",
+      "sha256": "2a020f9e12244f96c5417f0cdccbec9a88ca2f0f0206ad934fd81a80330e6b9a"
+    },
+    {
+      "id": "resource-1fc0093d02c052a0ab9ddfaf",
+      "title": "Count while looking",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-return-a-page-desk.png",
+      "kind": "image",
+      "sha256": "8e16c8ecf12c5a36ac078d391397bdd61a5eb5b9f4029009cdc31dc93207b863"
+    },
+    {
+      "id": "resource-be2ef49209c7d573b3e6a047",
+      "title": "Hand over a complete answer",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-return-a-page-result.png",
+      "kind": "image",
+      "sha256": "053a3ab439839e59726ef5acfdcf76df81832155c0b8887968d459a6f39bdc23"
+    },
+    {
+      "id": "resource-1d5934fb8c9c0f1c1399b518",
+      "title": "Two questions about each ID",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-read-the-changes-desk.png",
+      "kind": "image",
+      "sha256": "ad674ac262ab291d91ef798ba9f8f7fef1c173506ecc7d3b423d2886dada1b87"
+    },
+    {
+      "id": "resource-af6458c0dfddadd60046220d",
+      "title": "What belongs on the new slip?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-read-the-changes-result.png",
+      "kind": "image",
+      "sha256": "5db96faf8030a75349bae0e2923c7c52ba9ece4cb6eff750f63bc30cd3395d08"
+    },
+    {
+      "id": "resource-9a81699e76faa934553606c8",
+      "title": "Which copy did you open?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-missing-print-desk.png",
+      "kind": "image",
+      "sha256": "21cf76b9140cfcab39e1b9e733520ecfc9bd214a4a6d85d287d621e69e5de49d"
+    },
+    {
+      "id": "resource-f9eca10319493bfab83550af",
+      "title": "Three different replies",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-missing-print-result.png",
+      "kind": "image",
+      "sha256": "b8e866fe644be01fa86e989e9f7c43a65f1618b8aade1ada94924cd550f1e54c"
+    },
+    {
+      "id": "resource-246cb6fbd0d746de8423b649",
+      "title": "Both prints say 17",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-which-guide-desk.png",
+      "kind": "image",
+      "sha256": "c70f20fa74fbb412dcff3a339009bb9fc6a0127fa3085e6938763c9081664561"
+    },
+    {
+      "id": "resource-f478cab26ab57ce0929e5692",
+      "title": "Check the collection first",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-which-guide-result.png",
+      "kind": "image",
+      "sha256": "76a0ffc951c5cb159f2c7e21430d64f1fb74e8d8d4f03dd504d83a2cf1d390be"
+    },
+    {
+      "id": "resource-24ca8b339c52335f235b17ba",
+      "title": "Check every character",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-whole-number-desk.png",
+      "kind": "image",
+      "sha256": "6488e0428f90a94b520d349396f1b02e6b18238f6e45b28cefa2be6ea52c6ada"
+    },
+    {
+      "id": "resource-acd9ea5ceb754b5c659e0e70",
+      "title": "The old number is still there",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-whole-number-result.png",
+      "kind": "image",
+      "sha256": "e4cf91b6b9ed68235533d6181daf8492d118c2c4d0de5dbe451f147c6169b3ac"
+    },
+    {
+      "id": "resource-5170f97a929dddaa91bd1a69",
+      "title": "Read the reply before retrying",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-ask-for-photo-desk.png",
+      "kind": "image",
+      "sha256": "8bb75066dc28ffada137e366ae6932ee96ce1017702ad745a60674d6b5fe29ee"
+    },
+    {
+      "id": "resource-c669fa3d5b2724baecfac506",
+      "title": "The next line is a new request",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-ask-for-photo-result.png",
+      "kind": "image",
+      "sha256": "2561ddea8ea94e1621cb9d49b994d1ca05c7d6f8396c1429e57c27f96d24b536"
+    },
+    {
+      "id": "resource-25e22c95d37d22f4838a7540",
+      "title": "Follow Adam’s list",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-saved-order-desk.png",
+      "kind": "image",
+      "sha256": "cfc64626ead5f855912e401c4ed08225ef303d4a0c233b942e2e8cf8b8b86cd4"
+    },
+    {
+      "id": "resource-8775629fe1c77c82e611961c",
+      "title": "Stop 3 stays on the list",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-saved-order-result.png",
+      "kind": "image",
+      "sha256": "453b3102ae280e0d22434fec4ca6f1464216a8128a2ba9cfefaf743705d34e53"
+    },
+    {
+      "id": "resource-1e4719e0593dcef75425e39b",
+      "title": "Begin in the original",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-move-a-bookmark-desk.png",
+      "kind": "image",
+      "sha256": "c8a7caba789700e67e01542586adf8a804cd0cfe2cc72743bd86c58f3a57f820"
+    },
+    {
+      "id": "resource-75f20f30837ea8968268e4f6",
+      "title": "One bookmark in two editions",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/bookmark-move-a-bookmark-result.png",
+      "kind": "image",
+      "sha256": "6af6c00e38ad7fac2ed992f8072bceec87de6122e22353d178655f81e83698c2"
+    },
+    {
+      "id": "resource-eb4df3a42b9b3bcd47c570a1",
+      "title": "photo-mark.h — Keep an independent photograph and its printed position together for later lookup.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/photo-mark.h",
+      "kind": "example",
+      "sha256": "07abe0d92127c7b373832c15f6b649cd033153d8d0c5439cb8008838217da086"
+    },
+    {
+      "id": "resource-ec830f151551471431169dc9",
+      "title": "photo-mark.c — Find an ID in page order and copy the matching record while the guide still owns it.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/photo-mark.c",
+      "kind": "example",
+      "sha256": "28f1dd78052b2231706cec9b024fbfd4203c7e140a30ee0dc343926eed8d9bf4"
+    },
+    {
+      "id": "resource-dd810d8527b1c1edfa51bc0c",
+      "title": "mark-number.h — Parse a decimal bookmark number without treating a partial number as a valid request.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/mark-number.h",
+      "kind": "example",
+      "sha256": "4e7b2c602b2dedbb9d5ec47640270887b1f8fb863b1af9d1a1e1f34154a88429"
+    },
+    {
+      "id": "resource-f6f309a60fee55b3f8622a44",
+      "title": "mark-number.c — Apply the same ID range as the picture reader to a short standalone request.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/mark-number.c",
+      "kind": "example",
+      "sha256": "0266d80ba8a4b2ca81f76d5673c7c06e02ef5f07f41f6055c41fea056fe867ec"
+    },
+    {
+      "id": "resource-52449ec72408d038c5e02385",
+      "title": "pocket-guide.csv — Provide an abridged guide in which an existing photo is absent.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/pocket-guide.csv",
+      "kind": "example",
+      "sha256": "fcb92a8d7da72789fc954a5e61dc756dce8a4f1783c0579ae6727c38f26937fd"
+    },
+    {
+      "id": "resource-e369bcf27551c0f4431bd0a6",
+      "title": "studio-tour.csv — Show why the same picture number in an unrelated guide is not a match.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/studio-tour.csv",
+      "kind": "example",
+      "sha256": "279672732711f73b228dc72ee18b3bd33e26c2cb5117979ea7182814112301b2"
+    },
+    {
+      "id": "resource-6637b640ad8acab1dc62f1f8",
+      "title": "wrong-bookmark.c — Compare the number on a saved photograph with the one on the same page in a later edition.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/wrong-bookmark.c",
+      "kind": "example",
+      "sha256": "a34b2c63b61ce3b581d7f4129b90a931e7b3074ad31a1594ca0e338a9cb0660e"
+    },
+    {
+      "id": "resource-283bfdfd00f0ebe70c3268ae",
+      "title": "page-before-index.c — Check both ends of a page range before subtracting one or reading an array.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/page-before-index.c",
+      "kind": "example",
+      "sha256": "7a8de7309e3bfc31184c05f8d595df414b003e8e55236fca5b7759dc8307fb6f"
+    },
+    {
+      "id": "resource-c7f3b1beed99fdfa385360e8",
+      "title": "read-a-mark.c — Copy a picture record and its page into a structure before releasing an album.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/read-a-mark.c",
+      "kind": "example",
+      "sha256": "3399359c0488175a597519ed47bd3c2739d2be9d1dfb0906bb4f8579f64cc639"
+    },
+    {
+      "id": "resource-9eba1ad4e558b42555328302",
+      "title": "find-the-print.c — Look up the saved ID, check for an absent result and read the current caption before closing the guide.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/find-the-print.c",
+      "kind": "example",
+      "sha256": "d09ad3d4006132cbeef03ddb2aa4a1f36e5bf2eccd942f0f8d52c92f6b467e34"
+    },
+    {
+      "id": "resource-679a2ca0c1338183cd0d6b0d",
+      "title": "return-a-page.c — Count positions during the search and return a copy of the new bookmark.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/return-a-page.c",
+      "kind": "example",
+      "sha256": "06bea3838ed176eba9ce96e71671f5b82b17c65f8a3c2ed99493dec0824f1df0"
+    },
+    {
+      "id": "resource-f780f8dfdada4d220fef2e9a",
+      "title": "read-the-changes.c — Make two independent decisions about an old bookmark and a new match.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/read-the-changes.c",
+      "kind": "example",
+      "sha256": "81229ba306e1064d7be83efecc722c4f06b615bec2e9e5a1f1d8b8581a71ff6c"
+    },
+    {
+      "id": "resource-2b4a9b1344fc1cdc1de5d787",
+      "title": "missing-print.c — Distinguish a successful search with no match from a guide that could not be read.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/missing-print.c",
+      "kind": "example",
+      "sha256": "d623ee9b08169712ff5c76ca0be8b3b3b976e462e46819af435f424ce21f6e27"
+    },
+    {
+      "id": "resource-1271dfab4fe01df7d92b50d8",
+      "title": "which-guide.c — Check the collection before looking up a photograph number.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/which-guide.c",
+      "kind": "example",
+      "sha256": "a53a9ccb8f34625ca059ef3abb1ef632811dc5a41685f2e24e210c896547c02a"
+    },
+    {
+      "id": "resource-6c32a0cd5d643ff22b3050b3",
+      "title": "whole-number.c — Accept only complete photograph numbers and avoid changing a saved value after a typing mistake.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/whole-number.c",
+      "kind": "example",
+      "sha256": "2aa0868983575035dbbdad38b99235f174aa5d9d0723a27a7ab58d2ff98879e3"
+    },
+    {
+      "id": "resource-aa8a226f33577878da8bb883",
+      "title": "ask-for-photo.c — Keep a guide open across several requests and recover cleanly from a mistyped number.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/ask-for-photo.c",
+      "kind": "example",
+      "sha256": "c6d596d4e7a903c3b1bdcfcdd0ff96e0716f26f8605c5d03bd688903cf33b268"
+    },
+    {
+      "id": "resource-dc56c6aa25492edb9a8a72d7",
+      "title": "saved-order.c — Preserve the reader’s sequence, including a repeated request and an unavailable photograph.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/saved-order.c",
+      "kind": "example",
+      "sha256": "47f29e5d222ad691f31595823133372947b3d09f077fde84a07c15201450ea8f"
+    },
+    {
+      "id": "resource-919a46dbb24b923bb92a4d61",
+      "title": "move-a-bookmark.c — Recover the ID from the original guide, then find it in a revision without using the old page as a new address.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/move-a-bookmark.c",
+      "kind": "example",
+      "sha256": "f08ce86526c4dfed04c34707ed2b7db84a8920a735a94b8d80de45e6086bcd85"
+    },
+    {
+      "id": "resource-da50e153aac459d411d84628",
+      "title": "record.h — Picture record reader",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/record.h",
+      "kind": "example",
+      "sha256": "58ae72c8847130d38b59ef21a677dd69131884c46243fdf32cd6b1df3f96a8fb"
+    },
+    {
+      "id": "resource-7212ac9e589f1829ef4b3785",
+      "title": "record.c — Picture record reader",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/record.c",
+      "kind": "example",
+      "sha256": "4cad8baeba3618c24614b2ca466939333f7afdf7d0a3c867941e4a098b4daa4f"
+    },
+    {
+      "id": "resource-6eb73527e5b4df9cf49da6da",
+      "title": "csv-picture.h — Picture record reader",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/csv-picture.h",
+      "kind": "example",
+      "sha256": "18ab0fa0fd7bcc5db19d05d2c8eef5ed8eba3c8577afdeabb901e82638446d4e"
+    },
+    {
+      "id": "resource-495cc51087c8af0e25877243",
+      "title": "csv-picture.c — Picture record reader",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/csv-picture.c",
+      "kind": "example",
+      "sha256": "a53f1989c57b69f1d60f1d38fbfaa80b0edc450e809952f04e7f8ac4518e16a4"
+    },
+    {
+      "id": "resource-65fddf3613a8450dc52e00b7",
+      "title": "album.h — Picture record reader",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/album.h",
+      "kind": "example",
+      "sha256": "57ea8f163756e5939413173720fa0a1037d9bb7e68ce268de7c8fcd7367a9709"
+    },
+    {
+      "id": "resource-6a55b6a7b16aa23f79962880",
+      "title": "album.c — Picture record reader",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/album.c",
+      "kind": "example",
+      "sha256": "19331554d8e514d61b1eeb0d84d4b9b81b714378f7a0f68f0bffc0caeb6c334c"
+    },
+    {
+      "id": "resource-5ea785f97bf844b8a6750ec2",
+      "title": "album-file.h — Picture record reader",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/album-file.h",
+      "kind": "example",
+      "sha256": "bcf01c48b0cd572d96167ee7b0a42461f968047d1a4c290fd6508738a1668aab"
+    },
+    {
+      "id": "resource-48798e4cd44988f1a61ebb57",
+      "title": "album-file.c — Picture record reader",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/album-file.c",
+      "kind": "example",
+      "sha256": "bcf7980c9664c4a39dc3daec95e913e6e638dbd8b3d10f0aa8e4c08e2b17fd44"
+    },
+    {
+      "id": "resource-9735461105580c9e7c1b53ad",
+      "title": "row.h — Picture record reader",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/row.h",
+      "kind": "example",
+      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+    },
+    {
+      "id": "resource-36235d0a672f6d9d019d0f7a",
+      "title": "row.c — Picture record reader",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/row.c",
+      "kind": "example",
+      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+    },
+    {
+      "id": "resource-0eb9625b16aee6e7a28a6b2c",
+      "title": "reception.csv — Original photograph list",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/reception.csv",
+      "kind": "example",
+      "sha256": "8ee21ccaeb277b13239392ac188fed85680415f6bd97ff779f5c7b2681ec45e5"
+    },
+    {
+      "id": "resource-b1c63cf69276be7d0a81b8f3",
+      "title": "revised.csv — Original photograph list",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/revised.csv",
+      "kind": "example",
+      "sha256": "6aa34d02566ad672586272003bbf0ca01334cd3c12d4c68557754ba89f668a7a"
+    },
+    {
+      "id": "resource-0d939a9ce2fc1f9ecee17e80",
+      "title": "repeat-id.csv — Original photograph list",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/repeat-id.csv",
+      "kind": "example",
+      "sha256": "6e8875f7ae3b350b868bb962bd768473befc0c38166823c7c2523b59327188fa"
+    },
+    {
+      "id": "resource-379f1220bd40451f13d69107",
+      "title": "Find your photograph after closing the program",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/simple-steps/restore-a-photo.md",
+      "kind": "guide",
+      "sha256": "7a537e024a070c8b56ab916709911e6f132ae03fed78aa68bd93fc3e73999dc3"
+    },
+    {
+      "id": "resource-cd142c473e9153c826d72bc5",
+      "title": "Office conversation 285 — What will be left when I close the program?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/285-save-one-mark.md",
+      "kind": "guide",
+      "sha256": "5f7cda0519283c5bb34fd0bbc02dbc035fde5b91a98012f02d8b93364d7a724e"
+    },
+    {
+      "id": "resource-f3be9fc3e407303385f0c893",
+      "title": "Office conversation 286 — Can we read yesterday’s note without opening the guide?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/286-read-one-mark.md",
+      "kind": "guide",
+      "sha256": "9c9f54f4156875058468ff3e38ad06ffceea7e039ed84fb2ae02c900f7e9b943"
+    },
+    {
+      "id": "resource-0893ab05af268241c74d6f61",
+      "title": "Office conversation 287 — How do you know there’s nothing else in the file?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/287-one-more-read.md",
+      "kind": "guide",
+      "sha256": "faa37e7ebeb0a9b80c00f952d6eae9bab2abc0f3bab7b83f02b88db6742630c6"
+    },
+    {
+      "id": "resource-5b06d7b23b858ec61ee47e89",
+      "title": "Office conversation 288 — Which number do we keep if the new note is wrong?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/288-validate-the-note.md",
+      "kind": "guide",
+      "sha256": "8cc6d32702b9a561cf84b72ded0b61a88c51b098f9af91f02942846c977c4f92"
+    },
+    {
+      "id": "resource-935273ea10290b535b09b445",
+      "title": "Office conversation 289 — Where did my page number come from this morning?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/289-reopen-photo.md",
+      "kind": "guide",
+      "sha256": "fc0233c4d6aeae0334ea8b6bcb7aa9dee41d3ff55ec99404cc96ba50ed0ef714"
+    },
+    {
+      "id": "resource-2c3da62fa1191476a1331550",
+      "title": "Office conversation 290 — Can a program give the right warning and still be wrong?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/290-check-replies.md",
+      "kind": "guide",
+      "sha256": "a8e3e744b2219335b5916b73e1323c5af1ef2c41b0c2b7d29b3d6826948ae03b"
+    },
+    {
+      "id": "resource-7d2b75992c1f9edb3979056f",
+      "title": "Office conversation 291 — Why would we ask for the same photograph twice?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/291-read-the-walk.md",
+      "kind": "guide",
+      "sha256": "3d47d9d17e6587394377fb2eb31fb8af94e4ee2922041e008dedfb1605a77fda"
+    },
+    {
+      "id": "resource-915093569c10e0c2baa861af",
+      "title": "Office conversation 292 — Do you mean stop three or line three?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/292-locate-a-bad-stop.md",
+      "kind": "guide",
+      "sha256": "f671850a82c90211a85c73b2f1cdc6f79d5330fc44b4604f8d6133b8be6e6d9e"
+    },
+    {
+      "id": "resource-a865b5a7c5edc0bf84375c62",
+      "title": "Office conversation 293 — When is a full route too long?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/293-eight-stops.md",
+      "kind": "guide",
+      "sha256": "e7f4bfe93656029016f32f810dbd8db49c6b95fa973b2f1579e3e9ae17f5b89e"
+    },
+    {
+      "id": "resource-eb3b2499fff6439360936add",
+      "title": "Office conversation 294 — How much of the old tour did we lose?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/294-keep-the-walk.md",
+      "kind": "guide",
+      "sha256": "6b9ab281b5605718c1881be6fe61eb7562b036777f8b8520987d6da5e10e4512"
+    },
+    {
+      "id": "resource-d3916d96aed0582e9caa09b3",
+      "title": "Office conversation 295 — Why is there a gap on the pocket card?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/295-print-the-itinerary.md",
+      "kind": "guide",
+      "sha256": "badb830fe541f39be28a884d51736cd01e12e2efa15589628c4268fabe051176"
+    },
+    {
+      "id": "resource-544ac8af9b2a1faad9c21eb1",
+      "title": "Office conversation 296 — How can we tell which way round the walk was saved?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/296-save-the-return.md",
+      "kind": "guide",
+      "sha256": "4ffc65693956553fca4b4adf1e8924933e419336537bf0e3ab7f351381c62061"
+    },
+    {
+      "id": "resource-4524a425b293597741e71ac5",
+      "title": "What goes into the file?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-save-one-mark-desk.png",
+      "kind": "image",
+      "sha256": "ca72ea6a8dd0a6fda458e468997c87deeb17effc63c150617f2f18df6fbaad5c"
+    },
+    {
+      "id": "resource-e366a67d95e96f9eed4827f6",
+      "title": "Run it twice",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-save-one-mark-result.png",
+      "kind": "image",
+      "sha256": "092f82e3c4efc4f8896e51485ef0b9d8ecf818f0ee82da0ca7423e24b60e22f6"
+    },
+    {
+      "id": "resource-4fc8625431f1da73f0f60a71",
+      "title": "One row at a time",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-read-one-mark-desk.png",
+      "kind": "image",
+      "sha256": "3eb5e5d347cc41a44736c761412e8b0b03c70db76fe4b9ee59af00c212a2d781"
+    },
+    {
+      "id": "resource-13119bfd308f2d7b24f7b022",
+      "title": "Where does the text end?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-read-one-mark-result.png",
+      "kind": "image",
+      "sha256": "7fb2763073042175c287648afc63743b3cdb1cb0da529ee9fd016db2bb0834a2"
+    },
+    {
+      "id": "resource-2b07c8ac31a5714d408dd86a",
+      "title": "Look below the second line",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-one-more-read-desk.png",
+      "kind": "image",
+      "sha256": "8b3ba350b6c2d2da63307d445913d782ba07f347d3e3e98447f501704ea62082"
+    },
+    {
+      "id": "resource-fbc52cc4ad71b6f27701420a",
+      "title": "An empty line is still a line",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-one-more-read-result.png",
+      "kind": "image",
+      "sha256": "4f35f9428b07880f8da74e4f5a41e3de904a0cabc5e0498449a3db0b139a34bf"
+    },
+    {
+      "id": "resource-dabb34a40dfa8be617c89023",
+      "title": "Try a new number on paper",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-validate-the-note-desk.png",
+      "kind": "image",
+      "sha256": "bd88a64e14a008f1cf48696928a7aef37729ee7b6431587ba32aabdb2b5e6667"
+    },
+    {
+      "id": "resource-f0cee407134f367c6d7e04b6",
+      "title": "One file can replace the number",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-validate-the-note-result.png",
+      "kind": "image",
+      "sha256": "fc13404b88d48fa4992c75cb51cd5cd7d27f859ce2843c1a2d08d947cdc368c2"
+    },
+    {
+      "id": "resource-50b0c4e39ad4c96b0264e2b8",
+      "title": "Two files, one answer",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-reopen-photo-desk.png",
+      "kind": "image",
+      "sha256": "31cc514ca624607bfc5916661e0fe90932f0c15b6fa5d12c667cdb3d2b612e48"
+    },
+    {
+      "id": "resource-70dc6cfd6b6fd8f5f3137af7",
+      "title": "The edition supplies the page",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-reopen-photo-result.png",
+      "kind": "image",
+      "sha256": "b72081b52880104c424100903e89f5c78506999396ccff2228c46e6bc0484be9"
+    },
+    {
+      "id": "resource-42400cf1ee1a831d9ab25f2f",
+      "title": "Predict two things",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-check-replies-desk.png",
+      "kind": "image",
+      "sha256": "6452de1818c54690594f73558f40c0f3183b06bc5cf25fa4815e95c0441126c2"
+    },
+    {
+      "id": "resource-9413098555155941df85374c",
+      "title": "Spot the changed prediction",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-check-replies-result.png",
+      "kind": "image",
+      "sha256": "aca27488f1ba5b48290669184ec0e96fc54986c4d50fa6aec5219b4a6eae326c"
+    },
+    {
+      "id": "resource-c24741805c0499fa817c3c2e",
+      "title": "Follow each visit",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-read-the-walk-desk.png",
+      "kind": "image",
+      "sha256": "2aa6ec1bfdebe0038a6f4cc5876612980f14366e90b2d07b1c44e7a94669b5e4"
+    },
+    {
+      "id": "resource-5db586721fb27753be2ccf99",
+      "title": "Count visits in the terminal",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-read-the-walk-result.png",
+      "kind": "image",
+      "sha256": "e8b96df6e830bbb32f86fc51135b2c7eef316b5e1dec7a392c7d5f6a36f2e239"
+    },
+    {
+      "id": "resource-191a7a76014baa4b8c940502",
+      "title": "Which line should we edit?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-locate-a-bad-stop-desk.png",
+      "kind": "image",
+      "sha256": "a4adddf4617906a0d9765004e96f2a6147a80aec46b7b74ea483c3a43c6a2092"
+    },
+    {
+      "id": "resource-9cce36c1aa8f1b9f8e39f1cc",
+      "title": "Where should the cursor go?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-locate-a-bad-stop-result.png",
+      "kind": "image",
+      "sha256": "afb3fc9529591df650a2c44097fdb286b9d01419a4baebfed27d7e786d3b49b3"
+    },
+    {
+      "id": "resource-d0d4f2912a129a262351be1b",
+      "title": "The card has eight places",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-eight-stops-desk.png",
+      "kind": "image",
+      "sha256": "5b3af9c2626ceb7eaeafacf442acf124d50a0c9c8d92c3d2a9b28ca7802cb89b"
+    },
+    {
+      "id": "resource-a64ca03d6c2a59885496505d",
+      "title": "Read once more",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-eight-stops-result.png",
+      "kind": "image",
+      "sha256": "b03da0624c956708c2c0287e3ef1c508b345d2d8eea7b5326606074b723fffc0"
+    },
+    {
+      "id": "resource-5490ea88483124428012ed39",
+      "title": "Use a separate sheet",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-keep-the-walk-desk.png",
+      "kind": "image",
+      "sha256": "f3c2f4f13ac012beb47eb366e9954f348158c18b6b3c08979aa59d8399d66586"
+    },
+    {
+      "id": "resource-706d57ee39c6ddf50bb5d363",
+      "title": "Which route is in use?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-keep-the-walk-result.png",
+      "kind": "image",
+      "sha256": "382e3e5988f59676766178cd74d4d78be99617af78eb4ecec33d58b2e921be1d"
+    },
+    {
+      "id": "resource-00f3f9e303ea31be3ae05a8a",
+      "title": "Find the page in each guide",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-print-the-itinerary-desk.png",
+      "kind": "image",
+      "sha256": "fd294378a2ae72f1cc828f48dd6fcf94de038bb3a100328a382935c34e94ec76"
+    },
+    {
+      "id": "resource-674ed529698bd02650673744",
+      "title": "One row for every visit",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-print-the-itinerary-result.png",
+      "kind": "image",
+      "sha256": "79608a8447dbca8bc2fe753f2867abb0c0211cbb3c09f0636ae16b64e3edb7ab"
+    },
+    {
+      "id": "resource-a34ec77f434d559e7ebfe547",
+      "title": "Read from the other end",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-save-the-return-desk.png",
+      "kind": "image",
+      "sha256": "e9b0e2cc683ececc6c0caf71b28e105b15893ae5a5279d754e45aac1630f0e0e"
+    },
+    {
+      "id": "resource-190b1b0d29fbcb194e0ac8ba",
+      "title": "Compare the middle stops",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/saved-save-the-return-result.png",
+      "kind": "image",
+      "sha256": "ffb118a707632b9370b8920529ae86b4f38545572cc6c159cc267b08335d1aa8"
+    },
+    {
+      "id": "resource-bf49b13f1015efdf7e3506f2",
+      "title": "saved-mark.h — Return a specific result for a single reception bookmark.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/saved-mark.h",
+      "kind": "example",
+      "sha256": "251ff7c438021782a46798806d1a05b53806f12008e74487be8ccb5481551343"
+    },
+    {
+      "id": "resource-4ef29ee0abd5f5398a79fbb2",
+      "title": "saved-mark.c — Accept one complete two-line reception bookmark before changing the caller’s number.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/saved-mark.c",
+      "kind": "example",
+      "sha256": "a8a4d7a4722ea0c9e1af9c90fd2b890803ed89f330e5722699aad7aa5c0e759b"
+    },
+    {
+      "id": "resource-3178daeabe042cb1d9ca1366",
+      "title": "route-file.h — Describe the order of a short reception tour and identify a rejected input line.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/route-file.h",
+      "kind": "example",
+      "sha256": "7052fca0b376099b287da0fb0a422d835c2297059e78af1b2c7efbb004a22212"
+    },
+    {
+      "id": "resource-ff8bc2b68c7304882684902e",
+      "title": "route-file.c — Collect a bounded set of picture numbers without dropping a return visit.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/route-file.c",
+      "kind": "example",
+      "sha256": "d3af6d33d500a5c7d7eb7b4e387ab69e831f83b0abc3271cdc92508d54acdaf6"
+    },
+    {
+      "id": "resource-440e1da81b57427ddebc1799",
+      "title": "extra-mark.txt — Expose the third line that a two-read bookmark preview would miss.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/extra-mark.txt",
+      "kind": "example",
+      "sha256": "3018194921a1e4c03447a7c7659759e2bbff3e0f62826a9d436c0a52eac43f15"
+    },
+    {
+      "id": "resource-5c3af1a8d46c55d117e8dd48",
+      "title": "letter-mark.txt — Require a full decimal number in a saved request.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/letter-mark.txt",
+      "kind": "example",
+      "sha256": "2d9ba0446c2583e13259d5665f71982e2a1d436f37b7fcd26bd2dcff558b7d7b"
+    },
+    {
+      "id": "resource-43c7cde16390c1edeae5d844",
+      "title": "studio-mark.txt — Keep the identical studio number out of a reception lookup.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/studio-mark.txt",
+      "kind": "example",
+      "sha256": "2a2f61489b8a2a68be670ba97d6bb084fe85d87ff03dbf74b531222e57841ebf"
+    },
+    {
+      "id": "resource-dc109faaf371faa655f4b6b8",
+      "title": "walk-marks.txt — Keep each stop in the order requested, including a return visit.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/walk-marks.txt",
+      "kind": "example",
+      "sha256": "3986d16f5a9c79439d38c62701c3a6af42f11d76166cf12fb4d9d15143f27ee3"
+    },
+    {
+      "id": "resource-408f11db73e106e2ff2c8651",
+      "title": "torn-route.txt — Exercise a rejected stop after two valid entries.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/torn-route.txt",
+      "kind": "example",
+      "sha256": "74d5a99c423f685c633bde9482f6437999ea94c3720958c51c0e62860ff08d3d"
+    },
+    {
+      "id": "resource-f5a24f6de6ebb4068c6d4940",
+      "title": "long-route.txt — Show the first rejected stop beyond the eight-stop limit.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/long-route.txt",
+      "kind": "example",
+      "sha256": "4900f697e93c77d079345331ac973e25c39d338b2a4941fa5783c0d9dd165d92"
+    },
+    {
+      "id": "resource-683457be273a92666ee165be",
+      "title": "full-route.txt — Check that exactly eight stops can be read before the end of the file.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/full-route.txt",
+      "kind": "example",
+      "sha256": "0c537d74edebf388025bd081926d26f656155ab060f681e8dcebb1a8b4f0eeb9"
+    },
+    {
+      "id": "resource-74f7b5ea120e66208bd8bbd9",
+      "title": "no-stops.txt — Distinguish a named guide with no visits from a missing guide.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/no-stops.txt",
+      "kind": "example",
+      "sha256": "fd7c72a3389e65158c1226204a8c470ffe83d0f324c9c68d503e953c57d351c5"
+    },
+    {
+      "id": "resource-f2b52b040e79b5c96ea7d337",
+      "title": "save-one-mark.c — Create a readable two-line bookmark in a new file and check the last write.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/save-one-mark.c",
+      "kind": "example",
+      "sha256": "cd89b8fcb6a5005d0b7d8ae69191a1c5daa96cb342930c25ee9f60e745adbaff"
+    },
+    {
+      "id": "resource-ff8877f0f5142dee0bb6ffde",
+      "title": "read-one-mark.c — Read two lines into distinct records and check both results before using the text.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/read-one-mark.c",
+      "kind": "example",
+      "sha256": "ff6ab696dcdb3a0a52e8e36b3240ea390e2a5bb3d1488889e6e11c7491ac410d"
+    },
+    {
+      "id": "resource-23196bc707a8be8ef747f20f",
+      "title": "one-more-read.c — Read once beyond the two required rows and distinguish the end of input from an extra row or an error.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/one-more-read.c",
+      "kind": "example",
+      "sha256": "581c92221b2f1781654f1cc88c97c4c2b7586ac6067e06f63992ce6075adfa42"
+    },
+    {
+      "id": "resource-48ea17b41bd2e156edb4d5c1",
+      "title": "validate-the-note.c — Test a candidate bookmark completely before changing the caller’s saved ID.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/validate-the-note.c",
+      "kind": "example",
+      "sha256": "6c6808751c6555cd141d172bcfcd2ad5a510139b00dc1fd7d112de22497430ae"
+    },
+    {
+      "id": "resource-3a623c7438a3dec141cc644a",
+      "title": "reopen-photo.c — Read a saved photograph ID and look up its current position in a revised guide.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/reopen-photo.c",
+      "kind": "example",
+      "sha256": "10cdc38610f4be9e0c86cde2a1002827bfe76b343e952edacd05999c81ed8cda"
+    },
+    {
+      "id": "resource-1491682a8cc7e1fd436a5548",
+      "title": "check-replies.c — Compare each actual reply and retained ID with a prediction made before the run.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/check-replies.c",
+      "kind": "example",
+      "sha256": "039f9d683bb13e82f1db6b4875ec837ebc590c71e9a15e84d3eab525e1becc3c"
+    },
+    {
+      "id": "resource-9060f7d88c85d589292d06d6",
+      "title": "read-the-walk.c — Follow the stops in a file and preserve the return journey.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/read-the-walk.c",
+      "kind": "example",
+      "sha256": "f264a4649a683120a8d89d957200ca3be482dd8dc751fa82b17061445633e81f"
+    },
+    {
+      "id": "resource-f083a15796489078435a8ed3",
+      "title": "locate-a-bad-stop.c — Report a file line precisely when a route has a heading or a missing stop.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/locate-a-bad-stop.c",
+      "kind": "example",
+      "sha256": "c84eff9b448b2a8ae5416ded23b88b8490de9fddf7de16776f0ec8bc3c7f18be"
+    },
+    {
+      "id": "resource-9baa6eb21eec15035a797897",
+      "title": "eight-stops.c — Accept eight stops and refuse a ninth before writing outside the array.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/eight-stops.c",
+      "kind": "example",
+      "sha256": "4414e84342bff74129d4372c4d7f0feb7651c55f6e49297e501518e937154a8d"
+    },
+    {
+      "id": "resource-0148e394b0c96ebdcae6217f",
+      "title": "keep-the-walk.c — Use a temporary route so a partial reading cannot replace the current walk.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/keep-the-walk.c",
+      "kind": "example",
+      "sha256": "1d6bf9fcbf253d148c24dcd91a0a7a09540b48176ae28feaef0cae33542f6d75"
+    },
+    {
+      "id": "resource-eef2b9d52d8c6f129a73002f",
+      "title": "print-the-itinerary.c — Find each stop in two guides without renumbering a missing photograph.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/print-the-itinerary.c",
+      "kind": "example",
+      "sha256": "6479068c8735bf09930a3e52fe138d6316e776ecc2ec9e80e2c801ec3d655630"
+    },
+    {
+      "id": "resource-e7ae7517339f2fdf8b9dfc22",
+      "title": "save-the-return.c — Write a reverse route to a fresh file and compare every stop after reopening it.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/save-the-return.c",
+      "kind": "example",
+      "sha256": "156b24a1b2d7fe8a7fcbd1c588b4a4a12c5df4c31aaef700ba51a9299825ceee"
+    },
+    {
+      "id": "resource-cfa5eaa5f916943924a93625",
+      "title": "Try the photograph viewer at your desk",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/simple-steps/try-the-viewer.md",
+      "kind": "guide",
+      "sha256": "8a69f7c2e7a9dd962b73933469e22863c964e2a8fbedd328cfbdef72d42dfcc6"
+    },
+    {
+      "id": "resource-a0bc7c07d35576e3cf838037",
+      "title": "Office conversation 297 — Why did Back skip seven pages?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/297-last-view.md",
+      "kind": "guide",
+      "sha256": "a197c4261d65273a1e35d19c733e2d9c5a6dd452ac151f4e8948a1fb6606e88f"
+    },
+    {
+      "id": "resource-1b3668a420221c4cfad80208",
+      "title": "Office conversation 298 — How can zero mean two different things?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/298-empty-view.md",
+      "kind": "guide",
+      "sha256": "2552706cfdf9468784d697015d5d615c61e745414a97144dd309d7d44c15f2f2"
+    },
+    {
+      "id": "resource-055376638147fedf5931a8fc",
+      "title": "Office conversation 299 — Which button should light up first?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/299-edge-buttons.md",
+      "kind": "guide",
+      "sha256": "c9ab5520bc9d3231cd45ac230658c46f2acb19c8a6591930c9daacfb9839a7c9"
+    },
+    {
+      "id": "resource-6fca5d77a4f0bade66fb8b29",
+      "title": "Office conversation 300 — Did Back work if the picture stayed the same?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/300-same-again.md",
+      "kind": "guide",
+      "sha256": "303e48719ee6548d1e820a91acf024d35d5011de0f58c45f79d6dd74f953e297"
+    },
+    {
+      "id": "resource-cdb15855559e9efcafa7a3a5",
+      "title": "Office conversation 301 — What happened to the photograph I could go forward to?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/301-new-direction.md",
+      "kind": "guide",
+      "sha256": "034ed244a80c9c4a74d4c0590f09a89a10095ec079094c4f7719ab6e28c9a086"
+    },
+    {
+      "id": "resource-a350306d403b30be1960795e",
+      "title": "Office conversation 302 — Where can I put a fifth photograph?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/302-recent-four.md",
+      "kind": "guide",
+      "sha256": "9f9abc54251c9ec98c9f042f5c8f8d21af4ffaead72b9ea7aae1f97b6707ecc1"
+    },
+    {
+      "id": "resource-c595581ceaa1b3170f5df938",
+      "title": "Office conversation 303 — Why did your Back button move my picture?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/303-second-desk.md",
+      "kind": "guide",
+      "sha256": "c1bab881389008cbaae7dbec2d9cd2b8fe6352320613fc61956599afdb3ca9e6"
+    },
+    {
+      "id": "resource-2fdb3518978cedbd7e7bc1d4",
+      "title": "Office conversation 304 — How does the viewer know whether I want a photo or a button?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/304-open-a-visit.md",
+      "kind": "guide",
+      "sha256": "7e0c8513bb116a6f08ae8abb9857ba1258a8b591daad3085393a7956c5918392"
+    },
+    {
+      "id": "resource-3b6976c37e0e9f51a92ceb0b",
+      "title": "Office conversation 305 — Can I still go forward after a typing mistake?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/305-protect-forward.md",
+      "kind": "guide",
+      "sha256": "78938b094b478852195c87ce81779e624d028020962f16551362d3966688fd9b"
+    },
+    {
+      "id": "resource-da5e3e1eddde782b09c52f15",
+      "title": "Office conversation 306 — Will my old bookmark bring back the whole afternoon?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/306-resume-the-strip.md",
+      "kind": "guide",
+      "sha256": "cd315a65f9cddc3d4bb8615ab3c20ea90166342cc5b15d71ed0b802d2f5c705e"
+    },
+    {
+      "id": "resource-a293c043a0886f0e159c9643",
+      "title": "Office conversation 307 — Why can I only go back three times on a five-stop walk?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/307-replay-the-walk.md",
+      "kind": "guide",
+      "sha256": "7d97c9d8e73c3adac82199fd80ceccd9bd77272222240a037f618832880a0651"
+    },
+    {
+      "id": "resource-768f58f86b0cdeb520c89813",
+      "title": "Office conversation 308 — Can I use Back and Forward myself now?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/308-photo-console.md",
+      "kind": "guide",
+      "sha256": "39f5d675bb874c2ea88985ab8e33236983fa57c6d9978254b89d6d1f2ae2ccfe"
+    },
+    {
+      "id": "resource-e2508450b03852f72bc5af7b",
+      "title": "Three visits in order",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-last-view-desk.png",
+      "kind": "image",
+      "sha256": "254c6ec0ebae75f3908c6d64b3aeef591bad001d2dd2c5201b5a2664236622be"
+    },
+    {
+      "id": "resource-19b110e0b438e22cf4b6f9a0",
+      "title": "Read the numbers under the clip",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-last-view-result.png",
+      "kind": "image",
+      "sha256": "3750badf61b35ab8c8b074668927d23e913e8b7e7d3694bc1124b9ff959d1274"
+    },
+    {
+      "id": "resource-15f66252b85634c29622effc",
+      "title": "First visit",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-empty-view-desk.png",
+      "kind": "image",
+      "sha256": "df44215318af165a06200dc35b6434bd9b5f9cdf289dee14d20cbb0858c4c719"
+    },
+    {
+      "id": "resource-81b3ec698d2cfb0135b1767f",
+      "title": "What can we display?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-empty-view-result.png",
+      "kind": "image",
+      "sha256": "5e1a764f17972ed30920f53d804ac0a4b2fe4307f56404288d501097ca830e34"
+    },
+    {
+      "id": "resource-f47feb81bb5f2ecfe71b96b3",
+      "title": "Where can I go?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-edge-buttons-desk.png",
+      "kind": "image",
+      "sha256": "9f5abeaf3c612da2f4f48c2e8247e67d594951b476fa1415a73cde4c8c4305c5"
+    },
+    {
+      "id": "resource-0102430ac28905073219f8ac",
+      "title": "Read the four replies",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-edge-buttons-result.png",
+      "kind": "image",
+      "sha256": "e8ea9dee36bc7e1c60244aaebe2030750ca1e8773fc4b42efd23ff8cd00af696"
+    },
+    {
+      "id": "resource-aa118fc5840df568d3d25ef5",
+      "title": "Two cards for photograph 17",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-same-again-desk.png",
+      "kind": "image",
+      "sha256": "f28e03d1da0f403683ce0869498cd24812a2589b60111121e73b1bd41a36f2d7"
+    },
+    {
+      "id": "resource-d285cbb558f93838b1ede82d",
+      "title": "Use the counter",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-same-again-result.png",
+      "kind": "image",
+      "sha256": "61cddf6b593f37e3c18ad52b0c86ee7415db9c22b36958ee122a13841e822d4b"
+    },
+    {
+      "id": "resource-9f9e4360a275129092c6b641",
+      "title": "Before opening the ramp",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-new-direction-desk.png",
+      "kind": "image",
+      "sha256": "057345b3aef943f8c2e212fa806c4c789de1528864aadc1144913bef01181542"
+    },
+    {
+      "id": "resource-169af571be1767be8f53445b",
+      "title": "A different path",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-new-direction-result.png",
+      "kind": "image",
+      "sha256": "7275b155474b978517a1ef1d789e99450751b11c7f9f8c0573a8a4796e5238e6"
+    },
+    {
+      "id": "resource-f143b88f06a80fb9d7111dae",
+      "title": "The four places are full",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-recent-four-desk.png",
+      "kind": "image",
+      "sha256": "a52cc408f28dce652481b312bd6f5989e91b7d33ff7a20b8dfc627dc8d77d494"
+    },
+    {
+      "id": "resource-79131e4e5783167f10d285e3",
+      "title": "Move the retained visits left",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-recent-four-result.png",
+      "kind": "image",
+      "sha256": "e0c2e1693fcb8e220da339909cf7a1969593d163ce9353575aa37ad616b50fe5"
+    },
+    {
+      "id": "resource-906620f89ba584796d840d88",
+      "title": "Two names for one strip",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-second-desk-desk.png",
+      "kind": "image",
+      "sha256": "6ac5559fa3bdefd0066f21f70ca5bd33560f78436780c775cdce42f133e3a5f5"
+    },
+    {
+      "id": "resource-0a8f86d01444ae4226c62d7e",
+      "title": "Two independent positions",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-second-desk-result.png",
+      "kind": "image",
+      "sha256": "77b0adb11fe4229aede78dc8e68234c21944fce016eb9efa16ca4cc48be41547"
+    },
+    {
+      "id": "resource-07a0fe840463baf32f456850",
+      "title": "Decide what to do",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-open-a-visit-desk.png",
+      "kind": "image",
+      "sha256": "4f8b71c1487bcb24a22850de21d23933f4b68d1023dfeb23887d432ab66af08f"
+    },
+    {
+      "id": "resource-8337290fc13edc22a2f8dcd3",
+      "title": "A page for every request",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-open-a-visit-result.png",
+      "kind": "image",
+      "sha256": "1e0d8bc75f4df55a4a1e388ad69b664420810d1418eb4ab378ab7c85da727f6d"
+    },
+    {
+      "id": "resource-d7bce9dd570703f1b165449d",
+      "title": "Separate the two questions",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-protect-forward-desk.png",
+      "kind": "image",
+      "sha256": "0cb82851a31b3733e6dfc03a6ad501ac5f002bffb99933121b4f80458361fd4b"
+    },
+    {
+      "id": "resource-b0460237818e9805fde37754",
+      "title": "Try Forward after each refusal",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-protect-forward-result.png",
+      "kind": "image",
+      "sha256": "9f243e8f4c6651525115c70e9bfbf7b18912a8400b26236206d440042da3ca95"
+    },
+    {
+      "id": "resource-0a186371870d696f0914a4bc",
+      "title": "What was saved?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-resume-the-strip-desk.png",
+      "kind": "image",
+      "sha256": "9c1870fcd8dcda4d354b75e60cf375b3b0ab0e88979f15e92bfd09a4d430ee72"
+    },
+    {
+      "id": "resource-699ade8f3b07b7ca3a0775f1",
+      "title": "The first visit today",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-resume-the-strip-result.png",
+      "kind": "image",
+      "sha256": "834385c8fc62fbf8bc5cbd5ded76c29d980f94c56dc236e2b949829dfe46be24"
+    },
+    {
+      "id": "resource-8d7ddff3985ad3640d1d719a",
+      "title": "The last four visits",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-replay-the-walk-desk.png",
+      "kind": "image",
+      "sha256": "51c77b37557464a8b68c4735762d8031c925bffce4340b6fd9c171836e429be2"
+    },
+    {
+      "id": "resource-6cbd62752447b35f7c3730e6",
+      "title": "How far can we go back?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-replay-the-walk-result.png",
+      "kind": "image",
+      "sha256": "db96d99d8d1a2c1b43c7a5e71d8b71019e3624d556fbf9be1bed116a76aaf33b"
+    },
+    {
+      "id": "resource-7bccf87c48650f017b722e24",
+      "title": "Type one request per line",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-photo-console-desk.png",
+      "kind": "image",
+      "sha256": "2d4ad629574418302b8d0c4488dda22970bacf718381176afb0122e97be405ec"
+    },
+    {
+      "id": "resource-babe166878b92adcbf4b201d",
+      "title": "Compare two endings",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/trail-photo-console-result.png",
+      "kind": "image",
+      "sha256": "6b2d07a4a2f72459b7348bd2596e38eb909c555988dafa9fa184ea87de463c05"
+    },
+    {
+      "id": "resource-7f7396a40da5ce65ceb1ce4a",
+      "title": "photo-trail.h — Keep the four most recent visits and a position in one reception guide.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/photo-trail.h",
+      "kind": "example",
+      "sha256": "2b356bc1f2bebaf129fe6a6255da49525b4b610a845a82178010fac3442f1f14"
+    },
+    {
+      "id": "resource-63871b5bc0f8027dc985d0aa",
+      "title": "photo-trail.c — Move between visits and start a new forward path only when the reader makes a choice.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/photo-trail.c",
+      "kind": "example",
+      "sha256": "e80a83cd21b1453ed6e4d3b8558312a13e733615595aee4e8e49d52fc0af851f"
+    },
+    {
+      "id": "resource-1420a7d79295ea985ac6c62c",
+      "title": "browse-photo.h — Define a viewer command for a single loaded edition of the reception guide.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/browse-photo.h",
+      "kind": "example",
+      "sha256": "f29406f60395ca0e389822122ac94c56f910eeaea7174bd5b07a7d9c309e790e"
+    },
+    {
+      "id": "resource-264a69d51f8a5f228e6cb580",
+      "title": "browse-photo.c — Keep a failed request from moving the viewer or replacing its forward visits.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/browse-photo.c",
+      "kind": "example",
+      "sha256": "57fd05228c9e872ba24ea75cabc589f2c579130de3ce3d26684c1e6913b15c83"
+    },
+    {
+      "id": "resource-4336c25045e541cec38abe49",
+      "title": "last-view.c — Separate the order in which photos are viewed from their printed page numbers.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/last-view.c",
+      "kind": "example",
+      "sha256": "4bb838c8d18129d22c45dd666030642ec386f0cc387f262144fbeed1a811e7d2"
+    },
+    {
+      "id": "resource-a303fded467016c6f3d8f8f1",
+      "title": "empty-view.c — Use the number of visits to decide whether there is a photograph to show.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/empty-view.c",
+      "kind": "example",
+      "sha256": "6694bdb7e486d960156b5fe82b77c883f5db28d137a0a0c456bd7890d293872e"
+    },
+    {
+      "id": "resource-6a591d452a57f348e8060b95",
+      "title": "edge-buttons.c — Use the result of moving the cursor to recognise the ends of a history.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/edge-buttons.c",
+      "kind": "example",
+      "sha256": "e74ebf4f372c257a2acc64919c048af93b0920b84b20ab77331e90770f3005a1"
+    },
+    {
+      "id": "resource-adb03edbced6d58c9b1e3efb",
+      "title": "same-again.c — Distinguish an occurrence in the history from the photograph it refers to.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/same-again.c",
+      "kind": "example",
+      "sha256": "5fb2f00ef0e4e2f5df1eaa61998ef78fdda8e26b02380d139fbe50406ca8f078"
+    },
+    {
+      "id": "resource-51cdd0212ebc5ddf1419d524",
+      "title": "new-direction.c — Trace how a new visit replaces the remaining forward entries.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/new-direction.c",
+      "kind": "example",
+      "sha256": "40a8c6f79de12695f8ceac56ffc7db0c68fa35b9da0d7c1a18fa11819a200fe8"
+    },
+    {
+      "id": "resource-ffa20bcafe7d402497d292d0",
+      "title": "recent-four.c — Move the retained visits one place left in the correct order.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/recent-four.c",
+      "kind": "example",
+      "sha256": "975e0751a876e0cdc0c62a75d54e2497fe33879a5266de0984335e28b5f3b21e"
+    },
+    {
+      "id": "resource-d8612fef9ea233250113a57e",
+      "title": "second-desk.c — Compare a pointer to an existing trail with a separate copy containing its own array.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/second-desk.c",
+      "kind": "example",
+      "sha256": "2a4afd41b4fabd95815bf063b5c2e30c4d49158a8ac829b9db0660976f4a082d"
+    },
+    {
+      "id": "resource-0951b2f24fa065fe4e353611",
+      "title": "open-a-visit.c — Recognise two commands and resolve a number before accepting a visit.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/open-a-visit.c",
+      "kind": "example",
+      "sha256": "207e29e6b4132053152d062b936fcbb0d07628814290e065e81a2568cccc932e"
+    },
+    {
+      "id": "resource-0065f1ec9364c3787b79358e",
+      "title": "protect-forward.c — Verify that refused requests leave the active visit and the forward visit available.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/protect-forward.c",
+      "kind": "example",
+      "sha256": "a591a3943f68daf565781acf9e9d3baba42e2fb8f0632aa3434618bbebd76749"
+    },
+    {
+      "id": "resource-de91f8dc5c5c7ea6f4a1135c",
+      "title": "resume-the-strip.c — Read one saved number into a fresh history and show what the file leaves out.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/resume-the-strip.c",
+      "kind": "example",
+      "sha256": "4d89a244204645d7aa6e41261581ef2987102fb406879a0f83b607703d560e3b"
+    },
+    {
+      "id": "resource-b0cbba95fec6a34f68e2637b",
+      "title": "replay-the-walk.c — Distinguish the length of a saved route from the number of recent visits held by a viewer.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/replay-the-walk.c",
+      "kind": "example",
+      "sha256": "36439994cd0cc9bcf01d6ff919455f40d2c7ad06d47873e9398f063e9f552466"
+    },
+    {
+      "id": "resource-b547581d8b88d5c4e76d4930",
+      "title": "photo-console.c — Read commands from the keyboard and combine validation, navigation and page lookup in a terminal viewer.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/photo-console.c",
+      "kind": "example",
+      "sha256": "d66682420b6c1d553a371d2385f228172378dcd3af8a1bf4802004bed314d360"
+    },
+    {
+      "id": "resource-62016e1f58c0e4a04252be24",
+      "title": "Opening a source file from the terminal",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/screenshots/c-average-open-command.png",
+      "kind": "image",
+      "sha256": "552096a67ffaf24b2441d0fcd29d9376564bdbc829a60948ed5f32ffde8ef7c0"
+    },
+    {
+      "id": "resource-286b2c1c1193e4ad4a94a801",
+      "title": "Leave a bookmark for someone else",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/simple-steps/keep-your-place.md",
+      "kind": "guide",
+      "sha256": "7236c6638369bbdaef41495ec34342127b1dd8901153c4d6da8824b9b7cc31c3"
+    },
+    {
+      "id": "resource-2b26b5f8decaf19e35e03427",
+      "title": "Office conversation 309 — Will Save remember the lift or the door?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/309-which-visit.md",
+      "kind": "guide",
+      "sha256": "e913dcc450e00e6778fc353164a72b59f41e23c3637f0b39c8bc5a6765031514"
+    },
+    {
+      "id": "resource-5d09e4a2035c9ebd14fb14bc",
+      "title": "Office conversation 310 — What happens if I press Save twice?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/310-keep-the-door.md",
+      "kind": "guide",
+      "sha256": "d82ba8ded5f629d9945f7465e445f76f26adf75d7498343d693e379ae11cef9b"
+    },
+    {
+      "id": "resource-2396e7d07b7fece92ee29d32",
+      "title": "Office conversation 311 — Can a bookmark be valid but unavailable here?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/311-reopen-at-reception.md",
+      "kind": "guide",
+      "sha256": "d1dcb7c7ac46610ba3bf615776950319a78fba02b49d72293367707c4f96da45"
+    },
+    {
+      "id": "resource-29722526432a14243e89096a",
+      "title": "Office conversation 312 — Can you open my photograph on a fresh screen?",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/videos/scripts/meet-umicom/312-bookmark-viewer.md",
+      "kind": "guide",
+      "sha256": "1e360e3cdbf63187f33d0dc0e6b6adff8f1872a2120056773f623693a089e5a4"
+    },
+    {
+      "id": "resource-adefc239fb87c2774356dd5e",
+      "title": "Save the visible photograph",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/note-which-visit-desk.png",
+      "kind": "image",
+      "sha256": "8d427346b3703e66ef9b0b38262e85bb0b8c26a7d0f17df431f355bf5fb80683"
+    },
+    {
+      "id": "resource-ac543bbffc2937b84f126f55",
+      "title": "Preview before writing",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/note-which-visit-result.png",
+      "kind": "image",
+      "sha256": "c68a52a75be357169149d4e24d8db4491523cecfb522a4dada338ddf71d05fb4"
+    },
+    {
+      "id": "resource-162399350d18cf098b493f09",
+      "title": "A single filename",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/note-keep-the-door-desk.png",
+      "kind": "image",
+      "sha256": "9b0f9dc5155394acc6c5b3ae38438cd947ddffc195d924a9ae4a1141f24ddced"
+    },
+    {
+      "id": "resource-1ed0dcb0b75ac6a22e816f96",
+      "title": "Read back the note",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/note-keep-the-door-result.png",
+      "kind": "image",
+      "sha256": "b8fa7b5d84a775adebb9ed82ca903af3a53f45931fe7fe891c2acbbbdb59d185"
+    },
+    {
+      "id": "resource-f3a774a9a4a737020e9d7154",
+      "title": "Three notes at reception",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/note-reopen-at-reception-desk.png",
+      "kind": "image",
+      "sha256": "7463c9997a9a22fd0a1356323f2c7bb4c5cd242b4dbc6c9d8c84343f31e91028"
+    },
+    {
+      "id": "resource-97543741f39dce1a4584b825",
+      "title": "Check Forward on a copy",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/note-reopen-at-reception-result.png",
+      "kind": "image",
+      "sha256": "c4aa11f8dee794032c47230ffba3431c8934eedf82f60216b55a7316358df557"
+    },
+    {
+      "id": "resource-bccf94f789dbdd8439e6ff3a",
+      "title": "First session",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/note-bookmark-viewer-desk.png",
+      "kind": "image",
+      "sha256": "10b51bbe24099991aeee55d421396bf48bab6728430ee68123b1e1814d1a34a9"
+    },
+    {
+      "id": "resource-b19393540af81e953318c057",
+      "title": "Start the program again",
+      "topic": "computer-to-c-bookmarks",
+      "path": "content/assets/illustrations/office-video/note-bookmark-viewer-result.png",
+      "kind": "image",
+      "sha256": "23243968c4ad48ae15065c8ebd657dab5f3c63630dcfb5a818dbbfe23ea19c36"
+    },
+    {
+      "id": "resource-6839d73c0d6487434b1c4193",
+      "title": "desk-note.h — Offer save and reopen commands for one bookmark in the reception photo viewer.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/desk-note.h",
+      "kind": "example",
+      "sha256": "987419526902a208673fb3d3262711c6fa1d1c93859a6980127e61273a5ea6b2"
+    },
+    {
+      "id": "resource-7006ff4d7b9a4a183bcfe4f9",
+      "title": "desk-note.c — Save the selected photograph without replacing an earlier note and check before reopening it.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/desk-note.c",
+      "kind": "example",
+      "sha256": "332e5c14ec03dde64543dc511333a72db952c7f70ab0822218c933db83cf04eb"
+    },
+    {
+      "id": "resource-648e8a9475465e68eddfd818",
+      "title": "which-visit.c — Read the current selection after Back without moving the history cursor.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/which-visit.c",
+      "kind": "example",
+      "sha256": "467ec696adc140862921aac7aa905a4fe653e28d76c1c5068946cd29ec7e5eea"
+    },
+    {
+      "id": "resource-ac07d2ed04104c7f5ea5a9f7",
+      "title": "keep-the-door.c — Check the first save, refuse replacement and read back the original number.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/keep-the-door.c",
+      "kind": "example",
+      "sha256": "969fbcd9abe9556285a5aa5ed130fc6f7e0d0d6651b0e27a50ef53bf9de95068"
+    },
+    {
+      "id": "resource-91a4d8cf4ab2202ceeb20fd6",
+      "title": "reopen-at-reception.c — Separate a wrong collection, a missing photo and a successful return without losing the current visit.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/reopen-at-reception.c",
+      "kind": "example",
+      "sha256": "97e64558328aa6eaf3d6c763e91350bde54db12e0dd9852130a4b26fc0fc1725"
+    },
+    {
+      "id": "resource-b07680eb0be0f789d108d3e9",
+      "title": "bookmark-viewer.c — Connect the Save and Reopen commands to an interactive viewer and verify the result in a second session.",
+      "topic": "computer-to-c-bookmarks",
+      "path": "labs/native/picture-records/bookmark-viewer.c",
+      "kind": "example",
+      "sha256": "d52832b8fdd9bf6417ce92a1221127905a9f2e01e2f37a6f4dc8332c2179b195"
+    }
+  ]
+}

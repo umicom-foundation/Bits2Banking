@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/85-open-the-list.md
 
 PURPOSE:
-Film the caption demonstration “Did the program open an empty file or the wrong file?”
+Demonstrate the worked example in 17d-open-a-caption-file.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Did the file open successfully?
+
+**Episode 85** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Distinguish a missing file from an empty file
+
+*Islam and Sammy face the office display. Keep the text large enough to read.*
+
+**Islam** “Sammy, I’ve got two runs where I can’t see any text from the file. One says empty file. The other says cannot open file. What’s the difference?”
+
+**Sammy** “Let’s go through it with a file we know we can read first. I’ve used the greeting from our earlier lesson. Which letter would you expect to find at the beginning?”
+
+## 0:25–1:15 · Check the result of each call
+
+*Show [Check the result of each call](../../../assets/illustrations/c-workshop/score-series/17d-trace.svg) on @image1. Follow the successful open down to the empty read.*
+
+**Islam** “A lowercase h. The program’s given me a hundred and four. That’s the character code again, isn’t it?”
+
+**Sammy** “Yes. Now we’ll give it the empty file. Watch the first check. We successfully opened it. It’s only when we try to read the first byte that we find we’re already at the end. There’s no read error, so we can report an empty file.”
+
+**Islam** “And if I give it a name that doesn’t exist, it stops at the first check. We never get as far as reading a byte.”
+
+## 1:15–2:20 · Try three different inputs
+
+*Show [Try three different inputs](../../../assets/illustrations/c-workshop/score-series/17d-result.svg) on @image1. Compare the empty file with the failed open.*
+
+**Sammy** “Exactly. A failed open can have other causes too. Check which folder you’re in, the spelling of the name and whether you have permission to read it.”
+
+**Islam** “When it does open, I see you close it even if the first read gives you nothing.”
+
+**Sammy** “We still have an open stream to close. That’s why we keep the result of the read, close the stream and then decide what to display.”
+
+[Follow the written steps](../../../start/computer-to-c/17d-open-a-caption-file.md) · [Previous episode](84-one-file-name.md) · [Next episode](86-whole-caption.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film the caption demonstration “Did the program open an empty file or the wrong file?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did the program open an empty file or the wrong file?
 
 **Episode 85** · Target 2:40 · Umicom office
@@ -92,3 +135,5 @@ Load [label-empty.png](../../../assets/illustrations/office-video/label-empty.pn
 **Sammy.** Exactly. Keep the picture numbers beside you.
 
 [Work through the example](../../../start/computer-to-c/17d-open-a-caption-file.md) · [Previous episode](84-one-file-name.md) · [Next episode](86-whole-caption.md) · [Opening series](index.md)
+
+-->

@@ -1,0 +1,375 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-revision-c",
+  "title": "Calculations, loops, arrays and files in C",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 4,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-13de9747d2cad74b2bb73377",
+      "title": "Calculations, loops, arrays and files in C",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/index.md",
+      "kind": "guide",
+      "sha256": "498b15d3861beb8d8dba13721f77276c2b9083bde6d407895ab9034b4ed74afd"
+    },
+    {
+      "id": "resource-cb389302d0cee43b4f0b16c8",
+      "title": "Build each example in its own file",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "866d8d55d95aeac2135e61128fbd8c0cea88a39aa2a52e3f0bf2db9a1a7595c9"
+    },
+    {
+      "id": "resource-b6af10a5bf42c64faac8f3b6",
+      "title": "Why does C give two answers for the same division?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/01-revise-orders.md",
+      "kind": "lesson",
+      "sha256": "a6fe26c95029cb6ee5431e21d964e6f6b53f3dc6075e2873d5adfa32a2921635"
+    },
+    {
+      "id": "resource-bc27051fb4e4d7e19c3ba7be",
+      "title": "How do we know whether the input is complete?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/02-revise-draft.md",
+      "kind": "lesson",
+      "sha256": "8db61480c3821221f074e593610c327a1885a8223c36f0cc3534f7a1e8a9dbb7"
+    },
+    {
+      "id": "resource-f317203ca83684e42f0523b6",
+      "title": "How does a while loop keep track of the total?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/03-revise-agree.md",
+      "kind": "lesson",
+      "sha256": "a93670e92a2965c31454091c872edde42b30b4b0e885769f590825957d354aab"
+    },
+    {
+      "id": "resource-95dae0642172717f5f9c1cd9",
+      "title": "Where does an array store the three scores?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/04-revise-limits.md",
+      "kind": "lesson",
+      "sha256": "6373ad5d45a5c0b2c90fb1242f97080919c7a5339d016ea2e8b2b42b4bf51d9f"
+    },
+    {
+      "id": "resource-0233065c0c0d41daef5cec4f",
+      "title": "When does a for loop move to the next element?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/05-revise-show.md",
+      "kind": "lesson",
+      "sha256": "5c703d74425f70c290e3ee1339548cd65fdeb21f6b352dc31f43873d1b51b2de"
+    },
+    {
+      "id": "resource-68a589e1c02166f1ebf10cc0",
+      "title": "What information does a function need?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/06-revise-save.md",
+      "kind": "lesson",
+      "sha256": "9a08d8f61ca99c661e146086786c13fad97258d3f44bc7df08261ecccc2f63bb"
+    },
+    {
+      "id": "resource-d47ed41c3fca4aff3f83fdc2",
+      "title": "How do we write one score per line?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/07-revise-reopen.md",
+      "kind": "lesson",
+      "sha256": "e9489e0f064014e7104d0a8d28d6bb826e1df4604e31fc924266ef1660911517"
+    },
+    {
+      "id": "resource-88a94d43d20c3ac329c724d4",
+      "title": "Can we recover the same mean from the file?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/08-revise-repeat.md",
+      "kind": "lesson",
+      "sha256": "5e7c509fc101e35e599d692a356b89726455f640b69c93a51a57c02273199793"
+    },
+    {
+      "id": "resource-3ea5573f5a1a4dee14fd9976",
+      "title": "Verify a calculation after closing the program",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/check-changes.md",
+      "kind": "guide",
+      "sha256": "400ac2c0fa6e948595cc407237e4d60139ef7802fc86686e3015cb20527a5374"
+    },
+    {
+      "id": "resource-fda50b62bdd427d33cb59ab7",
+      "title": "Why did the fraction disappear?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/885-revise-orders.md",
+      "kind": "guide",
+      "sha256": "ed021b734543b14af356239685a6d6fc0a6b1394bbcaa51a6dd7b9476f1472ba"
+    },
+    {
+      "id": "resource-fe9f64af19992d7ea0efaeca",
+      "title": "What did scanf actually read?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/886-revise-draft.md",
+      "kind": "guide",
+      "sha256": "eaa27ccfa7daf2a7bd7f19a3feec1f7b057f7ea25fa9474408af954ee06be57b"
+    },
+    {
+      "id": "resource-4eb2cbd7668699d313d953b6",
+      "title": "Why does the count start at zero?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/887-revise-agree.md",
+      "kind": "guide",
+      "sha256": "7b74eddd7618e33d09cc946c904fd58a5478ddd2af10454902282914b0086602"
+    },
+    {
+      "id": "resource-d6a94967ca7bb2172887df54",
+      "title": "How do I get the second score back?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/888-revise-limits.md",
+      "kind": "guide",
+      "sha256": "f529b45389842378be38a7f07c5186efb58a5c0a8502f04235b37a2382988b6a"
+    },
+    {
+      "id": "resource-aee59c50e7fddec75008f776",
+      "title": "Why is there no row for index three?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/889-revise-show.md",
+      "kind": "guide",
+      "sha256": "b77987cb2876f01fd7d9a7c74b5f7272f1bafeaf0285af337d48e6f53e71b65f"
+    },
+    {
+      "id": "resource-37f6e0829292e8570060e99b",
+      "title": "Why pass the length with the array?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/890-revise-save.md",
+      "kind": "guide",
+      "sha256": "5adaea8d47f9ba806e58cdd2f6edee3e3b0e89aeaa16e59406a27ce6cdc6016e"
+    },
+    {
+      "id": "resource-1731518d4ea47b449c5721ea",
+      "title": "How do we keep the scores after the program ends?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/891-revise-reopen.md",
+      "kind": "guide",
+      "sha256": "83dafe95aa841666a535baee7662eb89bedd289516b0b6233763fa1b2dbf6068"
+    },
+    {
+      "id": "resource-e781632128121988c2e05d9c",
+      "title": "How does the reader know when to stop?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/892-revise-repeat.md",
+      "kind": "guide",
+      "sha256": "6386d4a49465c4b3b621fc8eb4eac58a62c491a7fd2b061ec8ff80256ba8b7a9"
+    },
+    {
+      "id": "resource-f61d785e7d60c007618e3b20",
+      "title": "From an expression to a file",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-route.png",
+      "kind": "image",
+      "sha256": "283854403b30b23c532d05ceb555de1828374320921ff30a787329772f85842b"
+    },
+    {
+      "id": "resource-39f14eb1066e4b10e362914f",
+      "title": "Divide 178 by three",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-division-before.png",
+      "kind": "image",
+      "sha256": "d90b8c1b98d1a0103246e981de3179721736aeacceb183ea5647d0eb80b48309"
+    },
+    {
+      "id": "resource-9d6a08e17e74f585b595f5b5",
+      "title": "Compare the two results",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-division-after.png",
+      "kind": "image",
+      "sha256": "3081b72ae4a85ec122fdb9b261f13b9535ad5edc5938db6c66601275a641c544"
+    },
+    {
+      "id": "resource-0b3abb87d1860e63e7359a50",
+      "title": "Which branch runs?",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-condition-before.png",
+      "kind": "image",
+      "sha256": "c5ce1d5437bad9e411b72c9aaf5fb74122d4056f05ab3384ff9dbe52a1a35475"
+    },
+    {
+      "id": "resource-50939e8a250dcabf1ffcca5a",
+      "title": "Check the third conversion",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-condition-after.png",
+      "kind": "image",
+      "sha256": "ef4f148f32a5198e9ac387cc61b553c223bfa3a24f0693639d9ce5ca1e425930"
+    },
+    {
+      "id": "resource-ded4b21bf39b488a2ae133df",
+      "title": "The first condition",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-repeat-before.png",
+      "kind": "image",
+      "sha256": "2fa44fdc02bc28366cda8abd417fe5623e46df035d3d3aeea99723ede1185b51"
+    },
+    {
+      "id": "resource-06f25ca655285f0fab870699",
+      "title": "Trace the running total",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-repeat-after.png",
+      "kind": "image",
+      "sha256": "c22c71160067ca8a8f1a1ee84aa7dd468770098c8c6c6feb038bc44e4ffeacc8"
+    },
+    {
+      "id": "resource-33227752af01ae6b5cd18f81",
+      "title": "Count from the start",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-scores-before.png",
+      "kind": "image",
+      "sha256": "634654e4efabe61fd7778842cf52d667b9ca6447537c120594311bedb5565f46"
+    },
+    {
+      "id": "resource-6606a09d89e592b61caa2518",
+      "title": "Read each array element",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-scores-after.png",
+      "kind": "image",
+      "sha256": "6107a5f22df6659d41962b2a5ac12c691b0207462473df29be91e3fef4c125fd"
+    },
+    {
+      "id": "resource-9cb22bf0ba837bd34c9b5377",
+      "title": "Read a for statement",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-iterate-before.png",
+      "kind": "image",
+      "sha256": "9d3a2ac67ac3b97bb1a9ccaf8feb8e08380088925a027e73af815a4e590e555f"
+    },
+    {
+      "id": "resource-a32ff336e857702885837e1d",
+      "title": "Index, score and total",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-iterate-after.png",
+      "kind": "image",
+      "sha256": "e8410770aaf0a9dbfffa21aa6bff6aa40adc20560464ad8266bec96b63868740"
+    },
+    {
+      "id": "resource-40069c1831dc1cf480364dbe",
+      "title": "From arguments to parameters",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-mean-before.png",
+      "kind": "image",
+      "sha256": "5dc4f55c4889cfdec1c8144df72f11c23c4512be41255f68af1c1307ccbf8fe1"
+    },
+    {
+      "id": "resource-8321290b5cdd4de7df822cf6",
+      "title": "A result comes back",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-mean-after.png",
+      "kind": "image",
+      "sha256": "e3ae261b5e4ccdbad3545ca63fd814c1ad3bc4200afdfdb5773699c6eae93743"
+    },
+    {
+      "id": "resource-c86b624bd5f2edeea04a95f0",
+      "title": "From the array to a file",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-save-before.png",
+      "kind": "image",
+      "sha256": "43e1c9e6b1483e5b2621aa308f43b35fc84e714a18800cfc4a4f33517d3631fa"
+    },
+    {
+      "id": "resource-b39a2da0910dbc1b0f727a6c",
+      "title": "Inspect the saved text",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-save-after.png",
+      "kind": "image",
+      "sha256": "6ef7842e0203f7c34e4006bea585a8dde7b8265f93d6f35967f9004c3044c161"
+    },
+    {
+      "id": "resource-9941ef67fa66620fe4bee863",
+      "title": "Decide after each read",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-read-before.png",
+      "kind": "image",
+      "sha256": "a3e85e62a13477ae930f8065b559fd0175d83d0ef3db147cde21194a2edb2331"
+    },
+    {
+      "id": "resource-53dbf475d14f6e4eafcc14b1",
+      "title": "Reopen and calculate",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-average/scores-read-after.png",
+      "kind": "image",
+      "sha256": "49f7f6ee281022157858dff16ac0fbd21a11632e5f48bc89eb9116bad0a89078"
+    },
+    {
+      "id": "resource-5bee3d9116685925e38ad271",
+      "title": "division.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/average/division.c",
+      "kind": "example",
+      "sha256": "ade6784d05f82d3217fb96286cac457266db6e6bde081c5bd704b1fadd3524f3"
+    },
+    {
+      "id": "resource-3be867d0e5b1834d0e04cff3",
+      "title": "condition.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/average/condition.c",
+      "kind": "example",
+      "sha256": "5b414ebabad709e2d854541570b376cc6b3ea6eccd27b8df33bb7980aa0272be"
+    },
+    {
+      "id": "resource-c6590824e95f41150a17951a",
+      "title": "repeat.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/average/repeat.c",
+      "kind": "example",
+      "sha256": "6feea0225ec4c1e61b7811bdac16ba615094499ff3446df5358894489abdb199"
+    },
+    {
+      "id": "resource-a9c36eda79f07a5a4afd2ea6",
+      "title": "scores.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/average/scores.c",
+      "kind": "example",
+      "sha256": "2378b97d39f05c82d679ccde6a21b6cd2c549fb47d0df4f9d46f8788f7099260"
+    },
+    {
+      "id": "resource-73d3d755edc596d891bb9b2f",
+      "title": "iterate.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/average/iterate.c",
+      "kind": "example",
+      "sha256": "dd29fc51faea8878de4e78324c529cc575020fda86527016b584551dfed21624"
+    },
+    {
+      "id": "resource-233ee25ac3150fcbb2f4894e",
+      "title": "mean.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/average/mean.c",
+      "kind": "example",
+      "sha256": "7d78777b39ccf2ac241995902b265065d1656e638a0129cbdfbeee9f5c7d91e4"
+    },
+    {
+      "id": "resource-d651a4bbe9cc5bfd631823f6",
+      "title": "save.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/average/save.c",
+      "kind": "example",
+      "sha256": "10644800d1044eb7cf450a6376879de8828c0c87bc56fc10bc87dadde0c14ec0"
+    },
+    {
+      "id": "resource-456938de7df0accebba165b6",
+      "title": "read.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/average/read.c",
+      "kind": "example",
+      "sha256": "3cef18e6d62de141977a7ab19cb6039995a7dfb52de5a0398f2d9408671a75eb"
+    }
+  ]
+}

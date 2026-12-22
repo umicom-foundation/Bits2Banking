@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/05-start-a-handover-note.md
 
 PURPOSE:
-Stage a short beginner lesson in the Umicom office.
+Identify the input, processing and output involved in entering a single character.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,69 @@ LICENCE:
 MIT
 -->
 
+# What happens when I type a letter?
+
+**Episode 5** · Target 2:16 · Umicom office
+
+**Cast** Sammy (@image2) · Adam (@image4)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Identify the input, processing and output involved in entering a single character.
+
+## 0:00–0:34 · Open a blank document
+
+*Sammy (@image2) opens a text editor. Adam (@image4) points to the writing area.*
+
+**Sammy.** Adam, before you touch the keyboard, have a look at that little line flashing on the screen. What do you think it’s showing you?
+
+**Adam.** Where the letter’s going to appear?
+
+**Sammy.** Let’s find out. Click once in the blank part of the window. Hold down Shift and press A. Now let go of both keys.
+
+## 0:34–1:18 · Trace the input
+
+*Show @image1. Point to the keyboard, then to the processor and memory.*
+
+![A keyboard supplies input, the processor follows instructions and the screen shows A.](../../../assets/illustrations/computer-basics/file-editor-1.png)
+
+**Adam.** There’s my A. Did the keyboard send it straight to the screen?
+
+**Sammy.** There’s a program involved. We’ve opened a text editor. That’s an application for entering and changing text. The keyboard supplies input. The processor follows instructions, and the computer uses memory while the editor is running.
+
+**Adam.** So what would happen if I was typing into the search box instead?
+
+## 1:18–1:52 · Recognise the output
+
+*Switch @image1 to the editor. Point to the letter and then the document title.*
+
+![An untitled document contains only the capital letter A.](../../../assets/illustrations/computer-basics/file-editor-2.png)
+
+**Sammy.** The letter could appear there instead. That’s why we clicked inside the document first. Now find the output.
+
+**Adam.** The letter A. And the screen is the output device.
+
+**Sammy.** Exactly. Look a little higher. What’s the name of the document?
+
+**Adam.** It says untitled.
+
+## 1:52–2:16 · Leave the document open
+
+*Adam moves the pointer away from the letter.*
+
+**Adam.** Have I made a file yet?
+
+**Sammy.** You’ve entered some text. You haven’t chosen a filename or a folder yet. Leave the editor open. I’ll show you how to change the line before we save it.
+
+[Work through the example](../../../lessons/00-getting-started/01-learning-at-your-own-pace.md) · [Previous episode](04-a-look-inside-the-computer.md) · [Next episode](06-edit-one-word.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage a short beginner lesson in the Umicom office.
+
+
+-->
+<!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
 # Can I leave a note on this computer?
 
 **Episode 5** · Target 2:42 · Umicom office  
@@ -51,7 +114,7 @@ Equipment handover
 Item: laptop
 ~~~
 
-**Screen shot · Monitor:**
+**Screen shot · Monitor**
 
 Load [editor-first-note.png](../../../assets/illustrations/office-video/editor-first-note.png) as `@image1`. For Sammy on camera, load your saved reference as `@image2`.
 
@@ -78,3 +141,5 @@ Load [editor-first-note.png](../../../assets/illustrations/office-video/editor-f
 **Continue reading** [Meet your computer and open an application](../../../lessons/00-getting-started/01-learning-at-your-own-pace.md)
 
 [Previous episode](04-a-look-inside-the-computer.md) · [Opening series](index.md) · [Next episode](06-edit-one-word.md)
+
+-->

@@ -152,6 +152,69 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Application languages and rules | `learning-packs/application-language-foundations.json` | 16 |
 | Arrays, graphics and parallel computing | `learning-packs/numerical-graphics-foundations.json` | 14 |
 | From computers to C | `learning-packs/computer-to-c.json` | 70 |
+| Memory addresses and pointers in C | `learning-packs/computer-to-c-pointers.json` | 37 |
+| Reading and validating records in C | `learning-packs/computer-to-c-records.json` | 48 |
+| Editing records in C | `learning-packs/computer-to-c-editing.json` | 40 |
+| Adding records in C | `learning-packs/computer-to-c-growing.json` | 48 |
+| Finding photographs by caption in C | `learning-packs/computer-to-c-lookup.json` | 34 |
+| Finding bookmarked photographs in C | `learning-packs/computer-to-c-bookmarks.json` | 44 |
+| Managing named bookmarks in C | `learning-packs/computer-to-c-named-marks.json` | 41 |
+| Finding bookmarks by part of a name in C | `learning-packs/computer-to-c-partial-names.json` | 41 |
+| Finding two words on one bookmark in C | `learning-packs/computer-to-c-two-words.json` | 9 |
+| Finding photographs by date in C | `learning-packs/computer-to-c-photo-dates.json` | 33 |
+| Reading the camera clock in C | `learning-packs/computer-to-c-camera-clock.json` | 13 |
+| Comparing two cameras in C | `learning-packs/computer-to-c-two-cameras.json` | 9 |
+| Saving a print report in C | `learning-packs/computer-to-c-print-report.json` | 9 |
+| Matching photo numbers to captions in C | `learning-packs/computer-to-c-match-photos.json` | 25 |
+| Checking a print order in C | `learning-packs/computer-to-c-photo-approvals.json` | 9 |
+| Testing the caption checker in C | `learning-packs/computer-to-c-caption-tests.json` | 9 |
+| Comparing files line by line in C | `learning-packs/computer-to-c-compare-lines.json` | 17 |
+| Comparing long lines in C | `learning-packs/computer-to-c-long-lines.json` | 13 |
+| Testing a file comparison in C | `learning-packs/computer-to-c-line-tests.json` | 13 |
+| Finding an extra line in C | `learning-packs/computer-to-c-align-lines.json` | 9 |
+| Your first C program on Windows | `learning-packs/first-workspace.json` | 8 |
+| C fundamentals and data structures | `learning-packs/visitor-desk-c.json` | 22 |
+| Read and validate three scores in C | `learning-packs/reading-input-c.json` | 18 |
+| Store scores in an array of structures | `learning-packs/visitor-rows-c.json` | 9 |
+| Read a line of text from a file | `learning-packs/visitor-files-c.json` | 9 |
+| Select a branch with switch | `learning-packs/visitor-menu-c.json` | 9 |
+| Find a substring in C | `learning-packs/visitor-search-c.json` | 9 |
+| Compare complete words in a string | `learning-packs/visitor-words-c.json` | 9 |
+| Use an index to read a search result | `learning-packs/visitor-results-c.json` | 9 |
+| Display a score in a GTK window | `learning-packs/visitor-window-c.json` | 9 |
+| Update a label in a GTK callback | `learning-packs/visitor-refresh-c.json` | 9 |
+| Halve a sorted search interval | `learning-packs/visitor-index-c.json` | 9 |
+| Find the first value at least as large as a key | `learning-packs/visitor-prefix-c.json` | 9 |
+| Print part of an array | `learning-packs/visitor-pages-c.json` | 9 |
+| Move through an array with a button | `learning-packs/visitor-controls-c.json` | 9 |
+| Count occurrences in an array | `learning-packs/visitor-counts-c.json` | 9 |
+| Save a table of scores as text | `learning-packs/visitor-save-c.json` | 9 |
+| Set the limits of a GTK control | `learning-packs/visitor-review-c.json` | 9 |
+| Find every occurrence of a character | `learning-packs/visitor-choice-c.json` | 9 |
+| Change a copy without changing the array | `learning-packs/visitor-amend-c.json` | 9 |
+| Select a position in GTK | `learning-packs/visitor-pick-c.json` | 9 |
+| Keep the original index when sorting | `learning-packs/visitor-reference-c.json` | 9 |
+| Read integers from a stream | `learning-packs/visitor-register-c.json` | 9 |
+| Compare arrays element by element | `learning-packs/visitor-compare-c.json` | 9 |
+| Pass values and addresses to a function | `learning-packs/visitor-recheck-c.json` | 9 |
+| Check an array index before use | `learning-packs/visitor-confirm-c.json` | 9 |
+| Copy a stream one byte at a time | `learning-packs/visitor-write-c.json` | 9 |
+| Display a mean on request | `learning-packs/visitor-approval-c.json` | 9 |
+| Test a mean with known answers | `learning-packs/visitor-tests-c.json` | 9 |
+| Inspect command-line arguments | `learning-packs/visitor-command-c.json` | 9 |
+| Check a sorted result | `learning-packs/visitor-verify-c.json` | 10 |
+| Diagnose a search that skips the last element | `learning-packs/visitor-repair-c.json` | 9 |
+| Inspect a running total in GDB | `learning-packs/visitor-debug-c.json` | 9 |
+| Compare C strings by content | `learning-packs/visitor-fields-c.json` | 9 |
+| Recognise the end of an input line | `learning-packs/visitor-lines-c.json` | 10 |
+| Pass a printing function as an argument | `learning-packs/visitor-printer-c.json` | 10 |
+| Stop a traversal when a callback reports a match | `learning-packs/visitor-receipts-c.json` | 10 |
+| Save one value and reopen the file | `learning-packs/visitor-slip-c.json` | 9 |
+| Read back an array of scores | `learning-packs/visitor-book-c.json` | 9 |
+| Validate complete lines before storing scores | `learning-packs/visitor-restore-c.json` | 9 |
+| Command-line arguments in C | `learning-packs/visitor-snapshot-c.json` | 9 |
+| Introduction to C Programming | `learning-packs/visitor-recovery-c.json` | 9 |
+| Calculations, loops, arrays and files in C | `learning-packs/visitor-revision-c.json` | 9 |
 | RISC-V Assembly in a Linux terminal | `learning-packs/computer-to-c-riscv64.json` | 18 |
 | Count classroom supplies in C | `learning-packs/classroom-stock.json` | 5 |
 | Learning C foundations | `learning-packs/c-language-foundations.json` | 5 |
@@ -1076,4 +1139,131 @@ The Practice by course collection reports the number of exercises. Open its guid
 
 <!-- Retain the previous issue for comparison. The current computer course adds seven lessons on captions and file input.
 | From computers to C | `learning-packs/computer-to-c.json` | 63 |
+-->
+
+<!-- The original count covers the address lessons and both comparisons. Retain it for reference before the six lessons on allocated storage.
+| Memory addresses and pointers in C | `learning-packs/computer-to-c-pointers.json` | 20 |
+-->
+
+<!-- Retain the count after allocation for comparison. The current list also covers selection, callbacks and ordering.
+| Memory addresses and pointers in C | `learning-packs/computer-to-c-pointers.json` | 26 |
+-->
+
+<!-- Keep the count for the first three sections. The current table includes the four lessons on file streams.
+| Memory addresses and pointers in C | `learning-packs/computer-to-c-pointers.json` | 33 |
+-->
+
+<!-- Preserve the count before adding six lessons on CSV punctuation and round trips.
+| Reading and validating records in C | `learning-packs/computer-to-c-records.json` | 28 |
+-->
+
+<!-- Preserve the count before adding the complete picture list exercises.
+| Reading and validating records in C | `learning-packs/computer-to-c-records.json` | 34 |
+-->
+
+<!-- Preserve the count before adding the catalogue search lessons.
+| Reading and validating records in C | `learning-packs/computer-to-c-records.json` | 40 |
+-->
+
+<!-- Preserve the count before adding the two selection lessons.
+| Reading and validating records in C | `learning-packs/computer-to-c-records.json` | 46 |
+-->
+
+<!-- Retain the earlier count before the second-editor exercises expanded the unit.
+| Editing records in C | `learning-packs/computer-to-c-editing.json` | 22 |
+-->
+
+<!-- Retain the earlier count before the visitor guide expanded the unit.
+| Editing records in C | `learning-packs/computer-to-c-editing.json` | 32 |
+-->
+
+<!-- Retain the earlier count before the shorter proof expanded the unit.
+| Adding records in C | `learning-packs/computer-to-c-growing.json` | 26 |
+-->
+
+<!-- Retain the earlier count before the caption index expanded the unit.
+| Adding records in C | `learning-packs/computer-to-c-growing.json` | 33 |
+-->
+
+<!-- Retain the earlier count before the search project expanded the unit.
+| Adding records in C | `learning-packs/computer-to-c-growing.json` | 40 |
+-->
+
+<!-- Retain the earlier count before the reprint exercise expanded the unit.
+| Finding photographs by caption in C | `learning-packs/computer-to-c-lookup.json` | 14 |
+-->
+
+<!-- Retain the earlier count before the proof exercise expanded the unit.
+| Finding photographs by caption in C | `learning-packs/computer-to-c-lookup.json` | 21 |
+-->
+
+<!-- Retain the earlier count before the printed index expanded the unit.
+| Finding photographs by caption in C | `learning-packs/computer-to-c-lookup.json` | 28 |
+-->
+
+<!-- Retain the earlier count before the saved route exercises expanded the unit.
+| Finding bookmarked photographs in C | `learning-packs/computer-to-c-bookmarks.json` | 13 |
+-->
+
+<!-- Retain the earlier count before the viewer exercises expanded the unit.
+| Finding bookmarked photographs in C | `learning-packs/computer-to-c-bookmarks.json` | 26 |
+-->
+
+<!-- Retain the earlier count before the save exercises expanded the unit.
+| Finding bookmarked photographs in C | `learning-packs/computer-to-c-bookmarks.json` | 39 |
+-->
+
+<!-- The first catalogue entry counted the setup page and 36 exercises. It is retained for comparison with the earlier pack.
+| Managing named bookmarks in C | `learning-packs/computer-to-c-named-marks.json` | 37 |
+-->
+
+<!-- The two C chapters now use one calculation from input to file handling. Previous links are retained for comparison.
+| Recover a saved receipt book in C | `learning-packs/visitor-recovery-c.json` | 9 |
+| Change a saved order in C | `learning-packs/visitor-revision-c.json` | 9 |
+-->
+
+<!-- Teach argument handling with the same three numbers used in the average program. The earlier exercise remains in source for comparison.
+| Use a receipt book from the command line in C | `learning-packs/visitor-snapshot-c.json` | 9 |
+-->
+
+<!-- These labels are retained for review. The live entries use the current C course titles.
+| Choose a row in C | `learning-packs/visitor-results-c.json` | 9 |
+| Review a badge order in a GTK window | `learning-packs/visitor-review-c.json` | 9 |
+| Choose a ticket when names repeat in C | `learning-packs/visitor-choice-c.json` | 9 |
+| Correct one of two matching requests in C | `learning-packs/visitor-amend-c.json` | 9 |
+| Choose a matching ticket in a GTK window | `learning-packs/visitor-pick-c.json` | 9 |
+| Keep a reference with each request in C | `learning-packs/visitor-reference-c.json` | 9 |
+| Read a register of requests in C | `learning-packs/visitor-register-c.json` | 9 |
+| Compare two lists of requests in C | `learning-packs/visitor-compare-c.json` | 9 |
+| Check a proposed change in C | `learning-packs/visitor-recheck-c.json` | 9 |
+| Review a quantity with the visitor in C | `learning-packs/visitor-confirm-c.json` | 9 |
+| Save and check a new register in C | `learning-packs/visitor-write-c.json` | 9 |
+| Review a request in a GTK window | `learning-packs/visitor-approval-c.json` | 9 |
+| Write your first unit tests in C | `learning-packs/visitor-tests-c.json` | 9 |
+| Check files from the command line in C | `learning-packs/visitor-command-c.json` | 9 |
+| Check a register against the original slips in C | `learning-packs/visitor-verify-c.json` | 9 |
+| Find and fix a failing C test | `learning-packs/visitor-repair-c.json` | 9 |
+| Follow a C program in GDB | `learning-packs/visitor-debug-c.json` | 9 |
+| Test the text in a C form field | `learning-packs/visitor-fields-c.json` | 9 |
+| Test a C line reader with small files | `learning-packs/visitor-lines-c.json` | 9 |
+| Test a print request without a printer in C | `learning-packs/visitor-printer-c.json` | 9 |
+| Check a missing reply in C | `learning-packs/visitor-receipts-c.json` | 9 |
+| Save and reopen a receipt in C | `learning-packs/visitor-slip-c.json` | 9 |
+| Save and reopen a receipt book in C | `learning-packs/visitor-book-c.json` | 9 |
+| Check a damaged receipt file in C | `learning-packs/visitor-restore-c.json` | 9 |
+| Read user input in C | `learning-packs/reading-input-c.json` | 18 |
+| Two visitors at the desk | `learning-packs/visitor-rows-c.json` | 9 |
+| Read a visitor list in C | `learning-packs/visitor-files-c.json` | 9 |
+| Run a visitor menu in C | `learning-packs/visitor-menu-c.json` | 9 |
+| Find part of a name in C | `learning-packs/visitor-search-c.json` | 9 |
+| Find a whole word in C | `learning-packs/visitor-words-c.json` | 9 |
+| Search a visitor list in GTK | `learning-packs/visitor-window-c.json` | 9 |
+| Reload a visitor list in GTK | `learning-packs/visitor-refresh-c.json` | 9 |
+| Binary search in C | `learning-packs/visitor-index-c.json` | 9 |
+| Find names by their first letters in C | `learning-packs/visitor-prefix-c.json` | 9 |
+| Browse a list in pages with C | `learning-packs/visitor-pages-c.json` | 9 |
+| Turn pages in a GTK window | `learning-packs/visitor-controls-c.json` | 9 |
+| Count requests and badges in C | `learning-packs/visitor-counts-c.json` | 9 |
+| Save a corrected visitor list in C | `learning-packs/visitor-save-c.json` | 9 |
+| A visitor desk in C | `learning-packs/visitor-desk-c.json` | 22 |
 -->

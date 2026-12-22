@@ -1,8 +1,27 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Record a return using a decision | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Follow instructions and check the result | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
 </head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../index.html"><img src="../../../assets/branding/umicom-wordmark-on-dark.svg" alt="Umicom"> Introduction to Computers</a></div></header>
-<main id="main" class="simple-page"><article>
+<main id="main" class="simple-page"><article><h1>Follow instructions and check the result</h1>
+<p class="lesson-intro">Introduction to Computers · Lesson 5 of 8</p>
+<p>How could you count the letters on a line without knowing its length beforehand? We’ll describe the instructions in plain language. You can try them with the text from your two files.</p>
+<h2>1. Decide what to count</h2>
+<p>Use only the letters on the first line. Stop when you reach the end of that line. A new line is a way of separating lines, so it won’t contribute to this count.</p>
+<ol><li>Write <code>count = 0</code> on paper. Put your finger under the first position.</li><li>Ask whether there is another letter on this line. If there isn’t, report the count and stop.</li><li>Otherwise, add one to the count and move one place to the right.</li><li>Go back to step 2.</li></ol>
+<figure><img src="../../../assets/illustrations/computer-basics/file-count-1.png" alt="Start at zero. Check for the end of the line before counting each letter." width="1280" style="max-width:100%;height:auto"></figure>
+<p><em>Repeat the check after every letter. Set the starting count only once.</em></p>
+<h2>2. Trace the instructions</h2>
+<p>A <strong>trace</strong> records what changes as you follow a set of instructions. On the line <code>ABC</code>, the first letter changes the count from 0 to 1. After B the count is 2. After C it is 3. There’s nothing more to count on this line.</p>
+<figure><img src="../../../assets/illustrations/computer-basics/file-count-2.png" alt="Reading A, B and C in sequence increases the count to one, two and three." width="1280" style="max-width:100%;height:auto"></figure>
+<p><em>The count is two after B. Only C remains on this line.</em></p>
+<h2>3. Check when to stop</h2>
+<p>Follow exactly the same instructions for the line <code>A</code>. You should stop at 1. Now imagine the line is empty. The first check immediately tells you to stop. The answer is zero.</p>
+<h2>Check your understanding</h2>
+<p>Why does step 4 return to step 2? Returning to step 1 would keep setting the count back to zero and moving to the beginning. An instruction that chooses between actions is a decision. A group of instructions that repeats is a loop. You’ve just used both.</p>
+<nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a rel="prev" href="04-memory-storage-and-information.html">Previous · What changes when you save?</a> · <a rel="next" href="06-commands-without-mystery.html">Next · Read a file in a terminal</a></p></nav>
+<p><a href="../../computing-from-the-beginning/lessons/05-instructions-and-checking.html">Original reading and activities</a> · <a href="../glossary.html">Words explained</a></p></article>
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+<article>
 <h1>Record a return using a decision</h1>
 <p class="lesson-intro">Introduction to Computers · Lesson 5 of 8</p>
 <p>A laptop and its charger can come back separately. Use one rule for deciding when the return is complete. Work in <code>return.txt</code> and keep the original handover as your record of what was supplied.</p>
@@ -17,7 +36,9 @@ Otherwise, record what is missing.</code></pre>
 <details><summary>If you get a different result</summary><p>If the rule seems to give the same answer both times, check the word “both”. A returned laptop alone leaves one item outstanding.</p></details>
 <nav aria-label="Lesson navigation"><p><a rel="prev" href="04-memory-storage-and-information.html">Previous · Keep two versions</a> · <a href="../index.html">Course contents</a> · <a rel="next" href="06-commands-without-mystery.html">Next · Read the file from a terminal</a></p></nav>
 <p><a href="../../computing-from-the-beginning/lessons/05-instructions-and-checking.html">Original reading and activities</a> · <a href="../glossary.html">Words explained</a></p>
-</article></main>
+</article>
+-->
+</main>
 <footer><div class="container"><p>Sammy Hegab · Umicom Foundation · MIT. Original learning material.</p></div></footer>
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 <header class="site"><div class="topbar"><a class="logo" href="../index.html">Umicom · Bits2Banking</a><nav class="site-nav" aria-label="Learning navigation"><a href="../index.html">Course contents</a><a href="../glossary.html">Words explained</a><a rel="prev" href="04-memory-storage-and-information.html">Previous: What the computer keeps while it works</a><a rel="next" href="06-commands-without-mystery.html">Next: Read a command before running it</a></nav></div></header><main id="main" class="simple-page"><article><h1>Give instructions and check what happens</h1><p class="lesson-intro">Use order, a choice and repetition to describe a task, then test an expectation.</p><p>Before you begin: read <a href="04-memory-storage-and-information.html">What the computer keeps while it works</a>, or use it for a refresher.</p><section><h2>Order changes the result</h2><p>An algorithm is a sequence of steps for solving a task. A program expresses instructions in a form a computer can carry out. We can practise algorithms on paper before learning a programming language, which is a language with rules for writing programs.</p><p>Consider these steps: put a card on the table, write A on it, then put it in a folder. Reversing the last two steps makes writing harder. A precise order matters. So do starting conditions, called preconditions: if there is no card available, the instructions need to say what to do.</p></section>

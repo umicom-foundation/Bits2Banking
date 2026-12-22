@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-register-c",
+  "title": "Read integers from a stream",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 4,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-c2a99fcc0794bfc84e19f79b",
+      "title": "Read integers from a stream",
+      "topic": "visitor-register-c",
+      "path": "content/start/visitor-register-c/index.md",
+      "kind": "guide",
+      "sha256": "2a91f3387fa61933d5ef0afc9ecd7b23aee53e447f3d2c377fb255d7f7a6f14f"
+    },
+    {
+      "id": "resource-951c2f4d2d6dfd3fb228f35f",
+      "title": "Prepare scan_stream.c",
+      "topic": "visitor-register-c",
+      "path": "content/start/visitor-register-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "c69e0585c6673f75662fa1774aefd64fe949c657bed5ed3773514eb3eb365010"
+    },
+    {
+      "id": "resource-26ddf5de3afd502cd5acd523",
+      "title": "Where does the input come from?",
+      "topic": "visitor-register-c",
+      "path": "content/start/visitor-register-c/01-read-slip.md",
+      "kind": "lesson",
+      "sha256": "5b8026acbce262fa50d8f4e33217d71a32300cb57217a00877060fc0f91e8c7e"
+    },
+    {
+      "id": "resource-1ef3867924fcd3daed7d2bbf",
+      "title": "Where does each number end?",
+      "topic": "visitor-register-c",
+      "path": "content/start/visitor-register-c/02-three-lines.md",
+      "kind": "lesson",
+      "sha256": "9fde15cbfb7b0975c276f3cf849bc07715c78d41d092766682927bd2491beab3"
+    },
+    {
+      "id": "resource-c1fe7d0f73c2def1c6c2b702",
+      "title": "Why return to the start?",
+      "topic": "visitor-register-c",
+      "path": "content/start/visitor-register-c/03-end-between.md",
+      "kind": "lesson",
+      "sha256": "b494ff2228fc0b2eb699d202d1098447a69b3a3b33ac49cf2f9c57c3ee60da0e"
+    },
+    {
+      "id": "resource-8957f10ccf9641c10e222afb",
+      "title": "What does the conversion return?",
+      "topic": "visitor-register-c",
+      "path": "content/start/visitor-register-c/04-absent-count.md",
+      "kind": "lesson",
+      "sha256": "09ea0f85cd14834c298d3f13f5ce4d3d606d7dce3e42f6b066043f693d6f5624"
+    },
+    {
+      "id": "resource-e25cf6732db1528ab632f2d6",
+      "title": "Why count inside the loop?",
+      "topic": "visitor-register-c",
+      "path": "content/start/visitor-register-c/05-two-line-numbers.md",
+      "kind": "lesson",
+      "sha256": "c1dcc2739cda4fe81f66af590e5acd2ce9ea7f50ab84994d3d61f1ac19246794"
+    },
+    {
+      "id": "resource-ff6a77f8d697ea804b15eacf",
+      "title": "Can I just retry the failed conversion?",
+      "topic": "visitor-register-c",
+      "path": "content/start/visitor-register-c/06-file-reference.md",
+      "kind": "lesson",
+      "sha256": "d03a9b365c2c18f0eb6ac90e12c9c56685c650cfaec5132af253e7ce9a02eff7"
+    },
+    {
+      "id": "resource-5f905b23881084da0202d092",
+      "title": "How can I tell a read error from normal completion?",
+      "topic": "visitor-register-c",
+      "path": "content/start/visitor-register-c/07-retain-list.md",
+      "kind": "lesson",
+      "sha256": "57c2760d5c4a98bedfc2d6ade34f1b3263fb22136b9729727e7a5b6cd74d61c8"
+    },
+    {
+      "id": "resource-e33d757b7b473ee55311f1bc",
+      "title": "When can the program report success?",
+      "topic": "visitor-register-c",
+      "path": "content/start/visitor-register-c/08-slip-counter.md",
+      "kind": "lesson",
+      "sha256": "4f0514503ebda1b30076ee470360450f095d082113333ba081264f251dba5f74"
+    },
+    {
+      "id": "resource-f9a0e33fd55d4d49a6fc7eee",
+      "title": "Episode 725 · Where does the input come from?",
+      "topic": "visitor-register-c",
+      "path": "content/videos/scripts/meet-umicom/725-read-slip.md",
+      "kind": "guide",
+      "sha256": "94b342bd94c6f08cfa2f3bdd404bac5fda40660c70335b56382d0b6887586fd1"
+    },
+    {
+      "id": "resource-c51f07bc7180bcf8933d3fb3",
+      "title": "Episode 726 · Where does each number end?",
+      "topic": "visitor-register-c",
+      "path": "content/videos/scripts/meet-umicom/726-three-lines.md",
+      "kind": "guide",
+      "sha256": "72a254526eb59d7d656e635b968d4a1dad3d01740204e0502cd5a106856f678f"
+    },
+    {
+      "id": "resource-c725bd70fd6900750226a966",
+      "title": "Episode 727 · Why return to the start?",
+      "topic": "visitor-register-c",
+      "path": "content/videos/scripts/meet-umicom/727-end-between.md",
+      "kind": "guide",
+      "sha256": "2717130aa17923b7f5779a8ae36187a355c142defb9624bb5b80e0e0dcde7c12"
+    },
+    {
+      "id": "resource-e508bafef5e1ce286975ace5",
+      "title": "Episode 728 · What does the conversion return?",
+      "topic": "visitor-register-c",
+      "path": "content/videos/scripts/meet-umicom/728-absent-count.md",
+      "kind": "guide",
+      "sha256": "ecf2c37bc2725316a929f832f603353dad55fd75b932a9a3f45814513db6c72a"
+    },
+    {
+      "id": "resource-93487ce23501b2d5f31e95a8",
+      "title": "Episode 729 · Why count inside the loop?",
+      "topic": "visitor-register-c",
+      "path": "content/videos/scripts/meet-umicom/729-two-line-numbers.md",
+      "kind": "guide",
+      "sha256": "ab1cf6f06c6ca2c5539d9b751418cce63c5d908322b18f5b6d1a3abfecc22638"
+    },
+    {
+      "id": "resource-b1c92104b5d9247fde63d72f",
+      "title": "Episode 730 · Can I just retry the failed conversion?",
+      "topic": "visitor-register-c",
+      "path": "content/videos/scripts/meet-umicom/730-file-reference.md",
+      "kind": "guide",
+      "sha256": "7a89fe51f7f3c1999081be66d305f2791ff1d96a9f641f0cb56cdcff944b1fbf"
+    },
+    {
+      "id": "resource-b908a2d52ec965bbdca4193d",
+      "title": "Episode 731 · How can I tell a read error from normal completion?",
+      "topic": "visitor-register-c",
+      "path": "content/videos/scripts/meet-umicom/731-retain-list.md",
+      "kind": "guide",
+      "sha256": "c8d08a6e2f8e1d271b80a277b5974c60f64772e5bba0fb804297ac829abdb7c9"
+    },
+    {
+      "id": "resource-434d4941f1f07d7f348f06ad",
+      "title": "Episode 732 · When can the program report success?",
+      "topic": "visitor-register-c",
+      "path": "content/videos/scripts/meet-umicom/732-slip-counter.md",
+      "kind": "guide",
+      "sha256": "6ac55ad1e368fcf92ef05a17bf3d7be3a5fea08e66da839df981cd01d35e5c47"
+    },
+    {
+      "id": "resource-c62102bb44be039749400095",
+      "title": "scan_stream.c",
+      "topic": "visitor-register-c",
+      "path": "content/labs/native/c-workshop/scan_stream.c",
+      "kind": "example",
+      "sha256": "863e1ca55463af49f9170583d28c1791b20bdeff9f35dfc8a8fd6d71e4ea5c91"
+    },
+    {
+      "id": "resource-b4286fb22e78b48c9780204d",
+      "title": "Read integers from a stream · expected display",
+      "topic": "visitor-register-c",
+      "path": "content/assets/illustrations/c-workshop/scan_stream/output.svg",
+      "kind": "image",
+      "sha256": "69bf0cb56c224e400c11cd55a0ae223e2f28b6b39dc66261514570e686244b5d"
+    },
+    {
+      "id": "resource-b913a4327d62e80bf7dfc969",
+      "title": "Where does the input come from? · source",
+      "topic": "visitor-register-c",
+      "path": "content/assets/illustrations/c-workshop/scan_stream/step-1.svg",
+      "kind": "image",
+      "sha256": "5a02ce99e667f14ec84c488aebc21417b6545ba27193faf0a3ea7cb8d062a9c8"
+    },
+    {
+      "id": "resource-0d17ecbaa7e2ee85e87b9ed7",
+      "title": "Where does each number end? · source",
+      "topic": "visitor-register-c",
+      "path": "content/assets/illustrations/c-workshop/scan_stream/step-2.svg",
+      "kind": "image",
+      "sha256": "17a42bf099fb45f02a63082b99e9e10908bed0eacb954088efc7a6069951a8d5"
+    },
+    {
+      "id": "resource-069dbe07f6cb2c1abb64357c",
+      "title": "Why return to the start? · source",
+      "topic": "visitor-register-c",
+      "path": "content/assets/illustrations/c-workshop/scan_stream/step-3.svg",
+      "kind": "image",
+      "sha256": "958871c1e91331a5ed142faf640b6a4977e2aa210c7e218e04cf7ea1ccee73be"
+    },
+    {
+      "id": "resource-eb6268443386b7efa7733adb",
+      "title": "What does the conversion return? · source",
+      "topic": "visitor-register-c",
+      "path": "content/assets/illustrations/c-workshop/scan_stream/step-4.svg",
+      "kind": "image",
+      "sha256": "c530275cbcd78564ea2155ad10eb24f89146a2c3d680d6bab19c752ae0494cae"
+    },
+    {
+      "id": "resource-688d34204ce99ce65f044f30",
+      "title": "Why count inside the loop? · source",
+      "topic": "visitor-register-c",
+      "path": "content/assets/illustrations/c-workshop/scan_stream/step-5.svg",
+      "kind": "image",
+      "sha256": "a37bef48d3812c430e7dd0e21208c0bd9e030367225756244350c071d53038c5"
+    },
+    {
+      "id": "resource-2801d0b48b866588a843d115",
+      "title": "Can I just retry the failed conversion? · source",
+      "topic": "visitor-register-c",
+      "path": "content/assets/illustrations/c-workshop/scan_stream/step-6.svg",
+      "kind": "image",
+      "sha256": "bb6e9566d6c9f06bec890aaa09beaa194cb36e7f64ea754e65b9687f3b1428a8"
+    },
+    {
+      "id": "resource-45348dbf3ee8dd6e97a79fb2",
+      "title": "How can I tell a read error from normal completion? · source",
+      "topic": "visitor-register-c",
+      "path": "content/assets/illustrations/c-workshop/scan_stream/step-7.svg",
+      "kind": "image",
+      "sha256": "b04a9009d2e40bdd006fe73712798231cf09ddde2984b7a769dd1c1c6cf7426b"
+    },
+    {
+      "id": "resource-7f08f30a71daa35bf058a35d",
+      "title": "When can the program report success? · source",
+      "topic": "visitor-register-c",
+      "path": "content/assets/illustrations/c-workshop/scan_stream/step-8.svg",
+      "kind": "image",
+      "sha256": "8bcd8dc1aed82fd6bb8629dbd8d50c44f34f22ab22819bdc194b93eb5156be2b"
+    }
+  ]
+}

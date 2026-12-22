@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/16c-find-the-first-problem.md
 
 PURPOSE:
-Find the first width that fails a check and handle the case where all fit.
+Guide the reader through the worked example for lesson 16c and show how to check the result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,83 @@ LICENCE:
 MIT
 -->
 
+
+# Find the first invalid score
+
+A linear search inspects elements in order. This time one of the values is deliberately outside the range. We want its location so that we can identify the entry that needs correction.
+
+## 1. Set the stopping condition
+
+Keep `score.h` and `score.c` from the first exercise with two source files. In the new array the middle value is 101. Predict where the search should stop.
+
+Keep these files beside the new program or save them again using the links below.
+
+[score.h](../../labs/native/score-series/score.h) · [score.c](../../labs/native/score-series/score.c)
+
+### find.c
+
+[Save find.c](../../labs/native/score-series/find.c)
+
+```c
+#include <stdio.h>
+#include "score.h"
+
+int main(void)
+{
+    int scores[] = {72, 101, 33};
+    size_t count = sizeof scores / sizeof scores[0];
+    size_t i = 0;
+    while (i < count && valid_score(scores[i]))
+        ++i;
+    if (i == count)
+        puts("All scores valid");
+    else
+        printf("Index %zu: invalid score %d\n", i, scores[i]);
+    return 0;
+}
+```
+
+## 2. Keep the index in range
+
+The left side of `&&` checks whether the index is still inside the array. Only if it is inside does the right side call `valid_score`. This rule is called short-circuit evaluation.
+
+![Stop on the first failure. The loop checks the limit before using the index.](../../assets/illustrations/c-workshop/score-series/16c-trace.svg)
+
+The loop advances while scores are valid. On 101 the check returns zero. The current index is still 1. If all scores are valid, the loop finishes with `i == count`. That is a stopping position and must never be used to read the array.
+
+## 3. Build and check the result
+
+Run one command at a time in the folder containing the source. Stop if a build fails.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra find.c score.c -o find.exe
+.\find.exe
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra find.c score.c -o find
+./find
+```
+
+![When all three values pass. At the stopping index the program reads no element.](../../assets/illustrations/c-workshop/score-series/16c-result.svg)
+
+Expect `Index 1: invalid score 101`. Replace 101 with 73 and rebuild. Expect `All scores valid`. If you also test a bad first value, check that the program reports index 0.
+
+[Read the second score in five languages](16f-compare-array-access.md) · [Source file guide](../../wiki/picture-frame-files.md)
+
+[Previous](16b-visit-the-list.md) · [Episode 78](../../videos/scripts/meet-umicom/78-find-a-problem.md) · [Next](16d-keep-a-picture-record.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Find the first width that fails a check and handle the case where all fit.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Find the first picture that needs attention
 
 Suppose the editor will replace just one picture before the next meeting. We can stop as soon as we find the first one that won’t fit.
@@ -82,3 +159,5 @@ One last case is worth trying. Put 1400 first. The answer should be picture 1. T
 [Previous](16b-visit-the-list.md) · [Next · How do I keep the right number on a picture?](16d-keep-a-picture-record.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 78](../../videos/scripts/meet-umicom/78-find-a-problem.md) · [Compare the second picture in five languages](16f-compare-array-access.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/17e-review-captions.md
 
 PURPOSE:
-Process a list without mistaking the end of a long caption for a new record.
+Guide the reader through the worked example for lesson 17e and show how to check the result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,104 @@ LICENCE:
 MIT
 -->
 
+
+# Count bytes on each line of a file
+
+A file can end immediately after the last letter. A program that prints a length only when it reads a newline would miss that final line. We’ll compare two files that differ by just one byte.
+
+## 1. Compare the endings
+
+Use the [file preparation guide](../../simple-steps/check-caption-list.md). Both files contain the words hello and world on separate lines. One file ends with the letter d. The other ends with a line feed.
+
+### lengths.c
+
+[Save lengths.c](../../labs/native/score-series/lengths.c)
+
+```c
+#include <stdio.h>
+#include <stdint.h>
+
+int main(int argc, char *argv[])
+{
+    if (argc != 2) {
+        fputs("Expected one file name\n", stderr);
+        return 1;
+    }
+    FILE *input = fopen(argv[1], "rb");
+    if (!input) {
+        fputs("Cannot open file\n", stderr);
+        return 1;
+    }
+    size_t length = 0;
+    int ch;
+    int failed = 0;
+    while ((ch = fgetc(input)) != EOF) {
+        if (ch == '\n') {
+            printf("Bytes: %zu\n", length);
+            length = 0;
+        } else if (length == SIZE_MAX) {
+            failed = 1;
+            break;
+        } else {
+            ++length;
+        }
+    }
+    if (ferror(input))
+        failed = 1;
+    if (fclose(input) != 0 || failed) {
+        fputs("Incomplete report\n", stderr);
+        return 2;
+    }
+    /* A final newline has already accounted for the preceding line. */
+    if (length != 0)
+        printf("Bytes: %zu\n", length);
+    return 0;
+}
+```
+
+## 2. Count a final line
+
+The program reads bytes in binary mode. It counts every byte except a line feed. Each line feed prints the current count and resets it to zero. An empty line therefore gives a count of zero.
+
+![Read the end of the file. LF stands for one line feed byte.](../../assets/illustrations/c-workshop/score-series/17e-trace.svg)
+
+At the end, check the stream and close it. A positive remaining count belongs to a final line with no line feed. A zero count means there are no unreported bytes. The guard against `SIZE_MAX` prevents the counter from wrapping around.
+
+## 3. Build and check the result
+
+Run one command at a time in the folder containing the source. Stop if a build fails.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra lengths.c -o lengths.exe
+.\lengths.exe final-lf.txt
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra lengths.c -o lengths
+./lengths final-lf.txt
+```
+
+Repeat with `.\lengths.exe last-letter.txt` in PowerShell or `./lengths last-letter.txt` in Bash.
+
+![Compare the two runs. Only the last byte differs. Both files have two lines.](../../assets/illustrations/c-workshop/score-series/17e-result.svg)
+
+Expect `Bytes: 5` twice for each file. An empty file produces no lines. With Windows CRLF data, a carriage return counts as a byte in this exercise. Use the exact commands in the guide for the LF examples. If an error is reported, any earlier output may be incomplete.
+
+[Prepare and compare the files](../../simple-steps/check-caption-list.md) · [Measure an ASCII greeting in five languages](17f-compare-text-length.md) · [Source file guide](../../wiki/picture-frame-files.md)
+
+[Previous](17d-open-a-caption-file.md) · [Episode 86](../../videos/scripts/meet-umicom/86-whole-caption.md) · [Next · Memory addresses](pointers/index.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Process a list without mistaking the end of a long caption for a new record.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Keep one caption per picture
 
 A reader takes eleven bytes and then stops. Is the next byte the start of a new caption? We can only tell by finding the line ending or the end of the file.
@@ -133,3 +231,7 @@ A read or close error gives status 2. Earlier lines may already be on the screen
 [Previous](17d-open-a-caption-file.md) · [Next · Check a caption file](../../simple-steps/check-caption-list.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 86](../../videos/scripts/meet-umicom/86-whole-caption.md) · [Compare the caption length in five languages](17f-compare-text-length.md)
+
+[Next · Where does the program keep the number in Bay 2?](pointers/01-value-and-address.md)
+
+-->

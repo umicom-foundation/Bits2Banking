@@ -23,7 +23,7 @@ MIT
 <h2>Follow the request</h2>
 <p>Open http://127.0.0.1:8000/ in the browser, then choose the generated application HTML. In developer tools, inspect Network before refreshing. The application page and its requested companions should load successfully. A missing Wasm response is a deployment-path problem; it is not evidence that UmiLocalProfileNameBytes rejected a name. Keep the browser console available for initialization errors.</p>
 <h2>Repeat the same workflow</h2>
-<p>Enter Alice_7 and activate Check name. Record whether the result is Accepted name: alice_7. Replace the field with ../../other, activate Check name again and confirm the old success is replaced by a refusal. Try keyboard Enter, paste, browser zoom and a narrow window. Record the actual browser, kit and source revision. A screenshot helps explain a layout problem but cannot establish which C library was linked.</p>
+<p>Enter Field_7 and activate Check name. Record whether the result is Accepted name: field_7. Replace the field with ../../other, activate Check name again and confirm the old success is replaced by a refusal. Try keyboard Enter, paste, browser zoom and a narrow window. Record the actual browser, kit and source revision. A screenshot helps explain a layout problem but cannot establish which C library was linked.</p>
 <h2>Diagnose and recover</h2>
 <p>If the page loads but the application remains blank, inspect the first console error and failed request. If a resource is missing, compare the build directory with the served directory. If browser state appears stale, reload with cache disabled and compare resource names. Multithreaded kits need additional server headers; this simple server is not the threaded-kit setup. Stop the server with Ctrl+C when finished.</p>
 <h2>Exercise and worked answer</h2>
@@ -31,3 +31,7 @@ MIT
 <h2>Reference</h2><p><a href="https://doc.qt.io/qt-6/wasm.html">Qt WebAssembly running and deployment reference</a>. Consult the documentation for the exact kit you install.</p>
 <h2>Read the source</h2><p><a href="https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/framework/qt-profile/README.md">labs/framework/qt-profile/README.md</a>. Use the matching local revision when working offline.</p>
 <nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="10-build-the-browser-application.html">Previous: Build the Qt form for a browser</a> · <a href="12-browser-boundaries-and-trust.html">Next: Separate browser validation from server authority</a></p></nav><p><a href="../../../lessons/03-native-code/learning-qt/11-serve-and-observe-the-web-build.md">Markdown manuscript</a></p></article></main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+<p>Enter Alice_7 and activate Check name. Record whether the result is Accepted name: alice_7. Replace the field with ../../other, activate Check name again and confirm the old success is replaced by a refusal. Try keyboard Enter, paste, browser zoom and a narrow window. Record the actual browser, kit and source revision. A screenshot helps explain a layout problem but cannot establish which C library was linked.</p>
+-->

@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-results-c",
+  "title": "Use an index to read a search result",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 4,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-a4bda6d2700d9ff43d603ad0",
+      "title": "Use an index to read a search result",
+      "topic": "visitor-results-c",
+      "path": "content/start/visitor-results-c/index.md",
+      "kind": "guide",
+      "sha256": "5d3ec9d5fe11625ae6abe1e51941685235789845754e0a78bd4527b780c789fe"
+    },
+    {
+      "id": "resource-10ee38dbee957beff43a66ba",
+      "title": "Prepare text_positions.c",
+      "topic": "visitor-results-c",
+      "path": "content/start/visitor-results-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "7a9de950855ec3914ce57eff77a3daaf4448f4875c519616f2b78ef6eac1d611"
+    },
+    {
+      "id": "resource-1976e71acd1ce748a62debc8",
+      "title": "Which header describes a string search?",
+      "topic": "visitor-results-c",
+      "path": "content/start/visitor-results-c/01-row-ticket.md",
+      "kind": "lesson",
+      "sha256": "6af31712d1311e7611cd5385f20a0464b65cf99368ced5b3147774e423fb7863"
+    },
+    {
+      "id": "resource-d6cbf540379fd604ca5b9b11",
+      "title": "Where do I start counting?",
+      "topic": "visitor-results-c",
+      "path": "content/start/visitor-results-c/02-save-positions.md",
+      "kind": "lesson",
+      "sha256": "e8bb090ed76d594d715f897f684a4633a5b20045bdd644949a67f207f3ae4f8a"
+    },
+    {
+      "id": "resource-5d3faf4c0516514574008e8e",
+      "title": "Does the search return a number?",
+      "topic": "visitor-results-c",
+      "path": "content/start/visitor-results-c/03-choose-row.md",
+      "kind": "lesson",
+      "sha256": "de91bc3fb3d659d156e00fc914055b933b239566028edbf7f7ddbec588ddf6a3"
+    },
+    {
+      "id": "resource-d746741a62da70837290fe8c",
+      "title": "What if the character is absent?",
+      "topic": "visitor-results-c",
+      "path": "content/start/visitor-results-c/04-replace-results.md",
+      "kind": "lesson",
+      "sha256": "831b34fea8e73273f9badc757cd4928068b194c8195d8bfd1e908298ac476af0"
+    },
+    {
+      "id": "resource-64e510341e83207002014cc4",
+      "title": "How can two addresses give an index?",
+      "topic": "visitor-results-c",
+      "path": "content/start/visitor-results-c/05-same-spelling.md",
+      "kind": "lesson",
+      "sha256": "424aac6bcae733a5dbd0fa9a9b21df81a37c519c049883e7e73f65ec282b0491"
+    },
+    {
+      "id": "resource-9514932a3e77e5509395cb10",
+      "title": "Why does one pointer print several characters?",
+      "topic": "visitor-results-c",
+      "path": "content/start/visitor-results-c/06-order-results.md",
+      "kind": "lesson",
+      "sha256": "9ae1e26cdaeef4d106c5b12d38243a3fe4e6a084f4a07343fd9ea932fea64c0c"
+    },
+    {
+      "id": "resource-5720a9f55abf7c66170cc97f",
+      "title": "How do I locate the final occurrence?",
+      "topic": "visitor-results-c",
+      "path": "content/start/visitor-results-c/07-check-rows.md",
+      "kind": "lesson",
+      "sha256": "c5ae2768967a3aa4140be4225c54296a733e8d8372cb94656157d3dd172b1a48"
+    },
+    {
+      "id": "resource-325518aee106bead5efa0923",
+      "title": "Does a distance of zero mean failure?",
+      "topic": "visitor-results-c",
+      "path": "content/start/visitor-results-c/08-open-result.md",
+      "kind": "lesson",
+      "sha256": "367d4123e3f9cae0d6df6ca00e2c23a1ab7aa449e452470aa2cf8cd5123ba9ae"
+    },
+    {
+      "id": "resource-93947330134199a645c0a41a",
+      "title": "Episode 613 · Which header describes a string search?",
+      "topic": "visitor-results-c",
+      "path": "content/videos/scripts/meet-umicom/613-row-ticket.md",
+      "kind": "guide",
+      "sha256": "94c83f95849c59aefabfa5bc0b011725b42be54f41d539f2f600848ab9b68204"
+    },
+    {
+      "id": "resource-b8accccc7689a57a7e0a1057",
+      "title": "Episode 614 · Where do I start counting?",
+      "topic": "visitor-results-c",
+      "path": "content/videos/scripts/meet-umicom/614-save-positions.md",
+      "kind": "guide",
+      "sha256": "ca1c7e8aafd05038f1719147174394bd94485830172be07d4bfd10523f8d779a"
+    },
+    {
+      "id": "resource-14d6c75c64b622d71dcff426",
+      "title": "Episode 615 · Does the search return a number?",
+      "topic": "visitor-results-c",
+      "path": "content/videos/scripts/meet-umicom/615-choose-row.md",
+      "kind": "guide",
+      "sha256": "e8d61f3b6065be46a58dd804634d60adce9a68d3c9e8f65859bad4f5d7ab379b"
+    },
+    {
+      "id": "resource-1ad506a1314ffa3de6628a1f",
+      "title": "Episode 616 · What if the character is absent?",
+      "topic": "visitor-results-c",
+      "path": "content/videos/scripts/meet-umicom/616-replace-results.md",
+      "kind": "guide",
+      "sha256": "678731572e825bf44fd049dcbf99fece97d2a412d1424da0a833329feef39de7"
+    },
+    {
+      "id": "resource-16052c7bce7aac4210f59f6d",
+      "title": "Episode 617 · How can two addresses give an index?",
+      "topic": "visitor-results-c",
+      "path": "content/videos/scripts/meet-umicom/617-same-spelling.md",
+      "kind": "guide",
+      "sha256": "730bce3cdd8f087966b652b93abbf2315b006cf7f7399eceb0950583dd201136"
+    },
+    {
+      "id": "resource-daf984932ab5bf790cd3f44f",
+      "title": "Episode 618 · Why does one pointer print several characters?",
+      "topic": "visitor-results-c",
+      "path": "content/videos/scripts/meet-umicom/618-order-results.md",
+      "kind": "guide",
+      "sha256": "6d832591f4e5ef56fc0ff45b4c73edb08a476dfa435d664492cb5176f5a489df"
+    },
+    {
+      "id": "resource-05809efea9697ae868bde304",
+      "title": "Episode 619 · How do I locate the final occurrence?",
+      "topic": "visitor-results-c",
+      "path": "content/videos/scripts/meet-umicom/619-check-rows.md",
+      "kind": "guide",
+      "sha256": "832de4c702f9a843cc64afb3333477d8b4ed5e90a16a883ddc2a033f9a38afc2"
+    },
+    {
+      "id": "resource-c40465e9365902bb5db20fb8",
+      "title": "Episode 620 · Does a distance of zero mean failure?",
+      "topic": "visitor-results-c",
+      "path": "content/videos/scripts/meet-umicom/620-open-result.md",
+      "kind": "guide",
+      "sha256": "4db9cf9f77735ad5c5cd42f2546c5ab45d8261e5d45dffc847ea8829876c37f5"
+    },
+    {
+      "id": "resource-759174aa11d03992c3efba2a",
+      "title": "text_positions.c",
+      "topic": "visitor-results-c",
+      "path": "content/labs/native/c-workshop/text_positions.c",
+      "kind": "example",
+      "sha256": "b18bdb22edcd5dc62b184001f267702a180397c6cf526eed975ac08840b11bec"
+    },
+    {
+      "id": "resource-d1e473b35e74fd7e0f8cdbe7",
+      "title": "Use an index to read a search result · expected display",
+      "topic": "visitor-results-c",
+      "path": "content/assets/illustrations/c-workshop/text_positions/output.svg",
+      "kind": "image",
+      "sha256": "84b3be14db8cc6247bbdeeb0e2a02f600cada3590b42dbd8e04552829307c808"
+    },
+    {
+      "id": "resource-6d76f022741d9c121de43994",
+      "title": "Which header describes a string search? · source",
+      "topic": "visitor-results-c",
+      "path": "content/assets/illustrations/c-workshop/text_positions/step-1.svg",
+      "kind": "image",
+      "sha256": "2d53e3abefe2d6026d384560d5c1d1993ce61764ead8ecefb2ecdc6d37c767bd"
+    },
+    {
+      "id": "resource-c04b818fbb1cc479a6e5abad",
+      "title": "Where do I start counting? · source",
+      "topic": "visitor-results-c",
+      "path": "content/assets/illustrations/c-workshop/text_positions/step-2.svg",
+      "kind": "image",
+      "sha256": "d4ad470dd55de356e285ddc607daf49f7cc2eb8bdcd8bedcca1562e97bfe4f18"
+    },
+    {
+      "id": "resource-df6e04daf538b070e497f663",
+      "title": "Does the search return a number? · source",
+      "topic": "visitor-results-c",
+      "path": "content/assets/illustrations/c-workshop/text_positions/step-3.svg",
+      "kind": "image",
+      "sha256": "cecf5d2e0c7e74d5105800d8cba6d2136fd9669a49bdf2e67452210d33450ff2"
+    },
+    {
+      "id": "resource-c8c6a6d45c312e03d5cd90b0",
+      "title": "What if the character is absent? · source",
+      "topic": "visitor-results-c",
+      "path": "content/assets/illustrations/c-workshop/text_positions/step-4.svg",
+      "kind": "image",
+      "sha256": "185acdeeae5b0f214eea1899245a2e8aaf6e4a177ae0b90c6b48811f4d37bfa3"
+    },
+    {
+      "id": "resource-af7a6e971ca6414dd66e669c",
+      "title": "How can two addresses give an index? · source",
+      "topic": "visitor-results-c",
+      "path": "content/assets/illustrations/c-workshop/text_positions/step-5.svg",
+      "kind": "image",
+      "sha256": "00eb6189c76a1295fe6e38989764ee3a049f78a5a7fea6dd7063be46e2050819"
+    },
+    {
+      "id": "resource-1837b1d9cda8b535777ed1c1",
+      "title": "Why does one pointer print several characters? · source",
+      "topic": "visitor-results-c",
+      "path": "content/assets/illustrations/c-workshop/text_positions/step-6.svg",
+      "kind": "image",
+      "sha256": "957c5ada77e4136d53fd79ebc714abc83fec242156f57d7d63d5b20562289292"
+    },
+    {
+      "id": "resource-0c97b53a7e368a1c19adc108",
+      "title": "How do I locate the final occurrence? · source",
+      "topic": "visitor-results-c",
+      "path": "content/assets/illustrations/c-workshop/text_positions/step-7.svg",
+      "kind": "image",
+      "sha256": "8831f1f92bccd9da2d619eee68f365890cd0d913b82357815d878ae539c0fa1d"
+    },
+    {
+      "id": "resource-39f509713d9c616a572af305",
+      "title": "Does a distance of zero mean failure? · source",
+      "topic": "visitor-results-c",
+      "path": "content/assets/illustrations/c-workshop/text_positions/step-8.svg",
+      "kind": "image",
+      "sha256": "31466afbb3c3a01035c3f0979c9bd4a2e9b9255b0071e7a7579ec5a5ac17c731"
+    }
+  ]
+}

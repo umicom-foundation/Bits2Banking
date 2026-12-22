@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/65-one-pixel-out.md
 
 PURPOSE:
-Stage the office demonstration for “Which picture would catch a one-pixel mistake?”
+Demonstrate the worked example in 14i-check-the-edges.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which test catches the missing equals sign?
+
+**Episode 65** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Test both limits of a range
+
+*Sara and Sammy face the office display. Keep the text large enough to read.*
+
+**Sara** “Sammy, if the program says a hundred and one is invalid, why have you put that in the list of tests that should pass?”
+
+**Sammy** “That’s a good question. Let me ask you what you’d expect the function to give back if I passed in a hundred and one.”
+
+## 0:25–1:15 · Decide the answers first
+
+*Show [Decide the answers first](../../../assets/illustrations/c-workshop/score-series/14i-trace.svg) on @image1. Cover the expected answers. Reveal the answer for 101 first.*
+
+**Sara** “Zero. It’s outside the range. Oh, so if I get a zero, the function has answered correctly.”
+
+**Sammy** “Precisely. Have a look at these two columns. I wrote down the answers before running the program. Now run the checks against our original function. Read across the row for zero. What do you see?”
+
+**Sara** “Expected one, got one. Zero is a valid score. Can we run the checks against the copy with the missing equals sign?”
+
+## 1:15–2:20 · One failed check
+
+*Show [One failed check](../../../assets/illustrations/c-workshop/score-series/14i-result.svg) on @image1. Find the single mismatch before uncovering the total.*
+
+**Sammy** “Yes. We’re going to keep exactly the same questions and exactly the same expected answers. All I’m changing in that command is the name of the file that supplies the function.”
+
+**Sara** “There it is. A hundred. Expected one, got zero. The other four still agree. Now the program itself finishes with a one.”
+
+**Sammy** “Because this time we’ve asked main to tell us if any check failed. When you write your own test, try the value on the limit and the one just outside it. Then ask which mistake each value would reveal.”
+
+[Follow the written steps](../../../start/computer-to-c/14i-check-the-edges.md) · [Previous episode](64-yesterdays-rule.md) · [Next episode](66-where-width-goes.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “Which picture would catch a one-pixel mistake?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which picture would catch a one-pixel mistake?
 
 **Episode 65** · Target 2:38 · Umicom office
@@ -104,3 +147,5 @@ Load [frame-failure.png](../../../assets/illustrations/office-video/frame-failur
 **Sammy.** We can say what happened for those six widths. And we've got a very good reason to keep the one that fills the frame exactly.
 
 [Work through the example](../../../start/computer-to-c/14i-check-the-edges.md) · [Previous episode](64-yesterdays-rule.md) · [Next episode](66-where-width-goes.md) · [Opening series](index.md)
+
+-->

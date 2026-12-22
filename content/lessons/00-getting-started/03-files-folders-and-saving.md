@@ -3,6 +3,46 @@ hide:
   - footer
 ---
 
+# Save a file and find it again
+
+Introduction to Computers · Lesson 3 of 8
+
+You can see `ABC` in your editor. How will you find it after you close the window? Give the document a filename and choose a folder where you can find it again.
+
+A **file** is a named collection of data. A **folder**, also called a directory, groups files. A **path** tells your computer how to reach a particular file or folder.
+
+## 1. Choose where to save
+
+1. Choose File → Save As, or File → Save for a new document.
+2. Open your home folder. On Windows, enter `%USERPROFILE%` in the folder address bar of the Save As window and press Enter. On Ubuntu choose Home. On macOS press Shift, Command and H together in the save window.
+3. Create a new folder called `Letters`. If the name is already in use, choose a fresh name and use that name throughout the lessons.
+4. Open the new folder. Enter `letters.txt` as the filename. Choose plain text and UTF-8 if the editor offers those choices.
+
+![A Letters folder under Home contains letters.txt.](../../assets/illustrations/computer-basics/file-path-1.png)
+
+*The same filename can exist in several folders. Check the folder as well as the name.*
+
+## 2. Save and reopen
+
+Choose Save. If you are asked to replace a file, cancel and use an empty folder. Check the filename at the top of the editor. Close this document. Choose File → Open, open the Letters folder and select `letters.txt`.
+
+![The editor tab reads letters.txt and the first line contains ABC.](../../assets/illustrations/computer-basics/file-path-2.png)
+
+*Check both the filename and the contents after reopening the file.*
+
+## Check your understanding
+
+Which name belongs to the folder? `Letters`. Which name belongs to the file? `letters.txt`. The ending `.txt` is the filename extension. It helps applications recognise a plain text file.
+
+If the name ends in `.txt.txt`, the editor added an extension as well. Check the full name in the file properties before using it in a command.
+
+[Course contents](index.md) · [Previous · Edit a line of text](02-input-instructions-and-results.md) · [Next · What changes when you save?](04-memory-storage-and-information.md) · [Video script 7](../../videos/scripts/meet-umicom/07-save-the-note-where-you-can-find-it.md)
+
+[Original reading and activities](../../courses/computing-from-the-beginning/lessons/03-files-folders-and-saving.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
+
+<span id="a-file-holds-information"></span><span id="an-address-for-a-file"></span><span id="editing-saving-and-reopening"></span><span id="an-optional-device-activity"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
+
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
 # Save the note and find it again
 
 Introduction to Computers · Lesson 3 of 8
@@ -28,12 +68,20 @@ The note opens and you can read the charger line. You found the file by its loca
 
 [Previous · Edit the note](02-input-instructions-and-results.md) · [Course contents](index.md) · [Next · Keep two versions](04-memory-storage-and-information.md)
 
+
+-->
 <!-- Bookmarks to earlier sections land beside the link to the original reading. -->
+
+
 <!-- markdownlint-disable-next-line MD033 -->
+<!-- Use the same three characters in the editor, saved file and character table. Keep the previous exercise for source review.
+
 <span id="a-file-holds-information"></span><span id="an-address-for-a-file"></span><span id="editing-saving-and-reopening"></span><span id="an-optional-device-activity"></span><span id="try-it-step-by-step"></span><span id="check-your-understanding"></span><span id="before-you-continue"></span>
 
 [Original reading and activities](../../courses/computing-from-the-beginning/lessons/03-files-folders-and-saving.html) · [Words explained](../../courses/learning-computer-architecture/glossary.html)
 
+
+-->
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 # Keep something you can find again
 
@@ -84,9 +132,13 @@ Continue when you can explain how you would find a saved practice note again wit
 
 [Course contents](index.md) · [Words explained](../../courses/learning-computer-architecture/glossary.html) · [Connected learning routes](../../start/systems-learning.md)
 -->
+
+
 <!-- The linked title already ends with a question mark. The active navigation uses that punctuation.
 **Previous:** [What does a computer do?](02-input-instructions-and-results.md).
 -->
+
+
 <!-- Earlier wording retained for comparison. The equipment handover sequence above replaces these directions.
 
 

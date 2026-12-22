@@ -1,0 +1,247 @@
+{
+  "schema": "umicom.learning.pack",
+  "version": 1,
+  "id": "bits2banking.visitor-words-c",
+  "title": "Compare complete words in a string",
+  "product": "bits2banking",
+  "locale": "en",
+  "revision": 3,
+  "compatibility": {
+    "minimum": [
+      0,
+      9,
+      0
+    ],
+    "maximum": [
+      0,
+      9,
+      0
+    ]
+  },
+  "resources": [
+    {
+      "id": "resource-f7589a74ca1b48e11f552e37",
+      "title": "Compare complete words in a string",
+      "topic": "visitor-words-c",
+      "path": "content/start/visitor-words-c/index.md",
+      "kind": "guide",
+      "sha256": "e3b7ebe33348bb73f2a2f73135d4c84b3ce178f4e334badcb68af2f3c1f17cfe"
+    },
+    {
+      "id": "resource-f37bc337f267daaee7e74291",
+      "title": "Prepare word_limits.c",
+      "topic": "visitor-words-c",
+      "path": "content/start/visitor-words-c/00-practice.md",
+      "kind": "lesson",
+      "sha256": "db9582c8e00a1f5e17c3f70002cd681a402acf2cc256319eb579d569d2cf241e"
+    },
+    {
+      "id": "resource-bd8738623fcb59619dc3cdb9",
+      "title": "What counts as a boundary here?",
+      "topic": "visitor-words-c",
+      "path": "content/start/visitor-words-c/01-name-edges-check.md",
+      "kind": "lesson",
+      "sha256": "43dea5003184f5892cb763f5f42c20157951fb27a4811745a7d3e86efa5568cc"
+    },
+    {
+      "id": "resource-4cf78941ea1aa84389aa2166",
+      "title": "When does the scan finish?",
+      "topic": "visitor-words-c",
+      "path": "content/start/visitor-words-c/02-scan-spaces.md",
+      "kind": "lesson",
+      "sha256": "ed8aa432330c40dac2f30305dc2f7909aa2a8e7575c6b570750653b5568983ee"
+    },
+    {
+      "id": "resource-2c1a32a4fae64cc2624b4c71",
+      "title": "How do we skip a group of separators?",
+      "topic": "visitor-words-c",
+      "path": "content/start/visitor-words-c/03-each-word.md",
+      "kind": "lesson",
+      "sha256": "6b7ad48b3299485bf75c6426f0a2989b3460001fb2ddd96cd1ec7fffcb76d6cb"
+    },
+    {
+      "id": "resource-fbcdde87f057a2f435dddfd0",
+      "title": "Can the string end with separators?",
+      "topic": "visitor-words-c",
+      "path": "content/start/visitor-words-c/04-same-word.md",
+      "kind": "lesson",
+      "sha256": "e64ebabbca04e3845480b0b59b914f564249b064ef58aa6c6639897526a60909"
+    },
+    {
+      "id": "resource-39665366245546f6de13e1c4",
+      "title": "How long is the next word?",
+      "topic": "visitor-words-c",
+      "path": "content/start/visitor-words-c/05-case-choice.md",
+      "kind": "lesson",
+      "sha256": "444047984d6554eed3ad002754ff5d90fe0ce676eb663df5317976be113107ed"
+    },
+    {
+      "id": "resource-bcdae38fc098d431a99390a5",
+      "title": "Is a prefix a complete word?",
+      "topic": "visitor-words-c",
+      "path": "content/start/visitor-words-c/06-check-word.md",
+      "kind": "lesson",
+      "sha256": "0ff0735d8b520fbe328a50658c17d27631a2dc506cbb602b1536b30d6db6a463"
+    },
+    {
+      "id": "resource-45dc1b75312c83eb40b98aac",
+      "title": "Can equal lengths hide different words?",
+      "topic": "visitor-words-c",
+      "path": "content/start/visitor-words-c/07-one-word-prompt.md",
+      "kind": "lesson",
+      "sha256": "3d2272066413217ea62526b6178ba0aecefd78dd629cb9e70a2a6b482a8dd971"
+    },
+    {
+      "id": "resource-c24e60b712927e2733430a0e",
+      "title": "How does the next pass make progress?",
+      "topic": "visitor-words-c",
+      "path": "content/start/visitor-words-c/08-which-search.md",
+      "kind": "lesson",
+      "sha256": "b199eb14b599e8ed789b5125db54fa03552e9add5b1bb8971eb1b8508b5edea0"
+    },
+    {
+      "id": "resource-912480c64f159c32b9573a70",
+      "title": "Episode 605 · What counts as a boundary here?",
+      "topic": "visitor-words-c",
+      "path": "content/videos/scripts/meet-umicom/605-name-edges-check.md",
+      "kind": "guide",
+      "sha256": "751ce4a80df9f95690d235fe0177116030782b233e79e5b3f7df063c698c1e48"
+    },
+    {
+      "id": "resource-847ab16de8cd7fa620b8641e",
+      "title": "Episode 606 · When does the scan finish?",
+      "topic": "visitor-words-c",
+      "path": "content/videos/scripts/meet-umicom/606-scan-spaces.md",
+      "kind": "guide",
+      "sha256": "97c935c7145a71af5928753717153f08bf31a34e3170e2031e3d503967e2abdc"
+    },
+    {
+      "id": "resource-d3c52fae37e72df865b7e64b",
+      "title": "Episode 607 · How do we skip a group of separators?",
+      "topic": "visitor-words-c",
+      "path": "content/videos/scripts/meet-umicom/607-each-word.md",
+      "kind": "guide",
+      "sha256": "f60f0cc1ac4f75924a964aa5ee0182aa443e682c263f15a050826fcc658b2b39"
+    },
+    {
+      "id": "resource-ae352de712f2b46cf019a3d5",
+      "title": "Episode 608 · Can the string end with separators?",
+      "topic": "visitor-words-c",
+      "path": "content/videos/scripts/meet-umicom/608-same-word.md",
+      "kind": "guide",
+      "sha256": "38db23f67671524cf2fc9c80d0448f055e399ad476f6eb5edb1d589ad36a24ca"
+    },
+    {
+      "id": "resource-87d165f4e0c09c178f18947f",
+      "title": "Episode 609 · How long is the next word?",
+      "topic": "visitor-words-c",
+      "path": "content/videos/scripts/meet-umicom/609-case-choice.md",
+      "kind": "guide",
+      "sha256": "0485aa56e89f1a6739a518b6504278a9d9ef034099423f2989714b26d44f15bf"
+    },
+    {
+      "id": "resource-8d0118167df252cc48ebf498",
+      "title": "Episode 610 · Is a prefix a complete word?",
+      "topic": "visitor-words-c",
+      "path": "content/videos/scripts/meet-umicom/610-check-word.md",
+      "kind": "guide",
+      "sha256": "8a8263ba2de44903b42842c571deb2a4f35a34fbb7d1993c48e5551149dbe6ab"
+    },
+    {
+      "id": "resource-e0dfa4be3a960221646a488a",
+      "title": "Episode 611 · Can equal lengths hide different words?",
+      "topic": "visitor-words-c",
+      "path": "content/videos/scripts/meet-umicom/611-one-word-prompt.md",
+      "kind": "guide",
+      "sha256": "6f55e9e515086aaa5b7a5050fcb151549dda321434e30f85982825c4ce5c29fe"
+    },
+    {
+      "id": "resource-21988baa22a02cc5f3b28c14",
+      "title": "Episode 612 · How does the next pass make progress?",
+      "topic": "visitor-words-c",
+      "path": "content/videos/scripts/meet-umicom/612-which-search.md",
+      "kind": "guide",
+      "sha256": "64a726443ec4028fe4d235dacd49123f76161b32082543dee22ae6b36cff0fc4"
+    },
+    {
+      "id": "resource-7103d50a187663fa4f52e382",
+      "title": "word_limits.c",
+      "topic": "visitor-words-c",
+      "path": "content/labs/native/c-workshop/word_limits.c",
+      "kind": "example",
+      "sha256": "faedf71deeef28e76327fa7c95fd415ac6386fcdd57ae733194a4abb5353e895"
+    },
+    {
+      "id": "resource-e46cf553d35ed818283b726c",
+      "title": "Compare complete words in a string · expected display",
+      "topic": "visitor-words-c",
+      "path": "content/assets/illustrations/c-workshop/word_limits/output.svg",
+      "kind": "image",
+      "sha256": "fc5cd884299debff39f2070536ba25ea482c6eca12e6910d9a824b3aadccd51f"
+    },
+    {
+      "id": "resource-6012f1fcbabd76eed2b2e9f7",
+      "title": "What counts as a boundary here? · source",
+      "topic": "visitor-words-c",
+      "path": "content/assets/illustrations/c-workshop/word_limits/step-1.svg",
+      "kind": "image",
+      "sha256": "f0d77d53420b633b6672b0684553b2ba3b9915220542ac31b1e02d891000d0fe"
+    },
+    {
+      "id": "resource-d4a5b30449cbe0dd081368ca",
+      "title": "When does the scan finish? · source",
+      "topic": "visitor-words-c",
+      "path": "content/assets/illustrations/c-workshop/word_limits/step-2.svg",
+      "kind": "image",
+      "sha256": "83c9ddc6e193700dddac410fdb8f4912361a792530f64ebba8ba6d7a35cd30e7"
+    },
+    {
+      "id": "resource-f2ede276a403d0cb32954743",
+      "title": "How do we skip a group of separators? · source",
+      "topic": "visitor-words-c",
+      "path": "content/assets/illustrations/c-workshop/word_limits/step-3.svg",
+      "kind": "image",
+      "sha256": "9c2896cf419615a98d82b68e8231c648df6db9d5b2800da0236c2d3ec21ad08c"
+    },
+    {
+      "id": "resource-6fd535c5cfe18de90080da3e",
+      "title": "Can the string end with separators? · source",
+      "topic": "visitor-words-c",
+      "path": "content/assets/illustrations/c-workshop/word_limits/step-4.svg",
+      "kind": "image",
+      "sha256": "cf0510ea92ff17b3b2a23aa18b1b09c243a2ff5875e2d69c4eaf8b82490a7676"
+    },
+    {
+      "id": "resource-ee56ea3d7f07c3ffb5eb815d",
+      "title": "How long is the next word? · source",
+      "topic": "visitor-words-c",
+      "path": "content/assets/illustrations/c-workshop/word_limits/step-5.svg",
+      "kind": "image",
+      "sha256": "c9af00e561a4ced2f10275399a87f17f1bba58dc37015d55343c6ac660b1d192"
+    },
+    {
+      "id": "resource-7ff1e5d264465f60eefeb90f",
+      "title": "Is a prefix a complete word? · source",
+      "topic": "visitor-words-c",
+      "path": "content/assets/illustrations/c-workshop/word_limits/step-6.svg",
+      "kind": "image",
+      "sha256": "f9f584cb94ec0a1f9c4a5c44197b6866851ddf0853b065272cfaffafcdaa2699"
+    },
+    {
+      "id": "resource-52e92e8545eaa8f221d550fc",
+      "title": "Can equal lengths hide different words? · source",
+      "topic": "visitor-words-c",
+      "path": "content/assets/illustrations/c-workshop/word_limits/step-7.svg",
+      "kind": "image",
+      "sha256": "9c8aa74462b3dfe4d19abd6b26b9a862506192855f90440c1bebcb79c6a901b1"
+    },
+    {
+      "id": "resource-86d0872f3f67ec23b96e0e52",
+      "title": "How does the next pass make progress? · source",
+      "topic": "visitor-words-c",
+      "path": "content/assets/illustrations/c-workshop/word_limits/step-8.svg",
+      "kind": "image",
+      "sha256": "c8ca1051a1e08a6916a11c939713fb61ff50b7e5dc26c64226dceb93c86fa06e"
+    }
+  ]
+}

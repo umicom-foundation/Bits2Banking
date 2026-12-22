@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/18-what-is-in-a-byte.md
 
 PURPOSE:
-Stage and illustrate an office video that teaches one beginner concept.
+Distinguish a count of bit patterns from the largest unsigned value.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,77 @@ LICENCE:
 MIT
 -->
 
+# Why do eight bits stop at 255?
+
+**Episode 18** · Target 2:09 · Umicom office
+
+**Cast** Sammy (@image2) · Sara (@image5)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Distinguish a count of bit patterns from the largest unsigned value.
+
+## 0:00–0:33 · Two different questions
+
+*Sara (@image5) brings up a blank table. Sammy (@image2) writes 255 and 256 above it.*
+
+**Sara.** Sammy, you said eight bits give us two hundred and fifty-six possibilities. So why does the largest number stop at two hundred and fifty-five?
+
+**Sammy.** Let’s try it with just two bits. That way we can write out every possibility. What’s the first one?
+
+**Sara.** Zero zero.
+
+**Sammy.** And what number does that represent?
+
+**Sara.** Zero.
+
+## 0:33–1:12 · List the patterns
+
+*Show @image1. Reveal the two columns in order.*
+
+![00, 01, 10 and 11 represent zero, one, two and three respectively.](../../../assets/illustrations/digital-logic/logic-byte-1.png)
+
+**Sammy.** Keep the first digit at zero. Change the second to one.
+
+**Sara.** That’s one. Then one zero makes two, and one one makes three.
+
+**Sammy.** How many different patterns have you written?
+
+**Sara.** Four. But the biggest number is three.
+
+**Sammy.** What did we use the first pattern for?
+
+**Sara.** Zero. I’d forgotten to count zero.
+
+## 1:12–1:47 · Extend to eight bits
+
+*Switch @image1 to the first and last byte. Sammy points to the row of ones.*
+
+![An unsigned eight-bit number can range from zero to 255.](../../../assets/illustrations/digital-logic/logic-byte-2.png)
+
+**Sammy.** Each extra bit doubles the number of possibilities. With eight bits we have two hundred and fifty-six patterns. When we read them as unsigned integers, the first is zero. What’s the last?
+
+**Sara.** Two hundred and fifty-five.
+
+**Sammy.** Good. That’s the pattern with all eight bits set.
+
+## 1:47–2:09 · One more
+
+*Point just to the left of the eight bits.*
+
+**Sara.** And where would two hundred and fifty-six go?
+
+**Sammy.** We’d need another position on the left. That position alone is worth two hundred and fifty-six. Write one there and eight zeroes after it.
+
+[Work through the example](../../../start/computer-to-c/04-number-systems.md#how-many-places-do-you-need) · [Previous episode](17-how-to-read-a-binary-number.md) · [Next episode](19-how-a-byte-becomes-text.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage and illustrate an office video that teaches one beginner concept.
+
+
+-->
+<!-- This explanation now follows the same bit patterns as the circuit demonstrations. The previous edition remains in source for comparison.
 # How much fits in one byte?
 
 **Episode 18** · Target 2:38 · Umicom office
@@ -35,7 +106,7 @@ MIT
 
 ## 0:34–1:18 · Fill the eight positions
 
-**Screen shot · Projector:**
+**Screen shot · Projector**
 
 Load [byte-eight-positions.png](../../../assets/illustrations/office-video/byte-eight-positions.png) as @image1.
 
@@ -53,7 +124,7 @@ Load [byte-eight-positions.png](../../../assets/illustrations/office-video/byte-
 
 ## 1:18–2:08 · Count the patterns, starting at zero
 
-**Screen shot · Full-screen insert:**
+**Screen shot · Full-screen insert**
 
 Load [byte-counting-patterns.png](../../../assets/illustrations/office-video/byte-counting-patterns.png) as @image1.
 
@@ -82,3 +153,5 @@ Load [byte-counting-patterns.png](../../../assets/illustrations/office-video/byt
 **Continue reading** [Store numbers, text and addresses](../../../start/computer-to-c/06-bits-in-memory.md)
 
 [Previous episode](17-how-to-read-a-binary-number.md) · [Next episode](19-how-a-byte-becomes-text.md) · [Opening series](index.md)
+
+-->

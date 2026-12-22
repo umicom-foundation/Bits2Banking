@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/17a-length-and-capacity.md
 
 PURPOSE:
-Compare the number of bytes in use with an array’s capacity.
+Guide the reader through the worked example for lesson 17a and show how to check the result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,75 @@ LICENCE:
 MIT
 -->
 
+
+# Measure length and spare capacity
+
+The greeting takes twelve text bytes. This time the array has sixteen places. How many more single-byte characters could we store while keeping a valid string?
+
+## 1. Check the capacity
+
+Find `char text[16]`. The array capacity is fixed at sixteen bytes. The function `strlen` counts bytes before the first zero. It requires a string with a terminating zero.
+
+### space.c
+
+[Save space.c](../../labs/native/score-series/space.c)
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    char text[16] = "hello, world";
+    size_t used = strlen(text);
+    printf("Capacity: %zu\n", sizeof text);
+    printf("Text bytes: %zu\n", used);
+    printf("Spare: %zu\n", sizeof text - used - 1);
+    return 0;
+}
+```
+
+## 2. Allow for the terminator
+
+Subtract the twelve text bytes from sixteen. Four places remain, and the terminator already needs one of them. There is room for three more single-byte characters.
+
+![Account for every byte. Capacity includes space for the end of the string.](../../assets/illustrations/c-workshop/score-series/17a-trace.svg)
+
+The expression `sizeof text - used - 1` is valid here because the array contains a complete string. Do this calculation only after you know a terminator fits inside the array.
+
+## 3. Build and check the result
+
+Run one command at a time in the folder containing the source. Stop if a build fails.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra space.c -o space.exe
+.\space.exe
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra space.c -o space
+./space
+```
+
+![Change the text, keep the array. The array capacity is still sixteen after adding one character.](../../assets/illustrations/c-workshop/score-series/17a-result.svg)
+
+Expect `Capacity: 16`, `Text bytes: 12` and `Spare: 3`. Add an exclamation mark to the greeting in the declaration and rebuild. The number of spare places should fall to 2. A character in another writing system may occupy several bytes.
+
+[Measure an ASCII greeting in five languages](17f-compare-text-length.md) · [Source file guide](../../wiki/picture-frame-files.md)
+
+[Previous](17-end-of-a-string.md) · [Episode 82](../../videos/scripts/meet-umicom/82-room-for-text.md) · [Next](17b-read-a-caption.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare the number of bytes in use with an array’s capacity.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Measure the text and the room left over
 
 Let’s give the caption twelve bytes of space. The editor wants to add a few more letters. Is there room?
@@ -72,3 +141,5 @@ This exercise counts bytes. In UTF-8 a letter with an accent can occupy more tha
 [Previous](17-end-of-a-string.md) · [Next · Why is there a gap after my caption?](17b-read-a-caption.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 82](../../videos/scripts/meet-umicom/82-room-for-text.md) · [Compare the caption length in five languages](17f-compare-text-length.md)
+
+-->

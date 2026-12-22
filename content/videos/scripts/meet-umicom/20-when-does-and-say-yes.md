@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/20-when-does-and-say-yes.md
 
 PURPOSE:
-Stage and illustrate an office video that teaches one beginner concept.
+Fill all four rows of an AND truth table and explain the carry from adding two bits.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,73 @@ LICENCE:
 MIT
 -->
 
+# What does an AND gate do?
+
+**Episode 20** · Target 2:20 · Umicom office
+
+**Cast** Sammy (@image2) · Adam (@image4)
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam · @image4 Adam · @image5 Sara
+
+**Learning goal** Fill all four rows of an AND truth table and explain the carry from adding two bits.
+
+## 0:00–0:35 · Start with two inputs
+
+*Sammy (@image2) draws two inputs labelled A and B. Adam (@image4) labels the output.*
+
+**Sammy.** Adam, I want to show you one part of the circuit that adds two bits. Before we add anything, let’s have a look at a single gate.
+
+**Adam.** What goes into it?
+
+**Sammy.** Two signals. We’ll call them A and B. Each one can represent a zero or a one. How many different pairs can we make?
+
+## 0:35–1:17 · Build a truth table
+
+*Show @image1. Trace the pairs in order across the two columns.*
+
+![The input pairs are 00, 01, 10 and 11.](../../../assets/illustrations/digital-logic/logic-and-1.png)
+
+**Adam.** Zero zero, zero one, one zero and one one. Four.
+
+**Sammy.** Good. If we write the output beside each pair, we’ve made a truth table. It tells us what the gate does for every possible input.
+
+**Adam.** So I don’t need to guess what happens if I change just one of them?
+
+**Sammy.** Exactly. Find the row and read across.
+
+## 1:17–1:51 · Read AND
+
+*Switch @image1 to the completed AND table. Pause over the third row.*
+
+![Only the final pair, 11, produces an AND output of one.](../../../assets/illustrations/digital-logic/logic-and-2.png)
+
+**Sammy.** Our gate is called AND. We get a one only when A and B are both one. What do you get here?
+
+**Adam.** A is one, B is zero. So the output is zero.
+
+**Sammy.** Which row gives us one?
+
+**Adam.** Only the last one.
+
+## 1:51–2:20 · Connect to addition
+
+*Sammy writes binary 1 + 1 and leaves a space for the result.*
+
+**Sammy.** Keep that last row in mind. When we add two bits with no incoming carry, there’s only one case where we need to carry into the next column.
+
+**Adam.** When they’re both one?
+
+**Sammy.** Exactly. We’ve already found the gate for that part of the calculation.
+
+[Work through the example](../../../start/computer-to-c/logic-gates-and-a-backup.md#and) · [Previous episode](19-how-a-byte-becomes-text.md) · [Next episode](21-when-does-or-say-yes.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage and illustrate an office video that teaches one beginner concept.
+
+
+-->
+<!-- This explanation now follows the same bit patterns as the circuit demonstrations. The previous edition remains in source for comparison.
 # Can this file be copied?
 
 **Episode 20** · Target 2:38 · Umicom office
@@ -35,7 +102,7 @@ MIT
 
 ## 0:31–1:13 · Put one bit on each input
 
-**Screen shot · Monitor:**
+**Screen shot · Monitor**
 
 Load [backup-and-copy-check.png](../../../assets/illustrations/office-video/backup-and-copy-check.png) as @image1.
 
@@ -51,7 +118,7 @@ Load [backup-and-copy-check.png](../../../assets/illustrations/office-video/back
 
 ## 1:13–2:02 · Read every possible input pair
 
-**Screen shot · Full-screen insert:**
+**Screen shot · Full-screen insert**
 
 Load [backup-and-copy-table.png](../../../assets/illustrations/office-video/backup-and-copy-table.png) as @image1.
 
@@ -83,6 +150,8 @@ Load [backup-and-copy-table.png](../../../assets/illustrations/office-video/back
 
 [Previous episode](19-how-a-byte-becomes-text.md) · [Next episode](21-when-does-or-say-yes.md) · [Opening series](index.md)
 
+
+-->
 <!-- Earlier application example retained for source comparison. This beginner lesson uses the computing example above.
 # When is a payment ready for review?
 
@@ -152,6 +221,8 @@ Load [tms-and-payment-review-table.png](../../../assets/illustrations/office-vid
 
 [Previous episode](19-how-a-byte-becomes-text.md) · [Next episode](21-when-does-or-say-yes.md) · [Opening series](index.md)
 -->
+
+
 
 <!-- Earlier teaching scene kept for source comparison. The active scene above uses a worked treasury example for the same gate.
 # When does AND say yes?

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/79-keep-the-label.md
 
 PURPOSE:
-Film the picture review question “How do I keep the right number on a picture?”
+Demonstrate the worked example in 16d-keep-a-picture-record.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which score came first before the swap?
+
+**Episode 79** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Keep a score with its original position
+
+*Islam and Sammy face the office display. Keep the text large enough to read.*
+
+**Islam** “Sammy, if I move the last score to the front, how will I know where it came from?”
+
+**Sammy** “Let’s keep two pieces of information together. The original position and the actual score. Look at the first pair. What does the one tell us?”
+
+## 0:25–1:15 · Group two fields
+
+*Show [Group two fields](../../../assets/illustrations/c-workshop/score-series/16d-trace.svg) on @image1. Read the pair in the first row before saving it.*
+
+**Islam** “That seventy-two was the first entry. Then the next pair tells me seventy-three was second. How do I ask for just the score?”
+
+**Sammy** “Choose the row with the square brackets. Then put a dot followed by the field name. If I leave out the dot and the field name, I can copy the whole record. Watch what I do before I change the first row.”
+
+**Islam** “You’ve saved it. If you put the third one there straight away, you’d lose the first one before you could move it.”
+
+## 1:15–2:20 · Swap the complete records
+
+*Show [Swap the complete records](../../../assets/illustrations/c-workshop/score-series/16d-result.svg) on @image1. Trace original entry three into the first place on the screen.*
+
+**Sammy** “Exactly. Now the third record goes to the front. The saved one goes in the last place. Let’s print the two fields together and see where everything ended up.”
+
+**Islam** “The first row on the screen says original three, thirty-three. So the array index has changed, but the original position is still with the right number.”
+
+**Sammy** “That’s the distinction I wanted you to see. The index tells us where to look now. The field tells us where that entry started. Next we’ll use it to report an error.”
+
+[Follow the written steps](../../../start/computer-to-c/16d-keep-a-picture-record.md) · [Previous episode](78-find-a-problem.md) · [Next episode](80-print-a-review.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film the picture review question “How do I keep the right number on a picture?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I keep the right number on a picture?
 
 **Episode 79** · Target 2:41 · Umicom office
@@ -88,3 +131,5 @@ Load [list-move.png](../../../assets/illustrations/office-video/list-move.png) a
 **Sammy.** Good. Now we can do something useful with that. Let's make a short list of just the pictures we want to change and keep their original numbers.
 
 [Work through the example](../../../start/computer-to-c/16d-keep-a-picture-record.md) · [Previous episode](78-find-a-problem.md) · [Next episode](80-print-a-review.md) · [Opening series](index.md)
+
+-->

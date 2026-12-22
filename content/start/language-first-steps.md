@@ -15,6 +15,8 @@ MIT
 
 # Start a programming language
 
+Trying C on Windows? [Print your first greeting](first-workspace/index.md) or [check why PowerShell cannot find GCC](first-workspace/02-find-gcc.md).
+
 Choose one language. Each route begins with the editor and tools for that language. You will then calculate a journey time and use it to make a decision. Stay with the same language using **Next**. At the end of either program, the comparison links open the matching step in another language.
 
 | Language | Practice environment | First step |

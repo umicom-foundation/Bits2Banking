@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/51-which-file.md
 
 PURPOSE:
-Film a discussion of the question “Which file do I open to change the program?”
+Introduce the C build process in episode 51 using the accompanying source and terminal views.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,55 @@ LICENCE:
 MIT
 -->
 
+# Which file should I edit?
+
+**Episode 51** · Target 2:30 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · The question
+
+*Show the office monitor. Islam points to the problem while Sammy follows the question on screen.*
+
+**Islam** “I can see hello.c and hello.exe. If I want to change the words on the screen, which one do I open?”
+
+**Sammy** “Let me show you what’s inside the first one. Look at the line with two quotation marks. Can you read what’s between them?”
+
+## 0:25–1:15 · Source and executable
+
+*Use [the first screen](../../../assets/illustrations/c-workshop/first_build/files.svg) as @image1. Show the folder after a build. Select hello.c without launching either file.*
+
+**Islam** “It says hello, comma, world. And there’s a backslash and an n at the end.”
+
+**Sammy** “That’s the message, followed by an instruction to start a new line. We’re reading a text file. You can type it yourself in an editor, save it and open it again tomorrow. We call it the source file.”
+
+**Islam** “So what put the second file in this folder? I only saved one.”
+
+**Sammy** “I asked GCC to build the program. It read that source file and produced an executable. When I run the executable, the computer carries out the instructions that were built into it.”
+
+## 1:15–2:10 · hello.c in a text editor
+
+*Switch @image1 to [the second screen](../../../assets/illustrations/c-workshop/first_build/hello.svg). Open the source in the editor. Zoom in on the file extension and the line inside main.*
+
+**Islam** “And if I only have hello.c on my computer?”
+
+**Sammy** “That’s fine. At this stage that’s all I expect you to have. Have a look at the very end of the name before we go any further. Can you see an extra dot followed by t x t?”
+
+**Islam** “I can see why that matters. If I ask GCC for hello.c and I’ve saved hello.c.txt, I’m asking for a different file.”
+
+## 2:10–2:30 · Review
+
+**Sammy** “Exactly. Let’s check the folder together. Open the source in the editor and leave the terminal beside it. In a moment we’ll follow the program from the first instruction it executes.”
+
+[Follow the written steps](../../../start/computer-to-c/13a-source-and-program.md) · [Recording index](index.md) · [Next episode](52-where-to-begin.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film a discussion of the question “Which file do I open to change the program?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which file do I open to change the program?
 
 **Episode 51** · Target 2:34 · Umicom office
@@ -92,3 +141,5 @@ Load [two-files.png](../../../assets/illustrations/office-video/two-files.png) a
 **Sammy.** Good. You've found the message. Now let's have a look at what all the other words are doing around it.
 
 [Work through the example](../../../start/computer-to-c/13a-source-and-program.md) · [Previous episode](50-three-statuses.md) · [Next episode](52-where-to-begin.md) · [Opening series](index.md)
+
+-->

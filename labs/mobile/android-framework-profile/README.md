@@ -47,7 +47,7 @@ The native umicom configure/build/test commands currently supervise CMake and CT
 
 ## Follow one call
 
-NativeProfile.canonical("Sam_007") returns "sam_007". Null, short strings, whitespace, leading digits, Unicode outside the ASCII policy, embedded NUL and overlong strings return null. A refusal does not change another value or write storage. A subsequent valid call still succeeds. VM allocation or linkage exceptions remain exceptions; do not catch every Throwable and label it an invalid name.
+NativeProfile.canonical("ABC_007") returns "abc_007". Null, short strings, whitespace, leading digits, Unicode outside the ASCII policy, embedded NUL and overlong strings return null. A refusal does not change another value or write storage. A subsequent valid call still succeeds. VM allocation or linkage exceptions remain exceptions; do not catch every Throwable and label it an invalid name.
 
 Framework reads the Java string length before copying at most 48 UTF-16 units. It rejects units that cannot be represented as ASCII, then delegates the exact byte span to UmiLocalProfileNameBytes. This preserves embedded NUL for policy rejection. It uses NewStringUTF only for the already validated ASCII output; it does not mistake arbitrary modified UTF-8 for ordinary UTF-8. No JNIEnv, Java reference or character pointer is retained. See [JNI guidance](https://developer.android.com/ndk/guides/jni-tips) and the [JNI function contracts](https://docs.oracle.com/en/java/javase/25/docs/specs/jni/functions.html).
 
@@ -63,3 +63,7 @@ Framework reads the Java string length before copying at most 48 UTF-16 units. I
 ## Host contracts are a separate check
 
 Framework has optional 19-case host coverage using real JDK JNI declarations and a controlled function table. Enable UMICOM_BUILD_ANDROID_JNI_TESTS in a native Framework build with an installed JDK; no JVM runs in that fixture. Those checks cover call bounds and exception preservation. The ten Android tests cover real library loading and string values. Neither proves login, persistence, accessibility, a complete mobile SDK or store-release readiness.
+
+<!-- The comparison uses the same identifiers as the input checks. The original wording remains for review.
+NativeProfile.canonical("Sam_007") returns "sam_007". Null, short strings, whitespace, leading digits, Unicode outside the ASCII policy, embedded NUL and overlong strings return null. A refusal does not change another value or write storage. A subsequent valid call still succeeds. VM allocation or linkage exceptions remain exceptions; do not catch every Throwable and label it an invalid name.
+-->

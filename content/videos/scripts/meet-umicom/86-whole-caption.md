@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/86-whole-caption.md
 
 PURPOSE:
-Film the caption demonstration “Can one long caption throw off every picture number?”
+Demonstrate the worked example in 17e-review-captions.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does a file need a final newline?
+
+**Episode 86** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Count bytes on each line of a file
+
+*Sara and Sammy face the office display. Keep the text large enough to read.*
+
+**Sara** “Sammy, these two files look exactly the same in my editor. When I count the lines in my program, the last word disappears from one of them.”
+
+**Sammy** “Let’s look at the end of each file. Here’s the d in world. What comes immediately after it in the first file?”
+
+## 0:25–1:15 · Read the end of the file
+
+*Show [Read the end of the file](../../../assets/illustrations/c-workshop/score-series/17e-trace.svg) on @image1. Cover the last byte in the first row and then reveal it.*
+
+**Sara** “A line feed. In the other one the file ends straight after the d. My program only prints a result when it finds a line feed.”
+
+**Sammy** “That explains it. Follow the second file with me. We’ve counted five bytes for hello. We reach the line feed, print five and start counting again. Now we’ve read world. What’s left in the counter?”
+
+**Sara** “Five. We’ve reached the end and I’ve still got five bytes that I haven’t reported. I could print that count after the loop.”
+
+## 1:15–2:20 · Compare the two runs
+
+*Show [Compare the two runs](../../../assets/illustrations/c-workshop/score-series/17e-result.svg) on @image1. Trace the count that is printed after the loop in the second run.*
+
+**Sammy** “Good. Before you do, check that the read finished normally. Now think about the first file. If you always print another result after the loop, what happens there?”
+
+**Sara** “We’d already printed the five when we saw the last line feed. The count is back to zero. I’d be adding a line that wasn’t there.”
+
+**Sammy** “Exactly. That’s why we only report a remaining count when it’s positive. Try both files again. Two results for each. And now you can explain why the same answer took two slightly different paths.”
+
+[Follow the written steps](../../../start/computer-to-c/17e-review-captions.md) · [Previous episode](85-open-the-list.md) · [Next episode](87-where-is-two.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Film the caption demonstration “Can one long caption throw off every picture number?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can one long caption throw off every picture number?
 
 **Episode 86** · Target 2:42 · Umicom office
@@ -90,3 +133,7 @@ Load [label-report.png](../../../assets/illustrations/office-video/label-report.
 **Sammy.** Keep both files. Next time you change the program, run the first list as well. You want to know it still spots the two problems you just fixed.
 
 [Work through the example](../../../start/computer-to-c/17e-review-captions.md) · [Previous episode](85-open-the-list.md) · [Check a caption file](../../../simple-steps/check-caption-list.md) · [Opening series](index.md)
+
+[Next episode · Where does the computer keep the 2 in Bay 2?](87-where-is-two.md)
+
+-->

@@ -51,7 +51,7 @@ The browser does not execute the Framework C function directly. An event reaches
 
 ## First experiment
 
-Build and launch using the lab README. Keep the server terminal open. Open the local URL in a browser. Enter Alice_7 and choose Check name. Expect a lower-case accepted name. Stop the server and try another interaction. Observe how the browser behaves when its server is unavailable.
+Build and launch using the lab README. Keep the server terminal open. Open the local URL in a browser. Enter Field_7 and choose Check name. Expect a lower-case accepted name. Stop the server and try another interaction. Observe how the browser behaves when its server is unavailable.
 
 Do not infer that a page still visible in a browser proves the server is alive. A previously rendered interface can remain visible after the process stops.
 
@@ -71,3 +71,7 @@ Where does the C function run? In the server process. Why use a session? To asso
 ## Continue learning
 
 [Course contents](../../../courses/learning-wt/index.html) · [Next: Build and launch the Wt server](02-build-and-launch-the-server.md)
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+Build and launch using the lab README. Keep the server terminal open. Open the local URL in a browser. Enter Alice_7 and choose Check name. Expect a lower-case accepted name. Stop the server and try another interaction. Observe how the browser behaves when its server is unavailable.
+-->

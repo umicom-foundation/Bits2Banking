@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/61-two-returns.md
 
 PURPOSE:
-Stage the office demonstration for “How can one mean yes and zero mean success?”
+Demonstrate the worked example in 14e-return-a-decision.md using the matching screen illustrations.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Who gets the number after return?
+
+**Episode 61** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Return an answer to the caller
+
+*Islam and Sammy face the office display. Keep the text large enough to read.*
+
+**Islam** “Sammy, I’ve just seen two zeros on the screen. I know where one of them came from. Can you explain the other one?”
+
+**Sammy** “Of course. Let’s put seventy-two back in for a moment. We’ll take it one line at a time. Would you read the line just after we give the score its value?”
+
+## 0:25–1:15 · The first return
+
+*Show [The first return](../../../assets/illustrations/c-workshop/score-series/14e-trace.svg) on @image1. Follow 72 from the call to the two comparisons.*
+
+**Islam** “It says int valid equals valid score, and I’ve got score in the brackets. So do I put seventy-two into valid?”
+
+**Sammy** “Follow the call with me. Seventy-two goes into the function. Is it at least zero? Yes. Is it a hundred or less? Yes again. When both answers are yes, this expression gives us one. That’s the value we bring back to valid.”
+
+**Islam** “Right. So when I change seventy-two to a hundred and one, the second comparison fails. That’s why it prints zero.”
+
+## 1:15–2:20 · The second return
+
+*Show [The second return](../../../assets/illustrations/c-workshop/score-series/14e-result.svg) on @image1. Point to the printed answer before revealing the exit status.*
+
+**Sammy** “Exactly. Now let me ask you something. If you took the line with printf out, could you still ask PowerShell how the program finished?”
+
+**Islam** “Yes. I’d still have return zero at the bottom of main. So the program can finish successfully even if the score is outside the range.”
+
+**Sammy** “You’ve got it. Try zero as the score. That’s an interesting one. It’s right on the lower limit. Decide what you expect the program to print, then check what PowerShell tells you.”
+
+[Follow the written steps](../../../start/computer-to-c/14e-return-a-decision.md) · [Previous episode](60-last-step.md) · [Next episode](62-one-declaration.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office demonstration for “How can one mean yes and zero mean success?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How can one mean yes and zero mean success?
 
 **Episode 61** · Target 2:35 · Umicom office
@@ -96,3 +139,5 @@ Load [frame-returns.png](../../../assets/illustrations/office-video/frame-return
 **Sammy.** Absolutely. Let's put it somewhere both programs can use it.
 
 [Work through the example](../../../start/computer-to-c/14e-return-a-decision.md) · [Previous episode](60-last-step.md) · [Next episode](62-one-declaration.md) · [Opening series](index.md)
+
+-->

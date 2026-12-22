@@ -38,7 +38,7 @@ MIT
 </ol>
 <p>Using one action path keeps the mouse and keyboard behaviours consistent. There is no second copy of the name policy in a key handler.</p>
 <h2>Try both routes</h2>
-<p>Enter Alice_7 and click Check name. Expect Accepted name: alice_7. Replace it with the same input and press Enter. Expect the same result. Enter ../../other and try both routes again. Both should reject it.</p>
+<p>Enter Field_7 and click Check name. Expect Accepted name: field_7. Replace it with the same input and press Enter. Expect the same result. Enter ../../other and try both routes again. Both should reject it.</p>
 <h2>Diagnose a silent button</h2>
 <p>First verify the control is enabled and receives the event. Then check that the connection is created, its sender still exists, and the callback reaches the service. Finally inspect the returned status and result update. A screenshot of a button alone proves none of these steps.</p>
 <p>Avoid adding password derivation or network requests directly to this callback. Name validation is short and local. Slow operations need a worker, cancellation and a lifetime-safe result handoff so the event loop remains responsive.</p>
@@ -50,3 +50,7 @@ MIT
 </nav><p><a href="../../../lessons/03-native-code/learning-qt/04-connect-clicks-to-framework.md">Markdown manuscript</a></p></article></main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>
 
 <!-- The earlier setup required an installed Umicom Framework SDK containing the security component and UmiLocalProfileNameBytes. The profile_name component now supplies the same policy without account-storage dependencies; the previous requirement is retained here for review. -->
+
+<!-- Use neutral input tokens in the browser, desktop and byte-span examples while preserving the original lengths and validation cases. The earlier wording is retained for comparison.
+<p>Enter Alice_7 and click Check name. Expect Accepted name: alice_7. Replace it with the same input and press Enter. Expect the same result. Enter ../../other and try both routes again. Both should reject it.</p>
+-->
